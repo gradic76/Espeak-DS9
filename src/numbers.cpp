@@ -1991,25 +1991,42 @@ bool CheckThousandsGroup(char *word, int group_len)
 }
 
 
-// DS9: a dot is a thousands separator only if the whole dotted sequence has
-// that form: a first group of 1 to 3 digits not starting with 0, followed by
-// groups of exactly 3 digits. Otherwise (192.168.1.1, 12.34.567, 0.500) the
-// number is read as written. In the clause buffer the groups are "1. 234. 567".
-static int DotThousandsOk(Translator *tr, char *word)
+// DS9: a dot or a space separates thousands only if the whole sequence of
+// groups has that form: a first group of 1 to 3 digits not starting with 0,
+// then groups of exactly 3 digits. Otherwise (192.168.1.1, 12.34.567, 0.500,
+// phone numbers like 091 234 5678 or 01 4567 890) the digits are read as
+// written. In the clause buffer the groups look like "1. 234. 567" or "1 234 567".
+static int SeparatorAt(Translator *tr, const char *p)
+{
+	// length of a thousands separator starting at p (followed by a digit), or 0
+	char sep = tr->langopts.thousands_sep;
+	if((sep != 0) && (sep != ' ') && (p[0] == sep) && (p[1] == ' ') && IsDigit09(p[2]))
+		return(2);
+	if(((sep == ' ') || (tr->langopts.numbers & NUM_ALLOW_SPACE)) && (p[0] == ' ') && IsDigit09(p[1]))
+		return(1);
+	return(0);
+}
+
+static int ThousandsSequenceOk(Translator *tr, char *word)
 {
 	char *p = word;
-	char sep = tr->langopts.thousands_sep;
+	char *q;
 	int len;
+	int sep_len;
 	int n_groups = 0;
 
-	if(sep != '.')
-		return(1);
-
 	// go back to the first group of the sequence
-	while((p[-1] == ' ') && (p[-2] == sep) && IsDigit09(p[-3]))
+	for(;;)
 	{
-		p -= 2;
-		while(IsDigit09(p[-1])) p--;
+		// a previous group ends either 2 bytes back ("1. 234") or 1 byte back ("1 234")
+		if(IsDigit09(p[-3]) && (SeparatorAt(tr, &p[-2]) == 2))
+			q = p - 2;
+		else if(IsDigit09(p[-2]) && (SeparatorAt(tr, &p[-1]) == 1))
+			q = p - 1;
+		else
+			break;
+		while(IsDigit09(q[-1])) q--;
+		p = q;
 	}
 
 	for(len=0; IsDigit09(p[len]); len++) ;
@@ -2017,9 +2034,9 @@ static int DotThousandsOk(Translator *tr, char *word)
 		return(0);
 	p += len;
 
-	while((p[0] == sep) && (p[1] == ' ') && IsDigit09(p[2]))
+	while((sep_len = SeparatorAt(tr, p)) > 0)
 	{
-		p += 2;
+		p += sep_len;
 		for(len=0; IsDigit09(p[len]); len++) ;
 		if(len != 3)
 			return(0);
@@ -2083,14 +2100,14 @@ static int TranslateNumber_1(Translator *tr, char *word, char *ph_out, unsigned 
 		group_len = 4;
 
 	// is there a previous thousands part (as a previous "word") ?
-	if((n_digits == group_len) && (word[-2] == tr->langopts.thousands_sep) && IsDigit09(word[-3]) && DotThousandsOk(tr, word))
+	if((n_digits == group_len) && (word[-2] == tr->langopts.thousands_sep) && IsDigit09(word[-3]) && ThousandsSequenceOk(tr, word))
 	{
 		prev_thousands = 1;
 	}
 	else if((tr->langopts.thousands_sep == ' ') || (tr->langopts.numbers & NUM_ALLOW_SPACE))
 	{
 		// thousands groups can be separated by spaces
-		if((n_digits == 3) && !(wtab->flags & FLAG_MULTIPLE_SPACES) && IsDigit09(word[-2]))
+		if((n_digits == 3) && !(wtab->flags & FLAG_MULTIPLE_SPACES) && IsDigit09(word[-2]) && ThousandsSequenceOk(tr, word))
 		{
 			prev_thousands = 1;
 		}
@@ -2186,9 +2203,9 @@ static int TranslateNumber_1(Translator *tr, char *word, char *ph_out, unsigned 
 		}
 	}
 
-	if((tr->langopts.numbers & NUM_ALLOW_SPACE) && (word[n_digits] == ' '))
+	if((tr->langopts.numbers & NUM_ALLOW_SPACE) && (word[n_digits] == ' ') && ThousandsSequenceOk(tr, word))
 		thousands_inc = 1;
-	else if((word[n_digits] == tr->langopts.thousands_sep) && DotThousandsOk(tr, word))
+	else if((word[n_digits] == tr->langopts.thousands_sep) && ThousandsSequenceOk(tr, word))
 		thousands_inc = 2;
 
 	suffix_ix = n_digits+2;

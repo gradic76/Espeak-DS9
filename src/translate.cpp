@@ -3428,7 +3428,10 @@ if((c == '/') && (tr->langopts.testing & 2) && IsDigit09(next_in) && IsAlpha(pre
 				{
 					memcpy(&num_wtab[nw++], &words[ix], sizeof(WORD_TAB));   // copy the 'words' entry for each word of numbers
 
-					if(tr->langopts.thousands_sep != ' ')
+					// DS9: languages that allow a space between thousands get only a space here,
+					// so that an inserted '.' cannot be confused with a written decimal point
+					// ("150000.23" would become "150. 000.23")
+					if((tr->langopts.thousands_sep != ' ') && !(tr->langopts.numbers & NUM_ALLOW_SPACE))
 					{
 						*pn++ = tr->langopts.thousands_sep;
 					}
