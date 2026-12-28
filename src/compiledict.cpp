@@ -920,7 +920,7 @@ static int compile_dictlist_file(const char *path, const char* filename)
 	char *p;
 	int  count=0;
 	FILE *f_in;
-	char buf[200];
+	char buf[1024];   // DS9: was 200; emoji names in scripts with 2-3 bytes per letter are longer
 	char fname[sizeof(path_home)+45];
 	char dict_line[256];   // DS9: was 128; emoji entries are longer
 

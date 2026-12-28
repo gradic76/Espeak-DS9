@@ -14,16 +14,17 @@
 param(
     [Parameter(Mandatory)] [string] $Cldr,
     [Parameter(Mandatory)] [string] $DictSource,
-    [Parameter(Mandatory)] [string] $Version
+    [Parameter(Mandatory)] [string] $Version,
+    [string[]] $Only = @()   # only these dictionaries (for testing)
 )
 $ErrorActionPreference = 'Stop'
 $utf8 = New-Object Text.UTF8Encoding $false
 
 # eSpeak dictionary -> CLDR locale; hbs also gets Serbian (?2) and Bosnian (?3) variants
 $map = [ordered]@{}
-# Left out for now (2026-12-28): as bn el gu hi ka kn ml ne or pa si ta te. Compiling their
-# emoji names crashes (languages whose letters eSpeak compresses); to be investigated.
-foreach ($d in 'af','am','az','bg','ca','cs','cy','da','de','en','es','et','eu','fa','fi','fr','ga','gd','hu','hy','id','is','it','kl','ko','ku','lt','lv','mk','ms','nl','no','pl','pt','ro','ru','sk','sl','sq','sv','sw','tr','ur','vi','zh') { $map[$d] = $d }
+# (2026-12-28: these 14 languages crashed when compiling: their names are longer than the
+# 200-byte line buffer of compiledict.cpp, now 1024 bytes.)
+foreach ($d in 'as','bn','el','gu','hi','ka','kn','ml','ne','or','pa','si','ta','te','af','am','az','bg','ca','cs','cy','da','de','en','es','et','eu','fa','fi','fr','ga','gd','hu','hy','id','is','it','kl','ko','ku','lt','lv','mk','ms','nl','no','pl','pt','ro','ru','sk','sl','sq','sv','sw','tr','ur','vi','zh') { $map[$d] = $d }
 $map['zhy'] = 'yue'
 $map['hbs'] = 'hr'
 $variants = @{ 'hbs' = @(@('?2', 'sr-Latn'), @('?3', 'bs')) }
@@ -96,6 +97,7 @@ function Clean-Name([string] $n) {
 
 $report = New-Object System.Collections.Generic.List[string]
 foreach ($dict in $map.Keys) {
+    if ($Only.Count -gt 0) { $onlyList = ($Only -join ',') -split ','; if ($onlyList -notcontains $dict) { continue } }
     $locale = $map[$dict]
     $names = Load-Names $locale
     if ($names.Count -eq 0) { $report.Add("$dict ($locale): no CLDR data"); continue }
