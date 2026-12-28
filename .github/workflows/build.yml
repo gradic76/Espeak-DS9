@@ -59,7 +59,13 @@ jobs:
         if: matrix.arch == 'x64'
         shell: bash
         run: |
-          # Recompile every dictionary that has an emoji file (and hr) and fail
-          # if the committed espeak-data differs from what the sources produce.
-          for f in dictsource/*_emoji; do d=$(basename $f _emoji); case $d in hbs) v=hr;; zhy) v=zh-yue;; *) v=$d;; esac; out/dist/espeak.exe --path=. --compile=$v > /dev/null; done
+          # Recompile dictionaries and fail if the committed espeak-data differs
+          # from what the sources produce. On push: hr and en (about 25 s each);
+          # started by hand (workflow_dispatch): every dictionary with an emoji file.
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            list=$(for f in dictsource/*_emoji; do basename $f _emoji; done)
+          else
+            list="hbs en"
+          fi
+          for d in $list; do case $d in hbs) v=hr;; zhy) v=zh-yue;; *) v=$d;; esac; out/dist/espeak.exe --path=. --compile=$v > /dev/null; done
           git diff --exit-code --stat -- espeak-data

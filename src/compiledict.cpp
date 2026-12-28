@@ -650,6 +650,7 @@ static int compile_line(char *linebuf, char *dict_line, int *hash)
 		// DS9: translate each word of the text into phonemes now, with this
 		// language's rules, and store phonemes (several words, unlike $textmode)
 		char wordbuf[N_WORD_BYTES+4];
+		WORD_TAB wtab_words[8];   // TranslateNumber() reads the word table; NULL crashes on names with digits
 		char *w;
 		char *w_end;
 		int len_ph = 0;
@@ -669,11 +670,13 @@ static int compile_line(char *linebuf, char *dict_line, int *hash)
 			n = w_end - w;
 			if(n > N_WORD_BYTES-10)
 				n = N_WORD_BYTES-10;
-			wordbuf[0] = 0;
+			memset(wordbuf, 0, sizeof(wordbuf));
+			memset(wtab_words, 0, sizeof(wtab_words));
+			wtab_words[0].flags = FLAG_LAST_WORD;
 			wordbuf[1] = ' ';
 			memcpy(&wordbuf[2], w, n);
-			strcpy(&wordbuf[2+n], "   ");
-			TranslateWord(translator, &wordbuf[2], 0, NULL, NULL);
+			memcpy(&wordbuf[2+n], "   ", 3);
+			TranslateWord(translator, &wordbuf[2], 0, wtab_words, NULL);
 			n = strlen(word_phonemes);
 			if((n == 0) && (error_need_dictionary < 3))
 			{

@@ -2905,6 +2905,11 @@ void *TranslateClause(Translator *tr, FILE *f_text, const void *vp_input, int *t
 		next_in = DecorativeToPlain(next_in);
 		prev_in = DecorativeToPlain(prev_in);
 
+		// DS9: variation selectors (text or emoji style, "❤️") are not spoken and
+		// are not part of the dictionary keys of emoji
+		if((c == 0xfe0f) || (c == 0xfe0e))
+			continue;
+
 		if(c == 0)
 		{
 			finished = 1;
