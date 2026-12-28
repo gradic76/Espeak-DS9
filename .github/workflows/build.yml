@@ -32,7 +32,16 @@ jobs:
           out\dist\espeak.exe --path=out\dist -v hr -w out\smoke.wav "Dobar dan, ovo je proba."
           dir out\smoke.wav
 
+      - name: Bookmark test
+        shell: cmd
+        run: out\tests\marktest.exe out\dist
+
       - uses: actions/upload-artifact@v4
         with:
           name: espeak-ds9-x64
           path: out/dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tests-x64
+          path: out/tests
