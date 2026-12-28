@@ -50,22 +50,12 @@ static void Ds9TraceText(const char *label, const wchar_t *p, unsigned int n)
 	fprintf(f, "\n");
 	fclose(f);
 }
-static int Ds9Filter(unsigned long code, unsigned int *exception_code)
-{
-	*exception_code = (unsigned int)code;
-	return EXCEPTION_EXECUTE_HANDLER;
-}
+// No SEH here (__try is not usable in this build); if the engine crashes,
+// the trace simply ends before the "espeak_Synth result" line.
 static int Ds9SafeSynth(const wchar_t *text, unsigned int *exception_code)
 {
 	*exception_code = 0;
-	__try
-	{
-		return espeak_Synth(text,0,0,POS_CHARACTER,0,espeakCHARS_WCHAR | espeakKEEP_NAMEDATA | espeakPHONEMES,NULL,NULL);
-	}
-	__except(Ds9Filter(_exception_code(), exception_code))
-	{
-		return -1;
-	}
+	return espeak_Synth(text,0,0,POS_CHARACTER,0,espeakCHARS_WCHAR | espeakKEEP_NAMEDATA | espeakPHONEMES,NULL,NULL);
 }
 #define DS9TRACE(x) Ds9Trace x
 #else
