@@ -36,3 +36,14 @@ OTVORENO
 
 1. Imena hebrejskih i arapskih slova su engleska. Mogu se upisati hrvatska ili srpska (alef, bet...), ako želiš.
 2. Tajlandski i slični: uz "slovo" se čita i kod znaka (e dva a). To je za korisnika vjerojatno buka; može se isključiti.
+
+
+DOPUNA (2026-12-28, Gordanove odluke)
+
+1. Hebrejska i arapska slova imaju naše nazive (alef, bet, gimel...; arapska po bosanskoj tradiciji: elif, be, te, se, džim...).
+   שלום: hebrejsko šin lamed vav završni mem
+   مرحبا: arapsko mim ra ha be elif
+2. Kod znaka više se ne čita, ni u jednom jeziku (osim brajice, gdje su to brojevi točkica).
+   สวัสดี: tajlandsko slovo slovo slovo slovo slovo slovo
+3. Najava se čuje jednom, ispred prve riječi u tom pismu, i ponovo nakon riječi u drugom pismu.
+4. Posljedica u drugim jezicima: engleski glas sada najavljuje i hebrejsko, arapsko i ćirilicu ("Hebrew", "Arabic", "Cyrillic"), što prije nije radio jer su ta slova imala imena u engleskom rječniku. To je u skladu s pravilom da se druga pisma najavljuju.
