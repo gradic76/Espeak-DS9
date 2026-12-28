@@ -50,6 +50,11 @@ static void Ds9TraceText(const char *label, const wchar_t *p, unsigned int n)
 	fprintf(f, "\n");
 	fclose(f);
 }
+static int Ds9Filter(unsigned long code, unsigned int *exception_code)
+{
+	*exception_code = (unsigned int)code;
+	return EXCEPTION_EXECUTE_HANDLER;
+}
 static int Ds9SafeSynth(const wchar_t *text, unsigned int *exception_code)
 {
 	*exception_code = 0;
@@ -57,7 +62,7 @@ static int Ds9SafeSynth(const wchar_t *text, unsigned int *exception_code)
 	{
 		return espeak_Synth(text,0,0,POS_CHARACTER,0,espeakCHARS_WCHAR | espeakKEEP_NAMEDATA | espeakPHONEMES,NULL,NULL);
 	}
-	__except(*exception_code = GetExceptionCode(), EXCEPTION_EXECUTE_HANDLER)
+	__except(Ds9Filter(_exception_code(), exception_code))
 	{
 		return -1;
 	}
