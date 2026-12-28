@@ -1309,6 +1309,17 @@ static const char *M_Variant(int value)
 	case 5:  // lang=bs,hr,sr
 		if(teens == 0)
 		{
+			// DS9: 21, 31, 101 ... take the nominative ("dvadeset jedna tisuća",
+			// "dvadeset jedna milijarda"), entries _1MF<n>; "_1M<n>" ("tisuću",
+			// "milijardu") is only right for exactly 1. Before: "dvadeset jedan tisuću".
+			if(((value % 10) == 1) && (value != 1))
+			{
+				char key[12];
+				char ph[40];
+				sprintf(key, "_1MF%d", 1);
+				if(Lookup(translator, key, ph))
+					return("1MF");
+			}
 			if((value % 10) == 1)
 				return("1M");
 			if(((value % 10) >= 2) && ((value % 10) <= 4))
@@ -2544,7 +2555,10 @@ static int TranslateNumber_1(Translator *tr, char *word, char *ph_out, unsigned 
 			while(IsDigit09(*q)) q++;
 		}
 		if(q[0] == ' ')
+		{
+			while(q[1] == ' ') q++;   // the buffer may have two spaces after a number
 			unit_after = UnitAt(&q[1], &unit_words, &unit_len);
+		}
 		unit_before = CurrencyBefore(tr, word);
 		{
 			// only units for which this language has words

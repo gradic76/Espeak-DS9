@@ -53,4 +53,9 @@ $2,50
 2 lisice
 5 kg
 100 km
-5 
+5 %
+21.000
+21.000.000.000
+5 ° celzija
+Temperatura je 21 °C, a vjetar 30 km/h.
+Stan od 65 m² košta 150.000 €.

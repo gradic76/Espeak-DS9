@@ -1935,9 +1935,11 @@ static int TranslateWord2(Translator *tr, char *word, WORD_TAB *wtab, int pre_pa
 			char ph_unit[N_WORD_PHONEMES];
 			if((unit = UnitAt(word, &unit_words, &unit_len)) >= 0)
 			{
-				if((word[-1] == ' ') && IsDigit09(word[-2]))
+				char *pn = &word[-1];
+				while((pn[0] == ' ') && (pn[-1] == ' ')) pn--;   // the buffer may have two spaces after a number
+				if((pn[0] == ' ') && IsDigit09(pn[-1]))
 				{
-					if(UnitPhonemes(translator, unit, UnitForm(translator, &word[-2]), ph_unit))
+					if(UnitPhonemes(translator, unit, UnitForm(translator, &pn[-1]), ph_unit))
 					{
 						strcpy(word_phonemes, ph_unit);
 						flags &= ~FLAG_SPELLWORD;

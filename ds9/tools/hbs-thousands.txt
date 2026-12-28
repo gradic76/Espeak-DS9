@@ -1,0 +1,8 @@
+_1MF1	tisuća	hr
+_1MF2	milijun	hr
+_1MF3	milijarda	hr
+_1MF4	bilijun	hr
+_1MF1	hiljada	?2
+_1MF1	hiljada	?3
+_1MF2	milion	?4
+_1MF4	bilion	?4

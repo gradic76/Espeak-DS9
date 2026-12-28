@@ -387,6 +387,16 @@ _tld	t'ild&
    _1M4  b'ilijUn
 ?4 _0M4  b'ilijOna
 ?4 _1M4  b'ilijOn
+// DS9: thousand, million, milliard after 21, 31, 101 ... (nominative); _1M<n> is only for exactly 1
+   _1MF1  t'isUtS;&
+?2 _1MF1  h'il^,&d&
+?3 _1MF1  h'il^ad&
+   _1MF2  m'ilijUn
+?4 _1MF2  m'ilijOn
+   _1MF3  m'iliaRd&
+?2 _1MF3  milijArd&
+   _1MF4  b'ilijUn
+?4 _1MF4  b'ilijOn
 
    _dpt  _:z'a*Ez_
    _roman  r*'imsko
