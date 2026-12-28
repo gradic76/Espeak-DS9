@@ -33,7 +33,9 @@
 #define USE_MBROLA_LIB
 
 #define PATHSEP '\\'
+#ifndef _WIN64  // DS9: no 64-bit PortAudio library; x64 build writes WAV files only
 #define USE_PORTAUDIO
+#endif
 #define NO_VARIADIC_MACROS
 #define INCLUDE_KLATT
 #define INCLUDE_MBROLA
@@ -45,7 +47,8 @@
 typedef unsigned short USHORT;
 typedef unsigned char  UCHAR;
 typedef double DOUBLEX;
-#ifdef __WIN64__
+#if defined(__WIN64__) || defined(_WIN64)  // DS9: MSVC defines _WIN64
+#include <stdint.h>
 typedef uint64_t long64;  // use this for conversion between pointers and integers
 #else
 typedef unsigned long long64;

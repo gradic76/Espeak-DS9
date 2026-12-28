@@ -209,7 +209,7 @@ int SynthCallback(short *wav, int numsamples, espeak_EVENT *events)
 			Event->eEventId             = SPEI_TTS_BOOKMARK;
 			Event->elParamType          = SPET_LPARAM_IS_STRING;
 			Event->ullAudioStreamOffset = ((event->audio_position + audio_offset) * srate)/10;  // ms -> bytes
-			Event->lParam               = (long)event->id.name;
+			Event->lParam               = (LPARAM)event->id.name;  // DS9: was (long), truncates the pointer on x64
 			Event->wParam               = wcstol((wchar_t *)event->id.name,&tailptr,10);
 		}
 		if(event->type == espeakEVENT_PHONEME)

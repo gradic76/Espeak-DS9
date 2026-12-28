@@ -16,3 +16,4 @@ build/
 
 # Reference sources (downloaded, not part of this repo)
 reference/
+out/

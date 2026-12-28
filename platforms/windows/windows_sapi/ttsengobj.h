@@ -24,7 +24,7 @@
 
 #include "resource.h"
 
-__declspec( dllexport )int FAR PASCAL  _export CompileDictionary(const char *voice, const char *path_log);
+__declspec( dllexport )int FAR PASCAL CompileDictionary(const char *voice, const char *path_log);
 
 //=== Constants ====================================================
 
