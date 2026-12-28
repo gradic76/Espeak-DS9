@@ -21,7 +21,9 @@ $utf8 = New-Object Text.UTF8Encoding $false
 
 # eSpeak dictionary -> CLDR locale; hbs also gets Serbian (?2) and Bosnian (?3) variants
 $map = [ordered]@{}
-foreach ($d in 'af','am','as','az','bg','bn','ca','cs','cy','da','de','el','en','es','et','eu','fa','fi','fr','ga','gd','gu','hi','hu','hy','id','is','it','ka','kl','kn','ko','ku','lt','lv','mk','ml','ms','ne','nl','no','or','pa','pl','pt','ro','ru','si','sk','sl','sq','sv','sw','ta','te','tr','ur','vi','zh') { $map[$d] = $d }
+# Left out for now (2026-12-28): as bn el gu hi ka kn ml ne or pa si ta te. Compiling their
+# emoji names crashes (languages whose letters eSpeak compresses); to be investigated.
+foreach ($d in 'af','am','az','bg','ca','cs','cy','da','de','en','es','et','eu','fa','fi','fr','ga','gd','hu','hy','id','is','it','kl','ko','ku','lt','lv','mk','ms','nl','no','pl','pt','ro','ru','sk','sl','sq','sv','sw','tr','ur','vi','zh') { $map[$d] = $d }
 $map['zhy'] = 'yue'
 $map['hbs'] = 'hr'
 $variants = @{ 'hbs' = @(@('?2', 'sr-Latn'), @('?3', 'bs')) }
