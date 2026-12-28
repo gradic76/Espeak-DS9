@@ -1,0 +1,13 @@
+·	srednja točka	hr
+£	funta	hr
+¥	jen	hr
+¢	cent	hr
+₹	rupija	hr
+₽	rubalj	hr
+₺	lira	hr
+₩	von	hr
+₿	bitkoin	hr
+₴	grivnja	hr
+₣	franak	hr
+₽	rublja	sr
+₴	grivna	sr
