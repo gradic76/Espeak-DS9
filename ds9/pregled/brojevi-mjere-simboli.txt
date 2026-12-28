@@ -17,6 +17,8 @@ Uzima se engleski naziv iz en_list ili se znak preskoči.
 - Engleski: ½ (a half), ¼ (a quarter), ¾ (three quarters), ⅓ (one third), ⅔ (two thirds), "1½" (jedan a half), ± (plus or minus), ≠ (not equal to), ∞ (infinity), √ (square root), № (number).
 - Šuti: ⅛ i ostali razlomci izvan ova četiri, ≈, ≤, ≥, →, ′ (minuta, kut), ″.
 
+ISPRAVLJENO 2026-12-28: 68 naziva u hbs_list (svi Unicodeovi razlomci, matematički znakovi, strelice), srpske ekavske inačice gdje se razlikuju; nazivi su u ds9\pregled\nazivi-znakova.txt. Fonetski zapis napravio je sam eSpeak iz hrvatskog naziva (ds9\tools\hbs-symbols.txt); provjera: svih 68 znakova zvuči isto kao naziv napisan riječima (srpski: 9 od 9). ′ je pretvaran u apostrof uvijek; sada samo između dva slova (translate.cpp), pa "45° 30′" kaže "minuta", a "don′t" ostaje apostrof. "1½" je "jedan i polovina" (veznik _frac u rječniku, translate.cpp TranslateWord2); jezici bez _frac ne mijenjaju se. Kontrola: na deset kontrolnih rečenica jedina promjena je ona od ispravka eksponenata.
+
 C. Gramatika koje nema
 
 1. Mjerne jedinice se ne razvijaju, nego se čitaju kao slova: "5 kg" je "pet ka ge", "100 km" je "sto ka em", "5 km/h" je "pet ka em kroz ha", "1 kWh" je "ka dvostruko ve ha", "250 g" je "ge", "2 min" je "min", "5 s" je "es". Isto za m, cm, mm, l, ml, h, V, Hz, MB, GB, kn i HRK.

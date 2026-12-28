@@ -80,7 +80,9 @@ Sada engleski ili bez zvuka. Postojeće hrvatske nazive (plus, minus, puta, podi
 ℃ stupanj Celzija
 ℉ stupanj Fahrenheita
 
-Pitanje 3: ′ i ″. Naziv znaka je "prim" i "dvostruki prim". U zapisu kuta (45° 30′ 15″) videći čita "minuta" i "sekunda", ali to je tumačenje. Prijedlog: "prim" i "dvostruki prim".
+Pitanje 3: ′ i ″. ODLUKA (Gordan, 2026-12-28): "minuta" i "sekunda". Razlog: po hrvatskim izvorima (Hrčak, Z. Jakobović, "Stupanj, minuta i sekunda") to su znakovi za kutnu minutu i sekundu, a za vrijeme se pišu min i s; naziv "prim" nije nađen u hrvatskim izvorima.
+
+ODLUKE (Gordan, 2026-12-28): popis prihvaćen; pitanje 1 i 2 prema prijedlogu ("jedan i polovina", ⁄ je "kroz"); ≡ ostaje "identično". Upisano u hbs_list isti dan.
 
 
 STRELICE
