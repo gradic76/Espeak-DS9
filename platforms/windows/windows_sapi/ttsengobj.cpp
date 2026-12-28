@@ -304,6 +304,41 @@ int SynthCallback(short *wav, int numsamples, espeak_EVENT *events)
 
 
 
+// DS9: user settings from the settings program, read at every Speak() so that a
+// change applies at once. HKCU\Software\Nemoviz\eSpeak DS9, DWORD values:
+//   Rate    percent of the speed the screen reader asks for (default 100)
+//   Pitch   0..100, 50 = unchanged (default 50)
+//   Volume  percent (default 100)
+static int ds9_rate = 100;
+static int ds9_pitch = 50;
+static int ds9_volume = 100;
+
+static int Ds9RegValue(HKEY key, const char *name, int def, int min, int max)
+{
+	DWORD value;
+	DWORD size = sizeof(value);
+	DWORD type;
+	if((RegQueryValueExA(key, name, NULL, &type, (BYTE *)&value, &size) != ERROR_SUCCESS) || (type != REG_DWORD))
+		return(def);
+	if((int)value < min) return(min);
+	if((int)value > max) return(max);
+	return((int)value);
+}
+
+static void Ds9ReadSettings(void)
+{
+	HKEY key;
+	ds9_rate = 100;
+	ds9_pitch = 50;
+	ds9_volume = 100;
+	if(RegOpenKeyExA(HKEY_CURRENT_USER, "Software\\Nemoviz\\eSpeak DS9", 0, KEY_READ, &key) != ERROR_SUCCESS)
+		return;
+	ds9_rate = Ds9RegValue(key, "Rate", 100, 25, 400);
+	ds9_pitch = Ds9RegValue(key, "Pitch", 50, 0, 100);
+	ds9_volume = Ds9RegValue(key, "Volume", 100, 0, 200);
+	RegCloseKey(key);
+}
+
 static int ConvertRate(int new_rate)
 {//=================================
 
@@ -635,6 +670,17 @@ int CTTSEngObj::ProcessFragList(const SPVTEXTFRAG* pTextFragList, wchar_t *pW_st
 			volume = (state->Volume * master_volume)/100;
 			speed = ConvertRate(state->RateAdj);
 			pitch = ConvertPitch(state->PitchAdj.MiddleAdj);
+
+			// DS9: the user's base values (settings program, HKCU), on top of what the
+			// screen reader asks for
+			volume = (volume * ds9_volume) / 100;
+			if(volume > 200) volume = 200;
+			speed = (speed * ds9_rate) / 100;
+			if(speed < 80) speed = 80;
+			if(speed > 900) speed = 900;
+			pitch += ds9_pitch - 50;
+			if(pitch < 0) pitch = 0;
+			if(pitch > 99) pitch = 99;
 			range = ConvertRange(state->PitchAdj.RangeAdj);
 			emphasis = state->EmphAdj;
 			if(emphasis != 0)
@@ -846,6 +892,7 @@ STDMETHODIMP CTTSEngObj::Speak( DWORD dwSpeakFlags,
     else
     {
 		InitNamedata();
+		Ds9ReadSettings();
 #ifdef DS9_TRACE
 		DS9TRACE(("=== Speak flags=0x%X\n", (unsigned int)dwSpeakFlags));
 		for(const SPVTEXTFRAG *f = pTextFragList; f != NULL; f = f->pNext)
