@@ -33,6 +33,8 @@ jobs:
           dumpbin /headers ${{ matrix.out }}\dist\espeak_sapi.dll | findstr /c:"machine"
           dumpbin /headers ${{ matrix.out }}\dist\espeak.exe | findstr /c:"machine"
           dumpbin /exports ${{ matrix.out }}\dist\espeak_sapi.dll | findstr /c:"Dll"
+          dumpbin /exports ${{ matrix.out }}\dist\espeak_ds9.dll | findstr /c:"espeak_ds9_SetVoiceVariantFile"
+          dumpbin /exports ${{ matrix.out }}\dist\espeak_ds9.dll | findstr /c:"espeak_Synth"
 
 
       - name: Smoke test
