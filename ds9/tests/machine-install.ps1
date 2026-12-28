@@ -30,8 +30,12 @@ function Register([string] $classes, [string] $speech, [string] $dll, [string] $
 }
 try {
     $ErrorActionPreference = 'Stop'
-    $app = Join-Path $env:ProgramFiles 'eSpeak DS9 proba'
-    if (Test-Path $app) { Remove-Item -Recurse -Force $app }
+    # each install goes to its own folder, so that a voice in use by a screen reader
+    # does not block it; older folders are removed when they are no longer in use
+    $root = Join-Path $env:ProgramFiles 'eSpeak DS9 proba'
+    New-Item -ItemType Directory -Force $root | Out-Null
+    foreach ($old in (Get-ChildItem $root -Directory | Where-Object { $_.Name -match '^\d{8}-\d{6}$' })) { try { Remove-Item -Recurse -Force $old.FullName -ErrorAction Stop } catch { Log "in use, kept: $($old.Name)" } }
+    $app = Join-Path $root (Get-Date -Format 'yyyyMMdd-HHmmss')
     Copy-Item -Recurse $Dist $app
     Register 'HKLM:\SOFTWARE\Classes' 'HKLM:\SOFTWARE\Microsoft\Speech' (Join-Path $app 'espeak_sapi.dll') $app
     Log "x64 installed to $app"
