@@ -2487,6 +2487,7 @@ $textwords
 🕷	pók
 🕸	pókháló
 🕹	joystick
+🕺	táncoló férfi
 🕺🏻	táncoló férfi világos bőrtónus
 🕺🏼	táncoló férfi közepesen világos bőrtónus
 🕺🏽	táncoló férfi közepes bőrtónus
@@ -2515,6 +2516,7 @@ $textwords
 🖖🏽	star trek-üdvözlet közepes bőrtónus
 🖖🏾	star trek-üdvözlet közepesen sötét bőrtónus
 🖖🏿	star trek-üdvözlet sötét bőrtónus
+🖤	fekete szív
 🖥	asztali számítógép
 🖨	nyomtató
 🖱	számítógépes egér
@@ -2909,6 +2911,17 @@ $textwords
 🛎	londinerhívó csengő
 🛏	ágy
 🛐	imahely
+🛑	stoptábla
+🛒	bevásárlókocsi
+🛕	hindu templom
+🛖	kunyhó
+🛗	lift
+🛘	földcsuszamlás
+🛙	világítótorony
+🛜	vezeték nélküli
+🛝	játszótéri csúszda
+🛞	kerék
+🛟	mentőöv
 🛠	kalapács és csavarkulcs
 🛡	pajzs
 🛢	olajoshordó
@@ -2920,11 +2933,37 @@ $textwords
 🛬	repülőgép érkezése
 🛰	műhold
 🛳	utasszállító hajó
+🛴	roller
+🛵	robogó
+🛶	kenu
+🛷	szán
+🛸	repülő csészealj
+🛹	gördeszka
+🛺	motoros riksa
+🛻	kisteherautó
+🛼	görkorcsolya
+🟠	narancssárga kör
+🟡	sárga kör
+🟢	zöld kör
+🟣	lila kör
+🟤	barna kör
+🟥	vörös négyzet
+🟦	kék négyzet
+🟧	narancssárga négyzet
+🟨	sárga négyzet
+🟩	zöld négyzet
+🟪	lila négyzet
+🟫	barna négyzet
+🟰	vastag egyenlőségjel
+🤌	összecsippentett ujjak
 🤌🏻	összecsippentett ujjak világos bőrtónus
 🤌🏼	összecsippentett ujjak közepesen világos bőrtónus
 🤌🏽	összecsippentett ujjak közepes bőrtónus
 🤌🏾	összecsippentett ujjak közepesen sötét bőrtónus
 🤌🏿	összecsippentett ujjak sötét bőrtónus
+🤍	fehér szív
+🤎	barna szív
+🤏	csippentő kéz
 🤏🏻	csippentő kéz világos bőrtónus
 🤏🏼	csippentő kéz közepesen világos bőrtónus
 🤏🏽	csippentő kéz közepes bőrtónus
@@ -2944,41 +2983,55 @@ $textwords
 🤘🏽	metálvilla közepes bőrtónus
 🤘🏾	metálvilla közepesen sötét bőrtónus
 🤘🏿	metálvilla sötét bőrtónus
+🤙	„hívj fel” kézjel
 🤙🏻	„hívj fel” kézjel világos bőrtónus
 🤙🏼	„hívj fel” kézjel közepesen világos bőrtónus
 🤙🏽	„hívj fel” kézjel közepes bőrtónus
 🤙🏾	„hívj fel” kézjel közepesen sötét bőrtónus
 🤙🏿	„hívj fel” kézjel sötét bőrtónus
+🤚	kézfej
 🤚🏻	kézfej világos bőrtónus
 🤚🏼	kézfej közepesen világos bőrtónus
 🤚🏽	kézfej közepes bőrtónus
 🤚🏾	kézfej közepesen sötét bőrtónus
 🤚🏿	kézfej sötét bőrtónus
+🤛	balra néző ököl
 🤛🏻	balra néző ököl világos bőrtónus
 🤛🏼	balra néző ököl közepesen világos bőrtónus
 🤛🏽	balra néző ököl közepes bőrtónus
 🤛🏾	balra néző ököl közepesen sötét bőrtónus
 🤛🏿	balra néző ököl sötét bőrtónus
+🤜	jobbra néző ököl
 🤜🏻	jobbra néző ököl világos bőrtónus
 🤜🏼	jobbra néző ököl közepesen világos bőrtónus
 🤜🏽	jobbra néző ököl közepes bőrtónus
 🤜🏾	jobbra néző ököl közepesen sötét bőrtónus
 🤜🏿	jobbra néző ököl sötét bőrtónus
+🤝	kézfogás
 🤝🏻	kézfogás világos bőrtónus
 🤝🏼	kézfogás közepesen világos bőrtónus
 🤝🏽	kézfogás közepes bőrtónus
 🤝🏾	kézfogás közepesen sötét bőrtónus
 🤝🏿	kézfogás sötét bőrtónus
+🤞	keresztezett ujjak
 🤞🏻	keresztezett ujjak világos bőrtónus
 🤞🏼	keresztezett ujjak közepesen világos bőrtónus
 🤞🏽	keresztezett ujjak közepes bőrtónus
 🤞🏾	keresztezett ujjak közepesen sötét bőrtónus
 🤞🏿	keresztezett ujjak sötét bőrtónus
+🤟	szeretlek kézmozdulat
 🤟🏻	szeretlek kézmozdulat világos bőrtónus
 🤟🏼	szeretlek kézmozdulat közepesen világos bőrtónus
 🤟🏽	szeretlek kézmozdulat közepes bőrtónus
 🤟🏾	szeretlek kézmozdulat közepesen sötét bőrtónus
 🤟🏿	szeretlek kézmozdulat sötét bőrtónus
+🤠	cowboykalapos fej
+🤡	bohócfej
+🤢	émelygő arc
+🤣	gurul a nevetéstől
+🤤	nyáladzó fej
+🤥	hazudó arc
+🤦	kézbe temetett arc
 🤦‍♀	arcát a kezébe temető nő
 🤦‍♂	arcát a kezébe temető férfi
 🤦🏻	kézbe temetett arc világos bőrtónus
@@ -2996,31 +3049,46 @@ $textwords
 🤦🏿	kézbe temetett arc sötét bőrtónus
 🤦🏿‍♀	arcát a kezébe temető nő sötét bőrtónus
 🤦🏿‍♂	arcát a kezébe temető férfi sötét bőrtónus
+🤧	tüsszentő arc
+🤨	felhúzott szemöldökű arc
+🤩	csillagszemű
+🤪	őrült fej
+🤫	csitító arc
+🤬	arc jelekkel a száján
+🤭	arc szájra tett kézzel
+🤮	hányó arc
+🤯	felrobbanó fej
+🤰	terhes nő
 🤰🏻	terhes nő világos bőrtónus
 🤰🏼	terhes nő közepesen világos bőrtónus
 🤰🏽	terhes nő közepes bőrtónus
 🤰🏾	terhes nő közepesen sötét bőrtónus
 🤰🏿	terhes nő sötét bőrtónus
+🤱	szoptatás
 🤱🏻	szoptatás világos bőrtónus
 🤱🏼	szoptatás közepesen világos bőrtónus
 🤱🏽	szoptatás közepes bőrtónus
 🤱🏾	szoptatás közepesen sötét bőrtónus
 🤱🏿	szoptatás sötét bőrtónus
+🤲	felfelé fordított tenyerek
 🤲🏻	felfelé fordított tenyerek világos bőrtónus
 🤲🏼	felfelé fordított tenyerek közepesen világos bőrtónus
 🤲🏽	felfelé fordított tenyerek közepes bőrtónus
 🤲🏾	felfelé fordított tenyerek közepesen sötét bőrtónus
 🤲🏿	felfelé fordított tenyerek sötét bőrtónus
+🤳	szelfi
 🤳🏻	szelfi világos bőrtónus
 🤳🏼	szelfi közepesen világos bőrtónus
 🤳🏽	szelfi közepes bőrtónus
 🤳🏾	szelfi közepesen sötét bőrtónus
 🤳🏿	szelfi sötét bőrtónus
+🤴	herceg
 🤴🏻	herceg világos bőrtónus
 🤴🏼	herceg közepesen világos bőrtónus
 🤴🏽	herceg közepes bőrtónus
 🤴🏾	herceg közepesen sötét bőrtónus
 🤴🏿	herceg sötét bőrtónus
+🤵	szmokingos ember
 🤵‍♀	szmokingos nő
 🤵‍♂	szmokingos férfi
 🤵🏻	szmokingos ember világos bőrtónus
@@ -3038,11 +3106,13 @@ $textwords
 🤵🏿	szmokingos ember sötét bőrtónus
 🤵🏿‍♀	szmokingos nő sötét bőrtónus
 🤵🏿‍♂	szmokingos férfi sötét bőrtónus
+🤶	mikulás ruhás anyó
 🤶🏻	mikulás ruhás anyó világos bőrtónus
 🤶🏼	mikulás ruhás anyó közepesen világos bőrtónus
 🤶🏽	mikulás ruhás anyó közepes bőrtónus
 🤶🏾	mikulás ruhás anyó közepesen sötét bőrtónus
 🤶🏿	mikulás ruhás anyó sötét bőrtónus
+🤷	vállrándítás
 🤷‍♀	vállrándító nő
 🤷‍♂	vállrándító férfi
 🤷🏻	vállrándítás világos bőrtónus
@@ -3060,6 +3130,7 @@ $textwords
 🤷🏿	vállrándítás sötét bőrtónus
 🤷🏿‍♀	vállrándító nő sötét bőrtónus
 🤷🏿‍♂	vállrándító férfi sötét bőrtónus
+🤸	cigánykerék
 🤸‍♀	cigánykerekező nő
 🤸‍♂	cigánykerekező férfi
 🤸🏻	cigánykerék világos bőrtónus
@@ -3077,6 +3148,7 @@ $textwords
 🤸🏿	cigánykerék sötét bőrtónus
 🤸🏿‍♀	cigánykerekező nő sötét bőrtónus
 🤸🏿‍♂	cigánykerekező férfi sötét bőrtónus
+🤹	zsonglőr
 🤹‍♀	zsonglőr nő
 🤹‍♂	zsonglőr férfi
 🤹🏻	zsonglőr világos bőrtónus
@@ -3094,6 +3166,8 @@ $textwords
 🤹🏿	zsonglőr sötét bőrtónus
 🤹🏿‍♀	zsonglőr nő sötét bőrtónus
 🤹🏿‍♂	zsonglőr férfi sötét bőrtónus
+🤺	vívó
+🤼	birkózók
 🤼‍♀	birkózó nők
 🤼‍♂	birkózó férfiak
 🤼🏻	birkózók világos bőrtónus
@@ -3111,6 +3185,7 @@ $textwords
 🤼🏿	birkózók sötét bőrtónus
 🤼🏿‍♀	birkózó nők sötét bőrtónus
 🤼🏿‍♂	birkózó férfiak sötét bőrtónus
+🤽	vízilabda
 🤽‍♀	vízilabdázó nő
 🤽‍♂	vízilabdázó férfi
 🤽🏻	vízilabda világos bőrtónus
@@ -3128,6 +3203,7 @@ $textwords
 🤽🏿	vízilabda sötét bőrtónus
 🤽🏿‍♀	vízilabdázó nő sötét bőrtónus
 🤽🏿‍♂	vízilabdázó férfi sötét bőrtónus
+🤾	kézilabda
 🤾‍♀	kézilabdázó nő
 🤾‍♂	kézilabdázó férfi
 🤾🏻	kézilabda világos bőrtónus
@@ -3145,26 +3221,142 @@ $textwords
 🤾🏿	kézilabda sötét bőrtónus
 🤾🏿‍♀	kézilabdázó nő sötét bőrtónus
 🤾🏿‍♂	kézilabdázó férfi sötét bőrtónus
+🤿	búvármaszk
+🥀	hervadt virág
+🥁	dob
+🥂	koccintó poharak
+🥃	feles pohár
+🥄	kanál
+🥅	kapu
+🥇	aranyérem
+🥈	ezüstérem
+🥉	bronzérem
+🥊	bokszkesztyű
+🥋	karateruha
+🥌	curlingkő
+🥍	lacrosse
+🥎	softball
+🥏	frizbi
+🥐	croissant
+🥑	avokádó
+🥒	uborka
+🥓	szalonna
+🥔	krumpli
+🥕	sárgarépa
+🥖	bagett
+🥗	zöld saláta
+🥘	serpenyős étel
+🥙	pita
+🥚	tojás
+🥛	egy pohár tej
+🥜	földimogyoró
+🥝	kivi
+🥞	palacsinta
+🥟	gombóc
+🥠	szerencsesüti
+🥡	elviteles doboz
+🥢	evőpálcikák
+🥣	tál kanállal
+🥤	pohár szívószállal
+🥥	kókuszdió
+🥦	brokkoli
+🥧	pite
+🥨	perec
+🥩	húsdarab
+🥪	szendvics
+🥫	konzerv
+🥬	leveles zöldség
+🥭	mangó
+🥮	holdsütemény
+🥯	bagel
+🥰	mosolygó arc szívekkel
+🥱	ásító arc
+🥲	mosolygó arc könnycseppel
+🥳	bulizó arc
+🥴	részeges arc
+🥵	forró arc
+🥶	fagyos arc
+🥷	nindzsa
 🥷🏻	nindzsa világos bőrtónus
 🥷🏼	nindzsa közepesen világos bőrtónus
 🥷🏽	nindzsa közepes bőrtónus
 🥷🏾	nindzsa közepesen sötét bőrtónus
 🥷🏿	nindzsa sötét bőrtónus
+🥸	álcázott arc
+🥹	könnyeivel küszködő arc
+🥺	esedező arc
+🥻	szári
+🥼	laborköpeny
+🥽	védőszemüveg
+🥾	túrabakancs
+🥿	lapos sarkú cipő
 🦀	rák
 🦁	oroszlánfej
 🦂	skorpió
 🦃	pulyka
 🦄	unikornisfej
+🦅	sas
+🦆	kacsa
+🦇	denevér
+🦈	cápa
+🦉	bagoly
+🦊	rókafej
+🦋	pillangó
+🦌	szarvas
+🦍	gorilla
+🦎	gyík
+🦏	orrszarvú
+🦐	garnélarák
+🦑	tintahal
+🦒	zsiráf
+🦓	zebra
+🦔	sün
+🦕	sauropoda
+🦖	T rex
+🦗	tücsök
+🦘	kenguru
+🦙	láma
+🦚	páva
+🦛	víziló
+🦜	papagáj
+🦝	mosómedve
+🦞	homár
+🦟	szúnyog
+🦠	mikróba
+🦡	borz
+🦢	hattyú
+🦣	mamut
+🦤	dodó
+🦥	lajhár
+🦦	vidra
+🦧	orangután
+🦨	bűzösborz
+🦩	flamingó
+🦪	osztriga
+🦫	hód
+🦬	bölény
+🦭	fóka
+🦮	vakvezető kutya
+🦯	fehér bot
+🦰	vörös haj
+🦱	göndör haj
+🦲	kopasz
+🦳	ősz haj
+🦴	csont
+🦵	lábszár
 🦵🏻	lábszár világos bőrtónus
 🦵🏼	lábszár közepesen világos bőrtónus
 🦵🏽	lábszár közepes bőrtónus
 🦵🏾	lábszár közepesen sötét bőrtónus
 🦵🏿	lábszár sötét bőrtónus
+🦶	lábfej
 🦶🏻	lábfej világos bőrtónus
 🦶🏼	lábfej közepesen világos bőrtónus
 🦶🏽	lábfej közepes bőrtónus
 🦶🏾	lábfej közepesen sötét bőrtónus
 🦶🏿	lábfej sötét bőrtónus
+🦷	fog
+🦸	szuperhős
 🦸‍♀	női szuperhős
 🦸‍♂	férfi szuperhős
 🦸🏻	szuperhős világos bőrtónus
@@ -3182,6 +3374,7 @@ $textwords
 🦸🏿	szuperhős sötét bőrtónus
 🦸🏿‍♀	női szuperhős sötét bőrtónus
 🦸🏿‍♂	férfi szuperhős sötét bőrtónus
+🦹	főgonosz
 🦹‍♀	női főgonosz
 🦹‍♂	férfi főgonosz
 🦹🏻	főgonosz világos bőrtónus
@@ -3199,12 +3392,31 @@ $textwords
 🦹🏿	főgonosz sötét bőrtónus
 🦹🏿‍♀	női főgonosz sötét bőrtónus
 🦹🏿‍♂	férfi főgonosz sötét bőrtónus
+🦺	mentőmellény
+🦻	fül hallókészülékkel
 🦻🏻	fül hallókészülékkel világos bőrtónus
 🦻🏼	fül hallókészülékkel közepesen világos bőrtónus
 🦻🏽	fül hallókészülékkel közepes bőrtónus
 🦻🏾	fül hallókészülékkel közepesen sötét bőrtónus
 🦻🏿	fül hallókészülékkel sötét bőrtónus
+🦼	motoros kerekesszék
+🦽	kézi hajtású kerekesszék
+🦾	mechanikus kar
+🦿	mechanikus láb
 🧀	sajtdarab
+🧁	cupcake
+🧂	só
+🧃	italos doboz
+🧄	fokhagyma
+🧅	hagyma
+🧆	falafel
+🧇	gofri
+🧈	vaj
+🧉	maté
+🧊	jégkocka
+🧋	buborékos tea
+🧌	troll
+🧍	álló ember
 🧍‍♀	álló nő
 🧍‍♂	álló férfi
 🧍🏻	álló ember világos bőrtónus
@@ -3222,6 +3434,7 @@ $textwords
 🧍🏿	álló ember sötét bőrtónus
 🧍🏿‍♀	álló nő sötét bőrtónus
 🧍🏿‍♂	álló férfi sötét bőrtónus
+🧎	térdelő ember
 🧎‍➡	térdelő ember jobbra néző
 🧎‍♀	térdelő nő
 🧎‍♀‍➡	térdelő nő jobbra néző
@@ -3257,6 +3470,7 @@ $textwords
 🧎🏿‍♀‍➡	térdelő nő sötét bőrtónus és jobbra néző
 🧎🏿‍♂	térdelő férfi sötét bőrtónus
 🧎🏿‍♂‍➡	térdelő férfi sötét bőrtónus és jobbra néző
+🧏	siket ember
 🧏‍♀	siket nő
 🧏‍♂	siket férfi
 🧏🏻	siket ember világos bőrtónus
@@ -3274,6 +3488,8 @@ $textwords
 🧏🏿	siket ember sötét bőrtónus
 🧏🏿‍♀	siket nő sötét bőrtónus
 🧏🏿‍♂	siket férfi sötét bőrtónus
+🧐	arc monoklival
+🧑	felnőtt
 🧑‍✈	pilóta / pilótanő
 🧑‍⚕	egészségügyi dolgozó
 🧑‍⚖	bíró / bírónő
@@ -3563,16 +3779,19 @@ $textwords
 🧑‍🧒	család felnőtt gyerek
 🧑‍🧒‍🧒	család felnőtt gyerek gyerek
 🧑‍🩰	balett-táncos
+🧒	gyerek
 🧒🏻	gyerek világos bőrtónus
 🧒🏼	gyerek közepesen világos bőrtónus
 🧒🏽	gyerek közepes bőrtónus
 🧒🏾	gyerek közepesen sötét bőrtónus
 🧒🏿	gyerek sötét bőrtónus
+🧓	idősebb felnőtt
 🧓🏻	idősebb felnőtt világos bőrtónus
 🧓🏼	idősebb felnőtt közepesen világos bőrtónus
 🧓🏽	idősebb felnőtt közepes bőrtónus
 🧓🏾	idősebb felnőtt közepesen sötét bőrtónus
 🧓🏿	idősebb felnőtt sötét bőrtónus
+🧔	szakállas ember
 🧔‍♀	nő szakáll
 🧔‍♂	férfi szakáll
 🧔🏻	szakállas ember világos bőrtónus
@@ -3590,11 +3809,13 @@ $textwords
 🧔🏿	szakállas ember sötét bőrtónus
 🧔🏿‍♀	nő sötét bőrtónus és szakáll
 🧔🏿‍♂	férfi sötét bőrtónus és szakáll
+🧕	nő fejkendővel
 🧕🏻	nő fejkendővel világos bőrtónus
 🧕🏼	nő fejkendővel közepesen világos bőrtónus
 🧕🏽	nő fejkendővel közepes bőrtónus
 🧕🏾	nő fejkendővel közepesen sötét bőrtónus
 🧕🏿	nő fejkendővel sötét bőrtónus
+🧖	ember a gőzfürdőben
 🧖‍♀	nő a gőzfürdőben
 🧖‍♂	férfi a gőzfürdőben
 🧖🏻	ember a gőzfürdőben világos bőrtónus
@@ -3612,6 +3833,7 @@ $textwords
 🧖🏿	ember a gőzfürdőben sötét bőrtónus
 🧖🏿‍♀	nő a gőzfürdőben sötét bőrtónus
 🧖🏿‍♂	férfi a gőzfürdőben sötét bőrtónus
+🧗	mászó ember
 🧗‍♀	mászó nő
 🧗‍♂	mászó férfi
 🧗🏻	mászó ember világos bőrtónus
@@ -3629,6 +3851,7 @@ $textwords
 🧗🏿	mászó ember sötét bőrtónus
 🧗🏿‍♀	mászó nő sötét bőrtónus
 🧗🏿‍♂	mászó férfi sötét bőrtónus
+🧘	ember lótuszülésben
 🧘‍♀	nő lótuszülésben
 🧘‍♂	férfi lótuszülésben
 🧘🏻	ember lótuszülésben világos bőrtónus
@@ -3646,6 +3869,7 @@ $textwords
 🧘🏿	ember lótuszülésben sötét bőrtónus
 🧘🏿‍♀	nő lótuszülésben sötét bőrtónus
 🧘🏿‍♂	férfi lótuszülésben sötét bőrtónus
+🧙	varázsló
 🧙‍♀	varázslónő
 🧙‍♂	férfi varázsló
 🧙🏻	varázsló világos bőrtónus
@@ -3663,6 +3887,7 @@ $textwords
 🧙🏿	varázsló sötét bőrtónus
 🧙🏿‍♀	varázslónő sötét bőrtónus
 🧙🏿‍♂	férfi varázsló sötét bőrtónus
+🧚	tündér
 🧚‍♀	női tündér
 🧚‍♂	férfi tündér
 🧚🏻	tündér világos bőrtónus
@@ -3680,6 +3905,7 @@ $textwords
 🧚🏿	tündér sötét bőrtónus
 🧚🏿‍♀	női tündér sötét bőrtónus
 🧚🏿‍♂	férfi tündér sötét bőrtónus
+🧛	vámpír
 🧛‍♀	női vámpír
 🧛‍♂	férfi vámpír
 🧛🏻	vámpír világos bőrtónus
@@ -3697,6 +3923,7 @@ $textwords
 🧛🏿	vámpír sötét bőrtónus
 🧛🏿‍♀	női vámpír sötét bőrtónus
 🧛🏿‍♂	férfi vámpír sötét bőrtónus
+🧜	sellő
 🧜‍♀	sellőlány
 🧜‍♂	férfi sellő
 🧜🏻	sellő világos bőrtónus
@@ -3714,6 +3941,7 @@ $textwords
 🧜🏿	sellő sötét bőrtónus
 🧜🏿‍♀	sellőlány sötét bőrtónus
 🧜🏿‍♂	férfi sellő sötét bőrtónus
+🧝	tünde
 🧝‍♀	női tünde
 🧝‍♂	férfi tünde
 🧝🏻	tünde világos bőrtónus
@@ -3731,30 +3959,183 @@ $textwords
 🧝🏿	tünde sötét bőrtónus
 🧝🏿‍♀	női tünde sötét bőrtónus
 🧝🏿‍♂	férfi tünde sötét bőrtónus
+🧞	dzsinn
 🧞‍♀	női dzsinn
 🧞‍♂	férfi dzsinn
+🧟	zombi
 🧟‍♀	női zombi
 🧟‍♂	férfi zombi
+🧠	agy
+🧡	narancssárga szív
+🧢	sildes sapka
+🧣	sál
+🧤	kesztyű
+🧥	kabát
+🧦	zokni
+🧧	piros boríték
+🧨	petárda
+🧩	kirakó
+🧪	kémcső
+🧫	Petri-csésze
+🧬	DNS
+🧭	iránytű
+🧮	abakusz
+🧯	tűzoltó készülék
+🧰	szerszámosláda
+🧱	tégla
+🧲	mágnes
+🧳	bőrönd
+🧴	krémes flakon
+🧵	cérna
+🧶	fonál
+🧷	biztosítótű
+🧸	plüssmaci
+🧹	seprű
+🧺	kosár
+🧻	papírtekercs
+🧼	szappan
+🧽	szivacs
+🧾	nyugta
+🧿	nazar amulett
+🩰	balettcipő
+🩱	egyrészes fürdőruha
+🩲	fürdőnadrág
+🩳	rövidnadrág
+🩴	tangapapucs
+🩵	világoskék szív
+🩶	szürke szív
+🩷	rózsaszín szív
+🩸	vércsepp
+🩹	ragtapasz
+🩺	sztetoszkóp
+🩻	röntgen
+🩼	mankó
+🪀	jojó
+🪁	papírsárkány
+🪂	ejtőernyő
+🪃	bumeráng
+🪄	varázspálca
+🪅	pinyáta
+🪆	matrjoska
+🪇	rumbatök
+🪈	fuvola
+🪉	hárfa
+🪊	harsona
+🪋	meteor
+🪌	radír
+🪍	nyeles háló
+🪎	kincsesláda
+🪏	ásó
+🪐	gyűrűs bolygó
+🪑	szék
+🪒	borotva
+🪓	balta
+🪔	olajlámpa
+🪕	bendzsó
+🪖	katonai sisak
+🪗	harmonika
+🪘	hosszú dob
+🪙	érme
+🪚	rókafarkú fűrész
+🪛	csavarhúzó
+🪜	létra
+🪝	kampó
+🪞	tükör
+🪟	ablak
+🪠	vécépumpa
+🪡	varrótű
+🪢	csomó
+🪣	vödör
+🪤	egércsapda
+🪥	fogkefe
+🪦	sírkő
+🪧	transzparens
+🪨	szikla
+🪩	tükörgömb
+🪪	személyi igazolvány
+🪫	alacsony töltöttség
+🪬	hamsza
+🪭	összecsukható kézi legyező
+🪮	hosszú fogú fésű
+🪯	khanda
+🪰	légy
+🪱	kukac
+🪲	bogár
+🪳	csótány
+🪴	cserepes növény
+🪵	fa
+🪶	madártoll
+🪷	lótusz
+🪸	korall
+🪹	üres fészek
+🪺	fészek tojásokkal
+🪻	jácint
+🪼	medúza
+🪽	szárny
+🪾	levél nélküli fa
+🪿	liba
+🫀	szív
+🫁	tüdő
+🫂	egymást ölelő emberek
+🫃	terhes férfi
 🫃🏻	terhes férfi világos bőrtónus
 🫃🏼	terhes férfi közepesen világos bőrtónus
 🫃🏽	terhes férfi közepes bőrtónus
 🫃🏾	terhes férfi közepesen sötét bőrtónus
 🫃🏿	terhes férfi sötét bőrtónus
+🫄	terhes személy
 🫄🏻	terhes személy világos bőrtónus
 🫄🏼	terhes személy közepesen világos bőrtónus
 🫄🏽	terhes személy közepes bőrtónus
 🫄🏾	terhes személy közepesen sötét bőrtónus
 🫄🏿	terhes személy sötét bőrtónus
+🫅	koronás személy
 🫅🏻	koronás személy világos bőrtónus
 🫅🏼	koronás személy közepesen világos bőrtónus
 🫅🏽	koronás személy közepes bőrtónus
 🫅🏾	koronás személy közepesen sötét bőrtónus
 🫅🏿	koronás személy sötét bőrtónus
+🫆	ujjlenyomat
+🫈	szőrös lény
+🫌	királylepke
+🫍	kardszárnyú delfin
+🫎	jávorszarvas
+🫏	szamár
+🫐	áfonya
+🫑	kaliforniai paprika
+🫒	olajbogyó
+🫓	laposkenyér
+🫔	tamale
+🫕	fondü
+🫖	teáskanna
+🫗	ömlő folyadék
+🫘	bab
+🫙	befőttesüveg
+🫚	gyömbérgyökér
+🫛	borsóhüvely
+🫜	gyökérzöldség
+🫝	csemegeuborka
+🫟	fröccsenés
+🫠	elolvadó arc
+🫡	tisztelgő arc
+🫢	nyitott szemű száját takaró arc
+🫣	kémlelő szemű arc
+🫤	átlós szájú arc
+🫥	pontozott vonalas arc
+🫦	ajkába harapó száj
+🫧	buborékok
+🫨	rázkódó arc
+🫩	arc táskás szemekkel
+🫪	eltorzult arc
+🫫	repedezett arc
+🫯	verekedésfelhő
+🫰	keresztezett mutató- és hüvelykujjú kéz
 🫰🏻	keresztezett mutató- és hüvelykujjú kéz világos bőrtónus
 🫰🏼	keresztezett mutató- és hüvelykujjú kéz közepesen világos bőrtónus
 🫰🏽	keresztezett mutató- és hüvelykujjú kéz közepes bőrtónus
 🫰🏾	keresztezett mutató- és hüvelykujjú kéz közepesen sötét bőrtónus
 🫰🏿	keresztezett mutató- és hüvelykujjú kéz sötét bőrtónus
+🫱	jobbra néző kéz
 🫱🏻	jobbra néző kéz világos bőrtónus
 🫱🏻‍🫲🏼	kézfogás világos bőrtónus és közepesen világos bőrtónus
 🫱🏻‍🫲🏽	kézfogás világos bőrtónus és közepes bőrtónus
@@ -3780,46 +4161,55 @@ $textwords
 🫱🏿‍🫲🏼	kézfogás sötét bőrtónus és közepesen világos bőrtónus
 🫱🏿‍🫲🏽	kézfogás sötét bőrtónus és közepes bőrtónus
 🫱🏿‍🫲🏾	kézfogás sötét bőrtónus és közepesen sötét bőrtónus
+🫲	balra néző kéz
 🫲🏻	balra néző kéz világos bőrtónus
 🫲🏼	balra néző kéz közepesen világos bőrtónus
 🫲🏽	balra néző kéz közepes bőrtónus
 🫲🏾	balra néző kéz közepesen sötét bőrtónus
 🫲🏿	balra néző kéz sötét bőrtónus
+🫳	lefelé néző kéz
 🫳🏻	lefelé néző kéz világos bőrtónus
 🫳🏼	lefelé néző kéz közepesen világos bőrtónus
 🫳🏽	lefelé néző kéz közepes bőrtónus
 🫳🏾	lefelé néző kéz közepesen sötét bőrtónus
 🫳🏿	lefelé néző kéz sötét bőrtónus
+🫴	felfelé néző kéz
 🫴🏻	felfelé néző kéz világos bőrtónus
 🫴🏼	felfelé néző kéz közepesen világos bőrtónus
 🫴🏽	felfelé néző kéz közepes bőrtónus
 🫴🏾	felfelé néző kéz közepesen sötét bőrtónus
 🫴🏿	felfelé néző kéz sötét bőrtónus
+🫵	felhasználóra mutató ujj
 🫵🏻	felhasználóra mutató ujj világos bőrtónus
 🫵🏼	felhasználóra mutató ujj közepesen világos bőrtónus
 🫵🏽	felhasználóra mutató ujj közepes bőrtónus
 🫵🏾	felhasználóra mutató ujj közepesen sötét bőrtónus
 🫵🏿	felhasználóra mutató ujj sötét bőrtónus
+🫶	szívet formázó kezek
 🫶🏻	szívet formázó kezek világos bőrtónus
 🫶🏼	szívet formázó kezek közepesen világos bőrtónus
 🫶🏽	szívet formázó kezek közepes bőrtónus
 🫶🏾	szívet formázó kezek közepesen sötét bőrtónus
 🫶🏿	szívet formázó kezek sötét bőrtónus
+🫷	balra toló kéz
 🫷🏻	balra toló kéz világos bőrtónus
 🫷🏼	balra toló kéz közepesen világos bőrtónus
 🫷🏽	balra toló kéz közepes bőrtónus
 🫷🏾	balra toló kéz közepesen sötét bőrtónus
 🫷🏿	balra toló kéz sötét bőrtónus
+🫸	jobbra toló kéz
 🫸🏻	jobbra toló kéz világos bőrtónus
 🫸🏼	jobbra toló kéz közepesen világos bőrtónus
 🫸🏽	jobbra toló kéz közepes bőrtónus
 🫸🏾	jobbra toló kéz közepesen sötét bőrtónus
 🫸🏿	jobbra toló kéz sötét bőrtónus
+🫹	balra mutató hüvelykujj
 🫹🏻	balra mutató hüvelykujj világos bőrtónus
 🫹🏼	balra mutató hüvelykujj közepesen világos bőrtónus
 🫹🏽	balra mutató hüvelykujj közepes bőrtónus
 🫹🏾	balra mutató hüvelykujj közepesen sötét bőrtónus
 🫹🏿	balra mutató hüvelykujj sötét bőrtónus
+🫺	jobbra mutató hüvelykujj
 🫺🏻	jobbra mutató hüvelykujj világos bőrtónus
 🫺🏼	jobbra mutató hüvelykujj közepesen világos bőrtónus
 🫺🏽	jobbra mutató hüvelykujj közepes bőrtónus

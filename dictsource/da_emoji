@@ -2230,6 +2230,7 @@ $textwords
 🕷	edderkop
 🕸	edderkoppespind
 🕹	joystick
+🕺	dansende mand
 🕺🏻	dansende mand lys teint
 🕺🏼	dansende mand medium til lys teint
 🕺🏽	dansende mand medium teint
@@ -2258,6 +2259,7 @@ $textwords
 🖖🏽	vulcan-hilsen medium teint
 🖖🏾	vulcan-hilsen medium til mørk teint
 🖖🏿	vulcan-hilsen mørk teint
+🖤	sort hjerte
 🖥	stationær computer
 🖨	printer
 🖱	computermus
@@ -2652,6 +2654,17 @@ $textwords
 🛎	hotelklokke
 🛏	seng
 🛐	bedested
+🛑	stopskilt
+🛒	indkøbsvogn
+🛕	hindutempel
+🛖	hytte
+🛗	elevator
+🛘	jordskred
+🛙	fyrtårn
+🛜	trådløs
+🛝	legeplads-rutsjebane
+🛞	hjul
+🛟	redningskrans
 🛠	hammer og skruenøgle
 🛡	skjold
 🛢	olietønde
@@ -2663,11 +2676,37 @@ $textwords
 🛬	flyankomst
 🛰	satellit
 🛳	passagerskib
+🛴	løbehjul
+🛵	scooter
+🛶	kano
+🛷	kælk
+🛸	ufo
+🛹	skateboard
+🛺	motor-rickshaw
+🛻	pickup
+🛼	rulleskøjte
+🟠	orange cirkel
+🟡	gul cirkel
+🟢	grøn cirkel
+🟣	lilla cirkel
+🟤	brun cirkel
+🟥	rødt kvadrat
+🟦	blåt kvadrat
+🟧	orange kvadrat
+🟨	gult kvadrat
+🟩	grønt kvadrat
+🟪	lilla kvadrat
+🟫	brunt kvadrat
+🟰	fedt lighedstegn
+🤌	samlede fingre
 🤌🏻	samlede fingre lys teint
 🤌🏼	samlede fingre medium til lys teint
 🤌🏽	samlede fingre medium teint
 🤌🏾	samlede fingre medium til mørk teint
 🤌🏿	samlede fingre mørk teint
+🤍	hvidt hjerte
+🤎	brunt hjerte
+🤏	lidt vist med tommel- og pegefinger
 🤏🏻	lidt vist med tommel- og pegefinger lys teint
 🤏🏼	lidt vist med tommel- og pegefinger medium til lys teint
 🤏🏽	lidt vist med tommel- og pegefinger medium teint
@@ -2687,41 +2726,55 @@ $textwords
 🤘🏽	djævletegn medium teint
 🤘🏾	djævletegn medium til mørk teint
 🤘🏿	djævletegn mørk teint
+🤙	ring til mig-hånd
 🤙🏻	ring til mig-hånd lys teint
 🤙🏼	ring til mig-hånd medium til lys teint
 🤙🏽	ring til mig-hånd medium teint
 🤙🏾	ring til mig-hånd medium til mørk teint
 🤙🏿	ring til mig-hånd mørk teint
+🤚	løftet håndryg
 🤚🏻	løftet håndryg lys teint
 🤚🏼	løftet håndryg medium til lys teint
 🤚🏽	løftet håndryg medium teint
 🤚🏾	løftet håndryg medium til mørk teint
 🤚🏿	løftet håndryg mørk teint
+🤛	venstrevendt knytnæve
 🤛🏻	venstrevendt knytnæve lys teint
 🤛🏼	venstrevendt knytnæve medium til lys teint
 🤛🏽	venstrevendt knytnæve medium teint
 🤛🏾	venstrevendt knytnæve medium til mørk teint
 🤛🏿	venstrevendt knytnæve mørk teint
+🤜	højrevendt knytnæve
 🤜🏻	højrevendt knytnæve lys teint
 🤜🏼	højrevendt knytnæve medium til lys teint
 🤜🏽	højrevendt knytnæve medium teint
 🤜🏾	højrevendt knytnæve medium til mørk teint
 🤜🏿	højrevendt knytnæve mørk teint
+🤝	håndtryk
 🤝🏻	håndtryk lys teint
 🤝🏼	håndtryk medium til lys teint
 🤝🏽	håndtryk medium teint
 🤝🏾	håndtryk medium til mørk teint
 🤝🏿	håndtryk mørk teint
+🤞	krydsede fingre
 🤞🏻	krydsede fingre lys teint
 🤞🏼	krydsede fingre medium til lys teint
 🤞🏽	krydsede fingre medium teint
 🤞🏾	krydsede fingre medium til mørk teint
 🤞🏿	krydsede fingre mørk teint
+🤟	elsker dig-gestus
 🤟🏻	elsker dig-gestus lys teint
 🤟🏼	elsker dig-gestus medium til lys teint
 🤟🏽	elsker dig-gestus medium teint
 🤟🏾	elsker dig-gestus medium til mørk teint
 🤟🏿	elsker dig-gestus mørk teint
+🤠	ansigt med cowboyhat
+🤡	klovneansigt
+🤢	ansigt med kvalme
+🤣	ruller rundt på gulvet af grin
+🤤	savlende ansigt
+🤥	løgneransigt
+🤦	slå sig for panden
 🤦‍♀	kvinde slår sig for panden
 🤦‍♂	mand slår sig for panden
 🤦🏻	slå sig for panden lys teint
@@ -2739,31 +2792,46 @@ $textwords
 🤦🏿	slå sig for panden mørk teint
 🤦🏿‍♀	kvinde slår sig for panden mørk teint
 🤦🏿‍♂	mand slår sig for panden mørk teint
+🤧	nysende ansigt
+🤨	ansigt med løftet øjenbryn
+🤩	benovet
+🤪	skørt ansigt
+🤫	tyssende ansigt
+🤬	ansigt med symboler på munden
+🤭	ansigt med hånd over munden
+🤮	ansigt der kaster op
+🤯	hoved der eksploderer
+🤰	gravid kvinde
 🤰🏻	gravid kvinde lys teint
 🤰🏼	gravid kvinde medium til lys teint
 🤰🏽	gravid kvinde medium teint
 🤰🏾	gravid kvinde medium til mørk teint
 🤰🏿	gravid kvinde mørk teint
+🤱	kvinde der ammer
 🤱🏻	kvinde der ammer lys teint
 🤱🏼	kvinde der ammer medium til lys teint
 🤱🏽	kvinde der ammer medium teint
 🤱🏾	kvinde der ammer medium til mørk teint
 🤱🏿	kvinde der ammer mørk teint
+🤲	håndflader samlet og løftet
 🤲🏻	håndflader samlet og løftet lys teint
 🤲🏼	håndflader samlet og løftet medium til lys teint
 🤲🏽	håndflader samlet og løftet medium teint
 🤲🏾	håndflader samlet og løftet medium til mørk teint
 🤲🏿	håndflader samlet og løftet mørk teint
+🤳	selfie
 🤳🏻	selfie lys teint
 🤳🏼	selfie medium til lys teint
 🤳🏽	selfie medium teint
 🤳🏾	selfie medium til mørk teint
 🤳🏿	selfie mørk teint
+🤴	prins
 🤴🏻	prins lys teint
 🤴🏼	prins medium til lys teint
 🤴🏽	prins medium teint
 🤴🏾	prins medium til mørk teint
 🤴🏿	prins mørk teint
+🤵	person i smoking
 🤵‍♀	kvinde i smoking
 🤵‍♂	mand i smoking
 🤵🏻	person i smoking lys teint
@@ -2781,11 +2849,13 @@ $textwords
 🤵🏿	person i smoking mørk teint
 🤵🏿‍♀	kvinde i smoking mørk teint
 🤵🏿‍♂	mand i smoking mørk teint
+🤶	julemandens kone
 🤶🏻	julemandens kone lys teint
 🤶🏼	julemandens kone medium til lys teint
 🤶🏽	julemandens kone medium teint
 🤶🏾	julemandens kone medium til mørk teint
 🤶🏿	julemandens kone mørk teint
+🤷	trækker på skuldrene
 🤷‍♀	kvinde trækker på skuldrene
 🤷‍♂	mand trækker på skuldrene
 🤷🏻	trækker på skuldrene lys teint
@@ -2803,6 +2873,7 @@ $textwords
 🤷🏿	trækker på skuldrene mørk teint
 🤷🏿‍♀	kvinde trækker på skuldrene mørk teint
 🤷🏿‍♂	mand trækker på skuldrene mørk teint
+🤸	person slår vejrmølle
 🤸‍♀	kvinde slår vejrmøller
 🤸‍♂	mand slår vejrmøller
 🤸🏻	person slår vejrmølle lys teint
@@ -2820,6 +2891,7 @@ $textwords
 🤸🏿	person slår vejrmølle mørk teint
 🤸🏿‍♀	kvinde slår vejrmøller mørk teint
 🤸🏿‍♂	mand slår vejrmøller mørk teint
+🤹	jonglør
 🤹‍♀	kvindelig jonglør
 🤹‍♂	mandlig jonglør
 🤹🏻	jonglør lys teint
@@ -2837,6 +2909,8 @@ $textwords
 🤹🏿	jonglør mørk teint
 🤹🏿‍♀	kvindelig jonglør mørk teint
 🤹🏿‍♂	mandlig jonglør mørk teint
+🤺	fægter
+🤼	brydere
 🤼‍♀	kvindelige brydere
 🤼‍♂	mandlige brydere
 🤼🏻	brydere lys teint
@@ -2854,6 +2928,7 @@ $textwords
 🤼🏿	brydere mørk teint
 🤼🏿‍♀	kvindelige brydere mørk teint
 🤼🏿‍♂	mandlige brydere mørk teint
+🤽	vandpolospiller
 🤽‍♀	kvindelig vandpolospiller
 🤽‍♂	mandlig vandpolospiller
 🤽🏻	vandpolospiller lys teint
@@ -2871,6 +2946,7 @@ $textwords
 🤽🏿	vandpolospiller mørk teint
 🤽🏿‍♀	kvindelig vandpolospiller mørk teint
 🤽🏿‍♂	mandlig vandpolospiller mørk teint
+🤾	håndboldspiller
 🤾‍♀	kvindelig håndboldspiller
 🤾‍♂	mandlig håndboldspiller
 🤾🏻	håndboldspiller lys teint
@@ -2888,26 +2964,142 @@ $textwords
 🤾🏿	håndboldspiller mørk teint
 🤾🏿‍♀	kvindelig håndboldspiller mørk teint
 🤾🏿‍♂	mandlig håndboldspiller mørk teint
+🤿	dykkermaske
+🥀	vissen blomst
+🥁	tromme
+🥂	skål
+🥃	fladbundet glas
+🥄	ske
+🥅	målnet
+🥇	guldmedalje
+🥈	sølvmedalje
+🥉	bronzemedalje
+🥊	boksehandske
+🥋	karatedragt
+🥌	curlingsten
+🥍	lacrosse
+🥎	softball
+🥏	frisbee
+🥐	croissant
+🥑	avokado
+🥒	agurk
+🥓	bacon
+🥔	kartoffel
+🥕	gulerod
+🥖	flute
+🥗	grøn salat
+🥘	pande med mad
+🥙	fyldt pitabrød
+🥚	æg
+🥛	glas mælk
+🥜	jordnødder
+🥝	kiwifrugt
+🥞	pandekager
+🥟	dumpling
+🥠	lykkekage
+🥡	kinesisk takeaway
+🥢	spisepinde
+🥣	ske i skål
+🥤	bæger med sugerør
+🥥	kokosnød
+🥦	broccoli
+🥧	tærte
+🥨	kringle
+🥩	kødudskæring
+🥪	sandwich
+🥫	konserves
+🥬	bladgrønt
+🥭	mango
+🥮	månekage
+🥯	bagel
+🥰	smilende ansigt med tre hjerter
+🥱	gabende ansigt
+🥲	smilende ansigt med tåre
+🥳	festansigt
+🥴	ørt ansigt
+🥵	svedende ansigt
+🥶	frysende ansigt
+🥷	ninja
 🥷🏻	ninja lys teint
 🥷🏼	ninja medium til lys teint
 🥷🏽	ninja medium teint
 🥷🏾	ninja medium til mørk teint
 🥷🏿	ninja mørk teint
+🥸	maske
+🥹	ansigt der holder tårer tilbage
+🥺	bønfaldende ansigt
+🥻	sari
+🥼	kittel
+🥽	sikkerhedsbriller
+🥾	vandrestøvle
+🥿	flad sko
 🦀	krabbe
 🦁	løvehoved
 🦂	skorpion
 🦃	kalkun
 🦄	enhjørningehoved
+🦅	ørn
+🦆	and
+🦇	flagermus
+🦈	haj
+🦉	ugle
+🦊	rævehoved
+🦋	sommerfugl
+🦌	hjort
+🦍	gorilla
+🦎	firben
+🦏	næsehorn
+🦐	reje
+🦑	sprutte
+🦒	giraf
+🦓	zebra
+🦔	pindsvin
+🦕	sauropod
+🦖	T-Rex
+🦗	fårekylling
+🦘	kænguru
+🦙	lama
+🦚	påfugl
+🦛	flodhest
+🦜	papegøje
+🦝	vaskebjørn
+🦞	hummer
+🦟	myg
+🦠	mikrobe
+🦡	grævling
+🦢	svane
+🦣	mammut
+🦤	dronte
+🦥	dovendyr
+🦦	odder
+🦧	orangutang
+🦨	stinkdyr
+🦩	flamingo
+🦪	østers
+🦫	bæver
+🦬	bison
+🦭	sæl
+🦮	førerhund
+🦯	blindestok
+🦰	rødt hår
+🦱	krøllet hår
+🦲	skaldet
+🦳	hvidt hår
+🦴	knogle
+🦵	ben
 🦵🏻	ben lys teint
 🦵🏼	ben medium til lys teint
 🦵🏽	ben medium teint
 🦵🏾	ben medium til mørk teint
 🦵🏿	ben mørk teint
+🦶	fod
 🦶🏻	fod lys teint
 🦶🏼	fod medium til lys teint
 🦶🏽	fod medium teint
 🦶🏾	fod medium til mørk teint
 🦶🏿	fod mørk teint
+🦷	tand
+🦸	superhelt
 🦸‍♀	kvindelig superhelt
 🦸‍♂	mandlig superhelt
 🦸🏻	superhelt lys teint
@@ -2925,6 +3117,7 @@ $textwords
 🦸🏿	superhelt mørk teint
 🦸🏿‍♀	kvindelig superhelt mørk teint
 🦸🏿‍♂	mandlig superhelt mørk teint
+🦹	superskurk
 🦹‍♀	kvindelig superskurk
 🦹‍♂	mandlig superskurk
 🦹🏻	superskurk lys teint
@@ -2942,12 +3135,31 @@ $textwords
 🦹🏿	superskurk mørk teint
 🦹🏿‍♀	kvindelig superskurk mørk teint
 🦹🏿‍♂	mandlig superskurk mørk teint
+🦺	sikkerhedsvest
+🦻	øre med høreapparat
 🦻🏻	øre med høreapparat lys teint
 🦻🏼	øre med høreapparat medium til lys teint
 🦻🏽	øre med høreapparat medium teint
 🦻🏾	øre med høreapparat medium til mørk teint
 🦻🏿	øre med høreapparat mørk teint
+🦼	elektrisk kørestol
+🦽	manuel kørestol
+🦾	mekanisk arm
+🦿	mekanisk ben
 🧀	et stykke ost
+🧁	cupcake
+🧂	salt
+🧃	brik
+🧄	hvidløg
+🧅	løg
+🧆	falafel
+🧇	vaffel
+🧈	smør
+🧉	mate
+🧊	isterning
+🧋	bubble tea
+🧌	trold
+🧍	stående person
 🧍‍♀	stående kvinde
 🧍‍♂	stående mand
 🧍🏻	stående person lys teint
@@ -2965,6 +3177,7 @@ $textwords
 🧍🏿	stående person mørk teint
 🧍🏿‍♀	stående kvinde mørk teint
 🧍🏿‍♂	stående mand mørk teint
+🧎	knælende person
 🧎‍➡	knælende person mod højre
 🧎‍♀	knælende kvinde
 🧎‍♀‍➡	knælende kvinde mod højre
@@ -3000,6 +3213,7 @@ $textwords
 🧎🏿‍♀‍➡	knælende kvinde mørk teint og mod højre
 🧎🏿‍♂	knælende mand mørk teint
 🧎🏿‍♂‍➡	knælende mand mørk teint og mod højre
+🧏	døv person
 🧏‍♀	døv kvinde
 🧏‍♂	døv mand
 🧏🏻	døv person lys teint
@@ -3017,6 +3231,8 @@ $textwords
 🧏🏿	døv person mørk teint
 🧏🏿‍♀	døv kvinde mørk teint
 🧏🏿‍♂	døv mand mørk teint
+🧐	ansigt med monokel
+🧑	voksen
 🧑‍✈	pilot
 🧑‍⚕	sundhedspersonale
 🧑‍⚖	dommer
@@ -3306,16 +3522,19 @@ $textwords
 🧑‍🧒	familie voksen barn
 🧑‍🧒‍🧒	familie voksen barn barn
 🧑‍🩰	balletdanser
+🧒	barn
 🧒🏻	barn lys teint
 🧒🏼	barn medium til lys teint
 🧒🏽	barn medium teint
 🧒🏾	barn medium til mørk teint
 🧒🏿	barn mørk teint
+🧓	ældre menneske
 🧓🏻	ældre menneske lys teint
 🧓🏼	ældre menneske medium til lys teint
 🧓🏽	ældre menneske medium teint
 🧓🏾	ældre menneske medium til mørk teint
 🧓🏿	ældre menneske mørk teint
+🧔	person med skæg
 🧔‍♀	kvinde med skæg
 🧔‍♂	mand med skæg
 🧔🏻	person med skæg lys teint
@@ -3333,11 +3552,13 @@ $textwords
 🧔🏿	person med skæg mørk teint
 🧔🏿‍♀	kvinde med skæg mørk teint
 🧔🏿‍♂	mand med skæg mørk teint
+🧕	kvinde med tørklæde
 🧕🏻	kvinde med tørklæde lys teint
 🧕🏼	kvinde med tørklæde medium til lys teint
 🧕🏽	kvinde med tørklæde medium teint
 🧕🏾	kvinde med tørklæde medium til mørk teint
 🧕🏿	kvinde med tørklæde mørk teint
+🧖	person i dampbad
 🧖‍♀	kvinde i dampbad
 🧖‍♂	mand i dampbad
 🧖🏻	person i dampbad lys teint
@@ -3355,6 +3576,7 @@ $textwords
 🧖🏿	person i dampbad mørk teint
 🧖🏿‍♀	kvinde i dampbad mørk teint
 🧖🏿‍♂	mand i dampbad mørk teint
+🧗	bjergbestiger
 🧗‍♀	kvindelig bjergbestiger
 🧗‍♂	mandlig bjergbestiger
 🧗🏻	bjergbestiger lys teint
@@ -3372,6 +3594,7 @@ $textwords
 🧗🏿	bjergbestiger mørk teint
 🧗🏿‍♀	kvindelig bjergbestiger mørk teint
 🧗🏿‍♂	mandlig bjergbestiger mørk teint
+🧘	lotusstilling
 🧘‍♀	kvinde i lotusstilling
 🧘‍♂	mand i lotusstilling
 🧘🏻	lotusstilling lys teint
@@ -3389,6 +3612,7 @@ $textwords
 🧘🏿	lotusstilling mørk teint
 🧘🏿‍♀	kvinde i lotusstilling mørk teint
 🧘🏿‍♂	mand i lotusstilling mørk teint
+🧙	magiker
 🧙‍♀	kvindelig magiker
 🧙‍♂	mandlig magiker
 🧙🏻	magiker lys teint
@@ -3406,6 +3630,7 @@ $textwords
 🧙🏿	magiker mørk teint
 🧙🏿‍♀	kvindelig magiker mørk teint
 🧙🏿‍♂	mandlig magiker mørk teint
+🧚	fe
 🧚‍♀	kvindelig fe
 🧚‍♂	mandlig fe
 🧚🏻	fe lys teint
@@ -3423,6 +3648,7 @@ $textwords
 🧚🏿	fe mørk teint
 🧚🏿‍♀	kvindelig fe mørk teint
 🧚🏿‍♂	mandlig fe mørk teint
+🧛	vampyr
 🧛‍♀	kvindelig vampyr
 🧛‍♂	mandlig vampyr
 🧛🏻	vampyr lys teint
@@ -3440,6 +3666,7 @@ $textwords
 🧛🏿	vampyr mørk teint
 🧛🏿‍♀	kvindelig vampyr mørk teint
 🧛🏿‍♂	mandlig vampyr mørk teint
+🧜	havvæsen
 🧜‍♀	havfrue
 🧜‍♂	havmand
 🧜🏻	havvæsen lys teint
@@ -3457,6 +3684,7 @@ $textwords
 🧜🏿	havvæsen mørk teint
 🧜🏿‍♀	havfrue mørk teint
 🧜🏿‍♂	havmand mørk teint
+🧝	elver
 🧝‍♀	elverkvinde
 🧝‍♂	elvermand
 🧝🏻	elver lys teint
@@ -3474,30 +3702,183 @@ $textwords
 🧝🏿	elver mørk teint
 🧝🏿‍♀	elverkvinde mørk teint
 🧝🏿‍♂	elvermand mørk teint
+🧞	magisk ånd
 🧞‍♀	kvindelig magisk ånd
 🧞‍♂	mandlig magisk ånd
+🧟	zombie
 🧟‍♀	kvindelig zombie
 🧟‍♂	mandlig zombie
+🧠	hjerne
+🧡	orange hjerte
+🧢	kasket
+🧣	halstørklæde
+🧤	handsker
+🧥	frakke
+🧦	sokker
+🧧	pengegave
+🧨	kanonslag
+🧩	brik til puslespil
+🧪	reagensglas
+🧫	petriskål
+🧬	dna
+🧭	kompas
+🧮	kugleramme
+🧯	brandslukker
+🧰	værktøjskasse
+🧱	mursten
+🧲	magnet
+🧳	bagage
+🧴	bodylotion
+🧵	tråd
+🧶	garn
+🧷	sikkerhedsnål
+🧸	bamse
+🧹	kost
+🧺	kurv
+🧻	papirrulle
+🧼	sæbe
+🧽	vaskesvamp
+🧾	kvittering
+🧿	nazaramulet
+🩰	balletsko
+🩱	badedragt
+🩲	badebukser
+🩳	shorts
+🩴	klipklapper
+🩵	lyseblåt hjerte
+🩶	gråt hjerte
+🩷	lyserødt hjerte
+🩸	bloddråbe
+🩹	plaster
+🩺	stetoskop
+🩻	røntgen
+🩼	krykke
+🪀	yoyo
+🪁	legetøjsdrage
+🪂	faldskærm
+🪃	boomerang
+🪄	tryllestav
+🪅	piñata
+🪆	russiske dukker
+🪇	maracas
+🪈	fløjte
+🪉	harpe
+🪊	basun
+🪋	meteor
+🪌	viskelæder
+🪍	net med skaft
+🪎	skattekiste
+🪏	skovl
+🪐	planet med ringe
+🪑	stol
+🪒	ragekniv
+🪓	økse
+🪔	diya-lampe
+🪕	banjo
+🪖	militærhjelm
+🪗	akkordeon
+🪘	høj tromme
+🪙	mønt
+🪚	sav
+🪛	skruetrækker
+🪜	stige
+🪝	krog
+🪞	spejl
+🪟	vindue
+🪠	svupper
+🪡	synål
+🪢	knude
+🪣	spand
+🪤	musefælde
+🪥	tandbørste
+🪦	gravsten
+🪧	skilt
+🪨	sten
+🪩	diskokugle
+🪪	legitimationskort
+🪫	lavt batteriniveau
+🪬	hamsa
+🪭	sammenklappelig håndvifte
+🪮	afrokam
+🪯	khanda
+🪰	flue
+🪱	orm
+🪲	bille
+🪳	kakerlak
+🪴	potteplante
+🪵	træ
+🪶	fjer
+🪷	lotus
+🪸	koral
+🪹	tom rede
+🪺	rede med æg
+🪻	hyacint
+🪼	gople
+🪽	vinge
+🪾	træ uden blade
+🪿	gås
+🫀	hjerte
+🫁	lunger
+🫂	knus
+🫃	gravid mand
 🫃🏻	gravid mand lys teint
 🫃🏼	gravid mand medium til lys teint
 🫃🏽	gravid mand medium teint
 🫃🏾	gravid mand medium til mørk teint
 🫃🏿	gravid mand mørk teint
+🫄	gravid person
 🫄🏻	gravid person lys teint
 🫄🏼	gravid person medium til lys teint
 🫄🏽	gravid person medium teint
 🫄🏾	gravid person medium til mørk teint
 🫄🏿	gravid person mørk teint
+🫅	person med krone
 🫅🏻	person med krone lys teint
 🫅🏼	person med krone medium til lys teint
 🫅🏽	person med krone medium teint
 🫅🏾	person med krone medium til mørk teint
 🫅🏿	person med krone mørk teint
+🫆	fingeraftryk
+🫈	behåret væsen
+🫌	monark sommerfugl
+🫍	spækhugger
+🫎	elg
+🫏	æsel
+🫐	blåbær
+🫑	peberfrugt
+🫒	oliven
+🫓	fladbrød
+🫔	tamales
+🫕	fondue
+🫖	tekande
+🫗	hælde vand
+🫘	bønner
+🫙	krukke
+🫚	ingefærrod
+🫛	ærtebælg
+🫜	rodfrugt
+🫝	drueagurk
+🫟	klat
+🫠	smeltende ansigt
+🫡	ansigt der gør honnør
+🫢	ansigt med åbne øjne og hånden over munden
+🫣	ansigt der smugkigger
+🫤	ansigt med skrå mund
+🫥	stiplet linje ansigt
+🫦	bider i læben
+🫧	bobler
+🫨	rystende ansigt
+🫩	ansigt med poser under øjnene
+🫪	forvrænget ansigt
+🫫	krakelerende ansigt
+🫯	slagsmålssky
+🫰	krydset pegefinger og tommelfinger
 🫰🏻	krydset pegefinger og tommelfinger lys teint
 🫰🏼	krydset pegefinger og tommelfinger medium til lys teint
 🫰🏽	krydset pegefinger og tommelfinger medium teint
 🫰🏾	krydset pegefinger og tommelfinger medium til mørk teint
 🫰🏿	krydset pegefinger og tommelfinger mørk teint
+🫱	hånd til højre
 🫱🏻	hånd til højre lys teint
 🫱🏻‍🫲🏼	håndtryk lys teint og medium til lys teint
 🫱🏻‍🫲🏽	håndtryk lys teint og medium teint
@@ -3523,46 +3904,55 @@ $textwords
 🫱🏿‍🫲🏼	håndtryk mørk teint og medium til lys teint
 🫱🏿‍🫲🏽	håndtryk mørk teint og medium teint
 🫱🏿‍🫲🏾	håndtryk mørk teint og medium til mørk teint
+🫲	hånd til venstre
 🫲🏻	hånd til venstre lys teint
 🫲🏼	hånd til venstre medium til lys teint
 🫲🏽	hånd til venstre medium teint
 🫲🏾	hånd til venstre medium til mørk teint
 🫲🏿	hånd til venstre mørk teint
+🫳	håndflade nedad
 🫳🏻	håndflade nedad lys teint
 🫳🏼	håndflade nedad medium til lys teint
 🫳🏽	håndflade nedad medium teint
 🫳🏾	håndflade nedad medium til mørk teint
 🫳🏿	håndflade nedad mørk teint
+🫴	håndflade opad
 🫴🏻	håndflade opad lys teint
 🫴🏼	håndflade opad medium til lys teint
 🫴🏽	håndflade opad medium teint
 🫴🏾	håndflade opad medium til mørk teint
 🫴🏿	håndflade opad mørk teint
+🫵	peger på seeren
 🫵🏻	peger på seeren lys teint
 🫵🏼	peger på seeren medium til lys teint
 🫵🏽	peger på seeren medium teint
 🫵🏾	peger på seeren medium til mørk teint
 🫵🏿	peger på seeren mørk teint
+🫶	hjertehænder
 🫶🏻	hjertehænder lys teint
 🫶🏼	hjertehænder medium til lys teint
 🫶🏽	hjertehænder medium teint
 🫶🏾	hjertehænder medium til mørk teint
 🫶🏿	hjertehænder mørk teint
+🫷	hånd skubber mod venstre
 🫷🏻	hånd skubber mod venstre lys teint
 🫷🏼	hånd skubber mod venstre medium til lys teint
 🫷🏽	hånd skubber mod venstre medium teint
 🫷🏾	hånd skubber mod venstre medium til mørk teint
 🫷🏿	hånd skubber mod venstre mørk teint
+🫸	hånd skubber mod højre
 🫸🏻	hånd skubber mod højre lys teint
 🫸🏼	hånd skubber mod højre medium til lys teint
 🫸🏽	hånd skubber mod højre medium teint
 🫸🏾	hånd skubber mod højre medium til mørk teint
 🫸🏿	hånd skubber mod højre mørk teint
+🫹	tommelfinger til venstre
 🫹🏻	tommelfinger til venstre lys teint
 🫹🏼	tommelfinger til venstre medium til lys teint
 🫹🏽	tommelfinger til venstre medium teint
 🫹🏾	tommelfinger til venstre medium til mørk teint
 🫹🏿	tommelfinger til venstre mørk teint
+🫺	tommelfinger til højre
 🫺🏻	tommelfinger til højre lys teint
 🫺🏼	tommelfinger til højre medium til lys teint
 🫺🏽	tommelfinger til højre medium teint

@@ -17,7 +17,6 @@ $textwords
 ₩	won
 ₰	xu Đức
 ₮	Tugrik Mông Cổ
-€	euro
 ฿	Bạt Thái Lan
 ៛	Riel Campuchia
 ؋	Afghani Afghanistan
@@ -2500,6 +2499,7 @@ $textwords
 🕷	nhện
 🕸	mạng nhện
 🕹	cần điều khiển
+🕺	người đàn ông đang khiêu vũ
 🕺🏻	người đàn ông đang khiêu vũ màu da sáng
 🕺🏼	người đàn ông đang khiêu vũ màu da sáng trung bình
 🕺🏽	người đàn ông đang khiêu vũ màu da trung bình
@@ -2528,6 +2528,7 @@ $textwords
 🖖🏽	tay thần lửa màu da trung bình
 🖖🏾	tay thần lửa màu da tối trung bình
 🖖🏿	tay thần lửa màu da tối
+🖤	trái tim màu đen
 🖥	máy tính để bàn
 🖨	máy in
 🖱	chuột máy tính
@@ -2922,6 +2923,17 @@ $textwords
 🛎	chuông gọi phục vụ
 🛏	giường
 🛐	nơi thờ phụng
+🛑	ký hiệu dừng
+🛒	xe mua hàng
+🛕	đền hindu
+🛖	túp lều
+🛗	thang máy
+🛘	lở đất
+🛙	hải đăng
+🛜	không dây
+🛝	cầu trượt
+🛞	bánh xe
+🛟	phao cứu sinh
 🛠	búa và cờ lê
 🛡	cái khiên
 🛢	thùng dầu
@@ -2933,11 +2945,37 @@ $textwords
 🛬	máy bay đến nơi
 🛰	vệ tinh
 🛳	tàu chở khách
+🛴	xe hẩy
+🛵	xe tay ga
+🛶	xuồng
+🛷	xe trượt tuyết
+🛸	đĩa bay
+🛹	ván trượt
+🛺	xe lam
+🛻	xe bán tải
+🛼	giày trượt patin
+🟠	hình tròn màu cam
+🟡	hình tròn màu vàng
+🟢	hình tròn màu xanh lá cây
+🟣	hình tròn màu tím
+🟤	hình tròn màu nâu
+🟥	hình vuông màu đỏ
+🟦	hình vuông màu xanh da trời
+🟧	hình vuông màu cam
+🟨	hình vuông màu vàng
+🟩	hình vuông màu xanh lá cây
+🟪	hình vuông màu tím
+🟫	hình vuông màu nâu
+🟰	dấu bằng đậm
+🤌	ngón tay khum lại
 🤌🏻	ngón tay khum lại màu da sáng
 🤌🏼	ngón tay khum lại màu da sáng trung bình
 🤌🏽	ngón tay khum lại màu da trung bình
 🤌🏾	ngón tay khum lại màu da tối trung bình
 🤌🏿	ngón tay khum lại màu da tối
+🤍	trái tim màu trắng
+🤎	trái tim màu nâu
+🤏	tay chụm
 🤏🏻	tay chụm màu da sáng
 🤏🏼	tay chụm màu da sáng trung bình
 🤏🏽	tay chụm màu da trung bình
@@ -2957,41 +2995,55 @@ $textwords
 🤘🏽	ký hiệu cặp sừng màu da trung bình
 🤘🏾	ký hiệu cặp sừng màu da tối trung bình
 🤘🏿	ký hiệu cặp sừng màu da tối
+🤙	bàn tay gọi cho tôi
 🤙🏻	bàn tay gọi cho tôi màu da sáng
 🤙🏼	bàn tay gọi cho tôi màu da sáng trung bình
 🤙🏽	bàn tay gọi cho tôi màu da trung bình
 🤙🏾	bàn tay gọi cho tôi màu da tối trung bình
 🤙🏿	bàn tay gọi cho tôi màu da tối
+🤚	mu bàn tay giơ lên
 🤚🏻	mu bàn tay giơ lên màu da sáng
 🤚🏼	mu bàn tay giơ lên màu da sáng trung bình
 🤚🏽	mu bàn tay giơ lên màu da trung bình
 🤚🏾	mu bàn tay giơ lên màu da tối trung bình
 🤚🏿	mu bàn tay giơ lên màu da tối
+🤛	nắm đấm hướng phía trái
 🤛🏻	nắm đấm hướng phía trái màu da sáng
 🤛🏼	nắm đấm hướng phía trái màu da sáng trung bình
 🤛🏽	nắm đấm hướng phía trái màu da trung bình
 🤛🏾	nắm đấm hướng phía trái màu da tối trung bình
 🤛🏿	nắm đấm hướng phía trái màu da tối
+🤜	nắm đấm hướng sang phải
 🤜🏻	nắm đấm hướng sang phải màu da sáng
 🤜🏼	nắm đấm hướng sang phải màu da sáng trung bình
 🤜🏽	nắm đấm hướng sang phải màu da trung bình
 🤜🏾	nắm đấm hướng sang phải màu da tối trung bình
 🤜🏿	nắm đấm hướng sang phải màu da tối
+🤝	bắt tay
 🤝🏻	bắt tay màu da sáng
 🤝🏼	bắt tay màu da sáng trung bình
 🤝🏽	bắt tay màu da trung bình
 🤝🏾	bắt tay màu da tối trung bình
 🤝🏿	bắt tay màu da tối
+🤞	hai ngón tay bắt chéo
 🤞🏻	hai ngón tay bắt chéo màu da sáng
 🤞🏼	hai ngón tay bắt chéo màu da sáng trung bình
 🤞🏽	hai ngón tay bắt chéo màu da trung bình
 🤞🏾	hai ngón tay bắt chéo màu da tối trung bình
 🤞🏿	hai ngón tay bắt chéo màu da tối
+🤟	cử chỉ yêu nhau
 🤟🏻	cử chỉ yêu nhau màu da sáng
 🤟🏼	cử chỉ yêu nhau màu da sáng trung bình
 🤟🏽	cử chỉ yêu nhau màu da trung bình
 🤟🏾	cử chỉ yêu nhau màu da tối trung bình
 🤟🏿	cử chỉ yêu nhau màu da tối
+🤠	mặt đội mũ cao bồi
+🤡	mặt hề
+🤢	mặt buồn nôn
+🤣	mặt cười lăn cười bò
+🤤	mặt chảy dãi
+🤥	mặt nói dối
+🤦	người lấy tay che mặt
 🤦‍♀	người phụ nữ lấy tay che mặt
 🤦‍♂	người đàn ông lấy tay che mặt
 🤦🏻	người lấy tay che mặt màu da sáng
@@ -3009,31 +3061,46 @@ $textwords
 🤦🏿	người lấy tay che mặt màu da tối
 🤦🏿‍♀	người phụ nữ lấy tay che mặt màu da tối
 🤦🏿‍♂	người đàn ông lấy tay che mặt màu da tối
+🤧	mặt hắt hơi
+🤨	mặt với lông mày rướn lên
+🤩	ngưỡng mộ
+🤪	mặt làm trò hề
+🤫	mặt ra dấu suỵt
+🤬	mặt có các ký hiệu trên miệng
+🤭	mặt với tay che miệng
+🤮	mặt nôn mửa
+🤯	đầu nổ tung
+🤰	người phụ nữ có thai
 🤰🏻	người phụ nữ có thai màu da sáng
 🤰🏼	người phụ nữ có thai màu da sáng trung bình
 🤰🏽	người phụ nữ có thai màu da trung bình
 🤰🏾	người phụ nữ có thai màu da tối trung bình
 🤰🏿	người phụ nữ có thai màu da tối
+🤱	cho con bú
 🤱🏻	cho con bú màu da sáng
 🤱🏼	cho con bú màu da sáng trung bình
 🤱🏽	cho con bú màu da trung bình
 🤱🏾	cho con bú màu da tối trung bình
 🤱🏿	cho con bú màu da tối
+🤲	hai bàn tay chạm vào nhau
 🤲🏻	hai bàn tay chạm vào nhau màu da sáng
 🤲🏼	hai bàn tay chạm vào nhau màu da sáng trung bình
 🤲🏽	hai bàn tay chạm vào nhau màu da trung bình
 🤲🏾	hai bàn tay chạm vào nhau màu da tối trung bình
 🤲🏿	hai bàn tay chạm vào nhau màu da tối
+🤳	tự sướng
 🤳🏻	tự sướng màu da sáng
 🤳🏼	tự sướng màu da sáng trung bình
 🤳🏽	tự sướng màu da trung bình
 🤳🏾	tự sướng màu da tối trung bình
 🤳🏿	tự sướng màu da tối
+🤴	hoàng tử
 🤴🏻	hoàng tử màu da sáng
 🤴🏼	hoàng tử màu da sáng trung bình
 🤴🏽	hoàng tử màu da trung bình
 🤴🏾	hoàng tử màu da tối trung bình
 🤴🏿	hoàng tử màu da tối
+🤵	người mặc bộ vest
 🤵‍♀	người phụ nữ mặc bộ vest
 🤵‍♂	người đàn ông mặc bộ vest
 🤵🏻	người mặc bộ vest màu da sáng
@@ -3051,11 +3118,13 @@ $textwords
 🤵🏿	người mặc bộ vest màu da tối
 🤵🏿‍♀	người phụ nữ mặc bộ vest màu da tối
 🤵🏿‍♂	người đàn ông mặc bộ vest màu da tối
+🤶	mẹ giáng sinh
 🤶🏻	mẹ giáng sinh màu da sáng
 🤶🏼	mẹ giáng sinh màu da sáng trung bình
 🤶🏽	mẹ giáng sinh màu da trung bình
 🤶🏾	mẹ giáng sinh màu da tối trung bình
 🤶🏿	mẹ giáng sinh màu da tối
+🤷	người nhún vai
 🤷‍♀	người phụ nữ nhún vai
 🤷‍♂	người đàn ông nhún vai
 🤷🏻	người nhún vai màu da sáng
@@ -3073,6 +3142,7 @@ $textwords
 🤷🏿	người nhún vai màu da tối
 🤷🏿‍♀	người phụ nữ nhún vai màu da tối
 🤷🏿‍♂	người đàn ông nhún vai màu da tối
+🤸	người nhào lộn
 🤸‍♀	người phụ nữ nhào lộn
 🤸‍♂	người đàn ông nhào lộn
 🤸🏻	người nhào lộn màu da sáng
@@ -3090,6 +3160,7 @@ $textwords
 🤸🏿	người nhào lộn màu da tối
 🤸🏿‍♀	người phụ nữ nhào lộn màu da tối
 🤸🏿‍♂	người đàn ông nhào lộn màu da tối
+🤹	người tung hứng
 🤹‍♀	người phụ nữ tung hứng
 🤹‍♂	người đàn ông tung hứng
 🤹🏻	người tung hứng màu da sáng
@@ -3107,6 +3178,8 @@ $textwords
 🤹🏿	người tung hứng màu da tối
 🤹🏿‍♀	người phụ nữ tung hứng màu da tối
 🤹🏿‍♂	người đàn ông tung hứng màu da tối
+🤺	người đấu kiếm
+🤼	người chơi vật
 🤼‍♀	những người phụ nữ chơi vật
 🤼‍♂	những người đàn ông chơi vật
 🤼🏻	người chơi vật màu da sáng
@@ -3124,6 +3197,7 @@ $textwords
 🤼🏿	người chơi vật màu da tối
 🤼🏿‍♀	những người phụ nữ chơi vật màu da tối
 🤼🏿‍♂	những người đàn ông chơi vật màu da tối
+🤽	người chơi bóng nước
 🤽‍♀	người phụ nữ chơi bóng nước
 🤽‍♂	người đàn ông chơi bóng nước
 🤽🏻	người chơi bóng nước màu da sáng
@@ -3141,6 +3215,7 @@ $textwords
 🤽🏿	người chơi bóng nước màu da tối
 🤽🏿‍♀	người phụ nữ chơi bóng nước màu da tối
 🤽🏿‍♂	người đàn ông chơi bóng nước màu da tối
+🤾	người chơi bóng ném
 🤾‍♀	người phụ nữ chơi bóng ném
 🤾‍♂	người đàn ông chơi bóng ném
 🤾🏻	người chơi bóng ném màu da sáng
@@ -3158,26 +3233,142 @@ $textwords
 🤾🏿	người chơi bóng ném màu da tối
 🤾🏿‍♀	người phụ nữ chơi bóng ném màu da tối
 🤾🏿‍♂	người đàn ông chơi bóng ném màu da tối
+🤿	mặt nạ lặn
+🥀	hoa héo
+🥁	trống
+🥂	chạm cốc
+🥃	ly đáy phẳng
+🥄	thìa
+🥅	khung thành
+🥇	huy chương vàng
+🥈	huy chương bạc
+🥉	huy chương đồng
+🥊	găng tay quyền anh
+🥋	đồng phục võ thuật
+🥌	bi đá trên băng
+🥍	bóng vợt
+🥎	bóng mềm
+🥏	đĩa bay trò chơi
+🥐	bánh sừng bò
+🥑	quả bơ
+🥒	dưa chuột
+🥓	thịt xông khói
+🥔	khoai tây
+🥕	cà rốt
+🥖	bánh mì que
+🥗	salad rau xanh
+🥘	chảo thức ăn nông
+🥙	bánh mì kẹp thịt
+🥚	trứng
+🥛	cốc sữa
+🥜	đậu phộng
+🥝	quả kiwi
+🥞	bánh kếp
+🥟	bánh bao
+🥠	bánh quy may mắn
+🥡	hộp đựng đồ ăn mang đi
+🥢	đũa
+🥣	bát và thìa
+🥤	cốc và ống hút
+🥥	dừa
+🥦	xúp lơ xanh
+🥧	bánh nướng
+🥨	bánh quy xoắn
+🥩	tảng thịt
+🥪	bánh mỳ kẹp
+🥫	thực phẩm đóng hộp
+🥬	xanh lá
+🥭	xoài
+🥮	bánh trung thu
+🥯	bánh mỳ vòng
+🥰	mặt cười với 3 trái tim
+🥱	mặt đang ngáp
+🥲	mặt cười với nước mắt
+🥳	mặt tiệc tùng
+🥴	mặt choáng váng
+🥵	mặt nóng
+🥶	mặt lạnh
+🥷	ninja
 🥷🏻	ninja màu da sáng
 🥷🏼	ninja màu da sáng trung bình
 🥷🏽	ninja màu da trung bình
 🥷🏾	ninja màu da tối trung bình
 🥷🏿	ninja màu da tối
+🥸	mặt trá hình
+🥹	mặt kìm nén nước mắt
+🥺	mặt cầu xin
+🥻	xari
+🥼	áo phòng thí nghiệm
+🥽	kính bảo hộ
+🥾	giày leo núi
+🥿	giày bệt
 🦀	cua
 🦁	sư tử
 🦂	bọ cạp
 🦃	gà tây
 🦄	kỳ lân
+🦅	đại bàng
+🦆	vịt
+🦇	dơi
+🦈	cá mập
+🦉	cú
+🦊	cáo
+🦋	bướm
+🦌	hươu
+🦍	khỉ đột
+🦎	thằn lằn
+🦏	tê giác
+🦐	tôm
+🦑	mực ống
+🦒	hươu cao cổ
+🦓	ngựa vằn
+🦔	nhím
+🦕	khủng long chân thằn lằn
+🦖	khủng long bạo chúa
+🦗	dế
+🦘	chuột túi
+🦙	lạc đà không bướu
+🦚	con công
+🦛	hà mã
+🦜	con vẹt
+🦝	gấu trúc
+🦞	tôm hùm
+🦟	con muỗi
+🦠	vi trùng
+🦡	con lửng
+🦢	thiên nga
+🦣	voi ma mút
+🦤	chim cưu
+🦥	con lười
+🦦	rái cá
+🦧	đười ươi
+🦨	chồn hôi Mỹ
+🦩	hồng hạc
+🦪	hàu
+🦫	hải ly
+🦬	bò rừng
+🦭	chó biển
+🦮	chó dẫn đường
+🦯	gậy dò đường
+🦰	tóc đỏ
+🦱	tóc xoăn
+🦲	hói
+🦳	tóc trắng
+🦴	xương
+🦵	Chân
 🦵🏻	Chân màu da sáng
 🦵🏼	Chân màu da sáng trung bình
 🦵🏽	Chân màu da trung bình
 🦵🏾	Chân màu da tối trung bình
 🦵🏿	Chân màu da tối
+🦶	bàn chân
 🦶🏻	bàn chân màu da sáng
 🦶🏼	bàn chân màu da sáng trung bình
 🦶🏽	bàn chân màu da trung bình
 🦶🏾	bàn chân màu da tối trung bình
 🦶🏿	bàn chân màu da tối
+🦷	răng
+🦸	siêu anh hùng
 🦸‍♀	nữ siêu anh hùng
 🦸‍♂	nam siêu anh hùng
 🦸🏻	siêu anh hùng màu da sáng
@@ -3195,6 +3386,7 @@ $textwords
 🦸🏿	siêu anh hùng màu da tối
 🦸🏿‍♀	nữ siêu anh hùng màu da tối
 🦸🏿‍♂	nam siêu anh hùng màu da tối
+🦹	nhân vật siêu phản diện
 🦹‍♀	nữ siêu phản diện
 🦹‍♂	nam siêu phản diện
 🦹🏻	nhân vật siêu phản diện màu da sáng
@@ -3212,12 +3404,31 @@ $textwords
 🦹🏿	nhân vật siêu phản diện màu da tối
 🦹🏿‍♀	nữ siêu phản diện màu da tối
 🦹🏿‍♂	nam siêu phản diện màu da tối
+🦺	áo bảo hộ
+🦻	tai đeo thiết bị trợ thính
 🦻🏻	tai đeo thiết bị trợ thính màu da sáng
 🦻🏼	tai đeo thiết bị trợ thính màu da sáng trung bình
 🦻🏽	tai đeo thiết bị trợ thính màu da trung bình
 🦻🏾	tai đeo thiết bị trợ thính màu da tối trung bình
 🦻🏿	tai đeo thiết bị trợ thính màu da tối
+🦼	xe lăn tự động
+🦽	xe lăn tay
+🦾	cánh tay giả
+🦿	chân giả
 🧀	miếng pho mát
+🧁	bánh nướng nhỏ
+🧂	muối
+🧃	hộp đồ uống
+🧄	tỏi
+🧅	hành
+🧆	bánh rán nhân gà
+🧇	bánh quế
+🧈	bơ
+🧉	trà nhựa ruồi
+🧊	viên đá
+🧋	trà sữa trân châu
+🧌	người khổng lồ độc ác
+🧍	người đứng
 🧍‍♀	người phụ nữ đứng
 🧍‍♂	người đàn ông đứng
 🧍🏻	người đứng màu da sáng
@@ -3235,6 +3446,7 @@ $textwords
 🧍🏿	người đứng màu da tối
 🧍🏿‍♀	người phụ nữ đứng màu da tối
 🧍🏿‍♂	người đàn ông đứng màu da tối
+🧎	người quỳ
 🧎‍➡	người quỳ hướng sang phải
 🧎‍♀	người phụ nữ quỳ
 🧎‍♀‍➡	người phụ nữ quỳ hướng sang phải
@@ -3270,6 +3482,7 @@ $textwords
 🧎🏿‍♀‍➡	người phụ nữ quỳ màu da tối hướng sang phải
 🧎🏿‍♂	người đàn ông quỳ màu da tối
 🧎🏿‍♂‍➡	người đàn ông quỳ màu da tối hướng sang phải
+🧏	người khiếm thính
 🧏‍♀	người phụ nữ khiếm thính
 🧏‍♂	người đàn ông khiếm thính
 🧏🏻	người khiếm thính màu da sáng
@@ -3287,6 +3500,8 @@ $textwords
 🧏🏿	người khiếm thính màu da tối
 🧏🏿‍♀	người phụ nữ khiếm thính màu da tối
 🧏🏿‍♂	người đàn ông khiếm thính màu da tối
+🧐	mặt với kính một mắt
+🧑	người
 🧑‍✈	phi công
 🧑‍⚕	nhân viên y tế
 🧑‍⚖	thẩm phán
@@ -3576,16 +3791,19 @@ $textwords
 🧑‍🧒	gia đình người lớn trẻ em
 🧑‍🧒‍🧒	gia đình người lớn trẻ em trẻ em
 🧑‍🩰	vũ công ba lê
+🧒	trẻ em
 🧒🏻	trẻ em màu da sáng
 🧒🏼	trẻ em màu da sáng trung bình
 🧒🏽	trẻ em màu da trung bình
 🧒🏾	trẻ em màu da tối trung bình
 🧒🏿	trẻ em màu da tối
+🧓	người lớn tuổi
 🧓🏻	người lớn tuổi màu da sáng
 🧓🏼	người lớn tuổi màu da sáng trung bình
 🧓🏽	người lớn tuổi màu da trung bình
 🧓🏾	người lớn tuổi màu da tối trung bình
 🧓🏿	người lớn tuổi màu da tối
+🧔	người có râu
 🧔‍♀	người phụ nữ có râu
 🧔‍♂	người đàn ông có râu
 🧔🏻	người có râu màu da sáng
@@ -3603,11 +3821,13 @@ $textwords
 🧔🏿	người có râu màu da tối
 🧔🏿‍♀	người phụ nữ có râu màu da tối
 🧔🏿‍♂	người đàn ông có râu màu da tối
+🧕	người phụ nữ quàng khăn trùm đầu
 🧕🏻	người phụ nữ quàng khăn trùm đầu màu da sáng
 🧕🏼	người phụ nữ quàng khăn trùm đầu màu da sáng trung bình
 🧕🏽	người phụ nữ quàng khăn trùm đầu màu da trung bình
 🧕🏾	người phụ nữ quàng khăn trùm đầu màu da tối trung bình
 🧕🏿	người phụ nữ quàng khăn trùm đầu màu da tối
+🧖	người ở trong phòng xông hơi
 🧖‍♀	người phụ nữ ở trong phòng xông hơi
 🧖‍♂	người đàn ông ở trong phòng xông hơi
 🧖🏻	người ở trong phòng xông hơi màu da sáng
@@ -3625,6 +3845,7 @@ $textwords
 🧖🏿	người ở trong phòng xông hơi màu da tối
 🧖🏿‍♀	người phụ nữ ở trong phòng xông hơi màu da tối
 🧖🏿‍♂	người đàn ông ở trong phòng xông hơi màu da tối
+🧗	người đang leo núi
 🧗‍♀	người phụ nữ đang leo núi
 🧗‍♂	người đàn ông đang leo núi
 🧗🏻	người đang leo núi màu da sáng
@@ -3642,6 +3863,7 @@ $textwords
 🧗🏿	người đang leo núi màu da tối
 🧗🏿‍♀	người phụ nữ đang leo núi màu da tối
 🧗🏿‍♂	người đàn ông đang leo núi màu da tối
+🧘	người ngồi kiết già
 🧘‍♀	người phụ nữ ngồi kiết già
 🧘‍♂	người đàn ông ngồi kiết già
 🧘🏻	người ngồi kiết già màu da sáng
@@ -3659,6 +3881,7 @@ $textwords
 🧘🏿	người ngồi kiết già màu da tối
 🧘🏿‍♀	người phụ nữ ngồi kiết già màu da tối
 🧘🏿‍♂	người đàn ông ngồi kiết già màu da tối
+🧙	pháp sư
 🧙‍♀	pháp sư nữ
 🧙‍♂	pháp sư nam
 🧙🏻	pháp sư màu da sáng
@@ -3676,6 +3899,7 @@ $textwords
 🧙🏿	pháp sư màu da tối
 🧙🏿‍♀	pháp sư nữ màu da tối
 🧙🏿‍♂	pháp sư nam màu da tối
+🧚	tiên
 🧚‍♀	bà tiên
 🧚‍♂	ông tiên
 🧚🏻	tiên màu da sáng
@@ -3693,6 +3917,7 @@ $textwords
 🧚🏿	tiên màu da tối
 🧚🏿‍♀	bà tiên màu da tối
 🧚🏿‍♂	ông tiên màu da tối
+🧛	ma cà rồng
 🧛‍♀	ma cà rồng nữ
 🧛‍♂	ma cà rồng nam
 🧛🏻	ma cà rồng màu da sáng
@@ -3710,6 +3935,7 @@ $textwords
 🧛🏿	ma cà rồng màu da tối
 🧛🏿‍♀	ma cà rồng nữ màu da tối
 🧛🏿‍♂	ma cà rồng nam màu da tối
+🧜	người cá
 🧜‍♀	nàng tiên cá
 🧜‍♂	chàng tiên cá
 🧜🏻	người cá màu da sáng
@@ -3727,6 +3953,7 @@ $textwords
 🧜🏿	người cá màu da tối
 🧜🏿‍♀	nàng tiên cá màu da tối
 🧜🏿‍♂	chàng tiên cá màu da tối
+🧝	yêu ma
 🧝‍♀	nữ quỷ
 🧝‍♂	nam quỷ
 🧝🏻	yêu ma màu da sáng
@@ -3744,30 +3971,183 @@ $textwords
 🧝🏿	yêu ma màu da tối
 🧝🏿‍♀	nữ quỷ màu da tối
 🧝🏿‍♂	nam quỷ màu da tối
+🧞	thần
 🧞‍♀	nữ thần
 🧞‍♂	nam thần
+🧟	xác chết sống lại
 🧟‍♀	xác chết nữ sống lại
 🧟‍♂	xác chết nam sống lại
+🧠	não
+🧡	trái tim màu cam
+🧢	mũ lưỡi trai
+🧣	khăn quàng
+🧤	găng tay
+🧥	áo khoác
+🧦	tất
+🧧	bao lì xì
+🧨	pháo
+🧩	ghép hình
+🧪	ống nghiệm
+🧫	đĩa petri
+🧬	adn
+🧭	la bàn
+🧮	bàn tính
+🧯	bình chữa cháy
+🧰	hộp dụng cụ
+🧱	gạch
+🧲	nam châm
+🧳	hành lý
+🧴	chai sữa dưỡng da
+🧵	sợi chỉ
+🧶	sợi
+🧷	ghim băng
+🧸	gấu bông
+🧹	cây chổi
+🧺	cái giỏ
+🧻	cuộn giấy
+🧼	xà phòng
+🧽	bọt biển
+🧾	biên nhận
+🧿	bùa may mắn nazar
+🩰	giày múa balê
+🩱	áo tắm một mảnh
+🩲	quần lót
+🩳	quần soóc
+🩴	dép xỏ ngón
+🩵	trái tim màu xanh dương nhạt
+🩶	trái tim màu xám
+🩷	trái tim màu hồng
+🩸	giọt máu
+🩹	băng dính
+🩺	ống nghe
+🩻	x-quang
+🩼	nạng
+🪀	yo-yo
+🪁	diều
+🪂	dù
+🪃	bumơrang
+🪄	gậy thần
+🪅	piñata
+🪆	búp bê matryoshka
+🪇	maraca
+🪈	sáo
+🪉	đàn hạc
+🪊	kèn trombone
+🪋	thiên thạch
+🪌	cục tẩy
+🪍	vợt bắt côn trùng
+🪎	rương báu
+🪏	xẻng
+🪐	hành tinh có vành đai bao quanh
+🪑	ghế
+🪒	dao cạo
+🪓	rìu
+🪔	đèn diya
+🪕	đàn banjo
+🪖	mũ sắt quân đội
+🪗	phong cầm
+🪘	trống dài
+🪙	đồng tiền
+🪚	cưa mộc
+🪛	tua vít
+🪜	thang
+🪝	móc
+🪞	gương
+🪟	cửa sổ
+🪠	dụng cụ thông tắc
+🪡	kim may
+🪢	nút thắt
+🪣	xô
+🪤	bẫy chuột
+🪥	bàn chải răng
+🪦	bia mộ
+🪧	bảng hiệu
+🪨	đá
+🪩	quả cầu gương
+🪪	thẻ nhận dạng
+🪫	pin yếu
+🪬	hamsa
+🪭	quạt giấy
+🪮	lược Afro Pick
+🪯	biểu tượng khanda
+🪰	con ruồi
+🪱	giun
+🪲	bọ cánh cứng
+🪳	con gián
+🪴	cây trồng trong chậu
+🪵	gỗ
+🪶	lông chim
+🪷	hoa sen
+🪸	san hô
+🪹	tổ trống rỗng
+🪺	tổ có trứng
+🪻	lục bình
+🪼	sứa
+🪽	cánh
+🪾	cây trụi lá
+🪿	con ngỗng
+🫀	cơ quan tim
+🫁	phổi
+🫂	hai người ôm nhau
+🫃	người đàn ông mang bầu
 🫃🏻	người đàn ông mang bầu màu da sáng
 🫃🏼	người đàn ông mang bầu màu da sáng trung bình
 🫃🏽	người đàn ông mang bầu màu da trung bình
 🫃🏾	người đàn ông mang bầu màu da tối trung bình
 🫃🏿	người đàn ông mang bầu màu da tối
+🫄	người mang bầu
 🫄🏻	người mang bầu màu da sáng
 🫄🏼	người mang bầu màu da sáng trung bình
 🫄🏽	người mang bầu màu da trung bình
 🫄🏾	người mang bầu màu da tối trung bình
 🫄🏿	người mang bầu màu da tối
+🫅	người đội vương miện
 🫅🏻	người đội vương miện màu da sáng
 🫅🏼	người đội vương miện màu da sáng trung bình
 🫅🏽	người đội vương miện màu da trung bình
 🫅🏾	người đội vương miện màu da tối trung bình
 🫅🏿	người đội vương miện màu da tối
+🫆	dấu vân tay
+🫈	sinh vật nhiều lông
+🫌	bướm chúa
+🫍	cá voi sát thủ
+🫎	nai sừng tấm Bắc Mỹ
+🫏	con lừa
+🫐	quả việt quất
+🫑	ớt chuông
+🫒	ôliu
+🫓	bánh mỳ cắt lát
+🫔	bánh tamale
+🫕	lẩu pho mai
+🫖	ấm trà
+🫗	đổ chất lỏng
+🫘	hạt đậu
+🫙	bình đựng
+🫚	củ gừng
+🫛	đậu Hà Lan
+🫜	rau củ
+🫝	dưa muối
+🫟	bắn tung tóe
+🫠	mặt tan chảy
+🫡	mặt chào
+🫢	mặt với cặp mắt mở to và tay che miệng
+🫣	mặt hé mắt nhìn trộm
+🫤	mặt có miệng xiên
+🫥	mặt có đường viền chấm chấm
+🫦	cắn môi
+🫧	bong bóng
+🫨	mặt lắc
+🫩	mặt có túi mắt
+🫪	mặt méo
+🫫	mặt rạn nứt
+🫯	đám mây chiến đấu
+🫰	bàn tay với ngón trỏ và ngón cái bắt chéo
 🫰🏻	bàn tay với ngón trỏ và ngón cái bắt chéo màu da sáng
 🫰🏼	bàn tay với ngón trỏ và ngón cái bắt chéo màu da sáng trung bình
 🫰🏽	bàn tay với ngón trỏ và ngón cái bắt chéo màu da trung bình
 🫰🏾	bàn tay với ngón trỏ và ngón cái bắt chéo màu da tối trung bình
 🫰🏿	bàn tay với ngón trỏ và ngón cái bắt chéo màu da tối
+🫱	bàn tay hướng sang bên phải
 🫱🏻	bàn tay hướng sang bên phải màu da sáng
 🫱🏻‍🫲🏼	bắt tay màu da sáng màu da sáng trung bình
 🫱🏻‍🫲🏽	bắt tay màu da sáng màu da trung bình
@@ -3793,46 +4173,55 @@ $textwords
 🫱🏿‍🫲🏼	bắt tay màu da tối màu da sáng trung bình
 🫱🏿‍🫲🏽	bắt tay màu da tối màu da trung bình
 🫱🏿‍🫲🏾	bắt tay màu da tối màu da tối trung bình
+🫲	bàn tay hướng sang bên trái
 🫲🏻	bàn tay hướng sang bên trái màu da sáng
 🫲🏼	bàn tay hướng sang bên trái màu da sáng trung bình
 🫲🏽	bàn tay hướng sang bên trái màu da trung bình
 🫲🏾	bàn tay hướng sang bên trái màu da tối trung bình
 🫲🏿	bàn tay hướng sang bên trái màu da tối
+🫳	bàn tay có lòng bàn tay hướng xuống
 🫳🏻	bàn tay có lòng bàn tay hướng xuống màu da sáng
 🫳🏼	bàn tay có lòng bàn tay hướng xuống màu da sáng trung bình
 🫳🏽	bàn tay có lòng bàn tay hướng xuống màu da trung bình
 🫳🏾	bàn tay có lòng bàn tay hướng xuống màu da tối trung bình
 🫳🏿	bàn tay có lòng bàn tay hướng xuống màu da tối
+🫴	bàn tay có lòng bàn tay hướng lên
 🫴🏻	bàn tay có lòng bàn tay hướng lên màu da sáng
 🫴🏼	bàn tay có lòng bàn tay hướng lên màu da sáng trung bình
 🫴🏽	bàn tay có lòng bàn tay hướng lên màu da trung bình
 🫴🏾	bàn tay có lòng bàn tay hướng lên màu da tối trung bình
 🫴🏿	bàn tay có lòng bàn tay hướng lên màu da tối
+🫵	ngón trỏ chỉ vào người xem
 🫵🏻	ngón trỏ chỉ vào người xem màu da sáng
 🫵🏼	ngón trỏ chỉ vào người xem màu da sáng trung bình
 🫵🏽	ngón trỏ chỉ vào người xem màu da trung bình
 🫵🏾	ngón trỏ chỉ vào người xem màu da tối trung bình
 🫵🏿	ngón trỏ chỉ vào người xem màu da tối
+🫶	hai bàn tay tạo hình trái tim
 🫶🏻	hai bàn tay tạo hình trái tim màu da sáng
 🫶🏼	hai bàn tay tạo hình trái tim màu da sáng trung bình
 🫶🏽	hai bàn tay tạo hình trái tim màu da trung bình
 🫶🏾	hai bàn tay tạo hình trái tim màu da tối trung bình
 🫶🏿	hai bàn tay tạo hình trái tim màu da tối
+🫷	bàn tay đẩy sang trái
 🫷🏻	bàn tay đẩy sang trái màu da sáng
 🫷🏼	bàn tay đẩy sang trái màu da sáng trung bình
 🫷🏽	bàn tay đẩy sang trái màu da trung bình
 🫷🏾	bàn tay đẩy sang trái màu da tối trung bình
 🫷🏿	bàn tay đẩy sang trái màu da tối
+🫸	bàn tay đẩy sang phải
 🫸🏻	bàn tay đẩy sang phải màu da sáng
 🫸🏼	bàn tay đẩy sang phải màu da sáng trung bình
 🫸🏽	bàn tay đẩy sang phải màu da trung bình
 🫸🏾	bàn tay đẩy sang phải màu da tối trung bình
 🫸🏿	bàn tay đẩy sang phải màu da tối
+🫹	biểu tượng ngón tay cái chỉ sang trái
 🫹🏻	biểu tượng ngón tay cái chỉ sang trái màu da sáng
 🫹🏼	biểu tượng ngón tay cái chỉ sang trái màu da sáng trung bình
 🫹🏽	biểu tượng ngón tay cái chỉ sang trái màu da trung bình
 🫹🏾	biểu tượng ngón tay cái chỉ sang trái màu da tối trung bình
 🫹🏿	biểu tượng ngón tay cái chỉ sang trái màu da tối
+🫺	biểu tượng ngón tay cái chỉ sang phải
 🫺🏻	biểu tượng ngón tay cái chỉ sang phải màu da sáng
 🫺🏼	biểu tượng ngón tay cái chỉ sang phải màu da sáng trung bình
 🫺🏽	biểu tượng ngón tay cái chỉ sang phải màu da trung bình

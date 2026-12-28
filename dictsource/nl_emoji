@@ -2498,6 +2498,7 @@ $textwords
 🕷	spin
 🕸	spinnenweb
 🕹	joystick
+🕺	dansende man
 🕺🏻	dansende man lichte huidskleur
 🕺🏼	dansende man lichtgetinte huidskleur
 🕺🏽	dansende man getinte huidskleur
@@ -2526,6 +2527,7 @@ $textwords
 🖖🏽	Vulcaanse groet getinte huidskleur
 🖖🏾	Vulcaanse groet donkergetinte huidskleur
 🖖🏿	Vulcaanse groet donkere huidskleur
+🖤	zwart hart
 🖥	desktop
 🖨	printer
 🖱	computermuis
@@ -2920,6 +2922,17 @@ $textwords
 🛎	piccolobel
 🛏	bed
 🛐	gebedsruimte
+🛑	stopteken
+🛒	winkelwagen
+🛕	hindoetempel
+🛖	hut
+🛗	lift
+🛘	aardverschuiving
+🛙	vuurtoren
+🛜	draadloos
+🛝	glijbaan
+🛞	wiel
+🛟	reddingsboei
 🛠	hamer en moersleutel
 🛡	schild
 🛢	olievat
@@ -2931,11 +2944,37 @@ $textwords
 🛬	aankomst van vliegtuig
 🛰	satelliet
 🛳	passagiersschip
+🛴	step
+🛵	scooter
+🛶	kano
+🛷	slee
+🛸	vliegende schotel
+🛹	skateboard
+🛺	riksja
+🛻	pick-up
+🛼	rolschaats
+🟠	oranje cirkel
+🟡	gele cirkel
+🟢	groene cirkel
+🟣	paarse cirkel
+🟤	bruine cirkel
+🟥	rood vierkant
+🟦	blauw vierkant
+🟧	oranje vierkant
+🟨	geel vierkant
+🟩	groen vierkant
+🟪	paars vierkant
+🟫	bruin vierkant
+🟰	vetgedrukt gelijkteken
+🤌	samengeknepen vingers
 🤌🏻	samengeknepen vingers lichte huidskleur
 🤌🏼	samengeknepen vingers lichtgetinte huidskleur
 🤌🏽	samengeknepen vingers getinte huidskleur
 🤌🏾	samengeknepen vingers donkergetinte huidskleur
 🤌🏿	samengeknepen vingers donkere huidskleur
+🤍	wit hart
+🤎	bruin hart
+🤏	hand met samengeknepen vingers
 🤏🏻	hand met samengeknepen vingers lichte huidskleur
 🤏🏼	hand met samengeknepen vingers lichtgetinte huidskleur
 🤏🏽	hand met samengeknepen vingers getinte huidskleur
@@ -2955,41 +2994,55 @@ $textwords
 🤘🏽	duivelshorens getinte huidskleur
 🤘🏾	duivelshorens donkergetinte huidskleur
 🤘🏿	duivelshorens donkere huidskleur
+🤙	bel me-gebaar
 🤙🏻	bel me-gebaar lichte huidskleur
 🤙🏼	bel me-gebaar lichtgetinte huidskleur
 🤙🏽	bel me-gebaar getinte huidskleur
 🤙🏾	bel me-gebaar donkergetinte huidskleur
 🤙🏿	bel me-gebaar donkere huidskleur
+🤚	achterkant van opgeheven hand
 🤚🏻	achterkant van opgeheven hand lichte huidskleur
 🤚🏼	achterkant van opgeheven hand lichtgetinte huidskleur
 🤚🏽	achterkant van opgeheven hand getinte huidskleur
 🤚🏾	achterkant van opgeheven hand donkergetinte huidskleur
 🤚🏿	achterkant van opgeheven hand donkere huidskleur
+🤛	naar links gerichte vuist
 🤛🏻	naar links gerichte vuist lichte huidskleur
 🤛🏼	naar links gerichte vuist lichtgetinte huidskleur
 🤛🏽	naar links gerichte vuist getinte huidskleur
 🤛🏾	naar links gerichte vuist donkergetinte huidskleur
 🤛🏿	naar links gerichte vuist donkere huidskleur
+🤜	naar rechts gerichte vuist
 🤜🏻	naar rechts gerichte vuist lichte huidskleur
 🤜🏼	naar rechts gerichte vuist lichtgetinte huidskleur
 🤜🏽	naar rechts gerichte vuist getinte huidskleur
 🤜🏾	naar rechts gerichte vuist donkergetinte huidskleur
 🤜🏿	naar rechts gerichte vuist donkere huidskleur
+🤝	handdruk
 🤝🏻	handdruk lichte huidskleur
 🤝🏼	handdruk lichtgetinte huidskleur
 🤝🏽	handdruk getinte huidskleur
 🤝🏾	handdruk donkergetinte huidskleur
 🤝🏿	handdruk donkere huidskleur
+🤞	gekruiste vingers
 🤞🏻	gekruiste vingers lichte huidskleur
 🤞🏼	gekruiste vingers lichtgetinte huidskleur
 🤞🏽	gekruiste vingers getinte huidskleur
 🤞🏾	gekruiste vingers donkergetinte huidskleur
 🤞🏿	gekruiste vingers donkere huidskleur
+🤟	ik-hou-van-je-gebaar
 🤟🏻	ik-hou-van-je-gebaar lichte huidskleur
 🤟🏼	ik-hou-van-je-gebaar lichtgetinte huidskleur
 🤟🏽	ik-hou-van-je-gebaar getinte huidskleur
 🤟🏾	ik-hou-van-je-gebaar donkergetinte huidskleur
 🤟🏿	ik-hou-van-je-gebaar donkere huidskleur
+🤠	gezicht met cowboyhoed
+🤡	clownsgezicht
+🤢	misselijk gezicht
+🤣	gezicht dat op de grond rolt van het lachen
+🤤	kwijlend gezicht
+🤥	liegend gezicht
+🤦	persoon die het gezicht met de hand bedekt
 🤦‍♀	vrouw die het gezicht met de hand bedekt
 🤦‍♂	man die het gezicht met de hand bedekt
 🤦🏻	persoon die het gezicht met de hand bedekt lichte huidskleur
@@ -3007,31 +3060,46 @@ $textwords
 🤦🏿	persoon die het gezicht met de hand bedekt donkere huidskleur
 🤦🏿‍♀	vrouw die het gezicht met de hand bedekt donkere huidskleur
 🤦🏿‍♂	man die het gezicht met de hand bedekt donkere huidskleur
+🤧	niezend gezicht
+🤨	gezicht met opgeheven wenkbrauw
+🤩	sterren in de ogen
+🤪	gek gezicht
+🤫	gezicht dat tot stilte maant
+🤬	gezicht met symbolen op mond
+🤭	gezicht met hand over de mond
+🤮	brakend gezicht
+🤯	ontploffend hoofd
+🤰	zwangere vrouw
 🤰🏻	zwangere vrouw lichte huidskleur
 🤰🏼	zwangere vrouw lichtgetinte huidskleur
 🤰🏽	zwangere vrouw getinte huidskleur
 🤰🏾	zwangere vrouw donkergetinte huidskleur
 🤰🏿	zwangere vrouw donkere huidskleur
+🤱	borstvoeding
 🤱🏻	borstvoeding lichte huidskleur
 🤱🏼	borstvoeding lichtgetinte huidskleur
 🤱🏽	borstvoeding getinte huidskleur
 🤱🏾	borstvoeding donkergetinte huidskleur
 🤱🏿	borstvoeding donkere huidskleur
+🤲	beide handpalmen omhoog
 🤲🏻	beide handpalmen omhoog lichte huidskleur
 🤲🏼	beide handpalmen omhoog lichtgetinte huidskleur
 🤲🏽	beide handpalmen omhoog getinte huidskleur
 🤲🏾	beide handpalmen omhoog donkergetinte huidskleur
 🤲🏿	beide handpalmen omhoog donkere huidskleur
+🤳	selfie
 🤳🏻	selfie lichte huidskleur
 🤳🏼	selfie lichtgetinte huidskleur
 🤳🏽	selfie getinte huidskleur
 🤳🏾	selfie donkergetinte huidskleur
 🤳🏿	selfie donkere huidskleur
+🤴	prins
 🤴🏻	prins lichte huidskleur
 🤴🏼	prins lichtgetinte huidskleur
 🤴🏽	prins getinte huidskleur
 🤴🏾	prins donkergetinte huidskleur
 🤴🏿	prins donkere huidskleur
+🤵	persoon in smoking
 🤵‍♀	vrouw in smoking
 🤵‍♂	man in smoking
 🤵🏻	persoon in smoking lichte huidskleur
@@ -3049,11 +3117,13 @@ $textwords
 🤵🏿	persoon in smoking donkere huidskleur
 🤵🏿‍♀	vrouw in smoking donkere huidskleur
 🤵🏿‍♂	man in smoking donkere huidskleur
+🤶	kerstvrouw
 🤶🏻	kerstvrouw lichte huidskleur
 🤶🏼	kerstvrouw lichtgetinte huidskleur
 🤶🏽	kerstvrouw getinte huidskleur
 🤶🏾	kerstvrouw donkergetinte huidskleur
 🤶🏿	kerstvrouw donkere huidskleur
+🤷	persoon die schouders ophaalt
 🤷‍♀	vrouw die schouders ophaalt
 🤷‍♂	man die schouders ophaalt
 🤷🏻	persoon die schouders ophaalt lichte huidskleur
@@ -3071,6 +3141,7 @@ $textwords
 🤷🏿	persoon die schouders ophaalt donkere huidskleur
 🤷🏿‍♀	vrouw die schouders ophaalt donkere huidskleur
 🤷🏿‍♂	man die schouders ophaalt donkere huidskleur
+🤸	persoon die een radslag doet
 🤸‍♀	vrouw die een radslag doet
 🤸‍♂	man die een radslag doet
 🤸🏻	persoon die een radslag doet lichte huidskleur
@@ -3088,6 +3159,7 @@ $textwords
 🤸🏿	persoon die een radslag doet donkere huidskleur
 🤸🏿‍♀	vrouw die een radslag doet donkere huidskleur
 🤸🏿‍♂	man die een radslag doet donkere huidskleur
+🤹	persoon die jongleert
 🤹‍♀	vrouw die jongleert
 🤹‍♂	man die jongleert
 🤹🏻	persoon die jongleert lichte huidskleur
@@ -3105,6 +3177,8 @@ $textwords
 🤹🏿	persoon die jongleert donkere huidskleur
 🤹🏿‍♀	vrouw die jongleert donkere huidskleur
 🤹🏿‍♂	man die jongleert donkere huidskleur
+🤺	schermer
+🤼	personen die worstelen
 🤼‍♀	worstelende vrouwen
 🤼‍♂	worstelende mannen
 🤼🏻	personen die worstelen lichte huidskleur
@@ -3122,6 +3196,7 @@ $textwords
 🤼🏿	personen die worstelen donkere huidskleur
 🤼🏿‍♀	worstelende vrouwen donkere huidskleur
 🤼🏿‍♂	worstelende mannen donkere huidskleur
+🤽	persoon die waterpolo speelt
 🤽‍♀	vrouw die waterpolo speelt
 🤽‍♂	man die waterpolo speelt
 🤽🏻	persoon die waterpolo speelt lichte huidskleur
@@ -3139,6 +3214,7 @@ $textwords
 🤽🏿	persoon die waterpolo speelt donkere huidskleur
 🤽🏿‍♀	vrouw die waterpolo speelt donkere huidskleur
 🤽🏿‍♂	man die waterpolo speelt donkere huidskleur
+🤾	persoon die handbal speelt
 🤾‍♀	vrouw die handbal speelt
 🤾‍♂	man die handbal speelt
 🤾🏻	persoon die handbal speelt lichte huidskleur
@@ -3156,26 +3232,142 @@ $textwords
 🤾🏿	persoon die handbal speelt donkere huidskleur
 🤾🏿‍♀	vrouw die handbal speelt donkere huidskleur
 🤾🏿‍♂	man die handbal speelt donkere huidskleur
+🤿	duikbril
+🥀	verwelkte bloem
+🥁	trommel
+🥂	klinkende glazen
+🥃	tumblerglas
+🥄	lepel
+🥅	doelnet
+🥇	medaille 1e plaats
+🥈	medaille 2e plaats
+🥉	medaille 3e plaats
+🥊	bokshandschoen
+🥋	pak voor vechtsporten
+🥌	curlingsteen
+🥍	lacrosse
+🥎	softbal
+🥏	frisbee
+🥐	croissant
+🥑	avocado
+🥒	komkommer
+🥓	bacon
+🥔	aardappel
+🥕	wortel
+🥖	stokbrood
+🥗	groene salade
+🥘	paellapan
+🥙	gevuld pitabroodje
+🥚	ei
+🥛	glas melk
+🥜	pinda’s
+🥝	kiwi
+🥞	pannenkoeken
+🥟	knoedel
+🥠	gelukskoekje
+🥡	afhaalmaaltijd
+🥢	chopsticks
+🥣	kom met lepel
+🥤	beker met rietje
+🥥	kokosnoot
+🥦	broccoli
+🥧	taart
+🥨	pretzel
+🥩	vlees
+🥪	boterham
+🥫	blikvoedsel
+🥬	bladgroente
+🥭	mango
+🥮	maancake
+🥯	bagel
+🥰	lachend gezicht met hartjes
+🥱	gapend gezicht
+🥲	lachend gezicht met traan
+🥳	feestend gezicht
+🥴	wazig gezicht
+🥵	heet gezicht
+🥶	koud gezicht
+🥷	ninja
 🥷🏻	ninja lichte huidskleur
 🥷🏼	ninja lichtgetinte huidskleur
 🥷🏽	ninja getinte huidskleur
 🥷🏾	ninja donkergetinte huidskleur
 🥷🏿	ninja donkere huidskleur
+🥸	vermomd gezicht
+🥹	gezicht dat tranen tegenhoudt
+🥺	smekend gezicht
+🥻	sari
+🥼	labjas
+🥽	oogscherm
+🥾	wandelschoen
+🥿	platte schoen
 🦀	krab
 🦁	leeuw
 🦂	schorpioen
 🦃	kalkoen
 🦄	eenhoorn
+🦅	adelaar
+🦆	eend
+🦇	vleermuis
+🦈	haai
+🦉	uil
+🦊	vos
+🦋	vlinder
+🦌	hert
+🦍	gorilla
+🦎	hagedis
+🦏	neushoorn
+🦐	garnaal
+🦑	inktvis
+🦒	giraffe
+🦓	zebra
+🦔	egel
+🦕	sauropode
+🦖	T-Rex
+🦗	krekel
+🦘	kangoeroe
+🦙	lama
+🦚	pauw
+🦛	nijlpaard
+🦜	papegaai
+🦝	wasbeer
+🦞	kreeft
+🦟	mug
+🦠	microbe
+🦡	das
+🦢	zwaan
+🦣	mammoet
+🦤	dodo
+🦥	luiaard
+🦦	otter
+🦧	orang-oetang
+🦨	stinkdier
+🦩	flamingo
+🦪	oester
+🦫	bever
+🦬	bizon
+🦭	zeehond
+🦮	blindengeleidehond
+🦯	taststok
+🦰	rood haar
+🦱	krullend haar
+🦲	kaal
+🦳	wit haar
+🦴	bot
+🦵	been
 🦵🏻	been lichte huidskleur
 🦵🏼	been lichtgetinte huidskleur
 🦵🏽	been getinte huidskleur
 🦵🏾	been donkergetinte huidskleur
 🦵🏿	been donkere huidskleur
+🦶	voet
 🦶🏻	voet lichte huidskleur
 🦶🏼	voet lichtgetinte huidskleur
 🦶🏽	voet getinte huidskleur
 🦶🏾	voet donkergetinte huidskleur
 🦶🏿	voet donkere huidskleur
+🦷	tand
+🦸	superheld
 🦸‍♀	vrouwelijke superheld
 🦸‍♂	mannelijke superheld
 🦸🏻	superheld lichte huidskleur
@@ -3193,6 +3385,7 @@ $textwords
 🦸🏿	superheld donkere huidskleur
 🦸🏿‍♀	vrouwelijke superheld donkere huidskleur
 🦸🏿‍♂	mannelijke superheld donkere huidskleur
+🦹	superschurk
 🦹‍♀	vrouwelijke superschurk
 🦹‍♂	mannelijke superschurk
 🦹🏻	superschurk lichte huidskleur
@@ -3210,12 +3403,31 @@ $textwords
 🦹🏿	superschurk donkere huidskleur
 🦹🏿‍♀	vrouwelijke superschurk donkere huidskleur
 🦹🏿‍♂	mannelijke superschurk donkere huidskleur
+🦺	veiligheidsvest
+🦻	oor met gehoorapparaat
 🦻🏻	oor met gehoorapparaat lichte huidskleur
 🦻🏼	oor met gehoorapparaat lichtgetinte huidskleur
 🦻🏽	oor met gehoorapparaat getinte huidskleur
 🦻🏾	oor met gehoorapparaat donkergetinte huidskleur
 🦻🏿	oor met gehoorapparaat donkere huidskleur
+🦼	elektrische rolstoel
+🦽	rolstoel
+🦾	armprothese
+🦿	beenprothese
 🧀	stuk kaas
+🧁	cupcake
+🧂	zout
+🧃	pakje drinken
+🧄	knoflook
+🧅	ui
+🧆	falafel
+🧇	wafel
+🧈	boter
+🧉	maté
+🧊	ijsklontje
+🧋	bubbelthee
+🧌	trol
+🧍	staande persoon
 🧍‍♀	staande vrouw
 🧍‍♂	staande man
 🧍🏻	staande persoon lichte huidskleur
@@ -3233,6 +3445,7 @@ $textwords
 🧍🏿	staande persoon donkere huidskleur
 🧍🏿‍♀	staande vrouw donkere huidskleur
 🧍🏿‍♂	staande man donkere huidskleur
+🧎	knielende persoon
 🧎‍➡	knielende persoon naar rechts gericht
 🧎‍♀	knielende vrouw
 🧎‍♀‍➡	knielende vrouw naar rechts gericht
@@ -3268,6 +3481,7 @@ $textwords
 🧎🏿‍♀‍➡	knielende vrouw donkere huidskleur naar rechts gericht
 🧎🏿‍♂	knielende man donkere huidskleur
 🧎🏿‍♂‍➡	knielende man donkere huidskleur naar rechts gericht
+🧏	doof persoon
 🧏‍♀	dove vrouw
 🧏‍♂	dove man
 🧏🏻	doof persoon lichte huidskleur
@@ -3285,6 +3499,8 @@ $textwords
 🧏🏿	doof persoon donkere huidskleur
 🧏🏿‍♀	dove vrouw donkere huidskleur
 🧏🏿‍♂	dove man donkere huidskleur
+🧐	gezicht met monocle
+🧑	volwassene
 🧑‍✈	piloot
 🧑‍⚕	gezondheidsmedewerker
 🧑‍⚖	rechter
@@ -3574,16 +3790,19 @@ $textwords
 🧑‍🧒	gezin volwassene kind
 🧑‍🧒‍🧒	gezin volwassene kind kind
 🧑‍🩰	balletdanser
+🧒	kind
 🧒🏻	kind lichte huidskleur
 🧒🏼	kind lichtgetinte huidskleur
 🧒🏽	kind getinte huidskleur
 🧒🏾	kind donkergetinte huidskleur
 🧒🏿	kind donkere huidskleur
+🧓	oudere persoon
 🧓🏻	oudere persoon lichte huidskleur
 🧓🏼	oudere persoon lichtgetinte huidskleur
 🧓🏽	oudere persoon getinte huidskleur
 🧓🏾	oudere persoon donkergetinte huidskleur
 🧓🏿	oudere persoon donkere huidskleur
+🧔	persoon baard
 🧔‍♀	vrouw baard
 🧔‍♂	man baard
 🧔🏻	persoon lichte huidskleur baard
@@ -3601,11 +3820,13 @@ $textwords
 🧔🏿	persoon donkere huidskleur baard
 🧔🏿‍♀	vrouw donkere huidskleur baard
 🧔🏿‍♂	man donkere huidskleur baard
+🧕	vrouw met hoofddoek
 🧕🏻	vrouw met hoofddoek lichte huidskleur
 🧕🏼	vrouw met hoofddoek lichtgetinte huidskleur
 🧕🏽	vrouw met hoofddoek getinte huidskleur
 🧕🏾	vrouw met hoofddoek donkergetinte huidskleur
 🧕🏿	vrouw met hoofddoek donkere huidskleur
+🧖	persoon in ruimte vol stoom
 🧖‍♀	vrouw in ruimte vol stoom
 🧖‍♂	man in ruimte vol stoom
 🧖🏻	persoon in ruimte vol stoom lichte huidskleur
@@ -3623,6 +3844,7 @@ $textwords
 🧖🏿	persoon in ruimte vol stoom donkere huidskleur
 🧖🏿‍♀	vrouw in ruimte vol stoom donkere huidskleur
 🧖🏿‍♂	man in ruimte vol stoom donkere huidskleur
+🧗	klimmende persoon
 🧗‍♀	klimmende vrouw
 🧗‍♂	klimmende man
 🧗🏻	klimmende persoon lichte huidskleur
@@ -3640,6 +3862,7 @@ $textwords
 🧗🏿	klimmende persoon donkere huidskleur
 🧗🏿‍♀	klimmende vrouw donkere huidskleur
 🧗🏿‍♂	klimmende man donkere huidskleur
+🧘	persoon in lotushouding
 🧘‍♀	vrouw in lotushouding
 🧘‍♂	man in lotushouding
 🧘🏻	persoon in lotushouding lichte huidskleur
@@ -3657,6 +3880,7 @@ $textwords
 🧘🏿	persoon in lotushouding donkere huidskleur
 🧘🏿‍♀	vrouw in lotushouding donkere huidskleur
 🧘🏿‍♂	man in lotushouding donkere huidskleur
+🧙	magiër
 🧙‍♀	vrouwelijke magiër
 🧙‍♂	mannelijke magiër
 🧙🏻	magiër lichte huidskleur
@@ -3674,6 +3898,7 @@ $textwords
 🧙🏿	magiër donkere huidskleur
 🧙🏿‍♀	vrouwelijke magiër donkere huidskleur
 🧙🏿‍♂	mannelijke magiër donkere huidskleur
+🧚	elfje
 🧚‍♀	vrouwelijk elfje
 🧚‍♂	mannelijk elfje
 🧚🏻	elfje lichte huidskleur
@@ -3691,6 +3916,7 @@ $textwords
 🧚🏿	elfje donkere huidskleur
 🧚🏿‍♀	vrouwelijk elfje donkere huidskleur
 🧚🏿‍♂	mannelijk elfje donkere huidskleur
+🧛	vampier
 🧛‍♀	vrouwelijke vampier
 🧛‍♂	mannelijke vampier
 🧛🏻	vampier lichte huidskleur
@@ -3708,6 +3934,7 @@ $textwords
 🧛🏿	vampier donkere huidskleur
 🧛🏿‍♀	vrouwelijke vampier donkere huidskleur
 🧛🏿‍♂	mannelijke vampier donkere huidskleur
+🧜	zeemeermin
 🧜‍♀	sirene
 🧜‍♂	zeemeerman
 🧜🏻	zeemeermin lichte huidskleur
@@ -3725,6 +3952,7 @@ $textwords
 🧜🏿	zeemeermin donkere huidskleur
 🧜🏿‍♀	sirene donkere huidskleur
 🧜🏿‍♂	zeemeerman donkere huidskleur
+🧝	elf
 🧝‍♀	vrouwelijke elf
 🧝‍♂	mannelijke elf
 🧝🏻	elf lichte huidskleur
@@ -3742,30 +3970,183 @@ $textwords
 🧝🏿	elf donkere huidskleur
 🧝🏿‍♀	vrouwelijke elf donkere huidskleur
 🧝🏿‍♂	mannelijke elf donkere huidskleur
+🧞	geest in de fles
 🧞‍♀	vrouwelijke geest in de fles
 🧞‍♂	mannelijke geest in de fles
+🧟	zombie
 🧟‍♀	vrouwelijke zombie
 🧟‍♂	mannelijke zombie
+🧠	brein
+🧡	oranje hart
+🧢	pet
+🧣	sjaal
+🧤	handschoenen
+🧥	jas
+🧦	sokken
+🧧	rode envelop
+🧨	rotje
+🧩	puzzelstukje
+🧪	reageerbuis
+🧫	petrischaal
+🧬	DNA
+🧭	kompas
+🧮	abacus
+🧯	brandblusapparaat
+🧰	gereedschapskist
+🧱	baksteen
+🧲	magneet
+🧳	bagage
+🧴	lotionfles
+🧵	garen
+🧶	wol
+🧷	veiligheidsspeld
+🧸	teddybeer
+🧹	bezem
+🧺	mand
+🧻	rol papier
+🧼	zeep
+🧽	spons
+🧾	kassabon
+🧿	Nazar-amulet
+🩰	balletschoenen
+🩱	badpak
+🩲	slip
+🩳	korte broek
+🩴	teenslipper
+🩵	lichtblauw hart
+🩶	grijs hart
+🩷	roze hart
+🩸	bloeddruppel
+🩹	pleister
+🩺	stethoscoop
+🩻	röntgenfoto
+🩼	kruk
+🪀	jojo
+🪁	vlieger
+🪂	parachute
+🪃	boemerang
+🪄	toverstok
+🪅	piñata
+🪆	matroesjka
+🪇	sambaballen
+🪈	fluit
+🪉	harp
+🪊	trombone
+🪋	meteoor
+🪌	gum
+🪍	net met steel
+🪎	schatkist
+🪏	schop
+🪐	planeet met ringen
+🪑	hoge stoel
+🪒	scheermes
+🪓	bijl
+🪔	diya-lamp
+🪕	banjo
+🪖	legerhelm
+🪗	accordeon
+🪘	hoge trom
+🪙	munt
+🪚	houtzaag
+🪛	schroevendraaier
+🪜	ladder
+🪝	haak
+🪞	spiegel
+🪟	raam
+🪠	ontstopper
+🪡	naald
+🪢	knoop
+🪣	emmer
+🪤	muizenval
+🪥	tandenborstel
+🪦	grafsteen
+🪧	plakkaat
+🪨	rots
+🪩	spiegelbal
+🪪	legitimatiebewijs
+🪫	batterij bijna leeg
+🪬	hamsa
+🪭	opvouwbare waaier
+🪮	haarkam
+🪯	khanda
+🪰	vlieg
+🪱	worm
+🪲	kever
+🪳	kakkerlak
+🪴	potplant
+🪵	hout
+🪶	veer
+🪷	lotus
+🪸	koraal
+🪹	leeg nest
+🪺	nest met eieren
+🪻	hyacint
+🪼	kwal
+🪽	vleugel
+🪾	boom zonder bladeren
+🪿	gans
+🫀	hart
+🫁	longen
+🫂	personen in een omhelzing
+🫃	zwangere man
 🫃🏻	zwangere man lichte huidskleur
 🫃🏼	zwangere man lichtgetinte huidskleur
 🫃🏽	zwangere man getinte huidskleur
 🫃🏾	zwangere man donkergetinte huidskleur
 🫃🏿	zwangere man donkere huidskleur
+🫄	zwanger persoon
 🫄🏻	zwanger persoon lichte huidskleur
 🫄🏼	zwanger persoon lichtgetinte huidskleur
 🫄🏽	zwanger persoon getinte huidskleur
 🫄🏾	zwanger persoon donkergetinte huidskleur
 🫄🏿	zwanger persoon donkere huidskleur
+🫅	persoon met kroon
 🫅🏻	persoon met kroon lichte huidskleur
 🫅🏼	persoon met kroon lichtgetinte huidskleur
 🫅🏽	persoon met kroon getinte huidskleur
 🫅🏾	persoon met kroon donkergetinte huidskleur
 🫅🏿	persoon met kroon donkere huidskleur
+🫆	vingerafdruk
+🫈	harig wezen
+🫌	monarchvlinder
+🫍	orka
+🫎	eland
+🫏	ezel
+🫐	bosbessen
+🫑	paprika
+🫒	olijf
+🫓	platbrood
+🫔	tamale
+🫕	fondue
+🫖	theepot
+🫗	vloeistof uitgieten
+🫘	bonen
+🫙	pot
+🫚	gemberwortel
+🫛	erwtendop
+🫜	knol
+🫝	augurk
+🫟	Gespat
+🫠	smeltend gezicht
+🫡	saluerend gezicht
+🫢	gezicht met open ogen en hand voor mond
+🫣	gezicht met glurend oog
+🫤	gezicht met schuine mond
+🫥	gezicht in stippellijn
+🫦	mond die op lip bijt
+🫧	zeepbellen
+🫨	schuddend gezicht
+🫩	gezicht met wallen onder de ogen
+🫪	verwrongen gezicht
+🫫	barstend gezicht
+🫯	vechtwolk
+🫰	hand met wijsvinger en duim gekruist
 🫰🏻	hand met wijsvinger en duim gekruist lichte huidskleur
 🫰🏼	hand met wijsvinger en duim gekruist lichtgetinte huidskleur
 🫰🏽	hand met wijsvinger en duim gekruist getinte huidskleur
 🫰🏾	hand met wijsvinger en duim gekruist donkergetinte huidskleur
 🫰🏿	hand met wijsvinger en duim gekruist donkere huidskleur
+🫱	hand naar rechts
 🫱🏻	hand naar rechts lichte huidskleur
 🫱🏻‍🫲🏼	handdruk lichte huidskleur lichtgetinte huidskleur
 🫱🏻‍🫲🏽	handdruk lichte huidskleur getinte huidskleur
@@ -3791,46 +4172,55 @@ $textwords
 🫱🏿‍🫲🏼	handdruk donkere huidskleur lichtgetinte huidskleur
 🫱🏿‍🫲🏽	handdruk donkere huidskleur getinte huidskleur
 🫱🏿‍🫲🏾	handdruk donkere huidskleur donkergetinte huidskleur
+🫲	hand naar links
 🫲🏻	hand naar links lichte huidskleur
 🫲🏼	hand naar links lichtgetinte huidskleur
 🫲🏽	hand naar links getinte huidskleur
 🫲🏾	hand naar links donkergetinte huidskleur
 🫲🏿	hand naar links donkere huidskleur
+🫳	handpalm omlaag
 🫳🏻	handpalm omlaag lichte huidskleur
 🫳🏼	handpalm omlaag lichtgetinte huidskleur
 🫳🏽	handpalm omlaag getinte huidskleur
 🫳🏾	handpalm omlaag donkergetinte huidskleur
 🫳🏿	handpalm omlaag donkere huidskleur
+🫴	handpalm omhoog
 🫴🏻	handpalm omhoog lichte huidskleur
 🫴🏼	handpalm omhoog lichtgetinte huidskleur
 🫴🏽	handpalm omhoog getinte huidskleur
 🫴🏾	handpalm omhoog donkergetinte huidskleur
 🫴🏿	handpalm omhoog donkere huidskleur
+🫵	wijsvinger die naar de kijker wijst
 🫵🏻	wijsvinger die naar de kijker wijst lichte huidskleur
 🫵🏼	wijsvinger die naar de kijker wijst lichtgetinte huidskleur
 🫵🏽	wijsvinger die naar de kijker wijst getinte huidskleur
 🫵🏾	wijsvinger die naar de kijker wijst donkergetinte huidskleur
 🫵🏿	wijsvinger die naar de kijker wijst donkere huidskleur
+🫶	handen in de vorm van een hart
 🫶🏻	handen in de vorm van een hart lichte huidskleur
 🫶🏼	handen in de vorm van een hart lichtgetinte huidskleur
 🫶🏽	handen in de vorm van een hart getinte huidskleur
 🫶🏾	handen in de vorm van een hart donkergetinte huidskleur
 🫶🏿	handen in de vorm van een hart donkere huidskleur
+🫷	hand die naar links duwt
 🫷🏻	hand die naar links duwt lichte huidskleur
 🫷🏼	hand die naar links duwt lichtgetinte huidskleur
 🫷🏽	hand die naar links duwt getinte huidskleur
 🫷🏾	hand die naar links duwt donkergetinte huidskleur
 🫷🏿	hand die naar links duwt donkere huidskleur
+🫸	hand die naar rechts duwt
 🫸🏻	hand die naar rechts duwt lichte huidskleur
 🫸🏼	hand die naar rechts duwt lichtgetinte huidskleur
 🫸🏽	hand die naar rechts duwt getinte huidskleur
 🫸🏾	hand die naar rechts duwt donkergetinte huidskleur
 🫸🏿	hand die naar rechts duwt donkere huidskleur
+🫹	duim naar links
 🫹🏻	duim naar links lichte huidskleur
 🫹🏼	duim naar links lichtgetinte huidskleur
 🫹🏽	duim naar links getinte huidskleur
 🫹🏾	duim naar links donkergetinte huidskleur
 🫹🏿	duim naar links donkere huidskleur
+🫺	duim naar rechts
 🫺🏻	duim naar rechts lichte huidskleur
 🫺🏼	duim naar rechts lichtgetinte huidskleur
 🫺🏽	duim naar rechts getinte huidskleur

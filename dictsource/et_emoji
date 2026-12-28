@@ -2498,6 +2498,7 @@ $textwords
 🕷	ämblik
 🕸	ämblikuvõrk
 🕹	juhtpult
+🕺	tantsiv mees
 🕺🏻	tantsiv mees hele nahatoon
 🕺🏼	tantsiv mees keskmiselt hele nahatoon
 🕺🏽	tantsiv mees keskmine nahatoon
@@ -2526,6 +2527,7 @@ $textwords
 🖖🏽	vulcanite tervitus keskmine nahatoon
 🖖🏾	vulcanite tervitus keskmiselt tume nahatoon
 🖖🏿	vulcanite tervitus tume nahatoon
+🖤	must süda
 🖥	lauaarvuti
 🖨	printer
 🖱	arvutihiir
@@ -2920,6 +2922,17 @@ $textwords
 🛎	märgukell
 🛏	voodi
 🛐	pühakoda
+🛑	stoppmärk
+🛒	ostukäru
+🛕	hinduistlik tempel
+🛖	hütt
+🛗	lift
+🛘	maalihe
+🛙	tuletorn
+🛜	juhtmevaba
+🛝	liumägi
+🛞	ratas
+🛟	päästerõngas
 🛠	haamer ja mutrivõti
 🛡	kilp
 🛢	õlitünn
@@ -2931,11 +2944,37 @@ $textwords
 🛬	maanduv lennuk
 🛰	satelliit
 🛳	reisilaev
+🛴	tõukeratas
+🛵	motoroller
+🛶	kanuu
+🛷	kelk
+🛸	lendav taldrik
+🛹	rula
+🛺	autorikša
+🛻	pikap
+🛼	rulluisk
+🟠	oranž ring
+🟡	kollane ring
+🟢	roheline ring
+🟣	lilla ring
+🟤	pruun ring
+🟥	punane ruut
+🟦	sinine ruut
+🟧	oranž ruut
+🟨	kollane ruut
+🟩	roheline ruut
+🟪	lilla ruut
+🟫	pruun ruut
+🟰	tugev võrdusmärk
+🤌	kokkusurutud sõrmed
 🤌🏻	kokkusurutud sõrmed hele nahatoon
 🤌🏼	kokkusurutud sõrmed keskmiselt hele nahatoon
 🤌🏽	kokkusurutud sõrmed keskmine nahatoon
 🤌🏾	kokkusurutud sõrmed keskmiselt tume nahatoon
 🤌🏿	kokkusurutud sõrmed tume nahatoon
+🤍	valge süda
+🤎	pruun süda
+🤏	näpistav käsi
 🤏🏻	näpistav käsi hele nahatoon
 🤏🏼	näpistav käsi keskmiselt hele nahatoon
 🤏🏽	näpistav käsi keskmine nahatoon
@@ -2955,41 +2994,55 @@ $textwords
 🤘🏽	sarvede märk keskmine nahatoon
 🤘🏾	sarvede märk keskmiselt tume nahatoon
 🤘🏿	sarvede märk tume nahatoon
+🤙	helista mulle
 🤙🏻	helista mulle hele nahatoon
 🤙🏼	helista mulle keskmiselt hele nahatoon
 🤙🏽	helista mulle keskmine nahatoon
 🤙🏾	helista mulle keskmiselt tume nahatoon
 🤙🏿	helista mulle tume nahatoon
+🤚	tõstetud käsi
 🤚🏻	tõstetud käsi hele nahatoon
 🤚🏼	tõstetud käsi keskmiselt hele nahatoon
 🤚🏽	tõstetud käsi keskmine nahatoon
 🤚🏾	tõstetud käsi keskmiselt tume nahatoon
 🤚🏿	tõstetud käsi tume nahatoon
+🤛	vasakule suunatud rusikas
 🤛🏻	vasakule suunatud rusikas hele nahatoon
 🤛🏼	vasakule suunatud rusikas keskmiselt hele nahatoon
 🤛🏽	vasakule suunatud rusikas keskmine nahatoon
 🤛🏾	vasakule suunatud rusikas keskmiselt tume nahatoon
 🤛🏿	vasakule suunatud rusikas tume nahatoon
+🤜	paremale suunatud rusikas
 🤜🏻	paremale suunatud rusikas hele nahatoon
 🤜🏼	paremale suunatud rusikas keskmiselt hele nahatoon
 🤜🏽	paremale suunatud rusikas keskmine nahatoon
 🤜🏾	paremale suunatud rusikas keskmiselt tume nahatoon
 🤜🏿	paremale suunatud rusikas tume nahatoon
+🤝	käepigistus
 🤝🏻	käepigistus hele nahatoon
 🤝🏼	käepigistus keskmiselt hele nahatoon
 🤝🏽	käepigistus keskmine nahatoon
 🤝🏾	käepigistus keskmiselt tume nahatoon
 🤝🏿	käepigistus tume nahatoon
+🤞	sõrmed risti
 🤞🏻	sõrmed risti hele nahatoon
 🤞🏼	sõrmed risti keskmiselt hele nahatoon
 🤞🏽	sõrmed risti keskmine nahatoon
 🤞🏾	sõrmed risti keskmiselt tume nahatoon
 🤞🏿	sõrmed risti tume nahatoon
+🤟	armastust väljendav žest
 🤟🏻	armastust väljendav žest hele nahatoon
 🤟🏼	armastust väljendav žest keskmiselt hele nahatoon
 🤟🏽	armastust väljendav žest keskmine nahatoon
 🤟🏾	armastust väljendav žest keskmiselt tume nahatoon
 🤟🏿	armastust väljendav žest tume nahatoon
+🤠	kauboimütsiga nägu
+🤡	klouninägu
+🤢	iiveldust tundev nägu
+🤣	naerust kõveras
+🤤	ilastav nägu
+🤥	valetav nägu
+🤦	meeleheide
 🤦‍♀	käega vastu pead lööv naine
 🤦‍♂	käega vastu pead lööv mees
 🤦🏻	meeleheide hele nahatoon
@@ -3007,31 +3060,46 @@ $textwords
 🤦🏿	meeleheide tume nahatoon
 🤦🏿‍♀	käega vastu pead lööv naine tume nahatoon
 🤦🏿‍♂	käega vastu pead lööv mees tume nahatoon
+🤧	aevastav nägu
+🤨	kergitatud kulmudega nägu
+🤩	staariga silmitsi
+🤪	pöörase ilmega nägu
+🤫	sõrme suul hoidev nägu
+🤬	suul olevate sümbolitega nägu
+🤭	kätt suul hoidev nägu
+🤮	oksendav nägu
+🤯	plahvatav pea
+🤰	rase naine
 🤰🏻	rase naine hele nahatoon
 🤰🏼	rase naine keskmiselt hele nahatoon
 🤰🏽	rase naine keskmine nahatoon
 🤰🏾	rase naine keskmiselt tume nahatoon
 🤰🏿	rase naine tume nahatoon
+🤱	rinnaga toitmine
 🤱🏻	rinnaga toitmine hele nahatoon
 🤱🏼	rinnaga toitmine keskmiselt hele nahatoon
 🤱🏽	rinnaga toitmine keskmine nahatoon
 🤱🏾	rinnaga toitmine keskmiselt tume nahatoon
 🤱🏿	rinnaga toitmine tume nahatoon
+🤲	peopesad üleval koos
 🤲🏻	peopesad üleval koos hele nahatoon
 🤲🏼	peopesad üleval koos keskmiselt hele nahatoon
 🤲🏽	peopesad üleval koos keskmine nahatoon
 🤲🏾	peopesad üleval koos keskmiselt tume nahatoon
 🤲🏿	peopesad üleval koos tume nahatoon
+🤳	selfi
 🤳🏻	selfi hele nahatoon
 🤳🏼	selfi keskmiselt hele nahatoon
 🤳🏽	selfi keskmine nahatoon
 🤳🏾	selfi keskmiselt tume nahatoon
 🤳🏿	selfi tume nahatoon
+🤴	prints
 🤴🏻	prints hele nahatoon
 🤴🏼	prints keskmiselt hele nahatoon
 🤴🏽	prints keskmine nahatoon
 🤴🏾	prints keskmiselt tume nahatoon
 🤴🏿	prints tume nahatoon
+🤵	inimene smokingus
 🤵‍♀	naine smokingus
 🤵‍♂	mees smokingis
 🤵🏻	inimene smokingus hele nahatoon
@@ -3049,11 +3117,13 @@ $textwords
 🤵🏿	inimene smokingus tume nahatoon
 🤵🏿‍♀	naine smokingus tume nahatoon
 🤵🏿‍♂	mees smokingis tume nahatoon
+🤶	jõuluvana abikaasa
 🤶🏻	jõuluvana abikaasa hele nahatoon
 🤶🏼	jõuluvana abikaasa keskmiselt hele nahatoon
 🤶🏽	jõuluvana abikaasa keskmine nahatoon
 🤶🏾	jõuluvana abikaasa keskmiselt tume nahatoon
 🤶🏿	jõuluvana abikaasa tume nahatoon
+🤷	õlakehitus
 🤷‍♀	õlgu kehitav naine
 🤷‍♂	õlgu kehitav mees
 🤷🏻	õlakehitus hele nahatoon
@@ -3071,6 +3141,7 @@ $textwords
 🤷🏿	õlakehitus tume nahatoon
 🤷🏿‍♀	õlgu kehitav naine tume nahatoon
 🤷🏿‍♂	õlgu kehitav mees tume nahatoon
+🤸	hundiratast viskav inimene
 🤸‍♀	hundiratast viskav naine
 🤸‍♂	hundiratast viskav mees
 🤸🏻	hundiratast viskav inimene hele nahatoon
@@ -3088,6 +3159,7 @@ $textwords
 🤸🏿	hundiratast viskav inimene tume nahatoon
 🤸🏿‍♀	hundiratast viskav naine tume nahatoon
 🤸🏿‍♂	hundiratast viskav mees tume nahatoon
+🤹	žonglöör
 🤹‍♀	naisžonglöör
 🤹‍♂	meesžonglöör
 🤹🏻	žonglöör hele nahatoon
@@ -3105,6 +3177,8 @@ $textwords
 🤹🏿	žonglöör tume nahatoon
 🤹🏿‍♀	naisžonglöör tume nahatoon
 🤹🏿‍♂	meesžonglöör tume nahatoon
+🤺	vehkleja
+🤼	maadlejad
 🤼‍♀	maadlevad naised
 🤼‍♂	maadlevad mehed
 🤼🏻	maadlejad hele nahatoon
@@ -3122,6 +3196,7 @@ $textwords
 🤼🏿	maadlejad tume nahatoon
 🤼🏿‍♀	maadlevad naised tume nahatoon
 🤼🏿‍♂	maadlevad mehed tume nahatoon
+🤽	veepalli mängiv inimene
 🤽‍♀	veepalli mängiv naine
 🤽‍♂	veepalli mängiv mees
 🤽🏻	veepalli mängiv inimene hele nahatoon
@@ -3139,6 +3214,7 @@ $textwords
 🤽🏿	veepalli mängiv inimene tume nahatoon
 🤽🏿‍♀	veepalli mängiv naine tume nahatoon
 🤽🏿‍♂	veepalli mängiv mees tume nahatoon
+🤾	käsipalli mängiv inimene
 🤾‍♀	käsipalli mängiv naine
 🤾‍♂	käsipalli mängiv mees
 🤾🏻	käsipalli mängiv inimene hele nahatoon
@@ -3156,26 +3232,142 @@ $textwords
 🤾🏿	käsipalli mängiv inimene tume nahatoon
 🤾🏿‍♀	käsipalli mängiv naine tume nahatoon
 🤾🏿‍♂	käsipalli mängiv mees tume nahatoon
+🤿	sukeldumismask
+🥀	närbunud lill
+🥁	trumm
+🥂	kõlisevad klaasid
+🥃	joogiklaas
+🥄	lusikas
+🥅	väravavõrk
+🥇	kuldmedal
+🥈	hõbemedal
+🥉	pronksmedal
+🥊	poksikinnas
+🥋	võitluskunstide riietus
+🥌	jääkeegli kivi
+🥍	kahvpall
+🥎	pehmepall
+🥏	visketaldrik
+🥐	sarvesai
+🥑	avokaado
+🥒	kurk
+🥓	peekon
+🥔	kartul
+🥕	porgand
+🥖	baguette
+🥗	roheline salat
+🥘	panniroog
+🥙	täidetud pita
+🥚	muna
+🥛	klaas piima
+🥜	maapähklid
+🥝	kiivi
+🥞	pannkoogid
+🥟	pelmeen
+🥠	õnneküpsis
+🥡	kaasamüügikarp
+🥢	söögipulgad
+🥣	lusikaga kauss
+🥤	kõrrega tops
+🥥	kookospähkel
+🥦	brokoli
+🥧	pirukas
+🥨	soolakringel
+🥩	lihalõik
+🥪	võileib
+🥫	toidukonserv
+🥬	lehtköögivili
+🥭	mango
+🥮	kuukook
+🥯	rõngassai
+🥰	naeratav südametega nägu
+🥱	haigutav nägu
+🥲	naeratav pisaraga nägu
+🥳	pidutsev nägu
+🥴	uimane nägu
+🥵	higistav nägu
+🥶	külmunud nägu
+🥷	ninja
 🥷🏻	ninja hele nahatoon
 🥷🏼	ninja keskmiselt hele nahatoon
 🥷🏽	ninja keskmine nahatoon
 🥷🏾	ninja keskmiselt tume nahatoon
 🥷🏿	ninja tume nahatoon
+🥸	maskeeritud nägu
+🥹	pisaraid tagasi hoidev nägu
+🥺	anuv nägu
+🥻	sari
+🥼	laborikittel
+🥽	kaitseprillid
+🥾	matkasaabas
+🥿	madal king
 🦀	krabi
 🦁	lõvi nägu
 🦂	suur skorpion
 🦃	kalkun
 🦄	ükssarvik
+🦅	kotkas
+🦆	part
+🦇	nahkhiir
+🦈	hai
+🦉	öökull
+🦊	rebane
+🦋	liblikas
+🦌	hirv
+🦍	gorilla
+🦎	sisalik
+🦏	ninasarvik
+🦐	krevett
+🦑	kalmaar
+🦒	kaelkirjak
+🦓	sebra
+🦔	siil
+🦕	sauropood
+🦖	türannosaurus
+🦗	kilk
+🦘	känguru
+🦙	laama
+🦚	paabulind
+🦛	jõehobu
+🦜	papagoi
+🦝	pesukaru
+🦞	homaar
+🦟	sääsk
+🦠	mikroob
+🦡	mäger
+🦢	luik
+🦣	mammut
+🦤	dodo
+🦥	laiskloom
+🦦	saarmas
+🦧	orangutan
+🦨	skunk
+🦩	flamingo
+🦪	auster
+🦫	kobras
+🦬	piison
+🦭	hüljes
+🦮	juhtkoer
+🦯	valge kepp
+🦰	punased juuksed
+🦱	lokkis juuksed
+🦲	kiilaspea
+🦳	heledad juuksed
+🦴	kont
+🦵	jalg
 🦵🏻	jalg hele nahatoon
 🦵🏼	jalg keskmiselt hele nahatoon
 🦵🏽	jalg keskmine nahatoon
 🦵🏾	jalg keskmiselt tume nahatoon
 🦵🏿	jalg tume nahatoon
+🦶	jalalaba
 🦶🏻	jalalaba hele nahatoon
 🦶🏼	jalalaba keskmiselt hele nahatoon
 🦶🏽	jalalaba keskmine nahatoon
 🦶🏾	jalalaba keskmiselt tume nahatoon
 🦶🏿	jalalaba tume nahatoon
+🦷	hammas
+🦸	superkangelane
 🦸‍♀	naissuperkangelane
 🦸‍♂	meeskangelane
 🦸🏻	superkangelane hele nahatoon
@@ -3193,6 +3385,7 @@ $textwords
 🦸🏿	superkangelane tume nahatoon
 🦸🏿‍♀	naissuperkangelane tume nahatoon
 🦸🏿‍♂	meeskangelane tume nahatoon
+🦹	superkurikael
 🦹‍♀	naissoost superkurikael
 🦹‍♂	meessoost superkurikael
 🦹🏻	superkurikael hele nahatoon
@@ -3210,12 +3403,31 @@ $textwords
 🦹🏿	superkurikael tume nahatoon
 🦹🏿‍♀	naissoost superkurikael tume nahatoon
 🦹🏿‍♂	meessoost superkurikael tume nahatoon
+🦺	ohutusvest
+🦻	kuuldeaparaadiga kõrv
 🦻🏻	kuuldeaparaadiga kõrv hele nahatoon
 🦻🏼	kuuldeaparaadiga kõrv keskmiselt hele nahatoon
 🦻🏽	kuuldeaparaadiga kõrv keskmine nahatoon
 🦻🏾	kuuldeaparaadiga kõrv keskmiselt tume nahatoon
 🦻🏿	kuuldeaparaadiga kõrv tume nahatoon
+🦼	elektriratastool
+🦽	manuaalratastool
+🦾	mehaaniline käsi
+🦿	mehaaniline jalg
 🧀	juustutükk
+🧁	muffin
+🧂	sool
+🧃	joogipakk
+🧄	küüslauk
+🧅	sibul
+🧆	falafel
+🧇	vahvel
+🧈	või
+🧉	mate
+🧊	jääkuubik
+🧋	pärlitee
+🧌	troll
+🧍	seisev inimene
 🧍‍♀	seisev naine
 🧍‍♂	seisev mees
 🧍🏻	seisev inimene hele nahatoon
@@ -3233,6 +3445,7 @@ $textwords
 🧍🏿	seisev inimene tume nahatoon
 🧍🏿‍♀	seisev naine tume nahatoon
 🧍🏿‍♂	seisev mees tume nahatoon
+🧎	põlvitav inimene
 🧎‍➡	põlvitav inimene suunaga paremale
 🧎‍♀	põlvitav naine
 🧎‍♀‍➡	põlvitav naine suunaga paremale
@@ -3268,6 +3481,7 @@ $textwords
 🧎🏿‍♀‍➡	põlvitav naine tume nahatoon suunaga paremale
 🧎🏿‍♂	põlvitav mees tume nahatoon
 🧎🏿‍♂‍➡	põlvitav mees tume nahatoon suunaga paremale
+🧏	kurt inimene
 🧏‍♀	kurt naine
 🧏‍♂	kurt mees
 🧏🏻	kurt inimene hele nahatoon
@@ -3285,6 +3499,8 @@ $textwords
 🧏🏿	kurt inimene tume nahatoon
 🧏🏿‍♀	kurt naine tume nahatoon
 🧏🏿‍♂	kurt mees tume nahatoon
+🧐	monokliga nägu
+🧑	täiskasvanu
 🧑‍✈	piloot
 🧑‍⚕	tervishoiutöötaja
 🧑‍⚖	kohtunik
@@ -3574,16 +3790,19 @@ $textwords
 🧑‍🧒	perekond täiskasvanu laps
 🧑‍🧒‍🧒	perekond täiskasvanu laps laps
 🧑‍🩰	balletitantsija
+🧒	laps
 🧒🏻	laps hele nahatoon
 🧒🏼	laps keskmiselt hele nahatoon
 🧒🏽	laps keskmine nahatoon
 🧒🏾	laps keskmiselt tume nahatoon
 🧒🏿	laps tume nahatoon
+🧓	eakas
 🧓🏻	eakas hele nahatoon
 🧓🏼	eakas keskmiselt hele nahatoon
 🧓🏽	eakas keskmine nahatoon
 🧓🏾	eakas keskmiselt tume nahatoon
 🧓🏿	eakas tume nahatoon
+🧔	mees habemega
 🧔‍♀	habemega naine
 🧔‍♂	habemega mees
 🧔🏻	mees hele nahatoon habemega
@@ -3601,11 +3820,13 @@ $textwords
 🧔🏿	mees tume nahatoon habemega
 🧔🏿‍♀	habemega naine tume nahatoon
 🧔🏿‍♂	habemega mees tume nahatoon
+🧕	pearätiga naine
 🧕🏻	pearätiga naine hele nahatoon
 🧕🏼	pearätiga naine keskmiselt hele nahatoon
 🧕🏽	pearätiga naine keskmine nahatoon
 🧕🏾	pearätiga naine keskmiselt tume nahatoon
 🧕🏿	pearätiga naine tume nahatoon
+🧖	inimene leiliruumis
 🧖‍♀	naine leiliruumis
 🧖‍♂	leiliruumis olev mees
 🧖🏻	inimene leiliruumis hele nahatoon
@@ -3623,6 +3844,7 @@ $textwords
 🧖🏿	inimene leiliruumis tume nahatoon
 🧖🏿‍♀	naine leiliruumis tume nahatoon
 🧖🏿‍♂	leiliruumis olev mees tume nahatoon
+🧗	mäkke roniv inimene
 🧗‍♀	mäkke roniv naine
 🧗‍♂	mäkke roniv mees
 🧗🏻	mäkke roniv inimene hele nahatoon
@@ -3640,6 +3862,7 @@ $textwords
 🧗🏿	mäkke roniv inimene tume nahatoon
 🧗🏿‍♀	mäkke roniv naine tume nahatoon
 🧗🏿‍♂	mäkke roniv mees tume nahatoon
+🧘	lootosasendis inimene
 🧘‍♀	lootosasendis naine
 🧘‍♂	lootosasendis mees
 🧘🏻	lootosasendis inimene hele nahatoon
@@ -3657,6 +3880,7 @@ $textwords
 🧘🏿	lootosasendis inimene tume nahatoon
 🧘🏿‍♀	lootosasendis naine tume nahatoon
 🧘🏿‍♂	lootosasendis mees tume nahatoon
+🧙	maag
 🧙‍♀	naismaag
 🧙‍♂	meesmaag
 🧙🏻	maag hele nahatoon
@@ -3674,6 +3898,7 @@ $textwords
 🧙🏿	maag tume nahatoon
 🧙🏿‍♀	naismaag tume nahatoon
 🧙🏿‍♂	meesmaag tume nahatoon
+🧚	haldjas
 🧚‍♀	naishaldjas
 🧚‍♂	meeshaldjas
 🧚🏻	haldjas hele nahatoon
@@ -3691,6 +3916,7 @@ $textwords
 🧚🏿	haldjas tume nahatoon
 🧚🏿‍♀	naishaldjas tume nahatoon
 🧚🏿‍♂	meeshaldjas tume nahatoon
+🧛	vampiir
 🧛‍♀	naisvampiir
 🧛‍♂	meesvampiir
 🧛🏻	vampiir hele nahatoon
@@ -3708,6 +3934,7 @@ $textwords
 🧛🏿	vampiir tume nahatoon
 🧛🏿‍♀	naisvampiir tume nahatoon
 🧛🏿‍♂	meesvampiir tume nahatoon
+🧜	näkk
 🧜‍♀	merineitsi
 🧜‍♂	meesnäkk
 🧜🏻	näkk hele nahatoon
@@ -3725,6 +3952,7 @@ $textwords
 🧜🏿	näkk tume nahatoon
 🧜🏿‍♀	merineitsi tume nahatoon
 🧜🏿‍♂	meesnäkk tume nahatoon
+🧝	päkapikk
 🧝‍♀	naispäkapikk
 🧝‍♂	meespäkapikk
 🧝🏻	päkapikk hele nahatoon
@@ -3742,30 +3970,183 @@ $textwords
 🧝🏿	päkapikk tume nahatoon
 🧝🏿‍♀	naispäkapikk tume nahatoon
 🧝🏿‍♂	meespäkapikk tume nahatoon
+🧞	džinn
 🧞‍♀	naisdžinn
 🧞‍♂	meesdžinn
+🧟	zombi
 🧟‍♀	naiszombi
 🧟‍♂	meeszombi
+🧠	aju
+🧡	oranž süda
+🧢	nokkmüts
+🧣	sall
+🧤	kindad
+🧥	mantel
+🧦	sokid
+🧧	punane ümbrik
+🧨	ilutulestikurakett
+🧩	pusletükk
+🧪	katseklaas
+🧫	Petri tass
+🧬	DNA
+🧭	kompass
+🧮	arvelaud
+🧯	tulekustuti
+🧰	tööriistakast
+🧱	telliskivi
+🧲	magnet
+🧳	kohver
+🧴	emulsioonipudel
+🧵	niit
+🧶	lõng
+🧷	haaknõel
+🧸	mängukaru
+🧹	luud
+🧺	korv
+🧻	paberirull
+🧼	seep
+🧽	pesukäsn
+🧾	kviitung
+🧿	Nazari amulett
+🩰	balletikingad
+🩱	ujumistrikoo
+🩲	ujumispüksid
+🩳	šortsid
+🩴	varbavahesandaalid
+🩵	helesinine süda
+🩶	hall süda
+🩷	roosa süda
+🩸	veretilk
+🩹	plaaster
+🩺	stetoskoop
+🩻	röntgen
+🩼	kark
+🪀	jojo
+🪁	tuulelohe
+🪂	langevarjur
+🪃	bumerang
+🪄	võlukepp
+🪅	piñata
+🪆	matrjoška
+🪇	marakas
+🪈	flööt
+🪉	harf
+🪊	tromboon
+🪋	meteoor
+🪌	kustutuskumm
+🪍	käepidemega võrk
+🪎	aardelaegas
+🪏	labidas
+🪐	rõngastega planeet
+🪑	tool
+🪒	habemenuga
+🪓	kirves
+🪔	diya-lamp
+🪕	bandžo
+🪖	sõdurikiiver
+🪗	akordion
+🪘	aafrika trumm
+🪙	münt
+🪚	käsisaag
+🪛	kruvikeeraja
+🪜	redel
+🪝	konks
+🪞	peegel
+🪟	aken
+🪠	valamupump
+🪡	õmblusnõel
+🪢	sõlm
+🪣	ämber
+🪤	hiirelõks
+🪥	hambahari
+🪦	hauakivi
+🪧	plakat
+🪨	kivi
+🪩	diskokera
+🪪	ID-kaart
+🪫	aku tühjeneb
+🪬	hamsa
+🪭	volditav lehvik
+🪮	juuksehark
+🪯	khanda
+🪰	kärbes
+🪱	uss
+🪲	mardikas
+🪳	prussakas
+🪴	potilill
+🪵	puit
+🪶	sulg
+🪷	lootos
+🪸	korall
+🪹	tühi pesa
+🪺	munadega pesa
+🪻	hüatsint
+🪼	meduus
+🪽	tiib
+🪾	raagus puu
+🪿	hani
+🫀	süda
+🫁	kopsud
+🫂	kallistavad inimesed
+🫃	rase mees
 🫃🏻	rase mees hele nahatoon
 🫃🏼	rase mees keskmiselt hele nahatoon
 🫃🏽	rase mees keskmine nahatoon
 🫃🏾	rase mees keskmiselt tume nahatoon
 🫃🏿	rase mees tume nahatoon
+🫄	rase inimene
 🫄🏻	rase inimene hele nahatoon
 🫄🏼	rase inimene keskmiselt hele nahatoon
 🫄🏽	rase inimene keskmine nahatoon
 🫄🏾	rase inimene keskmiselt tume nahatoon
 🫄🏿	rase inimene tume nahatoon
+🫅	krooniga inimene
 🫅🏻	krooniga inimene hele nahatoon
 🫅🏼	krooniga inimene keskmiselt hele nahatoon
 🫅🏽	krooniga inimene keskmine nahatoon
 🫅🏾	krooniga inimene keskmiselt tume nahatoon
 🫅🏿	krooniga inimene tume nahatoon
+🫆	sõrmejälg
+🫈	karvane olend
+🫌	monarhliblikas
+🫍	mõõkvaal
+🫎	põder
+🫏	eesel
+🫐	mustikad
+🫑	paprika
+🫒	oliiv
+🫓	lameleib
+🫔	tamale
+🫕	fondüü
+🫖	teekann
+🫗	vedeliku kallamine
+🫘	oad
+🫙	purk
+🫚	ingver
+🫛	hernekaun
+🫜	juurvili
+🫝	hapukurk
+🫟	plärakas
+🫠	sulav nägu
+🫡	au andev nägu
+🫢	kätt suul hoidev pärani silmadega nägu
+🫣	käte vahelt piiluva silmaga nägu
+🫤	diagonaalse suuga nägu
+🫥	punktiirjoonega nägu
+🫦	huulde hammustav
+🫧	mullid
+🫨	värisev nägu
+🫩	nägu kottidega silmade all
+🫪	moondunud nägu
+🫫	pragunev nägu
+🫯	kakluspilv
+🫰	pöialt ja nimetissõrme risti hoidev käsi
 🫰🏻	pöialt ja nimetissõrme risti hoidev käsi hele nahatoon
 🫰🏼	pöialt ja nimetissõrme risti hoidev käsi keskmiselt hele nahatoon
 🫰🏽	pöialt ja nimetissõrme risti hoidev käsi keskmine nahatoon
 🫰🏾	pöialt ja nimetissõrme risti hoidev käsi keskmiselt tume nahatoon
 🫰🏿	pöialt ja nimetissõrme risti hoidev käsi tume nahatoon
+🫱	käsi paremale
 🫱🏻	käsi paremale hele nahatoon
 🫱🏻‍🫲🏼	käepigistus hele nahatoon keskmiselt hele nahatoon
 🫱🏻‍🫲🏽	käepigistus hele nahatoon keskmine nahatoon
@@ -3791,46 +4172,55 @@ $textwords
 🫱🏿‍🫲🏼	käepigistus tume nahatoon keskmiselt hele nahatoon
 🫱🏿‍🫲🏽	käepigistus tume nahatoon keskmine nahatoon
 🫱🏿‍🫲🏾	käepigistus tume nahatoon keskmiselt tume nahatoon
+🫲	käsi vasakule
 🫲🏻	käsi vasakule hele nahatoon
 🫲🏼	käsi vasakule keskmiselt hele nahatoon
 🫲🏽	käsi vasakule keskmine nahatoon
 🫲🏾	käsi vasakule keskmiselt tume nahatoon
 🫲🏿	käsi vasakule tume nahatoon
+🫳	käsi peopesaga allapoole
 🫳🏻	käsi peopesaga allapoole hele nahatoon
 🫳🏼	käsi peopesaga allapoole keskmiselt hele nahatoon
 🫳🏽	käsi peopesaga allapoole keskmine nahatoon
 🫳🏾	käsi peopesaga allapoole keskmiselt tume nahatoon
 🫳🏿	käsi peopesaga allapoole tume nahatoon
+🫴	käsi peopesaga ülespoole
 🫴🏻	käsi peopesaga ülespoole hele nahatoon
 🫴🏼	käsi peopesaga ülespoole keskmiselt hele nahatoon
 🫴🏽	käsi peopesaga ülespoole keskmine nahatoon
 🫴🏾	käsi peopesaga ülespoole keskmiselt tume nahatoon
 🫴🏿	käsi peopesaga ülespoole tume nahatoon
+🫵	vaataja poole osutav nimetissõrm
 🫵🏻	vaataja poole osutav nimetissõrm hele nahatoon
 🫵🏼	vaataja poole osutav nimetissõrm keskmiselt hele nahatoon
 🫵🏽	vaataja poole osutav nimetissõrm keskmine nahatoon
 🫵🏾	vaataja poole osutav nimetissõrm keskmiselt tume nahatoon
 🫵🏿	vaataja poole osutav nimetissõrm tume nahatoon
+🫶	südant moodustavad käed
 🫶🏻	südant moodustavad käed hele nahatoon
 🫶🏼	südant moodustavad käed keskmiselt hele nahatoon
 🫶🏽	südant moodustavad käed keskmine nahatoon
 🫶🏾	südant moodustavad käed keskmiselt tume nahatoon
 🫶🏿	südant moodustavad käed tume nahatoon
+🫷	vasakule lükkav käsi
 🫷🏻	vasakule lükkav käsi hele nahatoon
 🫷🏼	vasakule lükkav käsi keskmiselt hele nahatoon
 🫷🏽	vasakule lükkav käsi keskmine nahatoon
 🫷🏾	vasakule lükkav käsi keskmiselt tume nahatoon
 🫷🏿	vasakule lükkav käsi tume nahatoon
+🫸	paremale lükkav käsi
 🫸🏻	paremale lükkav käsi hele nahatoon
 🫸🏼	paremale lükkav käsi keskmiselt hele nahatoon
 🫸🏽	paremale lükkav käsi keskmine nahatoon
 🫸🏾	paremale lükkav käsi keskmiselt tume nahatoon
 🫸🏿	paremale lükkav käsi tume nahatoon
+🫹	vasakule suunatud pöidla märk
 🫹🏻	vasakule suunatud pöidla märk hele nahatoon
 🫹🏼	vasakule suunatud pöidla märk keskmiselt hele nahatoon
 🫹🏽	vasakule suunatud pöidla märk keskmine nahatoon
 🫹🏾	vasakule suunatud pöidla märk keskmiselt tume nahatoon
 🫹🏿	vasakule suunatud pöidla märk tume nahatoon
+🫺	paremale suunatud pöidla märk
 🫺🏻	paremale suunatud pöidla märk hele nahatoon
 🫺🏼	paremale suunatud pöidla märk keskmiselt hele nahatoon
 🫺🏽	paremale suunatud pöidla märk keskmine nahatoon

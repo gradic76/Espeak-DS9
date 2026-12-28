@@ -16,7 +16,6 @@ $textwords
 ₩	won
 ₰	ceiniog yr Almaen
 ₮	Tugrik Mongolia
-€	ewro
 ฿	Baht Gwlad Thai
 ៛	Riel Cambodia
 ؋	Afghani Afghanistan
@@ -2499,6 +2498,7 @@ $textwords
 🕷	pry copyn
 🕸	gwe pry cop
 🕹	ffon reoli
+🕺	dyn yn dawnsio
 🕺🏻	dyn yn dawnsio arlliw croen golau
 🕺🏼	dyn yn dawnsio arlliw croen canolig-golau
 🕺🏽	dyn yn dawnsio arlliw croen canolog
@@ -2527,6 +2527,7 @@ $textwords
 🖖🏽	saliwt fulcanaidd arlliw croen canolog
 🖖🏾	saliwt fulcanaidd arlliw croen canolig-tywyll
 🖖🏿	saliwt fulcanaidd arlliw croen tywyll
+🖤	calon ddu
 🖥	cyfrifiadur
 🖨	argraffydd
 🖱	llygoden gyfrifiadurol
@@ -2921,6 +2922,17 @@ $textwords
 🛎	porthor
 🛏	gwely
 🛐	man addoli
+🛑	arwydd stop
+🛒	troli siopa
+🛕	teml hindwaidd
+🛖	cwt
+🛗	lifft
+🛘	tirlithriad
+🛙	goleudy
+🛜	diwifr
+🛝	sleid maes chwarae
+🛞	olwyn
+🛟	bwi cylch
 🛠	morthwyl a sbaner
 🛡	tarian
 🛢	drwm olew
@@ -2932,11 +2944,37 @@ $textwords
 🛬	dyfodiad awyren
 🛰	lloeren
 🛳	llong deithwyr
+🛴	sgwter cicio
+🛵	sgwter modur
+🛶	canŵ
+🛷	sled
+🛸	soser hedegog
+🛹	sgrialfwrdd
+🛺	ricshio â pheiriant
+🛻	lori pickup
+🛼	esgid sglefrio
+🟠	cylch oren
+🟡	cylch melyn
+🟢	cylch gwyrdd
+🟣	cylch piws
+🟤	cylch brown
+🟥	sgwâr coch
+🟦	sgwâr glas
+🟧	sgwâr oren
+🟨	sgwâr melyn
+🟩	sgwâr gwyrdd
+🟪	sgwâr piws
+🟫	sgwâr brown
+🟰	arwydd hafal trwm
+🤌	bysedd wedi’u pinsio
 🤌🏻	bysedd wedi’u pinsio arlliw croen golau
 🤌🏼	bysedd wedi’u pinsio arlliw croen canolig-golau
 🤌🏽	bysedd wedi’u pinsio arlliw croen canolog
 🤌🏾	bysedd wedi’u pinsio arlliw croen canolig-tywyll
 🤌🏿	bysedd wedi’u pinsio arlliw croen tywyll
+🤍	calon wen
+🤎	calon frown
+🤏	bysedd yn pinshio
 🤏🏻	bysedd yn pinshio arlliw croen golau
 🤏🏼	bysedd yn pinshio arlliw croen canolig-golau
 🤏🏽	bysedd yn pinshio arlliw croen canolog
@@ -2956,41 +2994,55 @@ $textwords
 🤘🏽	arwydd y cyrn arlliw croen canolog
 🤘🏾	arwydd y cyrn arlliw croen canolig-tywyll
 🤘🏿	arwydd y cyrn arlliw croen tywyll
+🤙	llaw ffonia fi
 🤙🏻	llaw ffonia fi arlliw croen golau
 🤙🏼	llaw ffonia fi arlliw croen canolig-golau
 🤙🏽	llaw ffonia fi arlliw croen canolog
 🤙🏾	llaw ffonia fi arlliw croen canolig-tywyll
 🤙🏿	llaw ffonia fi arlliw croen tywyll
+🤚	cefn llaw wedi’i chodi
 🤚🏻	cefn llaw wedi’i chodi arlliw croen golau
 🤚🏼	cefn llaw wedi’i chodi arlliw croen canolig-golau
 🤚🏽	cefn llaw wedi’i chodi arlliw croen canolog
 🤚🏾	cefn llaw wedi’i chodi arlliw croen canolig-tywyll
 🤚🏿	cefn llaw wedi’i chodi arlliw croen tywyll
+🤛	dwrn tua’r chwith
 🤛🏻	dwrn tua’r chwith arlliw croen golau
 🤛🏼	dwrn tua’r chwith arlliw croen canolig-golau
 🤛🏽	dwrn tua’r chwith arlliw croen canolog
 🤛🏾	dwrn tua’r chwith arlliw croen canolig-tywyll
 🤛🏿	dwrn tua’r chwith arlliw croen tywyll
+🤜	dwrn tua’r dde
 🤜🏻	dwrn tua’r dde arlliw croen golau
 🤜🏼	dwrn tua’r dde arlliw croen canolig-golau
 🤜🏽	dwrn tua’r dde arlliw croen canolog
 🤜🏾	dwrn tua’r dde arlliw croen canolig-tywyll
 🤜🏿	dwrn tua’r dde arlliw croen tywyll
+🤝	ysgwyd dwylo
 🤝🏻	ysgwyd dwylo arlliw croen golau
 🤝🏼	ysgwyd dwylo arlliw croen canolig-golau
 🤝🏽	ysgwyd dwylo arlliw croen canolog
 🤝🏾	ysgwyd dwylo arlliw croen canolig-tywyll
 🤝🏿	ysgwyd dwylo arlliw croen tywyll
+🤞	bysedd wedi’u croesi
 🤞🏻	bysedd wedi’u croesi arlliw croen golau
 🤞🏼	bysedd wedi’u croesi arlliw croen canolig-golau
 🤞🏽	bysedd wedi’u croesi arlliw croen canolog
 🤞🏾	bysedd wedi’u croesi arlliw croen canolig-tywyll
 🤞🏿	bysedd wedi’u croesi arlliw croen tywyll
+🤟	arwydd caru ti
 🤟🏻	arwydd caru ti arlliw croen golau
 🤟🏼	arwydd caru ti arlliw croen canolig-golau
 🤟🏽	arwydd caru ti arlliw croen canolog
 🤟🏾	arwydd caru ti arlliw croen canolig-tywyll
 🤟🏿	arwydd caru ti arlliw croen tywyll
+🤠	wyneb het cowboi
+🤡	wyneb clown
+🤢	wyneb chwydlyd
+🤣	rholio ar y llawr yn chwerthin
+🤤	wyneb glafoerio
+🤥	wyneb celwydd
+🤦	cledr i’r wyneb
 🤦‍♀	menyw yn codi cledr i’w wyneb
 🤦‍♂	dyn yn codi cledr i’w wyneb
 🤦🏻	cledr i’r wyneb arlliw croen golau
@@ -3008,31 +3060,46 @@ $textwords
 🤦🏿	cledr i’r wyneb arlliw croen tywyll
 🤦🏿‍♀	menyw yn codi cledr i’w wyneb arlliw croen tywyll
 🤦🏿‍♂	dyn yn codi cledr i’w wyneb arlliw croen tywyll
+🤧	wyneb tisian
+🤨	wyneb gydag ael wedi codi
+🤩	wyneb â ser yn y llygaid
+🤪	wyneb penwan
+🤫	wyneb hisht
+🤬	wyneb â symbolau dros y ceg
+🤭	wyneb gyda llaw dros y geg
+🤮	wyneb yn chwydu
+🤯	pen yn ffrwydro
+🤰	menyw feichiog
 🤰🏻	menyw feichiog arlliw croen golau
 🤰🏼	menyw feichiog arlliw croen canolig-golau
 🤰🏽	menyw feichiog arlliw croen canolog
 🤰🏾	menyw feichiog arlliw croen canolig-tywyll
 🤰🏿	menyw feichiog arlliw croen tywyll
+🤱	bwydo o’r fron
 🤱🏻	bwydo o’r fron arlliw croen golau
 🤱🏼	bwydo o’r fron arlliw croen canolig-golau
 🤱🏽	bwydo o’r fron arlliw croen canolog
 🤱🏾	bwydo o’r fron arlliw croen canolig-tywyll
 🤱🏿	bwydo o’r fron arlliw croen tywyll
+🤲	cledrau dwylo yn yr awyr gyda’u gilydd
 🤲🏻	cledrau dwylo yn yr awyr gyda’u gilydd arlliw croen golau
 🤲🏼	cledrau dwylo yn yr awyr gyda’u gilydd arlliw croen canolig-golau
 🤲🏽	cledrau dwylo yn yr awyr gyda’u gilydd arlliw croen canolog
 🤲🏾	cledrau dwylo yn yr awyr gyda’u gilydd arlliw croen canolig-tywyll
 🤲🏿	cledrau dwylo yn yr awyr gyda’u gilydd arlliw croen tywyll
+🤳	hunlun
 🤳🏻	hunlun arlliw croen golau
 🤳🏼	hunlun arlliw croen canolig-golau
 🤳🏽	hunlun arlliw croen canolog
 🤳🏾	hunlun arlliw croen canolig-tywyll
 🤳🏿	hunlun arlliw croen tywyll
+🤴	tywysog
 🤴🏻	tywysog arlliw croen golau
 🤴🏼	tywysog arlliw croen canolig-golau
 🤴🏽	tywysog arlliw croen canolog
 🤴🏾	tywysog arlliw croen canolig-tywyll
 🤴🏿	tywysog arlliw croen tywyll
+🤵	person mewn siaced ginio
 🤵‍♀	menyw mewn siaced ginio
 🤵‍♂	dyn mewn siaced ginio
 🤵🏻	person mewn siaced ginio arlliw croen golau
@@ -3050,11 +3117,13 @@ $textwords
 🤵🏿	person mewn siaced ginio arlliw croen tywyll
 🤵🏿‍♀	menyw mewn siaced ginio arlliw croen tywyll
 🤵🏿‍♂	dyn mewn siaced ginio arlliw croen tywyll
+🤶	Siân Corn
 🤶🏻	Siân Corn arlliw croen golau
 🤶🏼	Siân Corn arlliw croen canolig-golau
 🤶🏽	Siân Corn arlliw croen canolog
 🤶🏾	Siân Corn arlliw croen canolig-tywyll
 🤶🏿	Siân Corn arlliw croen tywyll
+🤷	codi gwar
 🤷‍♀	menyw yn codi gwar
 🤷‍♂	dyn yn codi gwar
 🤷🏻	codi gwar arlliw croen golau
@@ -3072,6 +3141,7 @@ $textwords
 🤷🏿	codi gwar arlliw croen tywyll
 🤷🏿‍♀	menyw yn codi gwar arlliw croen tywyll
 🤷🏿‍♂	dyn yn codi gwar arlliw croen tywyll
+🤸	olwyn droi
 🤸‍♀	menyw yn gwneud olwyn dro
 🤸‍♂	dyn yn gwneud olwyn dro
 🤸🏻	olwyn droi arlliw croen golau
@@ -3089,6 +3159,7 @@ $textwords
 🤸🏿	olwyn droi arlliw croen tywyll
 🤸🏿‍♀	menyw yn gwneud olwyn dro arlliw croen tywyll
 🤸🏿‍♂	dyn yn gwneud olwyn dro arlliw croen tywyll
+🤹	jyglo
 🤹‍♀	menyw yn jyglo
 🤹‍♂	dyn yn jyglo
 🤹🏻	jyglo arlliw croen golau
@@ -3106,6 +3177,8 @@ $textwords
 🤹🏿	jyglo arlliw croen tywyll
 🤹🏿‍♀	menyw yn jyglo arlliw croen tywyll
 🤹🏿‍♂	dyn yn jyglo arlliw croen tywyll
+🤺	ffensiwr
+🤼	taflwyr codwm
 🤼‍♀	menywod yn reslo
 🤼‍♂	dynion yn reslo
 🤼🏻	taflwyr codwm arlliw croen golau
@@ -3123,6 +3196,7 @@ $textwords
 🤼🏿	taflwyr codwm arlliw croen tywyll
 🤼🏿‍♀	menywod yn reslo arlliw croen tywyll
 🤼🏿‍♂	dynion yn reslo arlliw croen tywyll
+🤽	polo dŵr
 🤽‍♀	menyw yn chwarae polo dŵr
 🤽‍♂	dyn yn chwarae polo dŵr
 🤽🏻	polo dŵr arlliw croen golau
@@ -3140,6 +3214,7 @@ $textwords
 🤽🏿	polo dŵr arlliw croen tywyll
 🤽🏿‍♀	menyw yn chwarae polo dŵr arlliw croen tywyll
 🤽🏿‍♂	dyn yn chwarae polo dŵr arlliw croen tywyll
+🤾	pêl-law
 🤾‍♀	menyw yn chwarae pêl law
 🤾‍♂	dyn yn chwarae pêl law
 🤾🏻	pêl-law arlliw croen golau
@@ -3157,26 +3232,142 @@ $textwords
 🤾🏿	pêl-law arlliw croen tywyll
 🤾🏿‍♀	menyw yn chwarae pêl law arlliw croen tywyll
 🤾🏿‍♂	dyn yn chwarae pêl law arlliw croen tywyll
+🤿	masg deifio
+🥀	blodyn wedi gwiwo
+🥁	drwm
+🥂	gwydrau yn tincian
+🥃	tymbler
+🥄	llwy
+🥅	rhwyd gôl
+🥇	medal aur
+🥈	medal arian
+🥉	medal efydd
+🥊	maneg bocsio
+🥋	gwisg y crefftau ymladd
+🥌	carreg cyrlio
+🥍	lacrós
+🥎	pêl feddal
+🥏	disg hedfan
+🥐	croissant
+🥑	afocado
+🥒	ciwcymber
+🥓	bacwn
+🥔	taten
+🥕	moron
+🥖	ffon fara
+🥗	salad gwyrdd
+🥘	padell fas o fwyd
+🥙	bara gwastad wedi’i stwffio
+🥚	wy
+🥛	gwydraid o laeth
+🥜	cnai ddaear
+🥝	ffrwyth ciwi
+🥞	crempogau
+🥟	twmplen
+🥠	bisgeden lwcus
+🥡	bocs prydau parod
+🥢	gweill bwyta
+🥣	bowlen â llwy
+🥤	cwpan â gwellt yfed
+🥥	cneuen goco
+🥦	brocoli
+🥧	pei
+🥨	pretsel
+🥩	toriad o gig
+🥪	brechdan
+🥫	bwyd tun
+🥬	gwyrdd deiliog
+🥭	mango
+🥮	cacen lleuad
+🥯	bagel
+🥰	wyneb yn gwenu â thair calon
+🥱	wyneb yn dylyfu gên
+🥲	wyneb yn gwenu gyda deugryn
+🥳	wyneb yn partïo
+🥴	wyneb meddw
+🥵	wyneb poeth
+🥶	wyneb oer
+🥷	ninja
 🥷🏻	ninja arlliw croen golau
 🥷🏼	ninja arlliw croen canolig-golau
 🥷🏽	ninja arlliw croen canolog
 🥷🏾	ninja arlliw croen canolig-tywyll
 🥷🏿	ninja arlliw croen tywyll
+🥸	wyneb mewn cuddwisg
+🥹	wyneb yn dal dagrau yn ôl
+🥺	wyneb yn pledio
+🥻	sari
+🥼	cot lab
+🥽	gogls
+🥾	esgid gerdded
+🥿	esgid fflat
 🦀	cranc
 🦁	wyneb llew
 🦂	sgorpion
 🦃	twrci
 🦄	wyneb uncorn
+🦅	eryr
+🦆	hwyaden
+🦇	ystlum
+🦈	siarc
+🦉	tylluan
+🦊	llwynog
+🦋	pili-pala
+🦌	carw
+🦍	gorila
+🦎	madfall
+🦏	rhinoseros
+🦐	berdysyn
+🦑	ystifflog
+🦒	jiráff
+🦓	sebra
+🦔	draenog
+🦕	sawropod
+🦖	T-Rex
+🦗	criciedyn
+🦘	cangarŵ
+🦙	lama
+🦚	paun
+🦛	afonfarch
+🦜	parot
+🦝	racŵn
+🦞	cimwch
+🦟	mosgito
+🦠	microb
+🦡	mochyn daear
+🦢	alarch
+🦣	mamoth
+🦤	dodo
+🦥	diogyn
+🦦	dyfrgi
+🦧	orangwtan
+🦨	drewgi
+🦩	fflamingo
+🦪	wystrys
+🦫	afanc
+🦬	bual
+🦭	morlo
+🦮	ci tywys
+🦯	ffon wen
+🦰	gwallt coch
+🦱	gwallt cyrliog
+🦲	moel
+🦳	gwallt gwyn
+🦴	asgwrn
+🦵	coes
 🦵🏻	coes arlliw croen golau
 🦵🏼	coes arlliw croen canolig-golau
 🦵🏽	coes arlliw croen canolog
 🦵🏾	coes arlliw croen canolig-tywyll
 🦵🏿	coes arlliw croen tywyll
+🦶	troed
 🦶🏻	troed arlliw croen golau
 🦶🏼	troed arlliw croen canolig-golau
 🦶🏽	troed arlliw croen canolog
 🦶🏾	troed arlliw croen canolig-tywyll
 🦶🏿	troed arlliw croen tywyll
+🦷	dant
+🦸	archarwr
 🦸‍♀	archarwr benywaidd
 🦸‍♂	archarwr gwrywaidd
 🦸🏻	archarwr arlliw croen golau
@@ -3194,6 +3385,7 @@ $textwords
 🦸🏿	archarwr arlliw croen tywyll
 🦸🏿‍♀	archarwr benywaidd arlliw croen tywyll
 🦸🏿‍♂	archarwr gwrywaidd arlliw croen tywyll
+🦹	archleidr
 🦹‍♀	archleidr benywaidd
 🦹‍♂	archleidr gwrywaidd
 🦹🏻	archleidr arlliw croen golau
@@ -3211,12 +3403,31 @@ $textwords
 🦹🏿	archleidr arlliw croen tywyll
 🦹🏿‍♀	archleidr benywaidd arlliw croen tywyll
 🦹🏿‍♂	archleidr gwrywaidd arlliw croen tywyll
+🦺	siaced ddiogelwch
+🦻	clust gyda chymorth clyw
 🦻🏻	clust gyda chymorth clyw arlliw croen golau
 🦻🏼	clust gyda chymorth clyw arlliw croen canolig-golau
 🦻🏽	clust gyda chymorth clyw arlliw croen canolog
 🦻🏾	clust gyda chymorth clyw arlliw croen canolig-tywyll
 🦻🏿	clust gyda chymorth clyw arlliw croen tywyll
+🦼	cadair olwyn â pheiriant
+🦽	cadair olwyn heb beiriant
+🦾	braich fecanyddol
+🦿	coes fecanyddol
 🧀	darn o gaws
+🧁	cacen cwpan
+🧂	halen
+🧃	blwch diodydd
+🧄	garlleg
+🧅	winwns
+🧆	ffalaffel
+🧇	woffl
+🧈	menyn
+🧉	maté
+🧊	ciwb iâ
+🧋	te swigod
+🧌	ellyll
+🧍	person yn sefyll
 🧍‍♀	menyw yn sefyll
 🧍‍♂	dyn yn sefyll
 🧍🏻	person yn sefyll arlliw croen golau
@@ -3234,6 +3445,7 @@ $textwords
 🧍🏿	person yn sefyll arlliw croen tywyll
 🧍🏿‍♀	menyw yn sefyll arlliw croen tywyll
 🧍🏿‍♂	dyn yn sefyll arlliw croen tywyll
+🧎	person yn penlinio
 🧎‍➡	person yn penlinio wynebu i’r dde
 🧎‍♀	menyw yn penlinio
 🧎‍♀‍➡	menyw yn penlinio wynebu i’r dde
@@ -3269,6 +3481,7 @@ $textwords
 🧎🏿‍♀‍➡	menyw yn penlinio arlliw croen tywyll wynebu i’r dde
 🧎🏿‍♂	dyn yn penlinio arlliw croen tywyll
 🧎🏿‍♂‍➡	dyn yn penlinio arlliw croen tywyll wynebu i’r dde
+🧏	person byddar
 🧏‍♀	menyw fyddar
 🧏‍♂	dyn byddar
 🧏🏻	person byddar arlliw croen golau
@@ -3286,6 +3499,8 @@ $textwords
 🧏🏿	person byddar arlliw croen tywyll
 🧏🏿‍♀	menyw fyddar arlliw croen tywyll
 🧏🏿‍♂	dyn byddar arlliw croen tywyll
+🧐	wyneb gyda monocl
+🧑	person
 🧑‍✈	peilot
 🧑‍⚕	gweithiwr iechyd
 🧑‍⚖	person sy’n barnu
@@ -3575,16 +3790,19 @@ $textwords
 🧑‍🧒	teulu oedolyn plentyn
 🧑‍🧒‍🧒	teulu oedolyn plentyn plentyn
 🧑‍🩰	dawnsiwr/dawnswraig bale
+🧒	plentyn
 🧒🏻	plentyn arlliw croen golau
 🧒🏼	plentyn arlliw croen canolig-golau
 🧒🏽	plentyn arlliw croen canolog
 🧒🏾	plentyn arlliw croen canolig-tywyll
 🧒🏿	plentyn arlliw croen tywyll
+🧓	oedolyn oedranus
 🧓🏻	oedolyn oedranus arlliw croen golau
 🧓🏼	oedolyn oedranus arlliw croen canolig-golau
 🧓🏽	oedolyn oedranus arlliw croen canolog
 🧓🏾	oedolyn oedranus arlliw croen canolig-tywyll
 🧓🏿	oedolyn oedranus arlliw croen tywyll
+🧔	person barf
 🧔‍♀	menyw barf
 🧔‍♂	dyn barf
 🧔🏻	person arlliw croen golau barf
@@ -3602,11 +3820,13 @@ $textwords
 🧔🏿	person arlliw croen tywyll barf
 🧔🏿‍♀	menyw arlliw croen tywyll barf
 🧔🏿‍♂	dyn arlliw croen tywyll barf
+🧕	menyw â phensgarff
 🧕🏻	menyw â phensgarff arlliw croen golau
 🧕🏼	menyw â phensgarff arlliw croen canolig-golau
 🧕🏽	menyw â phensgarff arlliw croen canolog
 🧕🏾	menyw â phensgarff arlliw croen canolig-tywyll
 🧕🏿	menyw â phensgarff arlliw croen tywyll
+🧖	person mewn ystafell llawn stêm
 🧖‍♀	menyw mewn ystafell llawn stêm
 🧖‍♂	dyn mewn ystafell llawn stêm
 🧖🏻	person mewn ystafell llawn stêm arlliw croen golau
@@ -3624,6 +3844,7 @@ $textwords
 🧖🏿	person mewn ystafell llawn stêm arlliw croen tywyll
 🧖🏿‍♀	menyw mewn ystafell llawn stêm arlliw croen tywyll
 🧖🏿‍♂	dyn mewn ystafell llawn stêm arlliw croen tywyll
+🧗	person yn dringo
 🧗‍♀	menyw yn dringo
 🧗‍♂	dyn yn dringo
 🧗🏻	person yn dringo arlliw croen golau
@@ -3641,6 +3862,7 @@ $textwords
 🧗🏿	person yn dringo arlliw croen tywyll
 🧗🏿‍♀	menyw yn dringo arlliw croen tywyll
 🧗🏿‍♂	dyn yn dringo arlliw croen tywyll
+🧘	person mewn ystum lingroes
 🧘‍♀	menyw mewn ystum lingroes
 🧘‍♂	dyn mewn ystum lingroes
 🧘🏻	person mewn ystum lingroes arlliw croen golau
@@ -3658,6 +3880,7 @@ $textwords
 🧘🏿	person mewn ystum lingroes arlliw croen tywyll
 🧘🏿‍♀	menyw mewn ystum lingroes arlliw croen tywyll
 🧘🏿‍♂	dyn mewn ystum lingroes arlliw croen tywyll
+🧙	dewin
 🧙‍♀	dewin benywaidd
 🧙‍♂	dewin gwrywaidd
 🧙🏻	dewin arlliw croen golau
@@ -3675,6 +3898,7 @@ $textwords
 🧙🏿	dewin arlliw croen tywyll
 🧙🏿‍♀	dewin benywaidd arlliw croen tywyll
 🧙🏿‍♂	dewin gwrywaidd arlliw croen tywyll
+🧚	tylwyth teg
 🧚‍♀	tylwythen deg
 🧚‍♂	tylwythen teg
 🧚🏻	tylwyth teg arlliw croen golau
@@ -3692,6 +3916,7 @@ $textwords
 🧚🏿	tylwyth teg arlliw croen tywyll
 🧚🏿‍♀	tylwythen deg arlliw croen tywyll
 🧚🏿‍♂	tylwythen teg arlliw croen tywyll
+🧛	fampir
 🧛‍♀	fampir benywaidd
 🧛‍♂	fampir gwrywaidd
 🧛🏻	fampir arlliw croen golau
@@ -3709,6 +3934,7 @@ $textwords
 🧛🏿	fampir arlliw croen tywyll
 🧛🏿‍♀	fampir benywaidd arlliw croen tywyll
 🧛🏿‍♂	fampir gwrywaidd arlliw croen tywyll
+🧜	môrberson
 🧜‍♀	môr-forwyn
 🧜‍♂	morwas
 🧜🏻	môrberson arlliw croen golau
@@ -3726,6 +3952,7 @@ $textwords
 🧜🏿	môrberson arlliw croen tywyll
 🧜🏿‍♀	môr-forwyn arlliw croen tywyll
 🧜🏿‍♂	morwas arlliw croen tywyll
+🧝	coblyn
 🧝‍♀	coblyn benywaidd
 🧝‍♂	coblyn gwrwywaidd
 🧝🏻	coblyn arlliw croen golau
@@ -3743,30 +3970,183 @@ $textwords
 🧝🏿	coblyn arlliw croen tywyll
 🧝🏿‍♀	coblyn benywaidd arlliw croen tywyll
 🧝🏿‍♂	coblyn gwrwywaidd arlliw croen tywyll
+🧞	genie
 🧞‍♀	genie benywaidd
 🧞‍♂	genie gwrywaidd
+🧟	sombi
 🧟‍♀	sombi benywaidd
 🧟‍♂	sombi gwrywaidd
+🧠	ymennydd
+🧡	calon oren
+🧢	cap pêl fas
+🧣	scarff
+🧤	menyg
+🧥	côt
+🧦	sanau
+🧧	amlen goch
+🧨	gwialen tân
+🧩	jig-so
+🧪	tiwb profi
+🧫	dysgl petri
+🧬	dna
+🧭	cwmpawd
+🧮	abacws
+🧯	diffoddydd tân
+🧰	blwch offer
+🧱	bricsen
+🧲	magnet
+🧳	bagiau
+🧴	potel hufen
+🧵	edafedd
+🧶	edau
+🧷	pin diogelwch
+🧸	tedi bêr
+🧹	ysgubell
+🧺	basged
+🧻	rholyn o bapur
+🧼	sebon
+🧽	sbwng
+🧾	derbynneb
+🧿	amwled nazar
+🩰	esgidiau bale
+🩱	siwt nofio
+🩲	trôns
+🩳	siorts
+🩴	sandal thong
+🩵	calon las golau
+🩶	calon lwyd
+🩷	calon binc
+🩸	diferyn o waed
+🩹	bandej glynu
+🩺	stethosgop
+🩻	pelydr-x
+🩼	bagl
+🪀	io-io
+🪁	barcud
+🪂	parasiwt
+🪃	bwmerang
+🪄	ffon hud
+🪅	piñata
+🪆	doliau sy’n nythu
+🪇	maracas
+🪈	ffliwt
+🪉	telyn
+🪊	trombôn
+🪋	meteor
+🪌	rhwbiwr
+🪍	Rhwyd gyda handlen
+🪎	cist drysor
+🪏	rhaw
+🪐	planed cylchog
+🪑	cadair
+🪒	rasel
+🪓	bwyell
+🪔	lamp diya
+🪕	banjo
+🪖	helmed filitaraidd
+🪗	acordion
+🪘	drwm hir
+🪙	darn arian
+🪚	llif gwaith coed
+🪛	sgriwdreifar
+🪜	ysgol ddringo
+🪝	bachyn
+🪞	drych
+🪟	ffenestr
+🪠	offeryn sugno
+🪡	nodwydd wnïo
+🪢	cwlwm
+🪣	bwced
+🪤	trap llygod
+🪥	brwsh dannedd
+🪦	carreg fedd
+🪧	placard
+🪨	carreg
+🪩	pêl ddrych
+🪪	cerdyn adnabod
+🪫	batri isel
+🪬	hamsa
+🪭	ffan llaw plyg
+🪮	pig gwallt
+🪯	khanda
+🪰	pry
+🪱	mwydyn
+🪲	chwilen
+🪳	chwilen ddu
+🪴	planhigyn mewn pot
+🪵	pren
+🪶	pluen
+🪷	lotws
+🪸	cwrel
+🪹	nyth gwag
+🪺	nythu gydag wyau
+🪻	hiasinth
+🪼	slefren fôr
+🪽	adain
+🪾	coeden heb ddail
+🪿	gwydd
+🫀	Y galon
+🫁	Yr ysgyfaint
+🫂	pobl yn cofleidio
+🫃	dyn beichiog
 🫃🏻	dyn beichiog arlliw croen golau
 🫃🏼	dyn beichiog arlliw croen canolig-golau
 🫃🏽	dyn beichiog arlliw croen canolog
 🫃🏾	dyn beichiog arlliw croen canolig-tywyll
 🫃🏿	dyn beichiog arlliw croen tywyll
+🫄	person beichiog
 🫄🏻	person beichiog arlliw croen golau
 🫄🏼	person beichiog arlliw croen canolig-golau
 🫄🏽	person beichiog arlliw croen canolog
 🫄🏾	person beichiog arlliw croen canolig-tywyll
 🫄🏿	person beichiog arlliw croen tywyll
+🫅	person â choron
 🫅🏻	person â choron arlliw croen golau
 🫅🏼	person â choron arlliw croen canolig-golau
 🫅🏽	person â choron arlliw croen canolog
 🫅🏾	person â choron arlliw croen canolig-tywyll
 🫅🏿	person â choron arlliw croen tywyll
+🫆	ôl bys
+🫈	creadur blewog
+🫌	glöyn y llaethlys
+🫍	orca
+🫎	elc
+🫏	asyn
+🫐	llus
+🫑	pupryn
+🫒	olewydd
+🫓	Bara fflat
+🫔	tamale
+🫕	fondue
+🫖	tebot
+🫗	arllwys hylif
+🫘	ffa
+🫙	jar
+🫚	gwraidd sinsir
+🫛	pod pys
+🫜	gwreiddlysieuyn
+🫝	picl
+🫟	slempio
+🫠	wyneb toddi
+🫡	wyneb saliwt
+🫢	wyneb gyda llygaid agored a llaw dros geg
+🫣	wyneb gyda llygad sy’n sbïo
+🫤	wyneb â cheg letraws
+🫥	wyneb llinell dotiog
+🫦	brathu gwefus
+🫧	swigod
+🫨	wyneb sydd ysgwyd
+🫩	wyneb gyda bagiau dan y llygaid
+🫪	wyneb wedi ystumio
+🫫	Wyneb yn cracio
+🫯	cwmwl ymladd
+🫰	llaw gyda bys mynegai a bawd wedi’u croesi
 🫰🏻	llaw gyda bys mynegai a bawd wedi’u croesi arlliw croen golau
 🫰🏼	llaw gyda bys mynegai a bawd wedi’u croesi arlliw croen canolig-golau
 🫰🏽	llaw gyda bys mynegai a bawd wedi’u croesi arlliw croen canolog
 🫰🏾	llaw gyda bys mynegai a bawd wedi’u croesi arlliw croen canolig-tywyll
 🫰🏿	llaw gyda bys mynegai a bawd wedi’u croesi arlliw croen tywyll
+🫱	llaw i’r dde
 🫱🏻	llaw i’r dde arlliw croen golau
 🫱🏻‍🫲🏼	ysgwyd dwylo arlliw croen golau arlliw croen canolig-golau
 🫱🏻‍🫲🏽	ysgwyd dwylo arlliw croen golau arlliw croen canolog
@@ -3792,46 +4172,55 @@ $textwords
 🫱🏿‍🫲🏼	ysgwyd dwylo arlliw croen tywyll arlliw croen canolig-golau
 🫱🏿‍🫲🏽	ysgwyd dwylo arlliw croen tywyll arlliw croen canolog
 🫱🏿‍🫲🏾	ysgwyd dwylo arlliw croen tywyll arlliw croen canolig-tywyll
+🫲	llaw i’r chwith
 🫲🏻	llaw i’r chwith arlliw croen golau
 🫲🏼	llaw i’r chwith arlliw croen canolig-golau
 🫲🏽	llaw i’r chwith arlliw croen canolog
 🫲🏾	llaw i’r chwith arlliw croen canolig-tywyll
 🫲🏿	llaw i’r chwith arlliw croen tywyll
+🫳	llaw palmwydd i lawr
 🫳🏻	llaw palmwydd i lawr arlliw croen golau
 🫳🏼	llaw palmwydd i lawr arlliw croen canolig-golau
 🫳🏽	llaw palmwydd i lawr arlliw croen canolog
 🫳🏾	llaw palmwydd i lawr arlliw croen canolig-tywyll
 🫳🏿	llaw palmwydd i lawr arlliw croen tywyll
+🫴	llaw palmwydd i fyny
 🫴🏻	llaw palmwydd i fyny arlliw croen golau
 🫴🏼	llaw palmwydd i fyny arlliw croen canolig-golau
 🫴🏽	llaw palmwydd i fyny arlliw croen canolog
 🫴🏾	llaw palmwydd i fyny arlliw croen canolig-tywyll
 🫴🏿	llaw palmwydd i fyny arlliw croen tywyll
+🫵	bys mynegai yn pwyntio at y gwyliwr
 🫵🏻	bys mynegai yn pwyntio at y gwyliwr arlliw croen golau
 🫵🏼	bys mynegai yn pwyntio at y gwyliwr arlliw croen canolig-golau
 🫵🏽	bys mynegai yn pwyntio at y gwyliwr arlliw croen canolog
 🫵🏾	bys mynegai yn pwyntio at y gwyliwr arlliw croen canolig-tywyll
 🫵🏿	bys mynegai yn pwyntio at y gwyliwr arlliw croen tywyll
+🫶	dwylo calon
 🫶🏻	dwylo calon arlliw croen golau
 🫶🏼	dwylo calon arlliw croen canolig-golau
 🫶🏽	dwylo calon arlliw croen canolog
 🫶🏾	dwylo calon arlliw croen canolig-tywyll
 🫶🏿	dwylo calon arlliw croen tywyll
+🫷	llaw yn gwthio i’r chwith
 🫷🏻	llaw yn gwthio i’r chwith arlliw croen golau
 🫷🏼	llaw yn gwthio i’r chwith arlliw croen canolig-golau
 🫷🏽	llaw yn gwthio i’r chwith arlliw croen canolog
 🫷🏾	llaw yn gwthio i’r chwith arlliw croen canolig-tywyll
 🫷🏿	llaw yn gwthio i’r chwith arlliw croen tywyll
+🫸	llaw yn gwthio i’r dde
 🫸🏻	llaw yn gwthio i’r dde arlliw croen golau
 🫸🏼	llaw yn gwthio i’r dde arlliw croen canolig-golau
 🫸🏽	llaw yn gwthio i’r dde arlliw croen canolog
 🫸🏾	llaw yn gwthio i’r dde arlliw croen canolig-tywyll
 🫸🏿	llaw yn gwthio i’r dde arlliw croen tywyll
+🫹	bawd i’r chwith
 🫹🏻	bawd i’r chwith arlliw croen golau
 🫹🏼	bawd i’r chwith arlliw croen canolig-golau
 🫹🏽	bawd i’r chwith arlliw croen canolog
 🫹🏾	bawd i’r chwith arlliw croen canolig-tywyll
 🫹🏿	bawd i’r chwith arlliw croen tywyll
+🫺	bawd i’r dde
 🫺🏻	bawd i’r dde arlliw croen golau
 🫺🏼	bawd i’r dde arlliw croen canolig-golau
 🫺🏽	bawd i’r dde arlliw croen canolog

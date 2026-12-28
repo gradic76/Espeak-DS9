@@ -2497,6 +2497,7 @@ $textwords
 🕷	păianjen
 🕸	pânză de păianjen
 🕹	joystick
+🕺	dansator
 🕺🏻	dansator ton deschis al pielii
 🕺🏼	dansator ton semi‑deschis al pielii
 🕺🏽	dansator ton mediu al pielii
@@ -2525,6 +2526,7 @@ $textwords
 🖖🏽	salut vulcanian ton mediu al pielii
 🖖🏾	salut vulcanian ton semi‑închis al pielii
 🖖🏿	salut vulcanian ton închis al pielii
+🖤	inimă neagră
 🖥	computer desktop
 🖨	imprimantă
 🖱	maus
@@ -2919,6 +2921,17 @@ $textwords
 🛎	sonerie de recepție
 🛏	pat
 🛐	lăcaș de cult
+🛑	semnul stop
+🛒	cărucior de cumpărături
+🛕	templu hindus
+🛖	colibă
+🛗	lift
+🛘	alunecare de teren
+🛙	far
+🛜	wireless
+🛝	tobogan pentru joacă
+🛞	roată
+🛟	colac de salvare
 🛠	ciocan și cheie fixă
 🛡	scut
 🛢	butoi de combustibil
@@ -2930,11 +2943,37 @@ $textwords
 🛬	sosire avion
 🛰	satelit
 🛳	vas de pasageri
+🛴	trotinetă
+🛵	scuter
+🛶	canoe
+🛷	sanie
+🛸	farfurie zburătoare
+🛹	skateboard
+🛺	autoricșă
+🛻	camionetă
+🛼	patină cu rotile
+🟠	cerc portocaliu
+🟡	cerc galben
+🟢	cerc verde
+🟣	cerc violet
+🟤	cerc maro
+🟥	pătrat roșu
+🟦	pătrat albastru
+🟧	pătrat portocaliu
+🟨	pătrat galben
+🟩	pătrat verde
+🟪	pătrat violet
+🟫	pătrat maro
+🟰	semn gros de egal
+🤌	degete strânse
 🤌🏻	degete strânse ton deschis al pielii
 🤌🏼	degete strânse ton semi‑deschis al pielii
 🤌🏽	degete strânse ton mediu al pielii
 🤌🏾	degete strânse ton semi‑închis al pielii
 🤌🏿	degete strânse ton închis al pielii
+🤍	inimă albă
+🤎	inimă maro
+🤏	mână cu două degete apropiate
 🤏🏻	mână cu două degete apropiate ton deschis al pielii
 🤏🏼	mână cu două degete apropiate ton semi‑deschis al pielii
 🤏🏽	mână cu două degete apropiate ton mediu al pielii
@@ -2954,41 +2993,55 @@ $textwords
 🤘🏽	semnul cu coarne ton mediu al pielii
 🤘🏾	semnul cu coarne ton semi‑închis al pielii
 🤘🏿	semnul cu coarne ton închis al pielii
+🤙	semnul sună-mă
 🤙🏻	semnul sună-mă ton deschis al pielii
 🤙🏼	semnul sună-mă ton semi‑deschis al pielii
 🤙🏽	semnul sună-mă ton mediu al pielii
 🤙🏾	semnul sună-mă ton semi‑închis al pielii
 🤙🏿	semnul sună-mă ton închis al pielii
+🤚	dosul palmei ridicat
 🤚🏻	dosul palmei ridicat ton deschis al pielii
 🤚🏼	dosul palmei ridicat ton semi‑deschis al pielii
 🤚🏽	dosul palmei ridicat ton mediu al pielii
 🤚🏾	dosul palmei ridicat ton semi‑închis al pielii
 🤚🏿	dosul palmei ridicat ton închis al pielii
+🤛	pumn spre stânga
 🤛🏻	pumn spre stânga ton deschis al pielii
 🤛🏼	pumn spre stânga ton semi‑deschis al pielii
 🤛🏽	pumn spre stânga ton mediu al pielii
 🤛🏾	pumn spre stânga ton semi‑închis al pielii
 🤛🏿	pumn spre stânga ton închis al pielii
+🤜	pumn spre dreapta
 🤜🏻	pumn spre dreapta ton deschis al pielii
 🤜🏼	pumn spre dreapta ton semi‑deschis al pielii
 🤜🏽	pumn spre dreapta ton mediu al pielii
 🤜🏾	pumn spre dreapta ton semi‑închis al pielii
 🤜🏿	pumn spre dreapta ton închis al pielii
+🤝	strângere de mână
 🤝🏻	strângere de mână ton deschis al pielii
 🤝🏼	strângere de mână ton semi‑deschis al pielii
 🤝🏽	strângere de mână ton mediu al pielii
 🤝🏾	strângere de mână ton semi‑închis al pielii
 🤝🏿	strângere de mână ton închis al pielii
+🤞	degete încrucișate
 🤞🏻	degete încrucișate ton deschis al pielii
 🤞🏼	degete încrucișate ton semi‑deschis al pielii
 🤞🏽	degete încrucișate ton mediu al pielii
 🤞🏾	degete încrucișate ton semi‑închis al pielii
 🤞🏿	degete încrucișate ton închis al pielii
+🤟	gest cu semnificația te iubesc
 🤟🏻	gest cu semnificația te iubesc ton deschis al pielii
 🤟🏼	gest cu semnificația te iubesc ton semi‑deschis al pielii
 🤟🏽	gest cu semnificația te iubesc ton mediu al pielii
 🤟🏾	gest cu semnificația te iubesc ton semi‑închis al pielii
 🤟🏿	gest cu semnificația te iubesc ton închis al pielii
+🤠	față cu pălărie de cowboy
+🤡	față de clovn
+🤢	față îngrețoșată
+🤣	tăvălindu-se pe jos de râs
+🤤	față care salivează
+🤥	fața mincinoasă
+🤦	persoană care își acoperă fața cu o palmă
 🤦‍♀	femeie care își acoperă fața cu o palmă
 🤦‍♂	bărbat care își acoperă fața cu o palmă
 🤦🏻	persoană care își acoperă fața cu o palmă ton deschis al pielii
@@ -3006,31 +3059,46 @@ $textwords
 🤦🏿	persoană care își acoperă fața cu o palmă ton închis al pielii
 🤦🏿‍♀	femeie care își acoperă fața cu o palmă ton închis al pielii
 🤦🏿‍♂	bărbat care își acoperă fața cu o palmă ton închis al pielii
+🤧	față care strănută
+🤨	față cu sprânceană ridicată
+🤩	față cu steluțe la ochi
+🤪	față nebună
+🤫	față care șâșâie
+🤬	față cu simboluri la gură
+🤭	față cu mâna peste gură
+🤮	față vomitând
+🤯	cap care explodează
+🤰	femeie însărcinată
 🤰🏻	femeie însărcinată ton deschis al pielii
 🤰🏼	femeie însărcinată ton semi‑deschis al pielii
 🤰🏽	femeie însărcinată ton mediu al pielii
 🤰🏾	femeie însărcinată ton semi‑închis al pielii
 🤰🏿	femeie însărcinată ton închis al pielii
+🤱	alăptare la sân
 🤱🏻	alăptare la sân ton deschis al pielii
 🤱🏼	alăptare la sân ton semi‑deschis al pielii
 🤱🏽	alăptare la sân ton mediu al pielii
 🤱🏾	alăptare la sân ton semi‑închis al pielii
 🤱🏿	alăptare la sân ton închis al pielii
+🤲	palme ridicate împreună
 🤲🏻	palme ridicate împreună ton deschis al pielii
 🤲🏼	palme ridicate împreună ton semi‑deschis al pielii
 🤲🏽	palme ridicate împreună ton mediu al pielii
 🤲🏾	palme ridicate împreună ton semi‑închis al pielii
 🤲🏿	palme ridicate împreună ton închis al pielii
+🤳	selfie
 🤳🏻	selfie ton deschis al pielii
 🤳🏼	selfie ton semi‑deschis al pielii
 🤳🏽	selfie ton mediu al pielii
 🤳🏾	selfie ton semi‑închis al pielii
 🤳🏿	selfie ton închis al pielii
+🤴	prinț
 🤴🏻	prinț ton deschis al pielii
 🤴🏼	prinț ton semi‑deschis al pielii
 🤴🏽	prinț ton mediu al pielii
 🤴🏾	prinț ton semi‑închis al pielii
 🤴🏿	prinț ton închis al pielii
+🤵	persoană în smoching
 🤵‍♀	femeie în smoching
 🤵‍♂	bărbat în smoching
 🤵🏻	persoană în smoching ton deschis al pielii
@@ -3048,11 +3116,13 @@ $textwords
 🤵🏿	persoană în smoching ton închis al pielii
 🤵🏿‍♀	femeie în smoching ton închis al pielii
 🤵🏿‍♂	bărbat în smoching ton închis al pielii
+🤶	Doamna Crăciun
 🤶🏻	Doamna Crăciun ton deschis al pielii
 🤶🏼	Doamna Crăciun ton semi‑deschis al pielii
 🤶🏽	Doamna Crăciun ton mediu al pielii
 🤶🏾	Doamna Crăciun ton semi‑închis al pielii
 🤶🏿	Doamna Crăciun ton închis al pielii
+🤷	persoană care ridică din umeri
 🤷‍♀	femeie care ridică din umeri
 🤷‍♂	bărbat care ridică din umeri
 🤷🏻	persoană care ridică din umeri ton deschis al pielii
@@ -3070,6 +3140,7 @@ $textwords
 🤷🏿	persoană care ridică din umeri ton închis al pielii
 🤷🏿‍♀	femeie care ridică din umeri ton închis al pielii
 🤷🏿‍♂	bărbat care ridică din umeri ton închis al pielii
+🤸	persoană care face roata
 🤸‍♀	femeie care face roata
 🤸‍♂	bărbat care face roata
 🤸🏻	persoană care face roata ton deschis al pielii
@@ -3087,6 +3158,7 @@ $textwords
 🤸🏿	persoană care face roata ton închis al pielii
 🤸🏿‍♀	femeie care face roata ton închis al pielii
 🤸🏿‍♂	bărbat care face roata ton închis al pielii
+🤹	persoană care jonglează
 🤹‍♀	femeie care jonglează
 🤹‍♂	bărbat care jongleză
 🤹🏻	persoană care jonglează ton deschis al pielii
@@ -3104,6 +3176,8 @@ $textwords
 🤹🏿	persoană care jonglează ton închis al pielii
 🤹🏿‍♀	femeie care jonglează ton închis al pielii
 🤹🏿‍♂	bărbat care jongleză ton închis al pielii
+🤺	persoană care practică scrima
+🤼	persoane care practică wrestling
 🤼‍♀	femeie care practică wrestling
 🤼‍♂	bărbat care practică wrestling
 🤼🏻	persoane care practică wrestling ton deschis al pielii
@@ -3121,6 +3195,7 @@ $textwords
 🤼🏿	persoane care practică wrestling ton închis al pielii
 🤼🏿‍♀	femeie care practică wrestling ton închis al pielii
 🤼🏿‍♂	bărbat care practică wrestling ton închis al pielii
+🤽	persoană care joacă polo pe apă
 🤽‍♀	femeie care joacă polo pe apă
 🤽‍♂	bărbat care joacă polo pe apă
 🤽🏻	persoană care joacă polo pe apă ton deschis al pielii
@@ -3138,6 +3213,7 @@ $textwords
 🤽🏿	persoană care joacă polo pe apă ton închis al pielii
 🤽🏿‍♀	femeie care joacă polo pe apă ton închis al pielii
 🤽🏿‍♂	bărbat care joacă polo pe apă ton închis al pielii
+🤾	persoană care joacă handbal
 🤾‍♀	femeie care joacă handbal
 🤾‍♂	bărbat care joacă handbal
 🤾🏻	persoană care joacă handbal ton deschis al pielii
@@ -3155,26 +3231,142 @@ $textwords
 🤾🏿	persoană care joacă handbal ton închis al pielii
 🤾🏿‍♀	femeie care joacă handbal ton închis al pielii
 🤾🏿‍♂	bărbat care joacă handbal ton închis al pielii
+🤿	mască de scufundări
+🥀	floare ofilită
+🥁	tobă
+🥂	pahare ciocnite
+🥃	pahar de whisky
+🥄	lingură
+🥅	plasa porții
+🥇	medalie locul I
+🥈	medalie locul II
+🥉	medalie locul III
+🥊	mănușă de box
+🥋	costum arte marțiale
+🥌	piatră de curling
+🥍	lacrosse
+🥎	softball
+🥏	disc zburător
+🥐	croasant
+🥑	avocado
+🥒	castravete
+🥓	bacon
+🥔	cartof
+🥕	morcov
+🥖	baghetă de pâine
+🥗	salată verde
+🥘	cratiță cu mâncare
+🥙	lipie umplută
+🥚	ou
+🥛	pahar cu lapte
+🥜	arahide
+🥝	kiwi
+🥞	clătite
+🥟	găluște chinezești
+🥠	prăjiturele cu răvaș
+🥡	mâncare la pachet
+🥢	bețișoare japoneze
+🥣	castron cu lingură
+🥤	pahar cu pai
+🥥	nucă de cocos
+🥦	broccoli
+🥧	plăcintă
+🥨	covrig
+🥩	bucată de carne
+🥪	sandvici
+🥫	mâncare la conservă
+🥬	verdețuri
+🥭	mango
+🥮	prăjitura lunii
+🥯	bagel
+🥰	față zâmbitoare cu inimioare
+🥱	față care cască
+🥲	față zâmbind cu lacrimă
+🥳	față de petrecere
+🥴	față cherchelită
+🥵	față fierbinte
+🥶	față înghețată
+🥷	ninja
 🥷🏻	ninja ton deschis al pielii
 🥷🏼	ninja ton semi‑deschis al pielii
 🥷🏽	ninja ton mediu al pielii
 🥷🏾	ninja ton semi‑închis al pielii
 🥷🏿	ninja ton închis al pielii
+🥸	față deghizată
+🥹	față cu lacrimi în ochi
+🥺	față rugătoare
+🥻	sari
+🥼	halat de laborator
+🥽	ochelari de protecție
+🥾	bocanc
+🥿	pantof fără toc
 🦀	rac
 🦁	leu
 🦂	scorpion
 🦃	curcan
 🦄	unicorn
+🦅	vultur
+🦆	rață
+🦇	liliac
+🦈	rechin
+🦉	bufniță
+🦊	vulpe
+🦋	fluture
+🦌	cerb
+🦍	gorilă
+🦎	șopârlă
+🦏	rinocer
+🦐	crevete
+🦑	calmar
+🦒	girafă
+🦓	zebră
+🦔	arici
+🦕	sauropod
+🦖	T-Rex
+🦗	greier
+🦘	cangur
+🦙	lamă
+🦚	păun
+🦛	hipopotam
+🦜	papagal mare
+🦝	raton
+🦞	homar
+🦟	țânțar
+🦠	microb
+🦡	bursuc
+🦢	lebădă
+🦣	mamut
+🦤	dodo
+🦥	leneș
+🦦	vidră
+🦧	urangutan
+🦨	sconcs
+🦩	flamingo
+🦪	stridie
+🦫	castor
+🦬	bizon
+🦭	focă
+🦮	câine ghid
+🦯	baston pentru nevăzători
+🦰	păr roșcat
+🦱	păr creț
+🦲	chelie
+🦳	păr alb
+🦴	os
+🦵	picior
 🦵🏻	picior ton deschis al pielii
 🦵🏼	picior ton semi‑deschis al pielii
 🦵🏽	picior ton mediu al pielii
 🦵🏾	picior ton semi‑închis al pielii
 🦵🏿	picior ton închis al pielii
+🦶	laba piciorului
 🦶🏻	laba piciorului ton deschis al pielii
 🦶🏼	laba piciorului ton semi‑deschis al pielii
 🦶🏽	laba piciorului ton mediu al pielii
 🦶🏾	laba piciorului ton semi‑închis al pielii
 🦶🏿	laba piciorului ton închis al pielii
+🦷	dinte
+🦸	supererou
 🦸‍♀	supererou femeie
 🦸‍♂	supererou bărbat
 🦸🏻	supererou ton deschis al pielii
@@ -3192,6 +3384,7 @@ $textwords
 🦸🏿	supererou ton închis al pielii
 🦸🏿‍♀	supererou femeie ton închis al pielii
 🦸🏿‍♂	supererou bărbat ton închis al pielii
+🦹	super-ticălos
 🦹‍♀	super-ticălos femeie
 🦹‍♂	super-ticălos bărbat
 🦹🏻	super-ticălos ton deschis al pielii
@@ -3209,12 +3402,31 @@ $textwords
 🦹🏿	super-ticălos ton închis al pielii
 🦹🏿‍♀	super-ticălos femeie ton închis al pielii
 🦹🏿‍♂	super-ticălos bărbat ton închis al pielii
+🦺	vestă de siguranță
+🦻	ureche cu proteză auditivă
 🦻🏻	ureche cu proteză auditivă ton deschis al pielii
 🦻🏼	ureche cu proteză auditivă ton semi‑deschis al pielii
 🦻🏽	ureche cu proteză auditivă ton mediu al pielii
 🦻🏾	ureche cu proteză auditivă ton semi‑închis al pielii
 🦻🏿	ureche cu proteză auditivă ton închis al pielii
+🦼	scaun cu rotile motorizat
+🦽	scaun cu rotile manual
+🦾	braț mecanic
+🦿	picior mecanic
 🧀	bucată de brânză
+🧁	brioșă
+🧂	sare
+🧃	cutie de băutură
+🧄	usturoi
+🧅	ceapă
+🧆	falafel
+🧇	gofră
+🧈	unt
+🧉	mate
+🧊	cub de gheață
+🧋	ceai cu perle
+🧌	trol
+🧍	persoană în picioare
 🧍‍♀	femeie în picioare
 🧍‍♂	bărbat în picioare
 🧍🏻	persoană în picioare ton deschis al pielii
@@ -3232,6 +3444,7 @@ $textwords
 🧍🏿	persoană în picioare ton închis al pielii
 🧍🏿‍♀	femeie în picioare ton închis al pielii
 🧍🏿‍♂	bărbat în picioare ton închis al pielii
+🧎	persoană în genunchi
 🧎‍➡	persoană în genunchi orientate spre dreapta
 🧎‍♀	femeie în genunchi
 🧎‍♀‍➡	femeie în genunchi orientate spre dreapta
@@ -3267,6 +3480,7 @@ $textwords
 🧎🏿‍♀‍➡	femeie în genunchi ton închis al pielii orientate spre dreapta
 🧎🏿‍♂	bărbat în genunchi ton închis al pielii
 🧎🏿‍♂‍➡	bărbat în genunchi ton închis al pielii orientate spre dreapta
+🧏	persoană surdă
 🧏‍♀	femeie surdă
 🧏‍♂	bărbat surd
 🧏🏻	persoană surdă ton deschis al pielii
@@ -3284,6 +3498,8 @@ $textwords
 🧏🏿	persoană surdă ton închis al pielii
 🧏🏿‍♀	femeie surdă ton închis al pielii
 🧏🏿‍♂	bărbat surd ton închis al pielii
+🧐	față cu monoclu
+🧑	adult
 🧑‍✈	pilot
 🧑‍⚕	persoană lucrătoare în domeniul sănătății
 🧑‍⚖	judecător sau judecătoare
@@ -3573,16 +3789,19 @@ $textwords
 🧑‍🧒	familie adult copil
 🧑‍🧒‍🧒	familie adult copil copil
 🧑‍🩰	balerin sau balerină
+🧒	copil
 🧒🏻	copil ton deschis al pielii
 🧒🏼	copil ton semi‑deschis al pielii
 🧒🏽	copil ton mediu al pielii
 🧒🏾	copil ton semi‑închis al pielii
 🧒🏿	copil ton închis al pielii
+🧓	persoană în vârstă
 🧓🏻	persoană în vârstă ton deschis al pielii
 🧓🏼	persoană în vârstă ton semi‑deschis al pielii
 🧓🏽	persoană în vârstă ton mediu al pielii
 🧓🏾	persoană în vârstă ton semi‑închis al pielii
 🧓🏿	persoană în vârstă ton închis al pielii
+🧔	bărbat cu barbă
 🧔‍♀	femeie barbă
 🧔‍♂	bărbat barbă
 🧔🏻	bărbat cu barbă ton deschis al pielii
@@ -3600,11 +3819,13 @@ $textwords
 🧔🏿	bărbat cu barbă ton închis al pielii
 🧔🏿‍♀	femeie ton închis al pielii barbă
 🧔🏿‍♂	bărbat ton închis al pielii barbă
+🧕	femeie cu năframă
 🧕🏻	femeie cu năframă ton deschis al pielii
 🧕🏼	femeie cu năframă ton semi‑deschis al pielii
 🧕🏽	femeie cu năframă ton mediu al pielii
 🧕🏾	femeie cu năframă ton semi‑închis al pielii
 🧕🏿	femeie cu năframă ton închis al pielii
+🧖	persoană în saună
 🧖‍♀	femeie în saună
 🧖‍♂	bărbat în saună
 🧖🏻	persoană în saună ton deschis al pielii
@@ -3622,6 +3843,7 @@ $textwords
 🧖🏿	persoană în saună ton închis al pielii
 🧖🏿‍♀	femeie în saună ton închis al pielii
 🧖🏿‍♂	bărbat în saună ton închis al pielii
+🧗	persoană care se cațără
 🧗‍♀	femeie care se cațără
 🧗‍♂	bărbat care se cațără
 🧗🏻	persoană care se cațără ton deschis al pielii
@@ -3639,6 +3861,7 @@ $textwords
 🧗🏿	persoană care se cațără ton închis al pielii
 🧗🏿‍♀	femeie care se cațără ton închis al pielii
 🧗🏿‍♂	bărbat care se cațără ton închis al pielii
+🧘	persoană în poziția lotus
 🧘‍♀	femeie în poziția lotus
 🧘‍♂	bărbat în poziția lotus
 🧘🏻	persoană în poziția lotus ton deschis al pielii
@@ -3656,6 +3879,7 @@ $textwords
 🧘🏿	persoană în poziția lotus ton închis al pielii
 🧘🏿‍♀	femeie în poziția lotus ton închis al pielii
 🧘🏿‍♂	bărbat în poziția lotus ton închis al pielii
+🧙	mag
 🧙‍♀	femeie mag
 🧙‍♂	bărbat mag
 🧙🏻	mag ton deschis al pielii
@@ -3673,6 +3897,7 @@ $textwords
 🧙🏿	mag ton închis al pielii
 🧙🏿‍♀	femeie mag ton închis al pielii
 🧙🏿‍♂	bărbat mag ton închis al pielii
+🧚	zână
 🧚‍♀	femeie zână
 🧚‍♂	bărbat zână
 🧚🏻	zână ton deschis al pielii
@@ -3690,6 +3915,7 @@ $textwords
 🧚🏿	zână ton închis al pielii
 🧚🏿‍♀	femeie zână ton închis al pielii
 🧚🏿‍♂	bărbat zână ton închis al pielii
+🧛	vampir
 🧛‍♀	femeie vampir
 🧛‍♂	bărbat vampir
 🧛🏻	vampir ton deschis al pielii
@@ -3707,6 +3933,7 @@ $textwords
 🧛🏿	vampir ton închis al pielii
 🧛🏿‍♀	femeie vampir ton închis al pielii
 🧛🏿‍♂	bărbat vampir ton închis al pielii
+🧜	persoană sirenă
 🧜‍♀	sirenă
 🧜‍♂	bărbat sirenă
 🧜🏻	persoană sirenă ton deschis al pielii
@@ -3724,6 +3951,7 @@ $textwords
 🧜🏿	persoană sirenă ton închis al pielii
 🧜🏿‍♀	sirenă ton închis al pielii
 🧜🏿‍♂	bărbat sirenă ton închis al pielii
+🧝	elf
 🧝‍♀	femeie elf
 🧝‍♂	bărbat elf
 🧝🏻	elf ton deschis al pielii
@@ -3741,30 +3969,183 @@ $textwords
 🧝🏿	elf ton închis al pielii
 🧝🏿‍♀	femeie elf ton închis al pielii
 🧝🏿‍♂	bărbat elf ton închis al pielii
+🧞	duh
 🧞‍♀	femeie duh
 🧞‍♂	bărbat duh
+🧟	zombi
 🧟‍♀	femeie zombi
 🧟‍♂	bărbat zombi
+🧠	creier
+🧡	inimă portocalie
+🧢	șapcă
+🧣	eșarfă
+🧤	mănuși
+🧥	palton
+🧦	șosete
+🧧	plic roșu
+🧨	petardă
+🧩	piesă de puzzle
+🧪	eprubetă
+🧫	vas Petri
+🧬	ADN
+🧭	busolă
+🧮	abac
+🧯	stingător de incendiu
+🧰	trusă de scule
+🧱	cărămidă
+🧲	magnet
+🧳	bagaj
+🧴	flacon de loțiune
+🧵	ață
+🧶	fir textil
+🧷	ac de siguranță
+🧸	ursuleț de pluș
+🧹	mătură
+🧺	coș
+🧻	sul de hârtie
+🧼	săpun
+🧽	burete
+🧾	chitanță
+🧿	amuletă nazar
+🩰	pantofi de balet
+🩱	costum de înot întreg
+🩲	slip
+🩳	șort
+🩴	șlap
+🩵	inimă albastru-deschis
+🩶	inimă gri
+🩷	inimă roz
+🩸	picătură de sânge
+🩹	leucoplast
+🩺	stetoscop
+🩻	radiografie
+🩼	cârjă
+🪀	yo-yo
+🪁	zmeu
+🪂	parașută
+🪃	bumerang
+🪄	baghetă magică
+🪅	piñata
+🪆	matrioșka
+🪇	maracas
+🪈	flaut
+🪉	harpă
+🪊	trombon
+🪋	meteor
+🪌	radieră
+🪍	plasă cu mâner
+🪎	cufăr de comori
+🪏	lopată
+🪐	planetă cu inele
+🪑	scaun
+🪒	brici
+🪓	topor
+🪔	lampă diya
+🪕	banjo
+🪖	cască militară
+🪗	acordeon
+🪘	tobă înaltă
+🪙	monedă
+🪚	fierăstrău pentru tămplărie
+🪛	șurubelniță
+🪜	scară
+🪝	cârlig
+🪞	oglindă
+🪟	fereastră
+🪠	pompă de aspirare
+🪡	ac de cusut
+🪢	nod
+🪣	găleată
+🪤	cursă de șoareci
+🪥	periuță de dinți
+🪦	piatră funerară
+🪧	placardă
+🪨	piatră
+🪩	glob cu oglinzi
+🪪	carte de identitate
+🪫	baterie slabă
+🪬	hamsa
+🪭	eventai pliabil
+🪮	pieptene cu dinți lungi
+🪯	khanda
+🪰	muscă
+🪱	vierme
+🪲	cărăbuș
+🪳	gândac de bucătărie
+🪴	plantă în ghiveci
+🪵	lemn
+🪶	pană
+🪷	lotus
+🪸	coral
+🪹	cuib gol
+🪺	cuib cu ouă
+🪻	zambilă
+🪼	meduză
+🪽	aripă
+🪾	copac desfrunzit
+🪿	gâscă
+🫀	inimă
+🫁	plămâni
+🫂	persoane îmbrățișate
+🫃	bărbat însărcinat
 🫃🏻	bărbat însărcinat ton deschis al pielii
 🫃🏼	bărbat însărcinat ton semi‑deschis al pielii
 🫃🏽	bărbat însărcinat ton mediu al pielii
 🫃🏾	bărbat însărcinat ton semi‑închis al pielii
 🫃🏿	bărbat însărcinat ton închis al pielii
+🫄	persoană însărcinată
 🫄🏻	persoană însărcinată ton deschis al pielii
 🫄🏼	persoană însărcinată ton semi‑deschis al pielii
 🫄🏽	persoană însărcinată ton mediu al pielii
 🫄🏾	persoană însărcinată ton semi‑închis al pielii
 🫄🏿	persoană însărcinată ton închis al pielii
+🫅	persoană cu coroană
 🫅🏻	persoană cu coroană ton deschis al pielii
 🫅🏼	persoană cu coroană ton semi‑deschis al pielii
 🫅🏽	persoană cu coroană ton mediu al pielii
 🫅🏾	persoană cu coroană ton semi‑închis al pielii
 🫅🏿	persoană cu coroană ton închis al pielii
+🫆	amprentă
+🫈	creatură păroasă
+🫌	fluture monarh
+🫍	orca
+🫎	elan
+🫏	măgar
+🫐	afine
+🫑	ardei gras
+🫒	măslină
+🫓	pită
+🫔	tamale
+🫕	fondue
+🫖	ceainic
+🫗	lichid turnat
+🫘	fasole
+🫙	borcan
+🫚	rădăcină de ghimbir
+🫛	păstaie de mazăre
+🫜	legumă rădăcinoasă
+🫝	murătură
+🫟	împroșcare
+🫠	față care se topește
+🫡	față care salută
+🫢	față cu ochii deschiși și palma la gură
+🫣	față care trage cu ochiul
+🫤	față cu gura pe diagonală
+🫥	față cu contur punctat
+🫦	buză mușcată
+🫧	balonașe
+🫨	față zgâlțâită
+🫩	față cu cearcăne
+🫪	față distorsionată
+🫫	față care se crapă
+🫯	nor de bătaie
+🫰	mână cu degetul mare și arătătorul încrucișate
 🫰🏻	mână cu degetul mare și arătătorul încrucișate ton deschis al pielii
 🫰🏼	mână cu degetul mare și arătătorul încrucișate ton semi‑deschis al pielii
 🫰🏽	mână cu degetul mare și arătătorul încrucișate ton mediu al pielii
 🫰🏾	mână cu degetul mare și arătătorul încrucișate ton semi‑închis al pielii
 🫰🏿	mână cu degetul mare și arătătorul încrucișate ton închis al pielii
+🫱	mână spre dreapta
 🫱🏻	mână spre dreapta ton deschis al pielii
 🫱🏻‍🫲🏼	strângere de mână ton deschis al pielii ton semi‑deschis al pielii
 🫱🏻‍🫲🏽	strângere de mână ton deschis al pielii ton mediu al pielii
@@ -3790,46 +4171,55 @@ $textwords
 🫱🏿‍🫲🏼	strângere de mână ton închis al pielii ton semi‑deschis al pielii
 🫱🏿‍🫲🏽	strângere de mână ton închis al pielii ton mediu al pielii
 🫱🏿‍🫲🏾	strângere de mână ton închis al pielii ton semi‑închis al pielii
+🫲	mână spre stânga
 🫲🏻	mână spre stânga ton deschis al pielii
 🫲🏼	mână spre stânga ton semi‑deschis al pielii
 🫲🏽	mână spre stânga ton mediu al pielii
 🫲🏾	mână spre stânga ton semi‑închis al pielii
 🫲🏿	mână spre stânga ton închis al pielii
+🫳	mână cu palma în jos
 🫳🏻	mână cu palma în jos ton deschis al pielii
 🫳🏼	mână cu palma în jos ton semi‑deschis al pielii
 🫳🏽	mână cu palma în jos ton mediu al pielii
 🫳🏾	mână cu palma în jos ton semi‑închis al pielii
 🫳🏿	mână cu palma în jos ton închis al pielii
+🫴	mână cu palma în sus
 🫴🏻	mână cu palma în sus ton deschis al pielii
 🫴🏼	mână cu palma în sus ton semi‑deschis al pielii
 🫴🏽	mână cu palma în sus ton mediu al pielii
 🫴🏾	mână cu palma în sus ton semi‑închis al pielii
 🫴🏿	mână cu palma în sus ton închis al pielii
+🫵	deget arătător îndreptat spre privitor
 🫵🏻	deget arătător îndreptat spre privitor ton deschis al pielii
 🫵🏼	deget arătător îndreptat spre privitor ton semi‑deschis al pielii
 🫵🏽	deget arătător îndreptat spre privitor ton mediu al pielii
 🫵🏾	deget arătător îndreptat spre privitor ton semi‑închis al pielii
 🫵🏿	deget arătător îndreptat spre privitor ton închis al pielii
+🫶	mâini care formează o inimă
 🫶🏻	mâini care formează o inimă ton deschis al pielii
 🫶🏼	mâini care formează o inimă ton semi‑deschis al pielii
 🫶🏽	mâini care formează o inimă ton mediu al pielii
 🫶🏾	mâini care formează o inimă ton semi‑închis al pielii
 🫶🏿	mâini care formează o inimă ton închis al pielii
+🫷	mână care împinge spre stânga
 🫷🏻	mână care împinge spre stânga ton deschis al pielii
 🫷🏼	mână care împinge spre stânga ton semi‑deschis al pielii
 🫷🏽	mână care împinge spre stânga ton mediu al pielii
 🫷🏾	mână care împinge spre stânga ton semi‑închis al pielii
 🫷🏿	mână care împinge spre stânga ton închis al pielii
+🫸	mână care împinge spre dreapta
 🫸🏻	mână care împinge spre dreapta ton deschis al pielii
 🫸🏼	mână care împinge spre dreapta ton semi‑deschis al pielii
 🫸🏽	mână care împinge spre dreapta ton mediu al pielii
 🫸🏾	mână care împinge spre dreapta ton semi‑închis al pielii
 🫸🏿	mână care împinge spre dreapta ton închis al pielii
+🫹	semn cu degetul mare spre stânga
 🫹🏻	semn cu degetul mare spre stânga ton deschis al pielii
 🫹🏼	semn cu degetul mare spre stânga ton semi‑deschis al pielii
 🫹🏽	semn cu degetul mare spre stânga ton mediu al pielii
 🫹🏾	semn cu degetul mare spre stânga ton semi‑închis al pielii
 🫹🏿	semn cu degetul mare spre stânga ton închis al pielii
+🫺	semn cu degetul mare spre dreapta
 🫺🏻	semn cu degetul mare spre dreapta ton deschis al pielii
 🫺🏼	semn cu degetul mare spre dreapta ton semi‑deschis al pielii
 🫺🏽	semn cu degetul mare spre dreapta ton mediu al pielii

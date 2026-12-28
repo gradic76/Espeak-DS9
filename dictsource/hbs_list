@@ -487,6 +487,7 @@ _tld	t'ild&
    _dpt  _:z'a*Ez_
    _roman  r*'imsko
    _frac   i       // DS9: connector between a number and a vulgar fraction ("1½" jedan i polovina)
+   _pua    'ikon&   // DS9: private use character (icon font), Gordan 2026-12-28
 // DS9: units of measurement and currencies after a number (2026-12-28), see numbers.cpp unit_patterns
 // _u_<id>_1/2/3: forms for 1, 2-4, 5+ (gettext rule); _u_<id>_f: feminine unit; generated from ds9/tools/hbs-units.txt
    _1f	j'edn&

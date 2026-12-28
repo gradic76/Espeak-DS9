@@ -17,7 +17,6 @@ $textwords
 ₩	von
 ₰	alman pennisi
 ₮	Monqoliya Tuqriki
-€	avro
 ฿	Tayland Batı
 ៛	Kamboca Rieli
 ؋	Əfqanıstan Əfqanisi
@@ -2500,6 +2499,7 @@ $textwords
 🕷	hörümçək
 🕸	hörümçək toru
 🕹	coystik
+🕺	əylənən kişilər
 🕺🏻	əylənən kişilər açıq dəri tonu
 🕺🏼	əylənən kişilər orta-açıq dəri tonu
 🕺🏽	əylənən kişilər orta dəri tonu
@@ -2528,6 +2528,7 @@ $textwords
 🖖🏽	vulkan salamı orta dəri tonu
 🖖🏾	vulkan salamı orta-tünd dəri tonu
 🖖🏿	vulkan salamı tünd dəri tonu
+🖤	qara-ürək adam
 🖥	masaüstü kompüter
 🖨	printer
 🖱	kompüter siçanı
@@ -2922,6 +2923,17 @@ $textwords
 🛎	xidmət zəngi
 🛏	yataq
 🛐	tapınaq
+🛑	dayanmaq işarəsi
+🛒	alış-veriş arabası
+🛕	hindu məbədi
+🛖	alaçıq
+🛗	lift
+🛘	torpaq sürüşməsi
+🛙	mayak
+🛜	naqilsiz
+🛝	oyun slaydı
+🛞	təkər
+🛟	üzük buy
 🛠	çəkic və açar
 🛡	qalxan
 🛢	neft silindiri
@@ -2933,11 +2945,37 @@ $textwords
 🛬	təyyarə enir
 🛰	peyk
 🛳	sərnişin gəmisi
+🛴	samokat
+🛵	motorlu skuter
+🛶	qayıq
+🛷	sanka
+🛸	uçan boşqab
+🛹	skeytbord
+🛺	avto-rikşa
+🛻	pikap yüngül avtomobil
+🛼	diyircəkli konki
+🟠	narıncı dairə
+🟡	sarı dairə
+🟢	yaşıl dairə
+🟣	bənövşəyi dairə
+🟤	qəhvəyi dairə
+🟥	qırmızı kvadrat
+🟦	göy kvadrat
+🟧	narıncı kvadrat
+🟨	sarı kvadrat
+🟩	yaşıl kvadrat
+🟪	bənövşəyi kvadrat
+🟫	qəhvəyi kvadrat
+🟰	ağır bərabərlik işarəsi
+🤌	çimdik
 🤌🏻	çimdik açıq dəri tonu
 🤌🏼	çimdik orta-açıq dəri tonu
 🤌🏽	çimdik orta dəri tonu
 🤌🏾	çimdik orta-tünd dəri tonu
 🤌🏿	çimdik tünd dəri tonu
+🤍	ağ ürək
+🤎	qəhvəyi ürək
+🤏	sıxan əl
 🤏🏻	sıxan əl açıq dəri tonu
 🤏🏼	sıxan əl orta-açıq dəri tonu
 🤏🏽	sıxan əl orta dəri tonu
@@ -2957,41 +2995,55 @@ $textwords
 🤘🏽	buynuz işarəsi orta dəri tonu
 🤘🏾	buynuz işarəsi orta-tünd dəri tonu
 🤘🏿	buynuz işarəsi tünd dəri tonu
+🤙	mənə zəng et
 🤙🏻	mənə zəng et açıq dəri tonu
 🤙🏼	mənə zəng et orta-açıq dəri tonu
 🤙🏽	mənə zəng et orta dəri tonu
 🤙🏾	mənə zəng et orta-tünd dəri tonu
 🤙🏿	mənə zəng et tünd dəri tonu
+🤚	yuxarı qalxan əl arxası
 🤚🏻	yuxarı qalxan əl arxası açıq dəri tonu
 🤚🏼	yuxarı qalxan əl arxası orta-açıq dəri tonu
 🤚🏽	yuxarı qalxan əl arxası orta dəri tonu
 🤚🏾	yuxarı qalxan əl arxası orta-tünd dəri tonu
 🤚🏿	yuxarı qalxan əl arxası tünd dəri tonu
+🤛	sola yönələn yumruq
 🤛🏻	sola yönələn yumruq açıq dəri tonu
 🤛🏼	sola yönələn yumruq orta-açıq dəri tonu
 🤛🏽	sola yönələn yumruq orta dəri tonu
 🤛🏾	sola yönələn yumruq orta-tünd dəri tonu
 🤛🏿	sola yönələn yumruq tünd dəri tonu
+🤜	sağa yönələn yumruq
 🤜🏻	sağa yönələn yumruq açıq dəri tonu
 🤜🏼	sağa yönələn yumruq orta-açıq dəri tonu
 🤜🏽	sağa yönələn yumruq orta dəri tonu
 🤜🏾	sağa yönələn yumruq orta-tünd dəri tonu
 🤜🏿	sağa yönələn yumruq tünd dəri tonu
+🤝	salamlaşmaq
 🤝🏻	salamlaşmaq açıq dəri tonu
 🤝🏼	salamlaşmaq orta-açıq dəri tonu
 🤝🏽	salamlaşmaq orta dəri tonu
 🤝🏾	salamlaşmaq orta-tünd dəri tonu
 🤝🏿	salamlaşmaq tünd dəri tonu
+🤞	ümid edirəm
 🤞🏻	ümid edirəm açıq dəri tonu
 🤞🏼	ümid edirəm orta-açıq dəri tonu
 🤞🏽	ümid edirəm orta dəri tonu
 🤞🏾	ümid edirəm orta-tünd dəri tonu
 🤞🏿	ümid edirəm tünd dəri tonu
+🤟	sevgi jesti
 🤟🏻	sevgi jesti açıq dəri tonu
 🤟🏼	sevgi jesti orta-açıq dəri tonu
 🤟🏽	sevgi jesti orta dəri tonu
 🤟🏾	sevgi jesti orta-tünd dəri tonu
 🤟🏿	sevgi jesti tünd dəri tonu
+🤠	papaqlı qaqaş üzü
+🤡	kloun üzü
+🤢	iyrənən üz
+🤣	gülməkdən nəfəsi kəsilmək
+🤤	ağız sulanan üz
+🤥	yalançı adam üzü
+🤦	inanmaq olmur
 🤦‍♀	üzünü tutan qadın
 🤦‍♂	üzünü tutan kişi
 🤦🏻	inanmaq olmur açıq dəri tonu
@@ -3009,31 +3061,46 @@ $textwords
 🤦🏿	inanmaq olmur tünd dəri tonu
 🤦🏿‍♀	üzünü tutan qadın tünd dəri tonu
 🤦🏿‍♂	üzünü tutan kişi tünd dəri tonu
+🤧	asqıran üz
+🤨	qaşları qalxmış üz
+🤩	ulduza heyranlıq
+🤪	dəcəl üz
+🤫	tərpənən sifət
+🤬	ağızda simvolları olan üz
+🤭	ağzını əli ilə örtmüş üz
+🤮	qusan üz
+🤯	partlayan baş
+🤰	hamilə qadın
 🤰🏻	hamilə qadın açıq dəri tonu
 🤰🏼	hamilə qadın orta-açıq dəri tonu
 🤰🏽	hamilə qadın orta dəri tonu
 🤰🏾	hamilə qadın orta-tünd dəri tonu
 🤰🏿	hamilə qadın tünd dəri tonu
+🤱	uşaq əmizdirmə
 🤱🏻	uşaq əmizdirmə açıq dəri tonu
 🤱🏼	uşaq əmizdirmə orta-açıq dəri tonu
 🤱🏽	uşaq əmizdirmə orta dəri tonu
 🤱🏾	uşaq əmizdirmə orta-tünd dəri tonu
 🤱🏿	uşaq əmizdirmə tünd dəri tonu
+🤲	əllər yuxarı
 🤲🏻	əllər yuxarı açıq dəri tonu
 🤲🏼	əllər yuxarı orta-açıq dəri tonu
 🤲🏽	əllər yuxarı orta dəri tonu
 🤲🏾	əllər yuxarı orta-tünd dəri tonu
 🤲🏿	əllər yuxarı tünd dəri tonu
+🤳	özçəkim
 🤳🏻	özçəkim açıq dəri tonu
 🤳🏼	özçəkim orta-açıq dəri tonu
 🤳🏽	özçəkim orta dəri tonu
 🤳🏾	özçəkim orta-tünd dəri tonu
 🤳🏿	özçəkim tünd dəri tonu
+🤴	oğlan şahzadə
 🤴🏻	oğlan şahzadə açıq dəri tonu
 🤴🏼	oğlan şahzadə orta-açıq dəri tonu
 🤴🏽	oğlan şahzadə orta dəri tonu
 🤴🏾	oğlan şahzadə orta-tünd dəri tonu
 🤴🏿	oğlan şahzadə tünd dəri tonu
+🤵	smokinqli şəxs
 🤵‍♀	smokinqli qadın
 🤵‍♂	smokinqli adam
 🤵🏻	smokinqli şəxs açıq dəri tonu
@@ -3051,11 +3118,13 @@ $textwords
 🤵🏿	smokinqli şəxs tünd dəri tonu
 🤵🏿‍♀	smokinqli qadın tünd dəri tonu
 🤵🏿‍♂	smokinqli adam tünd dəri tonu
+🤶	xanım Klaus
 🤶🏻	xanım Klaus açıq dəri tonu
 🤶🏼	xanım Klaus orta-açıq dəri tonu
 🤶🏽	xanım Klaus orta dəri tonu
 🤶🏾	xanım Klaus orta-tünd dəri tonu
 🤶🏿	xanım Klaus tünd dəri tonu
+🤷	çiynini çəkmək
 🤷‍♀	çiynini çəkən qadın
 🤷‍♂	çiynini çəkən kişi
 🤷🏻	çiynini çəkmək açıq dəri tonu
@@ -3073,6 +3142,7 @@ $textwords
 🤷🏿	çiynini çəkmək tünd dəri tonu
 🤷🏿‍♀	çiynini çəkən qadın tünd dəri tonu
 🤷🏿‍♂	çiynini çəkən kişi tünd dəri tonu
+🤸	akrobatik hərəkət
 🤸‍♀	aktobat qadın
 🤸‍♂	akrobat kişi
 🤸🏻	akrobatik hərəkət açıq dəri tonu
@@ -3090,6 +3160,7 @@ $textwords
 🤸🏿	akrobatik hərəkət tünd dəri tonu
 🤸🏿‍♀	aktobat qadın tünd dəri tonu
 🤸🏿‍♂	akrobat kişi tünd dəri tonu
+🤹	janqlyor
 🤹‍♀	jonqlyor qadın
 🤹‍♂	jonqlyor kişi
 🤹🏻	janqlyor açıq dəri tonu
@@ -3107,6 +3178,8 @@ $textwords
 🤹🏿	janqlyor tünd dəri tonu
 🤹🏿‍♀	jonqlyor qadın tünd dəri tonu
 🤹🏿‍♂	jonqlyor kişi tünd dəri tonu
+🤺	qılınc oynatma
+🤼	güləş
 🤼‍♀	güləşçi qadın
 🤼‍♂	güləşçi kişi
 🤼🏻	güləş açıq dəri tonu
@@ -3124,6 +3197,7 @@ $textwords
 🤼🏿	güləş tünd dəri tonu
 🤼🏿‍♀	güləşçi qadın tünd dəri tonu
 🤼🏿‍♂	güləşçi kişi tünd dəri tonu
+🤽	su polosu
 🤽‍♀	su poloçusu qadın
 🤽‍♂	su poloçusu kişi
 🤽🏻	su polosu açıq dəri tonu
@@ -3141,6 +3215,7 @@ $textwords
 🤽🏿	su polosu tünd dəri tonu
 🤽🏿‍♀	su poloçusu qadın tünd dəri tonu
 🤽🏿‍♂	su poloçusu kişi tünd dəri tonu
+🤾	həndbol
 🤾‍♀	həndbolçu qadın
 🤾‍♂	həndbolçu kişi
 🤾🏻	həndbol açıq dəri tonu
@@ -3158,26 +3233,142 @@ $textwords
 🤾🏿	həndbol tünd dəri tonu
 🤾🏿‍♀	həndbolçu qadın tünd dəri tonu
 🤾🏿‍♂	həndbolçu kişi tünd dəri tonu
+🤿	dalğıc maskası
+🥀	solmuş gül
+🥁	davul
+🥂	badələri qaldırmaq
+🥃	viski stəkanı
+🥄	qaşıq
+🥅	darvaza
+🥇	qızıl medal
+🥈	gümüş medal
+🥉	bürünc medal
+🥊	boks əlcəyi
+🥋	döyüş idmanı geyimi
+🥌	qıvrım daş
+🥍	lakross
+🥎	softbol
+🥏	uçan disk
+🥐	kruasan
+🥑	avokado
+🥒	xiyar
+🥓	bekon
+🥔	kartof
+🥕	kök
+🥖	kərpic çörək
+🥗	salat
+🥘	dayaz qazan
+🥙	qutab
+🥚	yumurta
+🥛	bir stəkan süd
+🥜	yer fındığı
+🥝	kivi
+🥞	blin
+🥟	klyotek
+🥠	bəxt peçenyesi
+🥡	özünlə aparmaq qutusu
+🥢	yemək çubuqları
+🥣	qaşıq ilə kasa
+🥤	borucuqlu stəkan
+🥥	kokos
+🥦	brokkoli
+🥧	piroq
+🥨	pretsel
+🥩	ət tikəsi
+🥪	sendviç
+🥫	konserv qida
+🥬	kahı
+🥭	manqo
+🥮	ay piroqu
+🥯	bublik
+🥰	3 ürəkli təbəssümlü üz
+🥱	əsnəyən üz
+🥲	göz yaşları ilə gülümsəyən üz
+🥳	parti edən üz
+🥴	gicəllənən üz
+🥵	pörtləmiş üz
+🥶	donmuş üz
+🥷	nindza
 🥷🏻	nindza açıq dəri tonu
 🥷🏼	nindza orta-açıq dəri tonu
 🥷🏽	nindza orta dəri tonu
 🥷🏾	nindza orta-tünd dəri tonu
 🥷🏿	nindza tünd dəri tonu
+🥸	maskalanmış üz
+🥹	dolmuş gözləri olan üz
+🥺	yalvaran üz
+🥻	sari
+🥼	laboratoriya geyimi
+🥽	qoruyucu eynək
+🥾	gəzinti botinkası
+🥿	yastı ayaqqabı
 🦀	qırmızı xərçəng
 🦁	aslan
 🦂	əqrəb
 🦃	hinduşka
 🦄	təkbuynuz
+🦅	qartal
+🦆	ördək
+🦇	yarasa
+🦈	akula
+🦉	bayquş
+🦊	tülkü
+🦋	kəpənək
+🦌	maral
+🦍	qorilla
+🦎	kərtənkələ
+🦏	kərgədan
+🦐	krevet
+🦑	səkkiz ayaq
+🦒	zürafə
+🦓	zebra
+🦔	kirpi
+🦕	sauropod
+🦖	Tireks
+🦗	cırcırama
+🦘	kenquru
+🦙	lama
+🦚	tovuz
+🦛	hippopotam
+🦜	tutuquşu
+🦝	yenot
+🦞	lobster
+🦟	ağcaqanad
+🦠	mikrob
+🦡	porsuq
+🦢	qu
+🦣	mamont
+🦤	dodo
+🦥	tənbəl
+🦦	samur
+🦧	oranqutanq
+🦨	skunsk
+🦩	flaminqo
+🦪	stridiya
+🦫	qunduz
+🦬	bizon
+🦭	suiti
+🦮	bələdçi it
+🦯	zond
+🦰	qırmızı saç
+🦱	buruq saç
+🦲	keçəl
+🦳	ağ saç
+🦴	sümük
+🦵	qıç
 🦵🏻	qıç açıq dəri tonu
 🦵🏼	qıç orta-açıq dəri tonu
 🦵🏽	qıç orta dəri tonu
 🦵🏾	qıç orta-tünd dəri tonu
 🦵🏿	qıç tünd dəri tonu
+🦶	ayaq
 🦶🏻	ayaq açıq dəri tonu
 🦶🏼	ayaq orta-açıq dəri tonu
 🦶🏽	ayaq orta dəri tonu
 🦶🏾	ayaq orta-tünd dəri tonu
 🦶🏿	ayaq tünd dəri tonu
+🦷	diş
+🦸	superqəhrəman
 🦸‍♀	qadın superqəhrəman
 🦸‍♂	kişi superqəhrəman
 🦸🏻	superqəhrəman açıq dəri tonu
@@ -3195,6 +3386,7 @@ $textwords
 🦸🏿	superqəhrəman tünd dəri tonu
 🦸🏿‍♀	qadın superqəhrəman tünd dəri tonu
 🦸🏿‍♂	kişi superqəhrəman tünd dəri tonu
+🦹	supercani
 🦹‍♀	qadın supercani
 🦹‍♂	kişi supercani
 🦹🏻	supercani açıq dəri tonu
@@ -3212,12 +3404,31 @@ $textwords
 🦹🏿	supercani tünd dəri tonu
 🦹🏿‍♀	qadın supercani tünd dəri tonu
 🦹🏿‍♂	kişi supercani tünd dəri tonu
+🦺	güvənlik jaketi
+🦻	eşitmə cihazlı qulaq
 🦻🏻	eşitmə cihazlı qulaq açıq dəri tonu
 🦻🏼	eşitmə cihazlı qulaq orta-açıq dəri tonu
 🦻🏽	eşitmə cihazlı qulaq orta dəri tonu
 🦻🏾	eşitmə cihazlı qulaq orta-tünd dəri tonu
 🦻🏿	eşitmə cihazlı qulaq tünd dəri tonu
+🦼	motorlu təkərli kreslo
+🦽	manual təkərli kreslo
+🦾	mexaniki əl
+🦿	mexaniki ayaq
 🧀	pendir
+🧁	keks
+🧂	duz
+🧃	içki qutusu
+🧄	sarımsaq
+🧅	soğan
+🧆	falafel
+🧇	vafli
+🧈	kərə yağı
+🧉	mate
+🧊	buz kubu
+🧋	köpüklü çay
+🧌	troll
+🧍	duran adam
 🧍‍♀	duran qadın
 🧍‍♂	duran kişi
 🧍🏻	duran adam açıq dəri tonu
@@ -3235,6 +3446,7 @@ $textwords
 🧍🏿	duran adam tünd dəri tonu
 🧍🏿‍♀	duran qadın tünd dəri tonu
 🧍🏿‍♂	duran kişi tünd dəri tonu
+🧎	dizi üstündə adam
 🧎‍➡	dizi üstündə adam sağa baxan
 🧎‍♀	dizi üstündə qadın
 🧎‍♀‍➡	dizi üstündə qadın sağa baxan
@@ -3270,6 +3482,7 @@ $textwords
 🧎🏿‍♀‍➡	dizi üstündə qadın tünd dəri tonu sağa baxan
 🧎🏿‍♂	dizi üstündə kişi tünd dəri tonu
 🧎🏿‍♂‍➡	dizi üstündə kişi tünd dəri tonu sağa baxan
+🧏	kar şəxs
 🧏‍♀	kar qadın
 🧏‍♂	kar kişi
 🧏🏻	kar şəxs açıq dəri tonu
@@ -3287,6 +3500,8 @@ $textwords
 🧏🏿	kar şəxs tünd dəri tonu
 🧏🏿‍♀	kar qadın tünd dəri tonu
 🧏🏿‍♂	kar kişi tünd dəri tonu
+🧐	monokllu üz
+🧑	böyük
 🧑‍✈	pilot
 🧑‍⚕	tibb işçisi
 🧑‍⚖	hakim
@@ -3576,16 +3791,19 @@ $textwords
 🧑‍🧒	ailə yetkin uşaq
 🧑‍🧒‍🧒	ailə yetkin uşaq uşaq
 🧑‍🩰	balet rəqqası
+🧒	uşaq
 🧒🏻	uşaq açıq dəri tonu
 🧒🏼	uşaq orta-açıq dəri tonu
 🧒🏽	uşaq orta dəri tonu
 🧒🏾	uşaq orta-tünd dəri tonu
 🧒🏿	uşaq tünd dəri tonu
+🧓	yaşlı böyük
 🧓🏻	yaşlı böyük açıq dəri tonu
 🧓🏼	yaşlı böyük orta-açıq dəri tonu
 🧓🏽	yaşlı böyük orta dəri tonu
 🧓🏾	yaşlı böyük orta-tünd dəri tonu
 🧓🏿	yaşlı böyük tünd dəri tonu
+🧔	saqqallı şəxs
 🧔‍♀	qadın saqqal
 🧔‍♂	kişi
 🧔🏻	saqqallı şəxs açıq dəri tonu
@@ -3603,11 +3821,13 @@ $textwords
 🧔🏿	saqqallı şəxs tünd dəri tonu
 🧔🏿‍♀	qadın tünd dəri tonu saqqal
 🧔🏿‍♂	kişi
+🧕	şərfli qadın
 🧕🏻	şərfli qadın açıq dəri tonu
 🧕🏼	şərfli qadın orta-açıq dəri tonu
 🧕🏽	şərfli qadın orta dəri tonu
 🧕🏾	şərfli qadın orta-tünd dəri tonu
 🧕🏿	şərfli qadın tünd dəri tonu
+🧖	buxarlı otaqda adam
 🧖‍♀	buxarlı otaqda qadın
 🧖‍♂	buxarlı otaqda kişi
 🧖🏻	buxarlı otaqda adam açıq dəri tonu
@@ -3625,6 +3845,7 @@ $textwords
 🧖🏿	buxarlı otaqda adam tünd dəri tonu
 🧖🏿‍♀	buxarlı otaqda qadın tünd dəri tonu
 🧖🏿‍♂	buxarlı otaqda kişi tünd dəri tonu
+🧗	dırmaşan adam
 🧗‍♀	dırmaşan qadın
 🧗‍♂	dırmaşan kişi
 🧗🏻	dırmaşan adam açıq dəri tonu
@@ -3642,6 +3863,7 @@ $textwords
 🧗🏿	dırmaşan adam tünd dəri tonu
 🧗🏿‍♀	dırmaşan qadın tünd dəri tonu
 🧗🏿‍♂	dırmaşan kişi tünd dəri tonu
+🧘	lotus pozisiyasında adam
 🧘‍♀	lotus pozisiyasında qadın
 🧘‍♂	lotus pozisiyasında kişi
 🧘🏻	lotus pozisiyasında adam açıq dəri tonu
@@ -3659,6 +3881,7 @@ $textwords
 🧘🏿	lotus pozisiyasında adam tünd dəri tonu
 🧘🏿‍♀	lotus pozisiyasında qadın tünd dəri tonu
 🧘🏿‍♂	lotus pozisiyasında kişi tünd dəri tonu
+🧙	maq
 🧙‍♀	qadın maq
 🧙‍♂	kişi maq
 🧙🏻	maq açıq dəri tonu
@@ -3676,6 +3899,7 @@ $textwords
 🧙🏿	maq tünd dəri tonu
 🧙🏿‍♀	qadın maq tünd dəri tonu
 🧙🏿‍♂	kişi maq tünd dəri tonu
+🧚	pəri
 🧚‍♀	qadın pəri
 🧚‍♂	kişi pəri
 🧚🏻	pəri açıq dəri tonu
@@ -3693,6 +3917,7 @@ $textwords
 🧚🏿	pəri tünd dəri tonu
 🧚🏿‍♀	qadın pəri tünd dəri tonu
 🧚🏿‍♂	kişi pəri tünd dəri tonu
+🧛	vampir
 🧛‍♀	qadın vampir
 🧛‍♂	kişi vampir
 🧛🏻	vampir açıq dəri tonu
@@ -3710,6 +3935,7 @@ $textwords
 🧛🏿	vampir tünd dəri tonu
 🧛🏿‍♀	qadın vampir tünd dəri tonu
 🧛🏿‍♂	kişi vampir tünd dəri tonu
+🧜	dəniz adamı
 🧜‍♀	su pərisi
 🧜‍♂	dəniz kişisi
 🧜🏻	dəniz adamı açıq dəri tonu
@@ -3727,6 +3953,7 @@ $textwords
 🧜🏿	dəniz adamı tünd dəri tonu
 🧜🏿‍♀	su pərisi tünd dəri tonu
 🧜🏿‍♂	dəniz kişisi tünd dəri tonu
+🧝	elf
 🧝‍♀	qadın elf
 🧝‍♂	kişi elf
 🧝🏻	elf açıq dəri tonu
@@ -3744,30 +3971,183 @@ $textwords
 🧝🏿	elf tünd dəri tonu
 🧝🏿‍♀	qadın elf tünd dəri tonu
 🧝🏿‍♂	kişi elf tünd dəri tonu
+🧞	cin
 🧞‍♀	qadın cin
 🧞‍♂	kişi cin
+🧟	zombi
 🧟‍♀	qadın zombi
 🧟‍♂	kişi zombi
+🧠	beyin
+🧡	narıncı ürək
+🧢	kepka
+🧣	şərf
+🧤	əlcəklər
+🧥	palto
+🧦	corablar
+🧧	qırmızı zərf
+🧨	feyerverk
+🧩	pazl
+🧪	sınaq şüşəsi
+🧫	Petri qabı
+🧬	dnt
+🧭	kompas
+🧮	çötkə
+🧯	alov söndürən
+🧰	alətlər qutusu
+🧱	kərpic
+🧲	maqnit
+🧳	yük
+🧴	losyon şüşəsi
+🧵	sap
+🧶	iplik
+🧷	sancaq
+🧸	plüş ayı
+🧹	süpürgə
+🧺	səbət
+🧻	kağız rulonu
+🧼	sabun
+🧽	süngər
+🧾	qəbz
+🧿	gözmüncuğu
+🩰	balet ayaqqabıları
+🩱	bir hissəli üzgüçülük geyimi
+🩲	trusik
+🩳	şort
+🩴	vyetnamka
+🩵	açıq mavi ürək
+🩶	boz ürək
+🩷	çəhrayı ürək
+🩸	qan damlası
+🩹	yapışan bandaj
+🩺	stetoskop
+🩻	rentgen
+🩼	qoltuqağacı
+🪀	yo-yo
+🪁	çərpələng
+🪂	paraşüt
+🪃	bumeranq
+🪄	sehrli çubuq
+🪅	pinyata
+🪆	matryoşkalar
+🪇	marakas
+🪈	fleyta
+🪉	arfa
+🪊	trombon
+🪋	meteor
+🪌	pozan
+🪍	kəpənəktutan
+🪎	xəzinə sandığı
+🪏	bel
+🪐	üzüklü planet
+🪑	stul
+🪒	ülgüc
+🪓	balta
+🪔	yağ lampası
+🪕	banco
+🪖	hərbi dəbilqə
+🪗	akkordeon
+🪘	uzun baraban
+🪙	xırda pul
+🪚	əl mişarı
+🪛	vintaçan
+🪜	nərdivan
+🪝	qarmaq
+🪞	güzgü
+🪟	pəncərə
+🪠	porşen
+🪡	tikiş maşınının iynəsi
+🪢	düyün
+🪣	vedrə
+🪤	siçan tələsi
+🪥	diş fırçası
+🪦	başdaşı
+🪧	plakat
+🪨	qaya
+🪩	güzgü top
+🪪	şəxsiyyət vəsiqəsi
+🪫	bitən enerji
+🪬	hamsa
+🪭	yığılan yelpik
+🪮	saç düzümü
+🪯	xanda
+🪰	milçək
+🪱	soxulcan
+🪲	tarakan
+🪳	mətbəxqurdu
+🪴	dibçək bitkisi
+🪵	odun
+🪶	lələk
+🪷	lotus
+🪸	mərcan
+🪹	boş yuva
+🪺	yumurtalı yuva
+🪻	sümbül
+🪼	meduza
+🪽	qanad
+🪾	yarpaqsız ağac
+🪿	qaz
+🫀	ürək
+🫁	ağciyərlər
+🫂	qucaqlaşan insanlar
+🫃	hamilə kişi
 🫃🏻	hamilə kişi açıq dəri tonu
 🫃🏼	hamilə kişi orta-açıq dəri tonu
 🫃🏽	hamilə kişi orta dəri tonu
 🫃🏾	hamilə kişi orta-tünd dəri tonu
 🫃🏿	hamilə kişi tünd dəri tonu
+🫄	hamilə adam
 🫄🏻	hamilə adam açıq dəri tonu
 🫄🏼	hamilə adam orta-açıq dəri tonu
 🫄🏽	hamilə adam orta dəri tonu
 🫄🏾	hamilə adam orta-tünd dəri tonu
 🫄🏿	hamilə adam tünd dəri tonu
+🫅	taclı adam
 🫅🏻	taclı adam açıq dəri tonu
 🫅🏼	taclı adam orta-açıq dəri tonu
 🫅🏽	taclı adam orta dəri tonu
 🫅🏾	taclı adam orta-tünd dəri tonu
 🫅🏿	taclı adam tünd dəri tonu
+🫆	barmaq izi
+🫈	tüklü məxluq
+🫌	monarx kəpənəyi
+🫍	orka
+🫎	sığın
+🫏	eşşək
+🫐	qaragilələr
+🫑	bolqar bibəri
+🫒	zeytun
+🫓	yumru çörək
+🫔	tamal
+🫕	fondyu
+🫖	çaynik
+🫗	maye süzülməsi
+🫘	lobya
+🫙	banka
+🫚	zəncəfil kökü
+🫛	noxud qabığı
+🫜	meyvəköklü
+🫝	xiyar turşusu
+🫟	sıçratmaq
+🫠	əriyən üz
+🫡	salamlayan üz
+🫢	açıq gözlü üz və ağzı tutmuş əl
+🫣	baxan gözlə üz
+🫤	diaqonal ağızlı üz
+🫥	nöqtəli xətli üz
+🫦	dişlənən dodaq
+🫧	köpüklər
+🫨	silkələnən üz
+🫩	altı torbalanmış gözləri olan üz
+🫪	əyilmiş üz
+🫫	Sınıq üz
+🫯	savaş buludu
+🫰	əl barmağı və baş barmağı çarpazlanmış vəziyyətdə
 🫰🏻	əl barmağı və baş barmağı çarpazlanmış vəziyyətdə açıq dəri tonu
 🫰🏼	əl barmağı və baş barmağı çarpazlanmış vəziyyətdə orta-açıq dəri tonu
 🫰🏽	əl barmağı və baş barmağı çarpazlanmış vəziyyətdə orta dəri tonu
 🫰🏾	əl barmağı və baş barmağı çarpazlanmış vəziyyətdə orta-tünd dəri tonu
 🫰🏿	əl barmağı və baş barmağı çarpazlanmış vəziyyətdə tünd dəri tonu
+🫱	sağ əl
 🫱🏻	sağ əl açıq dəri tonu
 🫱🏻‍🫲🏼	salamlaşmaq açıq dəri tonu orta-açıq dəri tonu
 🫱🏻‍🫲🏽	salamlaşmaq açıq dəri tonu orta dəri tonu
@@ -3793,46 +4173,55 @@ $textwords
 🫱🏿‍🫲🏼	salamlaşmaq tünd dəri tonu orta-açıq dəri tonu
 🫱🏿‍🫲🏽	salamlaşmaq tünd dəri tonu orta dəri tonu
 🫱🏿‍🫲🏾	salamlaşmaq tünd dəri tonu orta-tünd dəri tonu
+🫲	sol əl
 🫲🏻	sol əl açıq dəri tonu
 🫲🏼	sol əl orta-açıq dəri tonu
 🫲🏽	sol əl orta dəri tonu
 🫲🏾	sol əl orta-tünd dəri tonu
 🫲🏿	sol əl tünd dəri tonu
+🫳	aşağı əl
 🫳🏻	aşağı əl açıq dəri tonu
 🫳🏼	aşağı əl orta-açıq dəri tonu
 🫳🏽	aşağı əl orta dəri tonu
 🫳🏾	aşağı əl orta-tünd dəri tonu
 🫳🏿	aşağı əl tünd dəri tonu
+🫴	yuxarı əl
 🫴🏻	yuxarı əl açıq dəri tonu
 🫴🏼	yuxarı əl orta-açıq dəri tonu
 🫴🏽	yuxarı əl orta dəri tonu
 🫴🏾	yuxarı əl orta-tünd dəri tonu
 🫴🏿	yuxarı əl tünd dəri tonu
+🫵	tamaşaçıya işarə edən barmaq
 🫵🏻	tamaşaçıya işarə edən barmaq açıq dəri tonu
 🫵🏼	tamaşaçıya işarə edən barmaq orta-açıq dəri tonu
 🫵🏽	tamaşaçıya işarə edən barmaq orta dəri tonu
 🫵🏾	tamaşaçıya işarə edən barmaq orta-tünd dəri tonu
 🫵🏿	tamaşaçıya işarə edən barmaq tünd dəri tonu
+🫶	əldən ürək
 🫶🏻	əldən ürək açıq dəri tonu
 🫶🏼	əldən ürək orta-açıq dəri tonu
 🫶🏽	əldən ürək orta dəri tonu
 🫶🏾	əldən ürək orta-tünd dəri tonu
 🫶🏿	əldən ürək tünd dəri tonu
+🫷	sola itələyən əl
 🫷🏻	sola itələyən əl açıq dəri tonu
 🫷🏼	sola itələyən əl orta-açıq dəri tonu
 🫷🏽	sola itələyən əl orta dəri tonu
 🫷🏾	sola itələyən əl orta-tünd dəri tonu
 🫷🏿	sola itələyən əl tünd dəri tonu
+🫸	sağa basan əl
 🫸🏻	sağa basan əl açıq dəri tonu
 🫸🏼	sağa basan əl orta-açıq dəri tonu
 🫸🏽	sağa basan əl orta dəri tonu
 🫸🏾	sağa basan əl orta-tünd dəri tonu
 🫸🏿	sağa basan əl tünd dəri tonu
+🫹	sola baxan baş barmaq işarəsi
 🫹🏻	sola baxan baş barmaq işarəsi açıq dəri tonu
 🫹🏼	sola baxan baş barmaq işarəsi orta-açıq dəri tonu
 🫹🏽	sola baxan baş barmaq işarəsi orta dəri tonu
 🫹🏾	sola baxan baş barmaq işarəsi orta-tünd dəri tonu
 🫹🏿	sola baxan baş barmaq işarəsi tünd dəri tonu
+🫺	sağa baş barmaq işarəsi
 🫺🏻	sağa baş barmaq işarəsi açıq dəri tonu
 🫺🏼	sağa baş barmaq işarəsi orta-açıq dəri tonu
 🫺🏽	sağa baş barmaq işarəsi orta dəri tonu

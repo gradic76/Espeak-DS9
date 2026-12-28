@@ -17,7 +17,6 @@ $textwords
 ₩	vonn
 ₰	þýskt pfennig
 ₮	mongólskur túríkur
-€	evra
 ฿	taílenskt bat
 ៛	kambódískt ríal
 ؋	afgani
@@ -2500,6 +2499,7 @@ $textwords
 🕷	könguló
 🕸	köngulóarvefur
 🕹	stýripinni
+🕺	dansandi karl
 🕺🏻	dansandi karl ljós húðlitur
 🕺🏼	dansandi karl meðalljós húðlitur
 🕺🏽	dansandi karl millihúðlitur
@@ -2528,6 +2528,7 @@ $textwords
 🖖🏽	vulcan-kveðja millihúðlitur
 🖖🏾	vulcan-kveðja meðaldökkur húðlitur
 🖖🏿	vulcan-kveðja dökkur húðlitur
+🖤	svart hjarta
 🖥	heimilistölva
 🖨	prentari
 🖱	tölvumús
@@ -2922,6 +2923,17 @@ $textwords
 🛎	hótelbjalla
 🛏	rúm
 🛐	tilbeiðslustaður
+🛑	stöðvunarskylda
+🛒	innkaupakerra
+🛕	hindúahof
+🛖	kofi
+🛗	lyfta
+🛘	skriða
+🛙	viti
+🛜	þráðlaust
+🛝	rennibraut
+🛞	hjól
+🛟	björgunarhringur
 🛠	hamar og skiptilykill
 🛡	skjöldur
 🛢	olíutunna
@@ -2933,11 +2945,37 @@ $textwords
 🛬	flugvél í lendingu
 🛰	gervihnöttur
 🛳	farþegaskip
+🛴	hlaupahjól
+🛵	vespa
+🛶	kanó
+🛷	sleði
+🛸	fljúgandi diskur
+🛹	hjólabretti
+🛺	vélknúinn léttvagn
+🛻	pallbíll
+🛼	hjólaskautar
+🟠	appelsínugulur hringur
+🟡	gulur hringur
+🟢	grænn hringur
+🟣	fjólublár hringur
+🟤	brúnn hringur
+🟥	rauður ferningur
+🟦	blár ferningur
+🟧	appelsínugulur ferningur
+🟨	gulur ferningur
+🟩	grænn ferningur
+🟪	fjólublár ferningur
+🟫	brúnn ferningur
+🟰	þungt jafnaðarmerki
+🤌	klípandi fingur
 🤌🏻	klípandi fingur ljós húðlitur
 🤌🏼	klípandi fingur meðalljós húðlitur
 🤌🏽	klípandi fingur millihúðlitur
 🤌🏾	klípandi fingur meðaldökkur húðlitur
 🤌🏿	klípandi fingur dökkur húðlitur
+🤍	hvítt hjarta
+🤎	brúnt hjarta
+🤏	klípandi hönd
 🤏🏻	klípandi hönd ljós húðlitur
 🤏🏼	klípandi hönd meðalljós húðlitur
 🤏🏽	klípandi hönd millihúðlitur
@@ -2957,41 +2995,55 @@ $textwords
 🤘🏽	rokkmerki millihúðlitur
 🤘🏾	rokkmerki meðaldökkur húðlitur
 🤘🏿	rokkmerki dökkur húðlitur
+🤙	hringdu
 🤙🏻	hringdu ljós húðlitur
 🤙🏼	hringdu meðalljós húðlitur
 🤙🏽	hringdu millihúðlitur
 🤙🏾	hringdu meðaldökkur húðlitur
 🤙🏿	hringdu dökkur húðlitur
+🤚	upprétt hönd
 🤚🏻	upprétt hönd ljós húðlitur
 🤚🏼	upprétt hönd meðalljós húðlitur
 🤚🏽	upprétt hönd millihúðlitur
 🤚🏾	upprétt hönd meðaldökkur húðlitur
 🤚🏿	upprétt hönd dökkur húðlitur
+🤛	hægri hnefi
 🤛🏻	hægri hnefi ljós húðlitur
 🤛🏼	hægri hnefi meðalljós húðlitur
 🤛🏽	hægri hnefi millihúðlitur
 🤛🏾	hægri hnefi meðaldökkur húðlitur
 🤛🏿	hægri hnefi dökkur húðlitur
+🤜	vinstri hnefi
 🤜🏻	vinstri hnefi ljós húðlitur
 🤜🏼	vinstri hnefi meðalljós húðlitur
 🤜🏽	vinstri hnefi millihúðlitur
 🤜🏾	vinstri hnefi meðaldökkur húðlitur
 🤜🏿	vinstri hnefi dökkur húðlitur
+🤝	handaband
 🤝🏻	handaband ljós húðlitur
 🤝🏼	handaband meðalljós húðlitur
 🤝🏽	handaband millihúðlitur
 🤝🏾	handaband meðaldökkur húðlitur
 🤝🏿	handaband dökkur húðlitur
+🤞	krosslagðir fingur
 🤞🏻	krosslagðir fingur ljós húðlitur
 🤞🏼	krosslagðir fingur meðalljós húðlitur
 🤞🏽	krosslagðir fingur millihúðlitur
 🤞🏾	krosslagðir fingur meðaldökkur húðlitur
 🤞🏿	krosslagðir fingur dökkur húðlitur
+🤟	elska-þig merki
 🤟🏻	elska-þig merki ljós húðlitur
 🤟🏼	elska-þig merki meðalljós húðlitur
 🤟🏽	elska-þig merki millihúðlitur
 🤟🏾	elska-þig merki meðaldökkur húðlitur
 🤟🏿	elska-þig merki dökkur húðlitur
+🤠	kúreki
+🤡	trúður
+🤢	gubbukall
+🤣	veltist um af hlátri
+🤤	slefandi
+🤥	lygari
+🤦	hönd fyrir andlit
 🤦‍♀	kona með hönd fyrir andlit
 🤦‍♂	maður með hönd fyrir andlit
 🤦🏻	hönd fyrir andlit ljós húðlitur
@@ -3009,31 +3061,46 @@ $textwords
 🤦🏿	hönd fyrir andlit dökkur húðlitur
 🤦🏿‍♀	kona með hönd fyrir andlit dökkur húðlitur
 🤦🏿‍♂	maður með hönd fyrir andlit dökkur húðlitur
+🤧	hnerrandi andlit
+🤨	andlit með yppta brún
+🤩	stjörnustjarfur
+🤪	sturlað andlit
+🤫	andlit að segja uss
+🤬	andlit með tákn fyrir munni
+🤭	andlit með hendi fyrir munn
+🤮	ælandi andlit
+🤯	splundrað höfuð
+🤰	ólétt kona
 🤰🏻	ólétt kona ljós húðlitur
 🤰🏼	ólétt kona meðalljós húðlitur
 🤰🏽	ólétt kona millihúðlitur
 🤰🏾	ólétt kona meðaldökkur húðlitur
 🤰🏿	ólétt kona dökkur húðlitur
+🤱	brjóstagjöf
 🤱🏻	brjóstagjöf ljós húðlitur
 🤱🏼	brjóstagjöf meðalljós húðlitur
 🤱🏽	brjóstagjöf millihúðlitur
 🤱🏾	brjóstagjöf meðaldökkur húðlitur
 🤱🏿	brjóstagjöf dökkur húðlitur
+🤲	lófar saman
 🤲🏻	lófar saman ljós húðlitur
 🤲🏼	lófar saman meðalljós húðlitur
 🤲🏽	lófar saman millihúðlitur
 🤲🏾	lófar saman meðaldökkur húðlitur
 🤲🏿	lófar saman dökkur húðlitur
+🤳	sjálfa
 🤳🏻	sjálfa ljós húðlitur
 🤳🏼	sjálfa meðalljós húðlitur
 🤳🏽	sjálfa millihúðlitur
 🤳🏾	sjálfa meðaldökkur húðlitur
 🤳🏿	sjálfa dökkur húðlitur
+🤴	prins
 🤴🏻	prins ljós húðlitur
 🤴🏼	prins meðalljós húðlitur
 🤴🏽	prins millihúðlitur
 🤴🏾	prins meðaldökkur húðlitur
 🤴🏿	prins dökkur húðlitur
+🤵	smóking
 🤵‍♀	kona í smóking
 🤵‍♂	karl í smóking
 🤵🏻	smóking ljós húðlitur
@@ -3051,11 +3118,13 @@ $textwords
 🤵🏿	smóking dökkur húðlitur
 🤵🏿‍♀	kona í smóking dökkur húðlitur
 🤵🏿‍♂	karl í smóking dökkur húðlitur
+🤶	jólamamma
 🤶🏻	jólamamma ljós húðlitur
 🤶🏼	jólamamma meðalljós húðlitur
 🤶🏽	jólamamma millihúðlitur
 🤶🏾	jólamamma meðaldökkur húðlitur
 🤶🏿	jólamamma dökkur húðlitur
+🤷	yppir öxlum
 🤷‍♀	kona yppir öxlum
 🤷‍♂	maður yppir öxlum
 🤷🏻	yppir öxlum ljós húðlitur
@@ -3073,6 +3142,7 @@ $textwords
 🤷🏿	yppir öxlum dökkur húðlitur
 🤷🏿‍♀	kona yppir öxlum dökkur húðlitur
 🤷🏿‍♂	maður yppir öxlum dökkur húðlitur
+🤸	handahlaup
 🤸‍♀	kona á handahlaupum
 🤸‍♂	maður á handahlaupum
 🤸🏻	handahlaup ljós húðlitur
@@ -3090,6 +3160,7 @@ $textwords
 🤸🏿	handahlaup dökkur húðlitur
 🤸🏿‍♀	kona á handahlaupum dökkur húðlitur
 🤸🏿‍♂	maður á handahlaupum dökkur húðlitur
+🤹	boltakast
 🤹‍♀	kona kastar boltum
 🤹‍♂	maður kastar boltum
 🤹🏻	boltakast ljós húðlitur
@@ -3107,6 +3178,8 @@ $textwords
 🤹🏿	boltakast dökkur húðlitur
 🤹🏿‍♀	kona kastar boltum dökkur húðlitur
 🤹🏿‍♂	maður kastar boltum dökkur húðlitur
+🤺	skylmingar
+🤼	glíma
 🤼‍♀	konur í glímu
 🤼‍♂	menn í glímu
 🤼🏻	glíma ljós húðlitur
@@ -3124,6 +3197,7 @@ $textwords
 🤼🏿	glíma dökkur húðlitur
 🤼🏿‍♀	konur í glímu dökkur húðlitur
 🤼🏿‍♂	menn í glímu dökkur húðlitur
+🤽	manneskja í vatnapóló
 🤽‍♀	kona í vatnapóló
 🤽‍♂	maður í vatnapóló
 🤽🏻	manneskja í vatnapóló ljós húðlitur
@@ -3141,6 +3215,7 @@ $textwords
 🤽🏿	manneskja í vatnapóló dökkur húðlitur
 🤽🏿‍♀	kona í vatnapóló dökkur húðlitur
 🤽🏿‍♂	maður í vatnapóló dökkur húðlitur
+🤾	handbolti
 🤾‍♀	kona í handbolta
 🤾‍♂	maður í handbolta
 🤾🏻	handbolti ljós húðlitur
@@ -3158,26 +3233,142 @@ $textwords
 🤾🏿	handbolti dökkur húðlitur
 🤾🏿‍♀	kona í handbolta dökkur húðlitur
 🤾🏿‍♂	maður í handbolta dökkur húðlitur
+🤿	köfunargríma
+🥀	sölnað blóm
+🥁	tromma
+🥂	skál
+🥃	viskíglas
+🥄	skeið
+🥅	mark
+🥇	gullverðlaun
+🥈	silfurverðlaun
+🥉	bronsverðlaun
+🥊	boxhanski
+🥋	bardagabúningur
+🥌	krullusteinn
+🥍	háfleikur
+🥎	mjúkbolti
+🥏	frisbídiskur
+🥐	smjördeigshorn
+🥑	avókadó
+🥒	gúrka
+🥓	beikon
+🥔	kartafla
+🥕	gulrót
+🥖	fransbrauð
+🥗	salat
+🥘	pönnuréttur
+🥙	kebab
+🥚	egg
+🥛	mjólkurglas
+🥜	jarðhneta
+🥝	kíví
+🥞	pönnukökur
+🥟	soðkaka
+🥠	spádómskaka
+🥡	takeaway-box
+🥢	matprjónar
+🥣	skál og skeið
+🥤	glas og rör
+🥥	kókoshneta
+🥦	brokkólí
+🥧	baka
+🥨	saltkringla
+🥩	kjötsneið
+🥪	samloka
+🥫	dósamatur
+🥬	kál
+🥭	mangó
+🥮	tunglkaka
+🥯	beygla
+🥰	brosandi andlit með hjörtum
+🥱	geispandi andlit
+🥲	brosandi andlit með tár
+🥳	partíandlit
+🥴	ringlað andlit
+🥵	heitt
+🥶	kalt
+🥷	ninja
 🥷🏻	ninja ljós húðlitur
 🥷🏼	ninja meðalljós húðlitur
 🥷🏽	ninja millihúðlitur
 🥷🏾	ninja meðaldökkur húðlitur
 🥷🏿	ninja dökkur húðlitur
+🥸	dulargervi
+🥹	andlit að berjast við tárin
+🥺	biðjandi andlit
+🥻	sari
+🥼	læknasloppur
+🥽	hlífðargleraugu
+🥾	gönguskór
+🥿	lágbotna skór
 🦀	krabbi
 🦁	ljón
 🦂	sporðdreki
 🦃	kalkúnn
 🦄	einhyrningur
+🦅	örn
+🦆	önd
+🦇	leðurblaka
+🦈	hákarl
+🦉	ugla
+🦊	refur
+🦋	fiðrildi
+🦌	hjartardýr
+🦍	górilla
+🦎	eðla
+🦏	nashyrningur
+🦐	rækja
+🦑	smokkfiskur
+🦒	gíraffi
+🦓	sebrahestur
+🦔	broddgöltur
+🦕	graseðla
+🦖	Grameðla
+🦗	krybba
+🦘	kengúra
+🦙	lamadýr
+🦚	páfugl
+🦛	flóðhestur
+🦜	páfagaukur
+🦝	þvottabjörn
+🦞	humar
+🦟	moskító
+🦠	örvera
+🦡	greifingi
+🦢	svanur
+🦣	loðfíll
+🦤	dúdúfugl
+🦥	letidýr
+🦦	otur
+🦧	órangútan
+🦨	skunkur
+🦩	flamingói
+🦪	ostra
+🦫	bifur
+🦬	vísundur
+🦭	selur
+🦮	leiðsöguhundur
+🦯	blindrastafur
+🦰	rautt hár
+🦱	krullur
+🦲	skalli
+🦳	hvítt hár
+🦴	bein
+🦵	fótleggur
 🦵🏻	fótleggur ljós húðlitur
 🦵🏼	fótleggur meðalljós húðlitur
 🦵🏽	fótleggur millihúðlitur
 🦵🏾	fótleggur meðaldökkur húðlitur
 🦵🏿	fótleggur dökkur húðlitur
+🦶	fótur
 🦶🏻	fótur ljós húðlitur
 🦶🏼	fótur meðalljós húðlitur
 🦶🏽	fótur millihúðlitur
 🦶🏾	fótur meðaldökkur húðlitur
 🦶🏿	fótur dökkur húðlitur
+🦷	tönn
+🦸	ofurhetja
 🦸‍♀	ofurkona
 🦸‍♂	ofurmaður
 🦸🏻	ofurhetja ljós húðlitur
@@ -3195,6 +3386,7 @@ $textwords
 🦸🏿	ofurhetja dökkur húðlitur
 🦸🏿‍♀	ofurkona dökkur húðlitur
 🦸🏿‍♂	ofurmaður dökkur húðlitur
+🦹	skúrkur
 🦹‍♀	illkvendi
 🦹‍♂	illmenni
 🦹🏻	skúrkur ljós húðlitur
@@ -3212,12 +3404,31 @@ $textwords
 🦹🏿	skúrkur dökkur húðlitur
 🦹🏿‍♀	illkvendi dökkur húðlitur
 🦹🏿‍♂	illmenni dökkur húðlitur
+🦺	öryggisvesti
+🦻	eyra með heyrnartæki
 🦻🏻	eyra með heyrnartæki ljós húðlitur
 🦻🏼	eyra með heyrnartæki meðalljós húðlitur
 🦻🏽	eyra með heyrnartæki millihúðlitur
 🦻🏾	eyra með heyrnartæki meðaldökkur húðlitur
 🦻🏿	eyra með heyrnartæki dökkur húðlitur
+🦼	vélknúinn hjólastóll
+🦽	hjólastóll
+🦾	vélhandleggur
+🦿	vélfótleggur
 🧀	götóttur ostur
+🧁	bollakaka
+🧂	salt
+🧃	ferna
+🧄	hvítlaukur
+🧅	laukur
+🧆	falafel
+🧇	vaffla
+🧈	smjör
+🧉	mate
+🧊	ísmoli
+🧋	kúlute
+🧌	jarðálfur
+🧍	standandi manneskja
 🧍‍♀	standandi kona
 🧍‍♂	standandi maður
 🧍🏻	standandi manneskja ljós húðlitur
@@ -3235,6 +3446,7 @@ $textwords
 🧍🏿	standandi manneskja dökkur húðlitur
 🧍🏿‍♀	standandi kona dökkur húðlitur
 🧍🏿‍♂	standandi maður dökkur húðlitur
+🧎	krjúpandi manneskja
 🧎‍➡	krjúpandi manneskja snýr til hægri
 🧎‍♀	krjúpandi kona
 🧎‍♀‍➡	krjúpandi kona snýr til hægri
@@ -3270,6 +3482,7 @@ $textwords
 🧎🏿‍♀‍➡	krjúpandi kona dökkur húðlitur og snýr til hægri
 🧎🏿‍♂	krjúpandi maður dökkur húðlitur
 🧎🏿‍♂‍➡	krjúpandi maður dökkur húðlitur og snýr til hægri
+🧏	heyrnarlaus
 🧏‍♀	heyrnarlaus kona
 🧏‍♂	heyrnarlaus karl
 🧏🏻	heyrnarlaus ljós húðlitur
@@ -3287,6 +3500,8 @@ $textwords
 🧏🏿	heyrnarlaus dökkur húðlitur
 🧏🏿‍♀	heyrnarlaus kona dökkur húðlitur
 🧏🏿‍♂	heyrnarlaus karl dökkur húðlitur
+🧐	andlit með einglyrni
+🧑	manneskja
 🧑‍✈	flugstjóri
 🧑‍⚕	heilbrigðisstarfsmaður
 🧑‍⚖	dómari
@@ -3576,16 +3791,19 @@ $textwords
 🧑‍🧒	fjölskylda fullorðinn barn
 🧑‍🧒‍🧒	fjölskylda fullorðinn barn barn
 🧑‍🩰	ballettdansari
+🧒	barn
 🧒🏻	barn ljós húðlitur
 🧒🏼	barn meðalljós húðlitur
 🧒🏽	barn millihúðlitur
 🧒🏾	barn meðaldökkur húðlitur
 🧒🏿	barn dökkur húðlitur
+🧓	eldri fullorðinn
 🧓🏻	eldri fullorðinn ljós húðlitur
 🧓🏼	eldri fullorðinn meðalljós húðlitur
 🧓🏽	eldri fullorðinn millihúðlitur
 🧓🏾	eldri fullorðinn meðaldökkur húðlitur
 🧓🏿	eldri fullorðinn dökkur húðlitur
+🧔	maður með skegg
 🧔‍♀	kona skegg
 🧔‍♂	karl skegg
 🧔🏻	maður með skegg ljós húðlitur
@@ -3603,11 +3821,13 @@ $textwords
 🧔🏿	maður með skegg dökkur húðlitur
 🧔🏿‍♀	kona dökkur húðlitur og skegg
 🧔🏿‍♂	karl dökkur húðlitur og skegg
+🧕	kona með höfuðklút
 🧕🏻	kona með höfuðklút ljós húðlitur
 🧕🏼	kona með höfuðklút meðalljós húðlitur
 🧕🏽	kona með höfuðklút millihúðlitur
 🧕🏾	kona með höfuðklút meðaldökkur húðlitur
 🧕🏿	kona með höfuðklút dökkur húðlitur
+🧖	einstaklingur í gufubaði
 🧖‍♀	kona í gufubaði
 🧖‍♂	maður í gufubaði
 🧖🏻	einstaklingur í gufubaði ljós húðlitur
@@ -3625,6 +3845,7 @@ $textwords
 🧖🏿	einstaklingur í gufubaði dökkur húðlitur
 🧖🏿‍♀	kona í gufubaði dökkur húðlitur
 🧖🏿‍♂	maður í gufubaði dökkur húðlitur
+🧗	maður í klettaklifri
 🧗‍♀	kona í klettaklifri
 🧗‍♂	karl í klettaklifri
 🧗🏻	maður í klettaklifri ljós húðlitur
@@ -3642,6 +3863,7 @@ $textwords
 🧗🏿	maður í klettaklifri dökkur húðlitur
 🧗🏿‍♀	kona í klettaklifri dökkur húðlitur
 🧗🏿‍♂	karl í klettaklifri dökkur húðlitur
+🧘	maður í lótuspósu
 🧘‍♀	kona í lótuspósu
 🧘‍♂	karl í lótuspósu
 🧘🏻	maður í lótuspósu ljós húðlitur
@@ -3659,6 +3881,7 @@ $textwords
 🧘🏿	maður í lótuspósu dökkur húðlitur
 🧘🏿‍♀	kona í lótuspósu dökkur húðlitur
 🧘🏿‍♂	karl í lótuspósu dökkur húðlitur
+🧙	galdramaður
 🧙‍♀	galdrakona
 🧙‍♂	galdrakarl
 🧙🏻	galdramaður ljós húðlitur
@@ -3676,6 +3899,7 @@ $textwords
 🧙🏿	galdramaður dökkur húðlitur
 🧙🏿‍♀	galdrakona dökkur húðlitur
 🧙🏿‍♂	galdrakarl dökkur húðlitur
+🧚	álfur
 🧚‍♀	álfadís
 🧚‍♂	álfakarl
 🧚🏻	álfur ljós húðlitur
@@ -3693,6 +3917,7 @@ $textwords
 🧚🏿	álfur dökkur húðlitur
 🧚🏿‍♀	álfadís dökkur húðlitur
 🧚🏿‍♂	álfakarl dökkur húðlitur
+🧛	vampíra
 🧛‍♀	kvenkyns vampíra
 🧛‍♂	karlkyns vampíra
 🧛🏻	vampíra ljós húðlitur
@@ -3710,6 +3935,7 @@ $textwords
 🧛🏿	vampíra dökkur húðlitur
 🧛🏿‍♀	kvenkyns vampíra dökkur húðlitur
 🧛🏿‍♂	karlkyns vampíra dökkur húðlitur
+🧜	sæbúi
 🧜‍♀	hafmeyja
 🧜‍♂	marbendill
 🧜🏻	sæbúi ljós húðlitur
@@ -3727,6 +3953,7 @@ $textwords
 🧜🏿	sæbúi dökkur húðlitur
 🧜🏿‍♀	hafmeyja dökkur húðlitur
 🧜🏿‍♂	marbendill dökkur húðlitur
+🧝	huldumaður
 🧝‍♀	huldukona
 🧝‍♂	huldukarl
 🧝🏻	huldumaður ljós húðlitur
@@ -3744,30 +3971,183 @@ $textwords
 🧝🏿	huldumaður dökkur húðlitur
 🧝🏿‍♀	huldukona dökkur húðlitur
 🧝🏿‍♂	huldukarl dökkur húðlitur
+🧞	andi
 🧞‍♀	kvenkyns andi
 🧞‍♂	karlkyns andi
+🧟	uppvakningur
 🧟‍♀	kvenkyns uppvakningur
 🧟‍♂	karlkyns uppvakningur
+🧠	heili
+🧡	appelsínugult hjarta
+🧢	derhúfa
+🧣	trefill
+🧤	hanskar
+🧥	kápa
+🧦	sokkar
+🧧	rautt umslag
+🧨	púðurkerling
+🧩	púsl
+🧪	tilraunaglas
+🧫	petrískál
+🧬	dna
+🧭	áttaviti
+🧮	talnagrind
+🧯	slökkvitæki
+🧰	verkfærakassi
+🧱	múrsteinn
+🧲	segull
+🧳	farangur
+🧴	áburðarflaska
+🧵	tvinni
+🧶	garn
+🧷	öryggisnæla
+🧸	bangsi
+🧹	kústur
+🧺	karfa
+🧻	pappírsrúlla
+🧼	sápa
+🧽	svampur
+🧾	kvittun
+🧿	nazar verndargripur
+🩰	balletskór
+🩱	sundföt
+🩲	nærbuxur
+🩳	stuttbuxur
+🩴	sandali með ól
+🩵	ljósblátt hjarta
+🩶	grátt hjarta
+🩷	bleikt hjarta
+🩸	blóðdropi
+🩹	plástur
+🩺	hlustunarpípa
+🩻	röntgengeisli
+🩼	hækja
+🪀	jójó
+🪁	flugdreki
+🪂	fallhlíf
+🪃	búmerang
+🪄	töfrasproti
+🪅	piñata
+🪆	babúskur
+🪇	hristur
+🪈	flauta
+🪉	harpa
+🪊	básúna
+🪋	vígahnöttur
+🪌	strokleður
+🪍	háfur
+🪎	fjársjóðskista
+🪏	skófla
+🪐	pláneta með hringi
+🪑	stóll
+🪒	rakhnífur
+🪓	öxi
+🪔	diya-lampi
+🪕	banjó
+🪖	hermannahjálmur
+🪗	harmonika
+🪘	handtromma
+🪙	mynt
+🪚	sög
+🪛	skrúfjárn
+🪜	stigi
+🪝	krókur
+🪞	spegill
+🪟	gluggi
+🪠	drullusokkur
+🪡	saumnál
+🪢	hnútur
+🪣	fata
+🪤	músagildra
+🪥	tannbursti
+🪦	legsteinn
+🪧	skilti
+🪨	steinn
+🪩	diskókúla
+🪪	persónuskilríki
+🪫	raflítil rafhlaða
+🪬	hamsa
+🪭	blævængur
+🪮	hárkambur
+🪯	khanda
+🪰	fluga
+🪱	ormur
+🪲	bjölludýr
+🪳	kakkalakki
+🪴	pottaplanta
+🪵	timbur
+🪶	fjöður
+🪷	lótus
+🪸	kórall
+🪹	tómt hreiður
+🪺	hreiður með eggjum
+🪻	hýasinta
+🪼	marglytta
+🪽	vængur
+🪾	blaðlaust tré
+🪿	gæs
+🫀	hjartavöðvi
+🫁	lungu
+🫂	fólk að faðmast
+🫃	barnshafandi maður
 🫃🏻	barnshafandi maður ljós húðlitur
 🫃🏼	barnshafandi maður meðalljós húðlitur
 🫃🏽	barnshafandi maður millihúðlitur
 🫃🏾	barnshafandi maður meðaldökkur húðlitur
 🫃🏿	barnshafandi maður dökkur húðlitur
+🫄	barnshafandi manneskja
 🫄🏻	barnshafandi manneskja ljós húðlitur
 🫄🏼	barnshafandi manneskja meðalljós húðlitur
 🫄🏽	barnshafandi manneskja millihúðlitur
 🫄🏾	barnshafandi manneskja meðaldökkur húðlitur
 🫄🏿	barnshafandi manneskja dökkur húðlitur
+🫅	manneskja með kórónu
 🫅🏻	manneskja með kórónu ljós húðlitur
 🫅🏼	manneskja með kórónu meðalljós húðlitur
 🫅🏽	manneskja með kórónu millihúðlitur
 🫅🏾	manneskja með kórónu meðaldökkur húðlitur
 🫅🏿	manneskja með kórónu dökkur húðlitur
+🫆	fingrafar
+🫈	loðin skepna
+🫌	kóngafiðrildi
+🫍	háhyrningur
+🫎	elgur
+🫏	asni
+🫐	bláber
+🫑	paprika
+🫒	ólífa
+🫓	flatkaka
+🫔	tamale
+🫕	fondú
+🫖	tekanna
+🫗	hellir vökva
+🫘	baunir
+🫙	krukka
+🫚	engiferrót
+🫛	baunabelgur
+🫜	rótargrænmeti
+🫝	súrkrás
+🫟	sletta
+🫠	andlit að bráðna
+🫡	andlit að heilsa
+🫢	andlit með opin augu og hendi yfir munni
+🫣	andlit með auga að kíkja
+🫤	andlit með skáhallan munn
+🫥	punktalínuandlit
+🫦	bítur í vör
+🫧	loftbólur
+🫨	skjálfandi andlit
+🫩	andlit með poka undir augum
+🫪	afmyndað andlit
+🫫	andlit með sprungur
+🫯	rifrildisský
+🫰	hendi með vísifingur og þumal í kross
 🫰🏻	hendi með vísifingur og þumal í kross ljós húðlitur
 🫰🏼	hendi með vísifingur og þumal í kross meðalljós húðlitur
 🫰🏽	hendi með vísifingur og þumal í kross millihúðlitur
 🫰🏾	hendi með vísifingur og þumal í kross meðaldökkur húðlitur
 🫰🏿	hendi með vísifingur og þumal í kross dökkur húðlitur
+🫱	hendi hægra megin
 🫱🏻	hendi hægra megin ljós húðlitur
 🫱🏻‍🫲🏼	handaband ljós húðlitur og meðalljós húðlitur
 🫱🏻‍🫲🏽	handaband ljós húðlitur og millihúðlitur
@@ -3793,46 +4173,55 @@ $textwords
 🫱🏿‍🫲🏼	handaband dökkur húðlitur og meðalljós húðlitur
 🫱🏿‍🫲🏽	handaband dökkur húðlitur og millihúðlitur
 🫱🏿‍🫲🏾	handaband dökkur húðlitur og meðaldökkur húðlitur
+🫲	hendi vinstra megin
 🫲🏻	hendi vinstra megin ljós húðlitur
 🫲🏼	hendi vinstra megin meðalljós húðlitur
 🫲🏽	hendi vinstra megin millihúðlitur
 🫲🏾	hendi vinstra megin meðaldökkur húðlitur
 🫲🏿	hendi vinstra megin dökkur húðlitur
+🫳	hendi með lófa niður
 🫳🏻	hendi með lófa niður ljós húðlitur
 🫳🏼	hendi með lófa niður meðalljós húðlitur
 🫳🏽	hendi með lófa niður millihúðlitur
 🫳🏾	hendi með lófa niður meðaldökkur húðlitur
 🫳🏿	hendi með lófa niður dökkur húðlitur
+🫴	hendi með lófa upp
 🫴🏻	hendi með lófa upp ljós húðlitur
 🫴🏼	hendi með lófa upp meðalljós húðlitur
 🫴🏽	hendi með lófa upp millihúðlitur
 🫴🏾	hendi með lófa upp meðaldökkur húðlitur
 🫴🏿	hendi með lófa upp dökkur húðlitur
+🫵	vísifingur bendir á áhorfandann
 🫵🏻	vísifingur bendir á áhorfandann ljós húðlitur
 🫵🏼	vísifingur bendir á áhorfandann meðalljós húðlitur
 🫵🏽	vísifingur bendir á áhorfandann millihúðlitur
 🫵🏾	vísifingur bendir á áhorfandann meðaldökkur húðlitur
 🫵🏿	vísifingur bendir á áhorfandann dökkur húðlitur
+🫶	hjartahendur
 🫶🏻	hjartahendur ljós húðlitur
 🫶🏼	hjartahendur meðalljós húðlitur
 🫶🏽	hjartahendur millihúðlitur
 🫶🏾	hjartahendur meðaldökkur húðlitur
 🫶🏿	hjartahendur dökkur húðlitur
+🫷	hönd ýtt til vinstri
 🫷🏻	hönd ýtt til vinstri ljós húðlitur
 🫷🏼	hönd ýtt til vinstri meðalljós húðlitur
 🫷🏽	hönd ýtt til vinstri millihúðlitur
 🫷🏾	hönd ýtt til vinstri meðaldökkur húðlitur
 🫷🏿	hönd ýtt til vinstri dökkur húðlitur
+🫸	hönd ýtt til hægri
 🫸🏻	hönd ýtt til hægri ljós húðlitur
 🫸🏼	hönd ýtt til hægri meðalljós húðlitur
 🫸🏽	hönd ýtt til hægri millihúðlitur
 🫸🏾	hönd ýtt til hægri meðaldökkur húðlitur
 🫸🏿	hönd ýtt til hægri dökkur húðlitur
+🫹	þumall til vinstri
 🫹🏻	þumall til vinstri ljós húðlitur
 🫹🏼	þumall til vinstri meðalljós húðlitur
 🫹🏽	þumall til vinstri millihúðlitur
 🫹🏾	þumall til vinstri meðaldökkur húðlitur
 🫹🏿	þumall til vinstri dökkur húðlitur
+🫺	þumall til hægri
 🫺🏻	þumall til hægri ljós húðlitur
 🫺🏼	þumall til hægri meðalljós húðlitur
 🫺🏽	þumall til hægri millihúðlitur

@@ -2498,6 +2498,7 @@ $textwords
 🕷	hämähäkki
 🕸	hämähäkin seitti
 🕹	joystick
+🕺	tanssiva mies
 🕺🏻	tanssiva mies vaalea iho
 🕺🏼	tanssiva mies keskivaalea iho
 🕺🏽	tanssiva mies tummanvaalea iho
@@ -2526,6 +2527,7 @@ $textwords
 🖖🏽	vulkanilaisten tervehdys tummanvaalea iho
 🖖🏾	vulkanilaisten tervehdys keskitumma iho
 🖖🏿	vulkanilaisten tervehdys tumma iho
+🖤	musta sydän
 🖥	pöytäkone
 🖨	tulostin
 🖱	tietokoneen hiiri
@@ -2920,6 +2922,17 @@ $textwords
 🛎	soittokello
 🛏	sänky
 🛐	pyhä rakennus
+🛑	pysähtymismerkki
+🛒	ostoskärryt
+🛕	hindutemppeli
+🛖	maja
+🛗	hissi
+🛘	maanvyörymä
+🛙	majakka
+🛜	langaton
+🛝	liukumäki
+🛞	rengas
+🛟	pelastusrengas
 🛠	jakoavain ja vasara
 🛡	kilpi
 🛢	öljytynnyri
@@ -2931,11 +2944,37 @@ $textwords
 🛬	saapuva lentokone
 🛰	satelliitti
 🛳	matkustajalaiva
+🛴	potkulauta
+🛵	skootteri
+🛶	kanootti
+🛷	kelkka
+🛸	lentävä lautanen
+🛹	rullalauta
+🛺	autorikša
+🛻	lava-auto
+🛼	rullaluistin
+🟠	oranssi ympyrä
+🟡	keltainen ympyrä
+🟢	vihreä ympyrä
+🟣	violetti ympyrä
+🟤	ruskea ympyrä
+🟥	punainen neliö
+🟦	sininen neliö
+🟧	oranssi neliö
+🟨	keltainen neliö
+🟩	vihreä neliö
+🟪	violetti neliö
+🟫	ruskea neliö
+🟰	paksu yhtäsuuruusmerkki
+🤌	sormet supussa
 🤌🏻	sormet supussa vaalea iho
 🤌🏼	sormet supussa keskivaalea iho
 🤌🏽	sormet supussa tummanvaalea iho
 🤌🏾	sormet supussa keskitumma iho
 🤌🏿	sormet supussa tumma iho
+🤍	valkoinen sydän
+🤎	ruskea sydän
+🤏	nipistävä käsi
 🤏🏻	nipistävä käsi vaalea iho
 🤏🏼	nipistävä käsi keskivaalea iho
 🤏🏽	nipistävä käsi tummanvaalea iho
@@ -2955,41 +2994,55 @@ $textwords
 🤘🏽	sarviele tummanvaalea iho
 🤘🏾	sarviele keskitumma iho
 🤘🏿	sarviele tumma iho
+🤙	soita minulle
 🤙🏻	soita minulle vaalea iho
 🤙🏼	soita minulle keskivaalea iho
 🤙🏽	soita minulle tummanvaalea iho
 🤙🏾	soita minulle keskitumma iho
 🤙🏿	soita minulle tumma iho
+🤚	kämmenselkä koholla
 🤚🏻	kämmenselkä koholla vaalea iho
 🤚🏼	kämmenselkä koholla keskivaalea iho
 🤚🏽	kämmenselkä koholla tummanvaalea iho
 🤚🏾	kämmenselkä koholla keskitumma iho
 🤚🏿	kämmenselkä koholla tumma iho
+🤛	nyrkki vasemmalle
 🤛🏻	nyrkki vasemmalle vaalea iho
 🤛🏼	nyrkki vasemmalle keskivaalea iho
 🤛🏽	nyrkki vasemmalle tummanvaalea iho
 🤛🏾	nyrkki vasemmalle keskitumma iho
 🤛🏿	nyrkki vasemmalle tumma iho
+🤜	nyrkki oikealle
 🤜🏻	nyrkki oikealle vaalea iho
 🤜🏼	nyrkki oikealle keskivaalea iho
 🤜🏽	nyrkki oikealle tummanvaalea iho
 🤜🏾	nyrkki oikealle keskitumma iho
 🤜🏿	nyrkki oikealle tumma iho
+🤝	kädenpuristus
 🤝🏻	kädenpuristus vaalea iho
 🤝🏼	kädenpuristus keskivaalea iho
 🤝🏽	kädenpuristus tummanvaalea iho
 🤝🏾	kädenpuristus keskitumma iho
 🤝🏿	kädenpuristus tumma iho
+🤞	sormet ristissä
 🤞🏻	sormet ristissä vaalea iho
 🤞🏼	sormet ristissä keskivaalea iho
 🤞🏽	sormet ristissä tummanvaalea iho
 🤞🏾	sormet ristissä keskitumma iho
 🤞🏿	sormet ristissä tumma iho
+🤟	rakastan sinua -ele
 🤟🏻	rakastan sinua -ele vaalea iho
 🤟🏼	rakastan sinua -ele keskivaalea iho
 🤟🏽	rakastan sinua -ele tummanvaalea iho
 🤟🏾	rakastan sinua -ele keskitumma iho
 🤟🏿	rakastan sinua -ele tumma iho
+🤠	cowboy-hattu
+🤡	pelle
+🤢	pahoinvoiva
+🤣	nauraa kippurassa
+🤤	kuolaava
+🤥	valehteleva
+🤦	peittää kasvot kädellä
 🤦‍♀	kasvonsa kädellä peittävä nainen
 🤦‍♂	kasvonsa kädellä peittävä mies
 🤦🏻	peittää kasvot kädellä vaalea iho
@@ -3007,31 +3060,46 @@ $textwords
 🤦🏿	peittää kasvot kädellä tumma iho
 🤦🏿‍♀	kasvonsa kädellä peittävä nainen tumma iho
 🤦🏿‍♂	kasvonsa kädellä peittävä mies tumma iho
+🤧	aivastava
+🤨	kohotetut kulmakarvat
+🤩	tähtisilmä
+🤪	mielipuoli
+🤫	hyssyttelevä
+🤬	sensuroitu suu
+🤭	käsi suun edessä
+🤮	oksentava
+🤯	räjähdys päässä
+🤰	raskaana oleva nainen
 🤰🏻	raskaana oleva nainen vaalea iho
 🤰🏼	raskaana oleva nainen keskivaalea iho
 🤰🏽	raskaana oleva nainen tummanvaalea iho
 🤰🏾	raskaana oleva nainen keskitumma iho
 🤰🏿	raskaana oleva nainen tumma iho
+🤱	imetys
 🤱🏻	imetys vaalea iho
 🤱🏼	imetys keskivaalea iho
 🤱🏽	imetys tummanvaalea iho
 🤱🏾	imetys keskitumma iho
 🤱🏿	imetys tumma iho
+🤲	kämmenet vierekkäin
 🤲🏻	kämmenet vierekkäin vaalea iho
 🤲🏼	kämmenet vierekkäin keskivaalea iho
 🤲🏽	kämmenet vierekkäin tummanvaalea iho
 🤲🏾	kämmenet vierekkäin keskitumma iho
 🤲🏿	kämmenet vierekkäin tumma iho
+🤳	selfie
 🤳🏻	selfie vaalea iho
 🤳🏼	selfie keskivaalea iho
 🤳🏽	selfie tummanvaalea iho
 🤳🏾	selfie keskitumma iho
 🤳🏿	selfie tumma iho
+🤴	prinssi
 🤴🏻	prinssi vaalea iho
 🤴🏼	prinssi keskivaalea iho
 🤴🏽	prinssi tummanvaalea iho
 🤴🏾	prinssi keskitumma iho
 🤴🏿	prinssi tumma iho
+🤵	henkilö smokissa
 🤵‍♀	nainen smokissa
 🤵‍♂	mies smokissa
 🤵🏻	henkilö smokissa vaalea iho
@@ -3049,11 +3117,13 @@ $textwords
 🤵🏿	henkilö smokissa tumma iho
 🤵🏿‍♀	nainen smokissa tumma iho
 🤵🏿‍♂	mies smokissa tumma iho
+🤶	joulupukin muori
 🤶🏻	joulupukin muori vaalea iho
 🤶🏼	joulupukin muori keskivaalea iho
 🤶🏽	joulupukin muori tummanvaalea iho
 🤶🏾	joulupukin muori keskitumma iho
 🤶🏿	joulupukin muori tumma iho
+🤷	olkapäitään kohauttava henkilö
 🤷‍♀	olkapäitään kohauttava nainen
 🤷‍♂	olkapäitään kohauttava mies
 🤷🏻	olkapäitään kohauttava henkilö vaalea iho
@@ -3071,6 +3141,7 @@ $textwords
 🤷🏿	olkapäitään kohauttava henkilö tumma iho
 🤷🏿‍♀	olkapäitään kohauttava nainen tumma iho
 🤷🏿‍♂	olkapäitään kohauttava mies tumma iho
+🤸	kärrynpyörä
 🤸‍♀	kärrynpyörää tekevä nainen
 🤸‍♂	kärrynpyörää tekevä mies
 🤸🏻	kärrynpyörä vaalea iho
@@ -3088,6 +3159,7 @@ $textwords
 🤸🏿	kärrynpyörä tumma iho
 🤸🏿‍♀	kärrynpyörää tekevä nainen tumma iho
 🤸🏿‍♂	kärrynpyörää tekevä mies tumma iho
+🤹	jongleeraaja
 🤹‍♀	jongleeraava nainen
 🤹‍♂	jongleeraava mies
 🤹🏻	jongleeraaja vaalea iho
@@ -3105,6 +3177,8 @@ $textwords
 🤹🏿	jongleeraaja tumma iho
 🤹🏿‍♀	jongleeraava nainen tumma iho
 🤹🏿‍♂	jongleeraava mies tumma iho
+🤺	miekkailija
+🤼	painijat
 🤼‍♀	painivat naiset
 🤼‍♂	painivat miehet
 🤼🏻	painijat vaalea iho
@@ -3122,6 +3196,7 @@ $textwords
 🤼🏿	painijat tumma iho
 🤼🏿‍♀	painivat naiset tumma iho
 🤼🏿‍♂	painivat miehet tumma iho
+🤽	vesipalloilija
 🤽‍♀	vesipalloa pelaava nainen
 🤽‍♂	vesipalloa pelaava mies
 🤽🏻	vesipalloilija vaalea iho
@@ -3139,6 +3214,7 @@ $textwords
 🤽🏿	vesipalloilija tumma iho
 🤽🏿‍♀	vesipalloa pelaava nainen tumma iho
 🤽🏿‍♂	vesipalloa pelaava mies tumma iho
+🤾	käsipalloilija
 🤾‍♀	käsipalloa pelaava nainen
 🤾‍♂	käsipalloa pelaava mies
 🤾🏻	käsipalloilija vaalea iho
@@ -3156,26 +3232,142 @@ $textwords
 🤾🏿	käsipalloilija tumma iho
 🤾🏿‍♀	käsipalloa pelaava nainen tumma iho
 🤾🏿‍♂	käsipalloa pelaava mies tumma iho
+🤿	sukellusmaski
+🥀	nuutunut kukka
+🥁	rumpu
+🥂	kilisevät lasit
+🥃	juomalasi
+🥄	lusikka
+🥅	maaliverkko
+🥇	kultamitali
+🥈	hopeamitali
+🥉	pronssimitali
+🥊	nyrkkeilyhanska
+🥋	kamppailulajiasu
+🥌	curling-kivi
+🥍	lacrosse
+🥎	softball
+🥏	liitokiekko
+🥐	voisarvi
+🥑	avokado
+🥒	kurkku
+🥓	pekoni
+🥔	peruna
+🥕	porkkana
+🥖	patonki
+🥗	vihreä salaatti
+🥘	paellapannu
+🥙	täytetty pita
+🥚	kananmuna
+🥛	maitolasi
+🥜	maapähkinä
+🥝	kiivi
+🥞	letut
+🥟	taikinanyytti
+🥠	onnenkeksi
+🥡	ateriarasia
+🥢	syömäpuikot
+🥣	kulho ja lusikka
+🥤	lasi ja pilli
+🥥	kookospähkinä
+🥦	parsakaali
+🥧	piirakka
+🥨	rinkilä
+🥩	lihanpala
+🥪	voileipä
+🥫	säilyketölkki
+🥬	lehtivihannes
+🥭	mango
+🥮	kuukakku
+🥯	vesirinkeli
+🥰	hymy ja kolme sydäntä
+🥱	haukotteleva naama
+🥲	hymyilevät kasvot ja kyynel
+🥳	juhliva
+🥴	tokkurainen naama
+🥵	kuumottava
+🥶	paleleva
+🥷	ninja
 🥷🏻	ninja vaalea iho
 🥷🏼	ninja keskivaalea iho
 🥷🏽	ninja tummanvaalea iho
 🥷🏾	ninja keskitumma iho
 🥷🏿	ninja tumma iho
+🥸	naamioitunut
+🥹	kyyneliä pidättelevä naama
+🥺	anova
+🥻	sari
+🥼	laboratoriotakki
+🥽	suojalasit
+🥾	vaelluskenkä
+🥿	balleriina
 🦀	rapu
 🦁	leijona
 🦂	skorpioni
 🦃	kalkkuna
 🦄	yksisarvinen
+🦅	kotka
+🦆	sorsa
+🦇	lepakko
+🦈	hai
+🦉	pöllö
+🦊	kettu
+🦋	perhonen
+🦌	peura
+🦍	gorilla
+🦎	lisko
+🦏	sarvikuono
+🦐	katkarapu
+🦑	kalmari
+🦒	kirahvi
+🦓	seepra
+🦔	siili
+🦕	sauropodi
+🦖	tyrannosaurus rex
+🦗	sirkka
+🦘	kenguru
+🦙	laama
+🦚	riikinkukko
+🦛	virtahepo
+🦜	papukaija
+🦝	pesukarhu
+🦞	hummeri
+🦟	hyttynen
+🦠	mikrobi
+🦡	mäyrä
+🦢	joutsen
+🦣	mammutti
+🦤	dodo
+🦥	laiskiainen
+🦦	saukko
+🦧	oranki
+🦨	haisunäätä
+🦩	flamingo
+🦪	osteri
+🦫	majava
+🦬	biisoni
+🦭	hylje
+🦮	opaskoira
+🦯	valkoinen keppi
+🦰	punatukkainen
+🦱	kiharatukkainen
+🦲	kalju
+🦳	valkotukkainen
+🦴	luu
+🦵	jalka
 🦵🏻	jalka vaalea iho
 🦵🏼	jalka keskivaalea iho
 🦵🏽	jalka tummanvaalea iho
 🦵🏾	jalka keskitumma iho
 🦵🏿	jalka tumma iho
+🦶	jalkaterä
 🦶🏻	jalkaterä vaalea iho
 🦶🏼	jalkaterä keskivaalea iho
 🦶🏽	jalkaterä tummanvaalea iho
 🦶🏾	jalkaterä keskitumma iho
 🦶🏿	jalkaterä tumma iho
+🦷	hammas
+🦸	supersankari
 🦸‍♀	naissupersankari
 🦸‍♂	miessupersankari
 🦸🏻	supersankari vaalea iho
@@ -3193,6 +3385,7 @@ $textwords
 🦸🏿	supersankari tumma iho
 🦸🏿‍♀	naissupersankari tumma iho
 🦸🏿‍♂	miessupersankari tumma iho
+🦹	superpahis
 🦹‍♀	naissuperpahis
 🦹‍♂	miessuperpahis
 🦹🏻	superpahis vaalea iho
@@ -3210,12 +3403,31 @@ $textwords
 🦹🏿	superpahis tumma iho
 🦹🏿‍♀	naissuperpahis tumma iho
 🦹🏿‍♂	miessuperpahis tumma iho
+🦺	turvaliivi
+🦻	kuulolaite korvassa
 🦻🏻	kuulolaite korvassa vaalea iho
 🦻🏼	kuulolaite korvassa keskivaalea iho
 🦻🏽	kuulolaite korvassa tummanvaalea iho
 🦻🏾	kuulolaite korvassa keskitumma iho
 🦻🏿	kuulolaite korvassa tumma iho
+🦼	moottoroitu pyörätuoli
+🦽	käsikäyttöinen pyörätuoli
+🦾	tekokäsi
+🦿	tekojalka
 🧀	juustopala
+🧁	vuokaleivos
+🧂	suola
+🧃	juomatetra
+🧄	valkosipuli
+🧅	sipuli
+🧆	falafel
+🧇	vohveli
+🧈	voi
+🧉	mate
+🧊	jääkuutio
+🧋	kuplatee
+🧌	trolli
+🧍	seisova henkilö
 🧍‍♀	seisova nainen
 🧍‍♂	seisova mies
 🧍🏻	seisova henkilö vaalea iho
@@ -3233,6 +3445,7 @@ $textwords
 🧍🏿	seisova henkilö tumma iho
 🧍🏿‍♀	seisova nainen tumma iho
 🧍🏿‍♂	seisova mies tumma iho
+🧎	polvistuva ihminen
 🧎‍➡	polvistuva ihminen kohti oikeaa
 🧎‍♀	polvistuva nainen
 🧎‍♀‍➡	polvistuva nainen kohti oikeaa
@@ -3268,6 +3481,7 @@ $textwords
 🧎🏿‍♀‍➡	polvistuva nainen tumma iho kohti oikeaa
 🧎🏿‍♂	polvistuva mies tumma iho
 🧎🏿‍♂‍➡	polvistuva mies tumma iho kohti oikeaa
+🧏	kuuro henkilö
 🧏‍♀	kuuro nainen
 🧏‍♂	kuuro mies
 🧏🏻	kuuro henkilö vaalea iho
@@ -3285,6 +3499,8 @@ $textwords
 🧏🏿	kuuro henkilö tumma iho
 🧏🏿‍♀	kuuro nainen tumma iho
 🧏🏿‍♂	kuuro mies tumma iho
+🧐	monokkeli silmässä
+🧑	aikuinen
 🧑‍✈	pilotti
 🧑‍⚕	hoitotyöntekijä
 🧑‍⚖	tuomari
@@ -3574,16 +3790,19 @@ $textwords
 🧑‍🧒	perhe aikuinen lapsi
 🧑‍🧒‍🧒	perhe aikuinen lapsi lapsi
 🧑‍🩰	balettitanssija
+🧒	lapsi
 🧒🏻	lapsi vaalea iho
 🧒🏼	lapsi keskivaalea iho
 🧒🏽	lapsi tummanvaalea iho
 🧒🏾	lapsi keskitumma iho
 🧒🏿	lapsi tumma iho
+🧓	vanhus
 🧓🏻	vanhus vaalea iho
 🧓🏼	vanhus keskivaalea iho
 🧓🏽	vanhus tummanvaalea iho
 🧓🏾	vanhus keskitumma iho
 🧓🏿	vanhus tumma iho
+🧔	parrakas henkilö
 🧔‍♀	parrakas nainen
 🧔‍♂	parrakas mies
 🧔🏻	parrakas henkilö vaalea iho
@@ -3601,11 +3820,13 @@ $textwords
 🧔🏿	parrakas henkilö tumma iho
 🧔🏿‍♀	parrakas nainen tumma iho
 🧔🏿‍♂	parrakas mies tumma iho
+🧕	huivipäinen nainen
 🧕🏻	huivipäinen nainen vaalea iho
 🧕🏼	huivipäinen nainen keskivaalea iho
 🧕🏽	huivipäinen nainen tummanvaalea iho
 🧕🏾	huivipäinen nainen keskitumma iho
 🧕🏿	huivipäinen nainen tumma iho
+🧖	henkilö saunassa
 🧖‍♀	nainen saunassa
 🧖‍♂	mies saunassa
 🧖🏻	henkilö saunassa vaalea iho
@@ -3623,6 +3844,7 @@ $textwords
 🧖🏿	henkilö saunassa tumma iho
 🧖🏿‍♀	nainen saunassa tumma iho
 🧖🏿‍♂	mies saunassa tumma iho
+🧗	kiipeilijä
 🧗‍♀	naiskiipeilijä
 🧗‍♂	mieskiipeilijä
 🧗🏻	kiipeilijä vaalea iho
@@ -3640,6 +3862,7 @@ $textwords
 🧗🏿	kiipeilijä tumma iho
 🧗🏿‍♀	naiskiipeilijä tumma iho
 🧗🏿‍♂	mieskiipeilijä tumma iho
+🧘	henkilö lootusasennossa
 🧘‍♀	nainen lootusasennossa
 🧘‍♂	mies lootusasennossa
 🧘🏻	henkilö lootusasennossa vaalea iho
@@ -3657,6 +3880,7 @@ $textwords
 🧘🏿	henkilö lootusasennossa tumma iho
 🧘🏿‍♀	nainen lootusasennossa tumma iho
 🧘🏿‍♂	mies lootusasennossa tumma iho
+🧙	velho
 🧙‍♀	naisvelho
 🧙‍♂	miesvelho
 🧙🏻	velho vaalea iho
@@ -3674,6 +3898,7 @@ $textwords
 🧙🏿	velho tumma iho
 🧙🏿‍♀	naisvelho tumma iho
 🧙🏿‍♂	miesvelho tumma iho
+🧚	keiju
 🧚‍♀	naiskeiju
 🧚‍♂	mieskeiju
 🧚🏻	keiju vaalea iho
@@ -3691,6 +3916,7 @@ $textwords
 🧚🏿	keiju tumma iho
 🧚🏿‍♀	naiskeiju tumma iho
 🧚🏿‍♂	mieskeiju tumma iho
+🧛	vampyyri
 🧛‍♀	naisvampyyri
 🧛‍♂	miesvampyyri
 🧛🏻	vampyyri vaalea iho
@@ -3708,6 +3934,7 @@ $textwords
 🧛🏿	vampyyri tumma iho
 🧛🏿‍♀	naisvampyyri tumma iho
 🧛🏿‍♂	miesvampyyri tumma iho
+🧜	merenväki
 🧜‍♀	merenneito
 🧜‍♂	merenmies
 🧜🏻	merenväki vaalea iho
@@ -3725,6 +3952,7 @@ $textwords
 🧜🏿	merenväki tumma iho
 🧜🏿‍♀	merenneito tumma iho
 🧜🏿‍♂	merenmies tumma iho
+🧝	haltia
 🧝‍♀	haltiatar
 🧝‍♂	mieshaltia
 🧝🏻	haltia vaalea iho
@@ -3742,30 +3970,183 @@ $textwords
 🧝🏿	haltia tumma iho
 🧝🏿‍♀	haltiatar tumma iho
 🧝🏿‍♂	mieshaltia tumma iho
+🧞	henki
 🧞‍♀	naishenki
 🧞‍♂	mieshenki
+🧟	zombi
 🧟‍♀	naiszombi
 🧟‍♂	mieszombi
+🧠	aivot
+🧡	oranssi sydän
+🧢	lippalakki
+🧣	huivi
+🧤	hansikkaat
+🧥	takki
+🧦	sukat
+🧧	punainen kirjekuori
+🧨	sähikäinen
+🧩	palapeli
+🧪	koeputki
+🧫	petrimalja
+🧬	dna
+🧭	kompassi
+🧮	helmitaulu
+🧯	sammutin
+🧰	työkalulaatikko
+🧱	tiili
+🧲	magneetti
+🧳	matkatavara
+🧴	hoitoainepullo
+🧵	lankarulla
+🧶	lankakerä
+🧷	hakaneula
+🧸	nalle
+🧹	luuta
+🧺	kori
+🧻	paperirulla
+🧼	saippua
+🧽	pesusieni
+🧾	kuitti
+🧿	nazar-amuletti
+🩰	balettitossut
+🩱	uimapuku
+🩲	uimahousut
+🩳	uimashortsit
+🩴	varvassandaali
+🩵	vaaleansininen sydän
+🩶	harmaa sydän
+🩷	pinkki sydän
+🩸	veripisara
+🩹	laastari
+🩺	stetoskooppi
+🩻	röntgen
+🩼	kainalosauva
+🪀	jojo
+🪁	leija
+🪂	laskuvarjo
+🪃	bumerangi
+🪄	taikasauva
+🪅	piñata
+🪆	maatuskanuket
+🪇	marakassit
+🪈	huilu
+🪉	harppu
+🪊	pasuuna
+🪋	meteori
+🪌	pyyhekumi
+🪍	haavi
+🪎	aarrearkku
+🪏	lapio
+🪐	rengasplaneetta
+🪑	tuoli
+🪒	partaveitsi
+🪓	kirves
+🪔	savilamppu
+🪕	banjo
+🪖	sotilaskypärä
+🪗	harmonikka
+🪘	congarumpu
+🪙	kolikko
+🪚	käsisaha
+🪛	ruuvimeisseli
+🪜	tikkaat
+🪝	koukku
+🪞	peili
+🪟	ikkuna
+🪠	viemäripumppu
+🪡	ompeluneula
+🪢	solmu
+🪣	ämpäri
+🪤	hiirenloukku
+🪥	hammasharja
+🪦	hautakivi
+🪧	kyltti
+🪨	kivi
+🪩	peilipallo
+🪪	henkilökortti
+🪫	akku vähissä
+🪬	hamsa
+🪭	taittuva käsiviuhka
+🪮	selvityskampa
+🪯	khanda
+🪰	kärpänen
+🪱	mato
+🪲	kuoriainen
+🪳	torakka
+🪴	ruukkukasvi
+🪵	halko
+🪶	höyhen
+🪷	lootus
+🪸	koralli
+🪹	tyhjä pesä
+🪺	munia pesässä
+🪻	hyasintti
+🪼	meduusa
+🪽	siipi
+🪾	lehdetön puu
+🪿	hanhi
+🫀	sydän
+🫁	keuhkot
+🫂	halaus
+🫃	raskaana oleva mies
 🫃🏻	raskaana oleva mies vaalea iho
 🫃🏼	raskaana oleva mies keskivaalea iho
 🫃🏽	raskaana oleva mies tummanvaalea iho
 🫃🏾	raskaana oleva mies keskitumma iho
 🫃🏿	raskaana oleva mies tumma iho
+🫄	raskaana oleva henkilö
 🫄🏻	raskaana oleva henkilö vaalea iho
 🫄🏼	raskaana oleva henkilö keskivaalea iho
 🫄🏽	raskaana oleva henkilö tummanvaalea iho
 🫄🏾	raskaana oleva henkilö keskitumma iho
 🫄🏿	raskaana oleva henkilö tumma iho
+🫅	kruunua kantava henkilö
 🫅🏻	kruunua kantava henkilö vaalea iho
 🫅🏼	kruunua kantava henkilö keskivaalea iho
 🫅🏽	kruunua kantava henkilö tummanvaalea iho
 🫅🏾	kruunua kantava henkilö keskitumma iho
 🫅🏿	kruunua kantava henkilö tumma iho
+🫆	sormenjälki
+🫈	karvainen otus
+🫌	monarkkiperhonen
+🫍	miekkavalas
+🫎	hirvi
+🫏	aasi
+🫐	mustikat
+🫑	paprika
+🫒	oliivi
+🫓	rieska
+🫔	tamal
+🫕	fondue
+🫖	teepannu
+🫗	nesteen kaataminen
+🫘	pavut
+🫙	purkki
+🫚	inkivääri
+🫛	herneenpalko
+🫜	juures
+🫝	suolakurkku
+🫟	roiske
+🫠	sulava naama
+🫡	kunnioittava tervehdys
+🫢	silmät pyöreinä käsi suun edessä
+🫣	kurkistus sormien takaa
+🫤	naama suu vinossa
+🫥	katkoviivalla piirretty naama
+🫦	purra huulta
+🫧	kuplat
+🫨	tärisevä
+🫩	silmäpussit
+🫪	vääristyneet kasvot
+🫫	halkeileva naama
+🫯	tappelupilvi
+🫰	etusormi ja peukalo ristissä
 🫰🏻	etusormi ja peukalo ristissä vaalea iho
 🫰🏼	etusormi ja peukalo ristissä keskivaalea iho
 🫰🏽	etusormi ja peukalo ristissä tummanvaalea iho
 🫰🏾	etusormi ja peukalo ristissä keskitumma iho
 🫰🏿	etusormi ja peukalo ristissä tumma iho
+🫱	oikealle ojentuva käsi
 🫱🏻	oikealle ojentuva käsi vaalea iho
 🫱🏻‍🫲🏼	kädenpuristus vaalea iho keskivaalea iho
 🫱🏻‍🫲🏽	kädenpuristus vaalea iho tummanvaalea iho
@@ -3791,46 +4172,55 @@ $textwords
 🫱🏿‍🫲🏼	kädenpuristus tumma iho keskivaalea iho
 🫱🏿‍🫲🏽	kädenpuristus tumma iho tummanvaalea iho
 🫱🏿‍🫲🏾	kädenpuristus tumma iho keskitumma iho
+🫲	vasemmalle ojentuva käsi
 🫲🏻	vasemmalle ojentuva käsi vaalea iho
 🫲🏼	vasemmalle ojentuva käsi keskivaalea iho
 🫲🏽	vasemmalle ojentuva käsi tummanvaalea iho
 🫲🏾	vasemmalle ojentuva käsi keskitumma iho
 🫲🏿	vasemmalle ojentuva käsi tumma iho
+🫳	käsi kämmen alaspäin
 🫳🏻	käsi kämmen alaspäin vaalea iho
 🫳🏼	käsi kämmen alaspäin keskivaalea iho
 🫳🏽	käsi kämmen alaspäin tummanvaalea iho
 🫳🏾	käsi kämmen alaspäin keskitumma iho
 🫳🏿	käsi kämmen alaspäin tumma iho
+🫴	käsi kämmen ylöspäin
 🫴🏻	käsi kämmen ylöspäin vaalea iho
 🫴🏼	käsi kämmen ylöspäin keskivaalea iho
 🫴🏽	käsi kämmen ylöspäin tummanvaalea iho
 🫴🏾	käsi kämmen ylöspäin keskitumma iho
 🫴🏿	käsi kämmen ylöspäin tumma iho
+🫵	etusormi osoittaa katsojaa
 🫵🏻	etusormi osoittaa katsojaa vaalea iho
 🫵🏼	etusormi osoittaa katsojaa keskivaalea iho
 🫵🏽	etusormi osoittaa katsojaa tummanvaalea iho
 🫵🏾	etusormi osoittaa katsojaa keskitumma iho
 🫵🏿	etusormi osoittaa katsojaa tumma iho
+🫶	sydänkuvio käsillä
 🫶🏻	sydänkuvio käsillä vaalea iho
 🫶🏼	sydänkuvio käsillä keskivaalea iho
 🫶🏽	sydänkuvio käsillä tummanvaalea iho
 🫶🏾	sydänkuvio käsillä keskitumma iho
 🫶🏿	sydänkuvio käsillä tumma iho
+🫷	vasemmalle työntävä käsi
 🫷🏻	vasemmalle työntävä käsi vaalea iho
 🫷🏼	vasemmalle työntävä käsi keskivaalea iho
 🫷🏽	vasemmalle työntävä käsi tummanvaalea iho
 🫷🏾	vasemmalle työntävä käsi keskitumma iho
 🫷🏿	vasemmalle työntävä käsi tumma iho
+🫸	oikealle työntävä käsi
 🫸🏻	oikealle työntävä käsi vaalea iho
 🫸🏼	oikealle työntävä käsi keskivaalea iho
 🫸🏽	oikealle työntävä käsi tummanvaalea iho
 🫸🏾	oikealle työntävä käsi keskitumma iho
 🫸🏿	oikealle työntävä käsi tumma iho
+🫹	peukalo vasemmalle
 🫹🏻	peukalo vasemmalle vaalea iho
 🫹🏼	peukalo vasemmalle keskivaalea iho
 🫹🏽	peukalo vasemmalle tummanvaalea iho
 🫹🏾	peukalo vasemmalle keskitumma iho
 🫹🏿	peukalo vasemmalle tumma iho
+🫺	peukalo oikealle
 🫺🏻	peukalo oikealle vaalea iho
 🫺🏼	peukalo oikealle keskivaalea iho
 🫺🏽	peukalo oikealle tummanvaalea iho

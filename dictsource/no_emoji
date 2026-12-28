@@ -17,7 +17,6 @@ $textwords
 ₩	won
 ₰	tysk pfennig
 ₮	mongolske tugrik
-€	euro
 ฿	thailandske baht
 ៛	kambodsjanske riel
 ؋	afghanske afghani
@@ -2500,6 +2499,7 @@ $textwords
 🕷	edderkopp
 🕸	spindelvev
 🕹	joystick
+🕺	dansende mann
 🕺🏻	dansende mann hudtype 1–2
 🕺🏼	dansende mann hudtype 3
 🕺🏽	dansende mann hudtype 4
@@ -2528,6 +2528,7 @@ $textwords
 🖖🏽	Vulcan-hilsen hudtype 4
 🖖🏾	Vulcan-hilsen hudtype 5
 🖖🏿	Vulcan-hilsen hudtype 6
+🖤	svart hjerte
 🖥	stasjonær datamaskin
 🖨	skriver
 🖱	datamus
@@ -2922,6 +2923,17 @@ $textwords
 🛎	resepsjonsklokke
 🛏	seng
 🛐	religiøst samlingssted
+🛑	stoppskilt
+🛒	handlevogn
+🛕	hindutempel
+🛖	hytte
+🛗	heis
+🛘	jordskred
+🛙	fyrtårn
+🛜	trådløst
+🛝	sklie
+🛞	hjul
+🛟	livbøye
 🛠	hammer og fastnøkkel
 🛡	skjold
 🛢	oljefat
@@ -2933,11 +2945,37 @@ $textwords
 🛬	fly som lander
 🛰	satellitt
 🛳	passasjerskip
+🛴	sparkesykkel
+🛵	scooter
+🛶	kano
+🛷	kjelke
+🛸	flygende tallerken
+🛹	skateboard
+🛺	autorickshaw
+🛻	pickup
+🛼	rulleskøyter
+🟠	oransje sirkel
+🟡	gul sirkel
+🟢	grønn sirkel
+🟣	lilla sirkel
+🟤	brun sirkel
+🟥	rødt kvadrat
+🟦	blått kvadrat
+🟧	oransje kvadrat
+🟨	gult kvadrat
+🟩	grønt kvadrat
+🟪	lilla kvadrat
+🟫	brunt kvadrat
+🟰	likhetstegn i fet skrift
+🤌	hånd med fingertuppene sammen
 🤌🏻	hånd med fingertuppene sammen hudtype 1–2
 🤌🏼	hånd med fingertuppene sammen hudtype 3
 🤌🏽	hånd med fingertuppene sammen hudtype 4
 🤌🏾	hånd med fingertuppene sammen hudtype 5
 🤌🏿	hånd med fingertuppene sammen hudtype 6
+🤍	hvitt hjerte
+🤎	brunt hjerte
+🤏	hånd som klyper
 🤏🏻	hånd som klyper hudtype 1–2
 🤏🏼	hånd som klyper hudtype 3
 🤏🏽	hånd som klyper hudtype 4
@@ -2957,41 +2995,55 @@ $textwords
 🤘🏽	rock’n’roll hudtype 4
 🤘🏾	rock’n’roll hudtype 5
 🤘🏿	rock’n’roll hudtype 6
+🤙	ring meg-hånd
 🤙🏻	ring meg-hånd hudtype 1–2
 🤙🏼	ring meg-hånd hudtype 3
 🤙🏽	ring meg-hånd hudtype 4
 🤙🏾	ring meg-hånd hudtype 5
 🤙🏿	ring meg-hånd hudtype 6
+🤚	løftet håndbak
 🤚🏻	løftet håndbak hudtype 1–2
 🤚🏼	løftet håndbak hudtype 3
 🤚🏽	løftet håndbak hudtype 4
 🤚🏾	løftet håndbak hudtype 5
 🤚🏿	løftet håndbak hudtype 6
+🤛	knyttneve mot venstre
 🤛🏻	knyttneve mot venstre hudtype 1–2
 🤛🏼	knyttneve mot venstre hudtype 3
 🤛🏽	knyttneve mot venstre hudtype 4
 🤛🏾	knyttneve mot venstre hudtype 5
 🤛🏿	knyttneve mot venstre hudtype 6
+🤜	knyttneve mot høyre
 🤜🏻	knyttneve mot høyre hudtype 1–2
 🤜🏼	knyttneve mot høyre hudtype 3
 🤜🏽	knyttneve mot høyre hudtype 4
 🤜🏾	knyttneve mot høyre hudtype 5
 🤜🏿	knyttneve mot høyre hudtype 6
+🤝	håndhilse
 🤝🏻	håndhilse hudtype 1–2
 🤝🏼	håndhilse hudtype 3
 🤝🏽	håndhilse hudtype 4
 🤝🏾	håndhilse hudtype 5
 🤝🏿	håndhilse hudtype 6
+🤞	kryssede fingre
 🤞🏻	kryssede fingre hudtype 1–2
 🤞🏼	kryssede fingre hudtype 3
 🤞🏽	kryssede fingre hudtype 4
 🤞🏾	kryssede fingre hudtype 5
 🤞🏿	kryssede fingre hudtype 6
+🤟	glad i deg-tegn
 🤟🏻	glad i deg-tegn hudtype 1–2
 🤟🏼	glad i deg-tegn hudtype 3
 🤟🏽	glad i deg-tegn hudtype 4
 🤟🏾	glad i deg-tegn hudtype 5
 🤟🏿	glad i deg-tegn hudtype 6
+🤠	fjes med cowboyhatt
+🤡	klovnefjes
+🤢	kvalm
+🤣	ruller rundt på gulvet i latter
+🤤	sikler
+🤥	lyver
+🤦	slår hånden mot pannen
 🤦‍♀	kvinne som slår hånden mot pannen
 🤦‍♂	mann som slår hånden mot pannen
 🤦🏻	slår hånden mot pannen hudtype 1–2
@@ -3009,31 +3061,46 @@ $textwords
 🤦🏿	slår hånden mot pannen hudtype 6
 🤦🏿‍♀	kvinne som slår hånden mot pannen hudtype 6
 🤦🏿‍♂	mann som slår hånden mot pannen hudtype 6
+🤧	nyser
+🤨	hevet øyenbryn
+🤩	stjerner i øynene
+🤪	gal
+🤫	hysj
+🤬	fjes med symboler over munnen
+🤭	hånden over munnen
+🤮	kaster opp
+🤯	eksploderende hode
+🤰	gravid kvinne
 🤰🏻	gravid kvinne hudtype 1–2
 🤰🏼	gravid kvinne hudtype 3
 🤰🏽	gravid kvinne hudtype 4
 🤰🏾	gravid kvinne hudtype 5
 🤰🏿	gravid kvinne hudtype 6
+🤱	ammer
 🤱🏻	ammer hudtype 1–2
 🤱🏼	ammer hudtype 3
 🤱🏽	ammer hudtype 4
 🤱🏾	ammer hudtype 5
 🤱🏿	ammer hudtype 6
+🤲	håndflatene sammen
 🤲🏻	håndflatene sammen hudtype 1–2
 🤲🏼	håndflatene sammen hudtype 3
 🤲🏽	håndflatene sammen hudtype 4
 🤲🏾	håndflatene sammen hudtype 5
 🤲🏿	håndflatene sammen hudtype 6
+🤳	selfie
 🤳🏻	selfie hudtype 1–2
 🤳🏼	selfie hudtype 3
 🤳🏽	selfie hudtype 4
 🤳🏾	selfie hudtype 5
 🤳🏿	selfie hudtype 6
+🤴	prins
 🤴🏻	prins hudtype 1–2
 🤴🏼	prins hudtype 3
 🤴🏽	prins hudtype 4
 🤴🏾	prins hudtype 5
 🤴🏿	prins hudtype 6
+🤵	person i smoking
 🤵‍♀	kvinne i smoking
 🤵‍♂	mann i smoking
 🤵🏻	person i smoking hudtype 1–2
@@ -3051,11 +3118,13 @@ $textwords
 🤵🏿	person i smoking hudtype 6
 🤵🏿‍♀	kvinne i smoking hudtype 6
 🤵🏿‍♂	mann i smoking hudtype 6
+🤶	julenissemor
 🤶🏻	julenissemor hudtype 1–2
 🤶🏼	julenissemor hudtype 3
 🤶🏽	julenissemor hudtype 4
 🤶🏾	julenissemor hudtype 5
 🤶🏿	julenissemor hudtype 6
+🤷	trekker på skuldrene
 🤷‍♀	kvinne som trekker på skuldrene
 🤷‍♂	mann som trekker på skuldrene
 🤷🏻	trekker på skuldrene hudtype 1–2
@@ -3073,6 +3142,7 @@ $textwords
 🤷🏿	trekker på skuldrene hudtype 6
 🤷🏿‍♀	kvinne som trekker på skuldrene hudtype 6
 🤷🏿‍♂	mann som trekker på skuldrene hudtype 6
+🤸	slå hjul
 🤸‍♀	kvinne som slår hjul
 🤸‍♂	mann som slår hjul
 🤸🏻	slå hjul hudtype 1–2
@@ -3090,6 +3160,7 @@ $textwords
 🤸🏿	slå hjul hudtype 6
 🤸🏿‍♀	kvinne som slår hjul hudtype 6
 🤸🏿‍♂	mann som slår hjul hudtype 6
+🤹	sjonglering
 🤹‍♀	kvinnelig sjonglør
 🤹‍♂	mannlig sjonglør
 🤹🏻	sjonglering hudtype 1–2
@@ -3107,6 +3178,8 @@ $textwords
 🤹🏿	sjonglering hudtype 6
 🤹🏿‍♀	kvinnelig sjonglør hudtype 6
 🤹🏿‍♂	mannlig sjonglør hudtype 6
+🤺	fekter
+🤼	brytere
 🤼‍♀	kvinnelige brytere
 🤼‍♂	mannlige brytere
 🤼🏻	brytere hudtype 1–2
@@ -3124,6 +3197,7 @@ $textwords
 🤼🏿	brytere hudtype 6
 🤼🏿‍♀	kvinnelige brytere hudtype 6
 🤼🏿‍♂	mannlige brytere hudtype 6
+🤽	vannpolo
 🤽‍♀	kvinnelig vannpolospiller
 🤽‍♂	mannlig vannpolospiller
 🤽🏻	vannpolo hudtype 1–2
@@ -3141,6 +3215,7 @@ $textwords
 🤽🏿	vannpolo hudtype 6
 🤽🏿‍♀	kvinnelig vannpolospiller hudtype 6
 🤽🏿‍♂	mannlig vannpolospiller hudtype 6
+🤾	håndball
 🤾‍♀	kvinnelig håndballspiller
 🤾‍♂	mannlig håndballspiller
 🤾🏻	håndball hudtype 1–2
@@ -3158,26 +3233,142 @@ $textwords
 🤾🏿	håndball hudtype 6
 🤾🏿‍♀	kvinnelig håndballspiller hudtype 6
 🤾🏿‍♂	mannlig håndballspiller hudtype 6
+🤿	dykkermaske
+🥀	vissen blomst
+🥁	tromme
+🥂	glass som skåler
+🥃	whiskyglass
+🥄	skje
+🥅	målnett
+🥇	gullmedalje
+🥈	sølvmedalje
+🥉	bronsemedalje
+🥊	boksehanske
+🥋	kampsportdrakt
+🥌	curlingstein
+🥍	lacrosse
+🥎	softball
+🥏	frisbee
+🥐	croissant
+🥑	avokado
+🥒	agurk
+🥓	bacon
+🥔	potet
+🥕	gulrot
+🥖	bagett
+🥗	grønn salat
+🥘	lav gryte med mat
+🥙	fylt pitabrød
+🥚	egg
+🥛	melkeglass
+🥜	peanøtter
+🥝	kiwi
+🥞	pannekaker
+🥟	dumpling
+🥠	lykkekake
+🥡	takeaway-eske
+🥢	spisepinner
+🥣	bolle med skje
+🥤	kopp med sugerør
+🥥	kokosnøtt
+🥦	brokkoli
+🥧	pai
+🥨	saltkringle
+🥩	kjøttstykke
+🥪	sandwich
+🥫	hermetikk
+🥬	bladgrønnsaker
+🥭	mango
+🥮	månekake
+🥯	bagel
+🥰	smilefjes med hjerter
+🥱	gjespende fjes
+🥲	smilefjes med tåre
+🥳	partyfjes
+🥴	svimmelt fjes
+🥵	varmt fjes
+🥶	kaldt fjes
+🥷	ninja
 🥷🏻	ninja hudtype 1–2
 🥷🏼	ninja hudtype 3
 🥷🏽	ninja hudtype 4
 🥷🏾	ninja hudtype 5
 🥷🏿	ninja hudtype 6
+🥸	fjes med forkledning
+🥹	fjes som holder tilbake tårene
+🥺	bedende fjes
+🥻	sari
+🥼	labfrakk
+🥽	beskyttelsesbriller
+🥾	turstøvel
+🥿	pumps
 🦀	krabbe
 🦁	løve
 🦂	skorpion
 🦃	kalkun
 🦄	enhjørning
+🦅	ørn
+🦆	and
+🦇	flaggermus
+🦈	hai
+🦉	ugle
+🦊	rev
+🦋	sommerfugl
+🦌	hjort
+🦍	gorilla
+🦎	firfisle
+🦏	neshorn
+🦐	reke
+🦑	akkar
+🦒	sjiraff
+🦓	sebra
+🦔	pinnsvin
+🦕	sauropod
+🦖	T-Rex
+🦗	gresshoppe
+🦘	kenguru
+🦙	lama
+🦚	påfugl
+🦛	flodhest
+🦜	papegøye
+🦝	vaskebjørn
+🦞	hummer
+🦟	mygg
+🦠	mikrobe
+🦡	grevling
+🦢	svane
+🦣	mammut
+🦤	dronte
+🦥	dovendyr
+🦦	oter
+🦧	orangutang
+🦨	stinkdyr
+🦩	flamingo
+🦪	østers
+🦫	bever
+🦬	bison
+🦭	sel
+🦮	førerhund
+🦯	blindestokk
+🦰	rødt hår
+🦱	kruset hår
+🦲	skallet
+🦳	grått hår
+🦴	knokkel
+🦵	bein
 🦵🏻	bein hudtype 1–2
 🦵🏼	bein hudtype 3
 🦵🏽	bein hudtype 4
 🦵🏾	bein hudtype 5
 🦵🏿	bein hudtype 6
+🦶	fot
 🦶🏻	fot hudtype 1–2
 🦶🏼	fot hudtype 3
 🦶🏽	fot hudtype 4
 🦶🏾	fot hudtype 5
 🦶🏿	fot hudtype 6
+🦷	tann
+🦸	superhelt
 🦸‍♀	kvinnelig superhelt
 🦸‍♂	mannlig superhelt
 🦸🏻	superhelt hudtype 1–2
@@ -3195,6 +3386,7 @@ $textwords
 🦸🏿	superhelt hudtype 6
 🦸🏿‍♀	kvinnelig superhelt hudtype 6
 🦸🏿‍♂	mannlig superhelt hudtype 6
+🦹	superskurk
 🦹‍♀	kvinnelig superskurk
 🦹‍♂	mannlig superskurk
 🦹🏻	superskurk hudtype 1–2
@@ -3212,12 +3404,31 @@ $textwords
 🦹🏿	superskurk hudtype 6
 🦹🏿‍♀	kvinnelig superskurk hudtype 6
 🦹🏿‍♂	mannlig superskurk hudtype 6
+🦺	refleksvest
+🦻	øre med høreapparat
 🦻🏻	øre med høreapparat hudtype 1–2
 🦻🏼	øre med høreapparat hudtype 3
 🦻🏽	øre med høreapparat hudtype 4
 🦻🏾	øre med høreapparat hudtype 5
 🦻🏿	øre med høreapparat hudtype 6
+🦼	motorisert rullestol
+🦽	manuell rullestol
+🦾	mekanisk arm
+🦿	mekanisk bein
 🧀	ostestykke
+🧁	cupcake
+🧂	salt
+🧃	drikkekartong
+🧄	hvitløk
+🧅	løk
+🧆	falafel
+🧇	belgisk vaffel
+🧈	smør
+🧉	mate
+🧊	isterning
+🧋	boble-te
+🧌	troll
+🧍	person som står
 🧍‍♀	kvinne som står
 🧍‍♂	mann som står
 🧍🏻	person som står hudtype 1–2
@@ -3235,6 +3446,7 @@ $textwords
 🧍🏿	person som står hudtype 6
 🧍🏿‍♀	kvinne som står hudtype 6
 🧍🏿‍♂	mann som står hudtype 6
+🧎	person som kneler
 🧎‍➡	person som kneler vendt mot høyre
 🧎‍♀	kvinne som kneler
 🧎‍♀‍➡	kvinne som kneler vendt mot høyre
@@ -3270,6 +3482,7 @@ $textwords
 🧎🏿‍♀‍➡	kvinne som kneler hudtype 6 vendt mot høyre
 🧎🏿‍♂	mann som kneler hudtype 6
 🧎🏿‍♂‍➡	mann som kneler hudtype 6 vendt mot høyre
+🧏	døv person
 🧏‍♀	døv kvinne
 🧏‍♂	døv mann
 🧏🏻	døv person hudtype 1–2
@@ -3287,6 +3500,8 @@ $textwords
 🧏🏿	døv person hudtype 6
 🧏🏿‍♀	døv kvinne hudtype 6
 🧏🏿‍♂	døv mann hudtype 6
+🧐	fjes med monokkel
+🧑	voksen
 🧑‍✈	pilot
 🧑‍⚕	helsearbeider
 🧑‍⚖	dommer
@@ -3576,16 +3791,19 @@ $textwords
 🧑‍🧒	familie voksen barn
 🧑‍🧒‍🧒	familie voksen barn barn
 🧑‍🩰	ballettdanser
+🧒	barn
 🧒🏻	barn hudtype 1–2
 🧒🏼	barn hudtype 3
 🧒🏽	barn hudtype 4
 🧒🏾	barn hudtype 5
 🧒🏿	barn hudtype 6
+🧓	eldre voksen
 🧓🏻	eldre voksen hudtype 1–2
 🧓🏼	eldre voksen hudtype 3
 🧓🏽	eldre voksen hudtype 4
 🧓🏾	eldre voksen hudtype 5
 🧓🏿	eldre voksen hudtype 6
+🧔	person skjegg
 🧔‍♀	kvinne skjegg
 🧔‍♂	mann skjegg
 🧔🏻	person hudtype 1–2 skjegg
@@ -3603,11 +3821,13 @@ $textwords
 🧔🏿	person hudtype 6 skjegg
 🧔🏿‍♀	kvinne hudtype 6 skjegg
 🧔🏿‍♂	mann hudtype 6 skjegg
+🧕	kvinne med hodeslør
 🧕🏻	kvinne med hodeslør hudtype 1–2
 🧕🏼	kvinne med hodeslør hudtype 3
 🧕🏽	kvinne med hodeslør hudtype 4
 🧕🏾	kvinne med hodeslør hudtype 5
 🧕🏿	kvinne med hodeslør hudtype 6
+🧖	person i badstu
 🧖‍♀	kvinne i badstu
 🧖‍♂	mann i badstu
 🧖🏻	person i badstu hudtype 1–2
@@ -3625,6 +3845,7 @@ $textwords
 🧖🏿	person i badstu hudtype 6
 🧖🏿‍♀	kvinne i badstu hudtype 6
 🧖🏿‍♂	mann i badstu hudtype 6
+🧗	klatrer
 🧗‍♀	kvinnelig klatrer
 🧗‍♂	mannlig klatrer
 🧗🏻	klatrer hudtype 1–2
@@ -3642,6 +3863,7 @@ $textwords
 🧗🏿	klatrer hudtype 6
 🧗🏿‍♀	kvinnelig klatrer hudtype 6
 🧗🏿‍♂	mannlig klatrer hudtype 6
+🧘	lotusstilling
 🧘‍♀	kvinne i lotusstilling
 🧘‍♂	mann i lotusstilling
 🧘🏻	lotusstilling hudtype 1–2
@@ -3659,6 +3881,7 @@ $textwords
 🧘🏿	lotusstilling hudtype 6
 🧘🏿‍♀	kvinne i lotusstilling hudtype 6
 🧘🏿‍♂	mann i lotusstilling hudtype 6
+🧙	trollperson
 🧙‍♀	trollkvinne
 🧙‍♂	trollmann
 🧙🏻	trollperson hudtype 1–2
@@ -3676,6 +3899,7 @@ $textwords
 🧙🏿	trollperson hudtype 6
 🧙🏿‍♀	trollkvinne hudtype 6
 🧙🏿‍♂	trollmann hudtype 6
+🧚	fe
 🧚‍♀	kvinnelig fe
 🧚‍♂	mannlig fe
 🧚🏻	fe hudtype 1–2
@@ -3693,6 +3917,7 @@ $textwords
 🧚🏿	fe hudtype 6
 🧚🏿‍♀	kvinnelig fe hudtype 6
 🧚🏿‍♂	mannlig fe hudtype 6
+🧛	vampyr
 🧛‍♀	kvinnelig vampyr
 🧛‍♂	mannlig vampyr
 🧛🏻	vampyr hudtype 1–2
@@ -3710,6 +3935,7 @@ $textwords
 🧛🏿	vampyr hudtype 6
 🧛🏿‍♀	kvinnelig vampyr hudtype 6
 🧛🏿‍♂	mannlig vampyr hudtype 6
+🧜	havperson
 🧜‍♀	havfrue
 🧜‍♂	havmann
 🧜🏻	havperson hudtype 1–2
@@ -3727,6 +3953,7 @@ $textwords
 🧜🏿	havperson hudtype 6
 🧜🏿‍♀	havfrue hudtype 6
 🧜🏿‍♂	havmann hudtype 6
+🧝	alv
 🧝‍♀	kvinnelig alv
 🧝‍♂	mannlig alv
 🧝🏻	alv hudtype 1–2
@@ -3744,30 +3971,183 @@ $textwords
 🧝🏿	alv hudtype 6
 🧝🏿‍♀	kvinnelig alv hudtype 6
 🧝🏿‍♂	mannlig alv hudtype 6
+🧞	ånd
 🧞‍♀	kvinnelig ånd
 🧞‍♂	mannlig ånd
+🧟	zombie
 🧟‍♀	kvinnelig zombie
 🧟‍♂	mannlig zombie
+🧠	hjerne
+🧡	oransje hjerte
+🧢	caps
+🧣	skjerf
+🧤	hansker
+🧥	jakke
+🧦	sokker
+🧧	rød konvolutt
+🧨	kinaputt
+🧩	puslespillbrikke
+🧪	prøverør
+🧫	petriskål
+🧬	dna
+🧭	kompass
+🧮	kuleramme
+🧯	brannslukningsapparat
+🧰	verktøykasse
+🧱	murstein
+🧲	magnet
+🧳	bagasje
+🧴	lotionflaske
+🧵	tråd
+🧶	garn
+🧷	sikkerhetsnål
+🧸	teddybjørn
+🧹	feiekost
+🧺	kurv
+🧻	rull med papir
+🧼	såpe
+🧽	svamp
+🧾	kvittering
+🧿	nazar
+🩰	ballettsko
+🩱	badedrakt
+🩲	truse
+🩳	shorts
+🩴	flippflopp
+🩵	lyseblått hjerte
+🩶	grått hjerte
+🩷	rosa hjerte
+🩸	bloddråpe
+🩹	plaster
+🩺	stetoskop
+🩻	røntgen
+🩼	krykke
+🪀	jojo
+🪁	papirdrage
+🪂	fallskjerm
+🪃	bumerang
+🪄	tryllestav
+🪅	piñata
+🪆	matrjosjka
+🪇	marakas
+🪈	fløyte
+🪉	harpe
+🪊	trombone
+🪋	meteor
+🪌	viskelær
+🪍	håv
+🪎	skattkiste
+🪏	spade
+🪐	planet med ringer
+🪑	stol
+🪒	barberkniv
+🪓	øks
+🪔	åpen oljelampe
+🪕	banjo
+🪖	militærhjelm
+🪗	trekkspill
+🪘	langtromme
+🪙	mynt
+🪚	håndsag
+🪛	skrutrekker
+🪜	stige
+🪝	krok
+🪞	speil
+🪟	vindu
+🪠	avløpsåpner
+🪡	synål
+🪢	knute
+🪣	bøtte
+🪤	musefelle
+🪥	tannbørste
+🪦	gravstein
+🪧	plakat
+🪨	stein
+🪩	speilkule
+🪪	ID-kort
+🪫	lite batteri
+🪬	hamsa
+🪭	håndvifte
+🪮	afrokam
+🪯	khanda
+🪰	flue
+🪱	mark
+🪲	bille
+🪳	kakerlakk
+🪴	potteplante
+🪵	tre
+🪶	fjær
+🪷	lotusblomst
+🪸	korall
+🪹	tomt rede
+🪺	rede med egg
+🪻	hyasint
+🪼	manet
+🪽	vinge
+🪾	bladløst tre
+🪿	gås
+🫀	hjertemuskel
+🫁	lunger
+🫂	klem
+🫃	gravid mann
 🫃🏻	gravid mann hudtype 1–2
 🫃🏼	gravid mann hudtype 3
 🫃🏽	gravid mann hudtype 4
 🫃🏾	gravid mann hudtype 5
 🫃🏿	gravid mann hudtype 6
+🫄	gravid person
 🫄🏻	gravid person hudtype 1–2
 🫄🏼	gravid person hudtype 3
 🫄🏽	gravid person hudtype 4
 🫄🏾	gravid person hudtype 5
 🫄🏿	gravid person hudtype 6
+🫅	person med krone
 🫅🏻	person med krone hudtype 1–2
 🫅🏼	person med krone hudtype 3
 🫅🏽	person med krone hudtype 4
 🫅🏾	person med krone hudtype 5
 🫅🏿	person med krone hudtype 6
+🫆	fingeravtrykk
+🫈	hårete vesen
+🫌	monarksommerfugl
+🫍	spekkhogger
+🫎	elg
+🫏	esel
+🫐	blåbær
+🫑	paprika
+🫒	oliven
+🫓	pitabrød
+🫔	tamal
+🫕	fondy
+🫖	tekanne
+🫗	helle væske
+🫘	bønner
+🫙	krukke
+🫚	ingefærrot
+🫛	ertebelg
+🫜	rotgrønnsak
+🫝	sylteagurk
+🫟	sprut
+🫠	fjes som smelter
+🫡	fjes som viser honnør
+🫢	fjes med åpne øyne og hånd over munnen
+🫣	fjes som titter frem bak hendene
+🫤	fjes med diagonal munn
+🫥	fjes med stiplet omriss
+🫦	bite seg i leppen
+🫧	bobler
+🫨	skjelvende fjes
+🫩	fjes med poser under øynene
+🫪	fordreid fjes
+🫫	krakelert fjes
+🫯	slåsskampsky
+🫰	hånd med pekefinger og tommel krysset
 🫰🏻	hånd med pekefinger og tommel krysset hudtype 1–2
 🫰🏼	hånd med pekefinger og tommel krysset hudtype 3
 🫰🏽	hånd med pekefinger og tommel krysset hudtype 4
 🫰🏾	hånd med pekefinger og tommel krysset hudtype 5
 🫰🏿	hånd med pekefinger og tommel krysset hudtype 6
+🫱	hånd mot høyre
 🫱🏻	hånd mot høyre hudtype 1–2
 🫱🏻‍🫲🏼	håndhilse hudtype 1–2 hudtype 3
 🫱🏻‍🫲🏽	håndhilse hudtype 1–2 hudtype 4
@@ -3793,46 +4173,55 @@ $textwords
 🫱🏿‍🫲🏼	håndhilse hudtype 6 hudtype 3
 🫱🏿‍🫲🏽	håndhilse hudtype 6 hudtype 4
 🫱🏿‍🫲🏾	håndhilse hudtype 6 hudtype 5
+🫲	hånd mot venstre
 🫲🏻	hånd mot venstre hudtype 1–2
 🫲🏼	hånd mot venstre hudtype 3
 🫲🏽	hånd mot venstre hudtype 4
 🫲🏾	hånd mot venstre hudtype 5
 🫲🏿	hånd mot venstre hudtype 6
+🫳	håndflaten ned
 🫳🏻	håndflaten ned hudtype 1–2
 🫳🏼	håndflaten ned hudtype 3
 🫳🏽	håndflaten ned hudtype 4
 🫳🏾	håndflaten ned hudtype 5
 🫳🏿	håndflaten ned hudtype 6
+🫴	håndflaten opp
 🫴🏻	håndflaten opp hudtype 1–2
 🫴🏼	håndflaten opp hudtype 3
 🫴🏽	håndflaten opp hudtype 4
 🫴🏾	håndflaten opp hudtype 5
 🫴🏿	håndflaten opp hudtype 6
+🫵	pekefinger peker på leseren
 🫵🏻	pekefinger peker på leseren hudtype 1–2
 🫵🏼	pekefinger peker på leseren hudtype 3
 🫵🏽	pekefinger peker på leseren hudtype 4
 🫵🏾	pekefinger peker på leseren hudtype 5
 🫵🏿	pekefinger peker på leseren hudtype 6
+🫶	hjertehender
 🫶🏻	hjertehender hudtype 1–2
 🫶🏼	hjertehender hudtype 3
 🫶🏽	hjertehender hudtype 4
 🫶🏾	hjertehender hudtype 5
 🫶🏿	hjertehender hudtype 6
+🫷	håndflate hevet mot venstre
 🫷🏻	håndflate hevet mot venstre hudtype 1–2
 🫷🏼	håndflate hevet mot venstre hudtype 3
 🫷🏽	håndflate hevet mot venstre hudtype 4
 🫷🏾	håndflate hevet mot venstre hudtype 5
 🫷🏿	håndflate hevet mot venstre hudtype 6
+🫸	håndflate hevet mot høyre
 🫸🏻	håndflate hevet mot høyre hudtype 1–2
 🫸🏼	håndflate hevet mot høyre hudtype 3
 🫸🏽	håndflate hevet mot høyre hudtype 4
 🫸🏾	håndflate hevet mot høyre hudtype 5
 🫸🏿	håndflate hevet mot høyre hudtype 6
+🫹	tommelfinger til venstre
 🫹🏻	tommelfinger til venstre hudtype 1–2
 🫹🏼	tommelfinger til venstre hudtype 3
 🫹🏽	tommelfinger til venstre hudtype 4
 🫹🏾	tommelfinger til venstre hudtype 5
 🫹🏿	tommelfinger til venstre hudtype 6
+🫺	tommelfinger til høyre
 🫺🏻	tommelfinger til høyre hudtype 1–2
 🫺🏼	tommelfinger til høyre hudtype 3
 🫺🏽	tommelfinger til høyre hudtype 4

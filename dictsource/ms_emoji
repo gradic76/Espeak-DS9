@@ -15,7 +15,6 @@ $textwords
 ₩	won
 ₰	peni jerman
 ₮	Tugrik Mongolia
-€	euro
 ฿	Baht Thai
 ៛	Riel Kemboja
 ؋	Afghani Afghanistan
@@ -2498,6 +2497,7 @@ $textwords
 🕷	labah-labah
 🕸	sarang labah-labah
 🕹	kayu bedik
+🕺	lelaki menari
 🕺🏻	lelaki menari ton kulit cerah
 🕺🏼	lelaki menari ton kulit sederhana cerah
 🕺🏽	lelaki menari ton kulit sederhana
@@ -2526,6 +2526,7 @@ $textwords
 🖖🏽	tabik vulcan ton kulit sederhana
 🖖🏾	tabik vulcan ton kulit sederhana gelap
 🖖🏿	tabik vulcan ton kulit gelap
+🖤	hati hitam
 🖥	komputer meja
 🖨	pencetak
 🖱	tetikus komputer
@@ -2920,6 +2921,17 @@ $textwords
 🛎	loceng porter
 🛏	katil
 🛐	tempat ibadat
+🛑	tanda berhenti
+🛒	troli beli-belah
+🛕	kuil hindu
+🛖	pondok
+🛗	elevator
+🛘	tanah runtuh
+🛙	rumah api
+🛜	wayarles
+🛝	papan gelongsor taman permainan
+🛞	roda
+🛟	boya
 🛠	tukul dan perengkuh
 🛡	perisai
 🛢	tong minyak
@@ -2931,11 +2943,37 @@ $textwords
 🛬	kapal terbang mendarat
 🛰	satelit
 🛳	kapal penumpang
+🛴	skuter tolak
+🛵	skuter bermotor
+🛶	kanu
+🛷	geluncur
+🛸	piring terbang
+🛹	papan luncur
+🛺	lanca auto
+🛻	trak pikap
+🛼	kasut roda
+🟠	bulatan jingga
+🟡	bulatan kuning
+🟢	bulatan hijau
+🟣	bulatan ungu
+🟤	bulatan perang
+🟥	persegi merah
+🟦	persegi biru
+🟧	persegi jingga
+🟨	persegi kuning
+🟩	persegi hijau
+🟪	persegi ungu
+🟫	persegi perang
+🟰	tanda sama dengan tebal
+🤌	jari mencubit
 🤌🏻	jari mencubit ton kulit cerah
 🤌🏼	jari mencubit ton kulit sederhana cerah
 🤌🏽	jari mencubit ton kulit sederhana
 🤌🏾	jari mencubit ton kulit sederhana gelap
 🤌🏿	jari mencubit ton kulit gelap
+🤍	hati putih
+🤎	hati perang
+🤏	tangan mencubit
 🤏🏻	tangan mencubit ton kulit cerah
 🤏🏼	tangan mencubit ton kulit sederhana cerah
 🤏🏽	tangan mencubit ton kulit sederhana
@@ -2955,41 +2993,55 @@ $textwords
 🤘🏽	simbol tanduk ton kulit sederhana
 🤘🏾	simbol tanduk ton kulit sederhana gelap
 🤘🏿	simbol tanduk ton kulit gelap
+🤙	telefon saya
 🤙🏻	telefon saya ton kulit cerah
 🤙🏼	telefon saya ton kulit sederhana cerah
 🤙🏽	telefon saya ton kulit sederhana
 🤙🏾	telefon saya ton kulit sederhana gelap
 🤙🏿	telefon saya ton kulit gelap
+🤚	angkat belakang tapak tangan
 🤚🏻	angkat belakang tapak tangan ton kulit cerah
 🤚🏼	angkat belakang tapak tangan ton kulit sederhana cerah
 🤚🏽	angkat belakang tapak tangan ton kulit sederhana
 🤚🏾	angkat belakang tapak tangan ton kulit sederhana gelap
 🤚🏿	angkat belakang tapak tangan ton kulit gelap
+🤛	penumbuk ke kiri
 🤛🏻	penumbuk ke kiri ton kulit cerah
 🤛🏼	penumbuk ke kiri ton kulit sederhana cerah
 🤛🏽	penumbuk ke kiri ton kulit sederhana
 🤛🏾	penumbuk ke kiri ton kulit sederhana gelap
 🤛🏿	penumbuk ke kiri ton kulit gelap
+🤜	penumbuk ke kanan
 🤜🏻	penumbuk ke kanan ton kulit cerah
 🤜🏼	penumbuk ke kanan ton kulit sederhana cerah
 🤜🏽	penumbuk ke kanan ton kulit sederhana
 🤜🏾	penumbuk ke kanan ton kulit sederhana gelap
 🤜🏿	penumbuk ke kanan ton kulit gelap
+🤝	berjabat tangan
 🤝🏻	berjabat tangan ton kulit cerah
 🤝🏼	berjabat tangan ton kulit sederhana cerah
 🤝🏽	berjabat tangan ton kulit sederhana
 🤝🏾	berjabat tangan ton kulit sederhana gelap
 🤝🏿	berjabat tangan ton kulit gelap
+🤞	silang jari
 🤞🏻	silang jari ton kulit cerah
 🤞🏼	silang jari ton kulit sederhana cerah
 🤞🏽	silang jari ton kulit sederhana
 🤞🏾	silang jari ton kulit sederhana gelap
 🤞🏿	silang jari ton kulit gelap
+🤟	gerak isyarat cinta kamu
 🤟🏻	gerak isyarat cinta kamu ton kulit cerah
 🤟🏼	gerak isyarat cinta kamu ton kulit sederhana cerah
 🤟🏽	gerak isyarat cinta kamu ton kulit sederhana
 🤟🏾	gerak isyarat cinta kamu ton kulit sederhana gelap
 🤟🏿	gerak isyarat cinta kamu ton kulit gelap
+🤠	muka koboi
+🤡	muka badut
+🤢	muka mual
+🤣	ketawa tergolek-golek
+🤤	muka meliur
+🤥	muka bohong
+🤦	tepuk dahi
 🤦‍♀	perempuan menepuk muka
 🤦‍♂	lelaki menepuk muka
 🤦🏻	tepuk dahi ton kulit cerah
@@ -3007,31 +3059,46 @@ $textwords
 🤦🏿	tepuk dahi ton kulit gelap
 🤦🏿‍♀	perempuan menepuk muka ton kulit gelap
 🤦🏿‍♂	lelaki menepuk muka ton kulit gelap
+🤧	muka bersin
+🤨	muka dengan kening terangkat
+🤩	terpesona
+🤪	muka gila-gila
+🤫	muka suruh senyap
+🤬	muka dengan simbol pada mulut
+🤭	muka dengan tangan atas mulut
+🤮	muka muntah
+🤯	kepala meletup
+🤰	wanita hamil
 🤰🏻	wanita hamil ton kulit cerah
 🤰🏼	wanita hamil ton kulit sederhana cerah
 🤰🏽	wanita hamil ton kulit sederhana
 🤰🏾	wanita hamil ton kulit sederhana gelap
 🤰🏿	wanita hamil ton kulit gelap
+🤱	menyusu badan
 🤱🏻	menyusu badan ton kulit cerah
 🤱🏼	menyusu badan ton kulit sederhana cerah
 🤱🏽	menyusu badan ton kulit sederhana
 🤱🏾	menyusu badan ton kulit sederhana gelap
 🤱🏿	menyusu badan ton kulit gelap
+🤲	tapak tangan rapat
 🤲🏻	tapak tangan rapat ton kulit cerah
 🤲🏼	tapak tangan rapat ton kulit sederhana cerah
 🤲🏽	tapak tangan rapat ton kulit sederhana
 🤲🏾	tapak tangan rapat ton kulit sederhana gelap
 🤲🏿	tapak tangan rapat ton kulit gelap
+🤳	swafoto
 🤳🏻	swafoto ton kulit cerah
 🤳🏼	swafoto ton kulit sederhana cerah
 🤳🏽	swafoto ton kulit sederhana
 🤳🏾	swafoto ton kulit sederhana gelap
 🤳🏿	swafoto ton kulit gelap
+🤴	putera
 🤴🏻	putera ton kulit cerah
 🤴🏼	putera ton kulit sederhana cerah
 🤴🏽	putera ton kulit sederhana
 🤴🏾	putera ton kulit sederhana gelap
 🤴🏿	putera ton kulit gelap
+🤵	orang bertuksedo
 🤵‍♀	wanita berpakaian tuksedo
 🤵‍♂	lelaki berpakaian tuksedo
 🤵🏻	orang bertuksedo ton kulit cerah
@@ -3049,11 +3116,13 @@ $textwords
 🤵🏿	orang bertuksedo ton kulit gelap
 🤵🏿‍♀	wanita berpakaian tuksedo ton kulit gelap
 🤵🏿‍♂	lelaki berpakaian tuksedo ton kulit gelap
+🤶	Pn Claus
 🤶🏻	Pn Claus ton kulit cerah
 🤶🏼	Pn Claus ton kulit sederhana cerah
 🤶🏽	Pn Claus ton kulit sederhana
 🤶🏾	Pn Claus ton kulit sederhana gelap
 🤶🏿	Pn Claus ton kulit gelap
+🤷	angkat bahu
 🤷‍♀	perempuan mengangkat bahu
 🤷‍♂	lelaki mengangkat bahu
 🤷🏻	angkat bahu ton kulit cerah
@@ -3071,6 +3140,7 @@ $textwords
 🤷🏿	angkat bahu ton kulit gelap
 🤷🏿‍♀	perempuan mengangkat bahu ton kulit gelap
 🤷🏿‍♂	lelaki mengangkat bahu ton kulit gelap
+🤸	putar roda
 🤸‍♀	wanita membuat putar roda
 🤸‍♂	lelaki membuat putar roda
 🤸🏻	putar roda ton kulit cerah
@@ -3088,6 +3158,7 @@ $textwords
 🤸🏿	putar roda ton kulit gelap
 🤸🏿‍♀	wanita membuat putar roda ton kulit gelap
 🤸🏿‍♂	lelaki membuat putar roda ton kulit gelap
+🤹	menjugel
 🤹‍♀	wanita menjugel
 🤹‍♂	lelaki menjugel
 🤹🏻	menjugel ton kulit cerah
@@ -3105,6 +3176,8 @@ $textwords
 🤹🏿	menjugel ton kulit gelap
 🤹🏿‍♀	wanita menjugel ton kulit gelap
 🤹🏿‍♂	lelaki menjugel ton kulit gelap
+🤺	pemain pedang
+🤼	bergusti
 🤼‍♀	wanita bergusti
 🤼‍♂	lelaki bergusti
 🤼🏻	bergusti ton kulit cerah
@@ -3122,6 +3195,7 @@ $textwords
 🤼🏿	bergusti ton kulit gelap
 🤼🏿‍♀	wanita bergusti ton kulit gelap
 🤼🏿‍♂	lelaki bergusti ton kulit gelap
+🤽	polo air
 🤽‍♀	wanita bermain polo air
 🤽‍♂	lelaki bermain polo air
 🤽🏻	polo air ton kulit cerah
@@ -3139,6 +3213,7 @@ $textwords
 🤽🏿	polo air ton kulit gelap
 🤽🏿‍♀	wanita bermain polo air ton kulit gelap
 🤽🏿‍♂	lelaki bermain polo air ton kulit gelap
+🤾	main bola baling
 🤾‍♀	wanita bermain bola baling
 🤾‍♂	lelaki bermain bola baling
 🤾🏻	main bola baling ton kulit cerah
@@ -3156,26 +3231,142 @@ $textwords
 🤾🏿	main bola baling ton kulit gelap
 🤾🏿‍♀	wanita bermain bola baling ton kulit gelap
 🤾🏿‍♂	lelaki bermain bola baling ton kulit gelap
+🤿	topeng menyelam
+🥀	bunga layu
+🥁	dram
+🥂	melaga gelas
+🥃	gelas pendek
+🥄	sudu
+🥅	jaring gol
+🥇	pingat tempat pertama
+🥈	pingat tempat kedua
+🥉	pingat tempat ketiga
+🥊	sarung tangan tinju
+🥋	pakaian seni bela diri
+🥌	batu curling
+🥍	lacrosse
+🥎	bola lisut
+🥏	cakera terbang
+🥐	kroisan
+🥑	avokado
+🥒	timun
+🥓	bakon
+🥔	ubi kentang
+🥕	lobak merah
+🥖	roti baguette
+🥗	salad hijau
+🥘	makanan dalam belanga
+🥙	roti kebab
+🥚	telur
+🥛	segelas susu
+🥜	kacang tanah
+🥝	buah kiwi
+🥞	penkek
+🥟	ladu
+🥠	biskut nasib
+🥡	kotak bungkus
+🥢	penyepit
+🥣	mangkuk dan sudu
+🥤	cawan dan straw
+🥥	kelapa
+🥦	brokoli
+🥧	pai
+🥨	pretzel
+🥩	sepotong daging
+🥪	sandwic
+🥫	makanan tin
+🥬	sayuran hijau
+🥭	mangga
+🥮	kuih bulan
+🥯	bagel
+🥰	muka tersenyum dengan hati
+🥱	muka menguap
+🥲	muka tersenyum dengan airmata
+🥳	muka berparti
+🥴	muka kepeningan
+🥵	muka sebak
+🥶	muka dingin
+🥷	ninja
 🥷🏻	ninja ton kulit cerah
 🥷🏼	ninja ton kulit sederhana cerah
 🥷🏽	ninja ton kulit sederhana
 🥷🏾	ninja ton kulit sederhana gelap
 🥷🏿	ninja ton kulit gelap
+🥸	muka samaran
+🥹	muka menahan air mata
+🥺	muka merayu
+🥻	sari
+🥼	kot makmal
+🥽	gogal
+🥾	but kembara
+🥿	kasut rata
 🦀	ketam
 🦁	singa
 🦂	kala jengking
 🦃	ayam belanda
 🦄	unikorn
+🦅	helang
+🦆	itik
+🦇	kelawar
+🦈	jerung
+🦉	burung hantu
+🦊	rubah
+🦋	rama-rama
+🦌	rusa
+🦍	gorila
+🦎	cicak
+🦏	badak sumbu
+🦐	udang
+🦑	sotong
+🦒	zirafah
+🦓	zebra
+🦔	landak kecil
+🦕	sauropod
+🦖	T-Rex
+🦗	cengkerik
+🦘	kanggaru
+🦙	llama
+🦚	merak
+🦛	badak air
+🦜	kakak tua
+🦝	rakun
+🦞	udang karang
+🦟	nyamuk
+🦠	mikrob
+🦡	bejar
+🦢	swan
+🦣	mamot
+🦤	dodo
+🦥	sloth
+🦦	memerang
+🦧	orang utan
+🦨	skunk
+🦩	flamingo
+🦪	tiram
+🦫	beaver
+🦬	bison
+🦭	anjing laut
+🦮	anjing pandu
+🦯	tongkat penduga
+🦰	rambut merah
+🦱	rambut kerinting
+🦲	botak
+🦳	rambut putih
+🦴	tulang
+🦵	kaki
 🦵🏻	kaki ton kulit cerah
 🦵🏼	kaki ton kulit sederhana cerah
 🦵🏽	kaki ton kulit sederhana
 🦵🏾	kaki ton kulit sederhana gelap
 🦵🏿	kaki ton kulit gelap
+🦶	hujung kaki
 🦶🏻	hujung kaki ton kulit cerah
 🦶🏼	hujung kaki ton kulit sederhana cerah
 🦶🏽	hujung kaki ton kulit sederhana
 🦶🏾	hujung kaki ton kulit sederhana gelap
 🦶🏿	hujung kaki ton kulit gelap
+🦷	gigi
+🦸	adiwira
 🦸‍♀	adi wira wanita
 🦸‍♂	adi wira lelaki
 🦸🏻	adiwira ton kulit cerah
@@ -3193,6 +3384,7 @@ $textwords
 🦸🏿	adiwira ton kulit gelap
 🦸🏿‍♀	adi wira wanita ton kulit gelap
 🦸🏿‍♂	adi wira lelaki ton kulit gelap
+🦹	ketua penjahat
 🦹‍♀	ketua penjahat wanita
 🦹‍♂	ketua penjahat lelaki
 🦹🏻	ketua penjahat ton kulit cerah
@@ -3210,12 +3402,31 @@ $textwords
 🦹🏿	ketua penjahat ton kulit gelap
 🦹🏿‍♀	ketua penjahat wanita ton kulit gelap
 🦹🏿‍♂	ketua penjahat lelaki ton kulit gelap
+🦺	rompi keselamatan
+🦻	telinga dengan alat bantu dengar
 🦻🏻	telinga dengan alat bantu dengar ton kulit cerah
 🦻🏼	telinga dengan alat bantu dengar ton kulit sederhana cerah
 🦻🏽	telinga dengan alat bantu dengar ton kulit sederhana
 🦻🏾	telinga dengan alat bantu dengar ton kulit sederhana gelap
 🦻🏿	telinga dengan alat bantu dengar ton kulit gelap
+🦼	kerosi roda bermotor
+🦽	kerusi roda manual
+🦾	lengan mekanikal
+🦿	kaki mekanikal
 🧀	sepotong keju
+🧁	kek cawan
+🧂	garam
+🧃	minuman air kotak
+🧄	bawang putih
+🧅	bawang
+🧆	falafel
+🧇	wafel
+🧈	mentega
+🧉	mate
+🧊	kiub ais
+🧋	teh buih
+🧌	raksasa
+🧍	orang berdiri
 🧍‍♀	perempuan berdiri
 🧍‍♂	lelaki berdiri
 🧍🏻	orang berdiri ton kulit cerah
@@ -3233,6 +3444,7 @@ $textwords
 🧍🏿	orang berdiri ton kulit gelap
 🧍🏿‍♀	perempuan berdiri ton kulit gelap
 🧍🏿‍♂	lelaki berdiri ton kulit gelap
+🧎	orang bersimpuh
 🧎‍➡	orang bersimpuh menghadap kanan
 🧎‍♀	perempuan bersimpuh
 🧎‍♀‍➡	perempuan bersimpuh menghadap kanan
@@ -3268,6 +3480,7 @@ $textwords
 🧎🏿‍♀‍➡	perempuan bersimpuh ton kulit gelap dan menghadap kanan
 🧎🏿‍♂	lelaki bersimpuh ton kulit gelap
 🧎🏿‍♂‍➡	lelaki bersimpuh ton kulit gelap dan menghadap kanan
+🧏	orang pekak
 🧏‍♀	perempuan pekak
 🧏‍♂	lelaki pekak
 🧏🏻	orang pekak ton kulit cerah
@@ -3285,6 +3498,8 @@ $textwords
 🧏🏿	orang pekak ton kulit gelap
 🧏🏿‍♀	perempuan pekak ton kulit gelap
 🧏🏿‍♂	lelaki pekak ton kulit gelap
+🧐	muka dengan cermin mata satu kanta
+🧑	dewasa
 🧑‍✈	juruterbang
 🧑‍⚕	pekerja kesihatan
 🧑‍⚖	hakim
@@ -3574,16 +3789,19 @@ $textwords
 🧑‍🧒	keluarga dewasa kanak-kanak
 🧑‍🧒‍🧒	keluarga dewasa kanak-kanak kanak-kanak
 🧑‍🩰	penari balet
+🧒	kanak-kanak
 🧒🏻	kanak-kanak ton kulit cerah
 🧒🏼	kanak-kanak ton kulit sederhana cerah
 🧒🏽	kanak-kanak ton kulit sederhana
 🧒🏾	kanak-kanak ton kulit sederhana gelap
 🧒🏿	kanak-kanak ton kulit gelap
+🧓	dewasa lebih tua
 🧓🏻	dewasa lebih tua ton kulit cerah
 🧓🏼	dewasa lebih tua ton kulit sederhana cerah
 🧓🏽	dewasa lebih tua ton kulit sederhana
 🧓🏾	dewasa lebih tua ton kulit sederhana gelap
 🧓🏿	dewasa lebih tua ton kulit gelap
+🧔	orang janggut
 🧔‍♀	wanita janggut
 🧔‍♂	lelaki janggut
 🧔🏻	orang ton kulit cerah dan janggut
@@ -3601,11 +3819,13 @@ $textwords
 🧔🏿	orang ton kulit gelap dan janggut
 🧔🏿‍♀	wanita ton kulit gelap dan janggut
 🧔🏿‍♂	lelaki ton kulit gelap dan janggut
+🧕	wanita bertudung
 🧕🏻	wanita bertudung ton kulit cerah
 🧕🏼	wanita bertudung ton kulit sederhana cerah
 🧕🏽	wanita bertudung ton kulit sederhana
 🧕🏾	wanita bertudung ton kulit sederhana gelap
 🧕🏿	wanita bertudung ton kulit gelap
+🧖	orang dalam bilik berwap
 🧖‍♀	wanita dalam bilik berwap
 🧖‍♂	lelaki dalam bilik berwap
 🧖🏻	orang dalam bilik berwap ton kulit cerah
@@ -3623,6 +3843,7 @@ $textwords
 🧖🏿	orang dalam bilik berwap ton kulit gelap
 🧖🏿‍♀	wanita dalam bilik berwap ton kulit gelap
 🧖🏿‍♂	lelaki dalam bilik berwap ton kulit gelap
+🧗	orang mendaki
 🧗‍♀	wanita mendaki
 🧗‍♂	lelaki mendaki
 🧗🏻	orang mendaki ton kulit cerah
@@ -3640,6 +3861,7 @@ $textwords
 🧗🏿	orang mendaki ton kulit gelap
 🧗🏿‍♀	wanita mendaki ton kulit gelap
 🧗🏿‍♂	lelaki mendaki ton kulit gelap
+🧘	orang dalam kedudukan teratai
 🧘‍♀	wanita duduk teratai
 🧘‍♂	lelaki duduk teratai
 🧘🏻	orang dalam kedudukan teratai ton kulit cerah
@@ -3657,6 +3879,7 @@ $textwords
 🧘🏿	orang dalam kedudukan teratai ton kulit gelap
 🧘🏿‍♀	wanita duduk teratai ton kulit gelap
 🧘🏿‍♂	lelaki duduk teratai ton kulit gelap
+🧙	ahli silap mata
 🧙‍♀	ahli sihir wanita
 🧙‍♂	ahli sihir lelaki
 🧙🏻	ahli silap mata ton kulit cerah
@@ -3674,6 +3897,7 @@ $textwords
 🧙🏿	ahli silap mata ton kulit gelap
 🧙🏿‍♀	ahli sihir wanita ton kulit gelap
 🧙🏿‍♂	ahli sihir lelaki ton kulit gelap
+🧚	pari-pari
 🧚‍♀	pari-pari wanita
 🧚‍♂	pari-pari lelaki
 🧚🏻	pari-pari ton kulit cerah
@@ -3691,6 +3915,7 @@ $textwords
 🧚🏿	pari-pari ton kulit gelap
 🧚🏿‍♀	pari-pari wanita ton kulit gelap
 🧚🏿‍♂	pari-pari lelaki ton kulit gelap
+🧛	puntianak
 🧛‍♀	puntianak wanita
 🧛‍♂	puntianak lelaki
 🧛🏻	puntianak ton kulit cerah
@@ -3708,6 +3933,7 @@ $textwords
 🧛🏿	puntianak ton kulit gelap
 🧛🏿‍♀	puntianak wanita ton kulit gelap
 🧛🏿‍♂	puntianak lelaki ton kulit gelap
+🧜	manusia duyung
 🧜‍♀	ikan duyung
 🧜‍♂	duyung jantan
 🧜🏻	manusia duyung ton kulit cerah
@@ -3725,6 +3951,7 @@ $textwords
 🧜🏿	manusia duyung ton kulit gelap
 🧜🏿‍♀	ikan duyung ton kulit gelap
 🧜🏿‍♂	duyung jantan ton kulit gelap
+🧝	orang halus
 🧝‍♀	orang halus wanita
 🧝‍♂	orang halus lelaki
 🧝🏻	orang halus ton kulit cerah
@@ -3742,30 +3969,183 @@ $textwords
 🧝🏿	orang halus ton kulit gelap
 🧝🏿‍♀	orang halus wanita ton kulit gelap
 🧝🏿‍♂	orang halus lelaki ton kulit gelap
+🧞	jin
 🧞‍♀	jin betina
 🧞‍♂	jin jantan
+🧟	zombi
 🧟‍♀	zombi wanita
 🧟‍♂	zombi lelaki
+🧠	otak
+🧡	hati jingga
+🧢	kep berbil
+🧣	skaf
+🧤	sarung tangan
+🧥	kot
+🧦	stoking
+🧧	angpau
+🧨	petasan
+🧩	kepingan suai gambar
+🧪	tabung uji
+🧫	piring petri
+🧬	dna
+🧭	kompas
+🧮	sempua
+🧯	alat pemadam api
+🧰	kotak alat
+🧱	bata
+🧲	magnet
+🧳	bagasi
+🧴	botol losyen
+🧵	benang
+🧶	yarn
+🧷	pin dawai
+🧸	beruang teddy
+🧹	penyapu
+🧺	bakul
+🧻	gulungan kertas
+🧼	sabun
+🧽	span
+🧾	resit
+🧿	azimat nazar
+🩰	kasut balet
+🩱	sut renang terus
+🩲	seluar dalam
+🩳	seluar pendek
+🩴	sandal tali kulit
+🩵	hati biru muda
+🩶	hati kelabu
+🩷	hati merah jambu
+🩸	titisan darah
+🩹	pembalut adhesif
+🩺	stetoskop
+🩻	sinar-x
+🩼	topang
+🪀	yo-yo
+🪁	layang-layang
+🪂	paracut
+🪃	bumerang
+🪄	tongkat sakti
+🪅	pinata
+🪆	anak potong sekelompok
+🪇	marakas
+🪈	seruling
+🪉	hap
+🪊	trombon
+🪋	meteor
+🪌	pemadam
+🪍	jaring dengan pemegang
+🪎	peti harta karun
+🪏	penyodok
+🪐	planet bergelang
+🪑	kerusi
+🪒	pisau cukur
+🪓	kapak
+🪔	lampu diya
+🪕	banjo
+🪖	helmet tentera
+🪗	akordion
+🪘	karatung
+🪙	syiling
+🪚	gergaji kayu
+🪛	pemutar skru
+🪜	tangga
+🪝	cangkuk
+🪞	cermin
+🪟	tingkap
+🪠	pelocok
+🪡	jarum menjahit
+🪢	simpul
+🪣	timba
+🪤	perangkap tikus
+🪥	berus gigi
+🪦	nisan
+🪧	plakad
+🪨	batuan
+🪩	bola cermin
+🪪	kad pengenalan
+🪫	bateri lemah
+🪬	hamsa
+🪭	kipas tangan boleh lipat
+🪮	pin rambut
+🪯	khanda
+🪰	lalat
+🪱	cacing
+🪲	kumbang
+🪳	lipas
+🪴	pokok dalam pasu
+🪵	kayu
+🪶	bulu pelepah
+🪷	teratai
+🪸	karang
+🪹	sarang kosong
+🪺	sarang dengan telur
+🪻	keladi bunting
+🪼	ubur-ubur
+🪽	sayap
+🪾	pokok tidak berdaun
+🪿	angsa
+🫀	organ jantung
+🫁	paru-paru
+🫂	orang berpelukan
+🫃	lelaki bunting
 🫃🏻	lelaki bunting ton kulit cerah
 🫃🏼	lelaki bunting ton kulit sederhana cerah
 🫃🏽	lelaki bunting ton kulit sederhana
 🫃🏾	lelaki bunting ton kulit sederhana gelap
 🫃🏿	lelaki bunting ton kulit gelap
+🫄	orang hamil
 🫄🏻	orang hamil ton kulit cerah
 🫄🏼	orang hamil ton kulit sederhana cerah
 🫄🏽	orang hamil ton kulit sederhana
 🫄🏾	orang hamil ton kulit sederhana gelap
 🫄🏿	orang hamil ton kulit gelap
+🫅	orang memakai mahkota
 🫅🏻	orang memakai mahkota ton kulit cerah
 🫅🏼	orang memakai mahkota ton kulit sederhana cerah
 🫅🏽	orang memakai mahkota ton kulit sederhana
 🫅🏾	orang memakai mahkota ton kulit sederhana gelap
 🫅🏿	orang memakai mahkota ton kulit gelap
+🫆	cap jari
+🫈	makhluk berbulu
+🫌	kupu-kupu monarch
+🫍	orca
+🫎	moose
+🫏	keldai
+🫐	beri biru
+🫑	cili kembung
+🫒	buah zaitun
+🫓	roti leper
+🫔	tamale
+🫕	fondue
+🫖	teko teh
+🫗	menuang cecair
+🫘	kacang
+🫙	balang
+🫚	akar halia
+🫛	lenggai
+🫜	sayur akar
+🫝	jeruk
+🫟	percik
+🫠	muka mencair
+🫡	muka sedang menabik
+🫢	muka dengan mata terbuka dan tangan atas mulut
+🫣	muka dengan mata mengintai
+🫤	muka dengan mulut serong
+🫥	muka garis putus-putus
+🫦	menggigit bibir
+🫧	buih
+🫨	muka bergoyang
+🫩	muka dengan lingkaran gelap bawah mata
+🫪	muka herot
+🫫	muka meretak
+🫯	awan pergelutan
+🫰	tangan dengan jari telunjuk dan ibu jari bersilang
 🫰🏻	tangan dengan jari telunjuk dan ibu jari bersilang ton kulit cerah
 🫰🏼	tangan dengan jari telunjuk dan ibu jari bersilang ton kulit sederhana cerah
 🫰🏽	tangan dengan jari telunjuk dan ibu jari bersilang ton kulit sederhana
 🫰🏾	tangan dengan jari telunjuk dan ibu jari bersilang ton kulit sederhana gelap
 🫰🏿	tangan dengan jari telunjuk dan ibu jari bersilang ton kulit gelap
+🫱	tangan kanan
 🫱🏻	tangan kanan ton kulit cerah
 🫱🏻‍🫲🏼	berjabat tangan ton kulit cerah dan ton kulit sederhana cerah
 🫱🏻‍🫲🏽	berjabat tangan ton kulit cerah dan ton kulit sederhana
@@ -3791,46 +4171,55 @@ $textwords
 🫱🏿‍🫲🏼	berjabat tangan ton kulit gelap dan ton kulit sederhana cerah
 🫱🏿‍🫲🏽	berjabat tangan ton kulit gelap dan ton kulit sederhana
 🫱🏿‍🫲🏾	berjabat tangan ton kulit gelap dan ton kulit sederhana gelap
+🫲	tangan kiri
 🫲🏻	tangan kiri ton kulit cerah
 🫲🏼	tangan kiri ton kulit sederhana cerah
 🫲🏽	tangan kiri ton kulit sederhana
 🫲🏾	tangan kiri ton kulit sederhana gelap
 🫲🏿	tangan kiri ton kulit gelap
+🫳	tapak tangan ke bawah
 🫳🏻	tapak tangan ke bawah ton kulit cerah
 🫳🏼	tapak tangan ke bawah ton kulit sederhana cerah
 🫳🏽	tapak tangan ke bawah ton kulit sederhana
 🫳🏾	tapak tangan ke bawah ton kulit sederhana gelap
 🫳🏿	tapak tangan ke bawah ton kulit gelap
+🫴	tapak tangan ke atas
 🫴🏻	tapak tangan ke atas ton kulit cerah
 🫴🏼	tapak tangan ke atas ton kulit sederhana cerah
 🫴🏽	tapak tangan ke atas ton kulit sederhana
 🫴🏾	tapak tangan ke atas ton kulit sederhana gelap
 🫴🏿	tapak tangan ke atas ton kulit gelap
+🫵	jari telunjuk menunjuk ke arah pemandang
 🫵🏻	jari telunjuk menunjuk ke arah pemandang ton kulit cerah
 🫵🏼	jari telunjuk menunjuk ke arah pemandang ton kulit sederhana cerah
 🫵🏽	jari telunjuk menunjuk ke arah pemandang ton kulit sederhana
 🫵🏾	jari telunjuk menunjuk ke arah pemandang ton kulit sederhana gelap
 🫵🏿	jari telunjuk menunjuk ke arah pemandang ton kulit gelap
+🫶	tangan berbentuk hati
 🫶🏻	tangan berbentuk hati ton kulit cerah
 🫶🏼	tangan berbentuk hati ton kulit sederhana cerah
 🫶🏽	tangan berbentuk hati ton kulit sederhana
 🫶🏾	tangan berbentuk hati ton kulit sederhana gelap
 🫶🏿	tangan berbentuk hati ton kulit gelap
+🫷	tangan menolak ke arah kiri
 🫷🏻	tangan menolak ke arah kiri ton kulit cerah
 🫷🏼	tangan menolak ke arah kiri ton kulit sederhana cerah
 🫷🏽	tangan menolak ke arah kiri ton kulit sederhana
 🫷🏾	tangan menolak ke arah kiri ton kulit sederhana gelap
 🫷🏿	tangan menolak ke arah kiri ton kulit gelap
+🫸	tangan menolak ke arah kanan
 🫸🏻	tangan menolak ke arah kanan ton kulit cerah
 🫸🏼	tangan menolak ke arah kanan ton kulit sederhana cerah
 🫸🏽	tangan menolak ke arah kanan ton kulit sederhana
 🫸🏾	tangan menolak ke arah kanan ton kulit sederhana gelap
 🫸🏿	tangan menolak ke arah kanan ton kulit gelap
+🫹	simbol ibu jari ke kiri
 🫹🏻	simbol ibu jari ke kiri ton kulit cerah
 🫹🏼	simbol ibu jari ke kiri ton kulit sederhana cerah
 🫹🏽	simbol ibu jari ke kiri ton kulit sederhana
 🫹🏾	simbol ibu jari ke kiri ton kulit sederhana gelap
 🫹🏿	simbol ibu jari ke kiri ton kulit gelap
+🫺	simbol ibu jari ke kanan
 🫺🏻	simbol ibu jari ke kanan ton kulit cerah
 🫺🏼	simbol ibu jari ke kanan ton kulit sederhana cerah
 🫺🏽	simbol ibu jari ke kanan ton kulit sederhana

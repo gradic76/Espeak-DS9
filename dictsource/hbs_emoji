@@ -2446,6 +2446,7 @@ $textwords
 🕷	pauk
 🕸	paukova mreža
 🕹	igraća palica
+🕺	muškarac pleše
 🕺🏻	muškarac pleše svijetla boja kože
 🕺🏼	muškarac pleše svijetlo maslinasta boja kože
 🕺🏽	muškarac pleše maslinasta boja kože
@@ -2474,6 +2475,7 @@ $textwords
 🖖🏽	vulkanski pozdrav maslinasta boja kože
 🖖🏾	vulkanski pozdrav smeđa boja kože
 🖖🏿	vulkanski pozdrav tamno smeđa boja kože
+🖤	crno srce
 🖥	stolno računalo
 🖨	pisač
 🖱	računalni miš
@@ -2868,6 +2870,17 @@ $textwords
 🛎	zvono za recepciju
 🛏	krevet
 🛐	mjesto za bogoslužje
+🛑	znak stop
+🛒	kolica za kupnju
+🛕	hinduski hram
+🛖	koliba
+🛗	dizalo
+🛘	odron
+🛙	svjetionik
+🛜	bežična mreža
+🛝	dječji tobogan
+🛞	kotač
+🛟	kolut za spašavanje
 🛠	čekić i francuski ključ
 🛡	štit
 🛢	bačva za naftu
@@ -2879,11 +2892,37 @@ $textwords
 🛬	slijetanje zrakoplova
 🛰	satelit
 🛳	putnički brod
+🛴	romobil
+🛵	skuter
+🛶	kanu
+🛷	sanjke
+🛸	leteći tanjur
+🛹	skateboard
+🛺	rikša
+🛻	kamionet
+🛼	koturaljka
+🟠	narančasti krug
+🟡	žuti krug
+🟢	zeleni krug
+🟣	ljubičasti krug
+🟤	smeđi krug
+🟥	crveni kvadrat
+🟦	plavi kvadrat
+🟧	narančasti kvadrat
+🟨	žuti kvadrat
+🟩	zeleni kvadrat
+🟪	ljubičasti kvadrat
+🟫	smeđi kvadrat
+🟰	podebljani znak jednakosti
+🤌	skupljeni prsti
 🤌🏻	skupljeni prsti svijetla boja kože
 🤌🏼	skupljeni prsti svijetlo maslinasta boja kože
 🤌🏽	skupljeni prsti maslinasta boja kože
 🤌🏾	skupljeni prsti smeđa boja kože
 🤌🏿	skupljeni prsti tamno smeđa boja kože
+🤍	bijelo srce
+🤎	smeđe srce
+🤏	ruka koja štipa
 🤏🏻	ruka koja štipa svijetla boja kože
 🤏🏼	ruka koja štipa svijetlo maslinasta boja kože
 🤏🏽	ruka koja štipa maslinasta boja kože
@@ -2903,41 +2942,55 @@ $textwords
 🤘🏽	znak rogova maslinasta boja kože
 🤘🏾	znak rogova smeđa boja kože
 🤘🏿	znak rogova tamno smeđa boja kože
+🤙	nazovi me
 🤙🏻	nazovi me svijetla boja kože
 🤙🏼	nazovi me svijetlo maslinasta boja kože
 🤙🏽	nazovi me maslinasta boja kože
 🤙🏾	nazovi me smeđa boja kože
 🤙🏿	nazovi me tamno smeđa boja kože
+🤚	ruka gore
 🤚🏻	ruka gore svijetla boja kože
 🤚🏼	ruka gore svijetlo maslinasta boja kože
 🤚🏽	ruka gore maslinasta boja kože
 🤚🏾	ruka gore smeđa boja kože
 🤚🏿	ruka gore tamno smeđa boja kože
+🤛	šaka ulijevo
 🤛🏻	šaka ulijevo svijetla boja kože
 🤛🏼	šaka ulijevo svijetlo maslinasta boja kože
 🤛🏽	šaka ulijevo maslinasta boja kože
 🤛🏾	šaka ulijevo smeđa boja kože
 🤛🏿	šaka ulijevo tamno smeđa boja kože
+🤜	šaka udesno
 🤜🏻	šaka udesno svijetla boja kože
 🤜🏼	šaka udesno svijetlo maslinasta boja kože
 🤜🏽	šaka udesno maslinasta boja kože
 🤜🏾	šaka udesno smeđa boja kože
 🤜🏿	šaka udesno tamno smeđa boja kože
+🤝	rukovanje
 🤝🏻	rukovanje svijetla boja kože
 🤝🏼	rukovanje svijetlo maslinasta boja kože
 🤝🏽	rukovanje maslinasta boja kože
 🤝🏾	rukovanje smeđa boja kože
 🤝🏿	rukovanje tamno smeđa boja kože
+🤞	prekriženi prsti
 🤞🏻	prekriženi prsti svijetla boja kože
 🤞🏼	prekriženi prsti svijetlo maslinasta boja kože
 🤞🏽	prekriženi prsti maslinasta boja kože
 🤞🏾	prekriženi prsti smeđa boja kože
 🤞🏿	prekriženi prsti tamno smeđa boja kože
+🤟	gesta volim te
 🤟🏻	gesta volim te svijetla boja kože
 🤟🏼	gesta volim te svijetlo maslinasta boja kože
 🤟🏽	gesta volim te maslinasta boja kože
 🤟🏾	gesta volim te smeđa boja kože
 🤟🏿	gesta volim te tamno smeđa boja kože
+🤠	kauboj sa šeširom
+🤡	lice klauna
+🤢	lice kojem je pozlilo
+🤣	valjanje od smijeha
+🤤	lice koje slini
+🤥	lice koje laže
+🤦	lupanje dlanom o čelo
 🤦‍♀	žena lupa dlanom o čelo
 🤦‍♂	muškarac lupa dlanom o čelo
 🤦🏻	lupanje dlanom o čelo svijetla boja kože
@@ -2955,31 +3008,46 @@ $textwords
 🤦🏿	lupanje dlanom o čelo tamno smeđa boja kože
 🤦🏿‍♀	žena lupa dlanom o čelo tamno smeđa boja kože
 🤦🏿‍♂	muškarac lupa dlanom o čelo tamno smeđa boja kože
+🤧	lice koje kiše
+🤨	lice s podignutom obrvom
+🤩	lice s očima u obliku zvijezda
+🤪	ludo lice
+🤫	lice koje ušutkava
+🤬	lice sa simbolima na ustima
+🤭	lice s rukom preko usta
+🤮	lice koje povraća
+🤯	eksplodirajuća glava
+🤰	trudnica
 🤰🏻	trudnica svijetla boja kože
 🤰🏼	trudnica svijetlo maslinasta boja kože
 🤰🏽	trudnica maslinasta boja kože
 🤰🏾	trudnica smeđa boja kože
 🤰🏿	trudnica tamno smeđa boja kože
+🤱	dojenje
 🤱🏻	dojenje svijetla boja kože
 🤱🏼	dojenje svijetlo maslinasta boja kože
 🤱🏽	dojenje maslinasta boja kože
 🤱🏾	dojenje smeđa boja kože
 🤱🏿	dojenje tamno smeđa boja kože
+🤲	spojeni dlanovi
 🤲🏻	spojeni dlanovi svijetla boja kože
 🤲🏼	spojeni dlanovi svijetlo maslinasta boja kože
 🤲🏽	spojeni dlanovi maslinasta boja kože
 🤲🏾	spojeni dlanovi smeđa boja kože
 🤲🏿	spojeni dlanovi tamno smeđa boja kože
+🤳	selfie
 🤳🏻	selfie svijetla boja kože
 🤳🏼	selfie svijetlo maslinasta boja kože
 🤳🏽	selfie maslinasta boja kože
 🤳🏾	selfie smeđa boja kože
 🤳🏿	selfie tamno smeđa boja kože
+🤴	princ
 🤴🏻	princ svijetla boja kože
 🤴🏼	princ svijetlo maslinasta boja kože
 🤴🏽	princ maslinasta boja kože
 🤴🏾	princ smeđa boja kože
 🤴🏿	princ tamno smeđa boja kože
+🤵	osoba u smokingu
 🤵‍♀	žena u smokingu
 🤵‍♂	muškarac u smokingu
 🤵🏻	osoba u smokingu svijetla boja kože
@@ -2997,11 +3065,13 @@ $textwords
 🤵🏿	osoba u smokingu tamno smeđa boja kože
 🤵🏿‍♀	žena u smokingu tamno smeđa boja kože
 🤵🏿‍♂	muškarac u smokingu tamno smeđa boja kože
+🤶	Baka Mraz
 🤶🏻	Baka Mraz svijetla boja kože
 🤶🏼	Baka Mraz svijetlo maslinasta boja kože
 🤶🏽	Baka Mraz maslinasta boja kože
 🤶🏾	Baka Mraz smeđa boja kože
 🤶🏿	Baka Mraz tamno smeđa boja kože
+🤷	slijeganje ramenima
 🤷‍♀	žena sliježe ramenima
 🤷‍♂	muškarac sliježe ramenima
 🤷🏻	slijeganje ramenima svijetla boja kože
@@ -3019,6 +3089,7 @@ $textwords
 🤷🏿	slijeganje ramenima tamno smeđa boja kože
 🤷🏿‍♀	žena sliježe ramenima tamno smeđa boja kože
 🤷🏿‍♂	muškarac sliježe ramenima tamno smeđa boja kože
+🤸	osoba izvodi zvijezdu
 🤸‍♀	žena izvodi zvijezdu
 🤸‍♂	muškarac izvodi zvijezdu
 🤸🏻	osoba izvodi zvijezdu svijetla boja kože
@@ -3036,6 +3107,7 @@ $textwords
 🤸🏿	osoba izvodi zvijezdu tamno smeđa boja kože
 🤸🏿‍♀	žena izvodi zvijezdu tamno smeđa boja kože
 🤸🏿‍♂	muškarac izvodi zvijezdu tamno smeđa boja kože
+🤹	osoba žonglira
 🤹‍♀	žena žonglira
 🤹‍♂	muškarac žonglira
 🤹🏻	osoba žonglira svijetla boja kože
@@ -3053,6 +3125,8 @@ $textwords
 🤹🏿	osoba žonglira tamno smeđa boja kože
 🤹🏿‍♀	žena žonglira tamno smeđa boja kože
 🤹🏿‍♂	muškarac žonglira tamno smeđa boja kože
+🤺	osoba se mačuje
+🤼	osobe se hrvaju
 🤼‍♀	žene se hrvaju
 🤼‍♂	muškarci se hrvaju
 🤼🏻	osobe se hrvaju svijetla boja kože
@@ -3070,6 +3144,7 @@ $textwords
 🤼🏿	osobe se hrvaju tamno smeđa boja kože
 🤼🏿‍♀	žene se hrvaju tamno smeđa boja kože
 🤼🏿‍♂	muškarci se hrvaju tamno smeđa boja kože
+🤽	osobe igraju vaterpolo
 🤽‍♀	žena igra vaterpolo
 🤽‍♂	muškarac igra vaterpolo
 🤽🏻	osobe igraju vaterpolo svijetla boja kože
@@ -3087,6 +3162,7 @@ $textwords
 🤽🏿	osobe igraju vaterpolo tamno smeđa boja kože
 🤽🏿‍♀	žena igra vaterpolo tamno smeđa boja kože
 🤽🏿‍♂	muškarac igra vaterpolo tamno smeđa boja kože
+🤾	osoba igra rukomet
 🤾‍♀	žena igra rukomet
 🤾‍♂	muškarac igra rukomet
 🤾🏻	osoba igra rukomet svijetla boja kože
@@ -3104,26 +3180,142 @@ $textwords
 🤾🏿	osoba igra rukomet tamno smeđa boja kože
 🤾🏿‍♀	žena igra rukomet tamno smeđa boja kože
 🤾🏿‍♂	muškarac igra rukomet tamno smeđa boja kože
+🤿	maska za ronjenje
+🥀	uveo cvijet
+🥁	bubanj
+🥂	zdravica
+🥃	žestoko piće
+🥄	žlica
+🥅	gol
+🥇	zlatna medalja
+🥈	srebrna medalja
+🥉	brončana medalja
+🥊	boksačka rukavica
+🥋	uniforma za borilačke vještine
+🥌	kamen za karling
+🥍	lacrosse
+🥎	lopta za softball
+🥏	frizbi
+🥐	kroasan
+🥑	avokado
+🥒	krastavac
+🥓	slanina
+🥔	krumpir
+🥕	mrkva
+🥖	baget
+🥗	zelena salata
+🥘	posuda s hranom
+🥙	kebab
+🥚	jaje
+🥛	čaša mlijeka
+🥜	kikiriki
+🥝	kivi
+🥞	palačinke
+🥟	okruglica
+🥠	kolačić sreće
+🥡	kutija za dostavu
+🥢	štapići
+🥣	zdjelica sa žlicom
+🥤	čaša sa slamkom
+🥥	kokos
+🥦	brokula
+🥧	pita
+🥨	perec
+🥩	odrezak
+🥪	sendvič
+🥫	konzerva
+🥬	lisnato povrće
+🥭	mango
+🥮	mjesečev kolač
+🥯	pecivo
+🥰	nasmijano lice sa srcima
+🥱	zijevajuće lice
+🥲	nasmiješeno lice sa suzom
+🥳	lice koje se zabavlja
+🥴	ošamućeno lice
+🥵	pregrijano lice
+🥶	zamrznuto lice
+🥷	nindža
 🥷🏻	nindža svijetla boja kože
 🥷🏼	nindža svijetlo maslinasta boja kože
 🥷🏽	nindža maslinasta boja kože
 🥷🏾	nindža smeđa boja kože
 🥷🏿	nindža tamno smeđa boja kože
+🥸	prerušeno lice
+🥹	lice koje se suzdržava od suza
+🥺	molećivo lice
+🥻	sari
+🥼	laboratorijska kuta
+🥽	zaštitne naočale
+🥾	gojzerica
+🥿	balerinka
 🦀	rak
 🦁	lav
 🦂	škorpion
 🦃	puran
 🦄	jednorog
+🦅	orao
+🦆	patka
+🦇	šišmiš
+🦈	morski pas
+🦉	sova
+🦊	lisica
+🦋	leptir
+🦌	jelen
+🦍	gorila
+🦎	gušter
+🦏	nosorog
+🦐	škamp
+🦑	lignja
+🦒	žirafa
+🦓	zebra
+🦔	jež
+🦕	sauropod
+🦖	tiranosaur
+🦗	cvrčak
+🦘	klokan
+🦙	ljama
+🦚	paun
+🦛	vodenkonj
+🦜	papiga
+🦝	rakun
+🦞	jastog
+🦟	komarac
+🦠	mikrob
+🦡	jazavac
+🦢	labud
+🦣	mamut
+🦤	dodo
+🦥	ljenjivac
+🦦	vidra
+🦧	orangutan
+🦨	tvor
+🦩	plamenac
+🦪	kamenica
+🦫	dabar
+🦬	bizon
+🦭	tuljan
+🦮	pas vodič
+🦯	bijeli štap
+🦰	crvena kosa
+🦱	kovrčava kosa
+🦲	bez kose
+🦳	sijeda kosa
+🦴	kost
+🦵	noga
 🦵🏻	noga svijetla boja kože
 🦵🏼	noga svijetlo maslinasta boja kože
 🦵🏽	noga maslinasta boja kože
 🦵🏾	noga smeđa boja kože
 🦵🏿	noga tamno smeđa boja kože
+🦶	stopalo
 🦶🏻	stopalo svijetla boja kože
 🦶🏼	stopalo svijetlo maslinasta boja kože
 🦶🏽	stopalo maslinasta boja kože
 🦶🏾	stopalo smeđa boja kože
 🦶🏿	stopalo tamno smeđa boja kože
+🦷	zub
+🦸	superheroj
 🦸‍♀	superjunakinja
 🦸‍♂	superjunak
 🦸🏻	superheroj svijetla boja kože
@@ -3141,6 +3333,7 @@ $textwords
 🦸🏿	superheroj tamno smeđa boja kože
 🦸🏿‍♀	superjunakinja tamno smeđa boja kože
 🦸🏿‍♂	superjunak tamno smeđa boja kože
+🦹	zločinac
 🦹‍♀	stripovska zločinka
 🦹‍♂	stripovski zločinac
 🦹🏻	zločinac svijetla boja kože
@@ -3158,12 +3351,31 @@ $textwords
 🦹🏿	zločinac tamno smeđa boja kože
 🦹🏿‍♀	stripovska zločinka tamno smeđa boja kože
 🦹🏿‍♂	stripovski zločinac tamno smeđa boja kože
+🦺	sigurnosni prsluk
+🦻	uho sa slušnim aparatom
 🦻🏻	uho sa slušnim aparatom svijetla boja kože
 🦻🏼	uho sa slušnim aparatom svijetlo maslinasta boja kože
 🦻🏽	uho sa slušnim aparatom maslinasta boja kože
 🦻🏾	uho sa slušnim aparatom smeđa boja kože
 🦻🏿	uho sa slušnim aparatom tamno smeđa boja kože
+🦼	invalidska kolica na motorni pogon
+🦽	invalidska kolica na ručni pogon
+🦾	mehanička ruka
+🦿	mehanička noga
 🧀	komad sira
+🧁	muffin
+🧂	sol
+🧃	sok u tetrapaku
+🧄	češnjak
+🧅	luk
+🧆	falafel
+🧇	vafel
+🧈	maslac
+🧉	mate
+🧊	kocka leda
+🧋	mjehuričasti čaj
+🧌	trol
+🧍	osoba stoji
 🧍‍♀	žena stoji
 🧍‍♂	muškarac stoji
 🧍🏻	osoba stoji svijetla boja kože
@@ -3181,6 +3393,7 @@ $textwords
 🧍🏿	osoba stoji tamno smeđa boja kože
 🧍🏿‍♀	žena stoji tamno smeđa boja kože
 🧍🏿‍♂	muškarac stoji tamno smeđa boja kože
+🧎	osoba kleči
 🧎‍➡	osoba kleči udesno
 🧎‍♀	žena kleči
 🧎‍♀‍➡	žena kleči udesno
@@ -3216,6 +3429,7 @@ $textwords
 🧎🏿‍♀‍➡	žena kleči tamno smeđa boja kože i udesno
 🧎🏿‍♂	muškarac kleči tamno smeđa boja kože
 🧎🏿‍♂‍➡	muškarac kleči tamno smeđa boja kože i udesno
+🧏	gluha osoba
 🧏‍♀	gluha žena
 🧏‍♂	gluhi muškarac
 🧏🏻	gluha osoba svijetla boja kože
@@ -3233,6 +3447,8 @@ $textwords
 🧏🏿	gluha osoba tamno smeđa boja kože
 🧏🏿‍♀	gluha žena tamno smeđa boja kože
 🧏🏿‍♂	gluhi muškarac tamno smeđa boja kože
+🧐	lice s monoklom
+🧑	odrasla osoba
 🧑‍✈	pilot zrakoplova
 🧑‍⚕	zdravstveni djelatnik
 🧑‍⚖	arbitar
@@ -3522,16 +3738,19 @@ $textwords
 🧑‍🧒	obitelj odrasla osoba dijete
 🧑‍🧒‍🧒	obitelj odrasla osoba dijete dijete
 🧑‍🩰	balerina
+🧒	dijete
 🧒🏻	dijete svijetla boja kože
 🧒🏼	dijete svijetlo maslinasta boja kože
 🧒🏽	dijete maslinasta boja kože
 🧒🏾	dijete smeđa boja kože
 🧒🏿	dijete tamno smeđa boja kože
+🧓	starija osoba
 🧓🏻	starija osoba svijetla boja kože
 🧓🏼	starija osoba svijetlo maslinasta boja kože
 🧓🏽	starija osoba maslinasta boja kože
 🧓🏾	starija osoba smeđa boja kože
 🧓🏿	starija osoba tamno smeđa boja kože
+🧔	muškarac s bradom
 🧔‍♀	žena brada
 🧔‍♂	muškarac brada
 🧔🏻	muškarac s bradom svijetla boja kože
@@ -3549,11 +3768,13 @@ $textwords
 🧔🏿	muškarac s bradom tamno smeđa boja kože
 🧔🏿‍♀	žena tamno smeđa boja kože i brada
 🧔🏿‍♂	muškarac tamno smeđa boja kože i brada
+🧕	žena s maramom
 🧕🏻	žena s maramom svijetla boja kože
 🧕🏼	žena s maramom svijetlo maslinasta boja kože
 🧕🏽	žena s maramom maslinasta boja kože
 🧕🏾	žena s maramom smeđa boja kože
 🧕🏿	žena s maramom tamno smeđa boja kože
+🧖	osoba u sauni
 🧖‍♀	žena u sauni
 🧖‍♂	muškarac u sauni
 🧖🏻	osoba u sauni svijetla boja kože
@@ -3571,6 +3792,7 @@ $textwords
 🧖🏿	osoba u sauni tamno smeđa boja kože
 🧖🏿‍♀	žena u sauni tamno smeđa boja kože
 🧖🏿‍♂	muškarac u sauni tamno smeđa boja kože
+🧗	osoba se penje
 🧗‍♀	žena se penje
 🧗‍♂	muškarac se penje
 🧗🏻	osoba se penje svijetla boja kože
@@ -3588,6 +3810,7 @@ $textwords
 🧗🏿	osoba se penje tamno smeđa boja kože
 🧗🏿‍♀	žena se penje tamno smeđa boja kože
 🧗🏿‍♂	muškarac se penje tamno smeđa boja kože
+🧘	osoba u položaju lotosa
 🧘‍♀	žena u položaju lotosa
 🧘‍♂	muškarac u položaju lotosa
 🧘🏻	osoba u položaju lotosa svijetla boja kože
@@ -3605,6 +3828,7 @@ $textwords
 🧘🏿	osoba u položaju lotosa tamno smeđa boja kože
 🧘🏿‍♀	žena u položaju lotosa tamno smeđa boja kože
 🧘🏿‍♂	muškarac u položaju lotosa tamno smeđa boja kože
+🧙	magičar
 🧙‍♀	čarobnica
 🧙‍♂	čarobnjak
 🧙🏻	magičar svijetla boja kože
@@ -3622,6 +3846,7 @@ $textwords
 🧙🏿	magičar tamno smeđa boja kože
 🧙🏿‍♀	čarobnica tamno smeđa boja kože
 🧙🏿‍♂	čarobnjak tamno smeđa boja kože
+🧚	vilinsko biće
 🧚‍♀	vila
 🧚‍♂	kućni duh
 🧚🏻	vilinsko biće svijetla boja kože
@@ -3639,6 +3864,7 @@ $textwords
 🧚🏿	vilinsko biće tamno smeđa boja kože
 🧚🏿‍♀	vila tamno smeđa boja kože
 🧚🏿‍♂	kućni duh tamno smeđa boja kože
+🧛	neživa osoba
 🧛‍♀	vampirica
 🧛‍♂	vampir
 🧛🏻	neživa osoba svijetla boja kože
@@ -3656,6 +3882,7 @@ $textwords
 🧛🏿	neživa osoba tamno smeđa boja kože
 🧛🏿‍♀	vampirica tamno smeđa boja kože
 🧛🏿‍♂	vampir tamno smeđa boja kože
+🧜	morska sirena
 🧜‍♀	sirena
 🧜‍♂	muška sirena
 🧜🏻	morska sirena svijetla boja kože
@@ -3673,6 +3900,7 @@ $textwords
 🧜🏿	morska sirena tamno smeđa boja kože
 🧜🏿‍♀	sirena tamno smeđa boja kože
 🧜🏿‍♂	muška sirena tamno smeđa boja kože
+🧝	šumski vilenjak
 🧝‍♀	vilenjakinja
 🧝‍♂	vilenjak
 🧝🏻	šumski vilenjak svijetla boja kože
@@ -3690,30 +3918,183 @@ $textwords
 🧝🏿	šumski vilenjak tamno smeđa boja kože
 🧝🏿‍♀	vilenjakinja tamno smeđa boja kože
 🧝🏿‍♂	vilenjak tamno smeđa boja kože
+🧞	džin
 🧞‍♀	ženski džin
 🧞‍♂	muški džin
+🧟	zombi
 🧟‍♀	ženski zombi
 🧟‍♂	muški zombi
+🧠	mozak
+🧡	narančasto srce
+🧢	šilterica
+🧣	šal
+🧤	rukavice
+🧥	kaput
+🧦	čarape
+🧧	crvena omotnica
+🧨	petarda
+🧩	slagalica
+🧪	epruveta
+🧫	petrijeva zdjelica
+🧬	dnk
+🧭	kompas
+🧮	abakus
+🧯	vatrogasni aparat
+🧰	kutija za alat
+🧱	cigle
+🧲	magnet
+🧳	putna torba
+🧴	bočica losiona
+🧵	konac
+🧶	klupko vune
+🧷	sigurnica
+🧸	medvjedić
+🧹	metla
+🧺	košara
+🧻	rola papira
+🧼	sapun
+🧽	spužva
+🧾	račun
+🧿	nazar perlica
+🩰	baletne papučice
+🩱	jednodijelni kupaći kostim
+🩲	gaćice
+🩳	kratke hlače
+🩴	japanka
+🩵	svjetloplavo srce
+🩶	sivo srce
+🩷	ružičasto srce
+🩸	kap krvi
+🩹	flaster
+🩺	stetoskop
+🩻	rendgenska snimka
+🩼	štaka
+🪀	jo-jo
+🪁	papirnati zmaj
+🪂	padobran
+🪃	bumerang
+🪄	čarobni štapić
+🪅	pinjata
+🪆	babuška
+🪇	marakasi
+🪈	flauta
+🪉	harfa
+🪊	trombon
+🪋	meteor
+🪌	gumica za brisanje
+🪍	mrežica s drškom
+🪎	škrinja s blagom
+🪏	lopata
+🪐	planet s prstenom
+🪑	stolica
+🪒	britva
+🪓	sjekira
+🪔	diya lampa
+🪕	bendžo
+🪖	vojni šljem
+🪗	harmonika
+🪘	visoki bubanj
+🪙	kovanica
+🪚	ručna pila
+🪛	odvijač
+🪜	ljestve
+🪝	udica
+🪞	zrcalo
+🪟	prozor
+🪠	odčepljivač
+🪡	šivaća igla
+🪢	čvor
+🪣	kanta
+🪤	mišolovka
+🪥	četkica za zube
+🪦	nadgrobni spomenik
+🪧	transparent
+🪨	kamen
+🪩	disko kugla
+🪪	osobna iskaznica
+🪫	baterija s niskom razinom napunjenosti
+🪬	hamsa
+🪭	sklopiva lepeza
+🪮	češljić
+🪯	khanda
+🪰	muha
+🪱	crv
+🪲	buba
+🪳	žohar
+🪴	biljka u tegli
+🪵	drvo
+🪶	pero
+🪷	lotus
+🪸	koralj
+🪹	prazno gnijezdo
+🪺	gnijezdo s jajima
+🪻	zumbul
+🪼	meduza
+🪽	krilo
+🪾	stablo bez lišća
+🪿	guska
+🫀	anatomsko srce
+🫁	pluća
+🫂	osobe koje se grle
+🫃	trudni muškarac
 🫃🏻	trudni muškarac svijetla boja kože
 🫃🏼	trudni muškarac svijetlo maslinasta boja kože
 🫃🏽	trudni muškarac maslinasta boja kože
 🫃🏾	trudni muškarac smeđa boja kože
 🫃🏿	trudni muškarac tamno smeđa boja kože
+🫄	trudna osoba
 🫄🏻	trudna osoba svijetla boja kože
 🫄🏼	trudna osoba svijetlo maslinasta boja kože
 🫄🏽	trudna osoba maslinasta boja kože
 🫄🏾	trudna osoba smeđa boja kože
 🫄🏿	trudna osoba tamno smeđa boja kože
+🫅	osoba s krunom
 🫅🏻	osoba s krunom svijetla boja kože
 🫅🏼	osoba s krunom svijetlo maslinasta boja kože
 🫅🏽	osoba s krunom maslinasta boja kože
 🫅🏾	osoba s krunom smeđa boja kože
 🫅🏿	osoba s krunom tamno smeđa boja kože
+🫆	otisak prsta
+🫈	dlakavo stvorenje
+🫌	kraljevski leptir
+🫍	orka
+🫎	los
+🫏	magarac
+🫐	borovnice
+🫑	paprika
+🫒	maslina
+🫓	lepinja
+🫔	tamal
+🫕	fondi
+🫖	čajnik
+🫗	izlijevanje tekućine
+🫘	grah
+🫙	staklenka
+🫚	đumbir
+🫛	mahuna graška
+🫜	korjenasto povrće
+🫝	kiseli krastavac
+🫟	mrlja
+🫠	lice koje se topi
+🫡	lice koje salutira
+🫢	lice s otvorenim očima i rukom preko usta
+🫣	virenje na jedno oko
+🫤	lice s nakošenim ustima
+🫥	lice obrubljeno točkastom crtom
+🫦	ugriz usne
+🫧	mjehurići
+🫨	drhteće lice
+🫩	lice s podočnjacima
+🫪	izobličeno lice
+🫫	ispucalo lice
+🫯	borba u oblaku
+🫰	ruka s prekriženim palcem i kažiprstom
 🫰🏻	ruka s prekriženim palcem i kažiprstom svijetla boja kože
 🫰🏼	ruka s prekriženim palcem i kažiprstom svijetlo maslinasta boja kože
 🫰🏽	ruka s prekriženim palcem i kažiprstom maslinasta boja kože
 🫰🏾	ruka s prekriženim palcem i kažiprstom smeđa boja kože
 🫰🏿	ruka s prekriženim palcem i kažiprstom tamno smeđa boja kože
+🫱	ruka okrenuta udesno
 🫱🏻	ruka okrenuta udesno svijetla boja kože
 🫱🏻‍🫲🏼	rukovanje svijetla boja kože i svijetlo maslinasta boja kože
 🫱🏻‍🫲🏽	rukovanje svijetla boja kože i maslinasta boja kože
@@ -3739,46 +4120,55 @@ $textwords
 🫱🏿‍🫲🏼	rukovanje tamno smeđa boja kože i svijetlo maslinasta boja kože
 🫱🏿‍🫲🏽	rukovanje tamno smeđa boja kože i maslinasta boja kože
 🫱🏿‍🫲🏾	rukovanje tamno smeđa boja kože i smeđa boja kože
+🫲	ruka okrenuta ulijevo
 🫲🏻	ruka okrenuta ulijevo svijetla boja kože
 🫲🏼	ruka okrenuta ulijevo svijetlo maslinasta boja kože
 🫲🏽	ruka okrenuta ulijevo maslinasta boja kože
 🫲🏾	ruka okrenuta ulijevo smeđa boja kože
 🫲🏿	ruka okrenuta ulijevo tamno smeđa boja kože
+🫳	ruka s dlanom okrenutim prema dolje
 🫳🏻	ruka s dlanom okrenutim prema dolje svijetla boja kože
 🫳🏼	ruka s dlanom okrenutim prema dolje svijetlo maslinasta boja kože
 🫳🏽	ruka s dlanom okrenutim prema dolje maslinasta boja kože
 🫳🏾	ruka s dlanom okrenutim prema dolje smeđa boja kože
 🫳🏿	ruka s dlanom okrenutim prema dolje tamno smeđa boja kože
+🫴	ruka s dlanom okrenutim prema gore
 🫴🏻	ruka s dlanom okrenutim prema gore svijetla boja kože
 🫴🏼	ruka s dlanom okrenutim prema gore svijetlo maslinasta boja kože
 🫴🏽	ruka s dlanom okrenutim prema gore maslinasta boja kože
 🫴🏾	ruka s dlanom okrenutim prema gore smeđa boja kože
 🫴🏿	ruka s dlanom okrenutim prema gore tamno smeđa boja kože
+🫵	kažiprst uperen prema gledatelju
 🫵🏻	kažiprst uperen prema gledatelju svijetla boja kože
 🫵🏼	kažiprst uperen prema gledatelju svijetlo maslinasta boja kože
 🫵🏽	kažiprst uperen prema gledatelju maslinasta boja kože
 🫵🏾	kažiprst uperen prema gledatelju smeđa boja kože
 🫵🏿	kažiprst uperen prema gledatelju tamno smeđa boja kože
+🫶	ruke koje tvore srce
 🫶🏻	ruke koje tvore srce svijetla boja kože
 🫶🏼	ruke koje tvore srce svijetlo maslinasta boja kože
 🫶🏽	ruke koje tvore srce maslinasta boja kože
 🫶🏾	ruke koje tvore srce smeđa boja kože
 🫶🏿	ruke koje tvore srce tamno smeđa boja kože
+🫷	ruka koja gura ulijevo
 🫷🏻	ruka koja gura ulijevo svijetla boja kože
 🫷🏼	ruka koja gura ulijevo svijetlo maslinasta boja kože
 🫷🏽	ruka koja gura ulijevo maslinasta boja kože
 🫷🏾	ruka koja gura ulijevo smeđa boja kože
 🫷🏿	ruka koja gura ulijevo tamno smeđa boja kože
+🫸	ruka koja gura udesno
 🫸🏻	ruka koja gura udesno svijetla boja kože
 🫸🏼	ruka koja gura udesno svijetlo maslinasta boja kože
 🫸🏽	ruka koja gura udesno maslinasta boja kože
 🫸🏾	ruka koja gura udesno smeđa boja kože
 🫸🏿	ruka koja gura udesno tamno smeđa boja kože
+🫹	znak ulijevo palcem
 🫹🏻	znak ulijevo palcem svijetla boja kože
 🫹🏼	znak ulijevo palcem svijetlo maslinasta boja kože
 🫹🏽	znak ulijevo palcem maslinasta boja kože
 🫹🏾	znak ulijevo palcem smeđa boja kože
 🫹🏿	znak ulijevo palcem tamno smeđa boja kože
+🫺	znak udesno palcem
 🫺🏻	znak udesno palcem svijetla boja kože
 🫺🏼	znak udesno palcem svijetlo maslinasta boja kože
 🫺🏽	znak udesno palcem maslinasta boja kože
@@ -5671,6 +6061,7 @@ $textwords
 ?2 🕵🏿‍♂	detektiv tamna koža
 ?2 🕶	naočari za sunce
 ?2 🕹	džojstik
+?2 🕺	plesač
 ?2 🕺🏻	plesač svetla koža
 ?2 🕺🏼	plesač srednje svetla koža
 ?2 🕺🏽	plesač ni svetla ni tamna koža
@@ -6027,6 +6418,14 @@ $textwords
 ?2 🛍	torbe za kupovinu
 ?2 🛎	zvono na recepciji
 ?2 🛐	verski objekat
+?2 🛒	kolica za kupovinu
+?2 🛕	hindu hram
+?2 🛗	lift
+?2 🛙	svetionik
+?2 🛜	mobilna mreža
+?2 🛝	tobogan
+?2 🛞	točak
+?2 🛟	pojas za spasavanje
 ?2 🛢	bure nafte
 ?2 🛣	autoput
 ?2 🛤	železnička pruga
@@ -6034,11 +6433,28 @@ $textwords
 ?2 🛩	mali avion
 ?2 🛫	poletanje aviona
 ?2 🛬	sletanje aviona
+?2 🛴	trotinet
+?2 🛷	sanke
+?2 🛸	leteći tanjir
+?2 🛹	skejtbord
+?2 🛺	auto rikša
+?2 🛻	pikap vozilo
+?2 🛼	rolšua
+?2 🟠	narandžast krug
+?2 🟡	žut krug
+?2 🟢	zelen krug
+?2 🟣	ljubičast krug
+?2 🟤	braon krug
+?2 🟧	narandžasti kvadrat
+?2 🟫	braon kvadrat
 ?2 🤌🏻	skupljeni prsti svetla koža
 ?2 🤌🏼	skupljeni prsti srednje svetla koža
 ?2 🤌🏽	skupljeni prsti ni svetla ni tamna koža
 ?2 🤌🏾	skupljeni prsti srednje tamna koža
 ?2 🤌🏿	skupljeni prsti tamna koža
+?2 🤍	belo srce
+?2 🤎	braon srce
+?2 🤏	ruka štipa
 ?2 🤏🏻	ruka štipa svetla koža
 ?2 🤏🏼	ruka štipa srednje svetla koža
 ?2 🤏🏽	ruka štipa ni svetla ni tamna koža
@@ -6053,21 +6469,25 @@ $textwords
 ?2 🤘🏽	znak rogova ni svetla ni tamna koža
 ?2 🤘🏾	znak rogova srednje tamna koža
 ?2 🤘🏿	znak rogova tamna koža
+?2 🤙	znak rukom za telefon
 ?2 🤙🏻	znak rukom za telefon svetla koža
 ?2 🤙🏼	znak rukom za telefon srednje svetla koža
 ?2 🤙🏽	znak rukom za telefon ni svetla ni tamna koža
 ?2 🤙🏾	znak rukom za telefon srednje tamna koža
 ?2 🤙🏿	znak rukom za telefon tamna koža
+?2 🤚	podignut dlan
 ?2 🤚🏻	podignut dlan svetla koža
 ?2 🤚🏼	podignut dlan srednje svetla koža
 ?2 🤚🏽	podignut dlan ni svetla ni tamna koža
 ?2 🤚🏾	podignut dlan srednje tamna koža
 ?2 🤚🏿	podignut dlan tamna koža
+?2 🤛	pesnica ulevo
 ?2 🤛🏻	pesnica ulevo svetla koža
 ?2 🤛🏼	pesnica ulevo srednje svetla koža
 ?2 🤛🏽	pesnica ulevo ni svetla ni tamna koža
 ?2 🤛🏾	pesnica ulevo srednje tamna koža
 ?2 🤛🏿	pesnica ulevo tamna koža
+?2 🤜	pesnica udesno
 ?2 🤜🏻	pesnica udesno svetla koža
 ?2 🤜🏼	pesnica udesno srednje svetla koža
 ?2 🤜🏽	pesnica udesno ni svetla ni tamna koža
@@ -6078,16 +6498,25 @@ $textwords
 ?2 🤝🏽	rukovanje ni svetla ni tamna koža
 ?2 🤝🏾	rukovanje srednje tamna koža
 ?2 🤝🏿	rukovanje tamna koža
+?2 🤞	prekršteni prsti
 ?2 🤞🏻	prekršteni prsti svetla koža
 ?2 🤞🏼	prekršteni prsti srednje svetla koža
 ?2 🤞🏽	prekršteni prsti ni svetla ni tamna koža
 ?2 🤞🏾	prekršteni prsti srednje tamna koža
 ?2 🤞🏿	prekršteni prsti tamna koža
+?2 🤟	pokret volim te
 ?2 🤟🏻	pokret volim te svetla koža
 ?2 🤟🏼	pokret volim te srednje svetla koža
 ?2 🤟🏽	pokret volim te ni svetla ni tamna koža
 ?2 🤟🏾	pokret volim te srednje tamna koža
 ?2 🤟🏿	pokret volim te tamna koža
+?2 🤠	lice kauboja
+?2 🤡	lice klovna
+?2 🤢	lice kojem je muka
+?2 🤣	valjanje od smeha
+?2 🤤	lice kojem ide voda na usta
+?2 🤥	lažljivac
+?2 🤦	šaka o čelo
 ?2 🤦‍♀	žena s rukom na čelu
 ?2 🤦‍♂	muškarac s rukom na čelu
 ?2 🤦🏻	šaka o čelo svetla koža
@@ -6105,6 +6534,15 @@ $textwords
 ?2 🤦🏿	šaka o čelo tamna koža
 ?2 🤦🏿‍♀	žena s rukom na čelu tamna koža
 ?2 🤦🏿‍♂	muškarac s rukom na čelu tamna koža
+?2 🤧	lice koje kija
+?2 🤨	lice sa uzdignutom obrvom
+?2 🤩	pod srećnom zvezdom
+?2 🤪	ludačko lice
+?2 🤫	ućutkujuće lice
+?2 🤬	lice sa simbolima na usnama
+?2 🤭	lice sa rukom preko usta
+?2 🤮	lice povraća
+?2 🤯	glava eksplodira
 ?2 🤰🏻	trudnica svetla koža
 ?2 🤰🏼	trudnica srednje svetla koža
 ?2 🤰🏽	trudnica ni svetla ni tamna koža
@@ -6115,11 +6553,13 @@ $textwords
 ?2 🤱🏽	dojenje ni svetla ni tamna koža
 ?2 🤱🏾	dojenje srednje tamna koža
 ?2 🤱🏿	dojenje tamna koža
+?2 🤲	dlanovi nagore zajedno
 ?2 🤲🏻	dlanovi nagore zajedno svetla koža
 ?2 🤲🏼	dlanovi nagore zajedno srednje svetla koža
 ?2 🤲🏽	dlanovi nagore zajedno ni svetla ni tamna koža
 ?2 🤲🏾	dlanovi nagore zajedno srednje tamna koža
 ?2 🤲🏿	dlanovi nagore zajedno tamna koža
+?2 🤳	selfi
 ?2 🤳🏻	selfi svetla koža
 ?2 🤳🏼	selfi srednje svetla koža
 ?2 🤳🏽	selfi ni svetla ni tamna koža
@@ -6130,6 +6570,7 @@ $textwords
 ?2 🤴🏽	princ ni svetla ni tamna koža
 ?2 🤴🏾	princ srednje tamna koža
 ?2 🤴🏿	princ tamna koža
+?2 🤵	čovek u smokingu
 ?2 🤵🏻	čovek u smokingu svetla koža
 ?2 🤵🏻‍♀	žena u smokingu svetla koža
 ?2 🤵🏻‍♂	muškarac u smokingu svetla koža
@@ -6150,6 +6591,7 @@ $textwords
 ?2 🤶🏽	baka Mraz ni svetla ni tamna koža
 ?2 🤶🏾	baka Mraz srednje tamna koža
 ?2 🤶🏿	baka Mraz tamna koža
+?2 🤷	sleganje ramenima
 ?2 🤷‍♀	žena sleže ramenima
 ?2 🤷‍♂	muškarac sleže ramenima
 ?2 🤷🏻	sleganje ramenima svetla koža
@@ -6167,6 +6609,7 @@ $textwords
 ?2 🤷🏿	sleganje ramenima tamna koža
 ?2 🤷🏿‍♀	žena sleže ramenima tamna koža
 ?2 🤷🏿‍♂	muškarac sleže ramenima tamna koža
+?2 🤸	gimnastičarska zvezda
 ?2 🤸‍♀	gimnastičarka
 ?2 🤸‍♂	gimnastičar
 ?2 🤸🏻	gimnastičarska zvezda svetla koža
@@ -6201,6 +6644,8 @@ $textwords
 ?2 🤹🏿	osoba žonglira tamna koža
 ?2 🤹🏿‍♀	žonglerka tamna koža
 ?2 🤹🏿‍♂	žongler tamna koža
+?2 🤺	mačevalac
+?2 🤼	rvanje
 ?2 🤼‍♀	rvačice
 ?2 🤼‍♂	rvači
 ?2 🤼🏻	rvanje svetla koža
@@ -6218,6 +6663,7 @@ $textwords
 ?2 🤼🏿	rvanje tamna koža
 ?2 🤼🏿‍♀	rvačice tamna koža
 ?2 🤼🏿‍♂	rvači tamna koža
+?2 🤽	vaterpolo
 ?2 🤽‍♀	vaterpolistkinja
 ?2 🤽‍♂	vaterpolista
 ?2 🤽🏻	vaterpolo svetla koža
@@ -6235,6 +6681,7 @@ $textwords
 ?2 🤽🏿	vaterpolo tamna koža
 ?2 🤽🏿‍♀	vaterpolistkinja tamna koža
 ?2 🤽🏿‍♂	vaterpolista tamna koža
+?2 🤾	rukomet
 ?2 🤾‍♀	rukometašica
 ?2 🤾‍♂	rukometaš
 ?2 🤾🏻	rukomet svetla koža
@@ -6252,14 +6699,70 @@ $textwords
 ?2 🤾🏿	rukomet tamna koža
 ?2 🤾🏿‍♀	rukometašica tamna koža
 ?2 🤾🏿‍♂	rukometaš tamna koža
+?2 🥀	uveli cvet
+?2 🥁	doboš
+?2 🥂	čaše nazdravljaju
+?2 🥃	čaša za žestinu
+?2 🥄	kašika
+?2 🥉	bronzana medalja
+?2 🥊	bokserska rukavica
+?2 🥋	borilački kimono
+?2 🥍	lakros
+?2 🥎	lopta za softbol
+?2 🥔	krompir
+?2 🥕	šargarepa
+?2 🥘	tiganj hrane
+?2 🥙	giros
+?2 🥛	čaša mleka
+?2 🥟	knedla
+?2 🥠	kolačić sudbine
+?2 🥡	kutija za hranu
+?2 🥣	činija sa kašikom
+?2 🥤	čaša sa slamčicom
+?2 🥦	brokoli
+?2 🥨	pereca
+?2 🥩	parče mesa
+?2 🥫	konzervirana hrana
+?2 🥬	lisnato zeleno povrće
+?2 🥮	mesečev kolač
+?2 🥯	bejgl
+?2 🥰	smajli sa srcima
+?2 🥱	lice zeva
+?2 🥲	nasmejano lice sa suzom
+?2 🥳	lice na žurci
+?2 🥴	pogubljeno lice
+?2 🥵	vruće lice
+?2 🥶	hladno lice
 ?2 🥷🏻	nindža svetla koža
 ?2 🥷🏼	nindža srednje svetla koža
 ?2 🥷🏽	nindža ni svetla ni tamna koža
 ?2 🥷🏾	nindža srednje tamna koža
 ?2 🥷🏿	nindža tamna koža
+?2 🥹	lice zadržava suze
+?2 🥼	beli mantil
+?2 🥽	zaštitne naočari
+?2 🥾	cipela za planinarenje
+?2 🥿	ravna cipela
 ?2 🦀	kraba
 ?2 🦃	ćurka
 ?2 🦄	lice jednoroga
+?2 🦈	ajkula
+?2 🦐	račić
+?2 🦑	hobotnica
+?2 🦖	tiranosaurus reks
+?2 🦗	zrikavac
+?2 🦘	kengur
+?2 🦙	lama
+?2 🦛	nilski konj
+?2 🦜	papagaj
+?2 🦥	lenjivac
+?2 🦩	flamingo
+?2 🦪	ostriga
+?2 🦭	foka
+?2 🦯	beli štap
+?2 🦱	kovrdžava kosa
+?2 🦲	ćelav
+?2 🦳	seda kosa
 ?2 🦵🏻	noga svetla koža
 ?2 🦵🏼	noga srednje svetla koža
 ?2 🦵🏽	noga ni svetla ni tamna koža
@@ -6270,6 +6773,7 @@ $textwords
 ?2 🦶🏽	stopalo ni svetla ni tamna koža
 ?2 🦶🏾	stopalo srednje tamna koža
 ?2 🦶🏿	stopalo tamna koža
+?2 🦸	super heroj
 ?2 🦸‍♀	žena super heroj
 ?2 🦸‍♂	muškarac super heroj
 ?2 🦸🏻	super heroj svetla koža
@@ -6287,6 +6791,7 @@ $textwords
 ?2 🦸🏿	super heroj tamna koža
 ?2 🦸🏿‍♀	žena super heroj tamna koža
 ?2 🦸🏿‍♂	muškarac super heroj tamna koža
+?2 🦹	negativac
 ?2 🦹‍♀	žena negativac
 ?2 🦹‍♂	muškarac negativac
 ?2 🦹🏻	negativac svetla koža
@@ -6304,12 +6809,25 @@ $textwords
 ?2 🦹🏿	negativac tamna koža
 ?2 🦹🏿‍♀	žena negativac tamna koža
 ?2 🦹🏿‍♂	muškarac negativac tamna koža
+?2 🦺	prsluk za spasavanje
+?2 🦻	uvo sa slušnim aparatom
 ?2 🦻🏻	uvo sa slušnim aparatom svetla koža
 ?2 🦻🏼	uvo sa slušnim aparatom srednje svetla koža
 ?2 🦻🏽	uvo sa slušnim aparatom ni svetla ni tamna koža
 ?2 🦻🏾	uvo sa slušnim aparatom srednje tamna koža
 ?2 🦻🏿	uvo sa slušnim aparatom tamna koža
+?2 🦼	motorna kolica
+?2 🦽	kolica na ručni pogon
+?2 🦿	mehanična noga
 ?2 🧀	kriška sira
+?2 🧁	kapkejk
+?2 🧂	so
+?2 🧃	piće u tetrapaku
+?2 🧄	beli luk
+?2 🧅	crni luk
+?2 🧇	vafl
+?2 🧈	puter
+?2 🧋	čaj sa bobicama
 ?2 🧍‍♂	čovek stoji
 ?2 🧍🏻	osoba stoji svetla koža
 ?2 🧍🏻‍♀	žena stoji svetla koža
@@ -6360,6 +6878,7 @@ $textwords
 ?2 🧎🏿‍♀‍➡	žena kleči tamna koža i gleda udesno
 ?2 🧎🏿‍♂	čovek kleči tamna koža
 ?2 🧎🏿‍♂‍➡	čovek kleči tamna koža i gleda udesno
+?2 🧏	gluva osoba
 ?2 🧏‍♀	gluva žena
 ?2 🧏‍♂	gluv čovek
 ?2 🧏🏻	gluva osoba svetla koža
@@ -6377,6 +6896,7 @@ $textwords
 ?2 🧏🏿	gluva osoba tamna koža
 ?2 🧏🏿‍♀	gluva žena tamna koža
 ?2 🧏🏿‍♂	gluv čovek tamna koža
+?2 🧐	lice sa monoklom
 ?2 🧑‍✈	pilot/kinja
 ?2 🧑‍⚕	zdravstveni radnik
 ?2 🧑‍⚖	sudija/nica
@@ -6663,16 +7183,19 @@ $textwords
 ?2 🧑‍🧒	porodica odrasla osoba dete
 ?2 🧑‍🧒‍🧒	porodica odrasla osoba dete dete
 ?2 🧑‍🩰	baletan
+?2 🧒	dete
 ?2 🧒🏻	dete svetla koža
 ?2 🧒🏼	dete srednje svetla koža
 ?2 🧒🏽	dete ni svetla ni tamna koža
 ?2 🧒🏾	dete srednje tamna koža
 ?2 🧒🏿	dete tamna koža
+?2 🧓	starija odrasla osoba
 ?2 🧓🏻	starija odrasla osoba svetla koža
 ?2 🧓🏼	starija odrasla osoba srednje svetla koža
 ?2 🧓🏽	starija odrasla osoba ni svetla ni tamna koža
 ?2 🧓🏾	starija odrasla osoba srednje tamna koža
 ?2 🧓🏿	starija odrasla osoba tamna koža
+?2 🧔	osoba sa bradom
 ?2 🧔🏻	osoba sa bradom svetla koža
 ?2 🧔🏻‍♀	žena svetla koža i brada
 ?2 🧔🏻‍♂	muškarac svetla koža i brada
@@ -6688,11 +7211,13 @@ $textwords
 ?2 🧔🏿	osoba sa bradom tamna koža
 ?2 🧔🏿‍♀	žena tamna koža i brada
 ?2 🧔🏿‍♂	muškarac tamna koža i brada
+?2 🧕	žena sa maramom na glavi
 ?2 🧕🏻	žena sa maramom na glavi svetla koža
 ?2 🧕🏼	žena sa maramom na glavi srednje svetla koža
 ?2 🧕🏽	žena sa maramom na glavi ni svetla ni tamna koža
 ?2 🧕🏾	žena sa maramom na glavi srednje tamna koža
 ?2 🧕🏿	žena sa maramom na glavi tamna koža
+?2 🧖	osoba u parnom kupatilu
 ?2 🧖‍♀	žena u parnom kupatilu
 ?2 🧖‍♂	muškarac u parnom kupatilu
 ?2 🧖🏻	osoba u parnom kupatilu svetla koža
@@ -6710,6 +7235,7 @@ $textwords
 ?2 🧖🏿	osoba u parnom kupatilu tamna koža
 ?2 🧖🏿‍♀	žena u parnom kupatilu tamna koža
 ?2 🧖🏿‍♂	muškarac u parnom kupatilu tamna koža
+?2 🧗	penjanje
 ?2 🧗🏻	penjanje svetla koža
 ?2 🧗🏻‍♀	žena se penje svetla koža
 ?2 🧗🏻‍♂	muškarac se penje svetla koža
@@ -6725,6 +7251,7 @@ $textwords
 ?2 🧗🏿	penjanje tamna koža
 ?2 🧗🏿‍♀	žena se penje tamna koža
 ?2 🧗🏿‍♂	muškarac se penje tamna koža
+?2 🧘	lotos poza
 ?2 🧘‍♀	žena u lotos pozi
 ?2 🧘‍♂	muškarac u lotos pozi
 ?2 🧘🏻	lotos poza svetla koža
@@ -6742,6 +7269,7 @@ $textwords
 ?2 🧘🏿	lotos poza tamna koža
 ?2 🧘🏿‍♀	žena u lotos pozi tamna koža
 ?2 🧘🏿‍♂	muškarac u lotos pozi tamna koža
+?2 🧙	mag
 ?2 🧙🏻	mag svetla koža
 ?2 🧙🏻‍♀	čarobnica svetla koža
 ?2 🧙🏻‍♂	čarobnjak svetla koža
@@ -6757,6 +7285,7 @@ $textwords
 ?2 🧙🏿	mag tamna koža
 ?2 🧙🏿‍♀	čarobnica tamna koža
 ?2 🧙🏿‍♂	čarobnjak tamna koža
+?2 🧚	vila
 ?2 🧚‍♀	žena vila
 ?2 🧚‍♂	vilenjak
 ?2 🧚🏻	vila svetla koža
@@ -6774,6 +7303,7 @@ $textwords
 ?2 🧚🏿	vila tamna koža
 ?2 🧚🏿‍♀	žena vila tamna koža
 ?2 🧚🏿‍♂	vilenjak tamna koža
+?2 🧛	vampir
 ?2 🧛‍♀	ženski vampir
 ?2 🧛‍♂	muški vampir
 ?2 🧛🏻	vampir svetla koža
@@ -6791,6 +7321,7 @@ $textwords
 ?2 🧛🏿	vampir tamna koža
 ?2 🧛🏿‍♀	ženski vampir tamna koža
 ?2 🧛🏿‍♂	muški vampir tamna koža
+?2 🧜	osoba iz mora
 ?2 🧜‍♂	muškarac iz mora
 ?2 🧜🏻	osoba iz mora svetla koža
 ?2 🧜🏻‍♀	sirena svetla koža
@@ -6807,6 +7338,7 @@ $textwords
 ?2 🧜🏿	osoba iz mora tamna koža
 ?2 🧜🏿‍♀	sirena tamna koža
 ?2 🧜🏿‍♂	muškarac iz mora tamna koža
+?2 🧝	vilovnjak
 ?2 🧝‍♀	žena vilovnjak
 ?2 🧝‍♂	muškarac vilovnjak
 ?2 🧝🏻	vilovnjak svetla koža
@@ -6824,10 +7356,71 @@ $textwords
 ?2 🧝🏿	vilovnjak tamna koža
 ?2 🧝🏿‍♀	žena vilovnjak tamna koža
 ?2 🧝🏿‍♂	muškarac vilovnjak tamna koža
+?2 🧞	dobri duh
 ?2 🧞‍♀	ženski dobri duh
 ?2 🧞‍♂	muški dobri duh
 ?2 🧟‍♀	žena zombi
 ?2 🧟‍♂	muškarac zombi
+?2 🧡	narandžasto srce
+?2 🧢	kačket
+?2 🧧	crvena koverta
+?2 🧩	deo slagalice
+?2 🧫	petrijeva šolja
+?2 🧮	računaljka
+?2 🧯	protivpožarni aparat
+?2 🧱	cigla
+?2 🧳	prtljag
+?2 🧴	boca za losion
+?2 🧶	predivo
+?2 🧷	zihernadla
+?2 🧸	medvedić
+?2 🧺	korpa
+?2 🧻	rolna papira
+?2 🧽	sunđer
+?2 🧾	priznanica
+?2 🧿	nazar
+?2 🩰	baletske patike
+?2 🩱	jednodelni kupaći
+?2 🩲	gaće
+?2 🩳	šorc
+?2 🩵	svetloplavo srce
+?2 🩷	roze srce
+?2 🩻	rendgenski zraci
+?2 🪀	jojo
+?2 🪁	zmaj na vetar
+?2 🪆	lutka u lutki
+?2 🪇	maraka
+?2 🪌	gumica
+?2 🪍	mreža s drškom
+?2 🪎	kovčeg s blagom
+?2 🪐	planeta sa prstenom
+?2 🪒	brijač
+?2 🪓	sekira
+?2 🪔	uljana lampa
+?2 🪖	šlem
+?2 🪘	timpan
+?2 🪙	novčić
+?2 🪚	testera
+?2 🪛	šrafciger
+?2 🪜	merdevine
+?2 🪝	kuka
+?2 🪞	ogledalo
+?2 🪠	otpušivač
+?2 🪡	igla za šivenje
+?2 🪣	kofa
+?2 🪧	plakat
+?2 🪪	identifikacijska karta
+?2 🪫	niski nivo baterije
+?2 🪭	lepeza
+?2 🪯	kanda
+?2 🪰	muva
+?2 🪳	bubašvaba
+?2 🪴	biljka u saksiji
+?2 🪸	koral
+?2 🪹	prazno gnezdo
+?2 🪺	gnezdo s jajima
+?2 🪾	drvo bez lišća
+?2 🫂	ljudi se grle
 ?2 🫃🏻	trudni muškarac svetla koža
 ?2 🫃🏼	trudni muškarac srednje svetla koža
 ?2 🫃🏽	trudni muškarac ni svetla ni tamna koža
@@ -6838,16 +7431,42 @@ $textwords
 ?2 🫄🏽	trudna osoba ni svetla ni tamna koža
 ?2 🫄🏾	trudna osoba srednje tamna koža
 ?2 🫄🏿	trudna osoba tamna koža
+?2 🫅	osoba sa krunom
 ?2 🫅🏻	osoba sa krunom svetla koža
 ?2 🫅🏼	osoba sa krunom srednje svetla koža
 ?2 🫅🏽	osoba sa krunom ni svetla ni tamna koža
 ?2 🫅🏾	osoba sa krunom srednje tamna koža
 ?2 🫅🏿	osoba sa krunom tamna koža
+?2 🫌	leptir monarh
+?2 🫑	babura
+?2 🫓	pljosnat hleb
+?2 🫔	tamale
+?2 🫕	fondu
+?2 🫗	sipanje tečnosti
+?2 🫘	pasulj
+?2 🫙	tegla
+?2 🫚	koren đumbira
+?2 🫜	korenasto povrće
+?2 🫝	krastavčić
+?2 🫟	prosuto
+?2 🫠	lice se topi
+?2 🫡	lice salutira
+?2 🫢	lice otvorenih očiju sa rukom preko usta
+?2 🫣	gledanje kroz prste
+?2 🫤	lice sa dijagonalnim ustima
+?2 🫥	lice isprekidanom linijom
+?2 🫧	mehurići
+?2 🫩	lice sa podočnjacima
+?2 🫪	iskrivljeno lice
+?2 🫫	razbijeno lice
+?2 🫯	oblak tuče
+?2 🫰	ruka sa prekrštenim palcem i kažiprstom
 ?2 🫰🏻	ruka sa prekrštenim palcem i kažiprstom svetla koža
 ?2 🫰🏼	ruka sa prekrštenim palcem i kažiprstom srednje svetla koža
 ?2 🫰🏽	ruka sa prekrštenim palcem i kažiprstom ni svetla ni tamna koža
 ?2 🫰🏾	ruka sa prekrštenim palcem i kažiprstom srednje tamna koža
 ?2 🫰🏿	ruka sa prekrštenim palcem i kažiprstom tamna koža
+?2 🫱	ruka okrenuta nadesno
 ?2 🫱🏻	ruka okrenuta nadesno svetla koža
 ?2 🫱🏻‍🫲🏼	rukovanje svetla koža i srednje svetla koža
 ?2 🫱🏻‍🫲🏽	rukovanje svetla koža i ni svetla ni tamna koža
@@ -6873,46 +7492,55 @@ $textwords
 ?2 🫱🏿‍🫲🏼	rukovanje tamna koža i srednje svetla koža
 ?2 🫱🏿‍🫲🏽	rukovanje tamna koža i ni svetla ni tamna koža
 ?2 🫱🏿‍🫲🏾	rukovanje tamna koža i srednje tamna koža
+?2 🫲	ruka okrenuta nalevo
 ?2 🫲🏻	ruka okrenuta nalevo svetla koža
 ?2 🫲🏼	ruka okrenuta nalevo srednje svetla koža
 ?2 🫲🏽	ruka okrenuta nalevo ni svetla ni tamna koža
 ?2 🫲🏾	ruka okrenuta nalevo srednje tamna koža
 ?2 🫲🏿	ruka okrenuta nalevo tamna koža
+?2 🫳	dlan okrenut nadole
 ?2 🫳🏻	dlan okrenut nadole svetla koža
 ?2 🫳🏼	dlan okrenut nadole srednje svetla koža
 ?2 🫳🏽	dlan okrenut nadole ni svetla ni tamna koža
 ?2 🫳🏾	dlan okrenut nadole srednje tamna koža
 ?2 🫳🏿	dlan okrenut nadole tamna koža
+?2 🫴	dlan okrenut nagore
 ?2 🫴🏻	dlan okrenut nagore svetla koža
 ?2 🫴🏼	dlan okrenut nagore srednje svetla koža
 ?2 🫴🏽	dlan okrenut nagore ni svetla ni tamna koža
 ?2 🫴🏾	dlan okrenut nagore srednje tamna koža
 ?2 🫴🏿	dlan okrenut nagore tamna koža
+?2 🫵	kažiprst koji pokazuje prema gledaocu
 ?2 🫵🏻	kažiprst koji pokazuje prema gledaocu svetla koža
 ?2 🫵🏼	kažiprst koji pokazuje prema gledaocu srednje svetla koža
 ?2 🫵🏽	kažiprst koji pokazuje prema gledaocu ni svetla ni tamna koža
 ?2 🫵🏾	kažiprst koji pokazuje prema gledaocu srednje tamna koža
 ?2 🫵🏿	kažiprst koji pokazuje prema gledaocu tamna koža
+?2 🫶	ruke koje prave srce
 ?2 🫶🏻	ruke koje prave srce svetla koža
 ?2 🫶🏼	ruke koje prave srce srednje svetla koža
 ?2 🫶🏽	ruke koje prave srce ni svetla ni tamna koža
 ?2 🫶🏾	ruke koje prave srce srednje tamna koža
 ?2 🫶🏿	ruke koje prave srce tamna koža
+?2 🫷	ruka gura ulevo
 ?2 🫷🏻	ruka gura ulevo svetla koža
 ?2 🫷🏼	ruka gura ulevo srednje svetla koža
 ?2 🫷🏽	ruka gura ulevo ni svetla ni tamna koža
 ?2 🫷🏾	ruka gura ulevo srednje tamna koža
 ?2 🫷🏿	ruka gura ulevo tamna koža
+?2 🫸	ruka gura udesno
 ?2 🫸🏻	ruka gura udesno svetla koža
 ?2 🫸🏼	ruka gura udesno srednje svetla koža
 ?2 🫸🏽	ruka gura udesno ni svetla ni tamna koža
 ?2 🫸🏾	ruka gura udesno srednje tamna koža
 ?2 🫸🏿	ruka gura udesno tamna koža
+?2 🫹	palac nalevo
 ?2 🫹🏻	palac nalevo svetla koža
 ?2 🫹🏼	palac nalevo srednje svetla koža
 ?2 🫹🏽	palac nalevo ni svetla ni tamna koža
 ?2 🫹🏾	palac nalevo srednje tamna koža
 ?2 🫹🏿	palac nalevo tamna koža
+?2 🫺	palac nadesno
 ?2 🫺🏻	palac nadesno svetla koža
 ?2 🫺🏼	palac nadesno srednje svetla koža
 ?2 🫺🏽	palac nadesno ni svetla ni tamna koža
@@ -8686,6 +9314,7 @@ $textwords
 ?3 🕵🏿‍♀	detektivka tamna boja kože
 ?3 🕵🏿‍♂	muškarac detektiv tamna boja kože
 ?3 🕹	džojstik
+?3 🕺	plesanje
 ?3 🕺🏻	plesanje svijetla boja kože
 ?3 🕺🏼	plesanje umjereno svijetla boja kože
 ?3 🕺🏽	plesanje umjerena boja kože
@@ -9043,6 +9672,14 @@ $textwords
 ?3 🛌🏿	osoba u krevetu tamna boja kože
 ?3 🛎	ručno zvono
 ?3 🛐	bogomolja
+?3 🛑	stop
+?3 🛒	šoping
+?3 🛕	hinduistički hram
+?3 🛗	lift
+?3 🛘	klizište
+?3 🛜	WiFi
+?3 🛝	tobogan
+?3 🛞	točak
 ?3 🛠	čekić i ključ
 ?3 🛢	bačva
 ?3 🛣	autoput
@@ -9050,6 +9687,12 @@ $textwords
 ?3 🛩	mali avion
 ?3 🛫	uzlijetanje
 ?3 🛬	slijetanje
+?3 🛷	sanke
+?3 🛸	leteći tanjir
+?3 🛺	auto-rikša
+?3 🛼	rolšue
+?3 🟠	narandžasti krug
+?3 🟧	narandžasti kvadrat
 ?3 🤌🏼	skupljeni prsti umjereno svijetla boja kože
 ?3 🤌🏽	skupljeni prsti umjerena boja kože
 ?3 🤌🏾	skupljeni prsti umjereno tamna boja kože
@@ -9069,6 +9712,7 @@ $textwords
 ?3 🤘🏽	znak rogova umjerena boja kože
 ?3 🤘🏾	znak rogova umjereno tamna boja kože
 ?3 🤘🏿	znak rogova tamna boja kože
+?3 🤙	nazovi
 ?3 🤙🏻	nazovi svijetla boja kože
 ?3 🤙🏼	nazovi umjereno svijetla boja kože
 ?3 🤙🏽	nazovi umjerena boja kože
@@ -9090,16 +9734,24 @@ $textwords
 ?3 🤝🏽	rukovanje umjerena boja kože
 ?3 🤝🏾	rukovanje umjereno tamna boja kože
 ?3 🤝🏿	rukovanje tamna boja kože
+?3 🤞	držanje palčeva
 ?3 🤞🏻	držanje palčeva svijetla boja kože
 ?3 🤞🏼	držanje palčeva umjereno svijetla boja kože
 ?3 🤞🏽	držanje palčeva umjerena boja kože
 ?3 🤞🏾	držanje palčeva umjereno tamna boja kože
 ?3 🤞🏿	držanje palčeva tamna boja kože
+?3 🤟	volim te
 ?3 🤟🏻	volim te svijetla boja kože
 ?3 🤟🏼	volim te umjereno svijetla boja kože
 ?3 🤟🏽	volim te umjerena boja kože
 ?3 🤟🏾	volim te umjereno tamna boja kože
 ?3 🤟🏿	volim te tamna boja kože
+?3 🤠	lice s kaubojskim šeširom
+?3 🤡	klaun
+?3 🤢	muka
+?3 🤤	slinjenje
+?3 🤥	laganje
+?3 🤦	osoba s rukom na čelu
 ?3 🤦‍♀	žena s rukom na čelu
 ?3 🤦‍♂	muškarac s rukom na čelu
 ?3 🤦🏻	osoba s rukom na čelu svijetla boja kože
@@ -9117,6 +9769,14 @@ $textwords
 ?3 🤦🏿	osoba s rukom na čelu tamna boja kože
 ?3 🤦🏿‍♀	žena s rukom na čelu tamna boja kože
 ?3 🤦🏿‍♂	muškarac s rukom na čelu tamna boja kože
+?3 🤧	kihanje
+?3 🤨	podignuta obrva
+?3 🤩	zvjezdane oči
+?3 🤪	ludilo
+?3 🤫	ušutkivanje
+?3 🤬	znakovi na ustima
+?3 🤭	ruka preko usta
+?3 🤮	povraćanje
 ?3 🤰🏼	trudnica umjereno svijetla boja kože
 ?3 🤰🏽	trudnica umjerena boja kože
 ?3 🤰🏾	trudnica umjereno tamna boja kože
@@ -9125,11 +9785,13 @@ $textwords
 ?3 🤱🏽	dojenje umjerena boja kože
 ?3 🤱🏾	dojenje umjereno tamna boja kože
 ?3 🤱🏿	dojenje tamna boja kože
+?3 🤲	dlanovi spojeni prema gore
 ?3 🤲🏻	dlanovi spojeni prema gore svijetla boja kože
 ?3 🤲🏼	dlanovi spojeni prema gore umjereno svijetla boja kože
 ?3 🤲🏽	dlanovi spojeni prema gore umjerena boja kože
 ?3 🤲🏾	dlanovi spojeni prema gore umjereno tamna boja kože
 ?3 🤲🏿	dlanovi spojeni prema gore tamna boja kože
+?3 🤳	selfi
 ?3 🤳🏻	selfi svijetla boja kože
 ?3 🤳🏼	selfi umjereno svijetla boja kože
 ?3 🤳🏽	selfi umjerena boja kože
@@ -9167,6 +9829,7 @@ $textwords
 ?3 🤷🏿	slijeganje ramenima tamna boja kože
 ?3 🤷🏿‍♀	žena sliježe ramenima tamna boja kože
 ?3 🤷🏿‍♂	muškarac sliježe ramenima tamna boja kože
+?3 🤸	osoba pravi premet
 ?3 🤸‍♀	žena pravi premet
 ?3 🤸‍♂	muškarac pravi premet
 ?3 🤸🏻	osoba pravi premet svijetla boja kože
@@ -9184,6 +9847,7 @@ $textwords
 ?3 🤸🏿	osoba pravi premet tamna boja kože
 ?3 🤸🏿‍♀	žena pravi premet tamna boja kože
 ?3 🤸🏿‍♂	muškarac pravi premet tamna boja kože
+?3 🤹	žongliranje
 ?3 🤹‍♀	žonglerka
 ?3 🤹‍♂	žongler
 ?3 🤹🏻	žongliranje svijetla boja kože
@@ -9201,6 +9865,8 @@ $textwords
 ?3 🤹🏿	žongliranje tamna boja kože
 ?3 🤹🏿‍♀	žonglerka tamna boja kože
 ?3 🤹🏿‍♂	žongler tamna boja kože
+?3 🤺	mačevanje
+?3 🤼	hrvanje
 ?3 🤼‍♀	hrvačica
 ?3 🤼‍♂	hrvač
 ?3 🤼🏻	hrvanje svijetla boja kože
@@ -9218,6 +9884,7 @@ $textwords
 ?3 🤼🏿	hrvanje tamna boja kože
 ?3 🤼🏿‍♀	hrvačica tamna boja kože
 ?3 🤼🏿‍♂	hrvač tamna boja kože
+?3 🤽	vaterpolo
 ?3 🤽‍♀	vaterpolistkinja
 ?3 🤽‍♂	vaterpolista
 ?3 🤽🏻	vaterpolo svijetla boja kože
@@ -9247,12 +9914,54 @@ $textwords
 ?3 🤾🏿	osoba igra rukomet tamna boja kože
 ?3 🤾🏿‍♀	žena igra rukomet tamna boja kože
 ?3 🤾🏿‍♂	muškarac igra rukomet tamna boja kože
+?3 🥀	uveli cvijet
+?3 🥂	uzdravlje
+?3 🥃	čašica za žestoko piće
+?3 🥄	kašika
+?3 🥇	prvo mjesto
+?3 🥈	drugo mjesto
+?3 🥉	treće mjesto
+?3 🥊	boks
+?3 🥋	borilački sportovi
+?3 🥍	lakros
+?3 🥎	softbol
+?3 🥏	leteći disk
+?3 🥔	krompir
+?3 🥖	francuski hljeb
+?3 🥘	tava s hranom
+?3 🥛	mlijeko
+?3 🥟	knedla
+?3 🥡	kutija s hranom za ponijeti
+?3 🥣	zdjela s kašikom
+?3 🥧	slatka pita
+?3 🥩	odrezak mesa
+?3 🥫	konzervirana hrana
+?3 🥯	đevrek
+?3 🥱	zijevanje
+?3 🥲	nasmijano lice sa suzom
+?3 🥶	ledeno lice
 ?3 🥷🏼	nindža umjereno svijetla boja kože
 ?3 🥷🏽	nindža umjerena boja kože
 ?3 🥷🏾	nindža umjereno tamna boja kože
 ?3 🥷🏿	nindža tamna boja kože
+?3 🥹	lice samo što ne zaplače
+?3 🥻	sari odjeća
+?3 🥼	laboratorijski mantil
+?3 🥿	baletanka
 ?3 🦁	glava lava
 ?3 🦃	ćurka
+?3 🦈	ajkula
+?3 🦖	T-Rex
+?3 🦘	kengur
+?3 🦙	lama
+?3 🦛	nilski konj
+?3 🦜	papagaj
+?3 🦥	ljenivac
+?3 🦩	flamingo
+?3 🦭	foka
+?3 🦯	štap za slabovidne i slijepe
+?3 🦱	kovrdžava kosa
+?3 🦲	ćelavo
 ?3 🦵🏼	noga umjereno svijetla boja kože
 ?3 🦵🏽	noga umjerena boja kože
 ?3 🦵🏾	noga umjereno tamna boja kože
@@ -9277,6 +9986,7 @@ $textwords
 ?3 🦸🏿	superheroj tamna boja kože
 ?3 🦸🏿‍♀	superheroj žena tamna boja kože
 ?3 🦸🏿‍♂	superheroj muškarac tamna boja kože
+?3 🦹	super zlikovac
 ?3 🦹‍♀	žena super zlikovac
 ?3 🦹‍♂	muškarac super zlikovac
 ?3 🦹🏻	super zlikovac svijetla boja kože
@@ -9298,6 +10008,15 @@ $textwords
 ?3 🦻🏽	uho sa slušnim aparatom umjerena boja kože
 ?3 🦻🏾	uho sa slušnim aparatom umjereno tamna boja kože
 ?3 🦻🏿	uho sa slušnim aparatom tamna boja kože
+?3 🦼	elektromotorna invalidska kolica
+?3 🦽	ručna invalidska kolica
+?3 🧁	mafin
+?3 🧂	so
+?3 🧄	bijeli luk
+?3 🧇	vafl
+?3 🧈	puter
+?3 🧉	mate čaj
+?3 🧋	boba čaj
 ?3 🧍‍♂	čovjek stoji
 ?3 🧍🏻‍♂	čovjek stoji svijetla boja kože
 ?3 🧍🏼	osoba stoji umjereno svijetla boja kože
@@ -9356,6 +10075,7 @@ $textwords
 ?3 🧏🏿	gluha osoba tamna boja kože
 ?3 🧏🏿‍♀	gluha žena tamna boja kože
 ?3 🧏🏿‍♂	gluh muškarac tamna boja kože
+?3 🧑	osoba
 ?3 🧑‍✈	pilot
 ?3 🧑‍⚕	zdravstveni radnik
 ?3 🧑‍⚖	sudija
@@ -9647,11 +10367,13 @@ $textwords
 ?3 🧒🏽	dijete umjerena boja kože
 ?3 🧒🏾	dijete umjereno tamna boja kože
 ?3 🧒🏿	dijete tamna boja kože
+?3 🧓	starija odrasla osoba
 ?3 🧓🏻	starija odrasla osoba svijetla boja kože
 ?3 🧓🏼	starija odrasla osoba umjereno svijetla boja kože
 ?3 🧓🏽	starija odrasla osoba umjerena boja kože
 ?3 🧓🏾	starija odrasla osoba umjereno tamna boja kože
 ?3 🧓🏿	starija odrasla osoba tamna boja kože
+?3 🧔	osoba s bradom
 ?3 🧔‍♂	muškarac s bradom
 ?3 🧔🏻	osoba s bradom svijetla boja kože
 ?3 🧔🏻‍♂	muškarac s bradom svijetla boja kože
@@ -9667,11 +10389,13 @@ $textwords
 ?3 🧔🏿	osoba s bradom tamna boja kože
 ?3 🧔🏿‍♀	žena tamna boja kože i brada
 ?3 🧔🏿‍♂	muškarac s bradom tamna boja kože
+?3 🧕	pokrivena žena
 ?3 🧕🏻	pokrivena žena svijetla boja kože
 ?3 🧕🏼	pokrivena žena umjereno svijetla boja kože
 ?3 🧕🏽	pokrivena žena umjerena boja kože
 ?3 🧕🏾	pokrivena žena umjereno tamna boja kože
 ?3 🧕🏿	pokrivena žena tamna boja kože
+?3 🧖	osoba u prostoriji s parom
 ?3 🧖‍♀	žena u prostoriji s parom
 ?3 🧖‍♂	muškarac u prostoriji s parom
 ?3 🧖🏻	osoba u prostoriji s parom svijetla boja kože
@@ -9689,6 +10413,7 @@ $textwords
 ?3 🧖🏿	osoba u prostoriji s parom tamna boja kože
 ?3 🧖🏿‍♀	žena u prostoriji s parom tamna boja kože
 ?3 🧖🏿‍♂	muškarac u prostoriji s parom tamna boja kože
+?3 🧗	osoba koja se penje
 ?3 🧗‍♀	žena koja se penje
 ?3 🧗‍♂	muškarac koji se penje
 ?3 🧗🏻	osoba koja se penje svijetla boja kože
@@ -9718,6 +10443,7 @@ $textwords
 ?3 🧘🏿	osoba u položaju lotosa tamna boja kože
 ?3 🧘🏿‍♀	žena u položaju lotosa tamna boja kože
 ?3 🧘🏿‍♂	muškarac u položaju lotosa tamna boja kože
+?3 🧙	čarobnjak
 ?3 🧙‍♀	žena čarobnjak
 ?3 🧙‍♂	muškarac čarobnjak
 ?3 🧙🏻	čarobnjak svijetla boja kože
@@ -9735,6 +10461,7 @@ $textwords
 ?3 🧙🏿	čarobnjak tamna boja kože
 ?3 🧙🏿‍♀	žena čarobnjak tamna boja kože
 ?3 🧙🏿‍♂	muškarac čarobnjak tamna boja kože
+?3 🧚	vila
 ?3 🧚‍♀	žena vila
 ?3 🧚‍♂	vilenjak
 ?3 🧚🏻	vila svijetla boja kože
@@ -9752,6 +10479,7 @@ $textwords
 ?3 🧚🏿	vila tamna boja kože
 ?3 🧚🏿‍♀	žena vila tamna boja kože
 ?3 🧚🏿‍♂	vilenjak tamna boja kože
+?3 🧛	vampir
 ?3 🧛‍♂	muškarac vampir
 ?3 🧛🏻	vampir svijetla boja kože
 ?3 🧛🏻‍♂	muškarac vampir svijetla boja kože
@@ -9767,6 +10495,7 @@ $textwords
 ?3 🧛🏿	vampir tamna boja kože
 ?3 🧛🏿‍♀	vampirica tamna boja kože
 ?3 🧛🏿‍♂	muškarac vampir tamna boja kože
+?3 🧜	sirena
 ?3 🧜‍♀	žena sirena
 ?3 🧜‍♂	muškarac sirena
 ?3 🧜🏻	sirena svijetla boja kože
@@ -9784,6 +10513,7 @@ $textwords
 ?3 🧜🏿	sirena tamna boja kože
 ?3 🧜🏿‍♀	žena sirena tamna boja kože
 ?3 🧜🏿‍♂	muškarac sirena tamna boja kože
+?3 🧝	patuljak
 ?3 🧝‍♀	žena patuljak
 ?3 🧝‍♂	muškarac patuljak
 ?3 🧝🏻	patuljak svijetla boja kože
@@ -9801,10 +10531,64 @@ $textwords
 ?3 🧝🏿	patuljak tamna boja kože
 ?3 🧝🏿‍♀	žena patuljak tamna boja kože
 ?3 🧝🏿‍♂	muškarac patuljak tamna boja kože
+?3 🧞	duh iz boce
 ?3 🧞‍♀	žena duh iz boce
 ?3 🧞‍♂	muškarac duh iz boce
 ?3 🧟‍♀	žena zombi
 ?3 🧟‍♂	muškarac zombi
+?3 🧡	narandžasto srce
+?3 🧢	kačket
+?3 🧧	crvena koverta
+?3 🧫	petri jelo
+?3 🧮	računaljka
+?3 🧯	aparat za gašenje požara
+?3 🧱	cigla
+?3 🧳	prtljag
+?3 🧴	losion
+?3 🧶	predivo
+?3 🧷	bašlija
+?3 🧸	medo
+?3 🧺	korpa
+?3 🧻	papirni ubrusi
+?3 🧿	Fatimino oko
+?3 🩰	baletske cipele
+?3 🩲	gaće
+?3 🩳	šorc
+?3 🩴	japanke
+?3 🩵	svijetloplavo srce
+?3 🩸	kapljica krvi
+?3 🩹	ljepljivi flaster
+?3 🩻	rendgen
+?3 🪀	yo-yo
+?3 🪁	zmaj od papira
+?3 🪆	babuške
+?3 🪇	marake
+?3 🪍	mreža s ručkom
+?3 🪐	planeta s prstenom
+?3 🪒	čakija
+?3 🪖	vojna kaciga
+?3 🪘	kongo bubnjevi
+?3 🪙	novčić
+?3 🪚	stolaraska pila
+?3 🪛	šrafciger
+?3 🪞	ogledalo
+?3 🪠	pumpa za odčepljivanje odvoda
+?3 🪡	igla za šivenje
+?3 🪤	klopka za miševe
+?3 🪧	natpis
+?3 🪪	lična karta
+?3 🪫	slaba baterija
+?3 🪬	Fatimina ruka
+?3 🪭	lepeza
+?3 🪮	češalj za kovrdžavu kosu
+?3 🪲	tvrdokrilac
+?3 🪴	biljka u saksiji
+?3 🪷	lotos
+?3 🪸	koral
+?3 🪾	drvo bez lišća
+?3 🫀	srce organ
+?3 🫂	ljudi se grle
+?3 🫃	trudan muškarac
 ?3 🫃🏻	trudan muškarac svijetla boja kože
 ?3 🫃🏼	trudan muškarac umjereno svijetla boja kože
 ?3 🫃🏽	trudan muškarac umjerena boja kože
@@ -9818,11 +10602,31 @@ $textwords
 ?3 🫅🏽	osoba s krunom umjerena boja kože
 ?3 🫅🏾	osoba s krunom umjereno tamna boja kože
 ?3 🫅🏿	osoba s krunom tamna boja kože
+?3 🫈	dlakavo čudovište
+?3 🫌	leptir monarh
+?3 🫑	paprika babura
+?3 🫓	lepinica
+?3 🫔	tamale
+?3 🫕	fondue
+?3 🫗	sipanje tečnosti
+?3 🫙	tegla
+?3 🫚	korijen đumbira
+?3 🫟	brćkanje
+?3 🫣	lice s okom koje viri
+?3 🫤	lice s dijagonalnim ustima
+?3 🫥	lice s tačkastom linijom
+?3 🫦	grickanje usne
+?3 🫧	balončići
+?3 🫨	potresenost
+?3 🫪	iskrivljeno lice
+?3 🫯	oblak za borbe
+?3 🫰	ruka s prekrštenim kažiprstom i palcem
 ?3 🫰🏻	ruka s prekrštenim kažiprstom i palcem svijetla boja kože
 ?3 🫰🏼	ruka s prekrštenim kažiprstom i palcem umjereno svijetla boja kože
 ?3 🫰🏽	ruka s prekrštenim kažiprstom i palcem umjerena boja kože
 ?3 🫰🏾	ruka s prekrštenim kažiprstom i palcem umjereno tamna boja kože
 ?3 🫰🏿	ruka s prekrštenim kažiprstom i palcem tamna boja kože
+?3 🫱	ruka udesno
 ?3 🫱🏻	ruka udesno svijetla boja kože
 ?3 🫱🏻‍🫲🏼	rukovanje svijetla boja kože i umjereno svijetla boja kože
 ?3 🫱🏻‍🫲🏽	rukovanje svijetla boja kože i umjerena boja kože
@@ -9848,26 +10652,31 @@ $textwords
 ?3 🫱🏿‍🫲🏼	rukovanje tamna boja kože i umjereno svijetla boja kože
 ?3 🫱🏿‍🫲🏽	rukovanje tamna boja kože i umjerena boja kože
 ?3 🫱🏿‍🫲🏾	rukovanje tamna boja kože i umjereno tamna boja kože
+?3 🫲	ruka ulijevo
 ?3 🫲🏻	ruka ulijevo svijetla boja kože
 ?3 🫲🏼	ruka ulijevo umjereno svijetla boja kože
 ?3 🫲🏽	ruka ulijevo umjerena boja kože
 ?3 🫲🏾	ruka ulijevo umjereno tamna boja kože
 ?3 🫲🏿	ruka ulijevo tamna boja kože
+?3 🫳	ruka s dlanom nadolje
 ?3 🫳🏻	ruka s dlanom nadolje svijetla boja kože
 ?3 🫳🏼	ruka s dlanom nadolje umjereno svijetla boja kože
 ?3 🫳🏽	ruka s dlanom nadolje umjerena boja kože
 ?3 🫳🏾	ruka s dlanom nadolje umjereno tamna boja kože
 ?3 🫳🏿	ruka s dlanom nadolje tamna boja kože
+?3 🫴	ruka s dlanom nagore
 ?3 🫴🏻	ruka s dlanom nagore svijetla boja kože
 ?3 🫴🏼	ruka s dlanom nagore umjereno svijetla boja kože
 ?3 🫴🏽	ruka s dlanom nagore umjerena boja kože
 ?3 🫴🏾	ruka s dlanom nagore umjereno tamna boja kože
 ?3 🫴🏿	ruka s dlanom nagore tamna boja kože
+?3 🫵	kažiprst uperen u gledaoca
 ?3 🫵🏻	kažiprst uperen u gledaoca svijetla boja kože
 ?3 🫵🏼	kažiprst uperen u gledaoca umjereno svijetla boja kože
 ?3 🫵🏽	kažiprst uperen u gledaoca umjerena boja kože
 ?3 🫵🏾	kažiprst uperen u gledaoca umjereno tamna boja kože
 ?3 🫵🏿	kažiprst uperen u gledaoca tamna boja kože
+?3 🫶	ruke formiraju srce
 ?3 🫶🏻	ruke formiraju srce svijetla boja kože
 ?3 🫶🏼	ruke formiraju srce umjereno svijetla boja kože
 ?3 🫶🏽	ruke formiraju srce umjerena boja kože
@@ -9881,11 +10690,13 @@ $textwords
 ?3 🫸🏽	ruka koja gura udesno umjerena boja kože
 ?3 🫸🏾	ruka koja gura udesno umjereno tamna boja kože
 ?3 🫸🏿	ruka koja gura udesno tamna boja kože
+?3 🫹	palac pokazuje ulijevo
 ?3 🫹🏻	palac pokazuje ulijevo svijetla boja kože
 ?3 🫹🏼	palac pokazuje ulijevo umjereno svijetla boja kože
 ?3 🫹🏽	palac pokazuje ulijevo umjerena boja kože
 ?3 🫹🏾	palac pokazuje ulijevo umjereno tamna boja kože
 ?3 🫹🏿	palac pokazuje ulijevo tamna boja kože
+?3 🫺	palac pokazuje udesno
 ?3 🫺🏻	palac pokazuje udesno svijetla boja kože
 ?3 🫺🏼	palac pokazuje udesno umjereno svijetla boja kože
 ?3 🫺🏽	palac pokazuje udesno umjerena boja kože

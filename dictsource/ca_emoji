@@ -2497,6 +2497,7 @@ $textwords
 🕷	aranya
 🕸	teranyina
 🕹	palanca de control
+🕺	home que balla
 🕺🏻	home que balla pell molt clara
 🕺🏼	home que balla pell bastant clara
 🕺🏽	home que balla pell morena
@@ -2525,6 +2526,7 @@ $textwords
 🖖🏽	salutació vulcaniana pell morena
 🖖🏾	salutació vulcaniana pell fosca
 🖖🏿	salutació vulcaniana pell molt fosca
+🖤	cor negre
 🖥	ordinador d’escriptori
 🖨	impressora
 🖱	ratolí d’ordinador
@@ -2919,6 +2921,17 @@ $textwords
 🛎	timbre del grum
 🛏	llit
 🛐	lloc de culte
+🛑	senyal d’estop
+🛒	carretó
+🛕	temple hindú
+🛖	cabana
+🛗	ascensor
+🛘	esllavissada
+🛙	far
+🛜	sense fil
+🛝	tobogan
+🛞	roda
+🛟	salvavides
 🛠	martell i clau anglesa
 🛡	escut
 🛢	bidó de petroli
@@ -2930,11 +2943,37 @@ $textwords
 🛬	aterratge d’avió
 🛰	satèl·lit
 🛳	vaixell de passatgers
+🛴	patinet
+🛵	escúter
+🛶	canoa
+🛷	trineu
+🛸	plat volador
+🛹	monopatí
+🛺	bicitaxi amb motor
+🛻	camioneta descoberta
+🛼	patí de rodes
+🟠	cercle taronja
+🟡	cercle groc
+🟢	cercle verd
+🟣	cercle lila
+🟤	cercle marró
+🟥	quadrat vermell
+🟦	quadrat blau
+🟧	quadrat taronja
+🟨	quadrat groc
+🟩	quadrat verd
+🟪	quadrat lila
+🟫	quadrat marró
+🟰	signe d’igual gran
+🤌	dits junts
 🤌🏻	dits junts pell molt clara
 🤌🏼	dits junts pell bastant clara
 🤌🏽	dits junts pell morena
 🤌🏾	dits junts pell fosca
 🤌🏿	dits junts pell molt fosca
+🤍	cor blanc
+🤎	cor marró
+🤏	mà que pessiga
 🤏🏻	mà que pessiga pell molt clara
 🤏🏼	mà que pessiga pell bastant clara
 🤏🏽	mà que pessiga pell morena
@@ -2954,41 +2993,55 @@ $textwords
 🤘🏽	dits en forma de banyes pell morena
 🤘🏾	dits en forma de banyes pell fosca
 🤘🏿	dits en forma de banyes pell molt fosca
+🤙	mà que representa una trucada
 🤙🏻	mà que representa una trucada pell molt clara
 🤙🏼	mà que representa una trucada pell bastant clara
 🤙🏽	mà que representa una trucada pell morena
 🤙🏾	mà que representa una trucada pell fosca
 🤙🏿	mà que representa una trucada pell molt fosca
+🤚	revers de la mà
 🤚🏻	revers de la mà pell molt clara
 🤚🏼	revers de la mà pell bastant clara
 🤚🏽	revers de la mà pell morena
 🤚🏾	revers de la mà pell fosca
 🤚🏿	revers de la mà pell molt fosca
+🤛	puny dret
 🤛🏻	puny dret pell molt clara
 🤛🏼	puny dret pell bastant clara
 🤛🏽	puny dret pell morena
 🤛🏾	puny dret pell fosca
 🤛🏿	puny dret pell molt fosca
+🤜	puny esquerre
 🤜🏻	puny esquerre pell molt clara
 🤜🏼	puny esquerre pell bastant clara
 🤜🏽	puny esquerre pell morena
 🤜🏾	puny esquerre pell fosca
 🤜🏿	puny esquerre pell molt fosca
+🤝	encaixada de mans
 🤝🏻	encaixada de mans pell molt clara
 🤝🏼	encaixada de mans pell bastant clara
 🤝🏽	encaixada de mans pell morena
 🤝🏾	encaixada de mans pell fosca
 🤝🏿	encaixada de mans pell molt fosca
+🤞	dits creuats
 🤞🏻	dits creuats pell molt clara
 🤞🏼	dits creuats pell bastant clara
 🤞🏽	dits creuats pell morena
 🤞🏾	dits creuats pell fosca
 🤞🏿	dits creuats pell molt fosca
+🤟	gest de t’estimo
 🤟🏻	gest de t’estimo pell molt clara
 🤟🏼	gest de t’estimo pell bastant clara
 🤟🏽	gest de t’estimo pell morena
 🤟🏾	gest de t’estimo pell fosca
 🤟🏿	gest de t’estimo pell molt fosca
+🤠	cara amb barret de vaquer
+🤡	cara de pallasso
+🤢	cara de nàusees
+🤣	cara que es peta de riure
+🤤	cara que baveja
+🤥	cara de mentider
+🤦	persona amb la mà a la cara
 🤦‍♀	dona amb la mà a la cara
 🤦‍♂	home amb la mà a la cara
 🤦🏻	persona amb la mà a la cara pell molt clara
@@ -3006,31 +3059,46 @@ $textwords
 🤦🏿	persona amb la mà a la cara pell molt fosca
 🤦🏿‍♀	dona amb la mà a la cara pell molt fosca
 🤦🏿‍♂	home amb la mà a la cara pell molt fosca
+🤧	cara que esternuda
+🤨	cara amb una cella aixecada
+🤩	cara amb estrelles als ulls
+🤪	cara de bogeria
+🤫	cara que demana silenci
+🤬	cara amb símbols a la boca
+🤭	cara amb la mà sobre la boca
+🤮	cara que vomita
+🤯	cap que explota
+🤰	dona embarassada
 🤰🏻	dona embarassada pell molt clara
 🤰🏼	dona embarassada pell bastant clara
 🤰🏽	dona embarassada pell morena
 🤰🏾	dona embarassada pell fosca
 🤰🏿	dona embarassada pell molt fosca
+🤱	dona que alleta
 🤱🏻	dona que alleta pell molt clara
 🤱🏼	dona que alleta pell bastant clara
 🤱🏽	dona que alleta pell morena
 🤱🏾	dona que alleta pell fosca
 🤱🏿	dona que alleta pell molt fosca
+🤲	mans juntes amb els palmells cap amunt
 🤲🏻	mans juntes amb els palmells cap amunt pell molt clara
 🤲🏼	mans juntes amb els palmells cap amunt pell bastant clara
 🤲🏽	mans juntes amb els palmells cap amunt pell morena
 🤲🏾	mans juntes amb els palmells cap amunt pell fosca
 🤲🏿	mans juntes amb els palmells cap amunt pell molt fosca
+🤳	autofoto
 🤳🏻	autofoto pell molt clara
 🤳🏼	autofoto pell bastant clara
 🤳🏽	autofoto pell morena
 🤳🏾	autofoto pell fosca
 🤳🏿	autofoto pell molt fosca
+🤴	príncep
 🤴🏻	príncep pell molt clara
 🤴🏼	príncep pell bastant clara
 🤴🏽	príncep pell morena
 🤴🏾	príncep pell fosca
 🤴🏿	príncep pell molt fosca
+🤵	persona amb esmòquing
 🤵‍♀	dona amb esmòquing
 🤵‍♂	home amb esmòquing
 🤵🏻	persona amb esmòquing pell molt clara
@@ -3048,11 +3116,13 @@ $textwords
 🤵🏿	persona amb esmòquing pell molt fosca
 🤵🏿‍♀	dona amb esmòquing pell molt fosca
 🤵🏿‍♂	home amb esmòquing pell molt fosca
+🤶	mare Noel
 🤶🏻	mare Noel pell molt clara
 🤶🏼	mare Noel pell bastant clara
 🤶🏽	mare Noel pell morena
 🤶🏾	mare Noel pell fosca
 🤶🏿	mare Noel pell molt fosca
+🤷	persona que arronsa les espatlles
 🤷‍♀	dona que arronsa les espatlles
 🤷‍♂	home que arronsa les espatlles
 🤷🏻	persona que arronsa les espatlles pell molt clara
@@ -3070,6 +3140,7 @@ $textwords
 🤷🏿	persona que arronsa les espatlles pell molt fosca
 🤷🏿‍♀	dona que arronsa les espatlles pell molt fosca
 🤷🏿‍♂	home que arronsa les espatlles pell molt fosca
+🤸	persona que fa la roda
 🤸‍♀	dona que fa la roda
 🤸‍♂	home que fa la roda
 🤸🏻	persona que fa la roda pell molt clara
@@ -3087,6 +3158,7 @@ $textwords
 🤸🏿	persona que fa la roda pell molt fosca
 🤸🏿‍♀	dona que fa la roda pell molt fosca
 🤸🏿‍♂	home que fa la roda pell molt fosca
+🤹	persona que fa malabars
 🤹‍♀	malabarista dona
 🤹‍♂	malabarista home
 🤹🏻	persona que fa malabars pell molt clara
@@ -3104,6 +3176,8 @@ $textwords
 🤹🏿	persona que fa malabars pell molt fosca
 🤹🏿‍♀	malabarista dona pell molt fosca
 🤹🏿‍♂	malabarista home pell molt fosca
+🤺	persona que fa esgrima
+🤼	persones que lluiten
 🤼‍♀	jugadores de lluita
 🤼‍♂	jugadors de lluita
 🤼🏻	persones que lluiten pell molt clara
@@ -3121,6 +3195,7 @@ $textwords
 🤼🏿	persones que lluiten pell molt fosca
 🤼🏿‍♀	jugadores de lluita pell molt fosca
 🤼🏿‍♂	jugadors de lluita pell molt fosca
+🤽	persona que juga a waterpolo
 🤽‍♀	jugadora de waterpolo
 🤽‍♂	jugador de waterpolo
 🤽🏻	persona que juga a waterpolo pell molt clara
@@ -3138,6 +3213,7 @@ $textwords
 🤽🏿	persona que juga a waterpolo pell molt fosca
 🤽🏿‍♀	jugadora de waterpolo pell molt fosca
 🤽🏿‍♂	jugador de waterpolo pell molt fosca
+🤾	persona que juga a handbol
 🤾‍♀	jugadora d’handbol
 🤾‍♂	jugador d’handbol
 🤾🏻	persona que juga a handbol pell molt clara
@@ -3155,26 +3231,142 @@ $textwords
 🤾🏿	persona que juga a handbol pell molt fosca
 🤾🏿‍♀	jugadora d’handbol pell molt fosca
 🤾🏿‍♂	jugador d’handbol pell molt fosca
+🤿	ulleres de busseig
+🥀	rosa pansida
+🥁	tambor
+🥂	brindis
+🥃	got de licor
+🥄	cullera
+🥅	porteria
+🥇	medalla d’or
+🥈	medalla de plata
+🥉	medalla de bronze
+🥊	guant de boxa
+🥋	quimono d’arts marcials
+🥌	pedra de cúrling
+🥍	lacrosse
+🥎	pilota de softbol
+🥏	disc volador
+🥐	croissant
+🥑	alvocat
+🥒	cogombre
+🥓	bacó
+🥔	patata
+🥕	pastanaga
+🥖	baguet
+🥗	amanida
+🥘	paella
+🥙	durum
+🥚	ou
+🥛	got de llet
+🥜	cacauets
+🥝	kiwi
+🥞	creps americanes
+🥟	cresta xinesa
+🥠	galeta de la sort
+🥡	menjar per emportar
+🥢	bastonets xinesos
+🥣	bol amb cullera
+🥤	got amb canya
+🥥	coco
+🥦	bròcoli
+🥧	coca
+🥨	brètzel
+🥩	tall de carn
+🥪	entrepà
+🥫	llauna de conserva
+🥬	fulla verda
+🥭	mango
+🥮	pastisset de lluna
+🥯	bagel
+🥰	cara somrient amb 3 cors
+🥱	cara que badalla
+🥲	cara somrient amb una llàgrima
+🥳	cara festiva
+🥴	cara de mareig
+🥵	cara de calor
+🥶	cara de fred
+🥷	ninja
 🥷🏻	ninja pell molt clara
 🥷🏼	ninja pell bastant clara
 🥷🏽	ninja pell morena
 🥷🏾	ninja pell fosca
 🥷🏿	ninja pell molt fosca
+🥸	cara disfressada
+🥹	cara que s’aguanta les llàgrimes
+🥺	cara de súplica
+🥻	sari
+🥼	bata de laboratori
+🥽	ulleres de piscina
+🥾	bota de muntanya
+🥿	sabata plana
 🦀	cranc
 🦁	cara de lleó
 🦂	escorpí
 🦃	gall dindi
 🦄	unicorn
+🦅	àliga
+🦆	ànec
+🦇	ratapinyada
+🦈	tauró
+🦉	mussol
+🦊	guineu
+🦋	papallona
+🦌	cérvol
+🦍	goril·la
+🦎	llangardaix
+🦏	rinoceront
+🦐	gamba
+🦑	calamar
+🦒	girafa
+🦓	zebra
+🦔	eriçó
+🦕	sauròpode
+🦖	tiranosaure
+🦗	grill
+🦘	cangur
+🦙	llama
+🦚	paó
+🦛	hipopòtam
+🦜	lloro
+🦝	os rentador
+🦞	llagosta
+🦟	mosquit
+🦠	microbi
+🦡	teixó
+🦢	cigne
+🦣	mamut
+🦤	dodo
+🦥	peresós
+🦦	llúdria
+🦧	orangutan
+🦨	mofeta
+🦩	flamenc
+🦪	ostra
+🦫	castor
+🦬	bisó
+🦭	foca
+🦮	gos pigall
+🦯	bastó per a invidents
+🦰	cabells vermells
+🦱	cabells arrissats
+🦲	calvície
+🦳	cabells blancs
+🦴	os
+🦵	cama
 🦵🏻	cama pell molt clara
 🦵🏼	cama pell bastant clara
 🦵🏽	cama pell morena
 🦵🏾	cama pell fosca
 🦵🏿	cama pell molt fosca
+🦶	peu
 🦶🏻	peu pell molt clara
 🦶🏼	peu pell bastant clara
 🦶🏽	peu pell morena
 🦶🏾	peu pell fosca
 🦶🏿	peu pell molt fosca
+🦷	dent
+🦸	superheroi
 🦸‍♀	dona superheroïna
 🦸‍♂	home superheroi
 🦸🏻	superheroi pell molt clara
@@ -3192,6 +3384,7 @@ $textwords
 🦸🏿	superheroi pell molt fosca
 🦸🏿‍♀	dona superheroïna pell molt fosca
 🦸🏿‍♂	home superheroi pell molt fosca
+🦹	superdolent
 🦹‍♀	dona superdolenta
 🦹‍♂	home superdolent
 🦹🏻	superdolent pell molt clara
@@ -3209,12 +3402,31 @@ $textwords
 🦹🏿	superdolent pell molt fosca
 🦹🏿‍♀	dona superdolenta pell molt fosca
 🦹🏿‍♂	home superdolent pell molt fosca
+🦺	armilla salvavides
+🦻	orella amb audiòfon
 🦻🏻	orella amb audiòfon pell molt clara
 🦻🏼	orella amb audiòfon pell bastant clara
 🦻🏽	orella amb audiòfon pell morena
 🦻🏾	orella amb audiòfon pell fosca
 🦻🏿	orella amb audiòfon pell molt fosca
+🦼	cadira de rodes elèctrica
+🦽	cadira de rodes manual
+🦾	pròtesi de braç
+🦿	pròtesi de cama
 🧀	tall de formatge
+🧁	cupcake
+🧂	sal
+🧃	bric
+🧄	all
+🧅	ceba
+🧆	falàfel
+🧇	gofra
+🧈	mantega
+🧉	mate
+🧊	glaçó
+🧋	te amb bombolles
+🧌	trol
+🧍	persona dreta
 🧍‍♀	dona dreta
 🧍‍♂	home dret
 🧍🏻	persona dreta pell molt clara
@@ -3232,6 +3444,7 @@ $textwords
 🧍🏿	persona dreta pell molt fosca
 🧍🏿‍♀	dona dreta pell molt fosca
 🧍🏿‍♂	home dret pell molt fosca
+🧎	persona agenollada
 🧎‍➡	persona agenollada que mira a la dreta
 🧎‍♀	dona agenollada
 🧎‍♀‍➡	dona agenollada que mira a la dreta
@@ -3267,6 +3480,7 @@ $textwords
 🧎🏿‍♀‍➡	dona agenollada pell molt fosca i que mira a la dreta
 🧎🏿‍♂	home agenollat pell molt fosca
 🧎🏿‍♂‍➡	home agenollat pell molt fosca i que mira a la dreta
+🧏	persona sorda
 🧏‍♀	dona sorda
 🧏‍♂	home sord
 🧏🏻	persona sorda pell molt clara
@@ -3284,6 +3498,8 @@ $textwords
 🧏🏿	persona sorda pell molt fosca
 🧏🏿‍♀	dona sorda pell molt fosca
 🧏🏿‍♂	home sord pell molt fosca
+🧐	cara amb monocle
+🧑	persona
 🧑‍✈	pilot
 🧑‍⚕	professional de la salut
 🧑‍⚖	jutge
@@ -3573,16 +3789,19 @@ $textwords
 🧑‍🧒	família adult infant
 🧑‍🧒‍🧒	família adult infant infant
 🧑‍🩰	ballarí de ballet
+🧒	criatura
 🧒🏻	criatura pell molt clara
 🧒🏼	criatura pell bastant clara
 🧒🏽	criatura pell morena
 🧒🏾	criatura pell fosca
 🧒🏿	criatura pell molt fosca
+🧓	persona gran
 🧓🏻	persona gran pell molt clara
 🧓🏼	persona gran pell bastant clara
 🧓🏽	persona gran pell morena
 🧓🏾	persona gran pell fosca
 🧓🏿	persona gran pell molt fosca
+🧔	persona barba
 🧔‍♀	dona barba
 🧔‍♂	home barba
 🧔🏻	persona pell molt clara i barba
@@ -3600,11 +3819,13 @@ $textwords
 🧔🏿	persona pell molt fosca i barba
 🧔🏿‍♀	dona pell molt fosca i barba
 🧔🏿‍♂	home pell molt fosca i barba
+🧕	dona amb el cap cobert
 🧕🏻	dona amb el cap cobert pell molt clara
 🧕🏼	dona amb el cap cobert pell bastant clara
 🧕🏽	dona amb el cap cobert pell morena
 🧕🏾	dona amb el cap cobert pell fosca
 🧕🏿	dona amb el cap cobert pell molt fosca
+🧖	persona a la sauna
 🧖‍♀	dona a la sauna
 🧖‍♂	home a la sauna
 🧖🏻	persona a la sauna pell molt clara
@@ -3622,6 +3843,7 @@ $textwords
 🧖🏿	persona a la sauna pell molt fosca
 🧖🏿‍♀	dona a la sauna pell molt fosca
 🧖🏿‍♂	home a la sauna pell molt fosca
+🧗	persona que escala
 🧗‍♀	escaladora
 🧗‍♂	escalador
 🧗🏻	persona que escala pell molt clara
@@ -3639,6 +3861,7 @@ $textwords
 🧗🏿	persona que escala pell molt fosca
 🧗🏿‍♀	escaladora pell molt fosca
 🧗🏿‍♂	escalador pell molt fosca
+🧘	persona en la posició de lotus
 🧘‍♀	dona en la posició de lotus
 🧘‍♂	home en la posició de lotus
 🧘🏻	persona en la posició de lotus pell molt clara
@@ -3656,6 +3879,7 @@ $textwords
 🧘🏿	persona en la posició de lotus pell molt fosca
 🧘🏿‍♀	dona en la posició de lotus pell molt fosca
 🧘🏿‍♂	home en la posició de lotus pell molt fosca
+🧙	mag
 🧙‍♀	dona maga
 🧙‍♂	home mag
 🧙🏻	mag pell molt clara
@@ -3673,6 +3897,7 @@ $textwords
 🧙🏿	mag pell molt fosca
 🧙🏿‍♀	dona maga pell molt fosca
 🧙🏿‍♂	home mag pell molt fosca
+🧚	fada
 🧚‍♀	dona fada
 🧚‍♂	home fada
 🧚🏻	fada pell molt clara
@@ -3690,6 +3915,7 @@ $textwords
 🧚🏿	fada pell molt fosca
 🧚🏿‍♀	dona fada pell molt fosca
 🧚🏿‍♂	home fada pell molt fosca
+🧛	vampir
 🧛‍♀	dona vampir
 🧛‍♂	home vampir
 🧛🏻	vampir pell molt clara
@@ -3707,6 +3933,7 @@ $textwords
 🧛🏿	vampir pell molt fosca
 🧛🏿‍♀	dona vampir pell molt fosca
 🧛🏿‍♂	home vampir pell molt fosca
+🧜	persona sirena
 🧜‍♀	sirena
 🧜‍♂	home sirena
 🧜🏻	persona sirena pell molt clara
@@ -3724,6 +3951,7 @@ $textwords
 🧜🏿	persona sirena pell molt fosca
 🧜🏿‍♀	sirena pell molt fosca
 🧜🏿‍♂	home sirena pell molt fosca
+🧝	elf
 🧝‍♀	dona elfa
 🧝‍♂	home elf
 🧝🏻	elf pell molt clara
@@ -3741,30 +3969,183 @@ $textwords
 🧝🏿	elf pell molt fosca
 🧝🏿‍♀	dona elfa pell molt fosca
 🧝🏿‍♂	home elf pell molt fosca
+🧞	geni
 🧞‍♀	dona geni
 🧞‍♂	home geni
+🧟	zombi
 🧟‍♀	dona zombi
 🧟‍♂	home zombi
+🧠	cervell
+🧡	cor taronja
+🧢	gorra
+🧣	bufanda
+🧤	guants
+🧥	abric
+🧦	mitjons
+🧧	sobre vermell
+🧨	petard
+🧩	peces de trencaclosques
+🧪	tub d’assaig
+🧫	placa de Petri
+🧬	adn
+🧭	brúixola
+🧮	àbac
+🧯	extintor
+🧰	caixa d’eines
+🧱	totxo
+🧲	imant
+🧳	maleta
+🧴	ampolla de crema
+🧵	fil
+🧶	llana
+🧷	imperdible
+🧸	os de peluix
+🧹	escombra
+🧺	cistella
+🧻	rotlle de paper
+🧼	sabó
+🧽	esponja
+🧾	rebut
+🧿	nazar
+🩰	sabatilles de ballet
+🩱	banyador
+🩲	eslip
+🩳	pantalons curts
+🩴	xancleta de dit
+🩵	cor blau cel
+🩶	cor gris
+🩷	cor rosa
+🩸	gota de sang
+🩹	tireta
+🩺	estetoscopi
+🩻	radiografia
+🩼	crossa
+🪀	io-io
+🪁	estel
+🪂	paracaigudes
+🪃	bumerang
+🪄	vareta màgica
+🪅	pinyata
+🪆	nines russes
+🪇	maraques
+🪈	flauta
+🪉	arpa
+🪊	trombó
+🪋	meteorit
+🪌	goma d’esborrar
+🪍	caçapapallones
+🪎	bagul del tresor
+🪏	pala
+🪐	planeta amb anell
+🪑	cadira
+🪒	maquineta d’afaitar
+🪓	destral
+🪔	llum d’oli
+🪕	banjo
+🪖	casc militar
+🪗	acordió
+🪘	conga
+🪙	moneda
+🪚	xerrac
+🪛	tornavís
+🪜	escala de mà
+🪝	ham
+🪞	mirall
+🪟	finestra
+🪠	desembossador
+🪡	agulla de cosir
+🪢	nus
+🪣	cubell
+🪤	ratera
+🪥	raspall de dents
+🪦	làpida
+🪧	pancarta
+🪨	roca
+🪩	bola de miralls
+🪪	targeta d’identificació
+🪫	bateria baixa
+🪬	mà de Fàtima
+🪭	ventall
+🪮	pinta
+🪯	khanda
+🪰	mosca
+🪱	cuc
+🪲	escarabat
+🪳	panerola
+🪴	planta amb test
+🪵	llenya
+🪶	ploma
+🪷	lotus
+🪸	corall
+🪹	niu buit
+🪺	niu amb ous
+🪻	jacint
+🪼	medusa
+🪽	ala
+🪾	arbre sense fulles
+🪿	oca
+🫀	cor
+🫁	pulmons
+🫂	persones que s’abracen
+🫃	home embarassat
 🫃🏻	home embarassat pell molt clara
 🫃🏼	home embarassat pell bastant clara
 🫃🏽	home embarassat pell morena
 🫃🏾	home embarassat pell fosca
 🫃🏿	home embarassat pell molt fosca
+🫄	persona embarassada
 🫄🏻	persona embarassada pell molt clara
 🫄🏼	persona embarassada pell bastant clara
 🫄🏽	persona embarassada pell morena
 🫄🏾	persona embarassada pell fosca
 🫄🏿	persona embarassada pell molt fosca
+🫅	persona amb corona
 🫅🏻	persona amb corona pell molt clara
 🫅🏼	persona amb corona pell bastant clara
 🫅🏽	persona amb corona pell morena
 🫅🏾	persona amb corona pell fosca
 🫅🏿	persona amb corona pell molt fosca
+🫆	empremta dactilar
+🫈	criatura peluda
+🫌	papallona monarca
+🫍	orca
+🫎	ant
+🫏	ase
+🫐	nabius
+🫑	pebrot verd
+🫒	oliva
+🫓	pa de coca
+🫔	tamal
+🫕	fondue
+🫖	tetera
+🫗	got que aboca un líquid
+🫘	fesols
+🫙	pot
+🫚	arrel de gingebre
+🫛	beina de pèsol
+🫜	tubercle
+🫝	cogombret en vinagre
+🫟	esquitx
+🫠	cara que es desfà
+🫡	cara que saluda
+🫢	cara amb ulls oberts i mà sobre la boca
+🫣	cara tapada que espia amb un ull
+🫤	cara amb la boca en diagonal
+🫥	cara amb línia de punts
+🫦	boca que es mossega el llavi
+🫧	bombolles
+🫨	cara que tremola
+🫩	cara ullerosa
+🫪	cara distorsionada
+🫫	cara que s’esquerda
+🫯	núvol de baralla
+🫰	mà amb el dit índex i el polze creuats
 🫰🏻	mà amb el dit índex i el polze creuats pell molt clara
 🫰🏼	mà amb el dit índex i el polze creuats pell bastant clara
 🫰🏽	mà amb el dit índex i el polze creuats pell morena
 🫰🏾	mà amb el dit índex i el polze creuats pell fosca
 🫰🏿	mà amb el dit índex i el polze creuats pell molt fosca
+🫱	mà cap a la dreta
 🫱🏻	mà cap a la dreta pell molt clara
 🫱🏻‍🫲🏼	encaixada de mans pell molt clara i pell bastant clara
 🫱🏻‍🫲🏽	encaixada de mans pell molt clara i pell morena
@@ -3790,46 +4171,55 @@ $textwords
 🫱🏿‍🫲🏼	encaixada de mans pell molt fosca i pell bastant clara
 🫱🏿‍🫲🏽	encaixada de mans pell molt fosca i pell morena
 🫱🏿‍🫲🏾	encaixada de mans pell molt fosca i pell fosca
+🫲	mà cap a l’esquerra
 🫲🏻	mà cap a l’esquerra pell molt clara
 🫲🏼	mà cap a l’esquerra pell bastant clara
 🫲🏽	mà cap a l’esquerra pell morena
 🫲🏾	mà cap a l’esquerra pell fosca
 🫲🏿	mà cap a l’esquerra pell molt fosca
+🫳	mà amb el palmell cap avall
 🫳🏻	mà amb el palmell cap avall pell molt clara
 🫳🏼	mà amb el palmell cap avall pell bastant clara
 🫳🏽	mà amb el palmell cap avall pell morena
 🫳🏾	mà amb el palmell cap avall pell fosca
 🫳🏿	mà amb el palmell cap avall pell molt fosca
+🫴	mà amb el palmell cap amunt
 🫴🏻	mà amb el palmell cap amunt pell molt clara
 🫴🏼	mà amb el palmell cap amunt pell bastant clara
 🫴🏽	mà amb el palmell cap amunt pell morena
 🫴🏾	mà amb el palmell cap amunt pell fosca
 🫴🏿	mà amb el palmell cap amunt pell molt fosca
+🫵	índex que assenyala l’espectador
 🫵🏻	índex que assenyala l’espectador pell molt clara
 🫵🏼	índex que assenyala l’espectador pell bastant clara
 🫵🏽	índex que assenyala l’espectador pell morena
 🫵🏾	índex que assenyala l’espectador pell fosca
 🫵🏿	índex que assenyala l’espectador pell molt fosca
+🫶	mans que formen un cor
 🫶🏻	mans que formen un cor pell molt clara
 🫶🏼	mans que formen un cor pell bastant clara
 🫶🏽	mans que formen un cor pell morena
 🫶🏾	mans que formen un cor pell fosca
 🫶🏿	mans que formen un cor pell molt fosca
+🫷	mà que empeny cap a l’esquerra
 🫷🏻	mà que empeny cap a l’esquerra pell molt clara
 🫷🏼	mà que empeny cap a l’esquerra pell bastant clara
 🫷🏽	mà que empeny cap a l’esquerra pell morena
 🫷🏾	mà que empeny cap a l’esquerra pell fosca
 🫷🏿	mà que empeny cap a l’esquerra pell molt fosca
+🫸	mà que empeny cap a la dreta
 🫸🏻	mà que empeny cap a la dreta pell molt clara
 🫸🏼	mà que empeny cap a la dreta pell bastant clara
 🫸🏽	mà que empeny cap a la dreta pell morena
 🫸🏾	mà que empeny cap a la dreta pell fosca
 🫸🏿	mà que empeny cap a la dreta pell molt fosca
+🫹	polze cap a l’esquerra
 🫹🏻	polze cap a l’esquerra pell molt clara
 🫹🏼	polze cap a l’esquerra pell bastant clara
 🫹🏽	polze cap a l’esquerra pell morena
 🫹🏾	polze cap a l’esquerra pell fosca
 🫹🏿	polze cap a l’esquerra pell molt fosca
+🫺	polze cap a la dreta
 🫺🏻	polze cap a la dreta pell molt clara
 🫺🏼	polze cap a la dreta pell bastant clara
 🫺🏽	polze cap a la dreta pell morena

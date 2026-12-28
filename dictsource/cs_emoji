@@ -2495,6 +2495,7 @@ $textwords
 🕷	pavouk
 🕸	pavučina
 🕹	joystick
+🕺	tanečník
 🕺🏻	tanečník světlý odstín pleti
 🕺🏼	tanečník středně světlý odstín pleti
 🕺🏽	tanečník střední odstín pleti
@@ -2523,6 +2524,7 @@ $textwords
 🖖🏽	vulkánský pozdrav střední odstín pleti
 🖖🏾	vulkánský pozdrav středně tmavý odstín pleti
 🖖🏿	vulkánský pozdrav tmavý odstín pleti
+🖤	černé srdce
 🖥	počítač
 🖨	tiskárna
 🖱	počítačová myš
@@ -2917,6 +2919,17 @@ $textwords
 🛎	portýrský zvonek
 🛏	postel
 🛐	modlitebna
+🛑	značka stop
+🛒	nákupní vozík
+🛕	hinduistický chrám
+🛖	chýše
+🛗	výtah
+🛘	sesuv půdy
+🛙	maják
+🛜	bezdrátové připojení
+🛝	dětská skluzavka
+🛞	kolo
+🛟	záchranný kruh
 🛠	kladivo a maticový klíč
 🛡	štít
 🛢	barel
@@ -2928,11 +2941,37 @@ $textwords
 🛬	přistávající letadlo
 🛰	satelit
 🛳	zaoceánská loď
+🛴	koloběžka
+🛵	skútr
+🛶	kánoe
+🛷	sáňky
+🛸	létající talíř
+🛹	skateboard
+🛺	autorikša
+🛻	pickup
+🛼	kolečková brusle
+🟠	oranžový kroužek
+🟡	žlutý kroužek
+🟢	zelený kroužek
+🟣	fialový kroužek
+🟤	hnědý kroužek
+🟥	červený čtvereček
+🟦	modrý čtvereček
+🟧	oranžový čtvereček
+🟨	žlutý čtvereček
+🟩	zelený čtvereček
+🟪	fialový čtvereček
+🟫	hnědý čtvereček
+🟰	tučný znak rovnosti
+🤌	špetka z pěti prstů
 🤌🏻	špetka z pěti prstů světlý odstín pleti
 🤌🏼	špetka z pěti prstů středně světlý odstín pleti
 🤌🏽	špetka z pěti prstů střední odstín pleti
 🤌🏾	špetka z pěti prstů středně tmavý odstín pleti
 🤌🏿	špetka z pěti prstů tmavý odstín pleti
+🤍	bílé srdce
+🤎	hnědé srdce
+🤏	gesto „málo“
 🤏🏻	gesto „málo“ světlý odstín pleti
 🤏🏼	gesto „málo“ středně světlý odstín pleti
 🤏🏽	gesto „málo“ střední odstín pleti
@@ -2952,41 +2991,55 @@ $textwords
 🤘🏽	gesto parohů střední odstín pleti
 🤘🏾	gesto parohů středně tmavý odstín pleti
 🤘🏿	gesto parohů tmavý odstín pleti
+🤙	gesto „zavolej mi“
 🤙🏻	gesto „zavolej mi“ světlý odstín pleti
 🤙🏼	gesto „zavolej mi“ středně světlý odstín pleti
 🤙🏽	gesto „zavolej mi“ střední odstín pleti
 🤙🏾	gesto „zavolej mi“ středně tmavý odstín pleti
 🤙🏿	gesto „zavolej mi“ tmavý odstín pleti
+🤚	hřbet zvednuté ruky
 🤚🏻	hřbet zvednuté ruky světlý odstín pleti
 🤚🏼	hřbet zvednuté ruky středně světlý odstín pleti
 🤚🏽	hřbet zvednuté ruky střední odstín pleti
 🤚🏾	hřbet zvednuté ruky středně tmavý odstín pleti
 🤚🏿	hřbet zvednuté ruky tmavý odstín pleti
+🤛	pěst mířící doleva
 🤛🏻	pěst mířící doleva světlý odstín pleti
 🤛🏼	pěst mířící doleva středně světlý odstín pleti
 🤛🏽	pěst mířící doleva střední odstín pleti
 🤛🏾	pěst mířící doleva středně tmavý odstín pleti
 🤛🏿	pěst mířící doleva tmavý odstín pleti
+🤜	pěst mířící doprava
 🤜🏻	pěst mířící doprava světlý odstín pleti
 🤜🏼	pěst mířící doprava středně světlý odstín pleti
 🤜🏽	pěst mířící doprava střední odstín pleti
 🤜🏾	pěst mířící doprava středně tmavý odstín pleti
 🤜🏿	pěst mířící doprava tmavý odstín pleti
+🤝	stisk rukou
 🤝🏻	stisk rukou světlý odstín pleti
 🤝🏼	stisk rukou středně světlý odstín pleti
 🤝🏽	stisk rukou střední odstín pleti
 🤝🏾	stisk rukou středně tmavý odstín pleti
 🤝🏿	stisk rukou tmavý odstín pleti
+🤞	zkřížené prsty
 🤞🏻	zkřížené prsty světlý odstín pleti
 🤞🏼	zkřížené prsty středně světlý odstín pleti
 🤞🏽	zkřížené prsty střední odstín pleti
 🤞🏾	zkřížené prsty středně tmavý odstín pleti
 🤞🏿	zkřížené prsty tmavý odstín pleti
+🤟	gesto „miluji tě“
 🤟🏻	gesto „miluji tě“ světlý odstín pleti
 🤟🏼	gesto „miluji tě“ středně světlý odstín pleti
 🤟🏽	gesto „miluji tě“ střední odstín pleti
 🤟🏾	gesto „miluji tě“ středně tmavý odstín pleti
 🤟🏿	gesto „miluji tě“ tmavý odstín pleti
+🤠	obličej s kovbojským kloboukem
+🤡	klaunský obličej
+🤢	obličej se znechuceným výrazem
+🤣	obličej válející se smíchy
+🤤	slintající obličej
+🤥	obličej lháře
+🤦	osoba chytající se za hlavu
 🤦‍♀	žena chytající se za hlavu
 🤦‍♂	muž chytající se za hlavu
 🤦🏻	osoba chytající se za hlavu světlý odstín pleti
@@ -3004,31 +3057,46 @@ $textwords
 🤦🏿	osoba chytající se za hlavu tmavý odstín pleti
 🤦🏿‍♀	žena chytající se za hlavu tmavý odstín pleti
 🤦🏿‍♂	muž chytající se za hlavu tmavý odstín pleti
+🤧	kýchající obličej
+🤨	obličej se zvednutým obočím
+🤩	obličej s hvězdami v očích
+🤪	šílený obličej
+🤫	obličej s prstem na puse
+🤬	obličej se symboly na puse
+🤭	obličej s dlaní před pusou
+🤮	zvracející obličej
+🤯	explodující hlava
+🤰	těhotná žena
 🤰🏻	těhotná žena světlý odstín pleti
 🤰🏼	těhotná žena středně světlý odstín pleti
 🤰🏽	těhotná žena střední odstín pleti
 🤰🏾	těhotná žena středně tmavý odstín pleti
 🤰🏿	těhotná žena tmavý odstín pleti
+🤱	kojení
 🤱🏻	kojení světlý odstín pleti
 🤱🏼	kojení středně světlý odstín pleti
 🤱🏽	kojení střední odstín pleti
 🤱🏾	kojení středně tmavý odstín pleti
 🤱🏿	kojení tmavý odstín pleti
+🤲	zdvižené dlaně vedle sebe
 🤲🏻	zdvižené dlaně vedle sebe světlý odstín pleti
 🤲🏼	zdvižené dlaně vedle sebe středně světlý odstín pleti
 🤲🏽	zdvižené dlaně vedle sebe střední odstín pleti
 🤲🏾	zdvižené dlaně vedle sebe středně tmavý odstín pleti
 🤲🏿	zdvižené dlaně vedle sebe tmavý odstín pleti
+🤳	selfie
 🤳🏻	selfie světlý odstín pleti
 🤳🏼	selfie středně světlý odstín pleti
 🤳🏽	selfie střední odstín pleti
 🤳🏾	selfie středně tmavý odstín pleti
 🤳🏿	selfie tmavý odstín pleti
+🤴	princ
 🤴🏻	princ světlý odstín pleti
 🤴🏼	princ středně světlý odstín pleti
 🤴🏽	princ střední odstín pleti
 🤴🏾	princ středně tmavý odstín pleti
 🤴🏿	princ tmavý odstín pleti
+🤵	osoba ve smokingu
 🤵‍♀	žena ve smokingu
 🤵‍♂	muž ve smokingu
 🤵🏻	osoba ve smokingu světlý odstín pleti
@@ -3046,11 +3114,13 @@ $textwords
 🤵🏿	osoba ve smokingu tmavý odstín pleti
 🤵🏿‍♀	žena ve smokingu tmavý odstín pleti
 🤵🏿‍♂	muž ve smokingu tmavý odstín pleti
+🤶	Santa Clausová
 🤶🏻	Santa Clausová světlý odstín pleti
 🤶🏼	Santa Clausová středně světlý odstín pleti
 🤶🏽	Santa Clausová střední odstín pleti
 🤶🏾	Santa Clausová středně tmavý odstín pleti
 🤶🏿	Santa Clausová tmavý odstín pleti
+🤷	osoba krčící rameny
 🤷‍♀	žena krčící rameny
 🤷‍♂	muž krčící rameny
 🤷🏻	osoba krčící rameny světlý odstín pleti
@@ -3068,6 +3138,7 @@ $textwords
 🤷🏿	osoba krčící rameny tmavý odstín pleti
 🤷🏿‍♀	žena krčící rameny tmavý odstín pleti
 🤷🏿‍♂	muž krčící rameny tmavý odstín pleti
+🤸	osoba dělající přemet stranou
 🤸‍♀	žena dělající přemet stranou
 🤸‍♂	muž dělající přemet stranou
 🤸🏻	osoba dělající přemet stranou světlý odstín pleti
@@ -3085,6 +3156,7 @@ $textwords
 🤸🏿	osoba dělající přemet stranou tmavý odstín pleti
 🤸🏿‍♀	žena dělající přemet stranou tmavý odstín pleti
 🤸🏿‍♂	muž dělající přemet stranou tmavý odstín pleti
+🤹	žonglující osoba
 🤹‍♀	žonglérka
 🤹‍♂	žonglér
 🤹🏻	žonglující osoba světlý odstín pleti
@@ -3102,6 +3174,8 @@ $textwords
 🤹🏿	žonglující osoba tmavý odstín pleti
 🤹🏿‍♀	žonglérka tmavý odstín pleti
 🤹🏿‍♂	žonglér tmavý odstín pleti
+🤺	šermíř
+🤼	zápasící dvojice
 🤼‍♀	zápasící ženy
 🤼‍♂	zápasící muži
 🤼🏻	zápasící dvojice světlý odstín pleti
@@ -3119,6 +3193,7 @@ $textwords
 🤼🏿	zápasící dvojice tmavý odstín pleti
 🤼🏿‍♀	zápasící ženy tmavý odstín pleti
 🤼🏿‍♂	zápasící muži tmavý odstín pleti
+🤽	osoba hrající vodní pólo
 🤽‍♀	hráčka vodního póla
 🤽‍♂	hráč vodního póla
 🤽🏻	osoba hrající vodní pólo světlý odstín pleti
@@ -3136,6 +3211,7 @@ $textwords
 🤽🏿	osoba hrající vodní pólo tmavý odstín pleti
 🤽🏿‍♀	hráčka vodního póla tmavý odstín pleti
 🤽🏿‍♂	hráč vodního póla tmavý odstín pleti
+🤾	osoba hrající házenou
 🤾‍♀	házenkářka
 🤾‍♂	házenkář
 🤾🏻	osoba hrající házenou světlý odstín pleti
@@ -3153,26 +3229,142 @@ $textwords
 🤾🏿	osoba hrající házenou tmavý odstín pleti
 🤾🏿‍♀	házenkářka tmavý odstín pleti
 🤾🏿‍♂	házenkář tmavý odstín pleti
+🤿	potápěčská maska
+🥀	zvadlá květina
+🥁	buben
+🥂	cinkající sklenice
+🥃	sklenice whisky
+🥄	lžíce
+🥅	sportovní branka
+🥇	medaile za 1 místo
+🥈	medaile za 2 místo
+🥉	medaile za 3 místo
+🥊	boxerská rukavice
+🥋	sportovní kimono
+🥌	curlingový kámen
+🥍	lakros
+🥎	softballový míček
+🥏	frisbee
+🥐	croissant
+🥑	avokádo
+🥒	okurka
+🥓	slanina
+🥔	brambor
+🥕	mrkev
+🥖	bageta
+🥗	salát
+🥘	mělký rendlík s jídlem
+🥙	plněná pita
+🥚	vejce
+🥛	sklenice mléka
+🥜	arašídy
+🥝	kiwi
+🥞	palačinky
+🥟	piroh
+🥠	čínský koláček štěstí
+🥡	krabice na jídlo
+🥢	jídelní hůlky
+🥣	miska se lžící
+🥤	pohárek s brčkem
+🥥	kokos
+🥦	brokolice
+🥧	koláč
+🥨	preclík
+🥩	plátek masa
+🥪	sendvič
+🥫	jídlo v plechovce
+🥬	salátové listy
+🥭	mango
+🥮	měsíční koláč
+🥯	bagel
+🥰	usmívající se obličej se třemi srdíčky
+🥱	zívající obličej
+🥲	usmívající se obličej se slzou
+🥳	oslavující obličej
+🥴	zpitomělý obličej
+🥵	rozpálený obličej
+🥶	zmrzlý obličej
+🥷	nindža
 🥷🏻	nindža světlý odstín pleti
 🥷🏼	nindža středně světlý odstín pleti
 🥷🏽	nindža střední odstín pleti
 🥷🏾	nindža středně tmavý odstín pleti
 🥷🏿	nindža tmavý odstín pleti
+🥸	obličej v přestrojení
+🥹	obličej se slzami na krajíčku
+🥺	prosebný obličej
+🥻	sárí
+🥼	laboratorní plášť
+🥽	ochranné brýle
+🥾	pohorka
+🥿	střevíček bez podpatku
 🦀	krab
 🦁	hlava lva
 🦂	škorpion
 🦃	krocan
 🦄	hlava jednorožce
+🦅	orel
+🦆	kachna
+🦇	netopýr
+🦈	žralok
+🦉	sova
+🦊	hlava lišky
+🦋	motýl
+🦌	jelen
+🦍	gorila
+🦎	ještěrka
+🦏	nosorožec
+🦐	kreveta
+🦑	oliheň
+🦒	žirafa
+🦓	zebra
+🦔	ježek
+🦕	brontosaurus
+🦖	tyranosaurus rex
+🦗	cvrček
+🦘	klokan
+🦙	lama
+🦚	páv
+🦛	hroch
+🦜	papoušek
+🦝	mýval
+🦞	humr
+🦟	komár
+🦠	mikrob
+🦡	jezevec
+🦢	labuť
+🦣	mamut
+🦤	dodo
+🦥	lenochod
+🦦	vydra
+🦧	orangutan
+🦨	skunk
+🦩	plameňák
+🦪	ústřice
+🦫	bobr
+🦬	bizon
+🦭	tuleň
+🦮	vodicí pes
+🦯	slepecká hůl
+🦰	zrzavé vlasy
+🦱	kudrnaté vlasy
+🦲	bez vlasů
+🦳	bílé vlasy
+🦴	kost
+🦵	noha
 🦵🏻	noha světlý odstín pleti
 🦵🏼	noha středně světlý odstín pleti
 🦵🏽	noha střední odstín pleti
 🦵🏾	noha středně tmavý odstín pleti
 🦵🏿	noha tmavý odstín pleti
+🦶	chodidlo
 🦶🏻	chodidlo světlý odstín pleti
 🦶🏼	chodidlo středně světlý odstín pleti
 🦶🏽	chodidlo střední odstín pleti
 🦶🏾	chodidlo středně tmavý odstín pleti
 🦶🏿	chodidlo tmavý odstín pleti
+🦷	zub
+🦸	superhrdinská postava
 🦸‍♀	superhrdinka
 🦸‍♂	superhrdina
 🦸🏻	superhrdinská postava světlý odstín pleti
@@ -3190,6 +3382,7 @@ $textwords
 🦸🏿	superhrdinská postava tmavý odstín pleti
 🦸🏿‍♀	superhrdinka tmavý odstín pleti
 🦸🏿‍♂	superhrdina tmavý odstín pleti
+🦹	superzločinec
 🦹‍♀	superpadouška
 🦹‍♂	superpadouch
 🦹🏻	superzločinec světlý odstín pleti
@@ -3207,12 +3400,31 @@ $textwords
 🦹🏿	superzločinec tmavý odstín pleti
 🦹🏿‍♀	superpadouška tmavý odstín pleti
 🦹🏿‍♂	superpadouch tmavý odstín pleti
+🦺	bezpečnostní vesta
+🦻	ucho s naslouchátkem
 🦻🏻	ucho s naslouchátkem světlý odstín pleti
 🦻🏼	ucho s naslouchátkem středně světlý odstín pleti
 🦻🏽	ucho s naslouchátkem střední odstín pleti
 🦻🏾	ucho s naslouchátkem středně tmavý odstín pleti
 🦻🏿	ucho s naslouchátkem tmavý odstín pleti
+🦼	elektrický invalidní vozík
+🦽	mechanický invalidní vozík
+🦾	mechanická paže
+🦿	mechanická noha
 🧀	klínek sýra
+🧁	košíček
+🧂	sůl
+🧃	nápoj v krabičce
+🧄	česnek
+🧅	cibule
+🧆	falafel
+🧇	vafle
+🧈	máslo
+🧉	maté
+🧊	kostka ledu
+🧋	bublinkový čaj
+🧌	troll
+🧍	stojící osoba
 🧍‍♀	stojící žena
 🧍‍♂	stojící muž
 🧍🏻	stojící osoba světlý odstín pleti
@@ -3230,6 +3442,7 @@ $textwords
 🧍🏿	stojící osoba tmavý odstín pleti
 🧍🏿‍♀	stojící žena tmavý odstín pleti
 🧍🏿‍♂	stojící muž tmavý odstín pleti
+🧎	klečící osoba
 🧎‍➡	klečící osoba – směr doprava
 🧎‍♀	klečící žena
 🧎‍♀‍➡	klečící žena – směr doprava
@@ -3265,6 +3478,7 @@ $textwords
 🧎🏿‍♀‍➡	klečící žena tmavý odstín pleti – směr doprava
 🧎🏿‍♂	klečící muž tmavý odstín pleti
 🧎🏿‍♂‍➡	klečící muž tmavý odstín pleti – směr doprava
+🧏	hluchá osoba
 🧏‍♀	hluchá žena
 🧏‍♂	hluchý muž
 🧏🏻	hluchá osoba světlý odstín pleti
@@ -3282,6 +3496,8 @@ $textwords
 🧏🏿	hluchá osoba tmavý odstín pleti
 🧏🏿‍♀	hluchá žena tmavý odstín pleti
 🧏🏿‍♂	hluchý muž tmavý odstín pleti
+🧐	obličej s brýlovým monoklem
+🧑	dospělý člověk
 🧑‍✈	pilot/pilotka
 🧑‍⚕	zdravotník/zdravotnice
 🧑‍⚖	soudce/soudkyně
@@ -3571,16 +3787,19 @@ $textwords
 🧑‍🧒	rodina dospělý dítě
 🧑‍🧒‍🧒	rodina dospělý dítě dítě
 🧑‍🩰	baletní tanečník
+🧒	dítě
 🧒🏻	dítě světlý odstín pleti
 🧒🏼	dítě středně světlý odstín pleti
 🧒🏽	dítě střední odstín pleti
 🧒🏾	dítě středně tmavý odstín pleti
 🧒🏿	dítě tmavý odstín pleti
+🧓	starší dospělý člověk
 🧓🏻	starší dospělý člověk světlý odstín pleti
 🧓🏼	starší dospělý člověk středně světlý odstín pleti
 🧓🏽	starší dospělý člověk střední odstín pleti
 🧓🏾	starší dospělý člověk středně tmavý odstín pleti
 🧓🏿	starší dospělý člověk tmavý odstín pleti
+🧔	osoba s plnovousem
 🧔‍♀	žena s plnovousem
 🧔‍♂	muž s plnovousem
 🧔🏻	osoba s plnovousem světlý odstín pleti
@@ -3598,11 +3817,13 @@ $textwords
 🧔🏿	osoba s plnovousem tmavý odstín pleti
 🧔🏿‍♀	žena s plnovousem tmavý odstín pleti
 🧔🏿‍♂	muž s plnovousem tmavý odstín pleti
+🧕	žena v šátku
 🧕🏻	žena v šátku světlý odstín pleti
 🧕🏼	žena v šátku středně světlý odstín pleti
 🧕🏽	žena v šátku střední odstín pleti
 🧕🏾	žena v šátku středně tmavý odstín pleti
 🧕🏿	žena v šátku tmavý odstín pleti
+🧖	osoba v sauně
 🧖‍♀	žena v sauně
 🧖‍♂	muž v sauně
 🧖🏻	osoba v sauně světlý odstín pleti
@@ -3620,6 +3841,7 @@ $textwords
 🧖🏿	osoba v sauně tmavý odstín pleti
 🧖🏿‍♀	žena v sauně tmavý odstín pleti
 🧖🏿‍♂	muž v sauně tmavý odstín pleti
+🧗	lezec
 🧗‍♀	horolezkyně
 🧗‍♂	horolezec
 🧗🏻	lezec světlý odstín pleti
@@ -3637,6 +3859,7 @@ $textwords
 🧗🏿	lezec tmavý odstín pleti
 🧗🏿‍♀	horolezkyně tmavý odstín pleti
 🧗🏿‍♂	horolezec tmavý odstín pleti
+🧘	osoba v lotosovém sedu
 🧘‍♀	žena v lotosovém sedu
 🧘‍♂	muž v lotosovém sedu
 🧘🏻	osoba v lotosovém sedu světlý odstín pleti
@@ -3654,6 +3877,7 @@ $textwords
 🧘🏿	osoba v lotosovém sedu tmavý odstín pleti
 🧘🏿‍♀	žena v lotosovém sedu tmavý odstín pleti
 🧘🏿‍♂	muž v lotosovém sedu tmavý odstín pleti
+🧙	mág
 🧙‍♀	čarodějka
 🧙‍♂	čaroděj
 🧙🏻	mág světlý odstín pleti
@@ -3671,6 +3895,7 @@ $textwords
 🧙🏿	mág tmavý odstín pleti
 🧙🏿‍♀	čarodějka tmavý odstín pleti
 🧙🏿‍♂	čaroděj tmavý odstín pleti
+🧚	víla
 🧚‍♀	okřídlená víla
 🧚‍♂	okřídlený skřítek
 🧚🏻	víla světlý odstín pleti
@@ -3688,6 +3913,7 @@ $textwords
 🧚🏿	víla tmavý odstín pleti
 🧚🏿‍♀	okřídlená víla tmavý odstín pleti
 🧚🏿‍♂	okřídlený skřítek tmavý odstín pleti
+🧛	obličej upíra
 🧛‍♀	upírka
 🧛‍♂	upír
 🧛🏻	obličej upíra světlý odstín pleti
@@ -3705,6 +3931,7 @@ $textwords
 🧛🏿	obličej upíra tmavý odstín pleti
 🧛🏿‍♀	upírka tmavý odstín pleti
 🧛🏿‍♂	upír tmavý odstín pleti
+🧜	mořská bytost
 🧜‍♀	mořská panna
 🧜‍♂	mořský muž
 🧜🏻	mořská bytost světlý odstín pleti
@@ -3722,6 +3949,7 @@ $textwords
 🧜🏿	mořská bytost tmavý odstín pleti
 🧜🏿‍♀	mořská panna tmavý odstín pleti
 🧜🏿‍♂	mořský muž tmavý odstín pleti
+🧝	obličej elfa
 🧝‍♀	elfka
 🧝‍♂	elf
 🧝🏻	obličej elfa světlý odstín pleti
@@ -3739,30 +3967,183 @@ $textwords
 🧝🏿	obličej elfa tmavý odstín pleti
 🧝🏿‍♀	elfka tmavý odstín pleti
 🧝🏿‍♂	elf tmavý odstín pleti
+🧞	duch z lahve
 🧞‍♀	džinka
 🧞‍♂	džin
+🧟	zombie
 🧟‍♀	nemrtvá žena
 🧟‍♂	nemrtvý muž
+🧠	mozek
+🧡	oranžové srdce
+🧢	kšiltovka
+🧣	šála
+🧤	rukavice
+🧥	kabát
+🧦	ponožky
+🧧	červená obálka
+🧨	petarda
+🧩	puzzle
+🧪	zkumavka
+🧫	Petriho miska
+🧬	DNA
+🧭	kompas
+🧮	počitadlo
+🧯	hasicí přístroj
+🧰	box na nářadí
+🧱	cihly
+🧲	magnet
+🧳	cestovní kufr
+🧴	láhev na kosmetiku
+🧵	cívka nití
+🧶	klubíčko
+🧷	spínací špendlík
+🧸	medvídek
+🧹	koště
+🧺	koš
+🧻	role papíru
+🧼	mýdlo
+🧽	mycí houba
+🧾	účtenka
+🧿	amulet nazar
+🩰	baletní piškoty
+🩱	jednodílné plavky
+🩲	pánské plavky
+🩳	šortky
+🩴	žabka
+🩵	světlemodré srdce
+🩶	šedé srdce
+🩷	růžové srdce
+🩸	kapka krve
+🩹	náplast
+🩺	stetoskop
+🩻	rentgen
+🩼	berle
+🪀	jojo
+🪁	papírový drak
+🪂	padák
+🪃	bumerang
+🪄	kouzelná hůlka
+🪅	piñata
+🪆	matrjoška
+🪇	rumbakoule
+🪈	flétna
+🪉	harfa
+🪊	pozoun
+🪋	meteorit
+🪌	guma
+🪍	podběrák
+🪎	truhla s pokladem
+🪏	lopata
+🪐	planeta s prstencem
+🪑	židle
+🪒	břitva
+🪓	sekera
+🪔	indická olejová lampa
+🪕	banjo
+🪖	vojenská přilba
+🪗	akordeon
+🪘	protáhlý buben
+🪙	mince
+🪚	ruční pila
+🪛	šroubovák
+🪜	žebřík
+🪝	hák
+🪞	zrcadlo
+🪟	okno
+🪠	zvon na WC
+🪡	šicí jehla
+🪢	uzel
+🪣	kbelík
+🪤	pastička na myši
+🪥	zubní kartáček
+🪦	náhrobek
+🪧	cedule
+🪨	kámen
+🪩	zrcadlová koule
+🪪	průkaz
+🪫	slabá baterie
+🪬	hamsa
+🪭	vějíř
+🪮	hřeben na kudrnaté vlasy
+🪯	khanda
+🪰	moucha
+🪱	červ
+🪲	brouk
+🪳	šváb
+🪴	květina v květináči
+🪵	dřevo
+🪶	pírko
+🪷	lotos
+🪸	korál
+🪹	prázdné hnízdo
+🪺	hnízdo s vejci
+🪻	hyacint
+🪼	medúza
+🪽	křídlo
+🪾	strom bez listí
+🪿	husa
+🫀	srdeční orgán
+🫁	plíce
+🫂	objímající se lidé
+🫃	těhotný muž
 🫃🏻	těhotný muž světlý odstín pleti
 🫃🏼	těhotný muž středně světlý odstín pleti
 🫃🏽	těhotný muž střední odstín pleti
 🫃🏾	těhotný muž středně tmavý odstín pleti
 🫃🏿	těhotný muž tmavý odstín pleti
+🫄	těhotná osoba
 🫄🏻	těhotná osoba světlý odstín pleti
 🫄🏼	těhotná osoba středně světlý odstín pleti
 🫄🏽	těhotná osoba střední odstín pleti
 🫄🏾	těhotná osoba středně tmavý odstín pleti
 🫄🏿	těhotná osoba tmavý odstín pleti
+🫅	člověk s korunou na hlavě
 🫅🏻	člověk s korunou na hlavě světlý odstín pleti
 🫅🏼	člověk s korunou na hlavě středně světlý odstín pleti
 🫅🏽	člověk s korunou na hlavě střední odstín pleti
 🫅🏾	člověk s korunou na hlavě středně tmavý odstín pleti
 🫅🏿	člověk s korunou na hlavě tmavý odstín pleti
+🫆	otisk prstu
+🫈	chlupatý tvor
+🫌	motýl monarcha
+🫍	kosatka
+🫎	los
+🫏	osel
+🫐	borůvky
+🫑	paprika
+🫒	oliva
+🫓	chlebová placka
+🫔	tamale
+🫕	fondue
+🫖	čajová konvice
+🫗	vylévání tekutiny
+🫘	fazole
+🫙	dóza
+🫚	zázvor
+🫛	hrachový lusk
+🫜	kořenová zelenina
+🫝	nakládačka
+🫟	skvrna
+🫠	tající obličej
+🫡	salutující obličej
+🫢	obličej s otevřenýma očima a dlaní před pusou
+🫣	obličej vykukující jedním okem
+🫤	obličej s pusou našikmo
+🫥	obličej s tečkovaným obrysem
+🫦	skousnutý ret
+🫧	bubliny
+🫨	třesoucí se obličej
+🫩	obličej s kruhy pod očima
+🫪	pokřivený obličej
+🫫	praskající obličej
+🫯	oblak sršící hádkou
+🫰	ruka se zkříženým palcem a ukazováčkem
 🫰🏻	ruka se zkříženým palcem a ukazováčkem světlý odstín pleti
 🫰🏼	ruka se zkříženým palcem a ukazováčkem středně světlý odstín pleti
 🫰🏽	ruka se zkříženým palcem a ukazováčkem střední odstín pleti
 🫰🏾	ruka se zkříženým palcem a ukazováčkem středně tmavý odstín pleti
 🫰🏿	ruka se zkříženým palcem a ukazováčkem tmavý odstín pleti
+🫱	ruka otočená doprava
 🫱🏻	ruka otočená doprava světlý odstín pleti
 🫱🏻‍🫲🏼	stisk rukou světlý odstín pleti středně světlý odstín pleti
 🫱🏻‍🫲🏽	stisk rukou světlý odstín pleti střední odstín pleti
@@ -3788,46 +4169,55 @@ $textwords
 🫱🏿‍🫲🏼	stisk rukou tmavý odstín pleti středně světlý odstín pleti
 🫱🏿‍🫲🏽	stisk rukou tmavý odstín pleti střední odstín pleti
 🫱🏿‍🫲🏾	stisk rukou tmavý odstín pleti středně tmavý odstín pleti
+🫲	ruka otočená doleva
 🫲🏻	ruka otočená doleva světlý odstín pleti
 🫲🏼	ruka otočená doleva středně světlý odstín pleti
 🫲🏽	ruka otočená doleva střední odstín pleti
 🫲🏾	ruka otočená doleva středně tmavý odstín pleti
 🫲🏿	ruka otočená doleva tmavý odstín pleti
+🫳	ruka otočená dlaní dolů
 🫳🏻	ruka otočená dlaní dolů světlý odstín pleti
 🫳🏼	ruka otočená dlaní dolů středně světlý odstín pleti
 🫳🏽	ruka otočená dlaní dolů střední odstín pleti
 🫳🏾	ruka otočená dlaní dolů středně tmavý odstín pleti
 🫳🏿	ruka otočená dlaní dolů tmavý odstín pleti
+🫴	ruka otočená dlaní vzhůru
 🫴🏻	ruka otočená dlaní vzhůru světlý odstín pleti
 🫴🏼	ruka otočená dlaní vzhůru středně světlý odstín pleti
 🫴🏽	ruka otočená dlaní vzhůru střední odstín pleti
 🫴🏾	ruka otočená dlaní vzhůru středně tmavý odstín pleti
 🫴🏿	ruka otočená dlaní vzhůru tmavý odstín pleti
+🫵	ukazováček namířený na diváka
 🫵🏻	ukazováček namířený na diváka světlý odstín pleti
 🫵🏼	ukazováček namířený na diváka středně světlý odstín pleti
 🫵🏽	ukazováček namířený na diváka střední odstín pleti
 🫵🏾	ukazováček namířený na diváka středně tmavý odstín pleti
 🫵🏿	ukazováček namířený na diváka tmavý odstín pleti
+🫶	ruce spojené do tvaru srdce
 🫶🏻	ruce spojené do tvaru srdce světlý odstín pleti
 🫶🏼	ruce spojené do tvaru srdce středně světlý odstín pleti
 🫶🏽	ruce spojené do tvaru srdce střední odstín pleti
 🫶🏾	ruce spojené do tvaru srdce středně tmavý odstín pleti
 🫶🏿	ruce spojené do tvaru srdce tmavý odstín pleti
+🫷	ruka tlačící vlevo
 🫷🏻	ruka tlačící vlevo světlý odstín pleti
 🫷🏼	ruka tlačící vlevo středně světlý odstín pleti
 🫷🏽	ruka tlačící vlevo střední odstín pleti
 🫷🏾	ruka tlačící vlevo středně tmavý odstín pleti
 🫷🏿	ruka tlačící vlevo tmavý odstín pleti
+🫸	ruka tlačící vpravo
 🫸🏻	ruka tlačící vpravo světlý odstín pleti
 🫸🏼	ruka tlačící vpravo středně světlý odstín pleti
 🫸🏽	ruka tlačící vpravo střední odstín pleti
 🫸🏾	ruka tlačící vpravo středně tmavý odstín pleti
 🫸🏿	ruka tlačící vpravo tmavý odstín pleti
+🫹	gesto palcem doleva
 🫹🏻	gesto palcem doleva světlý odstín pleti
 🫹🏼	gesto palcem doleva středně světlý odstín pleti
 🫹🏽	gesto palcem doleva střední odstín pleti
 🫹🏾	gesto palcem doleva středně tmavý odstín pleti
 🫹🏿	gesto palcem doleva tmavý odstín pleti
+🫺	gesto palcem doprava
 🫺🏻	gesto palcem doprava světlý odstín pleti
 🫺🏼	gesto palcem doprava středně světlý odstín pleti
 🫺🏽	gesto palcem doprava střední odstín pleti

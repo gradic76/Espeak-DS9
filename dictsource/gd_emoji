@@ -17,7 +17,6 @@ $textwords
 ₩	won
 ₰	sgillinn na Gearmailte
 ₮	Tugrik Mongolach
-€	Eòro
 ฿	Baht Tàidheach
 ៛	Riel Cambuideach
 ؋	Afghani Afghanach
@@ -2500,6 +2499,7 @@ $textwords
 🕷	damhan-allaidh
 🕸	lìon damhain-allaidh
 🕹	bioran-smachd
+🕺	duine a’ dannsadh
 🕺🏻	duine a’ dannsadh tòna soilleir a’ chraicinn
 🕺🏼	duine a’ dannsadh tòna meadhanach soilleir a’ chraicinn
 🕺🏽	duine a’ dannsadh tòna meadhanach a’ chraicinn
@@ -2528,6 +2528,7 @@ $textwords
 🖖🏽	beannachd muinntir Vulcan tòna meadhanach a’ chraicinn
 🖖🏾	beannachd muinntir Vulcan tòna meadhanach doilleir a’ chraicinn
 🖖🏿	beannachd muinntir Vulcan tòna doilleir a’ chraicinn
+🖤	cridhe dubh
 🖥	coimpiutair deasg
 🖨	clò-bhualadair
 🖱	luchag
@@ -2922,6 +2923,17 @@ $textwords
 🛎	clag taigh-òsta
 🛏	leabaidh
 🛐	àite-adhraidh
+🛑	sanas “Stad”
+🛒	cairt seopadaireachd
+🛕	teampall Hionduthach
+🛖	bothan
+🛗	àrdaichear
+🛘	maoim-talmhainn
+🛙	taigh-solais
+🛜	uèirleas
+🛝	sleamhnag
+🛞	cuibhle
+🛟	fleodrainn-teasairginn
 🛠	òrd is toinnear
 🛡	sgiath-dìon
 🛢	druma ola
@@ -2933,11 +2945,37 @@ $textwords
 🛬	ruigsinn itealain
 🛰	saideal
 🛳	long thaistealach
+🛴	sgùtair-breabaidh
+🛵	sgùtair-motair
+🛶	canù
+🛷	slaod
+🛸	soitheach-fànais
+🛹	spèileabord
+🛺	càr-rickshaw
+🛻	truca pickup
+🛼	bròg ròla-spèilidh
+🟠	cearcall orainds
+🟡	cearcall buidhe
+🟢	cearcall uaine
+🟣	cearcall purpaidh
+🟤	cearcall donn
+🟥	ceàrnach dearg
+🟦	ceàrnach gorm
+🟧	ceàrnach orainds
+🟨	ceàrnach buidhe
+🟩	ceàrnach uaine
+🟪	ceàrnach purpaidh
+🟫	ceàrnach donn
+🟰	samhla co-ionnannachd trom
+🤌	crudhagan
 🤌🏻	crudhagan tòna soilleir a’ chraicinn
 🤌🏼	crudhagan tòna meadhanach soilleir a’ chraicinn
 🤌🏽	crudhagan tòna meadhanach a’ chraicinn
 🤌🏾	crudhagan tòna meadhanach doilleir a’ chraicinn
 🤌🏿	crudhagan tòna doilleir a’ chraicinn
+🤍	cridhe geal
+🤎	cridhe donn
+🤏	làmh le sradag
 🤏🏻	làmh le sradag tòna soilleir a’ chraicinn
 🤏🏼	làmh le sradag tòna meadhanach soilleir a’ chraicinn
 🤏🏽	làmh le sradag tòna meadhanach a’ chraicinn
@@ -2957,41 +2995,55 @@ $textwords
 🤘🏽	samhla nan adharc tòna meadhanach a’ chraicinn
 🤘🏾	samhla nan adharc tòna meadhanach doilleir a’ chraicinn
 🤘🏿	samhla nan adharc tòna doilleir a’ chraicinn
+🤙	làmh a’ comharradh “Cuir fòn thugam”
 🤙🏻	làmh a’ comharradh “Cuir fòn thugam” tòna soilleir a’ chraicinn
 🤙🏼	làmh a’ comharradh “Cuir fòn thugam” tòna meadhanach soilleir a’ chraicinn
 🤙🏽	làmh a’ comharradh “Cuir fòn thugam” tòna meadhanach a’ chraicinn
 🤙🏾	làmh a’ comharradh “Cuir fòn thugam” tòna meadhanach doilleir a’ chraicinn
 🤙🏿	làmh a’ comharradh “Cuir fòn thugam” tòna doilleir a’ chraicinn
+🤚	cùl làimhe air a thogail
 🤚🏻	cùl làimhe air a thogail tòna soilleir a’ chraicinn
 🤚🏼	cùl làimhe air a thogail tòna meadhanach soilleir a’ chraicinn
 🤚🏽	cùl làimhe air a thogail tòna meadhanach a’ chraicinn
 🤚🏾	cùl làimhe air a thogail tòna meadhanach doilleir a’ chraicinn
 🤚🏿	cùl làimhe air a thogail tòna doilleir a’ chraicinn
+🤛	dòrn ris an taobh chlì
 🤛🏻	dòrn ris an taobh chlì tòna soilleir a’ chraicinn
 🤛🏼	dòrn ris an taobh chlì tòna meadhanach soilleir a’ chraicinn
 🤛🏽	dòrn ris an taobh chlì tòna meadhanach a’ chraicinn
 🤛🏾	dòrn ris an taobh chlì tòna meadhanach doilleir a’ chraicinn
 🤛🏿	dòrn ris an taobh chlì tòna doilleir a’ chraicinn
+🤜	dòrn ris an taobh deas
 🤜🏻	dòrn ris an taobh deas tòna soilleir a’ chraicinn
 🤜🏼	dòrn ris an taobh deas tòna meadhanach soilleir a’ chraicinn
 🤜🏽	dòrn ris an taobh deas tòna meadhanach a’ chraicinn
 🤜🏾	dòrn ris an taobh deas tòna meadhanach doilleir a’ chraicinn
 🤜🏿	dòrn ris an taobh deas tòna doilleir a’ chraicinn
+🤝	crathadh-làimhe
 🤝🏻	crathadh-làimhe tòna soilleir a’ chraicinn
 🤝🏼	crathadh-làimhe tòna meadhanach soilleir a’ chraicinn
 🤝🏽	crathadh-làimhe tòna meadhanach a’ chraicinn
 🤝🏾	crathadh-làimhe tòna meadhanach doilleir a’ chraicinn
 🤝🏿	crathadh-làimhe tòna doilleir a’ chraicinn
+🤞	beò an dòchas
 🤞🏻	beò an dòchas tòna soilleir a’ chraicinn
 🤞🏼	beò an dòchas tòna meadhanach soilleir a’ chraicinn
 🤞🏽	beò an dòchas tòna meadhanach a’ chraicinn
 🤞🏾	beò an dòchas tòna meadhanach doilleir a’ chraicinn
 🤞🏿	beò an dòchas tòna doilleir a’ chraicinn
+🤟	gluasad “Tha gaol agam ort”
 🤟🏻	gluasad “Tha gaol agam ort” tòna soilleir a’ chraicinn
 🤟🏼	gluasad “Tha gaol agam ort” tòna meadhanach soilleir a’ chraicinn
 🤟🏽	gluasad “Tha gaol agam ort” tòna meadhanach a’ chraicinn
 🤟🏾	gluasad “Tha gaol agam ort” tòna meadhanach doilleir a’ chraicinn
 🤟🏿	gluasad “Tha gaol agam ort” tòna doilleir a’ chraicinn
+🤠	aodann le ad cowboy
+🤡	aodann tuaisteir
+🤢	aodann sgreamha
+🤣	a’ ruidhleadh air an làr a’ gàireachdainn
+🤤	aodann a’ sileadh sglongaid
+🤥	aodann nam breug
+🤦	neach le aodann na làmhan
 🤦‍♀	boireannach le aodann na làmhan
 🤦‍♂	duine le aodann na làmhan
 🤦🏻	neach le aodann na làmhan tòna soilleir a’ chraicinn
@@ -3009,31 +3061,46 @@ $textwords
 🤦🏿	neach le aodann na làmhan tòna doilleir a’ chraicinn
 🤦🏿‍♀	boireannach le aodann na làmhan tòna doilleir a’ chraicinn
 🤦🏿‍♂	duine le aodann na làmhan tòna doilleir a’ chraicinn
+🤧	aodann ri sreothairt
+🤨	aodann le mala togta
+🤩	aodann toilichte le rionnagan na shùilean
+🤪	aodann às a rian
+🤫	aodann “Ist ”
+🤬	aodann le samhlaidhean air a beul
+🤭	aodann le làmh air a beul
+🤮	aodann a’ cur a-mach
+🤯	ceann a’ spreadhadh
+🤰	boireannach leatromach
 🤰🏻	boireannach leatromach tòna soilleir a’ chraicinn
 🤰🏼	boireannach leatromach tòna meadhanach soilleir a’ chraicinn
 🤰🏽	boireannach leatromach tòna meadhanach a’ chraicinn
 🤰🏾	boireannach leatromach tòna meadhanach doilleir a’ chraicinn
 🤰🏿	boireannach leatromach tòna doilleir a’ chraicinn
+🤱	toirt cìoch
 🤱🏻	toirt cìoch tòna soilleir a’ chraicinn
 🤱🏼	toirt cìoch tòna meadhanach soilleir a’ chraicinn
 🤱🏽	toirt cìoch tòna meadhanach a’ chraicinn
 🤱🏾	toirt cìoch tòna meadhanach doilleir a’ chraicinn
 🤱🏿	toirt cìoch tòna doilleir a’ chraicinn
+🤲	an dà bhois suas còmhla
 🤲🏻	an dà bhois suas còmhla tòna soilleir a’ chraicinn
 🤲🏼	an dà bhois suas còmhla tòna meadhanach soilleir a’ chraicinn
 🤲🏽	an dà bhois suas còmhla tòna meadhanach a’ chraicinn
 🤲🏾	an dà bhois suas còmhla tòna meadhanach doilleir a’ chraicinn
 🤲🏿	an dà bhois suas còmhla tòna doilleir a’ chraicinn
+🤳	fèineag
 🤳🏻	fèineag tòna soilleir a’ chraicinn
 🤳🏼	fèineag tòna meadhanach soilleir a’ chraicinn
 🤳🏽	fèineag tòna meadhanach a’ chraicinn
 🤳🏾	fèineag tòna meadhanach doilleir a’ chraicinn
 🤳🏿	fèineag tòna doilleir a’ chraicinn
+🤴	prionnsa
 🤴🏻	prionnsa tòna soilleir a’ chraicinn
 🤴🏼	prionnsa tòna meadhanach soilleir a’ chraicinn
 🤴🏽	prionnsa tòna meadhanach a’ chraicinn
 🤴🏾	prionnsa tòna meadhanach doilleir a’ chraicinn
 🤴🏿	prionnsa tòna doilleir a’ chraicinn
+🤵	neach ann an tuxedo
 🤵‍♀	boireannach ann an tuxedo
 🤵‍♂	duine ann an tuxedo
 🤵🏻	neach ann an tuxedo tòna soilleir a’ chraicinn
@@ -3051,11 +3118,13 @@ $textwords
 🤵🏿	neach ann an tuxedo tòna doilleir a’ chraicinn
 🤵🏿‍♀	boireannach ann an tuxedo tòna doilleir a’ chraicinn
 🤵🏿‍♂	duine ann an tuxedo tòna doilleir a’ chraicinn
+🤶	bean Bodach na Nollaig
 🤶🏻	bean Bodach na Nollaig tòna soilleir a’ chraicinn
 🤶🏼	bean Bodach na Nollaig tòna meadhanach soilleir a’ chraicinn
 🤶🏽	bean Bodach na Nollaig tòna meadhanach a’ chraicinn
 🤶🏾	bean Bodach na Nollaig tòna meadhanach doilleir a’ chraicinn
 🤶🏿	bean Bodach na Nollaig tòna doilleir a’ chraicinn
+🤷	neach a’ druiteadh
 🤷‍♀	boireannach a’ druiteadh
 🤷‍♂	duine a’ druiteadh
 🤷🏻	neach a’ druiteadh tòna soilleir a’ chraicinn
@@ -3073,6 +3142,7 @@ $textwords
 🤷🏿	neach a’ druiteadh tòna doilleir a’ chraicinn
 🤷🏿‍♀	boireannach a’ druiteadh tòna doilleir a’ chraicinn
 🤷🏿‍♂	duine a’ druiteadh tòna doilleir a’ chraicinn
+🤸	neach a’ cur nan rothan
 🤸‍♀	boireannach a’ cur nan rothan
 🤸‍♂	duine a’ cur nan rothan
 🤸🏻	neach a’ cur nan rothan tòna soilleir a’ chraicinn
@@ -3090,6 +3160,7 @@ $textwords
 🤸🏿	neach a’ cur nan rothan tòna doilleir a’ chraicinn
 🤸🏿‍♀	boireannach a’ cur nan rothan tòna doilleir a’ chraicinn
 🤸🏿‍♂	duine a’ cur nan rothan tòna doilleir a’ chraicinn
+🤹	neach ri caisreabhachd
 🤹‍♀	boireannach ri caisreabhachd
 🤹‍♂	duine ri caisreabhachd
 🤹🏻	neach ri caisreabhachd tòna soilleir a’ chraicinn
@@ -3107,6 +3178,8 @@ $textwords
 🤹🏿	neach ri caisreabhachd tòna doilleir a’ chraicinn
 🤹🏿‍♀	boireannach ri caisreabhachd tòna doilleir a’ chraicinn
 🤹🏿‍♂	duine ri caisreabhachd tòna doilleir a’ chraicinn
+🤺	neach ri feannsaireachd
+🤼	daoine ri gleacadh
 🤼‍♀	boireannaich ri gleacadh
 🤼‍♂	fireannaich ri gleacadh
 🤼🏻	daoine ri gleacadh tòna soilleir a’ chraicinn
@@ -3124,6 +3197,7 @@ $textwords
 🤼🏿	daoine ri gleacadh tòna doilleir a’ chraicinn
 🤼🏿‍♀	boireannaich ri gleacadh tòna doilleir a’ chraicinn
 🤼🏿‍♂	fireannaich ri gleacadh tòna doilleir a’ chraicinn
+🤽	neach a’ cluich polo-uisge
 🤽‍♀	boireannach a’ cluich polo-uisge
 🤽‍♂	duine a’ cluich polo-uisge
 🤽🏻	neach a’ cluich polo-uisge tòna soilleir a’ chraicinn
@@ -3141,6 +3215,7 @@ $textwords
 🤽🏿	neach a’ cluich polo-uisge tòna doilleir a’ chraicinn
 🤽🏿‍♀	boireannach a’ cluich polo-uisge tòna doilleir a’ chraicinn
 🤽🏿‍♂	duine a’ cluich polo-uisge tòna doilleir a’ chraicinn
+🤾	neach a’ cluich ball-làimhe
 🤾‍♀	boireannach a’ cluich ball-làimhe
 🤾‍♂	duine a’ cluich ball-làimhe
 🤾🏻	neach a’ cluich ball-làimhe tòna soilleir a’ chraicinn
@@ -3158,26 +3233,142 @@ $textwords
 🤾🏿	neach a’ cluich ball-làimhe tòna doilleir a’ chraicinn
 🤾🏿‍♀	boireannach a’ cluich ball-làimhe tòna doilleir a’ chraicinn
 🤾🏿‍♂	duine a’ cluich ball-làimhe tòna doilleir a’ chraicinn
+🤿	masg-daoibhigidh
+🥀	flùr seacte
+🥁	druma
+🥂	glaineachan a’ gliongadaich
+🥃	tumblair
+🥄	spàin
+🥅	lìon tadhail
+🥇	bonn a’ chiad àite
+🥈	bonn an dàrna àite
+🥉	bonn an treas àite
+🥊	miotag dòrnaireachd
+🥋	èideadh nan ealainean còmhraige
+🥌	clach-chrolaidh
+🥍	lacrosse
+🥎	ball-beusa bog
+🥏	frisbee
+🥐	croissant
+🥑	abhocado
+🥒	cularan
+🥓	beucon
+🥔	buntàta
+🥕	curran
+🥖	baguette
+🥗	sailead uaine
+🥘	adhann le biadh
+🥙	aran-rèidh lìonta
+🥚	ugh
+🥛	glainne de bhainne
+🥜	cnòthan-talmhainn
+🥝	meas kiwi
+🥞	breacagan
+🥟	dumplag
+🥠	briosgaid fortain
+🥡	bogsa takeout
+🥢	bioran-ithe
+🥣	bobhla le spàin
+🥤	cupa le stràbh
+🥥	cnò-chòco
+🥦	brocail
+🥧	pàidh
+🥨	pretzel
+🥩	feòil
+🥪	ceapaire
+🥫	biadh ann an cana
+🥬	càl
+🥭	mango
+🥮	cèic-ghealaich
+🥯	bagel
+🥰	aodann le fiamh-ghàire is cridheachan
+🥱	aodann a’ mèananaich
+🥲	aodann le fiamh-ghàire is deur
+🥳	aodann aig pàrtaidh
+🥴	aodann misgeach
+🥵	aodann teth
+🥶	aodann fuar
+🥷	ninja
 🥷🏻	ninja tòna soilleir a’ chraicinn
 🥷🏼	ninja tòna meadhanach soilleir a’ chraicinn
 🥷🏽	ninja tòna meadhanach a’ chraicinn
 🥷🏾	ninja tòna meadhanach doilleir a’ chraicinn
 🥷🏿	ninja tòna doilleir a’ chraicinn
+🥸	aodann le riochd air
+🥹	aodann le deòir na sùil
+🥺	aodann tagrach
+🥻	sari
+🥼	còta deuchainn-lainn
+🥽	glainne-dhìona
+🥾	botan coiseachd
+🥿	bròg
 🦀	crùbag
 🦁	leòmhann
 🦂	sgairp
 🦃	eun-Frangach
 🦄	aon-adharcach
+🦅	iolaire
+🦆	tunnag
+🦇	ialtag
+🦈	cearban
+🦉	cailleach-oidhche
+🦊	madadh-ruadh
+🦋	dealan-dè
+🦌	fiadh
+🦍	goiriola
+🦎	laghairt
+🦏	sròn-adharcach
+🦐	carrain
+🦑	gibearnach
+🦒	sioraf
+🦓	sìobra
+🦔	gràineag
+🦕	dìneasar
+🦖	t-rex
+🦗	greollan
+🦘	cangaru
+🦙	lama
+🦚	peucag
+🦛	each-aibhne
+🦜	pearraid
+🦝	mathan-nighe
+🦞	giomach
+🦟	mosgaid
+🦠	bitheag
+🦡	broc
+🦢	eala
+🦣	mamot
+🦤	dòdo
+🦥	lunndaire-craoibhe
+🦦	dòbhran
+🦧	orangutan
+🦨	tùdair-stiallach
+🦩	flamingo
+🦪	eisir
+🦫	bìobhair
+🦬	buabhall
+🦭	ròn
+🦮	cù-iùil
+🦯	batachan
+🦰	falt ruadh
+🦱	falt dualach
+🦲	maoilean
+🦳	falt bàn
+🦴	cnàimh
+🦵	sliasaid
 🦵🏻	sliasaid tòna soilleir a’ chraicinn
 🦵🏼	sliasaid tòna meadhanach soilleir a’ chraicinn
 🦵🏽	sliasaid tòna meadhanach a’ chraicinn
 🦵🏾	sliasaid tòna meadhanach doilleir a’ chraicinn
 🦵🏿	sliasaid tòna doilleir a’ chraicinn
+🦶	cas
 🦶🏻	cas tòna soilleir a’ chraicinn
 🦶🏼	cas tòna meadhanach soilleir a’ chraicinn
 🦶🏽	cas tòna meadhanach a’ chraicinn
 🦶🏾	cas tòna meadhanach doilleir a’ chraicinn
 🦶🏿	cas tòna doilleir a’ chraicinn
+🦷	fiacaill
+🦸	sàr-ghaisgeach
 🦸‍♀	sàr-ghaisgeach boireann
 🦸‍♂	sàr-ghaisgeach fireann
 🦸🏻	sàr-ghaisgeach tòna soilleir a’ chraicinn
@@ -3195,6 +3386,7 @@ $textwords
 🦸🏿	sàr-ghaisgeach tòna doilleir a’ chraicinn
 🦸🏿‍♀	sàr-ghaisgeach boireann tòna doilleir a’ chraicinn
 🦸🏿‍♂	sàr-ghaisgeach fireann tòna doilleir a’ chraicinn
+🦹	sàr-shlaightear
 🦹‍♀	sàr-shlaightear boireann
 🦹‍♂	sàr-shlaightear fireann
 🦹🏻	sàr-shlaightear tòna soilleir a’ chraicinn
@@ -3212,12 +3404,31 @@ $textwords
 🦹🏿	sàr-shlaightear tòna doilleir a’ chraicinn
 🦹🏿‍♀	sàr-shlaightear boireann tòna doilleir a’ chraicinn
 🦹🏿‍♂	sàr-shlaightear fireann tòna doilleir a’ chraicinn
+🦺	èideadh sàbhailteachd
+🦻	cluas le claisteachan
 🦻🏻	cluas le claisteachan tòna soilleir a’ chraicinn
 🦻🏼	cluas le claisteachan tòna meadhanach soilleir a’ chraicinn
 🦻🏽	cluas le claisteachan tòna meadhanach a’ chraicinn
 🦻🏾	cluas le claisteachan tòna meadhanach doilleir a’ chraicinn
 🦻🏿	cluas le claisteachan tòna doilleir a’ chraicinn
+🦼	cathair-chuibhle le einnsein
+🦽	cathair-chuibhle a làimh
+🦾	gàirdean meacanaigeach
+🦿	cas mheacanaigeach
 🧀	staoig càise
+🧁	cèic-chuachaige
+🧂	salainn
+🧃	carton dighe
+🧄	creamh
+🧅	uinnean
+🧆	falafel
+🧇	waffle
+🧈	ìm
+🧉	tì mate
+🧊	ciùb deighe
+🧋	tì builgein
+🧌	trobha
+🧍	neach ’na sheasamh
 🧍‍♀	boireannach ’na sheasamh
 🧍‍♂	duine ’na sheasamh
 🧍🏻	neach ’na sheasamh tòna soilleir a’ chraicinn
@@ -3235,6 +3446,7 @@ $textwords
 🧍🏿	neach ’na sheasamh tòna doilleir a’ chraicinn
 🧍🏿‍♀	boireannach ’na sheasamh tòna doilleir a’ chraicinn
 🧍🏿‍♂	duine ’na sheasamh tòna doilleir a’ chraicinn
+🧎	neach air a ghlùinean
 🧎‍➡	neach air a ghlùinean ris an taobh deas
 🧎‍♀	boireanach air a ghlùinean
 🧎‍♀‍➡	boireanach air a ghlùinean ris an taobh deas
@@ -3270,6 +3482,7 @@ $textwords
 🧎🏿‍♀‍➡	boireanach air a ghlùinean tòna doilleir a’ chraicinn ’s ris an taobh deas
 🧎🏿‍♂	duine air a ghlùinean tòna doilleir a’ chraicinn
 🧎🏿‍♂‍➡	duine air a ghlùinean tòna doilleir a’ chraicinn ’s ris an taobh deas
+🧏	neach bodhar
 🧏‍♀	boireannach bodhar
 🧏‍♂	duine bodhar
 🧏🏻	neach bodhar tòna soilleir a’ chraicinn
@@ -3287,6 +3500,8 @@ $textwords
 🧏🏿	neach bodhar tòna doilleir a’ chraicinn
 🧏🏿‍♀	boireannach bodhar tòna doilleir a’ chraicinn
 🧏🏿‍♂	duine bodhar tòna doilleir a’ chraicinn
+🧐	aodann le leth-speuclair
+🧑	inbheach
 🧑‍✈	paidhleat
 🧑‍⚕	obraiche-slàinte
 🧑‍⚖	britheamh
@@ -3576,16 +3791,19 @@ $textwords
 🧑‍🧒	teaghlach inbheach duine-cloinne
 🧑‍🧒‍🧒	teaghlach inbheach dithis cloinne
 🧑‍🩰	dannsair baileit
+🧒	duine-cloinne
 🧒🏻	duine-cloinne tòna soilleir a’ chraicinn
 🧒🏼	duine-cloinne tòna meadhanach soilleir a’ chraicinn
 🧒🏽	duine-cloinne tòna meadhanach a’ chraicinn
 🧒🏾	duine-cloinne tòna meadhanach doilleir a’ chraicinn
 🧒🏿	duine-cloinne tòna doilleir a’ chraicinn
+🧓	seann-inbheach
 🧓🏻	seann-inbheach tòna soilleir a’ chraicinn
 🧓🏼	seann-inbheach tòna meadhanach soilleir a’ chraicinn
 🧓🏽	seann-inbheach tòna meadhanach a’ chraicinn
 🧓🏾	seann-inbheach tòna meadhanach doilleir a’ chraicinn
 🧓🏿	seann-inbheach tòna doilleir a’ chraicinn
+🧔	duine le feusag
 🧔‍♀	boireannach feusag
 🧔‍♂	fireannach feusag
 🧔🏻	duine le feusag tòna soilleir a’ chraicinn
@@ -3603,11 +3821,13 @@ $textwords
 🧔🏿	duine le feusag tòna doilleir a’ chraicinn
 🧔🏿‍♀	boireannach tòna doilleir a’ chraicinn ’s feusag
 🧔🏿‍♂	fireannach tòna doilleir a’ chraicinn ’s feusag
+🧕	boireannach le brèid oirre
 🧕🏻	boireannach le brèid oirre tòna soilleir a’ chraicinn
 🧕🏼	boireannach le brèid oirre tòna meadhanach soilleir a’ chraicinn
 🧕🏽	boireannach le brèid oirre tòna meadhanach a’ chraicinn
 🧕🏾	boireannach le brèid oirre tòna meadhanach doilleir a’ chraicinn
 🧕🏿	boireannach le brèid oirre tòna doilleir a’ chraicinn
+🧖	neach ann an sauna
 🧖‍♀	boireannach ann an sauna
 🧖‍♂	duine ann an sauna
 🧖🏻	neach ann an sauna tòna soilleir a’ chraicinn
@@ -3625,6 +3845,7 @@ $textwords
 🧖🏿	neach ann an sauna tòna doilleir a’ chraicinn
 🧖🏿‍♀	boireannach ann an sauna tòna doilleir a’ chraicinn
 🧖🏿‍♂	duine ann an sauna tòna doilleir a’ chraicinn
+🧗	neach a’ sreap
 🧗‍♀	boireannach a’ sreap
 🧗‍♂	duine a’ sreap
 🧗🏻	neach a’ sreap tòna soilleir a’ chraicinn
@@ -3642,6 +3863,7 @@ $textwords
 🧗🏿	neach a’ sreap tòna doilleir a’ chraicinn
 🧗🏿‍♀	boireannach a’ sreap tòna doilleir a’ chraicinn
 🧗🏿‍♂	duine a’ sreap tòna doilleir a’ chraicinn
+🧘	neach na shuidhe lòtais
 🧘‍♀	boireannach na shuidhe lòtais
 🧘‍♂	duine na shuidhe lòtais
 🧘🏻	neach na shuidhe lòtais tòna soilleir a’ chraicinn
@@ -3659,6 +3881,7 @@ $textwords
 🧘🏿	neach na shuidhe lòtais tòna doilleir a’ chraicinn
 🧘🏿‍♀	boireannach na shuidhe lòtais tòna doilleir a’ chraicinn
 🧘🏿‍♂	duine na shuidhe lòtais tòna doilleir a’ chraicinn
+🧙	draoidh
 🧙‍♀	ban-draoidh
 🧙‍♂	draoidh fireann
 🧙🏻	draoidh tòna soilleir a’ chraicinn
@@ -3676,6 +3899,7 @@ $textwords
 🧙🏿	draoidh tòna doilleir a’ chraicinn
 🧙🏿‍♀	ban-draoidh tòna doilleir a’ chraicinn
 🧙🏿‍♂	draoidh fireann tòna doilleir a’ chraicinn
+🧚	sìthiche
 🧚‍♀	bean-shìthe
 🧚‍♂	sìtheach
 🧚🏻	sìthiche tòna soilleir a’ chraicinn
@@ -3693,6 +3917,7 @@ $textwords
 🧚🏿	sìthiche tòna doilleir a’ chraicinn
 🧚🏿‍♀	bean-shìthe tòna doilleir a’ chraicinn
 🧚🏿‍♂	sìtheach tòna doilleir a’ chraicinn
+🧛	bhampair
 🧛‍♀	bhampair boireann
 🧛‍♂	bhampair fireann
 🧛🏻	bhampair tòna soilleir a’ chraicinn
@@ -3710,6 +3935,7 @@ $textwords
 🧛🏿	bhampair tòna doilleir a’ chraicinn
 🧛🏿‍♀	bhampair boireann tòna doilleir a’ chraicinn
 🧛🏿‍♂	bhampair fireann tòna doilleir a’ chraicinn
+🧜	neach-mara
 🧜‍♀	maighdeann-mhara
 🧜‍♂	duine-mara
 🧜🏻	neach-mara tòna soilleir a’ chraicinn
@@ -3727,6 +3953,7 @@ $textwords
 🧜🏿	neach-mara tòna doilleir a’ chraicinn
 🧜🏿‍♀	maighdeann-mhara tòna doilleir a’ chraicinn
 🧜🏿‍♂	duine-mara tòna doilleir a’ chraicinn
+🧝	ailbhear
 🧝‍♀	bean-ailbhear
 🧝‍♂	ailbhear fireann
 🧝🏻	ailbhear tòna soilleir a’ chraicinn
@@ -3744,30 +3971,183 @@ $textwords
 🧝🏿	ailbhear tòna doilleir a’ chraicinn
 🧝🏿‍♀	bean-ailbhear tòna doilleir a’ chraicinn
 🧝🏿‍♂	ailbhear fireann tòna doilleir a’ chraicinn
+🧞	taibhse Arabach
 🧞‍♀	taibhse bhoireann
 🧞‍♂	taibhse fhireann
+🧟	zombie
 🧟‍♀	zombie boireann
 🧟‍♂	zombie fireann
+🧠	eanchainn
+🧡	cridhe orains
+🧢	bonaid bhileach
+🧣	stoc-amhaich
+🧤	miotagan
+🧥	còta
+🧦	stocainnean
+🧧	cèiseag dhearg
+🧨	dìorrasan-fùdair
+🧩	mìrean-measgaichte
+🧪	tiùb-deuchainne
+🧫	soitheach Petri
+🧬	dna
+🧭	combaist
+🧮	abacas
+🧯	inneal-smàlaidh
+🧰	bogsa-innealan
+🧱	breige
+🧲	clach-iùil
+🧳	bagaist
+🧴	botal lòisein
+🧵	snàithlean
+🧶	snàth
+🧷	prìne-dùbailte
+🧸	teadaidh
+🧹	sguab
+🧺	basgaid
+🧻	rola pàipeir
+🧼	siabann
+🧽	spong
+🧾	cuidhteas
+🧿	ortha-sùla
+🩰	brògan ballet
+🩱	deise-shnàimh
+🩲	briogais-shnàimh
+🩳	briogais-ghlùine
+🩴	cuaran-èill
+🩵	cridhe solleir-ghorm
+🩶	cridhe glas
+🩷	crithe pinc
+🩸	boinne fala
+🩹	bann-araid
+🩺	steatasgop
+🩻	gath-òmair
+🩼	cruidse
+🪀	yo-yo
+🪁	itealag
+🪂	paraisiut
+🪃	bùmarang
+🪄	slatan-draoidheachd
+🪅	piñata
+🪆	doileagan matryoshka
+🪇	maracas
+🪈	duiseal
+🪉	clàrsach
+🪊	trompan
+🪋	meataor
+🪌	rubair
+🪍	lìon le làmh
+🪎	ciste-ulaidh
+🪏	sluasaid
+🪐	planaid fhàinneach
+🪑	sèithear
+🪒	ealtainn
+🪓	tuagh
+🪔	lampa-eòlain
+🪕	bainsio
+🪖	clogaid airm
+🪗	bogsa-ciùil
+🪘	druma fada
+🪙	bonn
+🪚	sàbh saorsainneachd
+🪛	sgriubhaire
+🪜	fàradh
+🪝	dubhan
+🪞	sgàthan
+🪟	uinneag
+🪠	loinid
+🪡	snàthad
+🪢	snaidhm
+🪣	bucaid
+🪤	trap lucha
+🪥	bruis-fhiaclan
+🪦	leac-lighe
+🪧	sanas
+🪨	creag
+🪩	ball-sgàthain
+🪪	cairt-aithneachaidh
+🪫	bataraidh fann
+🪬	hamsa
+🪭	gaotharan-làimhe
+🪮	cìr bheag
+🪯	khanda
+🪰	cuileag
+🪱	cnuimh
+🪲	daolag
+🪳	càrnan-gallda
+🪴	lus ann am poit
+🪵	fiodh
+🪶	ite
+🪷	lòtas
+🪸	coireal
+🪹	nead falamh
+🪺	nead le uighean
+🪻	camais
+🪼	muir-tèachd
+🪽	sgiath
+🪾	craobh lom
+🪿	gèadh
+🫀	cridhe
+🫁	sgamhan
+🫂	caidreabh
+🫃	fireannach trom
 🫃🏻	fireannach trom tòna soilleir a’ chraicinn
 🫃🏼	fireannach trom tòna meadhanach soilleir a’ chraicinn
 🫃🏽	fireannach trom tòna meadhanach a’ chraicinn
 🫃🏾	fireannach trom tòna meadhanach doilleir a’ chraicinn
 🫃🏿	fireannach trom tòna doilleir a’ chraicinn
+🫄	neach trom
 🫄🏻	neach trom tòna soilleir a’ chraicinn
 🫄🏼	neach trom tòna meadhanach soilleir a’ chraicinn
 🫄🏽	neach trom tòna meadhanach a’ chraicinn
 🫄🏾	neach trom tòna meadhanach doilleir a’ chraicinn
 🫄🏿	neach trom tòna doilleir a’ chraicinn
+🫅	neach le crùn air
 🫅🏻	neach le crùn air tòna soilleir a’ chraicinn
 🫅🏼	neach le crùn air tòna meadhanach soilleir a’ chraicinn
 🫅🏽	neach le crùn air tòna meadhanach a’ chraicinn
 🫅🏾	neach le crùn air tòna meadhanach doilleir a’ chraicinn
 🫅🏿	neach le crùn air tòna doilleir a’ chraicinn
+🫆	lorg-mheòir
+🫈	creutair molach
+🫌	monarch butterfly
+🫍	orc
+🫎	lon
+🫏	asal
+🫐	dearcan-gorma
+🫑	piobar-milis
+🫒	dearc-ola
+🫓	aran-rèidh
+🫔	tamale
+🫕	fondue
+🫖	poit-tì
+🫗	a’ dòrtadh deoch
+🫘	pònairean
+🫙	crogan
+🫚	dinnsear
+🫛	builgean-peasrach
+🫜	bun-lus
+🫝	pickle
+🫟	steallag
+🫠	aodann a’ leaghadh
+🫡	aodann ag altachadh
+🫢	aodann le sùilean fosgailte ⁊ làmh air beul
+🫣	aodann le sùil a’ dìdeadh
+🫤	aodann le beul trastanach
+🫥	aodann le loidhne dhotagach
+🫦	bile ga bìdeach
+🫧	builgean
+🫨	aodann le crathadh air
+🫩	aodann le buaile mu shùilean
+🫪	aodann mì-dhealbhaichte
+🫫	aghaidh sgàinte
+🫯	neul sabaide
+🫰	làmh le a colgag is òrdag ri chèile
 🫰🏻	làmh le a colgag is òrdag ri chèile tòna soilleir a’ chraicinn
 🫰🏼	làmh le a colgag is òrdag ri chèile tòna meadhanach soilleir a’ chraicinn
 🫰🏽	làmh le a colgag is òrdag ri chèile tòna meadhanach a’ chraicinn
 🫰🏾	làmh le a colgag is òrdag ri chèile tòna meadhanach doilleir a’ chraicinn
 🫰🏿	làmh le a colgag is òrdag ri chèile tòna doilleir a’ chraicinn
+🫱	làmh ris an taobh deas
 🫱🏻	làmh ris an taobh deas tòna soilleir a’ chraicinn
 🫱🏻‍🫲🏼	crathadh-làimhe tòna soilleir a’ chraicinn ’s tòna meadhanach soilleir a’ chraicinn
 🫱🏻‍🫲🏽	crathadh-làimhe tòna soilleir a’ chraicinn ’s tòna meadhanach a’ chraicinn
@@ -3793,46 +4173,55 @@ $textwords
 🫱🏿‍🫲🏼	crathadh-làimhe tòna doilleir a’ chraicinn ’s tòna meadhanach soilleir a’ chraicinn
 🫱🏿‍🫲🏽	crathadh-làimhe tòna doilleir a’ chraicinn ’s tòna meadhanach a’ chraicinn
 🫱🏿‍🫲🏾	crathadh-làimhe tòna doilleir a’ chraicinn ’s tòna meadhanach doilleir a’ chraicinn
+🫲	làmh ris an taobh chlì
 🫲🏻	làmh ris an taobh chlì tòna soilleir a’ chraicinn
 🫲🏼	làmh ris an taobh chlì tòna meadhanach soilleir a’ chraicinn
 🫲🏽	làmh ris an taobh chlì tòna meadhanach a’ chraicinn
 🫲🏾	làmh ris an taobh chlì tòna meadhanach doilleir a’ chraicinn
 🫲🏿	làmh ris an taobh chlì tòna doilleir a’ chraicinn
+🫳	làmh le a bas sìos
 🫳🏻	làmh le a bas sìos tòna soilleir a’ chraicinn
 🫳🏼	làmh le a bas sìos tòna meadhanach soilleir a’ chraicinn
 🫳🏽	làmh le a bas sìos tòna meadhanach a’ chraicinn
 🫳🏾	làmh le a bas sìos tòna meadhanach doilleir a’ chraicinn
 🫳🏿	làmh le a bas sìos tòna doilleir a’ chraicinn
+🫴	làmh le a bas suas
 🫴🏻	làmh le a bas suas tòna soilleir a’ chraicinn
 🫴🏼	làmh le a bas suas tòna meadhanach soilleir a’ chraicinn
 🫴🏽	làmh le a bas suas tòna meadhanach a’ chraicinn
 🫴🏾	làmh le a bas suas tòna meadhanach doilleir a’ chraicinn
 🫴🏿	làmh le a bas suas tòna doilleir a’ chraicinn
+🫵	colgag a’ tomhadh ort
 🫵🏻	colgag a’ tomhadh ort tòna soilleir a’ chraicinn
 🫵🏼	colgag a’ tomhadh ort tòna meadhanach soilleir a’ chraicinn
 🫵🏽	colgag a’ tomhadh ort tòna meadhanach a’ chraicinn
 🫵🏾	colgag a’ tomhadh ort tòna meadhanach doilleir a’ chraicinn
 🫵🏿	colgag a’ tomhadh ort tòna doilleir a’ chraicinn
+🫶	dà làimh ann an cumadh cridhe
 🫶🏻	dà làimh ann an cumadh cridhe tòna soilleir a’ chraicinn
 🫶🏼	dà làimh ann an cumadh cridhe tòna meadhanach soilleir a’ chraicinn
 🫶🏽	dà làimh ann an cumadh cridhe tòna meadhanach a’ chraicinn
 🫶🏾	dà làimh ann an cumadh cridhe tòna meadhanach doilleir a’ chraicinn
 🫶🏿	dà làimh ann an cumadh cridhe tòna doilleir a’ chraicinn
+🫷	làmh a’ putadh dhan taobh chlì
 🫷🏻	làmh a’ putadh dhan taobh chlì tòna soilleir a’ chraicinn
 🫷🏼	làmh a’ putadh dhan taobh chlì tòna meadhanach soilleir a’ chraicinn
 🫷🏽	làmh a’ putadh dhan taobh chlì tòna meadhanach a’ chraicinn
 🫷🏾	làmh a’ putadh dhan taobh chlì tòna meadhanach doilleir a’ chraicinn
 🫷🏿	làmh a’ putadh dhan taobh chlì tòna doilleir a’ chraicinn
+🫸	làmh a’ putadh dhan taobh dheas
 🫸🏻	làmh a’ putadh dhan taobh dheas tòna soilleir a’ chraicinn
 🫸🏼	làmh a’ putadh dhan taobh dheas tòna meadhanach soilleir a’ chraicinn
 🫸🏽	làmh a’ putadh dhan taobh dheas tòna meadhanach a’ chraicinn
 🫸🏾	làmh a’ putadh dhan taobh dheas tòna meadhanach doilleir a’ chraicinn
 🫸🏿	làmh a’ putadh dhan taobh dheas tòna doilleir a’ chraicinn
+🫹	soidhne òrdag clì
 🫹🏻	soidhne òrdag clì tòna soilleir a’ chraicinn
 🫹🏼	soidhne òrdag clì tòna meadhanach soilleir a’ chraicinn
 🫹🏽	soidhne òrdag clì tòna meadhanach a’ chraicinn
 🫹🏾	soidhne òrdag clì tòna meadhanach doilleir a’ chraicinn
 🫹🏿	soidhne òrdag clì tòna doilleir a’ chraicinn
+🫺	soidhne òrdag deas
 🫺🏻	soidhne òrdag deas tòna soilleir a’ chraicinn
 🫺🏼	soidhne òrdag deas tòna meadhanach soilleir a’ chraicinn
 🫺🏽	soidhne òrdag deas tòna meadhanach a’ chraicinn

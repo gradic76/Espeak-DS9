@@ -868,6 +868,7 @@ $textwords
 🕷	edderkop
 🕸	edderkoppespind
 🕹	joystick
+🕺	dansende mand
 🖇	sammensatte papirclips
 🖊	kuglepen
 🖋	fyldepen
@@ -876,6 +877,7 @@ $textwords
 🖐	hånd med spredte fingre
 🖕	langefinger
 🖖	vulcan-hilsen
+🖤	sort hjerte
 🖥	stationær computer
 🖨	printer
 🖱	computermus
@@ -1076,6 +1078,8 @@ $textwords
 🛎	hotelklokke
 🛏	seng
 🛐	bedested
+🛑	stopskilt
+🛒	indkøbsvogn
 🛠	hammer og skruenøgle
 🛡	skjold
 🛢	olietønde
@@ -1087,6 +1091,9 @@ $textwords
 🛬	fly ankomst
 🛰	satellit
 🛳	passagerskib
+🛴	løbehjul
+🛵	scooter
+🛶	kano
 🤐	ansigt med lynlåsmund
 🤑	ansigt med dollartegn
 🤒	ansigt med termometer
@@ -1096,25 +1103,90 @@ $textwords
 🤖	robotansigt
 🤗	krammende ansigt
 🤘	djævletegn
+🤙	ring til mig-hånd
+🤚	løftet baghånd
+🤛	venstrevendt knytnæve
+🤜	højrevendt knytnæve
+🤝	håndtryk
+🤞	krydsede fingre
+🤠	cowboyhat ansigt
+🤡	klovneansigt
+🤢	ansigt med kvalme
+🤣	ruller rundt på gulvet af grin
+🤤	savlende ansigt
+🤥	løgneransigt
+🤦	facepalm
 🤦‍♀	kvinde slår sig for panden
 🤦‍♂	mand slår sig for panden
+🤧	nysende ansigt
+🤰	gravid kvinde
+🤳	selfie
+🤴	prins
+🤵	mand i smoking
+🤶	juledame
+🤷	trækker på skuldrene
 🤷‍♀	kvinde trækker på skuldrene
 🤷‍♂	mand trækker på skuldrene
+🤸	vejrmølle
 🤸‍♀	kvinde slår vejrmøller
 🤸‍♂	mand slår vejrmøller
+🤹	jonglerer
 🤹‍♀	kvindelig jonglør
 🤹‍♂	jonglør
+🤺	fægter
+🤼	brydere
 🤼‍♀	kvindelige brydere
 🤼‍♂	mandlige brydere
+🤽	vandpolo
 🤽‍♀	kvindelig vandpolospiller
 🤽‍♂	vandpolospiller
+🤾	håndbold
 🤾‍♀	kvindelig håndboldspiller
 🤾‍♂	håndboldspiller
+🥀	vissen blomst
+🥁	tromme
+🥂	skål
+🥃	fladbundet glas
+🥄	ske
+🥅	målnet
+🥇	guldmedalje
+🥈	sølvmedalje
+🥉	bronzemedalje
+🥊	boksehandske
+🥋	kampsportsuniform
+🥐	croissant
+🥑	avokado
+🥒	agurk
+🥓	bacon
+🥔	kartoffel
+🥕	gulerod
+🥖	flute
+🥗	grøn salat
+🥘	pande med mad
+🥙	fladbrød med fyld
+🥚	æg
+🥛	glas mælk
+🥜	peanuts
+🥝	kiwifrugt
+🥞	pandekager
 🦀	krabbe
 🦁	løvehoved
 🦂	skorpion
 🦃	kalkun
 🦄	enhjørning
+🦅	ørn
+🦆	and
+🦇	flagermus
+🦈	haj
+🦉	ugle
+🦊	rævehoved
+🦋	sommerfugl
+🦌	hjort
+🦍	gorilla
+🦎	firben
+🦏	næsehorn
+🦐	reje
+🦑	sprutte
 🧀	et stykke ost
 ㊗	cirkulært ideogram for lykønskning
 ㊙	cirkulært ideogram for hemmelighed

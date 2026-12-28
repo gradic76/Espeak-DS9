@@ -60,7 +60,7 @@ function List-Keys([string] $dict) {
     return ,$keys
 }
 
-function Clean-Key([string] $k) { return ($k -replace "[︎️]", '') }
+function Clean-Key([string] $k) { return ($k -replace '[︎️‍]', '') }   # the engine ignores variation selectors and ZWJ
 
 function Keep-Key([string] $k, $listKeys) {
     if ($k -eq '') { return $false }
@@ -76,7 +76,7 @@ function Keep-Key([string] $k, $listKeys) {
         $cp = $cps[0]
         if ($cp -lt 0x80) { return $false }
         $cat = [Globalization.CharUnicodeInfo]::GetUnicodeCategory($k, 0)
-        $ok = @([Globalization.UnicodeCategory]::MathSymbol, [Globalization.UnicodeCategory]::CurrencySymbol, [Globalization.UnicodeCategory]::OtherSymbol)
+        $ok = @([Globalization.UnicodeCategory]::MathSymbol, [Globalization.UnicodeCategory]::CurrencySymbol, [Globalization.UnicodeCategory]::OtherSymbol, [Globalization.UnicodeCategory]::OtherNotAssigned)   # .NET Framework does not know newer emoji (Unicode 9+)
         if ($ok -notcontains $cat) { return $false }
     }
     if ($cps[0] -lt 0x80) {

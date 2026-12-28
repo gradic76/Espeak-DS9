@@ -2498,6 +2498,7 @@ $textwords
 🕷	merimangë
 🕸	rrjetë merimange
 🕹	levë
+🕺	burrë që kërcen
 🕺🏻	burrë që kërcen nuancë lëkure e çelët
 🕺🏼	burrë që kërcen nuancë lëkure gjysmë e çelët
 🕺🏽	burrë që kërcen nuancë lëkure zeshkane
@@ -2526,6 +2527,7 @@ $textwords
 🖖🏽	përshëndetja e vulkanit nuancë lëkure zeshkane
 🖖🏾	përshëndetja e vulkanit nuancë lëkure gjysmë e errët
 🖖🏿	përshëndetja e vulkanit nuancë lëkure e errët
+🖤	zemër e zezë
 🖥	kompjuter desktop
 🖨	printer
 🖱	miu i kompjuterit
@@ -2920,6 +2922,17 @@ $textwords
 🛎	zile shërbimi
 🛏	krevat
 🛐	vend kulti
+🛑	shenja “ndalo”
+🛒	karrocë pazari
+🛕	tempull indian
+🛖	kasolle
+🛗	ashensor
+🛘	rrëshqitje dheu
+🛙	far
+🛜	wireless
+🛝	rrëshqitëse këndi lojërash
+🛞	rrotë
+🛟	bovë rrethore
 🛠	çekiç dhe çelës
 🛡	mburojë
 🛢	fuçi karburanti
@@ -2931,11 +2944,37 @@ $textwords
 🛬	mbërritje aeroplani
 🛰	satelit
 🛳	anije udhëtarësh
+🛴	ballëz dyrrotëshe
+🛵	skuter
+🛶	kaike
+🛷	sajë
+🛸	disk fluturues
+🛹	dërrasë rrëshqitëse
+🛺	autorikshë
+🛻	karroatrec
+🛼	rollerskejt
+🟠	rreth i portokalltë
+🟡	rreth i verdhë
+🟢	rreth i gjelbër
+🟣	rreth në ngjyrë vjollce
+🟤	rreth në ngjyrë kafe
+🟥	katror i kuq
+🟦	katror i kaltër
+🟧	katror i portokalltë
+🟨	katror i verdhë
+🟩	katror i gjelbër
+🟪	katror në ngjyrë vjollce
+🟫	katror në ngjyrë kafe
+🟰	shenjë barazimi e trashë
+🤌	gishta të mbledhur
 🤌🏻	gishta të mbledhur nuancë lëkure e çelët
 🤌🏼	gishta të mbledhur nuancë lëkure gjysmë e çelët
 🤌🏽	gishta të mbledhur nuancë lëkure zeshkane
 🤌🏾	gishta të mbledhur nuancë lëkure gjysmë e errët
 🤌🏿	gishta të mbledhur nuancë lëkure e errët
+🤍	zemër e bardhë
+🤎	zemër në ngjyrë kafe
+🤏	dorështrënguar
 🤏🏻	dorështrënguar nuancë lëkure e çelët
 🤏🏼	dorështrënguar nuancë lëkure gjysmë e çelët
 🤏🏽	dorështrënguar nuancë lëkure zeshkane
@@ -2955,41 +2994,55 @@ $textwords
 🤘🏽	shenja e brirëve nuancë lëkure zeshkane
 🤘🏾	shenja e brirëve nuancë lëkure gjysmë e errët
 🤘🏿	shenja e brirëve nuancë lëkure e errët
+🤙	dorë me shenjën “më telefono”
 🤙🏻	dorë me shenjën “më telefono” nuancë lëkure e çelët
 🤙🏼	dorë me shenjën “më telefono” nuancë lëkure gjysmë e çelët
 🤙🏽	dorë me shenjën “më telefono” nuancë lëkure zeshkane
 🤙🏾	dorë me shenjën “më telefono” nuancë lëkure gjysmë e errët
 🤙🏿	dorë me shenjën “më telefono” nuancë lëkure e errët
+🤚	dorë e ngritur nga ana e kurrizit
 🤚🏻	dorë e ngritur nga ana e kurrizit nuancë lëkure e çelët
 🤚🏼	dorë e ngritur nga ana e kurrizit nuancë lëkure gjysmë e çelët
 🤚🏽	dorë e ngritur nga ana e kurrizit nuancë lëkure zeshkane
 🤚🏾	dorë e ngritur nga ana e kurrizit nuancë lëkure gjysmë e errët
 🤚🏿	dorë e ngritur nga ana e kurrizit nuancë lëkure e errët
+🤛	grusht i majtë në anën e përparme
 🤛🏻	grusht i majtë në anën e përparme nuancë lëkure e çelët
 🤛🏼	grusht i majtë në anën e përparme nuancë lëkure gjysmë e çelët
 🤛🏽	grusht i majtë në anën e përparme nuancë lëkure zeshkane
 🤛🏾	grusht i majtë në anën e përparme nuancë lëkure gjysmë e errët
 🤛🏿	grusht i majtë në anën e përparme nuancë lëkure e errët
+🤜	grusht i djathtë në anën e përparme
 🤜🏻	grusht i djathtë në anën e përparme nuancë lëkure e çelët
 🤜🏼	grusht i djathtë në anën e përparme nuancë lëkure gjysmë e çelët
 🤜🏽	grusht i djathtë në anën e përparme nuancë lëkure zeshkane
 🤜🏾	grusht i djathtë në anën e përparme nuancë lëkure gjysmë e errët
 🤜🏿	grusht i djathtë në anën e përparme nuancë lëkure e errët
+🤝	shtrëngim duarsh
 🤝🏻	shtrëngim duarsh nuancë lëkure e çelët
 🤝🏼	shtrëngim duarsh nuancë lëkure gjysmë e çelët
 🤝🏽	shtrëngim duarsh nuancë lëkure zeshkane
 🤝🏾	shtrëngim duarsh nuancë lëkure gjysmë e errët
 🤝🏿	shtrëngim duarsh nuancë lëkure e errët
+🤞	gishta të kryqëzuar
 🤞🏻	gishta të kryqëzuar nuancë lëkure e çelët
 🤞🏼	gishta të kryqëzuar nuancë lëkure gjysmë e çelët
 🤞🏽	gishta të kryqëzuar nuancë lëkure zeshkane
 🤞🏾	gishta të kryqëzuar nuancë lëkure gjysmë e errët
 🤞🏿	gishta të kryqëzuar nuancë lëkure e errët
+🤟	gjesti të dua
 🤟🏻	gjesti të dua nuancë lëkure e çelët
 🤟🏼	gjesti të dua nuancë lëkure gjysmë e çelët
 🤟🏽	gjesti të dua nuancë lëkure zeshkane
 🤟🏾	gjesti të dua nuancë lëkure gjysmë e errët
 🤟🏿	gjesti të dua nuancë lëkure e errët
+🤠	fytyrë me kapele lopari
+🤡	fytyrë gaztori
+🤢	fytyrë neverie
+🤣	rrokullisje në dysheme nga e qeshura
+🤤	fytyrë jargëse
+🤥	fytyrë mashtrimi
+🤦	fytyrë me pëllëmbë në ballë
 🤦‍♀	grua që vë dorën në kokë
 🤦‍♂	burrë që vë dorën në kokë
 🤦🏻	fytyrë me pëllëmbë në ballë nuancë lëkure e çelët
@@ -3007,31 +3060,46 @@ $textwords
 🤦🏿	fytyrë me pëllëmbë në ballë nuancë lëkure e errët
 🤦🏿‍♀	grua që vë dorën në kokë nuancë lëkure e errët
 🤦🏿‍♂	burrë që vë dorën në kokë nuancë lëkure e errët
+🤧	fytyrë me teshtitje
+🤨	fytyrë me vetull të ngritur
+🤩	fytyrë e magjepsur
+🤪	fytyrë e çmendur
+🤫	fytyrë që bën shtttt
+🤬	fytyrë me simbole në gojë
+🤭	fytyrë me dorën mbi gojë
+🤮	fytyrë që vjell
+🤯	kokë që shpërthen
+🤰	grua shtatzënë
 🤰🏻	grua shtatzënë nuancë lëkure e çelët
 🤰🏼	grua shtatzënë nuancë lëkure gjysmë e çelët
 🤰🏽	grua shtatzënë nuancë lëkure zeshkane
 🤰🏾	grua shtatzënë nuancë lëkure gjysmë e errët
 🤰🏿	grua shtatzënë nuancë lëkure e errët
+🤱	gji
 🤱🏻	gji nuancë lëkure e çelët
 🤱🏼	gji nuancë lëkure gjysmë e çelët
 🤱🏽	gji nuancë lëkure zeshkane
 🤱🏾	gji nuancë lëkure gjysmë e errët
 🤱🏿	gji nuancë lëkure e errët
+🤲	pëllëmbë të bashkuara
 🤲🏻	pëllëmbë të bashkuara nuancë lëkure e çelët
 🤲🏼	pëllëmbë të bashkuara nuancë lëkure gjysmë e çelët
 🤲🏽	pëllëmbë të bashkuara nuancë lëkure zeshkane
 🤲🏾	pëllëmbë të bashkuara nuancë lëkure gjysmë e errët
 🤲🏿	pëllëmbë të bashkuara nuancë lëkure e errët
+🤳	foto vetjake
 🤳🏻	foto vetjake nuancë lëkure e çelët
 🤳🏼	foto vetjake nuancë lëkure gjysmë e çelët
 🤳🏽	foto vetjake nuancë lëkure zeshkane
 🤳🏾	foto vetjake nuancë lëkure gjysmë e errët
 🤳🏿	foto vetjake nuancë lëkure e errët
+🤴	princ
 🤴🏻	princ nuancë lëkure e çelët
 🤴🏼	princ nuancë lëkure gjysmë e çelët
 🤴🏽	princ nuancë lëkure zeshkane
 🤴🏾	princ nuancë lëkure gjysmë e errët
 🤴🏿	princ nuancë lëkure e errët
+🤵	person me kostum
 🤵‍♀	grua me kostum
 🤵‍♂	burrë me kostum
 🤵🏻	person me kostum nuancë lëkure e çelët
@@ -3049,11 +3117,13 @@ $textwords
 🤵🏿	person me kostum nuancë lëkure e errët
 🤵🏿‍♀	grua me kostum nuancë lëkure e errët
 🤵🏿‍♂	burrë me kostum nuancë lëkure e errët
+🤶	gjyshe krishtlindjesh
 🤶🏻	gjyshe krishtlindjesh nuancë lëkure e çelët
 🤶🏼	gjyshe krishtlindjesh nuancë lëkure gjysmë e çelët
 🤶🏽	gjyshe krishtlindjesh nuancë lëkure zeshkane
 🤶🏾	gjyshe krishtlindjesh nuancë lëkure gjysmë e errët
 🤶🏿	gjyshe krishtlindjesh nuancë lëkure e errët
+🤷	ngritje supesh
 🤷‍♀	grua që ngre supet
 🤷‍♂	burrë që ngre supet
 🤷🏻	ngritje supesh nuancë lëkure e çelët
@@ -3071,6 +3141,7 @@ $textwords
 🤷🏿	ngritje supesh nuancë lëkure e errët
 🤷🏿‍♀	grua që ngre supet nuancë lëkure e errët
 🤷🏿‍♂	burrë që ngre supet nuancë lëkure e errët
+🤸	kapërdimje
 🤸‍♀	grua që bën kapërdimje
 🤸‍♂	burrë që bën kapërdimje
 🤸🏻	kapërdimje nuancë lëkure e çelët
@@ -3088,6 +3159,7 @@ $textwords
 🤸🏿	kapërdimje nuancë lëkure e errët
 🤸🏿‍♀	grua që bën kapërdimje nuancë lëkure e errët
 🤸🏿‍♂	burrë që bën kapërdimje nuancë lëkure e errët
+🤹	zhongler
 🤹‍♀	grua që zhonglon
 🤹‍♂	burrë që zhonglon
 🤹🏻	zhongler nuancë lëkure e çelët
@@ -3105,6 +3177,8 @@ $textwords
 🤹🏿	zhongler nuancë lëkure e errët
 🤹🏿‍♀	grua që zhonglon nuancë lëkure e errët
 🤹🏿‍♂	burrë që zhonglon nuancë lëkure e errët
+🤺	skermist
+🤼	mundës
 🤼‍♀	gra që bëjnë mundje
 🤼‍♂	burra që bëjnë mundje
 🤼🏻	mundës nuancë lëkure e çelët
@@ -3122,6 +3196,7 @@ $textwords
 🤼🏿	mundës nuancë lëkure e errët
 🤼🏿‍♀	gra që bëjnë mundje nuancë lëkure e errët
 🤼🏿‍♂	burra që bëjnë mundje nuancë lëkure e errët
+🤽	vaterpolo
 🤽‍♀	gra që luajnë vaterpolo
 🤽‍♂	burra që luajnë vaterpolo
 🤽🏻	vaterpolo nuancë lëkure e çelët
@@ -3139,6 +3214,7 @@ $textwords
 🤽🏿	vaterpolo nuancë lëkure e errët
 🤽🏿‍♀	gra që luajnë vaterpolo nuancë lëkure e errët
 🤽🏿‍♂	burra që luajnë vaterpolo nuancë lëkure e errët
+🤾	hendboll
 🤾‍♀	gra që luajnë hendboll
 🤾‍♂	burra që luajnë hendboll
 🤾🏻	hendboll nuancë lëkure e çelët
@@ -3156,26 +3232,142 @@ $textwords
 🤾🏿	hendboll nuancë lëkure e errët
 🤾🏿‍♀	gra që luajnë hendboll nuancë lëkure e errët
 🤾🏿‍♂	burra që luajnë hendboll nuancë lëkure e errët
+🤿	maskë zhytjeje
+🥀	lule e vyshkur
+🥁	daulle
+🥂	trokitje gotash
+🥃	gotë
+🥄	lugë
+🥅	rrjetë golash
+🥇	medalje e vendit të parë
+🥈	medalje e vendit të dytë
+🥉	medalje e vendit të tretë
+🥊	dorezë boksi
+🥋	uniformë artesh ushtarake
+🥌	gur kurlingu
+🥍	lakros
+🥎	top softbolli
+🥏	hedhje disku
+🥐	kroasant
+🥑	avokado
+🥒	kastravec
+🥓	pastërma
+🥔	patate
+🥕	karotë
+🥖	bagetë
+🥗	sallatë e gjelbër
+🥘	tigan me ushqim
+🥙	bukë e sheshtë me mbushje
+🥚	vezë
+🥛	gotë me qumësht
+🥜	kikirik
+🥝	kivi
+🥞	petulla
+🥟	top brumi i mbushur
+🥠	biskotë fati
+🥡	kuti për ushqim me vete
+🥢	shkopinj për të ngrënë
+🥣	tas me lugë
+🥤	gotë me pipë
+🥥	arrë kokosi
+🥦	brokoli
+🥧	byrek
+🥨	gjevrek i përdredhur
+🥩	mish tul
+🥪	sandviç
+🥫	ushqim i konservuar
+🥬	sallatë
+🥭	mango
+🥮	kek-hënë
+🥯	gjevrek
+🥰	fytyrë e qeshur me 3 zemra
+🥱	fytyrë e mërzitur
+🥲	fytyrë e qeshur me lot
+🥳	fytyrë festive
+🥴	fytyrë e mjegulluar
+🥵	fytyrëkuq
+🥶	fytyrë e ngrirë
+🥷	ninxhë
 🥷🏻	ninxhë nuancë lëkure e çelët
 🥷🏼	ninxhë nuancë lëkure gjysmë e çelët
 🥷🏽	ninxhë nuancë lëkure zeshkane
 🥷🏾	ninxhë nuancë lëkure gjysmë e errët
 🥷🏿	ninxhë nuancë lëkure e errët
+🥸	fytyrë e maskuar
+🥹	fytyrë që mezi mban lotët
+🥺	fytyrë qaramane
+🥻	sari
+🥼	pardesy laboratori
+🥽	syze mbrojtëse
+🥾	këpucë ekskursioni
+🥿	këpucë e sheshtë
 🦀	gaforre
 🦁	fytyrë luani
 🦂	akrep
 🦃	gjel deti
 🦄	fytyrë njëbrirëshi
+🦅	shqiponjë
+🦆	rosak
+🦇	lakuriq nate
+🦈	peshkaqen
+🦉	buf
+🦊	fytyrë dhelpre
+🦋	flutur
+🦌	dre
+🦍	gorillë
+🦎	hardhucë
+🦏	rinoqeront
+🦐	karkalec deti
+🦑	kallamar
+🦒	gjirafë
+🦓	zebër
+🦔	iriq
+🦕	sauropod
+🦖	tiranozaur-reks
+🦗	karkalec
+🦘	kangur
+🦙	lamë
+🦚	pallua
+🦛	hipopotam
+🦜	papagall
+🦝	rakun
+🦞	karavidhe
+🦟	mushkonjë
+🦠	mikrob
+🦡	vjedull
+🦢	mjellmë
+🦣	mamuth
+🦤	zog i rëndë
+🦥	majmun i Bengalit
+🦦	vidër
+🦧	orangutang
+🦨	qelbës
+🦩	flamingo
+🦪	gocë deti
+🦫	kastor
+🦬	bizon
+🦭	fokë
+🦮	qen udhëzues
+🦯	shkop gjurmimi
+🦰	flokë të kuqe
+🦱	flokë kaçurrele
+🦲	qeros
+🦳	flokë të bardha
+🦴	eshtër
+🦵	këmbë
 🦵🏻	këmbë nuancë lëkure e çelët
 🦵🏼	këmbë nuancë lëkure gjysmë e çelët
 🦵🏽	këmbë nuancë lëkure zeshkane
 🦵🏾	këmbë nuancë lëkure gjysmë e errët
 🦵🏿	këmbë nuancë lëkure e errët
+🦶	shputë
 🦶🏻	shputë nuancë lëkure e çelët
 🦶🏼	shputë nuancë lëkure gjysmë e çelët
 🦶🏽	shputë nuancë lëkure zeshkane
 🦶🏾	shputë nuancë lëkure gjysmë e errët
 🦶🏿	shputë nuancë lëkure e errët
+🦷	dhëmb
+🦸	superhero
 🦸‍♀	superheroinë
 🦸‍♂	burrë superhero
 🦸🏻	superhero nuancë lëkure e çelët
@@ -3193,6 +3385,7 @@ $textwords
 🦸🏿	superhero nuancë lëkure e errët
 🦸🏿‍♀	superheroinë nuancë lëkure e errët
 🦸🏿‍♂	burrë superhero nuancë lëkure e errët
+🦹	superzuzar
 🦹‍♀	superzuzare
 🦹‍♂	burrë superzuzar
 🦹🏻	superzuzar nuancë lëkure e çelët
@@ -3210,12 +3403,31 @@ $textwords
 🦹🏿	superzuzar nuancë lëkure e errët
 🦹🏿‍♀	superzuzare nuancë lëkure e errët
 🦹🏿‍♂	burrë superzuzar nuancë lëkure e errët
+🦺	jelek sigurimi
+🦻	vesh me aparat dëgjimi
 🦻🏻	vesh me aparat dëgjimi nuancë lëkure e çelët
 🦻🏼	vesh me aparat dëgjimi nuancë lëkure gjysmë e çelët
 🦻🏽	vesh me aparat dëgjimi nuancë lëkure zeshkane
 🦻🏾	vesh me aparat dëgjimi nuancë lëkure gjysmë e errët
 🦻🏿	vesh me aparat dëgjimi nuancë lëkure e errët
+🦼	karrocë invalidi me motor
+🦽	karrocë invalidi manuale
+🦾	krah mekanik
+🦿	këmbë mekanike
 🧀	copë djathi
+🧁	kek i vogël
+🧂	kripë
+🧃	kuti pijeje
+🧄	hudhër
+🧅	qepë
+🧆	qofte falafel
+🧇	vafer
+🧈	gjalpë
+🧉	kimarrao
+🧊	kub akulli
+🧋	çaj me flluska
+🧌	xhuxh
+🧍	person në këmbë
 🧍‍♀	grua në këmbë
 🧍‍♂	burrë në këmbë
 🧍🏻	person në këmbë nuancë lëkure e çelët
@@ -3233,6 +3445,7 @@ $textwords
 🧍🏿	person në këmbë nuancë lëkure e errët
 🧍🏿‍♀	grua në këmbë nuancë lëkure e errët
 🧍🏿‍♂	burrë në këmbë nuancë lëkure e errët
+🧎	person në gjunjë
 🧎‍➡	person në gjunjë me drejtim djathtas
 🧎‍♀	grua në gjunjë
 🧎‍♀‍➡	grua në gjunjë me drejtim djathtas
@@ -3268,6 +3481,7 @@ $textwords
 🧎🏿‍♀‍➡	grua në gjunjë nuancë lëkure e errët e me drejtim djathtas
 🧎🏿‍♂	burrë në gjunjë nuancë lëkure e errët
 🧎🏿‍♂‍➡	burrë në gjunjë nuancë lëkure e errët e me drejtim djathtas
+🧏	person i shurdhër
 🧏‍♀	grua e shurdhër
 🧏‍♂	burrë i shurdhër
 🧏🏻	person i shurdhër nuancë lëkure e çelët
@@ -3285,6 +3499,8 @@ $textwords
 🧏🏿	person i shurdhër nuancë lëkure e errët
 🧏🏿‍♀	grua e shurdhër nuancë lëkure e errët
 🧏🏿‍♂	burrë i shurdhër nuancë lëkure e errët
+🧐	fytyrë me monokël
+🧑	fëmijë i rritur
 🧑‍✈	person pilot
 🧑‍⚕	person punonjës shëndetësor
 🧑‍⚖	person gjykatës
@@ -3574,16 +3790,19 @@ $textwords
 🧑‍🧒	familje i rritur fëmijë
 🧑‍🧒‍🧒	familje i rritur fëmijë fëmijë
 🧑‍🩰	balerin
+🧒	fëmijë
 🧒🏻	fëmijë nuancë lëkure e çelët
 🧒🏼	fëmijë nuancë lëkure gjysmë e çelët
 🧒🏽	fëmijë nuancë lëkure zeshkane
 🧒🏾	fëmijë nuancë lëkure gjysmë e errët
 🧒🏿	fëmijë nuancë lëkure e errët
+🧓	i ri
 🧓🏻	i ri nuancë lëkure e çelët
 🧓🏼	i ri nuancë lëkure gjysmë e çelët
 🧓🏽	i ri nuancë lëkure zeshkane
 🧓🏾	i ri nuancë lëkure gjysmë e errët
 🧓🏿	i ri nuancë lëkure e errët
+🧔	njëri me mjekër
 🧔‍♀	grua mjekër
 🧔‍♂	burrë mjekër
 🧔🏻	njëri me mjekër nuancë lëkure e çelët
@@ -3601,11 +3820,13 @@ $textwords
 🧔🏿	njëri me mjekër nuancë lëkure e errët
 🧔🏿‍♀	grua nuancë lëkure e errët e mjekër
 🧔🏿‍♂	burrë nuancë lëkure e errët e mjekër
+🧕	grua me shami
 🧕🏻	grua me shami nuancë lëkure e çelët
 🧕🏼	grua me shami nuancë lëkure gjysmë e çelët
 🧕🏽	grua me shami nuancë lëkure zeshkane
 🧕🏾	grua me shami nuancë lëkure gjysmë e errët
 🧕🏿	grua me shami nuancë lëkure e errët
+🧖	person në dhomë me avull
 🧖‍♀	grua në dhomë me avull
 🧖‍♂	burrë në dhomë me avull
 🧖🏻	person në dhomë me avull nuancë lëkure e çelët
@@ -3623,6 +3844,7 @@ $textwords
 🧖🏿	person në dhomë me avull nuancë lëkure e errët
 🧖🏿‍♀	grua në dhomë me avull nuancë lëkure e errët
 🧖🏿‍♂	burrë në dhomë me avull nuancë lëkure e errët
+🧗	person që ngjitet
 🧗‍♀	grua që ngjitet
 🧗‍♂	burrë që ngjitet
 🧗🏻	person që ngjitet nuancë lëkure e çelët
@@ -3640,6 +3862,7 @@ $textwords
 🧗🏿	person që ngjitet nuancë lëkure e errët
 🧗🏿‍♀	grua që ngjitet nuancë lëkure e errët
 🧗🏿‍♂	burrë që ngjitet nuancë lëkure e errët
+🧘	person në pozicion ëndërrues
 🧘‍♀	grua në pozicion ëndërrues
 🧘‍♂	burrë në pozicion ëndërrues
 🧘🏻	person në pozicion ëndërrues nuancë lëkure e çelët
@@ -3657,6 +3880,7 @@ $textwords
 🧘🏿	person në pozicion ëndërrues nuancë lëkure e errët
 🧘🏿‍♀	grua në pozicion ëndërrues nuancë lëkure e errët
 🧘🏿‍♂	burrë në pozicion ëndërrues nuancë lëkure e errët
+🧙	magjistar
 🧙‍♀	magjistare
 🧙‍♂	burrë magjistar
 🧙🏻	magjistar nuancë lëkure e çelët
@@ -3674,6 +3898,7 @@ $textwords
 🧙🏿	magjistar nuancë lëkure e errët
 🧙🏿‍♀	magjistare nuancë lëkure e errët
 🧙🏿‍♂	burrë magjistar nuancë lëkure e errët
+🧚	zanë
 🧚‍♀	grua zanë
 🧚‍♂	burrë zanë
 🧚🏻	zanë nuancë lëkure e çelët
@@ -3691,6 +3916,7 @@ $textwords
 🧚🏿	zanë nuancë lëkure e errët
 🧚🏿‍♀	grua zanë nuancë lëkure e errët
 🧚🏿‍♂	burrë zanë nuancë lëkure e errët
+🧛	vampir
 🧛‍♀	grua vampir
 🧛‍♂	burrë vampir
 🧛🏻	vampir nuancë lëkure e çelët
@@ -3708,6 +3934,7 @@ $textwords
 🧛🏿	vampir nuancë lëkure e errët
 🧛🏿‍♀	grua vampir nuancë lëkure e errët
 🧛🏿‍♂	burrë vampir nuancë lëkure e errët
+🧜	sirenë deti
 🧜‍♀	grua sirenë
 🧜‍♂	burrë sirenë
 🧜🏻	sirenë deti nuancë lëkure e çelët
@@ -3725,6 +3952,7 @@ $textwords
 🧜🏿	sirenë deti nuancë lëkure e errët
 🧜🏿‍♀	grua sirenë nuancë lëkure e errët
 🧜🏿‍♂	burrë sirenë nuancë lëkure e errët
+🧝	kukudh
 🧝‍♀	grua kukudh
 🧝‍♂	burrë kukudh
 🧝🏻	kukudh nuancë lëkure e çelët
@@ -3742,30 +3970,183 @@ $textwords
 🧝🏿	kukudh nuancë lëkure e errët
 🧝🏿‍♀	grua kukudh nuancë lëkure e errët
 🧝🏿‍♂	burrë kukudh nuancë lëkure e errët
+🧞	xhind
 🧞‍♀	grua xhind
 🧞‍♂	burrë xhind
+🧟	zombi
 🧟‍♀	grua zombi
 🧟‍♂	burrë zombi
+🧠	tru
+🧡	zemër ngjyrë portokalli
+🧢	kapelë sqep
+🧣	shall
+🧤	dorashka
+🧥	pallto
+🧦	çorape
+🧧	zarf i kuq
+🧨	fishekzjarr
+🧩	lojë me bashkim pjesësh figure
+🧪	epruvetë
+🧫	lamelë
+🧬	ADN
+🧭	busull
+🧮	abak
+🧯	fikës zjarri
+🧰	kuti veglash
+🧱	tullë
+🧲	magnet
+🧳	bagazh
+🧴	shishe solucioni
+🧵	fije
+🧶	fill
+🧷	paramane
+🧸	arush pelushi
+🧹	fshesë
+🧺	shportë
+🧻	rrotë letre
+🧼	sapun
+🧽	sfungjer
+🧾	faturë
+🧿	hajmali kundër syrit të keq
+🩰	këpucë baleti
+🩱	kostum plazhi
+🩲	mbathje plazhi
+🩳	pantallona të shkurtra
+🩴	sandale me rrip përpara
+🩵	zemër ngjyrë blu e çelët
+🩶	zemër ngjyrë gri
+🩷	zemër ngjyrë rozë
+🩸	pikë gjaku
+🩹	fashë ngjitëse
+🩺	stetoskop
+🩻	grafi
+🩼	patericë
+🪀	jo-jo
+🪁	balonë
+🪂	parashutë
+🪃	bumerang
+🪄	shkop magjik
+🪅	pinjata
+🪆	matrioshka
+🪇	maraka
+🪈	flaut
+🪉	harpë
+🪊	trombon
+🪋	meteor
+🪌	gomë fshirëse
+🪍	rrjetë me dorezë
+🪎	arkë thesari
+🪏	lopatë
+🪐	planet me unazë
+🪑	karrige
+🪒	brisk rroje
+🪓	sëpatë
+🪔	llambë me vaj
+🪕	banxho
+🪖	kokore ushtrarake
+🪗	fizarmonikë
+🪘	daulle e gjatë
+🪙	monedhë
+🪚	sharrë marangozi
+🪛	kaçavidë
+🪜	shkallë
+🪝	kanxhë
+🪞	pasqyrë
+🪟	dritare
+🪠	pompë
+🪡	gjilpërë qepjeje
+🪢	nyjë
+🪣	kovë
+🪤	çark
+🪥	furçë dhëmbësh
+🪦	gur varri
+🪧	pankartë
+🪨	shkëmb
+🪩	sferë diskoje
+🪪	letërnjoftim
+🪫	bateri e ulët
+🪬	hajmali
+🪭	freskore
+🪮	krehër për të mbledhur flokët
+🪯	kandë
+🪰	mizë
+🪱	krimb
+🪲	brumbull
+🪳	kacabu
+🪴	bimë në vazo
+🪵	dru
+🪶	pendë
+🪷	zambak uji
+🪸	koral
+🪹	fole bosh
+🪺	fole me vezë
+🪻	zymbyl
+🪼	kandil deti
+🪽	krah
+🪾	pemë e zhveshur
+🪿	patë
+🫀	zemër
+🫁	mushkëri
+🫂	njerëz që përqafohen
+🫃	burrë shtatzënë
 🫃🏻	burrë shtatzënë nuancë lëkure e çelët
 🫃🏼	burrë shtatzënë nuancë lëkure gjysmë e çelët
 🫃🏽	burrë shtatzënë nuancë lëkure zeshkane
 🫃🏾	burrë shtatzënë nuancë lëkure gjysmë e errët
 🫃🏿	burrë shtatzënë nuancë lëkure e errët
+🫄	person shtatzënë
 🫄🏻	person shtatzënë nuancë lëkure e çelët
 🫄🏼	person shtatzënë nuancë lëkure gjysmë e çelët
 🫄🏽	person shtatzënë nuancë lëkure zeshkane
 🫄🏾	person shtatzënë nuancë lëkure gjysmë e errët
 🫄🏿	person shtatzënë nuancë lëkure e errët
+🫅	person me kurorë
 🫅🏻	person me kurorë nuancë lëkure e çelët
 🫅🏼	person me kurorë nuancë lëkure gjysmë e çelët
 🫅🏽	person me kurorë nuancë lëkure zeshkane
 🫅🏾	person me kurorë nuancë lëkure gjysmë e errët
 🫅🏿	person me kurorë nuancë lëkure e errët
+🫆	gjurmë gishti
+🫈	krijesë leshatore
+🫌	flutur monarke
+🫍	orkë
+🫎	dre brilopatë
+🫏	gomar
+🫐	boronica
+🫑	patëllxhanë për mbushje
+🫒	ulli
+🫓	bukë e sheshtë
+🫔	tamale
+🫕	fondue
+🫖	çajnik
+🫗	hedhje lëngu
+🫘	fasule
+🫙	kavanoz
+🫚	rrënjë xhenxhefili
+🫛	bizele bishtajë
+🫜	perime me rrënjë
+🫝	kastravec turshi
+🫟	spërkë
+🫠	fytyrë që shkrin
+🫡	fytyrë përshëndetëse
+🫢	fytyrë me sy të hapur dhe dorën mbi gojë
+🫣	fytyrë me sy përgjues
+🫤	fytyrë me gojë diagonale
+🫥	fytyrë me vijë të pikëzuar
+🫦	kafshim buze
+🫧	flluska
+🫨	fytyrë që tundet
+🫩	fytyrë me qeska poshtë syve
+🫪	fytyrë e shtrembëruar
+🫫	fytyrë që çahet
+🫯	re grindjesh
+🫰	dorë me gishtin tregues dhe të madhin të kapur
 🫰🏻	dorë me gishtin tregues dhe të madhin të kapur nuancë lëkure e çelët
 🫰🏼	dorë me gishtin tregues dhe të madhin të kapur nuancë lëkure gjysmë e çelët
 🫰🏽	dorë me gishtin tregues dhe të madhin të kapur nuancë lëkure zeshkane
 🫰🏾	dorë me gishtin tregues dhe të madhin të kapur nuancë lëkure gjysmë e errët
 🫰🏿	dorë me gishtin tregues dhe të madhin të kapur nuancë lëkure e errët
+🫱	dorë djathtas
 🫱🏻	dorë djathtas nuancë lëkure e çelët
 🫱🏻‍🫲🏼	shtrëngim duarsh nuancë lëkure e çelët e nuancë lëkure gjysmë e çelët
 🫱🏻‍🫲🏽	shtrëngim duarsh nuancë lëkure e çelët e nuancë lëkure zeshkane
@@ -3791,46 +4172,55 @@ $textwords
 🫱🏿‍🫲🏼	shtrëngim duarsh nuancë lëkure e errët e nuancë lëkure gjysmë e çelët
 🫱🏿‍🫲🏽	shtrëngim duarsh nuancë lëkure e errët e nuancë lëkure zeshkane
 🫱🏿‍🫲🏾	shtrëngim duarsh nuancë lëkure e errët e nuancë lëkure gjysmë e errët
+🫲	dorë majtas
 🫲🏻	dorë majtas nuancë lëkure e çelët
 🫲🏼	dorë majtas nuancë lëkure gjysmë e çelët
 🫲🏽	dorë majtas nuancë lëkure zeshkane
 🫲🏾	dorë majtas nuancë lëkure gjysmë e errët
 🫲🏿	dorë majtas nuancë lëkure e errët
+🫳	dorë me pëllëmbë poshtë
 🫳🏻	dorë me pëllëmbë poshtë nuancë lëkure e çelët
 🫳🏼	dorë me pëllëmbë poshtë nuancë lëkure gjysmë e çelët
 🫳🏽	dorë me pëllëmbë poshtë nuancë lëkure zeshkane
 🫳🏾	dorë me pëllëmbë poshtë nuancë lëkure gjysmë e errët
 🫳🏿	dorë me pëllëmbë poshtë nuancë lëkure e errët
+🫴	dorë me pëllëmbë lart
 🫴🏻	dorë me pëllëmbë lart nuancë lëkure e çelët
 🫴🏼	dorë me pëllëmbë lart nuancë lëkure gjysmë e çelët
 🫴🏽	dorë me pëllëmbë lart nuancë lëkure zeshkane
 🫴🏾	dorë me pëllëmbë lart nuancë lëkure gjysmë e errët
 🫴🏿	dorë me pëllëmbë lart nuancë lëkure e errët
+🫵	gishti tregues nga shikuesi
 🫵🏻	gishti tregues nga shikuesi nuancë lëkure e çelët
 🫵🏼	gishti tregues nga shikuesi nuancë lëkure gjysmë e çelët
 🫵🏽	gishti tregues nga shikuesi nuancë lëkure zeshkane
 🫵🏾	gishti tregues nga shikuesi nuancë lëkure gjysmë e errët
 🫵🏿	gishti tregues nga shikuesi nuancë lëkure e errët
+🫶	duar si zemër
 🫶🏻	duar si zemër nuancë lëkure e çelët
 🫶🏼	duar si zemër nuancë lëkure gjysmë e çelët
 🫶🏽	duar si zemër nuancë lëkure zeshkane
 🫶🏾	duar si zemër nuancë lëkure gjysmë e errët
 🫶🏿	duar si zemër nuancë lëkure e errët
+🫷	dorë që shtyn majtas
 🫷🏻	dorë që shtyn majtas nuancë lëkure e çelët
 🫷🏼	dorë që shtyn majtas nuancë lëkure gjysmë e çelët
 🫷🏽	dorë që shtyn majtas nuancë lëkure zeshkane
 🫷🏾	dorë që shtyn majtas nuancë lëkure gjysmë e errët
 🫷🏿	dorë që shtyn majtas nuancë lëkure e errët
+🫸	dorë që shtyn djathtas
 🫸🏻	dorë që shtyn djathtas nuancë lëkure e çelët
 🫸🏼	dorë që shtyn djathtas nuancë lëkure gjysmë e çelët
 🫸🏽	dorë që shtyn djathtas nuancë lëkure zeshkane
 🫸🏾	dorë që shtyn djathtas nuancë lëkure gjysmë e errët
 🫸🏿	dorë që shtyn djathtas nuancë lëkure e errët
+🫹	shenja e gishtit të madh majtas
 🫹🏻	shenja e gishtit të madh majtas nuancë lëkure e çelët
 🫹🏼	shenja e gishtit të madh majtas nuancë lëkure gjysmë e çelët
 🫹🏽	shenja e gishtit të madh majtas nuancë lëkure zeshkane
 🫹🏾	shenja e gishtit të madh majtas nuancë lëkure gjysmë e errët
 🫹🏿	shenja e gishtit të madh majtas nuancë lëkure e errët
+🫺	shenja e gishtit të madh djathtas
 🫺🏻	shenja e gishtit të madh djathtas nuancë lëkure e çelët
 🫺🏼	shenja e gishtit të madh djathtas nuancë lëkure gjysmë e çelët
 🫺🏽	shenja e gishtit të madh djathtas nuancë lëkure zeshkane

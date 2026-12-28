@@ -2488,6 +2488,7 @@ $textwords
 🕷	zirneklis
 🕸	zirnekļa tīkls
 🕹	kursorsvira
+🕺	vīrietis dejo
 🕺🏻	vīrietis dejo gaišs ādas tonis
 🕺🏼	vīrietis dejo vidēji gaišs ādas tonis
 🕺🏽	vīrietis dejo vidējs ādas tonis
@@ -2516,6 +2517,7 @@ $textwords
 🖖🏽	vulkāniešu sveiciens vidējs ādas tonis
 🖖🏾	vulkāniešu sveiciens vidēji tumšs ādas tonis
 🖖🏿	vulkāniešu sveiciens tumšs ādas tonis
+🖤	melna sirds
 🖥	galddators
 🖨	printeris
 🖱	datorpele
@@ -2910,6 +2912,17 @@ $textwords
 🛎	galda zvans
 🛏	gulta
 🛐	lūgšanu vieta
+🛑	stopzīme
+🛒	iepirkumu ratiņi
+🛕	hinduistu templis
+🛖	būda
+🛗	lifts
+🛘	nogruvums
+🛙	bāka
+🛜	bezvadu internets
+🛝	rotaļu laukuma slidkalniņš
+🛞	ritenis
+🛟	gredzenu boja
 🛠	āmurs un uzgriežņu atslēga
 🛡	vairogs
 🛢	eļļas tvertne
@@ -2921,11 +2934,37 @@ $textwords
 🛬	lidmašīnas nosēšanās
 🛰	satelīts
 🛳	pasažieru kuģis
+🛴	skuteris
+🛵	motorollers
+🛶	kanoe
+🛷	kamaniņas
+🛸	lidojošais šķīvītis
+🛹	skrituļdēlis
+🛺	autorikša
+🛻	piegādes auto
+🛼	skrituļslida
+🟠	oranžs aplis
+🟡	dzeltens aplis
+🟢	zaļš aplis
+🟣	violets aplis
+🟤	brūns aplis
+🟥	sarkans kvadrāts
+🟦	zils kvadrāts
+🟧	oranžs kvadrāts
+🟨	dzeltens kvadrāts
+🟩	zaļš kvadrāts
+🟪	violets kvadrāts
+🟫	brūns kvadrāts
+🟰	smagā vienādības zīme
+🤌	pastiepti pirksti
 🤌🏻	pastiepti pirksti gaišs ādas tonis
 🤌🏼	pastiepti pirksti vidēji gaišs ādas tonis
 🤌🏽	pastiepti pirksti vidējs ādas tonis
 🤌🏾	pastiepti pirksti vidēji tumšs ādas tonis
 🤌🏿	pastiepti pirksti tumšs ādas tonis
+🤍	balta sirds
+🤎	brūna sirds
+🤏	roka rāda drusciņu
 🤏🏻	roka rāda drusciņu gaišs ādas tonis
 🤏🏼	roka rāda drusciņu vidēji gaišs ādas tonis
 🤏🏽	roka rāda drusciņu vidējs ādas tonis
@@ -2945,41 +2984,55 @@ $textwords
 🤘🏽	ragu simbols vidējs ādas tonis
 🤘🏾	ragu simbols vidēji tumšs ādas tonis
 🤘🏿	ragu simbols tumšs ādas tonis
+🤙	piezvani man
 🤙🏻	piezvani man gaišs ādas tonis
 🤙🏼	piezvani man vidēji gaišs ādas tonis
 🤙🏽	piezvani man vidējs ādas tonis
 🤙🏾	piezvani man vidēji tumšs ādas tonis
 🤙🏿	piezvani man tumšs ādas tonis
+🤚	pacelta plauksta
 🤚🏻	pacelta plauksta gaišs ādas tonis
 🤚🏼	pacelta plauksta vidēji gaišs ādas tonis
 🤚🏽	pacelta plauksta vidējs ādas tonis
 🤚🏾	pacelta plauksta vidēji tumšs ādas tonis
 🤚🏿	pacelta plauksta tumšs ādas tonis
+🤛	dūre pa kreisi
 🤛🏻	dūre pa kreisi gaišs ādas tonis
 🤛🏼	dūre pa kreisi vidēji gaišs ādas tonis
 🤛🏽	dūre pa kreisi vidējs ādas tonis
 🤛🏾	dūre pa kreisi vidēji tumšs ādas tonis
 🤛🏿	dūre pa kreisi tumšs ādas tonis
+🤜	dūre pa labi
 🤜🏻	dūre pa labi gaišs ādas tonis
 🤜🏼	dūre pa labi vidēji gaišs ādas tonis
 🤜🏽	dūre pa labi vidējs ādas tonis
 🤜🏾	dūre pa labi vidēji tumšs ādas tonis
 🤜🏿	dūre pa labi tumšs ādas tonis
+🤝	rokasspiediens
 🤝🏻	rokasspiediens gaišs ādas tonis
 🤝🏼	rokasspiediens vidēji gaišs ādas tonis
 🤝🏽	rokasspiediens vidējs ādas tonis
 🤝🏾	rokasspiediens vidēji tumšs ādas tonis
 🤝🏿	rokasspiediens tumšs ādas tonis
+🤞	sakrustoti pirksti
 🤞🏻	sakrustoti pirksti gaišs ādas tonis
 🤞🏼	sakrustoti pirksti vidēji gaišs ādas tonis
 🤞🏽	sakrustoti pirksti vidējs ādas tonis
 🤞🏾	sakrustoti pirksti vidēji tumšs ādas tonis
 🤞🏿	sakrustoti pirksti tumšs ādas tonis
+🤟	mīlas žests
 🤟🏻	mīlas žests gaišs ādas tonis
 🤟🏼	mīlas žests vidēji gaišs ādas tonis
 🤟🏽	mīlas žests vidējs ādas tonis
 🤟🏾	mīlas žests vidēji tumšs ādas tonis
 🤟🏿	mīlas žests tumšs ādas tonis
+🤠	seja kovboja cepurē
+🤡	klauna seja
+🤢	nelabums
+🤣	vārtās smieklos pa grīdu
+🤤	siekalojas
+🤥	melojoša seja
+🤦	cilvēks ar saķertu galvu
 🤦‍♀	sieviete ar saķertu galvu
 🤦‍♂	vīrietis ar saķertu galvu
 🤦🏻	cilvēks ar saķertu galvu gaišs ādas tonis
@@ -2997,31 +3050,46 @@ $textwords
 🤦🏿	cilvēks ar saķertu galvu tumšs ādas tonis
 🤦🏿‍♀	sieviete ar saķertu galvu tumšs ādas tonis
 🤦🏿‍♂	vīrietis ar saķertu galvu tumšs ādas tonis
+🤧	šķauda
+🤨	seja ar paceltām uzacīm
+🤩	zvaigžņu pārņemts
+🤪	traka seja
+🤫	šušinoša seja
+🤬	seja ar simboliem uz mutes
+🤭	seja ar roku pār muti
+🤮	vemjoša seja
+🤯	eksplodējoša galva
+🤰	sieviete stāvoklī
 🤰🏻	sieviete stāvoklī gaišs ādas tonis
 🤰🏼	sieviete stāvoklī vidēji gaišs ādas tonis
 🤰🏽	sieviete stāvoklī vidējs ādas tonis
 🤰🏾	sieviete stāvoklī vidēji tumšs ādas tonis
 🤰🏿	sieviete stāvoklī tumšs ādas tonis
+🤱	barošana ar krūti
 🤱🏻	barošana ar krūti gaišs ādas tonis
 🤱🏼	barošana ar krūti vidēji gaišs ādas tonis
 🤱🏽	barošana ar krūti vidējs ādas tonis
 🤱🏾	barošana ar krūti vidēji tumšs ādas tonis
 🤱🏿	barošana ar krūti tumšs ādas tonis
+🤲	plaukstas kopā
 🤲🏻	plaukstas kopā gaišs ādas tonis
 🤲🏼	plaukstas kopā vidēji gaišs ādas tonis
 🤲🏽	plaukstas kopā vidējs ādas tonis
 🤲🏾	plaukstas kopā vidēji tumšs ādas tonis
 🤲🏿	plaukstas kopā tumšs ādas tonis
+🤳	pašfoto
 🤳🏻	pašfoto gaišs ādas tonis
 🤳🏼	pašfoto vidēji gaišs ādas tonis
 🤳🏽	pašfoto vidējs ādas tonis
 🤳🏾	pašfoto vidēji tumšs ādas tonis
 🤳🏿	pašfoto tumšs ādas tonis
+🤴	princis
 🤴🏻	princis gaišs ādas tonis
 🤴🏼	princis vidēji gaišs ādas tonis
 🤴🏽	princis vidējs ādas tonis
 🤴🏾	princis vidēji tumšs ādas tonis
 🤴🏿	princis tumšs ādas tonis
+🤵	persona smokingā
 🤵‍♀	sieviete smokingā
 🤵‍♂	vīrietis smokingā
 🤵🏻	persona smokingā gaišs ādas tonis
@@ -3039,11 +3107,13 @@ $textwords
 🤵🏿	persona smokingā tumšs ādas tonis
 🤵🏿‍♀	sieviete smokingā tumšs ādas tonis
 🤵🏿‍♂	vīrietis smokingā tumšs ādas tonis
+🤶	Ziemassvētku omīte
 🤶🏻	Ziemassvētku omīte gaišs ādas tonis
 🤶🏼	Ziemassvētku omīte vidēji gaišs ādas tonis
 🤶🏽	Ziemassvētku omīte vidējs ādas tonis
 🤶🏾	Ziemassvētku omīte vidēji tumšs ādas tonis
 🤶🏿	Ziemassvētku omīte tumšs ādas tonis
+🤷	rausta plecus
 🤷‍♀	sieviete rausta plecus
 🤷‍♂	vīrietis rausta plecus
 🤷🏻	rausta plecus gaišs ādas tonis
@@ -3061,6 +3131,7 @@ $textwords
 🤷🏿	rausta plecus tumšs ādas tonis
 🤷🏿‍♀	sieviete rausta plecus tumšs ādas tonis
 🤷🏿‍♂	vīrietis rausta plecus tumšs ādas tonis
+🤸	ritenītis
 🤸‍♀	akrobāte
 🤸‍♂	akrobāts
 🤸🏻	ritenītis gaišs ādas tonis
@@ -3078,6 +3149,7 @@ $textwords
 🤸🏿	ritenītis tumšs ādas tonis
 🤸🏿‍♀	akrobāte tumšs ādas tonis
 🤸🏿‍♂	akrobāts tumšs ādas tonis
+🤹	žonglēšana
 🤹‍♀	žongliere
 🤹‍♂	žonglieris
 🤹🏻	žonglēšana gaišs ādas tonis
@@ -3095,6 +3167,8 @@ $textwords
 🤹🏿	žonglēšana tumšs ādas tonis
 🤹🏿‍♀	žongliere tumšs ādas tonis
 🤹🏿‍♂	žonglieris tumšs ādas tonis
+🤺	paukotājs
+🤼	cīkstoņi
 🤼‍♀	cīkstone
 🤼‍♂	cīkstonis
 🤼🏻	cīkstoņi gaišs ādas tonis
@@ -3112,6 +3186,7 @@ $textwords
 🤼🏿	cīkstoņi tumšs ādas tonis
 🤼🏿‍♀	cīkstone tumšs ādas tonis
 🤼🏿‍♂	cīkstonis tumšs ādas tonis
+🤽	ūdenspolo sportists
 🤽‍♀	ūdenspolo spēlētāja
 🤽‍♂	ūdenspolo spēlētājs
 🤽🏻	ūdenspolo sportists gaišs ādas tonis
@@ -3129,6 +3204,7 @@ $textwords
 🤽🏿	ūdenspolo sportists tumšs ādas tonis
 🤽🏿‍♀	ūdenspolo spēlētāja tumšs ādas tonis
 🤽🏿‍♂	ūdenspolo spēlētājs tumšs ādas tonis
+🤾	rokasbumba
 🤾‍♀	rokasbumbas spēlētāja
 🤾‍♂	rokasbumbas spēlētājs
 🤾🏻	rokasbumba gaišs ādas tonis
@@ -3146,26 +3222,142 @@ $textwords
 🤾🏿	rokasbumba tumšs ādas tonis
 🤾🏿‍♀	rokasbumbas spēlētāja tumšs ādas tonis
 🤾🏿‍♂	rokasbumbas spēlētājs tumšs ādas tonis
+🤿	niršanas maska
+🥀	novītusi puķe
+🥁	bungas
+🥂	glāžu skandināšana
+🥃	viskija glāze
+🥄	karote
+🥅	vārti ar tīklu
+🥇	medaļa par 1 vietu
+🥈	medaļa par 2 vietu
+🥉	medaļa par 3 vietu
+🥊	boksa cimds
+🥋	cīņu sporta tērps
+🥌	kērlinga akmens
+🥍	lakross
+🥎	softbols
+🥏	lidojošais šķīvis
+🥐	kruasāns
+🥑	avokado
+🥒	gurķis
+🥓	bekons
+🥔	kartupelis
+🥕	burkāns
+🥖	bagete
+🥗	zaļie salāti
+🥘	sautējums pannā
+🥙	pildīts lavašs
+🥚	ola
+🥛	piena glāze
+🥜	zemesrieksti
+🥝	kivi auglis
+🥞	pankūkas
+🥟	pelmeņi
+🥠	laimes cepumiņš
+🥡	kastīte līdzņemšanai
+🥢	irbulīši
+🥣	bļoda ar karoti
+🥤	dzēriens ar salmiņu
+🥥	kokosrieksts
+🥦	brokoļi
+🥧	pīrāgs
+🥨	kliņģeris
+🥩	gaļas gabals
+🥪	sendvičs
+🥫	konservi
+🥬	lapu dārzenis
+🥭	mango
+🥮	Mēness kūka
+🥯	beigelis
+🥰	smaidoša seja ar sirsniņām
+🥱	seja žāvājas
+🥲	smaidoša seja ar asaru
+🥳	ballīšu seja
+🥴	noreibusi seja
+🥵	piesārtusi seja
+🥶	nosalusi seja
+🥷	nindzja
 🥷🏻	nindzja gaišs ādas tonis
 🥷🏼	nindzja vidēji gaišs ādas tonis
 🥷🏽	nindzja vidējs ādas tonis
 🥷🏾	nindzja vidēji tumšs ādas tonis
 🥷🏿	nindzja tumšs ādas tonis
+🥸	paslēpta seja
+🥹	seja ar aizturētām asarām
+🥺	lūdzoša seja
+🥻	sari
+🥼	laboratorijas halāts
+🥽	aizsargbrilles
+🥾	pārgājienu zābaks
+🥿	baleta kurpe
 🦀	krabis
 🦁	lauva
 🦂	skorpions
 🦃	tītars
 🦄	vienradzis
+🦅	ērglis
+🦆	pīle
+🦇	sikspārnis
+🦈	haizivs
+🦉	pūce
+🦊	lapsa
+🦋	taurenis
+🦌	briedis
+🦍	gorilla
+🦎	ķirzaka
+🦏	degunradzis
+🦐	garnele
+🦑	kalmārs
+🦒	žirafe
+🦓	zebra
+🦔	ezis
+🦕	zauropods
+🦖	tiranozaurs
+🦗	circenis
+🦘	ķengurs
+🦙	lama
+🦚	pāvs
+🦛	nīlzirgs
+🦜	papagailis
+🦝	jenots
+🦞	omārs
+🦟	ods
+🦠	mikrobs
+🦡	āpsis
+🦢	gulbis
+🦣	mamuts
+🦤	dodo
+🦥	sliņķis
+🦦	ūdrs
+🦧	orangutans
+🦨	skunkss
+🦩	flamingo
+🦪	austere
+🦫	bebrs
+🦬	bizons
+🦭	ronis
+🦮	suns pavadonis
+🦯	baltais atbalsta spieķis
+🦰	sarkani mati
+🦱	sprogaini mati
+🦲	bez matiem
+🦳	sirmi mati
+🦴	kauls
+🦵	kāja
 🦵🏻	kāja gaišs ādas tonis
 🦵🏼	kāja vidēji gaišs ādas tonis
 🦵🏽	kāja vidējs ādas tonis
 🦵🏾	kāja vidēji tumšs ādas tonis
 🦵🏿	kāja tumšs ādas tonis
+🦶	pēda
 🦶🏻	pēda gaišs ādas tonis
 🦶🏼	pēda vidēji gaišs ādas tonis
 🦶🏽	pēda vidējs ādas tonis
 🦶🏾	pēda vidēji tumšs ādas tonis
 🦶🏿	pēda tumšs ādas tonis
+🦷	zobs
+🦸	supervaronis
 🦸‍♀	sieviete supervarone
 🦸‍♂	vīrietis supervaronis
 🦸🏻	supervaronis gaišs ādas tonis
@@ -3183,6 +3375,7 @@ $textwords
 🦸🏿	supervaronis tumšs ādas tonis
 🦸🏿‍♀	sieviete supervarone tumšs ādas tonis
 🦸🏿‍♂	vīrietis supervaronis tumšs ādas tonis
+🦹	superļaunais
 🦹‍♀	superļaunā sieviete
 🦹‍♂	superļaunais vīrietis
 🦹🏻	superļaunais gaišs ādas tonis
@@ -3200,12 +3393,31 @@ $textwords
 🦹🏿	superļaunais tumšs ādas tonis
 🦹🏿‍♀	superļaunā sieviete tumšs ādas tonis
 🦹🏿‍♂	superļaunais vīrietis tumšs ādas tonis
+🦺	drošības veste
+🦻	auss ar dzirdes aparātu
 🦻🏻	auss ar dzirdes aparātu gaišs ādas tonis
 🦻🏼	auss ar dzirdes aparātu vidēji gaišs ādas tonis
 🦻🏽	auss ar dzirdes aparātu vidējs ādas tonis
 🦻🏾	auss ar dzirdes aparātu vidēji tumšs ādas tonis
 🦻🏿	auss ar dzirdes aparātu tumšs ādas tonis
+🦼	ar motoru darbināms ratiņkrēsls
+🦽	manuāli darbināms ratiņkrēsls
+🦾	mehāniska roka
+🦿	mehāniska kāja
 🧀	siera šķēle
+🧁	kēksiņš
+🧂	sāls
+🧃	dzēriena kārba
+🧄	ķiploks
+🧅	sīpols
+🧆	felāfels
+🧇	vafele
+🧈	sviests
+🧉	mate
+🧊	ledus gabaliņš
+🧋	burbuļtēja
+🧌	trollis
+🧍	stāvoša persona
 🧍‍♀	stāvoša sieviete
 🧍‍♂	stāvošs vīrietis
 🧍🏻	stāvoša persona gaišs ādas tonis
@@ -3223,6 +3435,7 @@ $textwords
 🧍🏿	stāvoša persona tumšs ādas tonis
 🧍🏿‍♀	stāvoša sieviete tumšs ādas tonis
 🧍🏿‍♂	stāvošs vīrietis tumšs ādas tonis
+🧎	persona uz ceļiem
 🧎‍➡	persona uz ceļiem skatās pa labi
 🧎‍♀	sieviete uz ceļiem
 🧎‍♀‍➡	sieviete uz ceļiem skatās pa labi
@@ -3258,6 +3471,7 @@ $textwords
 🧎🏿‍♀‍➡	sieviete uz ceļiem tumšs ādas tonis un skatās pa labi
 🧎🏿‍♂	vīrietis uz ceļiem tumšs ādas tonis
 🧎🏿‍♂‍➡	vīrietis uz ceļiem tumšs ādas tonis un skatās pa labi
+🧏	nedzirdīga persona
 🧏‍♀	nedzirdīga sieviete
 🧏‍♂	nedzirdīgs vīrietis
 🧏🏻	nedzirdīga persona gaišs ādas tonis
@@ -3275,6 +3489,8 @@ $textwords
 🧏🏿	nedzirdīga persona tumšs ādas tonis
 🧏🏿‍♀	nedzirdīga sieviete tumšs ādas tonis
 🧏🏿‍♂	nedzirdīgs vīrietis tumšs ādas tonis
+🧐	seja ar monokli
+🧑	pieaugušais
 🧑‍✈	vīrietis pilots
 🧑‍⚕	veselības aprūpes darbinieks
 🧑‍⚖	soģis
@@ -3564,16 +3780,19 @@ $textwords
 🧑‍🧒	ģimene pieaugušais bērns
 🧑‍🧒‍🧒	ģimene pieaugušais bērns bērns
 🧑‍🩰	baletdejotājs
+🧒	bērns
 🧒🏻	bērns gaišs ādas tonis
 🧒🏼	bērns vidēji gaišs ādas tonis
 🧒🏽	bērns vidējs ādas tonis
 🧒🏾	bērns vidēji tumšs ādas tonis
 🧒🏿	bērns tumšs ādas tonis
+🧓	vecāks pieaugušais
 🧓🏻	vecāks pieaugušais gaišs ādas tonis
 🧓🏼	vecāks pieaugušais vidēji gaišs ādas tonis
 🧓🏽	vecāks pieaugušais vidējs ādas tonis
 🧓🏾	vecāks pieaugušais vidēji tumšs ādas tonis
 🧓🏿	vecāks pieaugušais tumšs ādas tonis
+🧔	bārdains vīrietis
 🧔‍♀	sieviete ar bārdu
 🧔‍♂	vīrietis ar bārdu
 🧔🏻	bārdains vīrietis gaišs ādas tonis
@@ -3591,11 +3810,13 @@ $textwords
 🧔🏿	bārdains vīrietis tumšs ādas tonis
 🧔🏿‍♀	sieviete ar bārdu tumšs ādas tonis
 🧔🏿‍♂	vīrietis ar bārdu tumšs ādas tonis
+🧕	sieviete ar lakatu
 🧕🏻	sieviete ar lakatu gaišs ādas tonis
 🧕🏼	sieviete ar lakatu vidēji gaišs ādas tonis
 🧕🏽	sieviete ar lakatu vidējs ādas tonis
 🧕🏾	sieviete ar lakatu vidēji tumšs ādas tonis
 🧕🏿	sieviete ar lakatu tumšs ādas tonis
+🧖	cilvēks tvaika telpā
 🧖‍♀	sieviete tvaika telpā
 🧖‍♂	vīrietis tvaika telpā
 🧖🏻	cilvēks tvaika telpā gaišs ādas tonis
@@ -3613,6 +3834,7 @@ $textwords
 🧖🏿	cilvēks tvaika telpā tumšs ādas tonis
 🧖🏿‍♀	sieviete tvaika telpā tumšs ādas tonis
 🧖🏿‍♂	vīrietis tvaika telpā tumšs ādas tonis
+🧗	kalnā kāpējs
 🧗‍♀	alpīniste
 🧗‍♂	alpīnists
 🧗🏻	kalnā kāpējs gaišs ādas tonis
@@ -3630,6 +3852,7 @@ $textwords
 🧗🏿	kalnā kāpējs tumšs ādas tonis
 🧗🏿‍♀	alpīniste tumšs ādas tonis
 🧗🏿‍♂	alpīnists tumšs ādas tonis
+🧘	cilvēks lotosa pozā
 🧘‍♀	sieviete lotosa pozā
 🧘‍♂	vīrietis lotosa pozā
 🧘🏻	cilvēks lotosa pozā gaišs ādas tonis
@@ -3647,6 +3870,7 @@ $textwords
 🧘🏿	cilvēks lotosa pozā tumšs ādas tonis
 🧘🏿‍♀	sieviete lotosa pozā tumšs ādas tonis
 🧘🏿‍♂	vīrietis lotosa pozā tumšs ādas tonis
+🧙	mags
 🧙‍♀	zintniece
 🧙‍♂	zintnieks
 🧙🏻	mags gaišs ādas tonis
@@ -3664,6 +3888,7 @@ $textwords
 🧙🏿	mags tumšs ādas tonis
 🧙🏿‍♀	zintniece tumšs ādas tonis
 🧙🏿‍♂	zintnieks tumšs ādas tonis
+🧚	feja
 🧚‍♀	laumiņa
 🧚‍♂	laumiņš
 🧚🏻	feja gaišs ādas tonis
@@ -3681,6 +3906,7 @@ $textwords
 🧚🏿	feja tumšs ādas tonis
 🧚🏿‍♀	laumiņa tumšs ādas tonis
 🧚🏿‍♂	laumiņš tumšs ādas tonis
+🧛	vampīrs
 🧛‍♀	vampīre
 🧛‍♂	vīriešu kārtas vampīrs
 🧛🏻	vampīrs gaišs ādas tonis
@@ -3698,6 +3924,7 @@ $textwords
 🧛🏿	vampīrs tumšs ādas tonis
 🧛🏿‍♀	vampīre tumšs ādas tonis
 🧛🏿‍♂	vīriešu kārtas vampīrs tumšs ādas tonis
+🧜	cilvēks nāra
 🧜‍♀	nāra
 🧜‍♂	vīrietis nāra
 🧜🏻	cilvēks nāra gaišs ādas tonis
@@ -3715,6 +3942,7 @@ $textwords
 🧜🏿	cilvēks nāra tumšs ādas tonis
 🧜🏿‍♀	nāra tumšs ādas tonis
 🧜🏿‍♂	vīrietis nāra tumšs ādas tonis
+🧝	elfs
 🧝‍♀	elfa
 🧝‍♂	elfu vīrietis
 🧝🏻	elfs gaišs ādas tonis
@@ -3732,30 +3960,183 @@ $textwords
 🧝🏿	elfs tumšs ādas tonis
 🧝🏿‍♀	elfa tumšs ādas tonis
 🧝🏿‍♂	elfu vīrietis tumšs ādas tonis
+🧞	džins
 🧞‍♀	sieviete džins
 🧞‍♂	vīrietis džins
+🧟	zombijs
 🧟‍♀	zombijsieviete
 🧟‍♂	zombijvīrietis
+🧠	smadzenes
+🧡	oranža sirds
+🧢	cepure ar nagu
+🧣	šalle
+🧤	cimdi
+🧥	mētelis
+🧦	zeķes
+🧧	sarkana aploksne
+🧨	petarde
+🧩	attēlu mīkla
+🧪	mēģene
+🧫	Petri trauks
+🧬	DNS
+🧭	kompass
+🧮	skaitīkļi
+🧯	ugunsdzēsības aparāts
+🧰	darbarīku kaste
+🧱	ķieģelis
+🧲	magnēts
+🧳	bagāža
+🧴	losjona pudele
+🧵	pavediens
+🧶	dzija
+🧷	saspraude
+🧸	lāčuks
+🧹	slota
+🧺	grozs
+🧻	papīra rullis
+🧼	ziepes
+🧽	sūklis
+🧾	kvīts
+🧿	amulets pret ļaunu aci
+🩰	baleta kurpes
+🩱	kopējais peldkostīms
+🩲	peldbikses
+🩳	šorti
+🩴	siksniņsandale
+🩵	gaiši zila sirds
+🩶	pelēka sirds
+🩷	rozā sirds
+🩸	asins pile
+🩹	plāksteris
+🩺	stetoskops
+🩻	rentgens
+🩼	kruķis
+🪀	jojo
+🪁	gaisa pūķis
+🪂	izpletnis
+🪃	bumerangs
+🪄	burvju nūjiņa
+🪅	pinjata
+🪆	matrjoškas
+🪇	marakass
+🪈	flauta
+🪉	arfa
+🪊	trombons
+🪋	meteors
+🪌	dzēšgumija
+🪍	tīkliņš ar rokturi
+🪎	dārgumu lāde
+🪏	lāpsta
+🪐	gredzenota planēta
+🪑	krēsls
+🪒	bārdas nazis
+🪓	cirvis
+🪔	eļļas lampa
+🪕	bandžo
+🪖	militārā ķivere
+🪗	akordeons
+🪘	garās bungas
+🪙	monēta
+🪚	vienrokas zāģis
+🪛	skrūvgriezis
+🪜	kāpnes
+🪝	āķis
+🪞	spogulis
+🪟	logs
+🪠	vantūzs
+🪡	šujamadata
+🪢	mezgls
+🪣	spainis
+🪤	peļu slazds
+🪥	zobu suka
+🪦	kapakmens
+🪧	plakāts
+🪨	akmens
+🪩	spoguļa bumba
+🪪	identifikācijas karte
+🪫	zems akumulatora līmenis
+🪬	hamsa
+🪭	salokāms rokas vēdeklis
+🪮	matu ķemme
+🪯	khanda
+🪰	muša
+🪱	tārps
+🪲	vabole
+🪳	tarakāns
+🪴	augs podiņā
+🪵	koks
+🪶	spalva
+🪷	lotoss
+🪸	koraļļi
+🪹	tukša ligzda
+🪺	ligzda ar olām
+🪻	hiacinte
+🪼	medūza
+🪽	spārns
+🪾	koks bez lapām
+🪿	zoss
+🫀	cilvēka sirds
+🫁	plaušas
+🫂	cilvēki apkampjas
+🫃	vīrietis stāvoklī
 🫃🏻	vīrietis stāvoklī gaišs ādas tonis
 🫃🏼	vīrietis stāvoklī vidēji gaišs ādas tonis
 🫃🏽	vīrietis stāvoklī vidējs ādas tonis
 🫃🏾	vīrietis stāvoklī vidēji tumšs ādas tonis
 🫃🏿	vīrietis stāvoklī tumšs ādas tonis
+🫄	cilvēks stāvoklī
 🫄🏻	cilvēks stāvoklī gaišs ādas tonis
 🫄🏼	cilvēks stāvoklī vidēji gaišs ādas tonis
 🫄🏽	cilvēks stāvoklī vidējs ādas tonis
 🫄🏾	cilvēks stāvoklī vidēji tumšs ādas tonis
 🫄🏿	cilvēks stāvoklī tumšs ādas tonis
+🫅	persona ar vainagu
 🫅🏻	persona ar vainagu gaišs ādas tonis
 🫅🏼	persona ar vainagu vidēji gaišs ādas tonis
 🫅🏽	persona ar vainagu vidējs ādas tonis
 🫅🏾	persona ar vainagu vidēji tumšs ādas tonis
 🫅🏿	persona ar vainagu tumšs ādas tonis
+🫆	pirksta nospiedums
+🫈	matiem noaudzis radījums
+🫌	monarha tauriņš
+🫍	zobenvalis
+🫎	alnis
+🫏	ēzelis
+🫐	mellenes
+🫑	paprika
+🫒	olīva
+🫓	plācenis
+🫔	tamale
+🫕	fondī
+🫖	tējkanna
+🫗	ielejot šķidrumu
+🫘	pupiņas
+🫙	burka
+🫚	ingvera sakne
+🫛	zirņu pāksts
+🫜	sakņu dārzenis
+🫝	marinēts gurķis
+🫟	šļakatas
+🫠	kūstoša seja
+🫡	salutējoša seja
+🫢	seja ar atvērtām acīm un roku pār muti
+🫣	seja ar lūrošu aci
+🫤	seja ar diagonālu muti
+🫥	punktētas līnijas seja
+🫦	košana lūpā
+🫧	burbuļi
+🫨	trīcoša seja
+🫩	seja ar maisiņiem zem acīm
+🫪	sašķobīta seja
+🫫	plaisājoša seja
+🫯	juceklis
+🫰	roka ar rādītājpirkstu un īkšķi sakrustota
 🫰🏻	roka ar rādītājpirkstu un īkšķi sakrustota gaišs ādas tonis
 🫰🏼	roka ar rādītājpirkstu un īkšķi sakrustota vidēji gaišs ādas tonis
 🫰🏽	roka ar rādītājpirkstu un īkšķi sakrustota vidējs ādas tonis
 🫰🏾	roka ar rādītājpirkstu un īkšķi sakrustota vidēji tumšs ādas tonis
 🫰🏿	roka ar rādītājpirkstu un īkšķi sakrustota tumšs ādas tonis
+🫱	labā roka
 🫱🏻	labā roka gaišs ādas tonis
 🫱🏻‍🫲🏼	rokasspiediens gaišs ādas tonis un vidēji gaišs ādas tonis
 🫱🏻‍🫲🏽	rokasspiediens gaišs ādas tonis un vidējs ādas tonis
@@ -3781,46 +4162,55 @@ $textwords
 🫱🏿‍🫲🏼	rokasspiediens tumšs ādas tonis un vidēji gaišs ādas tonis
 🫱🏿‍🫲🏽	rokasspiediens tumšs ādas tonis un vidējs ādas tonis
 🫱🏿‍🫲🏾	rokasspiediens tumšs ādas tonis un vidēji tumšs ādas tonis
+🫲	kreiso roku
 🫲🏻	kreiso roku gaišs ādas tonis
 🫲🏼	kreiso roku vidēji gaišs ādas tonis
 🫲🏽	kreiso roku vidējs ādas tonis
 🫲🏾	kreiso roku vidēji tumšs ādas tonis
 🫲🏿	kreiso roku tumšs ādas tonis
+🫳	plaukstu uz leju
 🫳🏻	plaukstu uz leju gaišs ādas tonis
 🫳🏼	plaukstu uz leju vidēji gaišs ādas tonis
 🫳🏽	plaukstu uz leju vidējs ādas tonis
 🫳🏾	plaukstu uz leju vidēji tumšs ādas tonis
 🫳🏿	plaukstu uz leju tumšs ādas tonis
+🫴	plaukstu uz augšu
 🫴🏻	plaukstu uz augšu gaišs ādas tonis
 🫴🏼	plaukstu uz augšu vidēji gaišs ādas tonis
 🫴🏽	plaukstu uz augšu vidējs ādas tonis
 🫴🏾	plaukstu uz augšu vidēji tumšs ādas tonis
 🫴🏿	plaukstu uz augšu tumšs ādas tonis
+🫵	rādītājpirksts pret sevi
 🫵🏻	rādītājpirksts pret sevi gaišs ādas tonis
 🫵🏼	rādītājpirksts pret sevi vidēji gaišs ādas tonis
 🫵🏽	rādītājpirksts pret sevi vidējs ādas tonis
 🫵🏾	rādītājpirksts pret sevi vidēji tumšs ādas tonis
 🫵🏿	rādītājpirksts pret sevi tumšs ādas tonis
+🫶	sirds žests
 🫶🏻	sirds žests gaišs ādas tonis
 🫶🏼	sirds žests vidēji gaišs ādas tonis
 🫶🏽	sirds žests vidējs ādas tonis
 🫶🏾	sirds žests vidēji tumšs ādas tonis
 🫶🏿	sirds žests tumšs ādas tonis
+🫷	pa kreisi spiedoša roka
 🫷🏻	pa kreisi spiedoša roka gaišs ādas tonis
 🫷🏼	pa kreisi spiedoša roka vidēji gaišs ādas tonis
 🫷🏽	pa kreisi spiedoša roka vidējs ādas tonis
 🫷🏾	pa kreisi spiedoša roka vidēji tumšs ādas tonis
 🫷🏿	pa kreisi spiedoša roka tumšs ādas tonis
+🫸	pa labi spiedoša roka
 🫸🏻	pa labi spiedoša roka gaišs ādas tonis
 🫸🏼	pa labi spiedoša roka vidēji gaišs ādas tonis
 🫸🏽	pa labi spiedoša roka vidējs ādas tonis
 🫸🏾	pa labi spiedoša roka vidēji tumšs ādas tonis
 🫸🏿	pa labi spiedoša roka tumšs ādas tonis
+🫹	pa kreisi vērsts īkšķis
 🫹🏻	pa kreisi vērsts īkšķis gaišs ādas tonis
 🫹🏼	pa kreisi vērsts īkšķis vidēji gaišs ādas tonis
 🫹🏽	pa kreisi vērsts īkšķis vidējs ādas tonis
 🫹🏾	pa kreisi vērsts īkšķis vidēji tumšs ādas tonis
 🫹🏿	pa kreisi vērsts īkšķis tumšs ādas tonis
+🫺	pa labi vērsts īkšķis
 🫺🏻	pa labi vērsts īkšķis gaišs ādas tonis
 🫺🏼	pa labi vērsts īkšķis vidēji gaišs ādas tonis
 🫺🏽	pa labi vērsts īkšķis vidējs ādas tonis

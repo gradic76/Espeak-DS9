@@ -2479,6 +2479,7 @@ $textwords
 🕷	spider
 🕸	spider web
 🕹	joystick
+🕺	man dancing
 🕺🏻	man dancing light skin tone
 🕺🏼	man dancing medium-light skin tone
 🕺🏽	man dancing medium skin tone
@@ -2507,6 +2508,7 @@ $textwords
 🖖🏽	vulcan salute medium skin tone
 🖖🏾	vulcan salute medium-dark skin tone
 🖖🏿	vulcan salute dark skin tone
+🖤	black heart
 🖥	desktop computer
 🖨	printer
 🖱	computer mouse
@@ -2901,6 +2903,17 @@ $textwords
 🛎	bellhop bell
 🛏	bed
 🛐	place of worship
+🛑	stop sign
+🛒	shopping cart
+🛕	hindu temple
+🛖	hut
+🛗	elevator
+🛘	landslide
+🛙	lighthouse
+🛜	wireless
+🛝	playground slide
+🛞	wheel
+🛟	ring buoy
 🛠	hammer and wrench
 🛡	shield
 🛢	oil drum
@@ -2912,11 +2925,37 @@ $textwords
 🛬	airplane arrival
 🛰	satellite
 🛳	passenger ship
+🛴	kick scooter
+🛵	motor scooter
+🛶	canoe
+🛷	sled
+🛸	flying saucer
+🛹	skateboard
+🛺	auto rickshaw
+🛻	pickup truck
+🛼	roller skate
+🟠	orange circle
+🟡	yellow circle
+🟢	green circle
+🟣	purple circle
+🟤	brown circle
+🟥	red square
+🟦	blue square
+🟧	orange square
+🟨	yellow square
+🟩	green square
+🟪	purple square
+🟫	brown square
+🟰	heavy equals sign
+🤌	pinched fingers
 🤌🏻	pinched fingers light skin tone
 🤌🏼	pinched fingers medium-light skin tone
 🤌🏽	pinched fingers medium skin tone
 🤌🏾	pinched fingers medium-dark skin tone
 🤌🏿	pinched fingers dark skin tone
+🤍	white heart
+🤎	brown heart
+🤏	pinching hand
 🤏🏻	pinching hand light skin tone
 🤏🏼	pinching hand medium-light skin tone
 🤏🏽	pinching hand medium skin tone
@@ -2936,41 +2975,55 @@ $textwords
 🤘🏽	sign of the horns medium skin tone
 🤘🏾	sign of the horns medium-dark skin tone
 🤘🏿	sign of the horns dark skin tone
+🤙	call me hand
 🤙🏻	call me hand light skin tone
 🤙🏼	call me hand medium-light skin tone
 🤙🏽	call me hand medium skin tone
 🤙🏾	call me hand medium-dark skin tone
 🤙🏿	call me hand dark skin tone
+🤚	raised back of hand
 🤚🏻	raised back of hand light skin tone
 🤚🏼	raised back of hand medium-light skin tone
 🤚🏽	raised back of hand medium skin tone
 🤚🏾	raised back of hand medium-dark skin tone
 🤚🏿	raised back of hand dark skin tone
+🤛	left-facing fist
 🤛🏻	left-facing fist light skin tone
 🤛🏼	left-facing fist medium-light skin tone
 🤛🏽	left-facing fist medium skin tone
 🤛🏾	left-facing fist medium-dark skin tone
 🤛🏿	left-facing fist dark skin tone
+🤜	right-facing fist
 🤜🏻	right-facing fist light skin tone
 🤜🏼	right-facing fist medium-light skin tone
 🤜🏽	right-facing fist medium skin tone
 🤜🏾	right-facing fist medium-dark skin tone
 🤜🏿	right-facing fist dark skin tone
+🤝	handshake
 🤝🏻	handshake light skin tone
 🤝🏼	handshake medium-light skin tone
 🤝🏽	handshake medium skin tone
 🤝🏾	handshake medium-dark skin tone
 🤝🏿	handshake dark skin tone
+🤞	crossed fingers
 🤞🏻	crossed fingers light skin tone
 🤞🏼	crossed fingers medium-light skin tone
 🤞🏽	crossed fingers medium skin tone
 🤞🏾	crossed fingers medium-dark skin tone
 🤞🏿	crossed fingers dark skin tone
+🤟	love-you gesture
 🤟🏻	love-you gesture light skin tone
 🤟🏼	love-you gesture medium-light skin tone
 🤟🏽	love-you gesture medium skin tone
 🤟🏾	love-you gesture medium-dark skin tone
 🤟🏿	love-you gesture dark skin tone
+🤠	cowboy hat face
+🤡	clown face
+🤢	nauseated face
+🤣	rolling on the floor laughing
+🤤	drooling face
+🤥	lying face
+🤦	person facepalming
 🤦‍♀	woman facepalming
 🤦‍♂	man facepalming
 🤦🏻	person facepalming light skin tone
@@ -2988,31 +3041,46 @@ $textwords
 🤦🏿	person facepalming dark skin tone
 🤦🏿‍♀	woman facepalming dark skin tone
 🤦🏿‍♂	man facepalming dark skin tone
+🤧	sneezing face
+🤨	face with raised eyebrow
+🤩	star-struck
+🤪	zany face
+🤫	shushing face
+🤬	face with symbols on mouth
+🤭	face with hand over mouth
+🤮	face vomiting
+🤯	exploding head
+🤰	pregnant woman
 🤰🏻	pregnant woman light skin tone
 🤰🏼	pregnant woman medium-light skin tone
 🤰🏽	pregnant woman medium skin tone
 🤰🏾	pregnant woman medium-dark skin tone
 🤰🏿	pregnant woman dark skin tone
+🤱	breast-feeding
 🤱🏻	breast-feeding light skin tone
 🤱🏼	breast-feeding medium-light skin tone
 🤱🏽	breast-feeding medium skin tone
 🤱🏾	breast-feeding medium-dark skin tone
 🤱🏿	breast-feeding dark skin tone
+🤲	palms up together
 🤲🏻	palms up together light skin tone
 🤲🏼	palms up together medium-light skin tone
 🤲🏽	palms up together medium skin tone
 🤲🏾	palms up together medium-dark skin tone
 🤲🏿	palms up together dark skin tone
+🤳	selfie
 🤳🏻	selfie light skin tone
 🤳🏼	selfie medium-light skin tone
 🤳🏽	selfie medium skin tone
 🤳🏾	selfie medium-dark skin tone
 🤳🏿	selfie dark skin tone
+🤴	prince
 🤴🏻	prince light skin tone
 🤴🏼	prince medium-light skin tone
 🤴🏽	prince medium skin tone
 🤴🏾	prince medium-dark skin tone
 🤴🏿	prince dark skin tone
+🤵	person in tuxedo
 🤵‍♀	woman in tuxedo
 🤵‍♂	man in tuxedo
 🤵🏻	person in tuxedo light skin tone
@@ -3030,11 +3098,13 @@ $textwords
 🤵🏿	person in tuxedo dark skin tone
 🤵🏿‍♀	woman in tuxedo dark skin tone
 🤵🏿‍♂	man in tuxedo dark skin tone
+🤶	Mrs Claus
 🤶🏻	Mrs Claus light skin tone
 🤶🏼	Mrs Claus medium-light skin tone
 🤶🏽	Mrs Claus medium skin tone
 🤶🏾	Mrs Claus medium-dark skin tone
 🤶🏿	Mrs Claus dark skin tone
+🤷	person shrugging
 🤷‍♀	woman shrugging
 🤷‍♂	man shrugging
 🤷🏻	person shrugging light skin tone
@@ -3052,6 +3122,7 @@ $textwords
 🤷🏿	person shrugging dark skin tone
 🤷🏿‍♀	woman shrugging dark skin tone
 🤷🏿‍♂	man shrugging dark skin tone
+🤸	person cartwheeling
 🤸‍♀	woman cartwheeling
 🤸‍♂	man cartwheeling
 🤸🏻	person cartwheeling light skin tone
@@ -3069,6 +3140,7 @@ $textwords
 🤸🏿	person cartwheeling dark skin tone
 🤸🏿‍♀	woman cartwheeling dark skin tone
 🤸🏿‍♂	man cartwheeling dark skin tone
+🤹	person juggling
 🤹‍♀	woman juggling
 🤹‍♂	man juggling
 🤹🏻	person juggling light skin tone
@@ -3086,6 +3158,8 @@ $textwords
 🤹🏿	person juggling dark skin tone
 🤹🏿‍♀	woman juggling dark skin tone
 🤹🏿‍♂	man juggling dark skin tone
+🤺	person fencing
+🤼	people wrestling
 🤼‍♀	women wrestling
 🤼‍♂	men wrestling
 🤼🏻	people wrestling light skin tone
@@ -3103,6 +3177,7 @@ $textwords
 🤼🏿	people wrestling dark skin tone
 🤼🏿‍♀	women wrestling dark skin tone
 🤼🏿‍♂	men wrestling dark skin tone
+🤽	person playing water polo
 🤽‍♀	woman playing water polo
 🤽‍♂	man playing water polo
 🤽🏻	person playing water polo light skin tone
@@ -3120,6 +3195,7 @@ $textwords
 🤽🏿	person playing water polo dark skin tone
 🤽🏿‍♀	woman playing water polo dark skin tone
 🤽🏿‍♂	man playing water polo dark skin tone
+🤾	person playing handball
 🤾‍♀	woman playing handball
 🤾‍♂	man playing handball
 🤾🏻	person playing handball light skin tone
@@ -3137,26 +3213,142 @@ $textwords
 🤾🏿	person playing handball dark skin tone
 🤾🏿‍♀	woman playing handball dark skin tone
 🤾🏿‍♂	man playing handball dark skin tone
+🤿	diving mask
+🥀	wilted flower
+🥁	drum
+🥂	clinking glasses
+🥃	tumbler glass
+🥄	spoon
+🥅	goal net
+🥇	1st place medal
+🥈	2nd place medal
+🥉	3rd place medal
+🥊	boxing glove
+🥋	martial arts uniform
+🥌	curling stone
+🥍	lacrosse
+🥎	softball
+🥏	flying disc
+🥐	croissant
+🥑	avocado
+🥒	cucumber
+🥓	bacon
+🥔	potato
+🥕	carrot
+🥖	baguette bread
+🥗	green salad
+🥘	shallow pan of food
+🥙	stuffed flatbread
+🥚	egg
+🥛	glass of milk
+🥜	peanuts
+🥝	kiwi fruit
+🥞	pancakes
+🥟	dumpling
+🥠	fortune cookie
+🥡	takeout box
+🥢	chopsticks
+🥣	bowl with spoon
+🥤	cup with straw
+🥥	coconut
+🥦	broccoli
+🥧	pie
+🥨	pretzel
+🥩	cut of meat
+🥪	sandwich
+🥫	canned food
+🥬	leafy green
+🥭	mango
+🥮	moon cake
+🥯	bagel
+🥰	smiling face with hearts
+🥱	yawning face
+🥲	smiling face with tear
+🥳	partying face
+🥴	woozy face
+🥵	hot face
+🥶	cold face
+🥷	ninja
 🥷🏻	ninja light skin tone
 🥷🏼	ninja medium-light skin tone
 🥷🏽	ninja medium skin tone
 🥷🏾	ninja medium-dark skin tone
 🥷🏿	ninja dark skin tone
+🥸	disguised face
+🥹	face holding back tears
+🥺	pleading face
+🥻	sari
+🥼	lab coat
+🥽	goggles
+🥾	hiking boot
+🥿	flat shoe
 🦀	crab
 🦁	lion
 🦂	scorpion
 🦃	turkey
 🦄	unicorn
+🦅	eagle
+🦆	duck
+🦇	bat
+🦈	shark
+🦉	owl
+🦊	fox
+🦋	butterfly
+🦌	deer
+🦍	gorilla
+🦎	lizard
+🦏	rhinoceros
+🦐	shrimp
+🦑	squid
+🦒	giraffe
+🦓	zebra
+🦔	hedgehog
+🦕	sauropod
+🦖	T-Rex
+🦗	cricket
+🦘	kangaroo
+🦙	llama
+🦚	peacock
+🦛	hippopotamus
+🦜	parrot
+🦝	raccoon
+🦞	lobster
+🦟	mosquito
+🦠	microbe
+🦡	badger
+🦢	swan
+🦣	mammoth
+🦤	dodo
+🦥	sloth
+🦦	otter
+🦧	orangutan
+🦨	skunk
+🦩	flamingo
+🦪	oyster
+🦫	beaver
+🦬	bison
+🦭	seal
+🦮	guide dog
+🦯	white cane
+🦰	red hair
+🦱	curly hair
+🦲	bald
+🦳	white hair
+🦴	bone
+🦵	leg
 🦵🏻	leg light skin tone
 🦵🏼	leg medium-light skin tone
 🦵🏽	leg medium skin tone
 🦵🏾	leg medium-dark skin tone
 🦵🏿	leg dark skin tone
+🦶	foot
 🦶🏻	foot light skin tone
 🦶🏼	foot medium-light skin tone
 🦶🏽	foot medium skin tone
 🦶🏾	foot medium-dark skin tone
 🦶🏿	foot dark skin tone
+🦷	tooth
+🦸	superhero
 🦸‍♀	woman superhero
 🦸‍♂	man superhero
 🦸🏻	superhero light skin tone
@@ -3174,6 +3366,7 @@ $textwords
 🦸🏿	superhero dark skin tone
 🦸🏿‍♀	woman superhero dark skin tone
 🦸🏿‍♂	man superhero dark skin tone
+🦹	supervillain
 🦹‍♀	woman supervillain
 🦹‍♂	man supervillain
 🦹🏻	supervillain light skin tone
@@ -3191,12 +3384,31 @@ $textwords
 🦹🏿	supervillain dark skin tone
 🦹🏿‍♀	woman supervillain dark skin tone
 🦹🏿‍♂	man supervillain dark skin tone
+🦺	safety vest
+🦻	ear with hearing aid
 🦻🏻	ear with hearing aid light skin tone
 🦻🏼	ear with hearing aid medium-light skin tone
 🦻🏽	ear with hearing aid medium skin tone
 🦻🏾	ear with hearing aid medium-dark skin tone
 🦻🏿	ear with hearing aid dark skin tone
+🦼	motorized wheelchair
+🦽	manual wheelchair
+🦾	mechanical arm
+🦿	mechanical leg
 🧀	cheese wedge
+🧁	cupcake
+🧂	salt
+🧃	beverage box
+🧄	garlic
+🧅	onion
+🧆	falafel
+🧇	waffle
+🧈	butter
+🧉	mate
+🧊	ice
+🧋	bubble tea
+🧌	troll
+🧍	person standing
 🧍‍♀	woman standing
 🧍‍♂	man standing
 🧍🏻	person standing light skin tone
@@ -3214,6 +3426,7 @@ $textwords
 🧍🏿	person standing dark skin tone
 🧍🏿‍♀	woman standing dark skin tone
 🧍🏿‍♂	man standing dark skin tone
+🧎	person kneeling
 🧎‍➡	person kneeling facing right
 🧎‍♀	woman kneeling
 🧎‍♀‍➡	woman kneeling facing right
@@ -3249,6 +3462,7 @@ $textwords
 🧎🏿‍♀‍➡	woman kneeling dark skin tone facing right
 🧎🏿‍♂	man kneeling dark skin tone
 🧎🏿‍♂‍➡	man kneeling dark skin tone facing right
+🧏	deaf person
 🧏‍♀	deaf woman
 🧏‍♂	deaf man
 🧏🏻	deaf person light skin tone
@@ -3266,6 +3480,8 @@ $textwords
 🧏🏿	deaf person dark skin tone
 🧏🏿‍♀	deaf woman dark skin tone
 🧏🏿‍♂	deaf man dark skin tone
+🧐	face with monocle
+🧑	person
 🧑‍✈	pilot
 🧑‍⚕	health worker
 🧑‍⚖	judge
@@ -3555,16 +3771,19 @@ $textwords
 🧑‍🧒	family adult child
 🧑‍🧒‍🧒	family adult child child
 🧑‍🩰	ballet dancer
+🧒	child
 🧒🏻	child light skin tone
 🧒🏼	child medium-light skin tone
 🧒🏽	child medium skin tone
 🧒🏾	child medium-dark skin tone
 🧒🏿	child dark skin tone
+🧓	older person
 🧓🏻	older person light skin tone
 🧓🏼	older person medium-light skin tone
 🧓🏽	older person medium skin tone
 🧓🏾	older person medium-dark skin tone
 🧓🏿	older person dark skin tone
+🧔	person beard
 🧔‍♀	woman beard
 🧔‍♂	man beard
 🧔🏻	person light skin tone beard
@@ -3582,11 +3801,13 @@ $textwords
 🧔🏿	person dark skin tone beard
 🧔🏿‍♀	woman dark skin tone beard
 🧔🏿‍♂	man dark skin tone beard
+🧕	woman with headscarf
 🧕🏻	woman with headscarf light skin tone
 🧕🏼	woman with headscarf medium-light skin tone
 🧕🏽	woman with headscarf medium skin tone
 🧕🏾	woman with headscarf medium-dark skin tone
 🧕🏿	woman with headscarf dark skin tone
+🧖	person in steamy room
 🧖‍♀	woman in steamy room
 🧖‍♂	man in steamy room
 🧖🏻	person in steamy room light skin tone
@@ -3604,6 +3825,7 @@ $textwords
 🧖🏿	person in steamy room dark skin tone
 🧖🏿‍♀	woman in steamy room dark skin tone
 🧖🏿‍♂	man in steamy room dark skin tone
+🧗	person climbing
 🧗‍♀	woman climbing
 🧗‍♂	man climbing
 🧗🏻	person climbing light skin tone
@@ -3621,6 +3843,7 @@ $textwords
 🧗🏿	person climbing dark skin tone
 🧗🏿‍♀	woman climbing dark skin tone
 🧗🏿‍♂	man climbing dark skin tone
+🧘	person in lotus position
 🧘‍♀	woman in lotus position
 🧘‍♂	man in lotus position
 🧘🏻	person in lotus position light skin tone
@@ -3638,6 +3861,7 @@ $textwords
 🧘🏿	person in lotus position dark skin tone
 🧘🏿‍♀	woman in lotus position dark skin tone
 🧘🏿‍♂	man in lotus position dark skin tone
+🧙	mage
 🧙‍♀	woman mage
 🧙‍♂	man mage
 🧙🏻	mage light skin tone
@@ -3655,6 +3879,7 @@ $textwords
 🧙🏿	mage dark skin tone
 🧙🏿‍♀	woman mage dark skin tone
 🧙🏿‍♂	man mage dark skin tone
+🧚	fairy
 🧚‍♀	woman fairy
 🧚‍♂	man fairy
 🧚🏻	fairy light skin tone
@@ -3672,6 +3897,7 @@ $textwords
 🧚🏿	fairy dark skin tone
 🧚🏿‍♀	woman fairy dark skin tone
 🧚🏿‍♂	man fairy dark skin tone
+🧛	vampire
 🧛‍♀	woman vampire
 🧛‍♂	man vampire
 🧛🏻	vampire light skin tone
@@ -3689,6 +3915,7 @@ $textwords
 🧛🏿	vampire dark skin tone
 🧛🏿‍♀	woman vampire dark skin tone
 🧛🏿‍♂	man vampire dark skin tone
+🧜	merperson
 🧜‍♀	mermaid
 🧜‍♂	merman
 🧜🏻	merperson light skin tone
@@ -3706,6 +3933,7 @@ $textwords
 🧜🏿	merperson dark skin tone
 🧜🏿‍♀	mermaid dark skin tone
 🧜🏿‍♂	merman dark skin tone
+🧝	elf
 🧝‍♀	woman elf
 🧝‍♂	man elf
 🧝🏻	elf light skin tone
@@ -3723,30 +3951,183 @@ $textwords
 🧝🏿	elf dark skin tone
 🧝🏿‍♀	woman elf dark skin tone
 🧝🏿‍♂	man elf dark skin tone
+🧞	genie
 🧞‍♀	woman genie
 🧞‍♂	man genie
+🧟	zombie
 🧟‍♀	woman zombie
 🧟‍♂	man zombie
+🧠	brain
+🧡	orange heart
+🧢	billed cap
+🧣	scarf
+🧤	gloves
+🧥	coat
+🧦	socks
+🧧	red envelope
+🧨	firecracker
+🧩	puzzle piece
+🧪	test tube
+🧫	petri dish
+🧬	dna
+🧭	compass
+🧮	abacus
+🧯	fire extinguisher
+🧰	toolbox
+🧱	brick
+🧲	magnet
+🧳	luggage
+🧴	lotion bottle
+🧵	thread
+🧶	yarn
+🧷	safety pin
+🧸	teddy bear
+🧹	broom
+🧺	basket
+🧻	roll of paper
+🧼	soap
+🧽	sponge
+🧾	receipt
+🧿	nazar amulet
+🩰	ballet shoes
+🩱	one-piece swimsuit
+🩲	briefs
+🩳	shorts
+🩴	thong sandal
+🩵	light blue heart
+🩶	grey heart
+🩷	pink heart
+🩸	drop of blood
+🩹	adhesive bandage
+🩺	stethoscope
+🩻	x-ray
+🩼	crutch
+🪀	yo-yo
+🪁	kite
+🪂	parachute
+🪃	boomerang
+🪄	magic wand
+🪅	piñata
+🪆	nesting dolls
+🪇	maracas
+🪈	flute
+🪉	harp
+🪊	trombone
+🪋	meteor
+🪌	eraser
+🪍	net with handle
+🪎	treasure chest
+🪏	shovel
+🪐	ringed planet
+🪑	chair
+🪒	razor
+🪓	axe
+🪔	diya lamp
+🪕	banjo
+🪖	military helmet
+🪗	accordion
+🪘	long drum
+🪙	coin
+🪚	carpentry saw
+🪛	screwdriver
+🪜	ladder
+🪝	hook
+🪞	mirror
+🪟	window
+🪠	plunger
+🪡	sewing needle
+🪢	knot
+🪣	bucket
+🪤	mouse trap
+🪥	toothbrush
+🪦	headstone
+🪧	placard
+🪨	rock
+🪩	mirror ball
+🪪	identification card
+🪫	low battery
+🪬	hamsa
+🪭	folding hand fan
+🪮	hair pick
+🪯	khanda
+🪰	fly
+🪱	worm
+🪲	beetle
+🪳	cockroach
+🪴	potted plant
+🪵	wood
+🪶	feather
+🪷	lotus
+🪸	coral
+🪹	empty nest
+🪺	nest with eggs
+🪻	hyacinth
+🪼	jellyfish
+🪽	wing
+🪾	leafless tree
+🪿	goose
+🫀	anatomical heart
+🫁	lungs
+🫂	people hugging
+🫃	pregnant man
 🫃🏻	pregnant man light skin tone
 🫃🏼	pregnant man medium-light skin tone
 🫃🏽	pregnant man medium skin tone
 🫃🏾	pregnant man medium-dark skin tone
 🫃🏿	pregnant man dark skin tone
+🫄	pregnant person
 🫄🏻	pregnant person light skin tone
 🫄🏼	pregnant person medium-light skin tone
 🫄🏽	pregnant person medium skin tone
 🫄🏾	pregnant person medium-dark skin tone
 🫄🏿	pregnant person dark skin tone
+🫅	person with crown
 🫅🏻	person with crown light skin tone
 🫅🏼	person with crown medium-light skin tone
 🫅🏽	person with crown medium skin tone
 🫅🏾	person with crown medium-dark skin tone
 🫅🏿	person with crown dark skin tone
+🫆	fingerprint
+🫈	hairy creature
+🫌	monarch butterfly
+🫍	orca
+🫎	moose
+🫏	donkey
+🫐	blueberries
+🫑	bell pepper
+🫒	olive
+🫓	flatbread
+🫔	tamale
+🫕	fondue
+🫖	teapot
+🫗	pouring liquid
+🫘	beans
+🫙	jar
+🫚	ginger root
+🫛	pea pod
+🫜	root vegetable
+🫝	pickle
+🫟	splatter
+🫠	melting face
+🫡	saluting face
+🫢	face with open eyes and hand over mouth
+🫣	face with peeking eye
+🫤	face with diagonal mouth
+🫥	dotted line face
+🫦	biting lip
+🫧	bubbles
+🫨	shaking face
+🫩	face with bags under eyes
+🫪	distorted face
+🫫	cracking face
+🫯	fight cloud
+🫰	hand with index finger and thumb crossed
 🫰🏻	hand with index finger and thumb crossed light skin tone
 🫰🏼	hand with index finger and thumb crossed medium-light skin tone
 🫰🏽	hand with index finger and thumb crossed medium skin tone
 🫰🏾	hand with index finger and thumb crossed medium-dark skin tone
 🫰🏿	hand with index finger and thumb crossed dark skin tone
+🫱	rightwards hand
 🫱🏻	rightwards hand light skin tone
 🫱🏻‍🫲🏼	handshake light skin tone medium-light skin tone
 🫱🏻‍🫲🏽	handshake light skin tone medium skin tone
@@ -3772,46 +4153,55 @@ $textwords
 🫱🏿‍🫲🏼	handshake dark skin tone medium-light skin tone
 🫱🏿‍🫲🏽	handshake dark skin tone medium skin tone
 🫱🏿‍🫲🏾	handshake dark skin tone medium-dark skin tone
+🫲	leftwards hand
 🫲🏻	leftwards hand light skin tone
 🫲🏼	leftwards hand medium-light skin tone
 🫲🏽	leftwards hand medium skin tone
 🫲🏾	leftwards hand medium-dark skin tone
 🫲🏿	leftwards hand dark skin tone
+🫳	palm down hand
 🫳🏻	palm down hand light skin tone
 🫳🏼	palm down hand medium-light skin tone
 🫳🏽	palm down hand medium skin tone
 🫳🏾	palm down hand medium-dark skin tone
 🫳🏿	palm down hand dark skin tone
+🫴	palm up hand
 🫴🏻	palm up hand light skin tone
 🫴🏼	palm up hand medium-light skin tone
 🫴🏽	palm up hand medium skin tone
 🫴🏾	palm up hand medium-dark skin tone
 🫴🏿	palm up hand dark skin tone
+🫵	index pointing at the viewer
 🫵🏻	index pointing at the viewer light skin tone
 🫵🏼	index pointing at the viewer medium-light skin tone
 🫵🏽	index pointing at the viewer medium skin tone
 🫵🏾	index pointing at the viewer medium-dark skin tone
 🫵🏿	index pointing at the viewer dark skin tone
+🫶	heart hands
 🫶🏻	heart hands light skin tone
 🫶🏼	heart hands medium-light skin tone
 🫶🏽	heart hands medium skin tone
 🫶🏾	heart hands medium-dark skin tone
 🫶🏿	heart hands dark skin tone
+🫷	leftwards pushing hand
 🫷🏻	leftwards pushing hand light skin tone
 🫷🏼	leftwards pushing hand medium-light skin tone
 🫷🏽	leftwards pushing hand medium skin tone
 🫷🏾	leftwards pushing hand medium-dark skin tone
 🫷🏿	leftwards pushing hand dark skin tone
+🫸	rightwards pushing hand
 🫸🏻	rightwards pushing hand light skin tone
 🫸🏼	rightwards pushing hand medium-light skin tone
 🫸🏽	rightwards pushing hand medium skin tone
 🫸🏾	rightwards pushing hand medium-dark skin tone
 🫸🏿	rightwards pushing hand dark skin tone
+🫹	leftwards thumb sign
 🫹🏻	leftwards thumb sign light skin tone
 🫹🏼	leftwards thumb sign medium-light skin tone
 🫹🏽	leftwards thumb sign medium skin tone
 🫹🏾	leftwards thumb sign medium-dark skin tone
 🫹🏿	leftwards thumb sign dark skin tone
+🫺	rightwards thumb sign
 🫺🏻	rightwards thumb sign light skin tone
 🫺🏼	rightwards thumb sign medium-light skin tone
 🫺🏽	rightwards thumb sign medium skin tone

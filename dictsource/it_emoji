@@ -2491,6 +2491,7 @@ $textwords
 🕷	ragno
 🕸	ragnatela
 🕹	joystick
+🕺	uomo che balla
 🕺🏻	uomo che balla carnagione chiara
 🕺🏼	uomo che balla carnagione abbastanza chiara
 🕺🏽	uomo che balla carnagione olivastra
@@ -2519,6 +2520,7 @@ $textwords
 🖖🏽	saluto vulcaniano carnagione olivastra
 🖖🏾	saluto vulcaniano carnagione abbastanza scura
 🖖🏿	saluto vulcaniano carnagione scura
+🖤	cuore nero
 🖥	computer fisso
 🖨	stampante
 🖱	mouse
@@ -2913,6 +2915,17 @@ $textwords
 🛎	campanello da hotel
 🛏	letto
 🛐	luogo di culto
+🛑	segnale di stop
+🛒	carrello
+🛕	tempio indù
+🛖	capanna
+🛗	ascensore
+🛘	frana
+🛙	faro
+🛜	wireless
+🛝	scivolo
+🛞	ruota
+🛟	salvagente
 🛠	martello e chiave inglese
 🛡	scudo
 🛢	barile di petrolio
@@ -2924,11 +2937,37 @@ $textwords
 🛬	atterraggio
 🛰	satellite
 🛳	nave da crociera
+🛴	monopattino
+🛵	scooter
+🛶	canoa
+🛷	slitta
+🛸	disco volante
+🛹	skateboard
+🛺	risciò a motore
+🛻	pickup
+🛼	pattini a rotelle
+🟠	cerchio arancione
+🟡	cerchio giallo
+🟢	cerchio verde
+🟣	cerchio viola
+🟤	cerchio marrone
+🟥	quadrato rosso
+🟦	quadrato blu
+🟧	quadrato arancione
+🟨	quadrato giallo
+🟩	quadrato verde
+🟪	quadrato viola
+🟫	quadrato marrone
+🟰	segno di uguaglianza
+🤌	mano a pigna
 🤌🏻	mano a pigna carnagione chiara
 🤌🏼	mano a pigna carnagione abbastanza chiara
 🤌🏽	mano a pigna carnagione olivastra
 🤌🏾	mano a pigna carnagione abbastanza scura
 🤌🏿	mano a pigna carnagione scura
+🤍	cuore bianco
+🤎	cuore marrone
+🤏	mano che fa il gesto del pizzico
 🤏🏻	mano che fa il gesto del pizzico carnagione chiara
 🤏🏼	mano che fa il gesto del pizzico carnagione abbastanza chiara
 🤏🏽	mano che fa il gesto del pizzico carnagione olivastra
@@ -2948,41 +2987,55 @@ $textwords
 🤘🏽	segno delle corna carnagione olivastra
 🤘🏾	segno delle corna carnagione abbastanza scura
 🤘🏿	segno delle corna carnagione scura
+🤙	mano con gesto di chiamata
 🤙🏻	mano con gesto di chiamata carnagione chiara
 🤙🏼	mano con gesto di chiamata carnagione abbastanza chiara
 🤙🏽	mano con gesto di chiamata carnagione olivastra
 🤙🏾	mano con gesto di chiamata carnagione abbastanza scura
 🤙🏿	mano con gesto di chiamata carnagione scura
+🤚	dorso mano alzata
 🤚🏻	dorso mano alzata carnagione chiara
 🤚🏼	dorso mano alzata carnagione abbastanza chiara
 🤚🏽	dorso mano alzata carnagione olivastra
 🤚🏾	dorso mano alzata carnagione abbastanza scura
 🤚🏿	dorso mano alzata carnagione scura
+🤛	pugno a sinistra
 🤛🏻	pugno a sinistra carnagione chiara
 🤛🏼	pugno a sinistra carnagione abbastanza chiara
 🤛🏽	pugno a sinistra carnagione olivastra
 🤛🏾	pugno a sinistra carnagione abbastanza scura
 🤛🏿	pugno a sinistra carnagione scura
+🤜	pugno a destra
 🤜🏻	pugno a destra carnagione chiara
 🤜🏼	pugno a destra carnagione abbastanza chiara
 🤜🏽	pugno a destra carnagione olivastra
 🤜🏾	pugno a destra carnagione abbastanza scura
 🤜🏿	pugno a destra carnagione scura
+🤝	stretta di mano
 🤝🏻	stretta di mano carnagione chiara
 🤝🏼	stretta di mano carnagione abbastanza chiara
 🤝🏽	stretta di mano carnagione olivastra
 🤝🏾	stretta di mano carnagione abbastanza scura
 🤝🏿	stretta di mano carnagione scura
+🤞	dita incrociate
 🤞🏻	dita incrociate carnagione chiara
 🤞🏼	dita incrociate carnagione abbastanza chiara
 🤞🏽	dita incrociate carnagione olivastra
 🤞🏾	dita incrociate carnagione abbastanza scura
 🤞🏿	dita incrociate carnagione scura
+🤟	gesto ti amo
 🤟🏻	gesto ti amo carnagione chiara
 🤟🏼	gesto ti amo carnagione abbastanza chiara
 🤟🏽	gesto ti amo carnagione olivastra
 🤟🏾	gesto ti amo carnagione abbastanza scura
 🤟🏿	gesto ti amo carnagione scura
+🤠	faccina con cappello da cowboy
+🤡	faccina pagliaccio
+🤢	faccina nauseata
+🤣	ridere a crepapelle
+🤤	faccina che sbava
+🤥	faccina bugiarda
+🤦	persona esasperata
 🤦‍♀	donna esasperata
 🤦‍♂	uomo esasperato
 🤦🏻	persona esasperata carnagione chiara
@@ -3000,31 +3053,46 @@ $textwords
 🤦🏿	persona esasperata carnagione scura
 🤦🏿‍♀	donna esasperata carnagione scura
 🤦🏿‍♂	uomo esasperato carnagione scura
+🤧	faccina che starnutisce
+🤨	faccina con sopracciglia alzate
+🤩	colpo di fulmine
+🤪	faccina impazzita
+🤫	faccina che zittisce
+🤬	faccina con simboli sulla bocca
+🤭	faccina con mano sulla bocca
+🤮	faccina che vomita
+🤯	testa che esplode
+🤰	donna incinta
 🤰🏻	donna incinta carnagione chiara
 🤰🏼	donna incinta carnagione abbastanza chiara
 🤰🏽	donna incinta carnagione olivastra
 🤰🏾	donna incinta carnagione abbastanza scura
 🤰🏿	donna incinta carnagione scura
+🤱	allattare
 🤱🏻	allattare carnagione chiara
 🤱🏼	allattare carnagione abbastanza chiara
 🤱🏽	allattare carnagione olivastra
 🤱🏾	allattare carnagione abbastanza scura
 🤱🏿	allattare carnagione scura
+🤲	mani unite in alto
 🤲🏻	mani unite in alto carnagione chiara
 🤲🏼	mani unite in alto carnagione abbastanza chiara
 🤲🏽	mani unite in alto carnagione olivastra
 🤲🏾	mani unite in alto carnagione abbastanza scura
 🤲🏿	mani unite in alto carnagione scura
+🤳	selfie
 🤳🏻	selfie carnagione chiara
 🤳🏼	selfie carnagione abbastanza chiara
 🤳🏽	selfie carnagione olivastra
 🤳🏾	selfie carnagione abbastanza scura
 🤳🏿	selfie carnagione scura
+🤴	principe
 🤴🏻	principe carnagione chiara
 🤴🏼	principe carnagione abbastanza chiara
 🤴🏽	principe carnagione olivastra
 🤴🏾	principe carnagione abbastanza scura
 🤴🏿	principe carnagione scura
+🤵	persona in smoking
 🤵‍♀	donna in smoking
 🤵‍♂	uomo in smoking
 🤵🏻	persona in smoking carnagione chiara
@@ -3042,11 +3110,13 @@ $textwords
 🤵🏿	persona in smoking carnagione scura
 🤵🏿‍♀	donna in smoking carnagione scura
 🤵🏿‍♂	uomo in smoking carnagione scura
+🤶	Mamma Natale
 🤶🏻	Mamma Natale carnagione chiara
 🤶🏼	Mamma Natale carnagione abbastanza chiara
 🤶🏽	Mamma Natale carnagione olivastra
 🤶🏾	Mamma Natale carnagione abbastanza scura
 🤶🏿	Mamma Natale carnagione scura
+🤷	persona che scrolla le spalle
 🤷‍♀	donna che scrolla le spalle
 🤷‍♂	uomo che scrolla le spalle
 🤷🏻	persona che scrolla le spalle carnagione chiara
@@ -3064,6 +3134,7 @@ $textwords
 🤷🏿	persona che scrolla le spalle carnagione scura
 🤷🏿‍♀	donna che scrolla le spalle carnagione scura
 🤷🏿‍♂	uomo che scrolla le spalle carnagione scura
+🤸	persona che fa la ruota
 🤸‍♀	donna che fa la ruota
 🤸‍♂	uomo che fa la ruota
 🤸🏻	persona che fa la ruota carnagione chiara
@@ -3081,6 +3152,7 @@ $textwords
 🤸🏿	persona che fa la ruota carnagione scura
 🤸🏿‍♀	donna che fa la ruota carnagione scura
 🤸🏿‍♂	uomo che fa la ruota carnagione scura
+🤹	persona che fa giocoleria
 🤹‍♀	giocoliere donna
 🤹‍♂	giocoliere uomo
 🤹🏻	persona che fa giocoleria carnagione chiara
@@ -3098,6 +3170,8 @@ $textwords
 🤹🏿	persona che fa giocoleria carnagione scura
 🤹🏿‍♀	giocoliere donna carnagione scura
 🤹🏿‍♂	giocoliere uomo carnagione scura
+🤺	schermidore
+🤼	persone che fanno la lotta
 🤼‍♀	lottatrici
 🤼‍♂	lottatori
 🤼🏻	persone che fanno la lotta carnagione chiara
@@ -3115,6 +3189,7 @@ $textwords
 🤼🏿	persone che fanno la lotta carnagione scura
 🤼🏿‍♀	lottatrici carnagione scura
 🤼🏿‍♂	lottatori carnagione scura
+🤽	persona che gioca a pallanuoto
 🤽‍♀	pallanuotista donna
 🤽‍♂	pallanuotista uomo
 🤽🏻	persona che gioca a pallanuoto carnagione chiara
@@ -3132,6 +3207,7 @@ $textwords
 🤽🏿	persona che gioca a pallanuoto carnagione scura
 🤽🏿‍♀	pallanuotista donna carnagione scura
 🤽🏿‍♂	pallanuotista uomo carnagione scura
+🤾	persona che gioca a pallamano
 🤾‍♀	pallamanista donna
 🤾‍♂	pallamanista uomo
 🤾🏻	persona che gioca a pallamano carnagione chiara
@@ -3149,26 +3225,142 @@ $textwords
 🤾🏿	persona che gioca a pallamano carnagione scura
 🤾🏿‍♀	pallamanista donna carnagione scura
 🤾🏿‍♂	pallamanista uomo carnagione scura
+🤿	maschera da sub
+🥀	fiore appassito
+🥁	tamburo
+🥂	brindisi
+🥃	bicchiere tumbler
+🥄	cucchiaio
+🥅	porta da calcio
+🥇	medaglia d’oro
+🥈	medaglia d’argento
+🥉	medaglia di bronzo
+🥊	guantone da pugilato
+🥋	kimono per arti marziali
+🥌	stone da curling
+🥍	lacrosse
+🥎	palla da softball
+🥏	frisbee
+🥐	croissant
+🥑	avocado
+🥒	cetriolo
+🥓	pancetta
+🥔	patata
+🥕	carota
+🥖	baguette
+🥗	insalata verde
+🥘	padella con cibo
+🥙	pita farcita
+🥚	uovo
+🥛	bicchiere di latte
+🥜	arachidi
+🥝	kiwi
+🥞	pancake
+🥟	raviolo
+🥠	biscotto della fortuna
+🥡	confezione da asporto
+🥢	bacchette
+🥣	ciotola con cucchiaio
+🥤	bicchiere con cannuccia
+🥥	cocco
+🥦	broccoli
+🥧	torta
+🥨	pretzel
+🥩	taglio di carne
+🥪	sandwich
+🥫	cibo in scatola
+🥬	verdure a foglia
+🥭	mango
+🥮	torta della luna
+🥯	bagel
+🥰	faccina con cuoricini
+🥱	faccina che sbadiglia
+🥲	faccina sorridente con lacrima
+🥳	faccina che festeggia
+🥴	faccina stordita
+🥵	faccina accaldata
+🥶	faccina congelata
+🥷	ninja
 🥷🏻	ninja carnagione chiara
 🥷🏼	ninja carnagione abbastanza chiara
 🥷🏽	ninja carnagione olivastra
 🥷🏾	ninja carnagione abbastanza scura
 🥷🏿	ninja carnagione scura
+🥸	faccina travestita
+🥹	faccina che trattiene le lacrime
+🥺	faccina supplichevole
+🥻	sari
+🥼	camice
+🥽	maschera
+🥾	stivale da trekking
+🥿	ballerina
 🦀	granchio
 🦁	leone
 🦂	scorpione
 🦃	tacchino
 🦄	unicorno
+🦅	aquila
+🦆	anatra
+🦇	pipistrello
+🦈	squalo
+🦉	gufo
+🦊	volpe
+🦋	farfalla
+🦌	cervo
+🦍	gorilla
+🦎	lucertola
+🦏	rinoceronte
+🦐	gamberetto
+🦑	calamaro
+🦒	giraffa
+🦓	zebra
+🦔	riccio
+🦕	sauropode
+🦖	T-Rex
+🦗	grillo
+🦘	canguro
+🦙	lama
+🦚	pavone
+🦛	ippopotamo
+🦜	pappagallo
+🦝	procione
+🦞	aragosta
+🦟	zanzara
+🦠	microbo
+🦡	tasso
+🦢	cigno
+🦣	mammut
+🦤	dodo
+🦥	bradipo
+🦦	lontra
+🦧	orangotango
+🦨	puzzola
+🦩	fenicottero
+🦪	ostrica
+🦫	castoro
+🦬	bisonte
+🦭	foca
+🦮	cane guida
+🦯	bastone per non vedenti
+🦰	capelli rossi
+🦱	capelli ricci
+🦲	calvo
+🦳	capelli bianchi
+🦴	osso
+🦵	gamba
 🦵🏻	gamba carnagione chiara
 🦵🏼	gamba carnagione abbastanza chiara
 🦵🏽	gamba carnagione olivastra
 🦵🏾	gamba carnagione abbastanza scura
 🦵🏿	gamba carnagione scura
+🦶	piede
 🦶🏻	piede carnagione chiara
 🦶🏼	piede carnagione abbastanza chiara
 🦶🏽	piede carnagione olivastra
 🦶🏾	piede carnagione abbastanza scura
 🦶🏿	piede carnagione scura
+🦷	dente
+🦸	supereroe
 🦸‍♀	supereroina
 🦸‍♂	supereroe uomo
 🦸🏻	supereroe carnagione chiara
@@ -3186,6 +3378,7 @@ $textwords
 🦸🏿	supereroe carnagione scura
 🦸🏿‍♀	supereroina carnagione scura
 🦸🏿‍♂	supereroe uomo carnagione scura
+🦹	supercattivo
 🦹‍♀	supercattiva
 🦹‍♂	supercattivo uomo
 🦹🏻	supercattivo carnagione chiara
@@ -3203,12 +3396,31 @@ $textwords
 🦹🏿	supercattivo carnagione scura
 🦹🏿‍♀	supercattiva carnagione scura
 🦹🏿‍♂	supercattivo uomo carnagione scura
+🦺	gilet di sicurezza
+🦻	orecchio con apparecchio acustico
 🦻🏻	orecchio con apparecchio acustico carnagione chiara
 🦻🏼	orecchio con apparecchio acustico carnagione abbastanza chiara
 🦻🏽	orecchio con apparecchio acustico carnagione olivastra
 🦻🏾	orecchio con apparecchio acustico carnagione abbastanza scura
 🦻🏿	orecchio con apparecchio acustico carnagione scura
+🦼	sedia a rotelle motorizzata
+🦽	sedia a rotelle manuale
+🦾	protesi robotica per il braccio
+🦿	protesi robotica per la gamba
 🧀	fetta di formaggio
+🧁	cupcake
+🧂	sale
+🧃	bevanda monodose
+🧄	aglio
+🧅	cipolla
+🧆	falafel
+🧇	waffle
+🧈	burro
+🧉	mate
+🧊	cubetto di ghiaccio
+🧋	bubble tea
+🧌	troll
+🧍	persona in piedi
 🧍‍♀	donna in piedi
 🧍‍♂	uomo in piedi
 🧍🏻	persona in piedi carnagione chiara
@@ -3226,6 +3438,7 @@ $textwords
 🧍🏿	persona in piedi carnagione scura
 🧍🏿‍♀	donna in piedi carnagione scura
 🧍🏿‍♂	uomo in piedi carnagione scura
+🧎	persona inginocchiata
 🧎‍➡	persona inginocchiata a destra
 🧎‍♀	donna inginocchiata
 🧎‍♀‍➡	donna inginocchiata a destra
@@ -3261,6 +3474,7 @@ $textwords
 🧎🏿‍♀‍➡	donna inginocchiata carnagione scura e a destra
 🧎🏿‍♂	uomo inginocchiato carnagione scura
 🧎🏿‍♂‍➡	uomo inginocchiato carnagione scura e a destra
+🧏	persona con problemi di udito
 🧏‍♀	donna con problemi di udito
 🧏‍♂	uomo con problemi di udito
 🧏🏻	persona con problemi di udito carnagione chiara
@@ -3278,6 +3492,8 @@ $textwords
 🧏🏿	persona con problemi di udito carnagione scura
 🧏🏿‍♀	donna con problemi di udito carnagione scura
 🧏🏿‍♂	uomo con problemi di udito carnagione scura
+🧐	faccina con monocolo
+🧑	persona
 🧑‍✈	pilota
 🧑‍⚕	persona che lavora nella sanità
 🧑‍⚖	giudice
@@ -3567,16 +3783,19 @@ $textwords
 🧑‍🧒	famiglia persona adulta minore
 🧑‍🧒‍🧒	famiglia persona adulta minore minore
 🧑‍🩰	persona che danza
+🧒	bimbo
 🧒🏻	bimbo carnagione chiara
 🧒🏼	bimbo carnagione abbastanza chiara
 🧒🏽	bimbo carnagione olivastra
 🧒🏾	bimbo carnagione abbastanza scura
 🧒🏿	bimbo carnagione scura
+🧓	persona anziana
 🧓🏻	persona anziana carnagione chiara
 🧓🏼	persona anziana carnagione abbastanza chiara
 🧓🏽	persona anziana carnagione olivastra
 🧓🏾	persona anziana carnagione abbastanza scura
 🧓🏿	persona anziana carnagione scura
+🧔	persona con la barba
 🧔‍♀	donna con la barba
 🧔‍♂	uomo con la barba
 🧔🏻	persona con la barba carnagione chiara
@@ -3594,11 +3813,13 @@ $textwords
 🧔🏿	persona con la barba carnagione scura
 🧔🏿‍♀	donna con la barba carnagione scura
 🧔🏿‍♂	uomo con la barba carnagione scura
+🧕	donna con velo
 🧕🏻	donna con velo carnagione chiara
 🧕🏼	donna con velo carnagione abbastanza chiara
 🧕🏽	donna con velo carnagione olivastra
 🧕🏾	donna con velo carnagione abbastanza scura
 🧕🏿	donna con velo carnagione scura
+🧖	persona in sauna
 🧖‍♀	donna in sauna
 🧖‍♂	uomo in sauna
 🧖🏻	persona in sauna carnagione chiara
@@ -3616,6 +3837,7 @@ $textwords
 🧖🏿	persona in sauna carnagione scura
 🧖🏿‍♀	donna in sauna carnagione scura
 🧖🏿‍♂	uomo in sauna carnagione scura
+🧗	persona che scala
 🧗‍♀	scalatrice
 🧗‍♂	scalatore
 🧗🏻	persona che scala carnagione chiara
@@ -3633,6 +3855,7 @@ $textwords
 🧗🏿	persona che scala carnagione scura
 🧗🏿‍♀	scalatrice carnagione scura
 🧗🏿‍♂	scalatore carnagione scura
+🧘	persona in posizione del loto
 🧘‍♀	donna in posizione del loto
 🧘‍♂	uomo in posizione del loto
 🧘🏻	persona in posizione del loto carnagione chiara
@@ -3650,6 +3873,7 @@ $textwords
 🧘🏿	persona in posizione del loto carnagione scura
 🧘🏿‍♀	donna in posizione del loto carnagione scura
 🧘🏿‍♂	uomo in posizione del loto carnagione scura
+🧙	mago
 🧙‍♀	maga
 🧙‍♂	mago uomo
 🧙🏻	mago carnagione chiara
@@ -3667,6 +3891,7 @@ $textwords
 🧙🏿	mago carnagione scura
 🧙🏿‍♀	maga carnagione scura
 🧙🏿‍♂	mago uomo carnagione scura
+🧚	fata
 🧚‍♀	fata donna
 🧚‍♂	folletto alato
 🧚🏻	fata carnagione chiara
@@ -3684,6 +3909,7 @@ $textwords
 🧚🏿	fata carnagione scura
 🧚🏿‍♀	fata donna carnagione scura
 🧚🏿‍♂	folletto alato carnagione scura
+🧛	vampiro
 🧛‍♀	vampira
 🧛‍♂	vampiro uomo
 🧛🏻	vampiro carnagione chiara
@@ -3701,6 +3927,7 @@ $textwords
 🧛🏿	vampiro carnagione scura
 🧛🏿‍♀	vampira carnagione scura
 🧛🏿‍♂	vampiro uomo carnagione scura
+🧜	sirena
 🧜‍♀	sirena donna
 🧜‍♂	tritone
 🧜🏻	sirena carnagione chiara
@@ -3718,6 +3945,7 @@ $textwords
 🧜🏿	sirena carnagione scura
 🧜🏿‍♀	sirena donna carnagione scura
 🧜🏿‍♂	tritone carnagione scura
+🧝	elfo
 🧝‍♀	elfo donna
 🧝‍♂	elfo uomo
 🧝🏻	elfo carnagione chiara
@@ -3735,30 +3963,183 @@ $textwords
 🧝🏿	elfo carnagione scura
 🧝🏿‍♀	elfo donna carnagione scura
 🧝🏿‍♂	elfo uomo carnagione scura
+🧞	genio
 🧞‍♀	genio donna
 🧞‍♂	genio uomo
+🧟	zombie
 🧟‍♀	zombie donna
 🧟‍♂	zombie uomo
+🧠	cervello
+🧡	cuore arancione
+🧢	cappello con visiera
+🧣	sciarpa
+🧤	guanti
+🧥	cappotto
+🧦	calzini
+🧧	busta hongbao
+🧨	petardo
+🧩	pezzo di puzzle
+🧪	provetta
+🧫	piastra di Petri
+🧬	dna
+🧭	bussola
+🧮	abaco
+🧯	estintore
+🧰	cassetta degli attrezzi
+🧱	mattoni
+🧲	calamita
+🧳	valigia
+🧴	flacone
+🧵	filo
+🧶	gomitolo
+🧷	spilla da balia
+🧸	orsetto
+🧹	scopa
+🧺	cesto
+🧻	rotolo di carta igienica
+🧼	sapone
+🧽	spugna
+🧾	scontrino
+🧿	occhio di Allah
+🩰	scarpette da ballerina
+🩱	costume da bagno intero
+🩲	slip
+🩳	pantaloncini
+🩴	infradito
+🩵	cuore azzurro
+🩶	cuore grigio
+🩷	cuore rosa
+🩸	goccia di sangue
+🩹	cerotto
+🩺	stetoscopio
+🩻	radiografia
+🩼	stampella
+🪀	yo-yo
+🪁	aquilone
+🪂	paracadute
+🪃	boomerang
+🪄	bacchetta magica
+🪅	pentolaccia
+🪆	matrioska
+🪇	maracas
+🪈	flauto
+🪉	arpa
+🪊	trombone
+🪋	meteora
+🪌	gomma per cancellare
+🪍	retino
+🪎	forziere
+🪏	vanga
+🪐	pianeta con anelli
+🪑	sedia
+🪒	rasoio
+🪓	ascia
+🪔	diya
+🪕	banjo
+🪖	elmetto militare
+🪗	fisarmonica
+🪘	tamburo lungo
+🪙	moneta
+🪚	sega da falegname
+🪛	cacciavite
+🪜	scala
+🪝	gancio
+🪞	specchio
+🪟	finestra
+🪠	sturalavandini
+🪡	ago da cucito
+🪢	nodo
+🪣	secchio
+🪤	trappola per topi
+🪥	spazzolino da denti
+🪦	lapide
+🪧	cartello
+🪨	roccia
+🪩	palla da discoteca
+🪪	carta d’identità
+🪫	batteria scarica
+🪬	mano di Fatima
+🪭	ventaglio
+🪮	pettine afro
+🪯	khanda
+🪰	mosca
+🪱	verme
+🪲	coleottero
+🪳	scarafaggio
+🪴	pianta in vaso
+🪵	legna
+🪶	piuma
+🪷	loto
+🪸	corallo
+🪹	nido vuoto
+🪺	nido con uova
+🪻	giacinto
+🪼	medusa
+🪽	ala
+🪾	albero spoglio
+🪿	oca
+🫀	organo del cuore
+🫁	polmoni
+🫂	persone che si abbracciano
+🫃	uomo incinto
 🫃🏻	uomo incinto carnagione chiara
 🫃🏼	uomo incinto carnagione abbastanza chiara
 🫃🏽	uomo incinto carnagione olivastra
 🫃🏾	uomo incinto carnagione abbastanza scura
 🫃🏿	uomo incinto carnagione scura
+🫄	persona incinta
 🫄🏻	persona incinta carnagione chiara
 🫄🏼	persona incinta carnagione abbastanza chiara
 🫄🏽	persona incinta carnagione olivastra
 🫄🏾	persona incinta carnagione abbastanza scura
 🫄🏿	persona incinta carnagione scura
+🫅	persona con corona
 🫅🏻	persona con corona carnagione chiara
 🫅🏼	persona con corona carnagione abbastanza chiara
 🫅🏽	persona con corona carnagione olivastra
 🫅🏾	persona con corona carnagione abbastanza scura
 🫅🏿	persona con corona carnagione scura
+🫆	impronta digitale
+🫈	creatura pelosa
+🫌	farfalla monarca
+🫍	orca
+🫎	alce
+🫏	asino
+🫐	mirtilli
+🫑	peperone
+🫒	oliva
+🫓	focaccia
+🫔	tamale
+🫕	fonduta
+🫖	teiera
+🫗	liquido versato
+🫘	fagioli
+🫙	barattolo
+🫚	radice di zenzero
+🫛	baccello di piselli
+🫜	ortaggio da radice
+🫝	sottaceto
+🫟	spruzzo
+🫠	faccina che si scioglie
+🫡	faccina che fa il saluto
+🫢	faccina con occhi aperti e mano sulla bocca
+🫣	faccina che sbircia tra le dita
+🫤	faccina perplessa
+🫥	faccina tratteggiata
+🫦	bocca che morde il labbro
+🫧	bolle
+🫨	faccina tremante
+🫩	faccina con borse sotto gli occhi
+🫪	faccina stravolta
+🫫	faccia screpolata
+🫯	nuvoletta di zuffa
+🫰	mano con indice e pollice incrociati
 🫰🏻	mano con indice e pollice incrociati carnagione chiara
 🫰🏼	mano con indice e pollice incrociati carnagione abbastanza chiara
 🫰🏽	mano con indice e pollice incrociati carnagione olivastra
 🫰🏾	mano con indice e pollice incrociati carnagione abbastanza scura
 🫰🏿	mano con indice e pollice incrociati carnagione scura
+🫱	mano rivolta a destra
 🫱🏻	mano rivolta a destra carnagione chiara
 🫱🏻‍🫲🏼	stretta di mano carnagione chiara e carnagione abbastanza chiara
 🫱🏻‍🫲🏽	stretta di mano carnagione chiara e carnagione olivastra
@@ -3784,46 +4165,55 @@ $textwords
 🫱🏿‍🫲🏼	stretta di mano carnagione scura e carnagione abbastanza chiara
 🫱🏿‍🫲🏽	stretta di mano carnagione scura e carnagione olivastra
 🫱🏿‍🫲🏾	stretta di mano carnagione scura e carnagione abbastanza scura
+🫲	mano rivolta a sinistra
 🫲🏻	mano rivolta a sinistra carnagione chiara
 🫲🏼	mano rivolta a sinistra carnagione abbastanza chiara
 🫲🏽	mano rivolta a sinistra carnagione olivastra
 🫲🏾	mano rivolta a sinistra carnagione abbastanza scura
 🫲🏿	mano rivolta a sinistra carnagione scura
+🫳	mano con il palmo verso il basso
 🫳🏻	mano con il palmo verso il basso carnagione chiara
 🫳🏼	mano con il palmo verso il basso carnagione abbastanza chiara
 🫳🏽	mano con il palmo verso il basso carnagione olivastra
 🫳🏾	mano con il palmo verso il basso carnagione abbastanza scura
 🫳🏿	mano con il palmo verso il basso carnagione scura
+🫴	mano con il palmo verso l’alto
 🫴🏻	mano con il palmo verso l’alto carnagione chiara
 🫴🏼	mano con il palmo verso l’alto carnagione abbastanza chiara
 🫴🏽	mano con il palmo verso l’alto carnagione olivastra
 🫴🏾	mano con il palmo verso l’alto carnagione abbastanza scura
 🫴🏿	mano con il palmo verso l’alto carnagione scura
+🫵	indice verso l’osservatore
 🫵🏻	indice verso l’osservatore carnagione chiara
 🫵🏼	indice verso l’osservatore carnagione abbastanza chiara
 🫵🏽	indice verso l’osservatore carnagione olivastra
 🫵🏾	indice verso l’osservatore carnagione abbastanza scura
 🫵🏿	indice verso l’osservatore carnagione scura
+🫶	mani a cuore
 🫶🏻	mani a cuore carnagione chiara
 🫶🏼	mani a cuore carnagione abbastanza chiara
 🫶🏽	mani a cuore carnagione olivastra
 🫶🏾	mani a cuore carnagione abbastanza scura
 🫶🏿	mani a cuore carnagione scura
+🫷	mano che spinge a sinistra
 🫷🏻	mano che spinge a sinistra carnagione chiara
 🫷🏼	mano che spinge a sinistra carnagione abbastanza chiara
 🫷🏽	mano che spinge a sinistra carnagione olivastra
 🫷🏾	mano che spinge a sinistra carnagione abbastanza scura
 🫷🏿	mano che spinge a sinistra carnagione scura
+🫸	mano che spinge a destra
 🫸🏻	mano che spinge a destra carnagione chiara
 🫸🏼	mano che spinge a destra carnagione abbastanza chiara
 🫸🏽	mano che spinge a destra carnagione olivastra
 🫸🏾	mano che spinge a destra carnagione abbastanza scura
 🫸🏿	mano che spinge a destra carnagione scura
+🫹	segno del pollice a sinistra
 🫹🏻	segno del pollice a sinistra carnagione chiara
 🫹🏼	segno del pollice a sinistra carnagione abbastanza chiara
 🫹🏽	segno del pollice a sinistra carnagione olivastra
 🫹🏾	segno del pollice a sinistra carnagione abbastanza scura
 🫹🏿	segno del pollice a sinistra carnagione scura
+🫺	segno del pollice a destra
 🫺🏻	segno del pollice a destra carnagione chiara
 🫺🏼	segno del pollice a destra carnagione abbastanza chiara
 🫺🏽	segno del pollice a destra carnagione olivastra

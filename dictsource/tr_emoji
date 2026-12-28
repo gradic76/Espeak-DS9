@@ -2498,6 +2498,7 @@ $textwords
 🕷	örümcek
 🕸	örümcek ağı
 🕹	oyun çubuğu
+🕺	dans eden adam
 🕺🏻	dans eden adam açık cilt tonu
 🕺🏼	dans eden adam orta açık cilt tonu
 🕺🏽	dans eden adam orta cilt tonu
@@ -2526,6 +2527,7 @@ $textwords
 🖖🏽	Vulkan selamı orta cilt tonu
 🖖🏾	Vulkan selamı orta koyu cilt tonu
 🖖🏿	Vulkan selamı koyu cilt tonu
+🖤	siyah kalp
 🖥	masaüstü bilgisayar
 🖨	yazıcı
 🖱	bilgisayar faresi
@@ -2920,6 +2922,17 @@ $textwords
 🛎	resepsiyon zili
 🛏	yatak
 🛐	ibadethane
+🛑	dur işareti
+🛒	alışveriş arabası
+🛕	Hindu tapınağı
+🛖	kulübe
+🛗	asansör
+🛘	heyelan
+🛙	deniz feneri
+🛜	kablosuz
+🛝	kaydırak
+🛞	tekerlek
+🛟	cankurtaran simidi
 🛠	çekiç ve somun anahtarı
 🛡	kalkan
 🛢	petrol varili
@@ -2931,11 +2944,37 @@ $textwords
 🛬	inen uçak
 🛰	uydu
 🛳	yolcu gemisi
+🛴	ayakla sürülen skuter
+🛵	motorlu skuter
+🛶	kano
+🛷	kızak
+🛸	uçan daire
+🛹	kaykay
+🛺	elektrikli çekçek
+🛻	pikap
+🛼	paten
+🟠	turuncu daire
+🟡	sarı daire
+🟢	yeşil daire
+🟣	mor daire
+🟤	kahverengi daire
+🟥	kırmızı kare
+🟦	mavi kare
+🟧	turuncu kare
+🟨	sarı kare
+🟩	yeşil kare
+🟪	mor kare
+🟫	kahverengi kare
+🟰	kalın eşittir işareti
+🤌	kıstırma hareketi yapan parmaklar
 🤌🏻	kıstırma hareketi yapan parmaklar açık cilt tonu
 🤌🏼	kıstırma hareketi yapan parmaklar orta açık cilt tonu
 🤌🏽	kıstırma hareketi yapan parmaklar orta cilt tonu
 🤌🏾	kıstırma hareketi yapan parmaklar orta koyu cilt tonu
 🤌🏿	kıstırma hareketi yapan parmaklar koyu cilt tonu
+🤍	beyaz kalp
+🤎	kahverengi kalp
+🤏	kıstırma hareketi yapan el
 🤏🏻	kıstırma hareketi yapan el açık cilt tonu
 🤏🏼	kıstırma hareketi yapan el orta açık cilt tonu
 🤏🏽	kıstırma hareketi yapan el orta cilt tonu
@@ -2955,41 +2994,55 @@ $textwords
 🤘🏽	boynuz işareti orta cilt tonu
 🤘🏾	boynuz işareti orta koyu cilt tonu
 🤘🏿	boynuz işareti koyu cilt tonu
+🤙	beni ara işareti
 🤙🏻	beni ara işareti açık cilt tonu
 🤙🏼	beni ara işareti orta açık cilt tonu
 🤙🏽	beni ara işareti orta cilt tonu
 🤙🏾	beni ara işareti orta koyu cilt tonu
 🤙🏿	beni ara işareti koyu cilt tonu
+🤚	elinin tersini kaldırma
 🤚🏻	elinin tersini kaldırma açık cilt tonu
 🤚🏼	elinin tersini kaldırma orta açık cilt tonu
 🤚🏽	elinin tersini kaldırma orta cilt tonu
 🤚🏾	elinin tersini kaldırma orta koyu cilt tonu
 🤚🏿	elinin tersini kaldırma koyu cilt tonu
+🤛	sola bakan yumruk
 🤛🏻	sola bakan yumruk açık cilt tonu
 🤛🏼	sola bakan yumruk orta açık cilt tonu
 🤛🏽	sola bakan yumruk orta cilt tonu
 🤛🏾	sola bakan yumruk orta koyu cilt tonu
 🤛🏿	sola bakan yumruk koyu cilt tonu
+🤜	sağa bakan yumruk
 🤜🏻	sağa bakan yumruk açık cilt tonu
 🤜🏼	sağa bakan yumruk orta açık cilt tonu
 🤜🏽	sağa bakan yumruk orta cilt tonu
 🤜🏾	sağa bakan yumruk orta koyu cilt tonu
 🤜🏿	sağa bakan yumruk koyu cilt tonu
+🤝	el sıkışma
 🤝🏻	el sıkışma açık cilt tonu
 🤝🏼	el sıkışma orta açık cilt tonu
 🤝🏽	el sıkışma orta cilt tonu
 🤝🏾	el sıkışma orta koyu cilt tonu
 🤝🏿	el sıkışma koyu cilt tonu
+🤞	şans dileme
 🤞🏻	şans dileme açık cilt tonu
 🤞🏼	şans dileme orta açık cilt tonu
 🤞🏽	şans dileme orta cilt tonu
 🤞🏾	şans dileme orta koyu cilt tonu
 🤞🏿	şans dileme koyu cilt tonu
+🤟	seni seviyorum işareti
 🤟🏻	seni seviyorum işareti açık cilt tonu
 🤟🏼	seni seviyorum işareti orta açık cilt tonu
 🤟🏽	seni seviyorum işareti orta cilt tonu
 🤟🏾	seni seviyorum işareti orta koyu cilt tonu
 🤟🏿	seni seviyorum işareti koyu cilt tonu
+🤠	kovboy şapkalı yüz
+🤡	palyaço yüzü
+🤢	kusmak üzere olan yüz
+🤣	gülmekten yerlere yatma
+🤤	salya akıtan yüz
+🤥	yalan söyleyen yüz
+🤦	yüzünü eliyle kapama
 🤦‍♀	eliyle yüzünü kapatan kadın
 🤦‍♂	eliyle yüzünü kapatan erkek
 🤦🏻	yüzünü eliyle kapama açık cilt tonu
@@ -3007,31 +3060,46 @@ $textwords
 🤦🏿	yüzünü eliyle kapama koyu cilt tonu
 🤦🏿‍♀	eliyle yüzünü kapatan kadın koyu cilt tonu
 🤦🏿‍♂	eliyle yüzünü kapatan erkek koyu cilt tonu
+🤧	hapşıran yüz
+🤨	tek kaşı çatık yüz
+🤩	yıldız çarpmış
+🤪	çılgın surat
+🤫	sus işareti yapan yüz
+🤬	ağzında semboller olan yüz
+🤭	eliyle ağzını kapatan yüz
+🤮	kusan yüz
+🤯	patlayan kafa
+🤰	hamile kadın
 🤰🏻	hamile kadın açık cilt tonu
 🤰🏼	hamile kadın orta açık cilt tonu
 🤰🏽	hamile kadın orta cilt tonu
 🤰🏾	hamile kadın orta koyu cilt tonu
 🤰🏿	hamile kadın koyu cilt tonu
+🤱	emziren kadın
 🤱🏻	emziren kadın açık cilt tonu
 🤱🏼	emziren kadın orta açık cilt tonu
 🤱🏽	emziren kadın orta cilt tonu
 🤱🏾	emziren kadın orta koyu cilt tonu
 🤱🏿	emziren kadın koyu cilt tonu
+🤲	iki avuç açık
 🤲🏻	iki avuç açık açık cilt tonu
 🤲🏼	iki avuç açık orta açık cilt tonu
 🤲🏽	iki avuç açık orta cilt tonu
 🤲🏾	iki avuç açık orta koyu cilt tonu
 🤲🏿	iki avuç açık koyu cilt tonu
+🤳	selfie
 🤳🏻	selfie açık cilt tonu
 🤳🏼	selfie orta açık cilt tonu
 🤳🏽	selfie orta cilt tonu
 🤳🏾	selfie orta koyu cilt tonu
 🤳🏿	selfie koyu cilt tonu
+🤴	prens
 🤴🏻	prens açık cilt tonu
 🤴🏼	prens orta açık cilt tonu
 🤴🏽	prens orta cilt tonu
 🤴🏾	prens orta koyu cilt tonu
 🤴🏿	prens koyu cilt tonu
+🤵	smokinli kişi
 🤵‍♀	smokinli kadın
 🤵‍♂	smokinli erkek
 🤵🏻	smokinli kişi açık cilt tonu
@@ -3049,11 +3117,13 @@ $textwords
 🤵🏿	smokinli kişi koyu cilt tonu
 🤵🏿‍♀	smokinli kadın koyu cilt tonu
 🤵🏿‍♂	smokinli erkek koyu cilt tonu
+🤶	Noel Anne
 🤶🏻	Noel Anne açık cilt tonu
 🤶🏼	Noel Anne orta açık cilt tonu
 🤶🏽	Noel Anne orta cilt tonu
 🤶🏾	Noel Anne orta koyu cilt tonu
 🤶🏿	Noel Anne koyu cilt tonu
+🤷	omuz silkme
 🤷‍♀	omuz silken kadın
 🤷‍♂	omuz silken erkek
 🤷🏻	omuz silkme açık cilt tonu
@@ -3071,6 +3141,7 @@ $textwords
 🤷🏿	omuz silkme koyu cilt tonu
 🤷🏿‍♀	omuz silken kadın koyu cilt tonu
 🤷🏿‍♂	omuz silken erkek koyu cilt tonu
+🤸	perende atan kişi
 🤸‍♀	perende atan kadın
 🤸‍♂	perende atan erkek
 🤸🏻	perende atan kişi açık cilt tonu
@@ -3088,6 +3159,7 @@ $textwords
 🤸🏿	perende atan kişi koyu cilt tonu
 🤸🏿‍♀	perende atan kadın koyu cilt tonu
 🤸🏿‍♂	perende atan erkek koyu cilt tonu
+🤹	jonglör
 🤹‍♀	jonglör kadın
 🤹‍♂	jonglör erkek
 🤹🏻	jonglör açık cilt tonu
@@ -3105,6 +3177,8 @@ $textwords
 🤹🏿	jonglör koyu cilt tonu
 🤹🏿‍♀	jonglör kadın koyu cilt tonu
 🤹🏿‍♂	jonglör erkek koyu cilt tonu
+🤺	eskrimci
+🤼	güreşen kişiler
 🤼‍♀	güreş yapan kadın
 🤼‍♂	güreş yapan erkek
 🤼🏻	güreşen kişiler açık cilt tonu
@@ -3122,6 +3196,7 @@ $textwords
 🤼🏿	güreşen kişiler koyu cilt tonu
 🤼🏿‍♀	güreş yapan kadın koyu cilt tonu
 🤼🏿‍♂	güreş yapan erkek koyu cilt tonu
+🤽	su topu
 🤽‍♀	su topu oynayan kadın
 🤽‍♂	su topu oynayan erkek
 🤽🏻	su topu açık cilt tonu
@@ -3139,6 +3214,7 @@ $textwords
 🤽🏿	su topu koyu cilt tonu
 🤽🏿‍♀	su topu oynayan kadın koyu cilt tonu
 🤽🏿‍♂	su topu oynayan erkek koyu cilt tonu
+🤾	hentbol
 🤾‍♀	hentbol oynayan kadın
 🤾‍♂	hentbol oynayan erkek
 🤾🏻	hentbol açık cilt tonu
@@ -3156,26 +3232,142 @@ $textwords
 🤾🏿	hentbol koyu cilt tonu
 🤾🏿‍♀	hentbol oynayan kadın koyu cilt tonu
 🤾🏿‍♂	hentbol oynayan erkek koyu cilt tonu
+🤿	dalgıç maskesi
+🥀	solmuş çiçek
+🥁	davul
+🥂	kadeh tokuşturma
+🥃	kısa ve geniş bardak
+🥄	kaşık
+🥅	kale ağı
+🥇	birincilik madalyası
+🥈	ikincilik madalyası
+🥉	üçüncülük madalyası
+🥊	boks eldiveni
+🥋	dövüş sporu forması
+🥌	curling taşı
+🥍	lakros
+🥎	softball
+🥏	frizbi
+🥐	kruvasan
+🥑	avokado
+🥒	salatalık
+🥓	domuz pastırması
+🥔	patates
+🥕	havuç
+🥖	baget ekmek
+🥗	yeşil salata
+🥘	sahanda yemek
+🥙	dürüm
+🥚	yumurta
+🥛	süt bardağı
+🥜	yer fıstığı
+🥝	kivi
+🥞	krep
+🥟	mantı
+🥠	fal kurabiyesi
+🥡	yiyecek paketi
+🥢	yemek çubukları
+🥣	kaşıklı kase
+🥤	pipetli bardak
+🥥	Hindistan cevizi
+🥦	brokoli
+🥧	tart
+🥨	pretzel
+🥩	parça et
+🥪	sandviç
+🥫	konserve gıda
+🥬	yeşil yapraklı sebze
+🥭	mango
+🥮	ay pastası
+🥯	simit
+🥰	3 kalpli gülümseyen yüz
+🥱	esneyen yüz
+🥲	gözü yaşlı gülümseyen yüz
+🥳	partide eğlenen yüz
+🥴	sarhoş yüz
+🥵	kızarmış yüz
+🥶	üşümüş yüz
+🥷	ninja
 🥷🏻	ninja açık cilt tonu
 🥷🏼	ninja orta açık cilt tonu
 🥷🏽	ninja orta cilt tonu
 🥷🏾	ninja orta koyu cilt tonu
 🥷🏿	ninja koyu cilt tonu
+🥸	gizlenmiş yüz
+🥹	gözleri dolmuş yüz
+🥺	yalvaran yüz
+🥻	sari
+🥼	laboratuvar önlüğü
+🥽	koruyucu gözlük
+🥾	yürüyüş botu
+🥿	düz ayakkabı
 🦀	yengeç
 🦁	aslan
 🦂	akrep
 🦃	hindi
 🦄	tek boynuzlu at
+🦅	kartal
+🦆	ördek
+🦇	yarasa
+🦈	köpek balığı
+🦉	baykuş
+🦊	tilki
+🦋	kelebek
+🦌	geyik
+🦍	goril
+🦎	kertenkele
+🦏	gergedan
+🦐	karides
+🦑	mürekkep balığı
+🦒	zürafa
+🦓	zebra
+🦔	kirpi
+🦕	soropod
+🦖	T-Rex
+🦗	cırcır böceği
+🦘	kanguru
+🦙	lama
+🦚	tavus kuşu
+🦛	hipopotam
+🦜	papağan
+🦝	rakun
+🦞	ıstakoz
+🦟	sivrisinek
+🦠	mikrop
+🦡	porsuk
+🦢	kuğu
+🦣	mamut
+🦤	dodo kuşu
+🦥	tembel hayvan
+🦦	su samuru
+🦧	orangutan
+🦨	kokarca
+🦩	flamingo
+🦪	istiridye
+🦫	kunduz
+🦬	bizon
+🦭	fok
+🦮	rehber köpek
+🦯	görme engelli bastonu
+🦰	kızıl saç
+🦱	kıvırcık saç
+🦲	kel
+🦳	beyaz saç
+🦴	kemik
+🦵	bacak
 🦵🏻	bacak açık cilt tonu
 🦵🏼	bacak orta açık cilt tonu
 🦵🏽	bacak orta cilt tonu
 🦵🏾	bacak orta koyu cilt tonu
 🦵🏿	bacak koyu cilt tonu
+🦶	ayak
 🦶🏻	ayak açık cilt tonu
 🦶🏼	ayak orta açık cilt tonu
 🦶🏽	ayak orta cilt tonu
 🦶🏾	ayak orta koyu cilt tonu
 🦶🏿	ayak koyu cilt tonu
+🦷	diş
+🦸	süper kahraman
 🦸‍♀	kadın süper kahraman
 🦸‍♂	erkek süper kahraman
 🦸🏻	süper kahraman açık cilt tonu
@@ -3193,6 +3385,7 @@ $textwords
 🦸🏿	süper kahraman koyu cilt tonu
 🦸🏿‍♀	kadın süper kahraman koyu cilt tonu
 🦸🏿‍♂	erkek süper kahraman koyu cilt tonu
+🦹	süper kötü
 🦹‍♀	kadın süper kötü
 🦹‍♂	erkek süper kötü
 🦹🏻	süper kötü açık cilt tonu
@@ -3210,12 +3403,31 @@ $textwords
 🦹🏿	süper kötü koyu cilt tonu
 🦹🏿‍♀	kadın süper kötü koyu cilt tonu
 🦹🏿‍♂	erkek süper kötü koyu cilt tonu
+🦺	güvenlik yeleği
+🦻	işitme cihazı olan kulak
 🦻🏻	işitme cihazı olan kulak açık cilt tonu
 🦻🏼	işitme cihazı olan kulak orta açık cilt tonu
 🦻🏽	işitme cihazı olan kulak orta cilt tonu
 🦻🏾	işitme cihazı olan kulak orta koyu cilt tonu
 🦻🏿	işitme cihazı olan kulak koyu cilt tonu
+🦼	elektrikli tekerlekli sandalye
+🦽	tekerlekli sandalye
+🦾	mekanik kol
+🦿	mekanik bacak
 🧀	peynir dilimi
+🧁	cupcake
+🧂	tuz
+🧃	içecek kutusu
+🧄	sarımsak
+🧅	soğan
+🧆	falafel
+🧇	waffle
+🧈	tereyağı
+🧉	mate çayı
+🧊	buz küpü
+🧋	bubble tea
+🧌	trol
+🧍	ayakta duran kişi
 🧍‍♀	ayakta duran kadın
 🧍‍♂	ayakta duran erkek
 🧍🏻	ayakta duran kişi açık cilt tonu
@@ -3233,6 +3445,7 @@ $textwords
 🧍🏿	ayakta duran kişi koyu cilt tonu
 🧍🏿‍♀	ayakta duran kadın koyu cilt tonu
 🧍🏿‍♂	ayakta duran erkek koyu cilt tonu
+🧎	diz çöken kişi
 🧎‍➡	diz çöken kişi sağa dönük
 🧎‍♀	diz çöken kadın
 🧎‍♀‍➡	diz çöken kadın sağa dönük
@@ -3268,6 +3481,7 @@ $textwords
 🧎🏿‍♀‍➡	diz çöken kadın koyu cilt tonu sağa dönük
 🧎🏿‍♂	diz çöken erkek koyu cilt tonu
 🧎🏿‍♂‍➡	diz çöken erkek koyu cilt tonu sağa dönük
+🧏	işitme engelli kişi
 🧏‍♀	işitme engelli kadın
 🧏‍♂	işitme engelli erkek
 🧏🏻	işitme engelli kişi açık cilt tonu
@@ -3285,6 +3499,8 @@ $textwords
 🧏🏿	işitme engelli kişi koyu cilt tonu
 🧏🏿‍♀	işitme engelli kadın koyu cilt tonu
 🧏🏿‍♂	işitme engelli erkek koyu cilt tonu
+🧐	tek cam gözlüklü yüz
+🧑	yetişkin
 🧑‍✈	pilot
 🧑‍⚕	sağlık çalışanı
 🧑‍⚖	hakim
@@ -3574,16 +3790,19 @@ $textwords
 🧑‍🧒	aile yetişkin çocuk
 🧑‍🧒‍🧒	aile yetişkin çocuk çocuk
 🧑‍🩰	bale dansçısı
+🧒	çocuk
 🧒🏻	çocuk açık cilt tonu
 🧒🏼	çocuk orta açık cilt tonu
 🧒🏽	çocuk orta cilt tonu
 🧒🏾	çocuk orta koyu cilt tonu
 🧒🏿	çocuk koyu cilt tonu
+🧓	yaşlı yetişkin
 🧓🏻	yaşlı yetişkin açık cilt tonu
 🧓🏼	yaşlı yetişkin orta açık cilt tonu
 🧓🏽	yaşlı yetişkin orta cilt tonu
 🧓🏾	yaşlı yetişkin orta koyu cilt tonu
 🧓🏿	yaşlı yetişkin koyu cilt tonu
+🧔	sakallı kişi
 🧔‍♀	kadın sakal
 🧔‍♂	erkek sakal
 🧔🏻	sakallı kişi açık cilt tonu
@@ -3601,11 +3820,13 @@ $textwords
 🧔🏿	sakallı kişi koyu cilt tonu
 🧔🏿‍♀	kadın koyu cilt tonu sakal
 🧔🏿‍♂	erkek koyu cilt tonu sakal
+🧕	başörtülü kadın
 🧕🏻	başörtülü kadın açık cilt tonu
 🧕🏼	başörtülü kadın orta açık cilt tonu
 🧕🏽	başörtülü kadın orta cilt tonu
 🧕🏾	başörtülü kadın orta koyu cilt tonu
 🧕🏿	başörtülü kadın koyu cilt tonu
+🧖	buhar odasındaki kişi
 🧖‍♀	buhar odasındaki kadın
 🧖‍♂	buhar odasındaki erkek
 🧖🏻	buhar odasındaki kişi açık cilt tonu
@@ -3623,6 +3844,7 @@ $textwords
 🧖🏿	buhar odasındaki kişi koyu cilt tonu
 🧖🏿‍♀	buhar odasındaki kadın koyu cilt tonu
 🧖🏿‍♂	buhar odasındaki erkek koyu cilt tonu
+🧗	dağcı kişi
 🧗‍♀	dağcı kadın
 🧗‍♂	dağcı erkek
 🧗🏻	dağcı kişi açık cilt tonu
@@ -3640,6 +3862,7 @@ $textwords
 🧗🏿	dağcı kişi koyu cilt tonu
 🧗🏿‍♀	dağcı kadın koyu cilt tonu
 🧗🏿‍♂	dağcı erkek koyu cilt tonu
+🧘	lotus pozisyonundaki kişi
 🧘‍♀	lotus pozisyonundaki kadın
 🧘‍♂	lotus pozisyonundaki erkek
 🧘🏻	lotus pozisyonundaki kişi açık cilt tonu
@@ -3657,6 +3880,7 @@ $textwords
 🧘🏿	lotus pozisyonundaki kişi koyu cilt tonu
 🧘🏿‍♀	lotus pozisyonundaki kadın koyu cilt tonu
 🧘🏿‍♂	lotus pozisyonundaki erkek koyu cilt tonu
+🧙	büyücü
 🧙‍♀	kadın büyücü
 🧙‍♂	erkek büyücü
 🧙🏻	büyücü açık cilt tonu
@@ -3674,6 +3898,7 @@ $textwords
 🧙🏿	büyücü koyu cilt tonu
 🧙🏿‍♀	kadın büyücü koyu cilt tonu
 🧙🏿‍♂	erkek büyücü koyu cilt tonu
+🧚	peri
 🧚‍♀	kadın peri
 🧚‍♂	erkek peri
 🧚🏻	peri açık cilt tonu
@@ -3691,6 +3916,7 @@ $textwords
 🧚🏿	peri koyu cilt tonu
 🧚🏿‍♀	kadın peri koyu cilt tonu
 🧚🏿‍♂	erkek peri koyu cilt tonu
+🧛	vampir
 🧛‍♀	kadın vampir
 🧛‍♂	erkek vampir
 🧛🏻	vampir açık cilt tonu
@@ -3708,6 +3934,7 @@ $textwords
 🧛🏿	vampir koyu cilt tonu
 🧛🏿‍♀	kadın vampir koyu cilt tonu
 🧛🏿‍♂	erkek vampir koyu cilt tonu
+🧜	balık insan
 🧜‍♀	denizkızı
 🧜‍♂	balık adam
 🧜🏻	balık insan açık cilt tonu
@@ -3725,6 +3952,7 @@ $textwords
 🧜🏿	balık insan koyu cilt tonu
 🧜🏿‍♀	denizkızı koyu cilt tonu
 🧜🏿‍♂	balık adam koyu cilt tonu
+🧝	elf
 🧝‍♀	kadın elf
 🧝‍♂	erkek elf
 🧝🏻	elf açık cilt tonu
@@ -3742,30 +3970,183 @@ $textwords
 🧝🏿	elf koyu cilt tonu
 🧝🏿‍♀	kadın elf koyu cilt tonu
 🧝🏿‍♂	erkek elf koyu cilt tonu
+🧞	cin
 🧞‍♀	kadın cin
 🧞‍♂	erkek cin
+🧟	zombi
 🧟‍♀	kadın zombi
 🧟‍♂	erkek zombi
+🧠	beyin
+🧡	turuncu kalp
+🧢	siperli şapka
+🧣	atkı
+🧤	eldiven
+🧥	kaban
+🧦	çorap
+🧧	kırmızı zarf
+🧨	maytap
+🧩	yapboz parçası
+🧪	deney tüpü
+🧫	petri kabı
+🧬	dna
+🧭	pusula
+🧮	abaküs
+🧯	yangın söndürücü
+🧰	alet çantası
+🧱	tuğla
+🧲	mıknatıs
+🧳	bavul
+🧴	losyon şişesi
+🧵	iplik
+🧶	iplik yumağı
+🧷	çengelli iğne
+🧸	oyuncak ayı
+🧹	süpürge
+🧺	sepet
+🧻	kağıt rulosu
+🧼	sabun
+🧽	sünger
+🧾	makbuz
+🧿	nazarlık
+🩰	bale ayakkabıları
+🩱	tek parça mayo
+🩲	slip mayo
+🩳	şort
+🩴	parmak arası terlik
+🩵	açık mavi kalp
+🩶	gri kalp
+🩷	pembe kalp
+🩸	kan damlası
+🩹	yara bandı
+🩺	stetoskop
+🩻	x ışını
+🩼	koltuk değneği
+🪀	yoyo
+🪁	uçurtma
+🪂	paraşüt
+🪃	bumerang
+🪄	sihirli asa
+🪅	pinyata
+🪆	matruşka
+🪇	marakas
+🪈	flüt
+🪉	arp
+🪊	trombon
+🪋	gök taşı
+🪌	silgi
+🪍	kelebek ağı
+🪎	hazine sandığı
+🪏	kürek
+🪐	halkalı gezegen
+🪑	sandalye
+🪒	ustura
+🪓	balta
+🪔	diya lamba
+🪕	banjo
+🪖	asker kaskı
+🪗	akordiyon
+🪘	uzun davul
+🪙	bozuk para
+🪚	testere
+🪛	tornavida
+🪜	merdiven
+🪝	çengel
+🪞	ayna
+🪟	pencere
+🪠	lavabo pompası
+🪡	dikiş iğnesi
+🪢	denizci düğümü
+🪣	kova
+🪤	fare kapanı
+🪥	diş fırçası
+🪦	mezar taşı
+🪧	tabela
+🪨	kaya
+🪩	aynalı küre
+🪪	kimlik kartı
+🪫	düşük pil
+🪬	Fatıma’nın Eli
+🪭	yelpaze
+🪮	perma tarağı
+🪯	khanda
+🪰	karasinek
+🪱	solucan
+🪲	böcek
+🪳	hamam böceği
+🪴	saksı bitkisi
+🪵	kütük
+🪶	kuş tüyü
+🪷	nilüfer
+🪸	mercan
+🪹	boş yuva
+🪺	yumurta bulunan yuva
+🪻	sümbül
+🪼	denizanası
+🪽	kanat
+🪾	yapraksız ağaç
+🪿	kaz
+🫀	kalp
+🫁	akciğer
+🫂	kucaklaşan insanlar
+🫃	hamile adam
 🫃🏻	hamile adam açık cilt tonu
 🫃🏼	hamile adam orta açık cilt tonu
 🫃🏽	hamile adam orta cilt tonu
 🫃🏾	hamile adam orta koyu cilt tonu
 🫃🏿	hamile adam koyu cilt tonu
+🫄	hamile kişi
 🫄🏻	hamile kişi açık cilt tonu
 🫄🏼	hamile kişi orta açık cilt tonu
 🫄🏽	hamile kişi orta cilt tonu
 🫄🏾	hamile kişi orta koyu cilt tonu
 🫄🏿	hamile kişi koyu cilt tonu
+🫅	taç takmış insan
 🫅🏻	taç takmış insan açık cilt tonu
 🫅🏼	taç takmış insan orta açık cilt tonu
 🫅🏽	taç takmış insan orta cilt tonu
 🫅🏾	taç takmış insan orta koyu cilt tonu
 🫅🏿	taç takmış insan koyu cilt tonu
+🫆	parmak izi
+🫈	tüylü yaratık
+🫌	kral kelebeği
+🫍	orka
+🫎	sığın
+🫏	eşek
+🫐	yaban mersini
+🫑	dolma biber
+🫒	zeytin
+🫓	yassı ekmek
+🫔	tamale
+🫕	fondü
+🫖	demlik
+🫗	dökülen sıvı
+🫘	fasulye
+🫙	kavanoz
+🫚	kök zencefil
+🫛	kabuklu bezelye
+🫜	kök sebze
+🫝	turşu
+🫟	sıçratma
+🫠	eriyen yüz
+🫡	selamlayan yüz
+🫢	gözleri açık ve eliyle ağzını kapatan yüz
+🫣	gizlice bakan yüz
+🫤	yamuk ağızlı yüz
+🫥	noktalı çizgili yüz
+🫦	ısırılan dudak
+🫧	baloncuk
+🫨	sallanan yüz
+🫩	gözlerinin altı torbalı yüz
+🫪	biçimsiz yüz
+🫫	çatlayan yüz
+🫯	dövüş bulutu
+🫰	işaret parmağı ve baş parmak birbirine geçmiş el
 🫰🏻	işaret parmağı ve baş parmak birbirine geçmiş el açık cilt tonu
 🫰🏼	işaret parmağı ve baş parmak birbirine geçmiş el orta açık cilt tonu
 🫰🏽	işaret parmağı ve baş parmak birbirine geçmiş el orta cilt tonu
 🫰🏾	işaret parmağı ve baş parmak birbirine geçmiş el orta koyu cilt tonu
 🫰🏿	işaret parmağı ve baş parmak birbirine geçmiş el koyu cilt tonu
+🫱	sağa bakan el
 🫱🏻	sağa bakan el açık cilt tonu
 🫱🏻‍🫲🏼	el sıkışma açık cilt tonu orta açık cilt tonu
 🫱🏻‍🫲🏽	el sıkışma açık cilt tonu orta cilt tonu
@@ -3791,46 +4172,55 @@ $textwords
 🫱🏿‍🫲🏼	el sıkışma koyu cilt tonu orta açık cilt tonu
 🫱🏿‍🫲🏽	el sıkışma koyu cilt tonu orta cilt tonu
 🫱🏿‍🫲🏾	el sıkışma koyu cilt tonu orta koyu cilt tonu
+🫲	sola bakan el
 🫲🏻	sola bakan el açık cilt tonu
 🫲🏼	sola bakan el orta açık cilt tonu
 🫲🏽	sola bakan el orta cilt tonu
 🫲🏾	sola bakan el orta koyu cilt tonu
 🫲🏿	sola bakan el koyu cilt tonu
+🫳	avuç içi aşağı bakan el
 🫳🏻	avuç içi aşağı bakan el açık cilt tonu
 🫳🏼	avuç içi aşağı bakan el orta açık cilt tonu
 🫳🏽	avuç içi aşağı bakan el orta cilt tonu
 🫳🏾	avuç içi aşağı bakan el orta koyu cilt tonu
 🫳🏿	avuç içi aşağı bakan el koyu cilt tonu
+🫴	avuç içi yukarı bakan el
 🫴🏻	avuç içi yukarı bakan el açık cilt tonu
 🫴🏼	avuç içi yukarı bakan el orta açık cilt tonu
 🫴🏽	avuç içi yukarı bakan el orta cilt tonu
 🫴🏾	avuç içi yukarı bakan el orta koyu cilt tonu
 🫴🏿	avuç içi yukarı bakan el koyu cilt tonu
+🫵	karşıyı işaret eden işaret parmağı
 🫵🏻	karşıyı işaret eden işaret parmağı açık cilt tonu
 🫵🏼	karşıyı işaret eden işaret parmağı orta açık cilt tonu
 🫵🏽	karşıyı işaret eden işaret parmağı orta cilt tonu
 🫵🏾	karşıyı işaret eden işaret parmağı orta koyu cilt tonu
 🫵🏿	karşıyı işaret eden işaret parmağı koyu cilt tonu
+🫶	kalp oluşturan eller
 🫶🏻	kalp oluşturan eller açık cilt tonu
 🫶🏼	kalp oluşturan eller orta açık cilt tonu
 🫶🏽	kalp oluşturan eller orta cilt tonu
 🫶🏾	kalp oluşturan eller orta koyu cilt tonu
 🫶🏿	kalp oluşturan eller koyu cilt tonu
+🫷	sola iten el
 🫷🏻	sola iten el açık cilt tonu
 🫷🏼	sola iten el orta açık cilt tonu
 🫷🏽	sola iten el orta cilt tonu
 🫷🏾	sola iten el orta koyu cilt tonu
 🫷🏿	sola iten el koyu cilt tonu
+🫸	sağa iten el
 🫸🏻	sağa iten el açık cilt tonu
 🫸🏼	sağa iten el orta açık cilt tonu
 🫸🏽	sağa iten el orta cilt tonu
 🫸🏾	sağa iten el orta koyu cilt tonu
 🫸🏿	sağa iten el koyu cilt tonu
+🫹	baş parmak solda
 🫹🏻	baş parmak solda açık cilt tonu
 🫹🏼	baş parmak solda orta açık cilt tonu
 🫹🏽	baş parmak solda orta cilt tonu
 🫹🏾	baş parmak solda orta koyu cilt tonu
 🫹🏿	baş parmak solda koyu cilt tonu
+🫺	başparmak sağda
 🫺🏻	başparmak sağda açık cilt tonu
 🫺🏼	başparmak sağda orta açık cilt tonu
 🫺🏽	başparmak sağda orta cilt tonu

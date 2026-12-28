@@ -1814,6 +1814,122 @@ int DecorativeToPlain(int c)
 	return(c);
 }
 
+static int IsEmojiLike(int c)
+{//==========================
+// DS9: symbols, emoji and private use characters (icons)
+	if((c >= 0x2100) && (c < 0x2c00)) return(1);
+	if((c >= 0x2e00) && (c < 0x3000)) return(1);
+	if((c >= 0xe000) && (c <= 0xf8ff)) return(1);
+	if(c >= 0x1f000) return(1);
+	return(0);
+}
+
+static int IsPrivateUse(int c)
+{
+	return(((c >= 0xe000) && (c <= 0xf8ff)) || ((c >= 0xf0000) && (c <= 0x10fffd)));
+}
+
+static void EmojiAppend(char *out, int out_size, const char *ph, int count, Translator *tr)
+{//=========================================================================================
+// append one emoji name; "15 nasmiješeno lice" when it was repeated (as VoiceOver)
+	int len = strlen(out);
+	char ph_num[N_WORD_PHONEMES];
+	ph_num[0] = 0;
+	if(count > 1)
+	{
+		char numbuf[24];
+		WORD_TAB wtab_num[8];
+		memset(numbuf, 0, sizeof(numbuf));
+		memset(wtab_num, 0, sizeof(wtab_num));
+		wtab_num[0].flags = FLAG_LAST_WORD;
+		sprintf(&numbuf[2], "%d   ", count);
+		numbuf[1] = ' ';
+		TranslateWord(tr, &numbuf[2], 0, wtab_num, NULL);
+		strncpy0(ph_num, word_phonemes, sizeof(ph_num));
+	}
+	if(len + strlen(ph_num) + strlen(ph) + 4 >= (unsigned int)out_size)
+		return;
+	if(len > 0)
+		out[len++] = phonPAUSE_SHORT;
+	if(ph_num[0] != 0)
+	{
+		strcpy(&out[len], ph_num);
+		len += strlen(ph_num);
+		out[len++] = phonEND_WORD;
+	}
+	strcpy(&out[len], ph);
+}
+
+static int EmojiSequence(Translator *tr, const char *word, char *ph_out, int out_size)
+{//==================================================================================
+// DS9: a word made of emoji or symbols: split it into the longest pieces this
+// language's dictionary names (flags, skin tones, sequences), and count
+// repeats ("😂😂😂" is "3 lice sa suzama radosnicama"). Private use
+// characters (icon fonts) are "_pua" (hbs: "ikona"). Returns 0 if nothing
+// was named, so that languages without these names are not affected.
+	char seg[64];
+	char prev_seg[64];
+	char ph[N_WORD_PHONEMES];
+	char prev_ph[N_WORD_PHONEMES];
+	const char *p = word;
+	const char *end = word;
+	int count = 0;
+	int found_any = 0;
+	int len, best, c;
+
+	while((*end != ' ') && (*end != 0)) end++;
+	ph_out[0] = 0;
+	prev_seg[0] = 0;
+	prev_ph[0] = 0;
+
+	while(p < end)
+	{
+		best = 0;
+		ph[0] = 0;
+		len = end - p;
+		if(len > 60) len = 60;
+		for(; len > 0; len--)
+		{
+			if((p[len] & 0xc0) == 0x80)
+				continue;   // not at the start of a character
+			memcpy(seg, p, len);
+			seg[len] = 0;
+			if(Lookup(tr, seg, ph) && (ph[0] != 0))
+			{
+				best = len;
+				break;
+			}
+		}
+		if(best == 0)
+		{
+			best = utf8_in(&c, p);
+			memcpy(seg, p, best);
+			seg[best] = 0;
+			ph[0] = 0;
+			if(IsPrivateUse(c))
+				Lookup(tr, "_pua", ph);
+		}
+		if((ph[0] != 0) && (strcmp(seg, prev_seg) == 0))
+		{
+			count++;
+		}
+		else
+		{
+			if(prev_ph[0] != 0)
+				EmojiAppend(ph_out, out_size, prev_ph, count, tr);
+			strcpy(prev_seg, seg);
+			strcpy(prev_ph, ph);
+			count = 1;
+		}
+		if(ph[0] != 0)
+			found_any = 1;
+		p += best;
+	}
+	if(prev_ph[0] != 0)
+		EmojiAppend(ph_out, out_size, prev_ph, count, tr);
+	return(found_any);
+}
+
 static int TranslateWord2(Translator *tr, char *word, WORD_TAB *wtab, int pre_pause, int next_pause)
 {//=================================================================================================
 	int flags=0;
@@ -1956,6 +2072,32 @@ static int TranslateWord2(Translator *tr, char *word, WORD_TAB *wtab, int pre_pa
 
 		word_replaced[2] = 0;
 		flags = TranslateWord(translator, word, next_pause, wtab, &word_replaced[2]);
+
+		{
+			// DS9: a word of several emoji/symbols, or an icon character (see EmojiSequence)
+			int c_e;
+			int n_cp = 0;
+			const char *q = word;
+			utf8_in(&c_e, word);
+			if(IsEmojiLike(c_e))
+			{
+				int c_tmp;
+				while((*q != ' ') && (*q != 0))
+				{
+					q += utf8_in(&c_tmp, q);
+					n_cp++;
+				}
+				if((n_cp > 1) || IsPrivateUse(c_e) || (word_phonemes[0] == 0))
+				{
+					char ph_e[N_WORD_PHONEMES];
+					if(EmojiSequence(translator, word, ph_e, sizeof(ph_e)))
+					{
+						strcpy(word_phonemes, ph_e);
+						flags &= ~FLAG_SPELLWORD;
+					}
+				}
+			}
+		}
 
 		{
 			// DS9: announce another script also when its letters have names in this
@@ -2907,8 +3049,8 @@ void *TranslateClause(Translator *tr, FILE *f_text, const void *vp_input, int *t
 
 		// DS9: variation selectors (text or emoji style, "❤️") are not spoken and
 		// are not part of the dictionary keys of emoji
-		if((c == 0xfe0f) || (c == 0xfe0e))
-			continue;
+		if((c == 0xfe0f) || (c == 0xfe0e) || (c == 0x200d))
+			continue;   // also the zero width joiner of emoji sequences (keys are without it)
 
 		if(c == 0)
 		{

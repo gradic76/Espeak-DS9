@@ -15,7 +15,6 @@ $textwords
 ₩	won
 ₰	niemiecki fenig
 ₮	tugrik mongolski
-€	euro
 ฿	baht tajski
 ៛	riel kambodżański
 ؋	afgani afgańskie
@@ -2491,6 +2490,7 @@ $textwords
 🕷	pająk
 🕸	pajęczyna
 🕹	dżojstik
+🕺	tańczący mężczyzna
 🕺🏻	tańczący mężczyzna karnacja jasna
 🕺🏼	tańczący mężczyzna karnacja średnio jasna
 🕺🏽	tańczący mężczyzna karnacja średnia
@@ -2519,6 +2519,7 @@ $textwords
 🖖🏽	salut wolkański karnacja średnia
 🖖🏾	salut wolkański karnacja średnio ciemna
 🖖🏿	salut wolkański karnacja ciemna
+🖤	czarne serce
 🖥	komputer
 🖨	drukarka
 🖱	mysz komputerowa
@@ -2913,6 +2914,17 @@ $textwords
 🛎	dzwonek w recepcji
 🛏	łóżko
 🛐	miejsce kultu
+🛑	znak stopu
+🛒	wózek sklepowy
+🛕	świątynia hinduistyczna
+🛖	chata
+🛗	winda
+🛘	osuwisko
+🛙	latarnia morska
+🛜	bezprzewodowy
+🛝	zjeżdżalnia
+🛞	koło pojazdu
+🛟	koło ratunkowe
 🛠	młot i klucz
 🛡	tarcza
 🛢	beczka oleju
@@ -2924,11 +2936,37 @@ $textwords
 🛬	przylot samolotu
 🛰	satelita
 🛳	statek pasażerski
+🛴	hulajnoga
+🛵	skuter
+🛶	kajak
+🛷	sanie
+🛸	latający talerz
+🛹	deskorolka
+🛺	autoriksza
+🛻	pick-up
+🛼	wrotka
+🟠	pomarańczowe koło
+🟡	żółte koło
+🟢	zielone koło
+🟣	fioletowe koło
+🟤	brązowe koło
+🟥	czerwony kwadrat
+🟦	niebieski kwadrat
+🟧	pomarańczowy kwadrat
+🟨	żółty kwadrat
+🟩	zielony kwadrat
+🟪	fioletowy kwadrat
+🟫	brązowy kwadrat
+🟰	gruby znak równości
+🤌	złączone palce
 🤌🏻	złączone palce karnacja jasna
 🤌🏼	złączone palce karnacja średnio jasna
 🤌🏽	złączone palce karnacja średnia
 🤌🏾	złączone palce karnacja średnio ciemna
 🤌🏿	złączone palce karnacja ciemna
+🤍	białe serce
+🤎	brązowe serce
+🤏	dłoń z gestem „trochę”
 🤏🏻	dłoń z gestem „trochę” karnacja jasna
 🤏🏼	dłoń z gestem „trochę” karnacja średnio jasna
 🤏🏽	dłoń z gestem „trochę” karnacja średnia
@@ -2948,41 +2986,55 @@ $textwords
 🤘🏽	gest rogów karnacja średnia
 🤘🏾	gest rogów karnacja średnio ciemna
 🤘🏿	gest rogów karnacja ciemna
+🤙	dłoń w geście „Zadzwoń do mnie”
 🤙🏻	dłoń w geście „Zadzwoń do mnie” karnacja jasna
 🤙🏼	dłoń w geście „Zadzwoń do mnie” karnacja średnio jasna
 🤙🏽	dłoń w geście „Zadzwoń do mnie” karnacja średnia
 🤙🏾	dłoń w geście „Zadzwoń do mnie” karnacja średnio ciemna
 🤙🏿	dłoń w geście „Zadzwoń do mnie” karnacja ciemna
+🤚	wzniesiony grzbiet dłoni
 🤚🏻	wzniesiony grzbiet dłoni karnacja jasna
 🤚🏼	wzniesiony grzbiet dłoni karnacja średnio jasna
 🤚🏽	wzniesiony grzbiet dłoni karnacja średnia
 🤚🏾	wzniesiony grzbiet dłoni karnacja średnio ciemna
 🤚🏿	wzniesiony grzbiet dłoni karnacja ciemna
+🤛	pięść skierowana w lewo
 🤛🏻	pięść skierowana w lewo karnacja jasna
 🤛🏼	pięść skierowana w lewo karnacja średnio jasna
 🤛🏽	pięść skierowana w lewo karnacja średnia
 🤛🏾	pięść skierowana w lewo karnacja średnio ciemna
 🤛🏿	pięść skierowana w lewo karnacja ciemna
+🤜	pięść skierowana w prawo
 🤜🏻	pięść skierowana w prawo karnacja jasna
 🤜🏼	pięść skierowana w prawo karnacja średnio jasna
 🤜🏽	pięść skierowana w prawo karnacja średnia
 🤜🏾	pięść skierowana w prawo karnacja średnio ciemna
 🤜🏿	pięść skierowana w prawo karnacja ciemna
+🤝	uścisk dłoni
 🤝🏻	uścisk dłoni karnacja jasna
 🤝🏼	uścisk dłoni karnacja średnio jasna
 🤝🏽	uścisk dłoni karnacja średnia
 🤝🏾	uścisk dłoni karnacja średnio ciemna
 🤝🏿	uścisk dłoni karnacja ciemna
+🤞	skrzyżowane palce
 🤞🏻	skrzyżowane palce karnacja jasna
 🤞🏼	skrzyżowane palce karnacja średnio jasna
 🤞🏽	skrzyżowane palce karnacja średnia
 🤞🏾	skrzyżowane palce karnacja średnio ciemna
 🤞🏿	skrzyżowane palce karnacja ciemna
+🤟	gest Kocham cię
 🤟🏻	gest Kocham cię karnacja jasna
 🤟🏼	gest Kocham cię karnacja średnio jasna
 🤟🏽	gest Kocham cię karnacja średnia
 🤟🏾	gest Kocham cię karnacja średnio ciemna
 🤟🏿	gest Kocham cię karnacja ciemna
+🤠	głowa w kapeluszu kowbojskim
+🤡	twarz klauna
+🤢	twarz z mdłościami
+🤣	tarza się ze śmiechu
+🤤	śliniąca się twarz
+🤥	twarz kłamcy
+🤦	osoba trzymająca się za czoło
 🤦‍♀	kobieta trzymająca się za czoło
 🤦‍♂	mężczyzna trzymający się za czoło
 🤦🏻	osoba trzymająca się za czoło karnacja jasna
@@ -3000,31 +3052,46 @@ $textwords
 🤦🏿	osoba trzymająca się za czoło karnacja ciemna
 🤦🏿‍♀	kobieta trzymająca się za czoło karnacja ciemna
 🤦🏿‍♂	mężczyzna trzymający się za czoło karnacja ciemna
+🤧	kichająca twarz
+🤨	twarz z podniesioną brwią
+🤩	zafascynowany
+🤪	szalona twarz
+🤫	uciszająca twarz
+🤬	twarz z symbolami na ustach
+🤭	twarz z ręką na ustach
+🤮	wymiotująca twarz
+🤯	eksplodująca głowa
+🤰	kobieta w ciąży
 🤰🏻	kobieta w ciąży karnacja jasna
 🤰🏼	kobieta w ciąży karnacja średnio jasna
 🤰🏽	kobieta w ciąży karnacja średnia
 🤰🏾	kobieta w ciąży karnacja średnio ciemna
 🤰🏿	kobieta w ciąży karnacja ciemna
+🤱	karmienie piersią
 🤱🏻	karmienie piersią karnacja jasna
 🤱🏼	karmienie piersią karnacja średnio jasna
 🤱🏽	karmienie piersią karnacja średnia
 🤱🏾	karmienie piersią karnacja średnio ciemna
 🤱🏿	karmienie piersią karnacja ciemna
+🤲	dłonie do góry razem
 🤲🏻	dłonie do góry razem karnacja jasna
 🤲🏼	dłonie do góry razem karnacja średnio jasna
 🤲🏽	dłonie do góry razem karnacja średnia
 🤲🏾	dłonie do góry razem karnacja średnio ciemna
 🤲🏿	dłonie do góry razem karnacja ciemna
+🤳	selfie
 🤳🏻	selfie karnacja jasna
 🤳🏼	selfie karnacja średnio jasna
 🤳🏽	selfie karnacja średnia
 🤳🏾	selfie karnacja średnio ciemna
 🤳🏿	selfie karnacja ciemna
+🤴	książę
 🤴🏻	książę karnacja jasna
 🤴🏼	książę karnacja średnio jasna
 🤴🏽	książę karnacja średnia
 🤴🏾	książę karnacja średnio ciemna
 🤴🏿	książę karnacja ciemna
+🤵	osoba w smokingu
 🤵‍♀	kobieta w smokingu
 🤵‍♂	mężczyzna w smokingu
 🤵🏻	osoba w smokingu karnacja jasna
@@ -3042,11 +3109,13 @@ $textwords
 🤵🏿	osoba w smokingu karnacja ciemna
 🤵🏿‍♀	kobieta w smokingu karnacja ciemna
 🤵🏿‍♂	mężczyzna w smokingu karnacja ciemna
+🤶	żona św Mikołaja
 🤶🏻	żona św Mikołaja karnacja jasna
 🤶🏼	żona św Mikołaja karnacja średnio jasna
 🤶🏽	żona św Mikołaja karnacja średnia
 🤶🏾	żona św Mikołaja karnacja średnio ciemna
 🤶🏿	żona św Mikołaja karnacja ciemna
+🤷	osoba wzruszająca ramionami
 🤷‍♀	kobieta wzruszająca ramionami
 🤷‍♂	mężczyzna wzruszający ramionami
 🤷🏻	osoba wzruszająca ramionami karnacja jasna
@@ -3064,6 +3133,7 @@ $textwords
 🤷🏿	osoba wzruszająca ramionami karnacja ciemna
 🤷🏿‍♀	kobieta wzruszająca ramionami karnacja ciemna
 🤷🏿‍♂	mężczyzna wzruszający ramionami karnacja ciemna
+🤸	osoba robiąca gwiazdę
 🤸‍♀	kobieta robiąca gwiazdę
 🤸‍♂	mężczyzna robiący gwiazdę
 🤸🏻	osoba robiąca gwiazdę karnacja jasna
@@ -3081,6 +3151,7 @@ $textwords
 🤸🏿	osoba robiąca gwiazdę karnacja ciemna
 🤸🏿‍♀	kobieta robiąca gwiazdę karnacja ciemna
 🤸🏿‍♂	mężczyzna robiący gwiazdę karnacja ciemna
+🤹	żonglująca osoba
 🤹‍♀	żonglująca kobieta
 🤹‍♂	żonglujący mężczyzna
 🤹🏻	żonglująca osoba karnacja jasna
@@ -3098,6 +3169,8 @@ $textwords
 🤹🏿	żonglująca osoba karnacja ciemna
 🤹🏿‍♀	żonglująca kobieta karnacja ciemna
 🤹🏿‍♂	żonglujący mężczyzna karnacja ciemna
+🤺	osoba uprawiająca szermierkę
+🤼	osoby uprawiające zapasy
 🤼‍♀	kobiety uprawiające zapasy
 🤼‍♂	mężczyźni uprawiający zapasy
 🤼🏻	osoby uprawiające zapasy karnacja jasna
@@ -3115,6 +3188,7 @@ $textwords
 🤼🏿	osoby uprawiające zapasy karnacja ciemna
 🤼🏿‍♀	kobiety uprawiające zapasy karnacja ciemna
 🤼🏿‍♂	mężczyźni uprawiający zapasy karnacja ciemna
+🤽	osoba grająca w piłkę wodną
 🤽‍♀	kobieta grająca w piłkę wodną
 🤽‍♂	mężczyzna grający w piłkę wodną
 🤽🏻	osoba grająca w piłkę wodną karnacja jasna
@@ -3132,6 +3206,7 @@ $textwords
 🤽🏿	osoba grająca w piłkę wodną karnacja ciemna
 🤽🏿‍♀	kobieta grająca w piłkę wodną karnacja ciemna
 🤽🏿‍♂	mężczyzna grający w piłkę wodną karnacja ciemna
+🤾	osoba grająca w piłkę ręczną
 🤾‍♀	kobieta grająca w piłkę ręczną
 🤾‍♂	mężczyzna grający w piłkę ręczną
 🤾🏻	osoba grająca w piłkę ręczną karnacja jasna
@@ -3149,26 +3224,142 @@ $textwords
 🤾🏿	osoba grająca w piłkę ręczną karnacja ciemna
 🤾🏿‍♀	kobieta grająca w piłkę ręczną karnacja ciemna
 🤾🏿‍♂	mężczyzna grający w piłkę ręczną karnacja ciemna
+🤿	maska do nurkowania
+🥀	zwiędły kwiat
+🥁	bęben
+🥂	stukające się kieliszki
+🥃	szklanka z grubym dnem
+🥄	łyżka
+🥅	bramka
+🥇	medal za 1 miejsce
+🥈	medal za 2 miejsce
+🥉	medal za 3 miejsce
+🥊	rękawica bokserska
+🥋	strój do sztuk walki
+🥌	kamień do curlingu
+🥍	lacrosse
+🥎	softball
+🥏	frisbee
+🥐	rogalik
+🥑	awokado
+🥒	ogórek
+🥓	boczek
+🥔	ziemniak
+🥕	marchew
+🥖	bagietka
+🥗	sałatka
+🥘	danie z patelni
+🥙	wrap
+🥚	jajko
+🥛	szklanka mleka
+🥜	orzeszki ziemne
+🥝	owoc kiwi
+🥞	naleśniki
+🥟	pieróg
+🥠	ciastko z wróżbą
+🥡	pudełko na wynos
+🥢	pałeczki
+🥣	miska z łyżką
+🥤	szklanka ze słomką
+🥥	kokos
+🥦	brokuł
+🥧	ciasto
+🥨	precel
+🥩	kawałek mięsa
+🥪	kanapka
+🥫	jedzenie w puszce
+🥬	warzywo liściaste
+🥭	mango
+🥮	ciasteczko księżycowe
+🥯	bajgiel
+🥰	uśmiechnięta buźka z sercami
+🥱	ziewająca twarz
+🥲	uśmiechnięta buźka ze łzą
+🥳	świętująca twarz
+🥴	zamroczona twarz
+🥵	rozgrzana twarz
+🥶	zmarznięta twarz
+🥷	ninja
 🥷🏻	ninja karnacja jasna
 🥷🏼	ninja karnacja średnio jasna
 🥷🏽	ninja karnacja średnia
 🥷🏾	ninja karnacja średnio ciemna
 🥷🏿	ninja karnacja ciemna
+🥸	buźka w przebraniu
+🥹	twarz powstrzymująca łzy
+🥺	błagająca twarz
+🥻	sari
+🥼	biały fartuch
+🥽	okulary ochronne
+🥾	but turystyczny
+🥿	baleriny
 🦀	krab
 🦁	głowa lwa
 🦂	brązowy skorpion
 🦃	indyk
 🦄	głowa jednorożca
+🦅	orzeł
+🦆	kaczka
+🦇	nietoperz
+🦈	rekin
+🦉	sowa
+🦊	głowa lisa
+🦋	motyl
+🦌	jeleń
+🦍	goryl
+🦎	jaszczurka
+🦏	nosorożec
+🦐	krewetka
+🦑	kałamarnica
+🦒	żyrafa
+🦓	zebra
+🦔	jeż
+🦕	zauropod
+🦖	t-rex
+🦗	świerszcz
+🦘	kangur
+🦙	lama
+🦚	paw
+🦛	hipopotam
+🦜	papuga
+🦝	szop
+🦞	homar
+🦟	komar
+🦠	zarazek
+🦡	borsuk
+🦢	łabędź
+🦣	mamut
+🦤	dodo
+🦥	leniwiec
+🦦	wydra
+🦧	orangutan
+🦨	skunks
+🦩	flaming
+🦪	ostryga
+🦫	bóbr
+🦬	żubr
+🦭	foka
+🦮	pies przewodnik
+🦯	biała laska
+🦰	rude włosy
+🦱	kręcone włosy
+🦲	łysy
+🦳	białe włosy
+🦴	kość
+🦵	noga
 🦵🏻	noga karnacja jasna
 🦵🏼	noga karnacja średnio jasna
 🦵🏽	noga karnacja średnia
 🦵🏾	noga karnacja średnio ciemna
 🦵🏿	noga karnacja ciemna
+🦶	stopa
 🦶🏻	stopa karnacja jasna
 🦶🏼	stopa karnacja średnio jasna
 🦶🏽	stopa karnacja średnia
 🦶🏾	stopa karnacja średnio ciemna
 🦶🏿	stopa karnacja ciemna
+🦷	ząb
+🦸	superbohater
 🦸‍♀	kobieta superbohater
 🦸‍♂	mężczyzna superbohater
 🦸🏻	superbohater karnacja jasna
@@ -3186,6 +3377,7 @@ $textwords
 🦸🏿	superbohater karnacja ciemna
 🦸🏿‍♀	kobieta superbohater karnacja ciemna
 🦸🏿‍♂	mężczyzna superbohater karnacja ciemna
+🦹	superłotr
 🦹‍♀	kobieta superłotr
 🦹‍♂	mężczyzna superłotr
 🦹🏻	superłotr karnacja jasna
@@ -3203,12 +3395,31 @@ $textwords
 🦹🏿	superłotr karnacja ciemna
 🦹🏿‍♀	kobieta superłotr karnacja ciemna
 🦹🏿‍♂	mężczyzna superłotr karnacja ciemna
+🦺	kamizelka ratunkowa
+🦻	ucho z aparatem słuchowym
 🦻🏻	ucho z aparatem słuchowym karnacja jasna
 🦻🏼	ucho z aparatem słuchowym karnacja średnio jasna
 🦻🏽	ucho z aparatem słuchowym karnacja średnia
 🦻🏾	ucho z aparatem słuchowym karnacja średnio ciemna
 🦻🏿	ucho z aparatem słuchowym karnacja ciemna
+🦼	wózek inwalidzki elektryczny
+🦽	wózek inwalidzki ręczny
+🦾	mechaniczne ramię
+🦿	proteza nogi
 🧀	kawałek sera
+🧁	babeczka
+🧂	sól
+🧃	napój w kartoniku
+🧄	czosnek
+🧅	cebula
+🧆	falafel
+🧇	gofr
+🧈	masło
+🧉	yerba mate
+🧊	kostka lodu
+🧋	napój bubble tea
+🧌	troll
+🧍	stojąca osoba
 🧍‍♀	stojąca kobieta
 🧍‍♂	stojący mężczyzna
 🧍🏻	stojąca osoba karnacja jasna
@@ -3226,6 +3437,7 @@ $textwords
 🧍🏿	stojąca osoba karnacja ciemna
 🧍🏿‍♀	stojąca kobieta karnacja ciemna
 🧍🏿‍♂	stojący mężczyzna karnacja ciemna
+🧎	klęcząca osoba
 🧎‍➡	klęcząca osoba zwrócony w prawo
 🧎‍♀	klęcząca kobieta
 🧎‍♀‍➡	klęcząca kobieta zwrócony w prawo
@@ -3261,6 +3473,7 @@ $textwords
 🧎🏿‍♀‍➡	klęcząca kobieta karnacja ciemna i zwrócony w prawo
 🧎🏿‍♂	klęczący mężczyzna karnacja ciemna
 🧎🏿‍♂‍➡	klęczący mężczyzna karnacja ciemna i zwrócony w prawo
+🧏	osoba głucha
 🧏‍♀	głucha kobieta
 🧏‍♂	głuchy mężczyzna
 🧏🏻	osoba głucha karnacja jasna
@@ -3278,6 +3491,8 @@ $textwords
 🧏🏿	osoba głucha karnacja ciemna
 🧏🏿‍♀	głucha kobieta karnacja ciemna
 🧏🏿‍♂	głuchy mężczyzna karnacja ciemna
+🧐	twarz z monoklem
+🧑	dorosły
 🧑‍✈	pilot
 🧑‍⚕	pracownik służby zdrowia
 🧑‍⚖	sędzia
@@ -3567,16 +3782,19 @@ $textwords
 🧑‍🧒	rodzina dorosły dziecko
 🧑‍🧒‍🧒	rodzina dorosły dziecko dziecko
 🧑‍🩰	baletnica
+🧒	dziecko
 🧒🏻	dziecko karnacja jasna
 🧒🏼	dziecko karnacja średnio jasna
 🧒🏽	dziecko karnacja średnia
 🧒🏾	dziecko karnacja średnio ciemna
 🧒🏿	dziecko karnacja ciemna
+🧓	starsza osoba
 🧓🏻	starsza osoba karnacja jasna
 🧓🏼	starsza osoba karnacja średnio jasna
 🧓🏽	starsza osoba karnacja średnia
 🧓🏾	starsza osoba karnacja średnio ciemna
 🧓🏿	starsza osoba karnacja ciemna
+🧔	osoba z brodą
 🧔‍♀	kobieta z brodą
 🧔‍♂	mężczyzna z brodą
 🧔🏻	osoba z brodą karnacja jasna
@@ -3594,11 +3812,13 @@ $textwords
 🧔🏿	osoba z brodą karnacja ciemna
 🧔🏿‍♀	kobieta z brodą karnacja ciemna
 🧔🏿‍♂	mężczyzna z brodą karnacja ciemna
+🧕	kobieta w chuście
 🧕🏻	kobieta w chuście karnacja jasna
 🧕🏼	kobieta w chuście karnacja średnio jasna
 🧕🏽	kobieta w chuście karnacja średnia
 🧕🏾	kobieta w chuście karnacja średnio ciemna
 🧕🏿	kobieta w chuście karnacja ciemna
+🧖	osoba w zaparowanym pomieszczeniu
 🧖‍♀	kobieta w zaparowanym pomieszczeniu
 🧖‍♂	mężczyzna w zaparowanym pomieszczeniu
 🧖🏻	osoba w zaparowanym pomieszczeniu karnacja jasna
@@ -3616,6 +3836,7 @@ $textwords
 🧖🏿	osoba w zaparowanym pomieszczeniu karnacja ciemna
 🧖🏿‍♀	kobieta w zaparowanym pomieszczeniu karnacja ciemna
 🧖🏿‍♂	mężczyzna w zaparowanym pomieszczeniu karnacja ciemna
+🧗	osoba wspinająca się
 🧗‍♀	kobieta wspinająca się
 🧗‍♂	mężczyzna wspinający się
 🧗🏻	osoba wspinająca się karnacja jasna
@@ -3633,6 +3854,7 @@ $textwords
 🧗🏿	osoba wspinająca się karnacja ciemna
 🧗🏿‍♀	kobieta wspinająca się karnacja ciemna
 🧗🏿‍♂	mężczyzna wspinający się karnacja ciemna
+🧘	osoba w pozycji lotosu
 🧘‍♀	kobieta w pozycji lotosu
 🧘‍♂	mężczyzna w pozycji lotosu
 🧘🏻	osoba w pozycji lotosu karnacja jasna
@@ -3650,6 +3872,7 @@ $textwords
 🧘🏿	osoba w pozycji lotosu karnacja ciemna
 🧘🏿‍♀	kobieta w pozycji lotosu karnacja ciemna
 🧘🏿‍♂	mężczyzna w pozycji lotosu karnacja ciemna
+🧙	mag
 🧙‍♀	kobieta mag
 🧙‍♂	mężczyzna mag
 🧙🏻	mag karnacja jasna
@@ -3667,6 +3890,7 @@ $textwords
 🧙🏿	mag karnacja ciemna
 🧙🏿‍♀	kobieta mag karnacja ciemna
 🧙🏿‍♂	mężczyzna mag karnacja ciemna
+🧚	wróżka
 🧚‍♀	kobieta wróżka
 🧚‍♂	mężczyzna wróżka
 🧚🏻	wróżka karnacja jasna
@@ -3684,6 +3908,7 @@ $textwords
 🧚🏿	wróżka karnacja ciemna
 🧚🏿‍♀	kobieta wróżka karnacja ciemna
 🧚🏿‍♂	mężczyzna wróżka karnacja ciemna
+🧛	wampir
 🧛‍♀	kobieta wampir
 🧛‍♂	mężczyzna wampir
 🧛🏻	wampir karnacja jasna
@@ -3701,6 +3926,7 @@ $textwords
 🧛🏿	wampir karnacja ciemna
 🧛🏿‍♀	kobieta wampir karnacja ciemna
 🧛🏿‍♂	mężczyzna wampir karnacja ciemna
+🧜	syrena
 🧜‍♀	kobieta syrena
 🧜‍♂	mężczyzna syrena
 🧜🏻	syrena karnacja jasna
@@ -3718,6 +3944,7 @@ $textwords
 🧜🏿	syrena karnacja ciemna
 🧜🏿‍♀	kobieta syrena karnacja ciemna
 🧜🏿‍♂	mężczyzna syrena karnacja ciemna
+🧝	elf
 🧝‍♀	kobieta elf
 🧝‍♂	mężczyzna elf
 🧝🏻	elf karnacja jasna
@@ -3735,30 +3962,183 @@ $textwords
 🧝🏿	elf karnacja ciemna
 🧝🏿‍♀	kobieta elf karnacja ciemna
 🧝🏿‍♂	mężczyzna elf karnacja ciemna
+🧞	dżin
 🧞‍♀	kobieta dżin
 🧞‍♂	mężczyzna dżin
+🧟	zombie
 🧟‍♀	kobieta zombie
 🧟‍♂	mężczyzna zombie
+🧠	mózg
+🧡	pomarańczowe serce
+🧢	bejsbolówka
+🧣	szalik
+🧤	rękawiczki
+🧥	płaszcz
+🧦	skarpetki
+🧧	czerwona koperta
+🧨	petarda
+🧩	element układanki
+🧪	probówka
+🧫	płytka Petriego
+🧬	dna
+🧭	kompas
+🧮	liczydło
+🧯	gaśnica
+🧰	skrzynka na narzędzia
+🧱	cegła
+🧲	magnes
+🧳	bagaż
+🧴	butelka z płynem
+🧵	nić
+🧶	włóczka
+🧷	agrafka
+🧸	miś pluszowy
+🧹	miotła
+🧺	kosz
+🧻	rolka papieru
+🧼	mydło
+🧽	gąbka
+🧾	paragon
+🧿	amulet nazar
+🩰	baletki
+🩱	strój kąpielowy jednoczęściowy
+🩲	kąpielówki
+🩳	szorty
+🩴	japonka
+🩵	jasnoniebieskie serce
+🩶	szare serce
+🩷	różowe serce
+🩸	kropla krwi
+🩹	plaster
+🩺	stetoskop
+🩻	zdjęcie rentgenowskie
+🩼	kula
+🪀	jojo
+🪁	latawiec
+🪂	spadochron
+🪃	bumerang
+🪄	czarodziejska różdżka
+🪅	piniata
+🪆	matrioszki
+🪇	marakasy
+🪈	flet
+🪉	harfa
+🪊	puzon
+🪋	meteor
+🪌	gumka
+🪍	siatka z rączką
+🪎	skrzynia skarbów
+🪏	łopata
+🪐	planeta z pierścieniami
+🪑	krzesło
+🪒	brzytwa
+🪓	siekiera
+🪔	dipa
+🪕	banjo
+🪖	hełm wojskowy
+🪗	akordeon
+🪘	konga
+🪙	moneta
+🪚	piła do drewna
+🪛	śrubokręt
+🪜	drabina
+🪝	hak
+🪞	lustro
+🪟	okno
+🪠	przepychacz
+🪡	igła krawiecka
+🪢	węzeł
+🪣	wiadro
+🪤	pułapka na myszy
+🪥	szczoteczka do zębów
+🪦	nagrobek
+🪧	tabliczka
+🪨	skała
+🪩	kula dyskotekowa
+🪪	dowód tożsamości
+🪫	słaba bateria
+🪬	chamsa
+🪭	wachlarz
+🪮	grzebień fryzjerski
+🪯	khanda
+🪰	mucha
+🪱	robak
+🪲	chrząszcz
+🪳	karaluch
+🪴	roślina doniczkowa
+🪵	drewno
+🪶	pióro
+🪷	lotos
+🪸	koralowiec
+🪹	puste gniazdo
+🪺	gniazdo z jajkami
+🪻	hiacynt
+🪼	meduza
+🪽	skrzydło
+🪾	drzewo bez liści
+🪿	gęś
+🫀	serce
+🫁	płuca
+🫂	obejmujące się osoby
+🫃	mężczyzna w ciąży
 🫃🏻	mężczyzna w ciąży karnacja jasna
 🫃🏼	mężczyzna w ciąży karnacja średnio jasna
 🫃🏽	mężczyzna w ciąży karnacja średnia
 🫃🏾	mężczyzna w ciąży karnacja średnio ciemna
 🫃🏿	mężczyzna w ciąży karnacja ciemna
+🫄	osoba w ciąży
 🫄🏻	osoba w ciąży karnacja jasna
 🫄🏼	osoba w ciąży karnacja średnio jasna
 🫄🏽	osoba w ciąży karnacja średnia
 🫄🏾	osoba w ciąży karnacja średnio ciemna
 🫄🏿	osoba w ciąży karnacja ciemna
+🫅	osoba w koronie
 🫅🏻	osoba w koronie karnacja jasna
 🫅🏼	osoba w koronie karnacja średnio jasna
 🫅🏽	osoba w koronie karnacja średnia
 🫅🏾	osoba w koronie karnacja średnio ciemna
 🫅🏿	osoba w koronie karnacja ciemna
+🫆	odcisk palca
+🫈	włochate stworzenie
+🫌	monarcha
+🫍	orka
+🫎	łoś
+🫏	osioł
+🫐	borówka amerykańska
+🫑	papryka
+🫒	oliwka
+🫓	pita
+🫔	tamales
+🫕	fondue
+🫖	czajniczek
+🫗	nalewanie płynu
+🫘	fasola
+🫙	słoik
+🫚	korzeń imbiru
+🫛	strąk grochu
+🫜	warzywo korzeniowe
+🫝	ogórek kiszony
+🫟	rozbryzg
+🫠	roztapiająca się twarz
+🫡	salutująca twarz
+🫢	twarz z otwartymi oczami i ręką na ustach
+🫣	twarz z podglądającym okiem
+🫤	twarz z ukośnymi ustami
+🫥	twarz otoczona linią przerywaną
+🫦	przygryzanie wargi
+🫧	bąbelki
+🫨	wstrząśnięta twarz
+🫩	twarz z workami pod oczami
+🫪	wykrzywiona twarz
+🫫	popękana twarz
+🫯	chmura walki
+🫰	dłoń ze skrzyżowanym palcem wskazującym i kciukiem
 🫰🏻	dłoń ze skrzyżowanym palcem wskazującym i kciukiem karnacja jasna
 🫰🏼	dłoń ze skrzyżowanym palcem wskazującym i kciukiem karnacja średnio jasna
 🫰🏽	dłoń ze skrzyżowanym palcem wskazującym i kciukiem karnacja średnia
 🫰🏾	dłoń ze skrzyżowanym palcem wskazującym i kciukiem karnacja średnio ciemna
 🫰🏿	dłoń ze skrzyżowanym palcem wskazującym i kciukiem karnacja ciemna
+🫱	dłoń skierowana w prawo
 🫱🏻	dłoń skierowana w prawo karnacja jasna
 🫱🏻‍🫲🏼	uścisk dłoni karnacja jasna i karnacja średnio jasna
 🫱🏻‍🫲🏽	uścisk dłoni karnacja jasna i karnacja średnia
@@ -3784,46 +4164,55 @@ $textwords
 🫱🏿‍🫲🏼	uścisk dłoni karnacja ciemna i karnacja średnio jasna
 🫱🏿‍🫲🏽	uścisk dłoni karnacja ciemna i karnacja średnia
 🫱🏿‍🫲🏾	uścisk dłoni karnacja ciemna i karnacja średnio ciemna
+🫲	dłoń skierowana w lewo
 🫲🏻	dłoń skierowana w lewo karnacja jasna
 🫲🏼	dłoń skierowana w lewo karnacja średnio jasna
 🫲🏽	dłoń skierowana w lewo karnacja średnia
 🫲🏾	dłoń skierowana w lewo karnacja średnio ciemna
 🫲🏿	dłoń skierowana w lewo karnacja ciemna
+🫳	dłoń skierowana w dół
 🫳🏻	dłoń skierowana w dół karnacja jasna
 🫳🏼	dłoń skierowana w dół karnacja średnio jasna
 🫳🏽	dłoń skierowana w dół karnacja średnia
 🫳🏾	dłoń skierowana w dół karnacja średnio ciemna
 🫳🏿	dłoń skierowana w dół karnacja ciemna
+🫴	dłoń skierowana w górę
 🫴🏻	dłoń skierowana w górę karnacja jasna
 🫴🏼	dłoń skierowana w górę karnacja średnio jasna
 🫴🏽	dłoń skierowana w górę karnacja średnia
 🫴🏾	dłoń skierowana w górę karnacja średnio ciemna
 🫴🏿	dłoń skierowana w górę karnacja ciemna
+🫵	palec wskazujący skierowany na patrzącego
 🫵🏻	palec wskazujący skierowany na patrzącego karnacja jasna
 🫵🏼	palec wskazujący skierowany na patrzącego karnacja średnio jasna
 🫵🏽	palec wskazujący skierowany na patrzącego karnacja średnia
 🫵🏾	palec wskazujący skierowany na patrzącego karnacja średnio ciemna
 🫵🏿	palec wskazujący skierowany na patrzącego karnacja ciemna
+🫶	dłonie tworzące serce
 🫶🏻	dłonie tworzące serce karnacja jasna
 🫶🏼	dłonie tworzące serce karnacja średnio jasna
 🫶🏽	dłonie tworzące serce karnacja średnia
 🫶🏾	dłonie tworzące serce karnacja średnio ciemna
 🫶🏿	dłonie tworzące serce karnacja ciemna
+🫷	dłoń pchająca w lewo
 🫷🏻	dłoń pchająca w lewo karnacja jasna
 🫷🏼	dłoń pchająca w lewo karnacja średnio jasna
 🫷🏽	dłoń pchająca w lewo karnacja średnia
 🫷🏾	dłoń pchająca w lewo karnacja średnio ciemna
 🫷🏿	dłoń pchająca w lewo karnacja ciemna
+🫸	dłoń pchająca w prawo
 🫸🏻	dłoń pchająca w prawo karnacja jasna
 🫸🏼	dłoń pchająca w prawo karnacja średnio jasna
 🫸🏽	dłoń pchająca w prawo karnacja średnia
 🫸🏾	dłoń pchająca w prawo karnacja średnio ciemna
 🫸🏿	dłoń pchająca w prawo karnacja ciemna
+🫹	gest kciuka w lewo
 🫹🏻	gest kciuka w lewo karnacja jasna
 🫹🏼	gest kciuka w lewo karnacja średnio jasna
 🫹🏽	gest kciuka w lewo karnacja średnia
 🫹🏾	gest kciuka w lewo karnacja średnio ciemna
 🫹🏿	gest kciuka w lewo karnacja ciemna
+🫺	gest kciuka w prawo
 🫺🏻	gest kciuka w prawo karnacja jasna
 🫺🏼	gest kciuka w prawo karnacja średnio jasna
 🫺🏽	gest kciuka w prawo karnacja średnia

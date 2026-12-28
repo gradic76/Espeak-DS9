@@ -2494,6 +2494,7 @@ $textwords
 🕷	voras
 🕸	voratinklis
 🕹	valdymo svirtis
+🕺	šokantis vyras
 🕺🏻	šokantis vyras šviesios odos
 🕺🏼	šokantis vyras vidutinio gymio
 🕺🏽	šokantis vyras rusvos odos
@@ -2522,6 +2523,7 @@ $textwords
 🖖🏽	vulkanų rasės pasisveikinimo ženklas rusvos odos
 🖖🏾	vulkanų rasės pasisveikinimo ženklas tamsios odos
 🖖🏿	vulkanų rasės pasisveikinimo ženklas itin tamsios odos
+🖤	juoda širdis
 🖥	stalinis kompiuteris
 🖨	spausdintuvas
 🖱	kompiuterio pelė
@@ -2916,6 +2918,17 @@ $textwords
 🛎	skambutis
 🛏	lova
 🛐	garbinimo vieta
+🛑	sustojimo ženklas
+🛒	pirkinių vežimėlis
+🛕	induistų šventykla
+🛖	namelis
+🛗	elevatorius
+🛘	nuošliauža
+🛙	švyturys
+🛜	belaidis ryšys
+🛝	čiuožykla
+🛞	ratas
+🛟	gelbėjimo ratas
 🛠	plaktukas ir veržliaraktis
 🛡	skydas
 🛢	degalų statinė
@@ -2927,11 +2940,37 @@ $textwords
 🛬	lėktuvo nusileidimas
 🛰	palydovas
 🛳	keleivinis laivas
+🛴	paspirtukas
+🛵	motoroleris
+🛶	kanoja
+🛷	rogės
+🛸	skraidanti lėkštė
+🛹	riedlentė
+🛺	autorikša
+🛻	pikapas
+🛼	riedučiai
+🟠	oranžinis apskritimas
+🟡	geltonas apskritimas
+🟢	žalias apskritimas
+🟣	violetinis apskritimas
+🟤	rudas apskritimas
+🟥	raudonas kvadratas
+🟦	mėlynas kvadratas
+🟧	oranžinis kvadratas
+🟨	geltonas kvadratas
+🟩	žalias kvadratas
+🟪	violetinis kvadratas
+🟫	rudas kvadratas
+🟰	paryškintas lygybės ženklas
+🤌	suspausti pirštai
 🤌🏻	suspausti pirštai šviesios odos
 🤌🏼	suspausti pirštai vidutinio gymio
 🤌🏽	suspausti pirštai rusvos odos
 🤌🏾	suspausti pirštai tamsios odos
 🤌🏿	suspausti pirštai itin tamsios odos
+🤍	balta širdelė
+🤎	ruda širdelė
+🤏	žnybianti ranka
 🤏🏻	žnybianti ranka šviesios odos
 🤏🏼	žnybianti ranka vidutinio gymio
 🤏🏽	žnybianti ranka rusvos odos
@@ -2951,41 +2990,55 @@ $textwords
 🤘🏽	ragų ženklas rusvos odos
 🤘🏾	ragų ženklas tamsios odos
 🤘🏿	ragų ženklas itin tamsios odos
+🤙	gestas paskambink man
 🤙🏻	gestas paskambink man šviesios odos
 🤙🏼	gestas paskambink man vidutinio gymio
 🤙🏽	gestas paskambink man rusvos odos
 🤙🏾	gestas paskambink man tamsios odos
 🤙🏿	gestas paskambink man itin tamsios odos
+🤚	pakelta viršutinė plaštakos pusė
 🤚🏻	pakelta viršutinė plaštakos pusė šviesios odos
 🤚🏼	pakelta viršutinė plaštakos pusė vidutinio gymio
 🤚🏽	pakelta viršutinė plaštakos pusė rusvos odos
 🤚🏾	pakelta viršutinė plaštakos pusė tamsios odos
 🤚🏿	pakelta viršutinė plaštakos pusė itin tamsios odos
+🤛	į kairę nukreiptas kumštis
 🤛🏻	į kairę nukreiptas kumštis šviesios odos
 🤛🏼	į kairę nukreiptas kumštis vidutinio gymio
 🤛🏽	į kairę nukreiptas kumštis rusvos odos
 🤛🏾	į kairę nukreiptas kumštis tamsios odos
 🤛🏿	į kairę nukreiptas kumštis itin tamsios odos
+🤜	į dešinę nukreiptas kumštis
 🤜🏻	į dešinę nukreiptas kumštis šviesios odos
 🤜🏼	į dešinę nukreiptas kumštis vidutinio gymio
 🤜🏽	į dešinę nukreiptas kumštis rusvos odos
 🤜🏾	į dešinę nukreiptas kumštis tamsios odos
 🤜🏿	į dešinę nukreiptas kumštis itin tamsios odos
+🤝	rankos paspaudimas
 🤝🏻	rankos paspaudimas šviesios odos
 🤝🏼	rankos paspaudimas vidutinio gymio
 🤝🏽	rankos paspaudimas rusvos odos
 🤝🏾	rankos paspaudimas tamsios odos
 🤝🏿	rankos paspaudimas itin tamsios odos
+🤞	sukryžiuoti pirštai
 🤞🏻	sukryžiuoti pirštai šviesios odos
 🤞🏼	sukryžiuoti pirštai vidutinio gymio
 🤞🏽	sukryžiuoti pirštai rusvos odos
 🤞🏾	sukryžiuoti pirštai tamsios odos
 🤞🏿	sukryžiuoti pirštai itin tamsios odos
+🤟	„myliu tave“ gestas
 🤟🏻	„myliu tave“ gestas šviesios odos
 🤟🏼	„myliu tave“ gestas vidutinio gymio
 🤟🏽	„myliu tave“ gestas rusvos odos
 🤟🏾	„myliu tave“ gestas tamsios odos
 🤟🏿	„myliu tave“ gestas itin tamsios odos
+🤠	kaubojaus veidas su skrybėle
+🤡	klouno veidas
+🤢	besiruošiantis vemti veidas
+🤣	raitausi iš juoko
+🤤	besiseilėjantis veidas
+🤥	meluojantis veidas
+🤦	o varge
 🤦‍♀	susierzinusi moteris
 🤦‍♂	susierzinęs vyras
 🤦🏻	o varge šviesios odos
@@ -3003,31 +3056,46 @@ $textwords
 🤦🏿	o varge itin tamsios odos
 🤦🏿‍♀	susierzinusi moteris itin tamsios odos
 🤦🏿‍♂	susierzinęs vyras itin tamsios odos
+🤧	čiaudantis veidas
+🤨	veidas su pakeltais antakiais
+🤩	žvaigždžių liga
+🤪	pamišęs veidas
+🤫	tildantis veidas
+🤬	veidas su simboliais ant burnos
+🤭	veidas su ranka ant burnos
+🤮	vemiantis veidas
+🤯	sprogstanti galva
+🤰	nėščia moteris
 🤰🏻	nėščia moteris šviesios odos
 🤰🏼	nėščia moteris vidutinio gymio
 🤰🏽	nėščia moteris rusvos odos
 🤰🏾	nėščia moteris tamsios odos
 🤰🏿	nėščia moteris itin tamsios odos
+🤱	maitinimas krūtimi
 🤱🏻	maitinimas krūtimi šviesios odos
 🤱🏼	maitinimas krūtimi vidutinio gymio
 🤱🏽	maitinimas krūtimi rusvos odos
 🤱🏾	maitinimas krūtimi tamsios odos
 🤱🏿	maitinimas krūtimi itin tamsios odos
+🤲	delnai suglausti
 🤲🏻	delnai suglausti šviesios odos
 🤲🏼	delnai suglausti vidutinio gymio
 🤲🏽	delnai suglausti rusvos odos
 🤲🏾	delnai suglausti tamsios odos
 🤲🏿	delnai suglausti itin tamsios odos
+🤳	asmenukė
 🤳🏻	asmenukė šviesios odos
 🤳🏼	asmenukė vidutinio gymio
 🤳🏽	asmenukė rusvos odos
 🤳🏾	asmenukė tamsios odos
 🤳🏿	asmenukė itin tamsios odos
+🤴	princas
 🤴🏻	princas šviesios odos
 🤴🏼	princas vidutinio gymio
 🤴🏽	princas rusvos odos
 🤴🏾	princas tamsios odos
 🤴🏿	princas itin tamsios odos
+🤵	asmuo su smokingu
 🤵‍♀	moteris su smokingu
 🤵‍♂	vyras su smokingu
 🤵🏻	asmuo su smokingu šviesios odos
@@ -3045,11 +3113,13 @@ $textwords
 🤵🏿	asmuo su smokingu itin tamsios odos
 🤵🏿‍♀	moteris su smokingu itin tamsios odos
 🤵🏿‍♂	vyras su smokingu itin tamsios odos
+🤶	ponia Claus
 🤶🏻	ponia Claus šviesios odos
 🤶🏼	ponia Claus vidutinio gymio
 🤶🏽	ponia Claus rusvos odos
 🤶🏾	ponia Claus tamsios odos
 🤶🏿	ponia Claus itin tamsios odos
+🤷	gūžtelėjimas pečiais
 🤷‍♀	abejojanti moteris
 🤷‍♂	abejojantis vyras
 🤷🏻	gūžtelėjimas pečiais šviesios odos
@@ -3067,6 +3137,7 @@ $textwords
 🤷🏿	gūžtelėjimas pečiais itin tamsios odos
 🤷🏿‍♀	abejojanti moteris itin tamsios odos
 🤷🏿‍♂	abejojantis vyras itin tamsios odos
+🤸	persivertimas šonu
 🤸‍♀	moteris daro suktuką
 🤸‍♂	vyras daro suktuką
 🤸🏻	persivertimas šonu šviesios odos
@@ -3084,6 +3155,7 @@ $textwords
 🤸🏿	persivertimas šonu itin tamsios odos
 🤸🏿‍♀	moteris daro suktuką itin tamsios odos
 🤸🏿‍♂	vyras daro suktuką itin tamsios odos
+🤹	žongliravimas
 🤹‍♀	žongliruotoja
 🤹‍♂	žongliruotojas
 🤹🏻	žongliravimas šviesios odos
@@ -3101,6 +3173,8 @@ $textwords
 🤹🏿	žongliravimas itin tamsios odos
 🤹🏿‍♀	žongliruotoja itin tamsios odos
 🤹🏿‍♂	žongliruotojas itin tamsios odos
+🤺	fechtuotojas
+🤼	imtynininkai
 🤼‍♀	moterų imtynės
 🤼‍♂	vyrų imtynės
 🤼🏻	imtynininkai šviesios odos
@@ -3118,6 +3192,7 @@ $textwords
 🤼🏿	imtynininkai itin tamsios odos
 🤼🏿‍♀	moterų imtynės itin tamsios odos
 🤼🏿‍♂	vyrų imtynės itin tamsios odos
+🤽	vandensvydis
 🤽‍♀	vandensvydžio žaidėja
 🤽‍♂	vandensvydžio žaidėjas
 🤽🏻	vandensvydis šviesios odos
@@ -3135,6 +3210,7 @@ $textwords
 🤽🏿	vandensvydis itin tamsios odos
 🤽🏿‍♀	vandensvydžio žaidėja itin tamsios odos
 🤽🏿‍♂	vandensvydžio žaidėjas itin tamsios odos
+🤾	rankinis
 🤾‍♀	rankininkė
 🤾‍♂	rankininkas
 🤾🏻	rankinis šviesios odos
@@ -3152,26 +3228,142 @@ $textwords
 🤾🏿	rankinis itin tamsios odos
 🤾🏿‍♀	rankininkė itin tamsios odos
 🤾🏿‍♂	rankininkas itin tamsios odos
+🤿	nardymo kaukė
+🥀	gležna gėlė
+🥁	būgnas
+🥂	sudaužtos taurės
+🥃	stiklinė
+🥄	šaukštas
+🥅	vartai
+🥇	1-osios vietos medalis
+🥈	2-osios vietos medalis
+🥉	3-osios vietos medalis
+🥊	bokso pirštinė
+🥋	kovos sporto šakos uniforma
+🥌	akmenslydis
+🥍	lakrosas
+🥎	softbolas
+🥏	skraidantis diskas
+🥐	raguolis
+🥑	avokadas
+🥒	agurkas
+🥓	kumpis
+🥔	bulvė
+🥕	morka
+🥖	ilgas batonas
+🥗	žalios salotos
+🥘	prikaistuvis su maistu
+🥙	įdarytas lavašas
+🥚	kiaušinis
+🥛	pieno stiklinė
+🥜	žemės riešutas
+🥝	kivis
+🥞	blynai
+🥟	kukulis
+🥠	laimės sausainiukas
+🥡	dėžutė išsinešti
+🥢	lazdelės
+🥣	dubuo su šaukštu
+🥤	puodelis su šiaudeliu
+🥥	kokosas
+🥦	brokolis
+🥧	pyragas
+🥨	riestainis
+🥩	mėsos gabalėliai
+🥪	sumuštinis
+🥫	konservai
+🥬	lapinė daržovė
+🥭	mangas
+🥮	mėnulio pyragas
+🥯	apvalus riestainis
+🥰	besišypsantis veidas su trimis širdelėmis
+🥱	žiovaujantis veidas
+🥲	besišypsantis veidas su ašara
+🥳	švenčiantis veidas
+🥴	apkvaišęs veidas
+🥵	įkaitęs veidas
+🥶	sušalęs veidas
+🥷	nindzė
 🥷🏻	nindzė šviesios odos
 🥷🏼	nindzė vidutinio gymio
 🥷🏽	nindzė rusvos odos
 🥷🏾	nindzė tamsios odos
 🥷🏿	nindzė itin tamsios odos
+🥸	paslėptas veidas
+🥹	ašaras tramdantis veidas
+🥺	maldaujantis veidas
+🥻	saris
+🥼	laboratorinis chalatas
+🥽	apsauginiai akiniai
+🥾	žygio batai
+🥿	lygiapadis batelis
 🦀	krabas
 🦁	liūto snukis
 🦂	skorpionas gyvūnas
 🦃	kalakutas
 🦄	vienaragio snukis
+🦅	erelis
+🦆	antis
+🦇	šikšnosparnis
+🦈	ryklys
+🦉	pelėda
+🦊	lapės snukis
+🦋	drugelis
+🦌	elnias
+🦍	gorila
+🦎	driežas
+🦏	raganosis
+🦐	krevetė
+🦑	kalmaras
+🦒	žirafa
+🦓	zebras
+🦔	ežys
+🦕	sauropodas
+🦖	Reksas
+🦗	svirplys
+🦘	kengūra
+🦙	lama
+🦚	povas
+🦛	begemotas
+🦜	papūga
+🦝	meškėnas
+🦞	omaras
+🦟	uodas
+🦠	mikrobas
+🦡	barsukas
+🦢	gulbė
+🦣	mamutas
+🦤	drontas
+🦥	tinginys
+🦦	ūdra
+🦧	orangutangas
+🦨	skunkas
+🦩	flamingas
+🦪	austrė
+🦫	bebras
+🦬	bizonas
+🦭	ruonis
+🦮	šuo vedlys
+🦯	neregio lazda
+🦰	raudoni plaukai
+🦱	garbanoti plaukai
+🦲	plikas
+🦳	žili plaukai
+🦴	kaulas
+🦵	koja
 🦵🏻	koja šviesios odos
 🦵🏼	koja vidutinio gymio
 🦵🏽	koja rusvos odos
 🦵🏾	koja tamsios odos
 🦵🏿	koja itin tamsios odos
+🦶	pėda
 🦶🏻	pėda šviesios odos
 🦶🏼	pėda vidutinio gymio
 🦶🏽	pėda rusvos odos
 🦶🏾	pėda tamsios odos
 🦶🏿	pėda itin tamsios odos
+🦷	dantis
+🦸	superherojus
 🦸‍♀	moteris superherojė
 🦸‍♂	vyras superherojus
 🦸🏻	superherojus šviesios odos
@@ -3189,6 +3381,7 @@ $textwords
 🦸🏿	superherojus itin tamsios odos
 🦸🏿‍♀	moteris superherojė itin tamsios odos
 🦸🏿‍♂	vyras superherojus itin tamsios odos
+🦹	superpiktadarys
 🦹‍♀	moteris piktadarė
 🦹‍♂	vyras piktadarys
 🦹🏻	superpiktadarys šviesios odos
@@ -3206,12 +3399,31 @@ $textwords
 🦹🏿	superpiktadarys itin tamsios odos
 🦹🏿‍♀	moteris piktadarė itin tamsios odos
 🦹🏿‍♂	vyras piktadarys itin tamsios odos
+🦺	gelbėjimosi liemenė
+🦻	ausis su klausos aparatu
 🦻🏻	ausis su klausos aparatu šviesios odos
 🦻🏼	ausis su klausos aparatu vidutinio gymio
 🦻🏽	ausis su klausos aparatu rusvos odos
 🦻🏾	ausis su klausos aparatu tamsios odos
 🦻🏿	ausis su klausos aparatu itin tamsios odos
+🦼	motorizuotas vežimėlis
+🦽	rankomis valdomas vežimėlis
+🦾	mechaninė ranka
+🦿	mechaninė koja
 🧀	sūrio gabaliukas
+🧁	keksiukas
+🧂	druska
+🧃	gėrimo pakelis
+🧄	česnakas
+🧅	svogūnas
+🧆	falafelis
+🧇	vaflis
+🧈	sviestas
+🧉	matė
+🧊	ledo kubelis
+🧋	burbulinė arbata
+🧌	trolis
+🧍	stovintis žmogus
 🧍‍♀	stovinti moteris
 🧍‍♂	stovintis vyras
 🧍🏻	stovintis žmogus šviesios odos
@@ -3229,6 +3441,7 @@ $textwords
 🧍🏿	stovintis žmogus itin tamsios odos
 🧍🏿‍♀	stovinti moteris itin tamsios odos
 🧍🏿‍♂	stovintis vyras itin tamsios odos
+🧎	klūpantis žmogus
 🧎‍➡	klūpantis žmogus atsisukęs į dešinę
 🧎‍♀	klūpanti moteris
 🧎‍♀‍➡	klūpanti moteris atsisukęs į dešinę
@@ -3264,6 +3477,7 @@ $textwords
 🧎🏿‍♀‍➡	klūpanti moteris itin tamsios odos atsisukęs į dešinę
 🧎🏿‍♂	klūpantis vyras itin tamsios odos
 🧎🏿‍♂‍➡	klūpantis vyras itin tamsios odos atsisukęs į dešinę
+🧏	kurčias žmogus
 🧏‍♀	kurčia moteris
 🧏‍♂	kurčias vyras
 🧏🏻	kurčias žmogus šviesios odos
@@ -3281,6 +3495,8 @@ $textwords
 🧏🏿	kurčias žmogus itin tamsios odos
 🧏🏿‍♀	kurčia moteris itin tamsios odos
 🧏🏿‍♂	kurčias vyras itin tamsios odos
+🧐	veidas su monokliu
+🧑	suaugusysis
 🧑‍✈	pilotuojantis žmogus
 🧑‍⚕	sveikatos darbuotojas
 🧑‍⚖	teisiantis žmogus
@@ -3570,16 +3786,19 @@ $textwords
 🧑‍🧒	šeima suaugusysis vaikas
 🧑‍🧒‍🧒	šeima suaugusysis vaikas vaikas
 🧑‍🩰	baleto šokėjas
+🧒	vaikas
 🧒🏻	vaikas šviesios odos
 🧒🏼	vaikas vidutinio gymio
 🧒🏽	vaikas rusvos odos
 🧒🏾	vaikas tamsios odos
 🧒🏿	vaikas itin tamsios odos
+🧓	kitas suaugusysis
 🧓🏻	kitas suaugusysis šviesios odos
 🧓🏼	kitas suaugusysis vidutinio gymio
 🧓🏽	kitas suaugusysis rusvos odos
 🧓🏾	kitas suaugusysis tamsios odos
 🧓🏿	kitas suaugusysis itin tamsios odos
+🧔	barzdotas žmogus
 🧔‍♀	moteris barzda
 🧔‍♂	vyras barzda
 🧔🏻	barzdotas žmogus šviesios odos
@@ -3597,11 +3816,13 @@ $textwords
 🧔🏿	barzdotas žmogus itin tamsios odos
 🧔🏿‍♀	moteris itin tamsios odos barzda
 🧔🏿‍♂	vyras itin tamsios odos barzda
+🧕	moteris su skarele
 🧕🏻	moteris su skarele šviesios odos
 🧕🏼	moteris su skarele vidutinio gymio
 🧕🏽	moteris su skarele rusvos odos
 🧕🏾	moteris su skarele tamsios odos
 🧕🏿	moteris su skarele itin tamsios odos
+🧖	asmuo garų kambaryje
 🧖‍♀	moteris garų kambaryje
 🧖‍♂	vyras garų kambaryje
 🧖🏻	asmuo garų kambaryje šviesios odos
@@ -3619,6 +3840,7 @@ $textwords
 🧖🏿	asmuo garų kambaryje itin tamsios odos
 🧖🏿‍♀	moteris garų kambaryje itin tamsios odos
 🧖🏿‍♂	vyras garų kambaryje itin tamsios odos
+🧗	kopiantis žmogus
 🧗‍♀	kopianti moteris
 🧗‍♂	kopiantis vyras
 🧗🏻	kopiantis žmogus šviesios odos
@@ -3636,6 +3858,7 @@ $textwords
 🧗🏿	kopiantis žmogus itin tamsios odos
 🧗🏿‍♀	kopianti moteris itin tamsios odos
 🧗🏿‍♂	kopiantis vyras itin tamsios odos
+🧘	žmogus lotoso pozoje
 🧘‍♀	moteris lotoso pozoje
 🧘‍♂	vyras lotoso pozoje
 🧘🏻	žmogus lotoso pozoje šviesios odos
@@ -3653,6 +3876,7 @@ $textwords
 🧘🏿	žmogus lotoso pozoje itin tamsios odos
 🧘🏿‍♀	moteris lotoso pozoje itin tamsios odos
 🧘🏿‍♂	vyras lotoso pozoje itin tamsios odos
+🧙	magas
 🧙‍♀	magė
 🧙‍♂	vyras magas
 🧙🏻	magas šviesios odos
@@ -3670,6 +3894,7 @@ $textwords
 🧙🏿	magas itin tamsios odos
 🧙🏿‍♀	magė itin tamsios odos
 🧙🏿‍♂	vyras magas itin tamsios odos
+🧚	fėja
 🧚‍♀	moteris fėja
 🧚‍♂	burtininkas
 🧚🏻	fėja šviesios odos
@@ -3687,6 +3912,7 @@ $textwords
 🧚🏿	fėja itin tamsios odos
 🧚🏿‍♀	moteris fėja itin tamsios odos
 🧚🏿‍♂	burtininkas itin tamsios odos
+🧛	vampyras
 🧛‍♀	vampyrė
 🧛‍♂	vampyras vyras
 🧛🏻	vampyras šviesios odos
@@ -3704,6 +3930,7 @@ $textwords
 🧛🏿	vampyras itin tamsios odos
 🧛🏿‍♀	vampyrė itin tamsios odos
 🧛🏿‍♂	vampyras vyras itin tamsios odos
+🧜	undinius
 🧜‍♀	undinėlė
 🧜‍♂	vandenis/undinius
 🧜🏻	undinius šviesios odos
@@ -3721,6 +3948,7 @@ $textwords
 🧜🏿	undinius itin tamsios odos
 🧜🏿‍♀	undinėlė itin tamsios odos
 🧜🏿‍♂	vandenis/undinius itin tamsios odos
+🧝	elfas
 🧝‍♀	elfė
 🧝‍♂	elfas vyras
 🧝🏻	elfas šviesios odos
@@ -3738,30 +3966,183 @@ $textwords
 🧝🏿	elfas itin tamsios odos
 🧝🏿‍♀	elfė itin tamsios odos
 🧝🏿‍♂	elfas vyras itin tamsios odos
+🧞	dvasia
 🧞‍♀	džinė
 🧞‍♂	džinas
+🧟	zombis
 🧟‍♀	zombė
 🧟‍♂	zombis vyras
+🧠	smegenys
+🧡	oranžinė širdelė
+🧢	reklaminė kepurė
+🧣	skara
+🧤	pirštinės
+🧥	paltas
+🧦	kojinės
+🧧	raudonas vokas
+🧨	fejerverkas
+🧩	dėlionė
+🧪	mėgintuvėlis
+🧫	petri lėkštelė
+🧬	DNR
+🧭	kompasas
+🧮	skaitytuvai
+🧯	gesintuvas
+🧰	įrankių rinkinys
+🧱	plyta
+🧲	magnetas
+🧳	bagažas
+🧴	losjono buteliukas
+🧵	siūlas
+🧶	siūlų kamuolys
+🧷	žiogelis
+🧸	meškiukas
+🧹	šluota
+🧺	pintinė
+🧻	popieriaus ritinys
+🧼	muilas
+🧽	kempinė
+🧾	čekis
+🧿	amuletas akis
+🩰	baleto bateliai
+🩱	vientisas maudymosi kostiumėlis
+🩲	trumpikės
+🩳	šortai
+🩴	sandalai su dirželiu
+🩵	šviesiai mėlyna širdelė
+🩶	pilka širdelė
+🩷	rožinė širdelė
+🩸	kraujo lašas
+🩹	pleistras
+🩺	stetoskopas
+🩻	rentgenas
+🩼	ramentas
+🪀	jo-jo
+🪁	aitvaras
+🪂	parašiutas
+🪃	bumerangas
+🪄	stebuklinga lazdelė
+🪅	pinjata
+🪆	matrioškos
+🪇	marakasai
+🪈	fleita
+🪉	arfa
+🪊	trombonas
+🪋	meteoras
+🪌	trintukas
+🪍	tinklas su rankena
+🪎	lobių skrynia
+🪏	kastuvas
+🪐	planeta su žiedu
+🪑	kėdė
+🪒	skustuvas
+🪓	kirvis
+🪔	žibalinė lempa
+🪕	bandža
+🪖	kareiviškas šalmas
+🪗	akordeonas
+🪘	ilgas būgnas
+🪙	moneta
+🪚	pjūklas
+🪛	atsuktuvas
+🪜	kopėčios
+🪝	kablys
+🪞	veidrodis
+🪟	langas
+🪠	santechninė pompa
+🪡	siuvimo adata
+🪢	mazgas
+🪣	kibiras
+🪤	pelėkautai
+🪥	dantų šepetėlis
+🪦	paminklas
+🪧	plakatas
+🪨	uoliena
+🪩	veidrodinis rutulys
+🪪	tapatybės kortelė
+🪫	išeikvota baterija
+🪬	hamsa
+🪭	sulankstoma vėduoklė
+🪮	plaukų šukutės
+🪯	khanda
+🪰	musė
+🪱	kirmėlė
+🪲	vabaliukas
+🪳	tarakonas
+🪴	pasodintas augalas
+🪵	mediena
+🪶	plunksna
+🪷	lotusas
+🪸	koralas
+🪹	tuščias lizdas
+🪺	lizdas su kiaušiniais
+🪻	hiacintas
+🪼	medūza
+🪽	sparnas
+🪾	medis be lapų
+🪿	žąsis
+🫀	širdis
+🫁	plaučiai
+🫂	apsikabinę žmonės
+🫃	nėščias vyras
 🫃🏻	nėščias vyras šviesios odos
 🫃🏼	nėščias vyras vidutinio gymio
 🫃🏽	nėščias vyras rusvos odos
 🫃🏾	nėščias vyras tamsios odos
 🫃🏿	nėščias vyras itin tamsios odos
+🫄	nėščias asmuo
 🫄🏻	nėščias asmuo šviesios odos
 🫄🏼	nėščias asmuo vidutinio gymio
 🫄🏽	nėščias asmuo rusvos odos
 🫄🏾	nėščias asmuo tamsios odos
 🫄🏿	nėščias asmuo itin tamsios odos
+🫅	asmuo su karūna
 🫅🏻	asmuo su karūna šviesios odos
 🫅🏼	asmuo su karūna vidutinio gymio
 🫅🏽	asmuo su karūna rusvos odos
 🫅🏾	asmuo su karūna tamsios odos
 🫅🏿	asmuo su karūna itin tamsios odos
+🫆	piršto atspaudas
+🫈	plaukuotas padaras
+🫌	drugelis monarchas
+🫍	orka
+🫎	briedis
+🫏	asilas
+🫐	mėlynės
+🫑	paprika
+🫒	alyvuogė
+🫓	paplotis
+🫔	vyniotinis
+🫕	fondiu
+🫖	arbatinukas
+🫗	pilamas skystis
+🫘	pupelės
+🫙	stiklainis
+🫚	imbiero šaknis
+🫛	žirnių ankštis
+🫜	šakninė daržovė
+🫝	raugintas agurkas
+🫟	tiškalas
+🫠	tirpstantis veidas
+🫡	pagarbą atiduodantis veidas
+🫢	veidas atmerktomis akimis ir ranka uždengta burna
+🫣	veidas su stebinčia akimi
+🫤	veidas įstriža burna
+🫥	punktyrinis veidas
+🫦	prikąsta lūpa
+🫧	burbulai
+🫨	besikratantis veidukas
+🫩	veidas su maišeliais po akimis
+🫪	ištįsęs veidas
+🫫	lūžtantis veidas
+🫯	kovos debesis
+🫰	ranka sukryžiuotu smiliumi ir nykščiu
 🫰🏻	ranka sukryžiuotu smiliumi ir nykščiu šviesios odos
 🫰🏼	ranka sukryžiuotu smiliumi ir nykščiu vidutinio gymio
 🫰🏽	ranka sukryžiuotu smiliumi ir nykščiu rusvos odos
 🫰🏾	ranka sukryžiuotu smiliumi ir nykščiu tamsios odos
 🫰🏿	ranka sukryžiuotu smiliumi ir nykščiu itin tamsios odos
+🫱	į dešinę rodanti ranka
 🫱🏻	į dešinę rodanti ranka šviesios odos
 🫱🏻‍🫲🏼	rankos paspaudimas šviesios odos vidutinio gymio
 🫱🏻‍🫲🏽	rankos paspaudimas šviesios odos rusvos odos
@@ -3787,46 +4168,55 @@ $textwords
 🫱🏿‍🫲🏼	rankos paspaudimas itin tamsios odos vidutinio gymio
 🫱🏿‍🫲🏽	rankos paspaudimas itin tamsios odos rusvos odos
 🫱🏿‍🫲🏾	rankos paspaudimas itin tamsios odos tamsios odos
+🫲	į kairę rodanti ranka
 🫲🏻	į kairę rodanti ranka šviesios odos
 🫲🏼	į kairę rodanti ranka vidutinio gymio
 🫲🏽	į kairę rodanti ranka rusvos odos
 🫲🏾	į kairę rodanti ranka tamsios odos
 🫲🏿	į kairę rodanti ranka itin tamsios odos
+🫳	ranka delnu žemyn
 🫳🏻	ranka delnu žemyn šviesios odos
 🫳🏼	ranka delnu žemyn vidutinio gymio
 🫳🏽	ranka delnu žemyn rusvos odos
 🫳🏾	ranka delnu žemyn tamsios odos
 🫳🏿	ranka delnu žemyn itin tamsios odos
+🫴	ranka delnu į viršų
 🫴🏻	ranka delnu į viršų šviesios odos
 🫴🏼	ranka delnu į viršų vidutinio gymio
 🫴🏽	ranka delnu į viršų rusvos odos
 🫴🏾	ranka delnu į viršų tamsios odos
 🫴🏿	ranka delnu į viršų itin tamsios odos
+🫵	į žiūrovą rodantis smilius
 🫵🏻	į žiūrovą rodantis smilius šviesios odos
 🫵🏼	į žiūrovą rodantis smilius vidutinio gymio
 🫵🏽	į žiūrovą rodantis smilius rusvos odos
 🫵🏾	į žiūrovą rodantis smilius tamsios odos
 🫵🏿	į žiūrovą rodantis smilius itin tamsios odos
+🫶	širdelė iš rankų
 🫶🏻	širdelė iš rankų šviesios odos
 🫶🏼	širdelė iš rankų vidutinio gymio
 🫶🏽	širdelė iš rankų rusvos odos
 🫶🏾	širdelė iš rankų tamsios odos
 🫶🏿	širdelė iš rankų itin tamsios odos
+🫷	į kairę stumianti ranka
 🫷🏻	į kairę stumianti ranka šviesios odos
 🫷🏼	į kairę stumianti ranka vidutinio gymio
 🫷🏽	į kairę stumianti ranka rusvos odos
 🫷🏾	į kairę stumianti ranka tamsios odos
 🫷🏿	į kairę stumianti ranka itin tamsios odos
+🫸	į dešinę stumianti ranka
 🫸🏻	į dešinę stumianti ranka šviesios odos
 🫸🏼	į dešinę stumianti ranka vidutinio gymio
 🫸🏽	į dešinę stumianti ranka rusvos odos
 🫸🏾	į dešinę stumianti ranka tamsios odos
 🫸🏿	į dešinę stumianti ranka itin tamsios odos
+🫹	nykštys į kairę
 🫹🏻	nykštys į kairę šviesios odos
 🫹🏼	nykštys į kairę vidutinio gymio
 🫹🏽	nykštys į kairę rusvos odos
 🫹🏾	nykštys į kairę tamsios odos
 🫹🏿	nykštys į kairę itin tamsios odos
+🫺	nykštys į dešinę
 🫺🏻	nykštys į dešinę šviesios odos
 🫺🏼	nykštys į dešinę vidutinio gymio
 🫺🏽	nykštys į dešinę rusvos odos

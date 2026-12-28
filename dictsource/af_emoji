@@ -2488,6 +2488,7 @@ $textwords
 🕷	spinnekop
 🕸	spinnerak
 🕹	speelstok
+🕺	man dans
 🕺🏻	man dans ligte velkleur
 🕺🏼	man dans medium-ligte velkleur
 🕺🏽	man dans medium velkleur
@@ -2516,6 +2517,7 @@ $textwords
 🖖🏽	vulkansaluut medium velkleur
 🖖🏾	vulkansaluut medium-donker velkleur
 🖖🏿	vulkansaluut donker velkleur
+🖤	swart hartjie
 🖥	tafelrekenaar
 🖨	drukker
 🖱	rekenaarmuis
@@ -2910,6 +2912,17 @@ $textwords
 🛎	klokkie vir hoteljoggie
 🛏	bed
 🛐	plek van aanbidding
+🛑	stopteken
+🛒	winkeltrollie
+🛕	Hindoetempel
+🛖	hut
+🛗	hysbak
+🛘	grondstorting
+🛙	lugtoring
+🛜	draadloos
+🛝	glyplank
+🛞	wiel
+🛟	boei
 🛠	hamer en moersleutel
 🛡	skild
 🛢	oliedrom
@@ -2921,11 +2934,37 @@ $textwords
 🛬	vliegtuig land
 🛰	satelliet
 🛳	passasierskip
+🛴	skopfiets
+🛵	bromponie
+🛶	kano
+🛷	slee
+🛸	vlieënde piering
+🛹	skaatsplank
+🛺	outoriksja
+🛻	bakkie
+🛼	Rolskaats
+🟠	oranje sirkel
+🟡	geel sirkel
+🟢	groen sirkel
+🟣	pers sirkel
+🟤	bruin sirkel
+🟥	rooi vierkant
+🟦	blou vierkant
+🟧	oranje vierkant
+🟨	geel vierkant
+🟩	groen vierkant
+🟪	pers vierkant
+🟫	bruin vierkant
+🟰	gelykaanteken
+🤌	vingerpunte saamgedruk
 🤌🏻	vingerpunte saamgedruk ligte velkleur
 🤌🏼	vingerpunte saamgedruk medium-ligte velkleur
 🤌🏽	vingerpunte saamgedruk medium velkleur
 🤌🏾	vingerpunte saamgedruk medium-donker velkleur
 🤌🏿	vingerpunte saamgedruk donker velkleur
+🤍	wit hartjie
+🤎	bruin hartjie
+🤏	knypende hand
 🤏🏻	knypende hand ligte velkleur
 🤏🏼	knypende hand medium-ligte velkleur
 🤏🏽	knypende hand medium velkleur
@@ -2945,41 +2984,55 @@ $textwords
 🤘🏽	horingteken medium velkleur
 🤘🏾	horingteken medium-donker velkleur
 🤘🏿	horingteken donker velkleur
+🤙	bel my hand
 🤙🏻	bel my hand ligte velkleur
 🤙🏼	bel my hand medium-ligte velkleur
 🤙🏽	bel my hand medium velkleur
 🤙🏾	bel my hand medium-donker velkleur
 🤙🏿	bel my hand donker velkleur
+🤚	handrug
 🤚🏻	handrug ligte velkleur
 🤚🏼	handrug medium-ligte velkleur
 🤚🏽	handrug medium velkleur
 🤚🏾	handrug medium-donker velkleur
 🤚🏿	handrug donker velkleur
+🤛	vuis links
 🤛🏻	vuis links ligte velkleur
 🤛🏼	vuis links medium-ligte velkleur
 🤛🏽	vuis links medium velkleur
 🤛🏾	vuis links medium-donker velkleur
 🤛🏿	vuis links donker velkleur
+🤜	vuis regs
 🤜🏻	vuis regs ligte velkleur
 🤜🏼	vuis regs medium-ligte velkleur
 🤜🏽	vuis regs medium velkleur
 🤜🏾	vuis regs medium-donker velkleur
 🤜🏿	vuis regs donker velkleur
+🤝	handskud
 🤝🏻	handskud ligte velkleur
 🤝🏼	handskud medium-ligte velkleur
 🤝🏽	handskud medium velkleur
 🤝🏾	handskud medium-donker velkleur
 🤝🏿	handskud donker velkleur
+🤞	duim vashou
 🤞🏻	duim vashou ligte velkleur
 🤞🏼	duim vashou medium-ligte velkleur
 🤞🏽	duim vashou medium velkleur
 🤞🏾	duim vashou medium-donker velkleur
 🤞🏿	duim vashou donker velkleur
+🤟	lief-vir-jou-gebaar
 🤟🏻	lief-vir-jou-gebaar ligte velkleur
 🤟🏼	lief-vir-jou-gebaar medium-ligte velkleur
 🤟🏽	lief-vir-jou-gebaar medium velkleur
 🤟🏾	lief-vir-jou-gebaar medium-donker velkleur
 🤟🏿	lief-vir-jou-gebaar donker velkleur
+🤠	gesig met cowboy-hoed
+🤡	hansworsgesig
+🤢	naar gesig
+🤣	gesig wat hard lag
+🤤	gesig wat kwyl
+🤥	gesig wat jok
+🤦	hand teen voorkop slaan
 🤦‍♀	vrou slaan hand teen voorkop
 🤦‍♂	man slaan hand teen voorkop
 🤦🏻	hand teen voorkop slaan ligte velkleur
@@ -2997,31 +3050,46 @@ $textwords
 🤦🏿	hand teen voorkop slaan donker velkleur
 🤦🏿‍♀	vrou slaan hand teen voorkop donker velkleur
 🤦🏿‍♂	man slaan hand teen voorkop donker velkleur
+🤧	gesig wat nies
+🤨	gesig met geligte wenkbroue
+🤩	sterre in die oë
+🤪	mal gesig
+🤫	stilmaak gesig
+🤬	gesig met simbole op mond
+🤭	gesig met hand oor die mond
+🤮	gesig wat opgooi
+🤯	kop wat ontplof
+🤰	swanger vrou
 🤰🏻	swanger vrou ligte velkleur
 🤰🏼	swanger vrou medium-ligte velkleur
 🤰🏽	swanger vrou medium velkleur
 🤰🏾	swanger vrou medium-donker velkleur
 🤰🏿	swanger vrou donker velkleur
+🤱	borsvoed
 🤱🏻	borsvoed ligte velkleur
 🤱🏼	borsvoed medium-ligte velkleur
 🤱🏽	borsvoed medium velkleur
 🤱🏾	borsvoed medium-donker velkleur
 🤱🏿	borsvoed donker velkleur
+🤲	palms op teen mekaar
 🤲🏻	palms op teen mekaar ligte velkleur
 🤲🏼	palms op teen mekaar medium-ligte velkleur
 🤲🏽	palms op teen mekaar medium velkleur
 🤲🏾	palms op teen mekaar medium-donker velkleur
 🤲🏿	palms op teen mekaar donker velkleur
+🤳	selfie
 🤳🏻	selfie ligte velkleur
 🤳🏼	selfie medium-ligte velkleur
 🤳🏽	selfie medium velkleur
 🤳🏾	selfie medium-donker velkleur
 🤳🏿	selfie donker velkleur
+🤴	prins
 🤴🏻	prins ligte velkleur
 🤴🏼	prins medium-ligte velkleur
 🤴🏽	prins medium velkleur
 🤴🏾	prins medium-donker velkleur
 🤴🏿	prins donker velkleur
+🤵	persoon in pak
 🤵‍♀	vrou in pak
 🤵‍♂	man in pak
 🤵🏻	persoon in pak ligte velkleur
@@ -3039,11 +3107,13 @@ $textwords
 🤵🏿	persoon in pak donker velkleur
 🤵🏿‍♀	vrou in pak donker velkleur
 🤵🏿‍♂	man in pak donker velkleur
+🤶	Moeder Kersfees
 🤶🏻	Moeder Kersfees ligte velkleur
 🤶🏼	Moeder Kersfees medium-ligte velkleur
 🤶🏽	Moeder Kersfees medium velkleur
 🤶🏾	Moeder Kersfees medium-donker velkleur
 🤶🏿	Moeder Kersfees donker velkleur
+🤷	persoon skouerophaal
 🤷‍♀	vrou skouerophaal
 🤷‍♂	man skouerophaal
 🤷🏻	persoon skouerophaal ligte velkleur
@@ -3061,6 +3131,7 @@ $textwords
 🤷🏿	persoon skouerophaal donker velkleur
 🤷🏿‍♀	vrou skouerophaal donker velkleur
 🤷🏿‍♂	man skouerophaal donker velkleur
+🤸	persoon wat ‘n wawiel doen
 🤸‍♀	vrou doen wawiel
 🤸‍♂	man doen wawiel
 🤸🏻	persoon wat ‘n wawiel doen ligte velkleur
@@ -3078,6 +3149,7 @@ $textwords
 🤸🏿	persoon wat ‘n wawiel doen donker velkleur
 🤸🏿‍♀	vrou doen wawiel donker velkleur
 🤸🏿‍♂	man doen wawiel donker velkleur
+🤹	jongleur
 🤹‍♀	vroulike jongleur
 🤹‍♂	manlike jongleur
 🤹🏻	jongleur ligte velkleur
@@ -3095,6 +3167,8 @@ $textwords
 🤹🏿	jongleur donker velkleur
 🤹🏿‍♀	vroulike jongleur donker velkleur
 🤹🏿‍♂	manlike jongleur donker velkleur
+🤺	skermvegter
+🤼	stoeiers
 🤼‍♀	vroulike stoeiers
 🤼‍♂	manlike stoeiers
 🤼🏻	stoeiers ligte velkleur
@@ -3112,6 +3186,7 @@ $textwords
 🤼🏿	stoeiers donker velkleur
 🤼🏿‍♀	vroulike stoeiers donker velkleur
 🤼🏿‍♂	manlike stoeiers donker velkleur
+🤽	waterpolo
 🤽‍♀	vroulike waterpolospeler
 🤽‍♂	manlike waterpolospeler
 🤽🏻	waterpolo ligte velkleur
@@ -3129,6 +3204,7 @@ $textwords
 🤽🏿	waterpolo donker velkleur
 🤽🏿‍♀	vroulike waterpolospeler donker velkleur
 🤽🏿‍♂	manlike waterpolospeler donker velkleur
+🤾	persoon wat handbal speel
 🤾‍♀	vroulike handbalspeler
 🤾‍♂	manlike handbalspeler
 🤾🏻	persoon wat handbal speel ligte velkleur
@@ -3146,26 +3222,142 @@ $textwords
 🤾🏿	persoon wat handbal speel donker velkleur
 🤾🏿‍♀	vroulike handbalspeler donker velkleur
 🤾🏿‍♂	manlike handbalspeler donker velkleur
+🤿	duikmasker
+🥀	verlepte blom
+🥁	trom
+🥂	gesondheid
+🥃	whiskeyglas
+🥄	lepel
+🥅	doelhok
+🥇	goudmedalje
+🥈	silwermedalje
+🥉	bronsmedalje
+🥊	bokshandskoen
+🥋	gevegskunsuniform
+🥌	ysbal
+🥍	lacrosse
+🥎	sagtebal
+🥏	diskus
+🥐	croissant
+🥑	avokado
+🥒	komkommer
+🥓	spek
+🥔	aartappel
+🥕	wortel
+🥖	baguette
+🥗	groenslaai
+🥘	vlak pan met kos
+🥙	wrap
+🥚	eier
+🥛	glas melk
+🥜	grondboontjies
+🥝	kiwivrug
+🥞	pannekoeke
+🥟	kluitjie
+🥠	fortuinkoekie
+🥡	wegneemeteboks
+🥢	eetstokkies
+🥣	bakkie met lepel
+🥤	beker met strooitjie
+🥥	kokosneut
+🥦	broccoli
+🥧	pastei
+🥨	pretzel
+🥩	vleissnit
+🥪	toebroodjie
+🥫	geblikte kos
+🥬	groen blare
+🥭	mango
+🥮	maankoek
+🥯	bagel
+🥰	glimlaggende gesig met 3 hartjies
+🥱	gapende gesig
+🥲	glimlaggende gesig met traan
+🥳	partytjie gesig
+🥴	dronk gesig
+🥵	warm gesig
+🥶	koue gesig
+🥷	ninja
 🥷🏻	ninja ligte velkleur
 🥷🏼	ninja medium-ligte velkleur
 🥷🏽	ninja medium velkleur
 🥷🏾	ninja medium-donker velkleur
 🥷🏿	ninja donker velkleur
+🥸	vermomde gesig
+🥹	gesig wat wil huil
+🥺	soebat gesig
+🥻	sari
+🥼	laboratoriumjas
+🥽	skermbril
+🥾	stapskoen
+🥿	plat skoen
 🦀	krap
 🦁	leeugesig
 🦂	skerpioen
 🦃	kalkoen
 🦄	eenhoringgesig
+🦅	arend
+🦆	eend
+🦇	vlermuis
+🦈	haai
+🦉	uil
+🦊	jakkals
+🦋	skoenlapper
+🦌	wildsbok
+🦍	gorilla
+🦎	akkedis
+🦏	renoster
+🦐	garnaal
+🦑	inkvis
+🦒	kameelperd
+🦓	sebra
+🦔	krimpvarkie
+🦕	souropode
+🦖	T-Rex
+🦗	kriek
+🦘	kangaroe
+🦙	lama
+🦚	pou
+🦛	seekoei
+🦜	papegaai
+🦝	wasbeer
+🦞	kreef
+🦟	muskiet
+🦠	mikrobe
+🦡	ratel
+🦢	swaan
+🦣	mammoet
+🦤	dodo
+🦥	luidier
+🦦	otter
+🦧	oerangoetang
+🦨	muishond
+🦩	flamink
+🦪	oester
+🦫	bewer
+🦬	Amerikaanse buffel
+🦭	rob
+🦮	gidshond
+🦯	gidsstok
+🦰	rooi hare
+🦱	krulhare
+🦲	bles
+🦳	wit hare
+🦴	vleislose been
+🦵	been
 🦵🏻	been ligte velkleur
 🦵🏼	been medium-ligte velkleur
 🦵🏽	been medium velkleur
 🦵🏾	been medium-donker velkleur
 🦵🏿	been donker velkleur
+🦶	voet
 🦶🏻	voet ligte velkleur
 🦶🏼	voet medium-ligte velkleur
 🦶🏽	voet medium velkleur
 🦶🏾	voet medium-donker velkleur
 🦶🏿	voet donker velkleur
+🦷	tand
+🦸	superheld
 🦸‍♀	vroulike superheld
 🦸‍♂	manlike superheld
 🦸🏻	superheld ligte velkleur
@@ -3183,6 +3375,7 @@ $textwords
 🦸🏿	superheld donker velkleur
 🦸🏿‍♀	vroulike superheld donker velkleur
 🦸🏿‍♂	manlike superheld donker velkleur
+🦹	superskurk
 🦹‍♀	vroulike superskurk
 🦹‍♂	manlike superskurk
 🦹🏻	superskurk ligte velkleur
@@ -3200,12 +3393,31 @@ $textwords
 🦹🏿	superskurk donker velkleur
 🦹🏿‍♀	vroulike superskurk donker velkleur
 🦹🏿‍♂	manlike superskurk donker velkleur
+🦺	veiligheidsonderbaadjie
+🦻	oor met gehoorapparaat
 🦻🏻	oor met gehoorapparaat ligte velkleur
 🦻🏼	oor met gehoorapparaat medium-ligte velkleur
 🦻🏽	oor met gehoorapparaat medium velkleur
 🦻🏾	oor met gehoorapparaat medium-donker velkleur
 🦻🏿	oor met gehoorapparaat donker velkleur
+🦼	motoraangedrewe rolstoel
+🦽	handgedrewe rolstoel
+🦾	meganiese arm
+🦿	meganiese been
 🧀	kaaswiggie
+🧁	kolwyntjie
+🧂	sout
+🧃	koeldrankboksie
+🧄	knoffel
+🧅	ui
+🧆	falafel
+🧇	wafel
+🧈	botter
+🧉	maté
+🧊	ysblokkie
+🧋	borreltee
+🧌	trol
+🧍	persoon wat staan
 🧍‍♀	vrou wat staan
 🧍‍♂	man wat staan
 🧍🏻	persoon wat staan ligte velkleur
@@ -3223,6 +3435,7 @@ $textwords
 🧍🏿	persoon wat staan donker velkleur
 🧍🏿‍♀	vrou wat staan donker velkleur
 🧍🏿‍♂	man wat staan donker velkleur
+🧎	persoon wat kniel
 🧎‍➡	persoon wat kniel kyk na regs
 🧎‍♀	vrou wat kniel
 🧎‍♀‍➡	vrou wat kniel kyk na regs
@@ -3258,6 +3471,7 @@ $textwords
 🧎🏿‍♀‍➡	vrou wat kniel donker velkleur kyk na regs
 🧎🏿‍♂	man wat kniel donker velkleur
 🧎🏿‍♂‍➡	man wat kniel donker velkleur kyk na regs
+🧏	dowe persoon
 🧏‍♀	dowe vrou
 🧏‍♂	dowe man
 🧏🏻	dowe persoon ligte velkleur
@@ -3275,6 +3489,8 @@ $textwords
 🧏🏿	dowe persoon donker velkleur
 🧏🏿‍♀	dowe vrou donker velkleur
 🧏🏿‍♂	dowe man donker velkleur
+🧐	gesig met oogglas
+🧑	volwassene
 🧑‍✈	vlieënier
 🧑‍⚕	gesondheidswerker
 🧑‍⚖	regter
@@ -3564,16 +3780,19 @@ $textwords
 🧑‍🧒	gesin grootmens kind
 🧑‍🧒‍🧒	gesin grootmens kind kind
 🧑‍🩰	balletdanser
+🧒	kind
 🧒🏻	kind ligte velkleur
 🧒🏼	kind medium-ligte velkleur
 🧒🏽	kind medium velkleur
 🧒🏾	kind medium-donker velkleur
 🧒🏿	kind donker velkleur
+🧓	ouer volwassene
 🧓🏻	ouer volwassene ligte velkleur
 🧓🏼	ouer volwassene medium-ligte velkleur
 🧓🏽	ouer volwassene medium velkleur
 🧓🏾	ouer volwassene medium-donker velkleur
 🧓🏿	ouer volwassene donker velkleur
+🧔	bebaarde persoon
 🧔‍♀	vrou baard
 🧔‍♂	man baard
 🧔🏻	bebaarde persoon ligte velkleur
@@ -3591,11 +3810,13 @@ $textwords
 🧔🏿	bebaarde persoon donker velkleur
 🧔🏿‍♀	vrou donker velkleur baard
 🧔🏿‍♂	man donker velkleur baard
+🧕	vrou met kopdoek
 🧕🏻	vrou met kopdoek ligte velkleur
 🧕🏼	vrou met kopdoek medium-ligte velkleur
 🧕🏽	vrou met kopdoek medium velkleur
 🧕🏾	vrou met kopdoek medium-donker velkleur
 🧕🏿	vrou met kopdoek donker velkleur
+🧖	persoon in stoomkamer
 🧖‍♀	vrou in stoomkamer
 🧖‍♂	man in stoomkamer
 🧖🏻	persoon in stoomkamer ligte velkleur
@@ -3613,6 +3834,7 @@ $textwords
 🧖🏿	persoon in stoomkamer donker velkleur
 🧖🏿‍♀	vrou in stoomkamer donker velkleur
 🧖🏿‍♂	man in stoomkamer donker velkleur
+🧗	persoon wat rotsklim
 🧗‍♀	vroulike rotsklimmer
 🧗‍♂	manlike rotsklimmer
 🧗🏻	persoon wat rotsklim ligte velkleur
@@ -3630,6 +3852,7 @@ $textwords
 🧗🏿	persoon wat rotsklim donker velkleur
 🧗🏿‍♀	vroulike rotsklimmer donker velkleur
 🧗🏿‍♂	manlike rotsklimmer donker velkleur
+🧘	persoon in die lotusposisie
 🧘‍♀	vrou in lotusposisie
 🧘‍♂	man in lotusposisie
 🧘🏻	persoon in die lotusposisie ligte velkleur
@@ -3647,6 +3870,7 @@ $textwords
 🧘🏿	persoon in die lotusposisie donker velkleur
 🧘🏿‍♀	vrou in lotusposisie donker velkleur
 🧘🏿‍♂	man in lotusposisie donker velkleur
+🧙	magus
 🧙‍♀	vroulike magus
 🧙‍♂	manlike magus
 🧙🏻	magus ligte velkleur
@@ -3664,6 +3888,7 @@ $textwords
 🧙🏿	magus donker velkleur
 🧙🏿‍♀	vroulike magus donker velkleur
 🧙🏿‍♂	manlike magus donker velkleur
+🧚	feetjie
 🧚‍♀	vroulike feetjie
 🧚‍♂	manlike fee
 🧚🏻	feetjie ligte velkleur
@@ -3681,6 +3906,7 @@ $textwords
 🧚🏿	feetjie donker velkleur
 🧚🏿‍♀	vroulike feetjie donker velkleur
 🧚🏿‍♂	manlike fee donker velkleur
+🧛	vampier
 🧛‍♀	vroulike vampier
 🧛‍♂	manlike vampier
 🧛🏻	vampier ligte velkleur
@@ -3698,6 +3924,7 @@ $textwords
 🧛🏿	vampier donker velkleur
 🧛🏿‍♀	vroulike vampier donker velkleur
 🧛🏿‍♂	manlike vampier donker velkleur
+🧜	meerpersoon
 🧜‍♀	meermin
 🧜‍♂	meerman
 🧜🏻	meerpersoon ligte velkleur
@@ -3715,6 +3942,7 @@ $textwords
 🧜🏿	meerpersoon donker velkleur
 🧜🏿‍♀	meermin donker velkleur
 🧜🏿‍♂	meerman donker velkleur
+🧝	elf
 🧝‍♀	vroulike elf
 🧝‍♂	manlike elf
 🧝🏻	elf ligte velkleur
@@ -3732,30 +3960,183 @@ $textwords
 🧝🏿	elf donker velkleur
 🧝🏿‍♀	vroulike elf donker velkleur
 🧝🏿‍♂	manlike elf donker velkleur
+🧞	towergees
 🧞‍♀	vroulike towergees
 🧞‍♂	manlike towergees
+🧟	zombie
 🧟‍♀	vroulike zombie
 🧟‍♂	manlike zombie
+🧠	brein
+🧡	oranje hartjie
+🧢	hardepuntpet
+🧣	serp
+🧤	handskoene
+🧥	jas
+🧦	sokkies
+🧧	rooi koevert
+🧨	klapper
+🧩	legkaartstuk
+🧪	proefbuis
+🧫	petribakkie
+🧬	dna
+🧭	kompas
+🧮	telraam
+🧯	vuurblusser
+🧰	gereedskaptrommel
+🧱	baksteenmuur
+🧲	magneet
+🧳	bagasie
+🧴	lyfroombottel
+🧵	garing
+🧶	wol
+🧷	haakspeld
+🧸	teddiebeer
+🧹	besem
+🧺	mandjie
+🧻	papierrol
+🧼	seep
+🧽	spons
+🧾	kwitansie
+🧿	nazar-gelukbringer
+🩰	balletskoene
+🩱	eenstukswembroek
+🩲	mansportswembroek
+🩳	manswembroek
+🩴	tussentoonplakkie
+🩵	ligblou hart
+🩶	grys hart
+🩷	pienk hart
+🩸	bloeddruppel
+🩹	plakpleister
+🩺	stetoskoop
+🩻	x-straal
+🩼	kruk
+🪀	jojo
+🪁	vlieër
+🪂	valskerm
+🪃	boemerang
+🪄	towerstaf
+🪅	piñata
+🪆	ineenpassende poppe
+🪇	marakkas
+🪈	fluit
+🪉	harp
+🪊	tromboon
+🪋	meteoor
+🪌	uitveër
+🪍	vangnet met steel
+🪎	skatkis
+🪏	graaf
+🪐	planeet met ring om
+🪑	stoel
+🪒	skeermes
+🪓	byl
+🪔	Indiese olielamp
+🪕	banjo
+🪖	militêre helm
+🪗	trekklavier
+🪘	lang drom
+🪙	muntstuk
+🪚	houtsaag
+🪛	skroewedraaier
+🪜	leer
+🪝	hoek
+🪞	spieël
+🪟	venster
+🪠	druksuier
+🪡	naaldwerknaald
+🪢	knoop
+🪣	emmer
+🪤	muisvalletjie
+🪥	tandeborsel
+🪦	grafsteen
+🪧	plakkaat
+🪨	rots
+🪩	diskobal
+🪪	id-kaart
+🪫	lae battery
+🪬	hamsa
+🪭	handwaaier wat vou
+🪮	haarnaald
+🪯	khanda
+🪰	vlieg
+🪱	wurm
+🪲	kewer
+🪳	kakkerlak
+🪴	potplant
+🪵	hout
+🪶	veer
+🪷	lotus
+🪸	koraal
+🪹	leë nes
+🪺	nes met eiers
+🪻	hiasint
+🪼	jellievis
+🪽	vlerk
+🪾	blaarlose boom
+🪿	gans
+🫀	orgaanhart
+🫁	longe
+🫂	mense wat mekaar druk
+🫃	swanger man
 🫃🏻	swanger man ligte velkleur
 🫃🏼	swanger man medium-ligte velkleur
 🫃🏽	swanger man medium velkleur
 🫃🏾	swanger man medium-donker velkleur
 🫃🏿	swanger man donker velkleur
+🫄	swanger persoon
 🫄🏻	swanger persoon ligte velkleur
 🫄🏼	swanger persoon medium-ligte velkleur
 🫄🏽	swanger persoon medium velkleur
 🫄🏾	swanger persoon medium-donker velkleur
 🫄🏿	swanger persoon donker velkleur
+🫅	persoon met kroon
 🫅🏻	persoon met kroon ligte velkleur
 🫅🏼	persoon met kroon medium-ligte velkleur
 🫅🏽	persoon met kroon medium velkleur
 🫅🏾	persoon met kroon medium-donker velkleur
 🫅🏿	persoon met kroon donker velkleur
+🫆	vingerafdruk
+🫈	harige skepsel
+🫌	koningvlinder
+🫍	moordvis
+🫎	eland
+🫏	donkie
+🫐	bloubessies
+🫑	soetrissie
+🫒	olyf
+🫓	platbrood
+🫔	tamale
+🫕	fondue
+🫖	teepot
+🫗	gooi vloeistof
+🫘	boontjies
+🫙	fles
+🫚	gemmerwortel
+🫛	ertjiepeul
+🫜	wortelgroente
+🫝	agurkie
+🫟	spat
+🫠	gesig wat smelt
+🫡	saluut
+🫢	gesig met hand oor mond
+🫣	gesiggie met een oog wat loer
+🫤	gesig met dwars mond
+🫥	gesig met stippellyn
+🫦	byt lip
+🫧	borrels
+🫨	gesig wat skud
+🫩	gesig met sakke onder oë
+🫪	verwronge gesiggie
+🫫	gekraakte gesig
+🫯	bakleiwolkie
+🫰	hand met duim en wysvinger gekruis
 🫰🏻	hand met duim en wysvinger gekruis ligte velkleur
 🫰🏼	hand met duim en wysvinger gekruis medium-ligte velkleur
 🫰🏽	hand met duim en wysvinger gekruis medium velkleur
 🫰🏾	hand met duim en wysvinger gekruis medium-donker velkleur
 🫰🏿	hand met duim en wysvinger gekruis donker velkleur
+🫱	hand na regs
 🫱🏻	hand na regs ligte velkleur
 🫱🏻‍🫲🏼	handskud ligte velkleur medium-ligte velkleur
 🫱🏻‍🫲🏽	handskud ligte velkleur medium velkleur
@@ -3781,46 +4162,55 @@ $textwords
 🫱🏿‍🫲🏼	handskud donker velkleur medium-ligte velkleur
 🫱🏿‍🫲🏽	handskud donker velkleur medium velkleur
 🫱🏿‍🫲🏾	handskud donker velkleur medium-donker velkleur
+🫲	hand na links
 🫲🏻	hand na links ligte velkleur
 🫲🏼	hand na links medium-ligte velkleur
 🫲🏽	hand na links medium velkleur
 🫲🏾	hand na links medium-donker velkleur
 🫲🏿	hand na links donker velkleur
+🫳	hand met palm ondertoe
 🫳🏻	hand met palm ondertoe ligte velkleur
 🫳🏼	hand met palm ondertoe medium-ligte velkleur
 🫳🏽	hand met palm ondertoe medium velkleur
 🫳🏾	hand met palm ondertoe medium-donker velkleur
 🫳🏿	hand met palm ondertoe donker velkleur
+🫴	hand met palm boontoe
 🫴🏻	hand met palm boontoe ligte velkleur
 🫴🏼	hand met palm boontoe medium-ligte velkleur
 🫴🏽	hand met palm boontoe medium velkleur
 🫴🏾	hand met palm boontoe medium-donker velkleur
 🫴🏿	hand met palm boontoe donker velkleur
+🫵	wysvinger na kyker
 🫵🏻	wysvinger na kyker ligte velkleur
 🫵🏼	wysvinger na kyker medium-ligte velkleur
 🫵🏽	wysvinger na kyker medium velkleur
 🫵🏾	wysvinger na kyker medium-donker velkleur
 🫵🏿	wysvinger na kyker donker velkleur
+🫶	handhartjie
 🫶🏻	handhartjie ligte velkleur
 🫶🏼	handhartjie medium-ligte velkleur
 🫶🏽	handhartjie medium velkleur
 🫶🏾	handhartjie medium-donker velkleur
 🫶🏿	handhartjie donker velkleur
+🫷	hand wat linkswaarts druk
 🫷🏻	hand wat linkswaarts druk ligte velkleur
 🫷🏼	hand wat linkswaarts druk medium-ligte velkleur
 🫷🏽	hand wat linkswaarts druk medium velkleur
 🫷🏾	hand wat linkswaarts druk medium-donker velkleur
 🫷🏿	hand wat linkswaarts druk donker velkleur
+🫸	regswaarts drukkende hand
 🫸🏻	regswaarts drukkende hand ligte velkleur
 🫸🏼	regswaarts drukkende hand medium-ligte velkleur
 🫸🏽	regswaarts drukkende hand medium velkleur
 🫸🏾	regswaarts drukkende hand medium-donker velkleur
 🫸🏿	regswaarts drukkende hand donker velkleur
+🫹	links duimgooi
 🫹🏻	links duimgooi ligte velkleur
 🫹🏼	links duimgooi medium-ligte velkleur
 🫹🏽	links duimgooi medium velkleur
 🫹🏾	links duimgooi medium-donker velkleur
 🫹🏿	links duimgooi donker velkleur
+🫺	regs duimgooi
 🫺🏻	regs duimgooi ligte velkleur
 🫺🏼	regs duimgooi medium-ligte velkleur
 🫺🏽	regs duimgooi medium velkleur

@@ -2496,6 +2496,7 @@ $textwords
 🕷	Spinne
 🕸	Spinnennetz
 🕹	Joystick
+🕺	tanzender Mann
 🕺🏻	tanzender Mann helle Hautfarbe
 🕺🏼	tanzender Mann mittelhelle Hautfarbe
 🕺🏽	tanzender Mann mittlere Hautfarbe
@@ -2524,6 +2525,7 @@ $textwords
 🖖🏽	vulkanischer Gruß mittlere Hautfarbe
 🖖🏾	vulkanischer Gruß mitteldunkle Hautfarbe
 🖖🏿	vulkanischer Gruß dunkle Hautfarbe
+🖤	schwarzes Herz
 🖥	Desktopcomputer
 🖨	Drucker
 🖱	Computermaus
@@ -2918,6 +2920,17 @@ $textwords
 🛎	Rezeptionsklingel
 🛏	Bett
 🛐	religiöse Stätte
+🛑	Stoppschild
+🛒	Einkaufswagen
+🛕	Hindutempel
+🛖	Hütte
+🛗	Fahrstuhl
+🛘	Erdrutsch
+🛙	Leuchtturm
+🛜	WLAN
+🛝	Spielplatzrutsche
+🛞	Autorad
+🛟	Rettungsring
 🛠	Hammer und Schraubenschlüssel
 🛡	Schutzschild
 🛢	Ölfass
@@ -2929,11 +2942,37 @@ $textwords
 🛬	Landung eines Flugzeugs
 🛰	Satellit
 🛳	Passagierschiff
+🛴	Tretroller
+🛵	Motorroller
+🛶	Kanu
+🛷	Schlitten
+🛸	fliegende Untertasse
+🛹	Skateboard
+🛺	Autorikscha
+🛻	Pick-up
+🛼	Rollschuh
+🟠	oranger Punkt
+🟡	gelber Punkt
+🟢	grüner Punkt
+🟣	lila Punkt
+🟤	brauner Punkt
+🟥	rotes Quadrat
+🟦	blaues Quadrat
+🟧	oranges Quadrat
+🟨	gelbes Quadrat
+🟩	grünes Quadrat
+🟪	lila Quadrat
+🟫	braunes Quadrat
+🟰	Gleichheitszeichen extrafett
+🤌	zusammengedrückte Finger
 🤌🏻	zusammengedrückte Finger helle Hautfarbe
 🤌🏼	zusammengedrückte Finger mittelhelle Hautfarbe
 🤌🏽	zusammengedrückte Finger mittlere Hautfarbe
 🤌🏾	zusammengedrückte Finger mitteldunkle Hautfarbe
 🤌🏿	zusammengedrückte Finger dunkle Hautfarbe
+🤍	weißes Herz
+🤎	braunes Herz
+🤏	Wenig-Geste
 🤏🏻	Wenig-Geste helle Hautfarbe
 🤏🏼	Wenig-Geste mittelhelle Hautfarbe
 🤏🏽	Wenig-Geste mittlere Hautfarbe
@@ -2953,41 +2992,55 @@ $textwords
 🤘🏽	Teufelsgruß mittlere Hautfarbe
 🤘🏾	Teufelsgruß mitteldunkle Hautfarbe
 🤘🏿	Teufelsgruß dunkle Hautfarbe
+🤙	Ruf-mich-an-Handzeichen
 🤙🏻	Ruf-mich-an-Handzeichen helle Hautfarbe
 🤙🏼	Ruf-mich-an-Handzeichen mittelhelle Hautfarbe
 🤙🏽	Ruf-mich-an-Handzeichen mittlere Hautfarbe
 🤙🏾	Ruf-mich-an-Handzeichen mitteldunkle Hautfarbe
 🤙🏿	Ruf-mich-an-Handzeichen dunkle Hautfarbe
+🤚	erhobene Hand von hinten
 🤚🏻	erhobene Hand von hinten helle Hautfarbe
 🤚🏼	erhobene Hand von hinten mittelhelle Hautfarbe
 🤚🏽	erhobene Hand von hinten mittlere Hautfarbe
 🤚🏾	erhobene Hand von hinten mitteldunkle Hautfarbe
 🤚🏿	erhobene Hand von hinten dunkle Hautfarbe
+🤛	Faust nach links
 🤛🏻	Faust nach links helle Hautfarbe
 🤛🏼	Faust nach links mittelhelle Hautfarbe
 🤛🏽	Faust nach links mittlere Hautfarbe
 🤛🏾	Faust nach links mitteldunkle Hautfarbe
 🤛🏿	Faust nach links dunkle Hautfarbe
+🤜	Faust nach rechts
 🤜🏻	Faust nach rechts helle Hautfarbe
 🤜🏼	Faust nach rechts mittelhelle Hautfarbe
 🤜🏽	Faust nach rechts mittlere Hautfarbe
 🤜🏾	Faust nach rechts mitteldunkle Hautfarbe
 🤜🏿	Faust nach rechts dunkle Hautfarbe
+🤝	Handschlag
 🤝🏻	Handschlag helle Hautfarbe
 🤝🏼	Handschlag mittelhelle Hautfarbe
 🤝🏽	Handschlag mittlere Hautfarbe
 🤝🏾	Handschlag mitteldunkle Hautfarbe
 🤝🏿	Handschlag dunkle Hautfarbe
+🤞	Hand mit gekreuzten Fingern
 🤞🏻	Hand mit gekreuzten Fingern helle Hautfarbe
 🤞🏼	Hand mit gekreuzten Fingern mittelhelle Hautfarbe
 🤞🏽	Hand mit gekreuzten Fingern mittlere Hautfarbe
 🤞🏾	Hand mit gekreuzten Fingern mitteldunkle Hautfarbe
 🤞🏿	Hand mit gekreuzten Fingern dunkle Hautfarbe
+🤟	Ich-liebe-dich-Geste
 🤟🏻	Ich-liebe-dich-Geste helle Hautfarbe
 🤟🏼	Ich-liebe-dich-Geste mittelhelle Hautfarbe
 🤟🏽	Ich-liebe-dich-Geste mittlere Hautfarbe
 🤟🏾	Ich-liebe-dich-Geste mitteldunkle Hautfarbe
 🤟🏿	Ich-liebe-dich-Geste dunkle Hautfarbe
+🤠	Gesicht mit Cowboyhut
+🤡	Clown-Gesicht
+🤢	würgendes Gesicht
+🤣	sich vor Lachen auf dem Boden wälzen
+🤤	sabberndes Gesicht
+🤥	lügendes Gesicht
+🤦	sich an den Kopf fassende Person
 🤦‍♀	sich an den Kopf fassende Frau
 🤦‍♂	sich an den Kopf fassender Mann
 🤦🏻	sich an den Kopf fassende Person helle Hautfarbe
@@ -3005,31 +3058,46 @@ $textwords
 🤦🏿	sich an den Kopf fassende Person dunkle Hautfarbe
 🤦🏿‍♀	sich an den Kopf fassende Frau dunkle Hautfarbe
 🤦🏿‍♂	sich an den Kopf fassender Mann dunkle Hautfarbe
+🤧	niesendes Gesicht
+🤨	Gesicht mit hochgezogenen Augenbrauen
+🤩	überwältigt
+🤪	irres Gesicht
+🤫	ermahnendes Gesicht
+🤬	Gesicht mit Symbolen über dem Mund
+🤭	verlegen kicherndes Gesicht
+🤮	kotzendes Gesicht
+🤯	explodierender Kopf
+🤰	schwangere Frau
 🤰🏻	schwangere Frau helle Hautfarbe
 🤰🏼	schwangere Frau mittelhelle Hautfarbe
 🤰🏽	schwangere Frau mittlere Hautfarbe
 🤰🏾	schwangere Frau mitteldunkle Hautfarbe
 🤰🏿	schwangere Frau dunkle Hautfarbe
+🤱	Stillen
 🤱🏻	Stillen helle Hautfarbe
 🤱🏼	Stillen mittelhelle Hautfarbe
 🤱🏽	Stillen mittlere Hautfarbe
 🤱🏾	Stillen mitteldunkle Hautfarbe
 🤱🏿	Stillen dunkle Hautfarbe
+🤲	Handflächen nach oben
 🤲🏻	Handflächen nach oben helle Hautfarbe
 🤲🏼	Handflächen nach oben mittelhelle Hautfarbe
 🤲🏽	Handflächen nach oben mittlere Hautfarbe
 🤲🏾	Handflächen nach oben mitteldunkle Hautfarbe
 🤲🏿	Handflächen nach oben dunkle Hautfarbe
+🤳	Selfie
 🤳🏻	Selfie helle Hautfarbe
 🤳🏼	Selfie mittelhelle Hautfarbe
 🤳🏽	Selfie mittlere Hautfarbe
 🤳🏾	Selfie mitteldunkle Hautfarbe
 🤳🏿	Selfie dunkle Hautfarbe
+🤴	Prinz
 🤴🏻	Prinz helle Hautfarbe
 🤴🏼	Prinz mittelhelle Hautfarbe
 🤴🏽	Prinz mittlere Hautfarbe
 🤴🏾	Prinz mitteldunkle Hautfarbe
 🤴🏿	Prinz dunkle Hautfarbe
+🤵	Person im Smoking
 🤵‍♀	Frau im Smoking
 🤵‍♂	Mann im Smoking
 🤵🏻	Person im Smoking helle Hautfarbe
@@ -3047,11 +3115,13 @@ $textwords
 🤵🏿	Person im Smoking dunkle Hautfarbe
 🤵🏿‍♀	Frau im Smoking dunkle Hautfarbe
 🤵🏿‍♂	Mann im Smoking dunkle Hautfarbe
+🤶	Weihnachtsfrau
 🤶🏻	Weihnachtsfrau helle Hautfarbe
 🤶🏼	Weihnachtsfrau mittelhelle Hautfarbe
 🤶🏽	Weihnachtsfrau mittlere Hautfarbe
 🤶🏾	Weihnachtsfrau mitteldunkle Hautfarbe
 🤶🏿	Weihnachtsfrau dunkle Hautfarbe
+🤷	schulterzuckende Person
 🤷‍♀	schulterzuckende Frau
 🤷‍♂	schulterzuckender Mann
 🤷🏻	schulterzuckende Person helle Hautfarbe
@@ -3069,6 +3139,7 @@ $textwords
 🤷🏿	schulterzuckende Person dunkle Hautfarbe
 🤷🏿‍♀	schulterzuckende Frau dunkle Hautfarbe
 🤷🏿‍♂	schulterzuckender Mann dunkle Hautfarbe
+🤸	Rad schlagende Person
 🤸‍♀	Rad schlagende Frau
 🤸‍♂	Rad schlagender Mann
 🤸🏻	Rad schlagende Person helle Hautfarbe
@@ -3086,6 +3157,7 @@ $textwords
 🤸🏿	Rad schlagende Person dunkle Hautfarbe
 🤸🏿‍♀	Rad schlagende Frau dunkle Hautfarbe
 🤸🏿‍♂	Rad schlagender Mann dunkle Hautfarbe
+🤹	Jongleur in
 🤹‍♀	Jongleurin
 🤹‍♂	Jongleur
 🤹🏻	Jongleur in helle Hautfarbe
@@ -3103,6 +3175,8 @@ $textwords
 🤹🏿	Jongleur in dunkle Hautfarbe
 🤹🏿‍♀	Jongleurin dunkle Hautfarbe
 🤹🏿‍♂	Jongleur dunkle Hautfarbe
+🤺	Fechter in
+🤼	Ringer in
 🤼‍♀	ringende Frauen
 🤼‍♂	ringende Männer
 🤼🏻	Ringer in helle Hautfarbe
@@ -3120,6 +3194,7 @@ $textwords
 🤼🏿	Ringer in dunkle Hautfarbe
 🤼🏿‍♀	ringende Frauen dunkle Hautfarbe
 🤼🏿‍♂	ringende Männer dunkle Hautfarbe
+🤽	Wasserballspieler in
 🤽‍♀	Wasserballspielerin
 🤽‍♂	Wasserballspieler
 🤽🏻	Wasserballspieler in helle Hautfarbe
@@ -3137,6 +3212,7 @@ $textwords
 🤽🏿	Wasserballspieler in dunkle Hautfarbe
 🤽🏿‍♀	Wasserballspielerin dunkle Hautfarbe
 🤽🏿‍♂	Wasserballspieler dunkle Hautfarbe
+🤾	Handballspieler in
 🤾‍♀	Handballspielerin
 🤾‍♂	Handballspieler
 🤾🏻	Handballspieler in helle Hautfarbe
@@ -3154,26 +3230,142 @@ $textwords
 🤾🏿	Handballspieler in dunkle Hautfarbe
 🤾🏿‍♀	Handballspielerin dunkle Hautfarbe
 🤾🏿‍♂	Handballspieler dunkle Hautfarbe
+🤿	Tauchmaske
+🥀	welke Blume
+🥁	Trommel
+🥂	Sektgläser
+🥃	Trinkglas
+🥄	Löffel
+🥅	Tor
+🥇	Goldmedaille
+🥈	Silbermedaille
+🥉	Bronzemedaille
+🥊	Boxhandschuh
+🥋	Kampfsportanzug
+🥌	Curlingstein
+🥍	Lacrosse
+🥎	Softball
+🥏	Frisbee
+🥐	Croissant
+🥑	Avocado
+🥒	Gurke
+🥓	Bacon
+🥔	Kartoffel
+🥕	Karotte
+🥖	Baguette
+🥗	Salat
+🥘	Pfannengericht
+🥙	Döner
+🥚	Ei
+🥛	Glas Milch
+🥜	Erdnuss
+🥝	Kiwi
+🥞	Pfannkuchen
+🥟	Teigtasche
+🥠	Glückskeks
+🥡	Takeaway-Schachtel
+🥢	Essstäbchen
+🥣	Schüssel mit Löffel
+🥤	Becher mit Strohhalm
+🥥	Kokosnuss
+🥦	Brokkoli
+🥧	Kuchen
+🥨	Brezel
+🥩	Fleischstück
+🥪	Sandwich
+🥫	Konserve
+🥬	Blattgemüse
+🥭	Mango
+🥮	Mondkuchen
+🥯	Bagel
+🥰	lächelndes Gesicht mit Herzen
+🥱	gähnendes Gesicht
+🥲	lachendes Gesicht mit Träne
+🥳	Partygesicht
+🥴	schwindeliges Gesicht
+🥵	schwitzendes Gesicht
+🥶	frierendes Gesicht
+🥷	Ninja
 🥷🏻	Ninja helle Hautfarbe
 🥷🏼	Ninja mittelhelle Hautfarbe
 🥷🏽	Ninja mittlere Hautfarbe
 🥷🏾	Ninja mitteldunkle Hautfarbe
 🥷🏿	Ninja dunkle Hautfarbe
+🥸	verkleidet
+🥹	Gesicht das Tränen zurückhält
+🥺	bettelndes Gesicht
+🥻	Sari
+🥼	Laborkittel
+🥽	Schutzbrille
+🥾	Wanderstiefel
+🥿	flacher Schuh
 🦀	Krebs
 🦁	Löwe
 🦂	Skorpion
 🦃	Truthahn
 🦄	Einhorn
+🦅	Adler
+🦆	Ente
+🦇	Fledermaus
+🦈	Hai
+🦉	Eule
+🦊	Fuchs
+🦋	Schmetterling
+🦌	Hirsch
+🦍	Gorilla
+🦎	Eidechse
+🦏	Nashorn
+🦐	Garnele
+🦑	Tintenfisch
+🦒	Giraffe
+🦓	Zebra
+🦔	Igel
+🦕	Sauropode
+🦖	T-Rex
+🦗	Grille
+🦘	Känguru
+🦙	Lama
+🦚	Pfau
+🦛	Nilpferd
+🦜	Papagei
+🦝	Waschbär
+🦞	Hummer
+🦟	Mücke
+🦠	Mikrobe
+🦡	Dachs
+🦢	Schwan
+🦣	Mammut
+🦤	Dodo
+🦥	Faultier
+🦦	Otter
+🦧	Orang-Utan
+🦨	Stinktier
+🦩	Flamingo
+🦪	Auster
+🦫	Biber
+🦬	Bison
+🦭	Seehund
+🦮	Blindenhund
+🦯	Blindenstock
+🦰	rotes Haar
+🦱	lockiges Haar
+🦲	Glatze
+🦳	weißes Haar
+🦴	Knochen
+🦵	Bein
 🦵🏻	Bein helle Hautfarbe
 🦵🏼	Bein mittelhelle Hautfarbe
 🦵🏽	Bein mittlere Hautfarbe
 🦵🏾	Bein mitteldunkle Hautfarbe
 🦵🏿	Bein dunkle Hautfarbe
+🦶	Fuß
 🦶🏻	Fuß helle Hautfarbe
 🦶🏼	Fuß mittelhelle Hautfarbe
 🦶🏽	Fuß mittlere Hautfarbe
 🦶🏾	Fuß mitteldunkle Hautfarbe
 🦶🏿	Fuß dunkle Hautfarbe
+🦷	Zahn
+🦸	Superheld in
 🦸‍♀	Heldin
 🦸‍♂	Superheld
 🦸🏻	Superheld in helle Hautfarbe
@@ -3191,6 +3383,7 @@ $textwords
 🦸🏿	Superheld in dunkle Hautfarbe
 🦸🏿‍♀	Heldin dunkle Hautfarbe
 🦸🏿‍♂	Superheld dunkle Hautfarbe
+🦹	Bösewicht
 🦹‍♀	weiblicher Bösewicht
 🦹‍♂	männlicher Bösewicht
 🦹🏻	Bösewicht helle Hautfarbe
@@ -3208,12 +3401,31 @@ $textwords
 🦹🏿	Bösewicht dunkle Hautfarbe
 🦹🏿‍♀	weiblicher Bösewicht dunkle Hautfarbe
 🦹🏿‍♂	männlicher Bösewicht dunkle Hautfarbe
+🦺	Sicherheitsweste
+🦻	Ohr mit Hörgerät
 🦻🏻	Ohr mit Hörgerät helle Hautfarbe
 🦻🏼	Ohr mit Hörgerät mittelhelle Hautfarbe
 🦻🏽	Ohr mit Hörgerät mittlere Hautfarbe
 🦻🏾	Ohr mit Hörgerät mitteldunkle Hautfarbe
 🦻🏿	Ohr mit Hörgerät dunkle Hautfarbe
+🦼	elektrischer Rollstuhl
+🦽	manueller Rollstuhl
+🦾	Armprothese
+🦿	Beinprothese
 🧀	Käsestück
+🧁	Cupcake
+🧂	Salz
+🧃	Trinkpäckchen
+🧄	Knoblauch
+🧅	Zwiebel
+🧆	Falafel
+🧇	Waffel
+🧈	Butter
+🧉	Mate-Tee
+🧊	Eiswürfel
+🧋	Bubble Tea
+🧌	Troll
+🧍	stehende Person
 🧍‍♀	stehende Frau
 🧍‍♂	stehender Mann
 🧍🏻	stehende Person helle Hautfarbe
@@ -3231,6 +3443,7 @@ $textwords
 🧍🏿	stehende Person dunkle Hautfarbe
 🧍🏿‍♀	stehende Frau dunkle Hautfarbe
 🧍🏿‍♂	stehender Mann dunkle Hautfarbe
+🧎	kniende Person
 🧎‍➡	kniende Person nach rechts
 🧎‍♀	kniende Frau
 🧎‍♀‍➡	kniende Frau nach rechts
@@ -3266,6 +3479,7 @@ $textwords
 🧎🏿‍♀‍➡	kniende Frau dunkle Hautfarbe nach rechts
 🧎🏿‍♂	kniender Mann dunkle Hautfarbe
 🧎🏿‍♂‍➡	kniender Mann dunkle Hautfarbe nach rechts
+🧏	gehörlose Person
 🧏‍♀	gehörlose Frau
 🧏‍♂	gehörloser Mann
 🧏🏻	gehörlose Person helle Hautfarbe
@@ -3283,6 +3497,8 @@ $textwords
 🧏🏿	gehörlose Person dunkle Hautfarbe
 🧏🏿‍♀	gehörlose Frau dunkle Hautfarbe
 🧏🏿‍♂	gehörloser Mann dunkle Hautfarbe
+🧐	Gesicht mit Monokel
+🧑	Person
 🧑‍✈	Pilot in
 🧑‍⚕	Arzt/Ärztin
 🧑‍⚖	Richter in
@@ -3572,16 +3788,19 @@ $textwords
 🧑‍🧒	Familie 1 Erwachsene r 1 Kind
 🧑‍🧒‍🧒	Familie 1 Erwachsene r 2 Kinder
 🧑‍🩰	Balletttänzerin
+🧒	Kind
 🧒🏻	Kind helle Hautfarbe
 🧒🏼	Kind mittelhelle Hautfarbe
 🧒🏽	Kind mittlere Hautfarbe
 🧒🏾	Kind mitteldunkle Hautfarbe
 🧒🏿	Kind dunkle Hautfarbe
+🧓	ältere Person
 🧓🏻	ältere Person helle Hautfarbe
 🧓🏼	ältere Person mittelhelle Hautfarbe
 🧓🏽	ältere Person mittlere Hautfarbe
 🧓🏾	ältere Person mitteldunkle Hautfarbe
 🧓🏿	ältere Person dunkle Hautfarbe
+🧔	Person Bart
 🧔‍♀	Frau Bart
 🧔‍♂	Mann Bart
 🧔🏻	Person helle Hautfarbe Bart
@@ -3599,11 +3818,13 @@ $textwords
 🧔🏿	Person dunkle Hautfarbe Bart
 🧔🏿‍♀	Frau dunkle Hautfarbe Bart
 🧔🏿‍♂	Mann dunkle Hautfarbe Bart
+🧕	Frau mit Kopftuch
 🧕🏻	Frau mit Kopftuch helle Hautfarbe
 🧕🏼	Frau mit Kopftuch mittelhelle Hautfarbe
 🧕🏽	Frau mit Kopftuch mittlere Hautfarbe
 🧕🏾	Frau mit Kopftuch mitteldunkle Hautfarbe
 🧕🏿	Frau mit Kopftuch dunkle Hautfarbe
+🧖	Person in Dampfsauna
 🧖‍♀	Frau in Dampfsauna
 🧖‍♂	Mann in Dampfsauna
 🧖🏻	Person in Dampfsauna helle Hautfarbe
@@ -3621,6 +3842,7 @@ $textwords
 🧖🏿	Person in Dampfsauna dunkle Hautfarbe
 🧖🏿‍♀	Frau in Dampfsauna dunkle Hautfarbe
 🧖🏿‍♂	Mann in Dampfsauna dunkle Hautfarbe
+🧗	Bergsteiger in
 🧗‍♀	Bergsteigerin
 🧗‍♂	Bergsteiger
 🧗🏻	Bergsteiger in helle Hautfarbe
@@ -3638,6 +3860,7 @@ $textwords
 🧗🏿	Bergsteiger in dunkle Hautfarbe
 🧗🏿‍♀	Bergsteigerin dunkle Hautfarbe
 🧗🏿‍♂	Bergsteiger dunkle Hautfarbe
+🧘	Person im Lotossitz
 🧘‍♀	Frau im Lotossitz
 🧘‍♂	Mann im Lotossitz
 🧘🏻	Person im Lotossitz helle Hautfarbe
@@ -3655,6 +3878,7 @@ $textwords
 🧘🏿	Person im Lotossitz dunkle Hautfarbe
 🧘🏿‍♀	Frau im Lotossitz dunkle Hautfarbe
 🧘🏿‍♂	Mann im Lotossitz dunkle Hautfarbe
+🧙	Magier in
 🧙‍♀	Magierin
 🧙‍♂	Magier
 🧙🏻	Magier in helle Hautfarbe
@@ -3672,6 +3896,7 @@ $textwords
 🧙🏿	Magier in dunkle Hautfarbe
 🧙🏿‍♀	Magierin dunkle Hautfarbe
 🧙🏿‍♂	Magier dunkle Hautfarbe
+🧚	Märchenfee
 🧚‍♀	Fee
 🧚‍♂	männliche Fee
 🧚🏻	Märchenfee helle Hautfarbe
@@ -3689,6 +3914,7 @@ $textwords
 🧚🏿	Märchenfee dunkle Hautfarbe
 🧚🏿‍♀	Fee dunkle Hautfarbe
 🧚🏿‍♂	männliche Fee dunkle Hautfarbe
+🧛	Vampir
 🧛‍♀	weiblicher Vampir
 🧛‍♂	männlicher Vampir
 🧛🏻	Vampir helle Hautfarbe
@@ -3706,6 +3932,7 @@ $textwords
 🧛🏿	Vampir dunkle Hautfarbe
 🧛🏿‍♀	weiblicher Vampir dunkle Hautfarbe
 🧛🏿‍♂	männlicher Vampir dunkle Hautfarbe
+🧜	Wassermensch
 🧜‍♀	Meerjungfrau
 🧜‍♂	Wassermann
 🧜🏻	Wassermensch helle Hautfarbe
@@ -3723,6 +3950,7 @@ $textwords
 🧜🏿	Wassermensch dunkle Hautfarbe
 🧜🏿‍♀	Meerjungfrau dunkle Hautfarbe
 🧜🏿‍♂	Wassermann dunkle Hautfarbe
+🧝	Elf e
 🧝‍♀	Elfe
 🧝‍♂	Elf
 🧝🏻	Elf e helle Hautfarbe
@@ -3740,30 +3968,183 @@ $textwords
 🧝🏿	Elf e dunkle Hautfarbe
 🧝🏿‍♀	Elfe dunkle Hautfarbe
 🧝🏿‍♂	Elf dunkle Hautfarbe
+🧞	Flaschengeist
 🧞‍♀	weiblicher Flaschengeist
 🧞‍♂	männlicher Flaschengeist
+🧟	Zombie
 🧟‍♀	weiblicher Zombie
 🧟‍♂	männlicher Zombie
+🧠	Gehirn
+🧡	oranges Herz
+🧢	Baseballmütze
+🧣	Schal
+🧤	Handschuhe
+🧥	Mantel
+🧦	Socken
+🧧	roter Umschlag
+🧨	Feuerwerkskörper
+🧩	Puzzleteil
+🧪	Reagenzglas
+🧫	Petrischale
+🧬	DNA
+🧭	Kompass
+🧮	Abakus
+🧯	Feuerlöscher
+🧰	Werkzeugkasten
+🧱	Ziegelstein
+🧲	Magnet
+🧳	Gepäck
+🧴	Creme
+🧵	Faden
+🧶	Wollknäuel
+🧷	Sicherheitsnadel
+🧸	Teddybär
+🧹	Besen
+🧺	Korb
+🧻	Küchenrolle
+🧼	Seife
+🧽	Schwamm
+🧾	Beleg
+🧿	Nazar-Amulett
+🩰	Ballettschuhe
+🩱	einteiliger Badeanzug
+🩲	Slip
+🩳	Shorts
+🩴	Zehensandale
+🩵	hellblaues Herz
+🩶	graues Herz
+🩷	pinkes Herz
+🩸	Blutstropfen
+🩹	Heftpflaster
+🩺	Stethoskop
+🩻	Röntgenbild
+🩼	Krücke
+🪀	Jo-Jo
+🪁	Drachen
+🪂	Fallschirm
+🪃	Bumerang
+🪄	Zauberstab
+🪅	Piñata
+🪆	Matroschka
+🪇	Maracas
+🪈	Flöte
+🪉	Harfe
+🪊	Posaune
+🪋	Meteor
+🪌	Radiergummi
+🪍	Kescher
+🪎	Schatztruhe
+🪏	Schaufel
+🪐	Ringplanet
+🪑	Stuhl
+🪒	Rasierer
+🪓	Axt
+🪔	Öllampe
+🪕	Banjo
+🪖	Militärhelm
+🪗	Akkordeon
+🪘	afrikanische Trommel
+🪙	Münze
+🪚	Handsäge
+🪛	Schraubenzieher
+🪜	Leiter
+🪝	Haken
+🪞	Spiegel
+🪟	Fenster
+🪠	Saugglocke
+🪡	Nähnadel
+🪢	Knoten
+🪣	Eimer
+🪤	Mausefalle
+🪥	Zahnbürste
+🪦	Grabstein
+🪧	Protestschild
+🪨	Felsen
+🪩	Discokugel
+🪪	Ausweis
+🪫	schwache Batterie
+🪬	Hamsa
+🪭	Faltfächer
+🪮	Haarkamm
+🪯	Khanda
+🪰	Fliege
+🪱	Wurm
+🪲	Käfer
+🪳	Kakerlake
+🪴	Topfpflanze
+🪵	Holz
+🪶	Feder
+🪷	Lotusblüte
+🪸	Koralle
+🪹	leeres Nest
+🪺	Nest mit Eiern
+🪻	Hyazinthe
+🪼	Qualle
+🪽	Flügel
+🪾	kahler Baum
+🪿	Gans
+🫀	Herz Organ
+🫁	Lunge
+🫂	sich umarmende Personen
+🫃	schwangerer Mann
 🫃🏻	schwangerer Mann helle Hautfarbe
 🫃🏼	schwangerer Mann mittelhelle Hautfarbe
 🫃🏽	schwangerer Mann mittlere Hautfarbe
 🫃🏾	schwangerer Mann mitteldunkle Hautfarbe
 🫃🏿	schwangerer Mann dunkle Hautfarbe
+🫄	schwangere Person
 🫄🏻	schwangere Person helle Hautfarbe
 🫄🏼	schwangere Person mittelhelle Hautfarbe
 🫄🏽	schwangere Person mittlere Hautfarbe
 🫄🏾	schwangere Person mitteldunkle Hautfarbe
 🫄🏿	schwangere Person dunkle Hautfarbe
+🫅	Person mit Krone
 🫅🏻	Person mit Krone helle Hautfarbe
 🫅🏼	Person mit Krone mittelhelle Hautfarbe
 🫅🏽	Person mit Krone mittlere Hautfarbe
 🫅🏾	Person mit Krone mitteldunkle Hautfarbe
 🫅🏿	Person mit Krone dunkle Hautfarbe
+🫆	Fingerabdruck
+🫈	haariges Wesen
+🫌	Monarchfalter
+🫍	Orca
+🫎	Elch
+🫏	Esel
+🫐	Blaubeeren
+🫑	Paprika
+🫒	Olive
+🫓	Fladenbrot
+🫔	Tamale
+🫕	Fondue
+🫖	Teekanne
+🫗	Flüssigkeit ausgießen
+🫘	Bohnen
+🫙	Einmachglas
+🫚	Ingwer
+🫛	Erbsenschote
+🫜	Wurzelgemüse
+🫝	Saure Gurke
+🫟	Spritzer
+🫠	schmelzendes Gesicht
+🫡	salutierendes Gesicht
+🫢	Gesicht mit offenen Augen und Hand über dem Mund
+🫣	Gesicht mit durch die Finger linsendem Auge
+🫤	Gesicht mit schrägem Mund
+🫥	gestricheltes Gesicht
+🫦	auf Lippe beißen
+🫧	Blasen
+🫨	zitterndes Doppelgesicht
+🫩	Gesicht mit Augenringen
+🫪	verzerrtes Gesicht
+🫫	Zerbrechendes Gesicht
+🫯	Kampfwolke
+🫰	Hand mit gekreuztem Zeigefinger und Daumen
 🫰🏻	Hand mit gekreuztem Zeigefinger und Daumen helle Hautfarbe
 🫰🏼	Hand mit gekreuztem Zeigefinger und Daumen mittelhelle Hautfarbe
 🫰🏽	Hand mit gekreuztem Zeigefinger und Daumen mittlere Hautfarbe
 🫰🏾	Hand mit gekreuztem Zeigefinger und Daumen mitteldunkle Hautfarbe
 🫰🏿	Hand mit gekreuztem Zeigefinger und Daumen dunkle Hautfarbe
+🫱	nach rechts weisende Hand
 🫱🏻	nach rechts weisende Hand helle Hautfarbe
 🫱🏻‍🫲🏼	Handschlag helle Hautfarbe mittelhelle Hautfarbe
 🫱🏻‍🫲🏽	Handschlag helle Hautfarbe mittlere Hautfarbe
@@ -3789,46 +4170,55 @@ $textwords
 🫱🏿‍🫲🏼	Handschlag dunkle Hautfarbe mittelhelle Hautfarbe
 🫱🏿‍🫲🏽	Handschlag dunkle Hautfarbe mittlere Hautfarbe
 🫱🏿‍🫲🏾	Handschlag dunkle Hautfarbe mitteldunkle Hautfarbe
+🫲	nach links weisende Hand
 🫲🏻	nach links weisende Hand helle Hautfarbe
 🫲🏼	nach links weisende Hand mittelhelle Hautfarbe
 🫲🏽	nach links weisende Hand mittlere Hautfarbe
 🫲🏾	nach links weisende Hand mitteldunkle Hautfarbe
 🫲🏿	nach links weisende Hand dunkle Hautfarbe
+🫳	Hand mit Handfläche nach unten
 🫳🏻	Hand mit Handfläche nach unten helle Hautfarbe
 🫳🏼	Hand mit Handfläche nach unten mittelhelle Hautfarbe
 🫳🏽	Hand mit Handfläche nach unten mittlere Hautfarbe
 🫳🏾	Hand mit Handfläche nach unten mitteldunkle Hautfarbe
 🫳🏿	Hand mit Handfläche nach unten dunkle Hautfarbe
+🫴	Hand mit Handfläche nach oben
 🫴🏻	Hand mit Handfläche nach oben helle Hautfarbe
 🫴🏼	Hand mit Handfläche nach oben mittelhelle Hautfarbe
 🫴🏽	Hand mit Handfläche nach oben mittlere Hautfarbe
 🫴🏾	Hand mit Handfläche nach oben mitteldunkle Hautfarbe
 🫴🏿	Hand mit Handfläche nach oben dunkle Hautfarbe
+🫵	auf Betrachter zeigender Zeigefinger
 🫵🏻	auf Betrachter zeigender Zeigefinger helle Hautfarbe
 🫵🏼	auf Betrachter zeigender Zeigefinger mittelhelle Hautfarbe
 🫵🏽	auf Betrachter zeigender Zeigefinger mittlere Hautfarbe
 🫵🏾	auf Betrachter zeigender Zeigefinger mitteldunkle Hautfarbe
 🫵🏿	auf Betrachter zeigender Zeigefinger dunkle Hautfarbe
+🫶	Hände die Herz bilden
 🫶🏻	Hände die Herz bilden helle Hautfarbe
 🫶🏼	Hände die Herz bilden mittelhelle Hautfarbe
 🫶🏽	Hände die Herz bilden mittlere Hautfarbe
 🫶🏾	Hände die Herz bilden mitteldunkle Hautfarbe
 🫶🏿	Hände die Herz bilden dunkle Hautfarbe
+🫷	nach links schiebende Hand
 🫷🏻	nach links schiebende Hand helle Hautfarbe
 🫷🏼	nach links schiebende Hand mittelhelle Hautfarbe
 🫷🏽	nach links schiebende Hand mittlere Hautfarbe
 🫷🏾	nach links schiebende Hand mitteldunkle Hautfarbe
 🫷🏿	nach links schiebende Hand dunkle Hautfarbe
+🫸	nach rechts schiebende Hand
 🫸🏻	nach rechts schiebende Hand helle Hautfarbe
 🫸🏼	nach rechts schiebende Hand mittelhelle Hautfarbe
 🫸🏽	nach rechts schiebende Hand mittlere Hautfarbe
 🫸🏾	nach rechts schiebende Hand mitteldunkle Hautfarbe
 🫸🏿	nach rechts schiebende Hand dunkle Hautfarbe
+🫹	Daumen nach links
 🫹🏻	Daumen nach links helle Hautfarbe
 🫹🏼	Daumen nach links mittelhelle Hautfarbe
 🫹🏽	Daumen nach links mittlere Hautfarbe
 🫹🏾	Daumen nach links mitteldunkle Hautfarbe
 🫹🏿	Daumen nach links dunkle Hautfarbe
+🫺	Daumen nach rechts
 🫺🏻	Daumen nach rechts helle Hautfarbe
 🫺🏼	Daumen nach rechts mittelhelle Hautfarbe
 🫺🏽	Daumen nach rechts mittlere Hautfarbe

@@ -2489,6 +2489,7 @@ $textwords
 🕷	aranha
 🕸	teia de aranha
 🕹	joystick
+🕺	homem dançando
 🕺🏻	homem dançando pele clara
 🕺🏼	homem dançando pele morena clara
 🕺🏽	homem dançando pele morena
@@ -2517,6 +2518,7 @@ $textwords
 🖖🏽	saudação vulcana pele morena
 🖖🏾	saudação vulcana pele morena escura
 🖖🏿	saudação vulcana pele escura
+🖤	coração preto
 🖥	computador de mesa
 🖨	impressora
 🖱	mouse
@@ -2911,6 +2913,17 @@ $textwords
 🛎	sineta
 🛏	cama
 🛐	local de culto
+🛑	sinal de pare
+🛒	carrinho de compras
+🛕	templo hindu
+🛖	cabana
+🛗	elevador
+🛘	deslizamento
+🛙	farol
+🛜	sem fio
+🛝	escorregador
+🛞	roda
+🛟	boia
 🛠	martelo e chave-inglesa
 🛡	escudo
 🛢	barril de óleo
@@ -2922,11 +2935,37 @@ $textwords
 🛬	avião aterrissando
 🛰	satélite
 🛳	cruzeiro
+🛴	patinete
+🛵	scooter
+🛶	canoa
+🛷	trenó
+🛸	disco voador
+🛹	skate
+🛺	automóvel riquixá
+🛻	caminhonete
+🛼	patins de rodas
+🟠	círculo laranja
+🟡	círculo amarelo
+🟢	círculo verde
+🟣	círculo roxo
+🟤	círculo marrom
+🟥	quadrado vermelho
+🟦	quadrado azul
+🟧	quadrado laranja
+🟨	quadrado amarelo
+🟩	quadrado verde
+🟪	quadrado roxo
+🟫	quadrado marrom
+🟰	sinal de igual
+🤌	dedos comprimidos
 🤌🏻	dedos comprimidos pele clara
 🤌🏼	dedos comprimidos pele morena clara
 🤌🏽	dedos comprimidos pele morena
 🤌🏾	dedos comprimidos pele morena escura
 🤌🏿	dedos comprimidos pele escura
+🤍	coração branco
+🤎	coração marrom
+🤏	mão beliscando
 🤏🏻	mão beliscando pele clara
 🤏🏼	mão beliscando pele morena clara
 🤏🏽	mão beliscando pele morena
@@ -2946,41 +2985,55 @@ $textwords
 🤘🏽	saudação do rock pele morena
 🤘🏾	saudação do rock pele morena escura
 🤘🏿	saudação do rock pele escura
+🤙	sinal me liga
 🤙🏻	sinal me liga pele clara
 🤙🏼	sinal me liga pele morena clara
 🤙🏽	sinal me liga pele morena
 🤙🏾	sinal me liga pele morena escura
 🤙🏿	sinal me liga pele escura
+🤚	dorso da mão levantado
 🤚🏻	dorso da mão levantado pele clara
 🤚🏼	dorso da mão levantado pele morena clara
 🤚🏽	dorso da mão levantado pele morena
 🤚🏾	dorso da mão levantado pele morena escura
 🤚🏿	dorso da mão levantado pele escura
+🤛	punho esquerdo
 🤛🏻	punho esquerdo pele clara
 🤛🏼	punho esquerdo pele morena clara
 🤛🏽	punho esquerdo pele morena
 🤛🏾	punho esquerdo pele morena escura
 🤛🏿	punho esquerdo pele escura
+🤜	punho direito
 🤜🏻	punho direito pele clara
 🤜🏼	punho direito pele morena clara
 🤜🏽	punho direito pele morena
 🤜🏾	punho direito pele morena escura
 🤜🏿	punho direito pele escura
+🤝	aperto de mãos
 🤝🏻	aperto de mãos pele clara
 🤝🏼	aperto de mãos pele morena clara
 🤝🏽	aperto de mãos pele morena
 🤝🏾	aperto de mãos pele morena escura
 🤝🏿	aperto de mãos pele escura
+🤞	dedos cruzados
 🤞🏻	dedos cruzados pele clara
 🤞🏼	dedos cruzados pele morena clara
 🤞🏽	dedos cruzados pele morena
 🤞🏾	dedos cruzados pele morena escura
 🤞🏿	dedos cruzados pele escura
+🤟	gesto de te amo
 🤟🏻	gesto de te amo pele clara
 🤟🏼	gesto de te amo pele morena clara
 🤟🏽	gesto de te amo pele morena
 🤟🏾	gesto de te amo pele morena escura
 🤟🏿	gesto de te amo pele escura
+🤠	rosto com chapéu de caubói
+🤡	rosto de palhaço
+🤢	rosto nauseado
+🤣	rolando no chão de rir
+🤤	rosto babando
+🤥	rosto de mentiroso
+🤦	pessoa decepcionada
 🤦‍♀	mulher decepcionada
 🤦‍♂	homem decepcionado
 🤦🏻	pessoa decepcionada pele clara
@@ -2998,31 +3051,46 @@ $textwords
 🤦🏿	pessoa decepcionada pele escura
 🤦🏿‍♀	mulher decepcionada pele escura
 🤦🏿‍♂	homem decepcionado pele escura
+🤧	rosto espirrando
+🤨	rosto com sobrancelha levantada
+🤩	rosto com olhar maravilhado
+🤪	rosto bizarro
+🤫	rosto fazendo sinal de silêncio
+🤬	rosto com símbolos na boca
+🤭	rosto com a mão sobre a boca
+🤮	rosto vomitando
+🤯	cabeça explodindo
+🤰	grávida
 🤰🏻	grávida pele clara
 🤰🏼	grávida pele morena clara
 🤰🏽	grávida pele morena
 🤰🏾	grávida pele morena escura
 🤰🏿	grávida pele escura
+🤱	amamentando
 🤱🏻	amamentando pele clara
 🤱🏼	amamentando pele morena clara
 🤱🏽	amamentando pele morena
 🤱🏾	amamentando pele morena escura
 🤱🏿	amamentando pele escura
+🤲	palmas unidas para cima
 🤲🏻	palmas unidas para cima pele clara
 🤲🏼	palmas unidas para cima pele morena clara
 🤲🏽	palmas unidas para cima pele morena
 🤲🏾	palmas unidas para cima pele morena escura
 🤲🏿	palmas unidas para cima pele escura
+🤳	selfie
 🤳🏻	selfie pele clara
 🤳🏼	selfie pele morena clara
 🤳🏽	selfie pele morena
 🤳🏾	selfie pele morena escura
 🤳🏿	selfie pele escura
+🤴	príncipe
 🤴🏻	príncipe pele clara
 🤴🏼	príncipe pele morena clara
 🤴🏽	príncipe pele morena
 🤴🏾	príncipe pele morena escura
 🤴🏿	príncipe pele escura
+🤵	pessoa de smoking
 🤵‍♀	mulher de smoking
 🤵‍♂	homem de smoking
 🤵🏻	pessoa de smoking pele clara
@@ -3040,11 +3108,13 @@ $textwords
 🤵🏿	pessoa de smoking pele escura
 🤵🏿‍♀	mulher de smoking pele escura
 🤵🏿‍♂	homem de smoking pele escura
+🤶	Mamãe Noel
 🤶🏻	Mamãe Noel pele clara
 🤶🏼	Mamãe Noel pele morena clara
 🤶🏽	Mamãe Noel pele morena
 🤶🏾	Mamãe Noel pele morena escura
 🤶🏿	Mamãe Noel pele escura
+🤷	pessoa dando de ombros
 🤷‍♀	mulher dando de ombros
 🤷‍♂	homem dando de ombros
 🤷🏻	pessoa dando de ombros pele clara
@@ -3062,6 +3132,7 @@ $textwords
 🤷🏿	pessoa dando de ombros pele escura
 🤷🏿‍♀	mulher dando de ombros pele escura
 🤷🏿‍♂	homem dando de ombros pele escura
+🤸	pessoa fazendo estrela
 🤸‍♀	mulher fazendo estrela
 🤸‍♂	homem fazendo estrela
 🤸🏻	pessoa fazendo estrela pele clara
@@ -3079,6 +3150,7 @@ $textwords
 🤸🏿	pessoa fazendo estrela pele escura
 🤸🏿‍♀	mulher fazendo estrela pele escura
 🤸🏿‍♂	homem fazendo estrela pele escura
+🤹	malabarista
 🤹‍♀	mulher malabarista
 🤹‍♂	homem malabarista
 🤹🏻	malabarista pele clara
@@ -3096,6 +3168,8 @@ $textwords
 🤹🏿	malabarista pele escura
 🤹🏿‍♀	mulher malabarista pele escura
 🤹🏿‍♂	homem malabarista pele escura
+🤺	esgrimista
+🤼	pessoas lutando
 🤼‍♀	mulheres lutando
 🤼‍♂	homens lutando
 🤼🏻	pessoas lutando pele clara
@@ -3113,6 +3187,7 @@ $textwords
 🤼🏿	pessoas lutando pele escura
 🤼🏿‍♀	mulheres lutando pele escura
 🤼🏿‍♂	homens lutando pele escura
+🤽	pessoa jogando polo aquático
 🤽‍♀	mulher jogando polo aquático
 🤽‍♂	homem jogando polo aquático
 🤽🏻	pessoa jogando polo aquático pele clara
@@ -3130,6 +3205,7 @@ $textwords
 🤽🏿	pessoa jogando polo aquático pele escura
 🤽🏿‍♀	mulher jogando polo aquático pele escura
 🤽🏿‍♂	homem jogando polo aquático pele escura
+🤾	handebol
 🤾‍♀	jogadora de handebol
 🤾‍♂	jogador de handebol
 🤾🏻	handebol pele clara
@@ -3147,26 +3223,142 @@ $textwords
 🤾🏿	handebol pele escura
 🤾🏿‍♀	jogadora de handebol pele escura
 🤾🏿‍♂	jogador de handebol pele escura
+🤿	máscara de mergulho
+🥀	flor murcha
+🥁	tambor
+🥂	taças brindando
+🥃	copo
+🥄	colher
+🥅	gol
+🥇	medalha de ouro
+🥈	medalha de prata
+🥉	medalha de bronze
+🥊	luva de boxe
+🥋	quimono de artes marciais
+🥌	pedra de curling
+🥍	lacrosse
+🥎	softbol
+🥏	frisbee
+🥐	croissant
+🥑	abacate
+🥒	pepino
+🥓	bacon
+🥔	batata
+🥕	cenoura
+🥖	baguete
+🥗	salada verde
+🥘	caçarola com comida
+🥙	pão recheado
+🥚	ovo
+🥛	copo de leite
+🥜	amendoim
+🥝	kiwi
+🥞	panquecas
+🥟	bolinho asiático
+🥠	biscoito da sorte
+🥡	caixa para viagem
+🥢	hashi
+🥣	tigela com colher
+🥤	copo com canudo
+🥥	coco
+🥦	brócolis
+🥧	torta
+🥨	pretzel
+🥩	corte de carne
+🥪	sanduíche
+🥫	comida enlatada
+🥬	verdura
+🥭	manga
+🥮	bolo lunar
+🥯	bagel
+🥰	rosto sorridente com 3 corações
+🥱	rosto bocejando
+🥲	rosto sorridente com lágrima
+🥳	rosto festivo
+🥴	rosto embriagado
+🥵	rosto fervendo de calor
+🥶	rosto gelado
+🥷	ninja
 🥷🏻	ninja pele clara
 🥷🏼	ninja pele morena clara
 🥷🏽	ninja pele morena
 🥷🏾	ninja pele morena escura
 🥷🏿	ninja pele escura
+🥸	rosto disfarçado
+🥹	rosto segurando as lágrimas
+🥺	rosto implorando
+🥻	sari
+🥼	jaleco
+🥽	óculos de proteção
+🥾	bota de trekking
+🥿	sapatilha
 🦀	caranguejo
 🦁	rosto de leão
 🦂	escorpião
 🦃	peru
 🦄	rosto de unicórnio
+🦅	águia
+🦆	pato
+🦇	morcego
+🦈	tubarão
+🦉	coruja
+🦊	rosto de raposa
+🦋	borboleta
+🦌	cervo
+🦍	gorila
+🦎	lagartixa
+🦏	rinoceronte
+🦐	camarão
+🦑	lula
+🦒	girafa
+🦓	zebra
+🦔	porco-espinho
+🦕	saurópode
+🦖	tiranossauro rex
+🦗	grilo
+🦘	canguru
+🦙	lhama
+🦚	pavão
+🦛	hipopótamo
+🦜	papagaio
+🦝	guaxinim
+🦞	lagosta
+🦟	mosquito
+🦠	micróbio
+🦡	texugo
+🦢	cisne
+🦣	mamute
+🦤	dodô
+🦥	preguiça
+🦦	lontra
+🦧	orangotango
+🦨	gambá
+🦩	flamingo
+🦪	ostra
+🦫	castor
+🦬	bisão
+🦭	foca
+🦮	cão-guia
+🦯	bengala para cegos
+🦰	cabelo vermelho
+🦱	cabelo cacheado
+🦲	careca
+🦳	cabelo branco
+🦴	osso
+🦵	perna
 🦵🏻	perna pele clara
 🦵🏼	perna pele morena clara
 🦵🏽	perna pele morena
 🦵🏾	perna pele morena escura
 🦵🏿	perna pele escura
+🦶	pé
 🦶🏻	pé pele clara
 🦶🏼	pé pele morena clara
 🦶🏽	pé pele morena
 🦶🏾	pé pele morena escura
 🦶🏿	pé pele escura
+🦷	dente
+🦸	super-herói
 🦸‍♀	super-heroína
 🦸‍♂	homem super-herói
 🦸🏻	super-herói pele clara
@@ -3184,6 +3376,7 @@ $textwords
 🦸🏿	super-herói pele escura
 🦸🏿‍♀	super-heroína pele escura
 🦸🏿‍♂	homem super-herói pele escura
+🦹	supervilão
 🦹‍♀	supervilã
 🦹‍♂	homem supervilão
 🦹🏻	supervilão pele clara
@@ -3201,12 +3394,31 @@ $textwords
 🦹🏿	supervilão pele escura
 🦹🏿‍♀	supervilã pele escura
 🦹🏿‍♂	homem supervilão pele escura
+🦺	colete salva-vidas
+🦻	ouvido com aparelho auditivo
 🦻🏻	ouvido com aparelho auditivo pele clara
 🦻🏼	ouvido com aparelho auditivo pele morena clara
 🦻🏽	ouvido com aparelho auditivo pele morena
 🦻🏾	ouvido com aparelho auditivo pele morena escura
 🦻🏿	ouvido com aparelho auditivo pele escura
+🦼	cadeira de rodas motorizada
+🦽	cadeira de rodas manual
+🦾	braço mecânico
+🦿	perna mecânica
 🧀	queijo
+🧁	cupcake
+🧂	sal
+🧃	suco de caixa
+🧄	alho
+🧅	cebola
+🧆	falafel
+🧇	waffle
+🧈	manteiga
+🧉	mate
+🧊	cubo de gelo
+🧋	chá perolado
+🧌	troll
+🧍	pessoa em pé
 🧍‍♀	mulher em pé
 🧍‍♂	homem em pé
 🧍🏻	pessoa em pé pele clara
@@ -3224,6 +3436,7 @@ $textwords
 🧍🏿	pessoa em pé pele escura
 🧍🏿‍♀	mulher em pé pele escura
 🧍🏿‍♂	homem em pé pele escura
+🧎	pessoa ajoelhando
 🧎‍➡	pessoa ajoelhando de frente para a direita
 🧎‍♀	mulher ajoelhando
 🧎‍♀‍➡	mulher ajoelhando de frente para a direita
@@ -3259,6 +3472,7 @@ $textwords
 🧎🏿‍♀‍➡	mulher ajoelhando pele escura e de frente para a direita
 🧎🏿‍♂	homem ajoelhando pele escura
 🧎🏿‍♂‍➡	homem ajoelhando pele escura e de frente para a direita
+🧏	pessoa surda
 🧏‍♀	mulher surda
 🧏‍♂	homem surdo
 🧏🏻	pessoa surda pele clara
@@ -3276,6 +3490,8 @@ $textwords
 🧏🏿	pessoa surda pele escura
 🧏🏿‍♀	mulher surda pele escura
 🧏🏿‍♂	homem surdo pele escura
+🧐	rosto com monóculo
+🧑	pessoa
 🧑‍✈	piloto
 🧑‍⚕	profissional de saúde
 🧑‍⚖	juiz no tribunal
@@ -3565,16 +3781,19 @@ $textwords
 🧑‍🧒	família adulto criança
 🧑‍🧒‍🧒	família adulto criança criança
 🧑‍🩰	bailarina
+🧒	criança
 🧒🏻	criança pele clara
 🧒🏼	criança pele morena clara
 🧒🏽	criança pele morena
 🧒🏾	criança pele morena escura
 🧒🏿	criança pele escura
+🧓	idoso
 🧓🏻	idoso pele clara
 🧓🏼	idoso pele morena clara
 🧓🏽	idoso pele morena
 🧓🏾	idoso pele morena escura
 🧓🏿	idoso pele escura
+🧔	homem barba
 🧔‍♀	mulher barba
 🧔‍♂	homem barbudo
 🧔🏻	homem pele clara e barba
@@ -3592,11 +3811,13 @@ $textwords
 🧔🏿	homem pele escura e barba
 🧔🏿‍♀	mulher pele escura e barba
 🧔🏿‍♂	homem pele escura e barbudo
+🧕	mulher com véu
 🧕🏻	mulher com véu pele clara
 🧕🏼	mulher com véu pele morena clara
 🧕🏽	mulher com véu pele morena
 🧕🏾	mulher com véu pele morena escura
 🧕🏿	mulher com véu pele escura
+🧖	pessoa na sauna
 🧖‍♀	mulher na sauna
 🧖‍♂	homem na sauna
 🧖🏻	pessoa na sauna pele clara
@@ -3614,6 +3835,7 @@ $textwords
 🧖🏿	pessoa na sauna pele escura
 🧖🏿‍♀	mulher na sauna pele escura
 🧖🏿‍♂	homem na sauna pele escura
+🧗	pessoa escalando
 🧗‍♀	mulher escalando
 🧗‍♂	homem escalando
 🧗🏻	pessoa escalando pele clara
@@ -3631,6 +3853,7 @@ $textwords
 🧗🏿	pessoa escalando pele escura
 🧗🏿‍♀	mulher escalando pele escura
 🧗🏿‍♂	homem escalando pele escura
+🧘	pessoa na posição de lótus
 🧘‍♀	mulher na posição de lótus
 🧘‍♂	homem na posição de lótus
 🧘🏻	pessoa na posição de lótus pele clara
@@ -3648,6 +3871,7 @@ $textwords
 🧘🏿	pessoa na posição de lótus pele escura
 🧘🏿‍♀	mulher na posição de lótus pele escura
 🧘🏿‍♂	homem na posição de lótus pele escura
+🧙	mago
 🧙‍♀	maga
 🧙‍♂	homem mago
 🧙🏻	mago pele clara
@@ -3665,6 +3889,7 @@ $textwords
 🧙🏿	mago pele escura
 🧙🏿‍♀	maga pele escura
 🧙🏿‍♂	homem mago pele escura
+🧚	fada
 🧚‍♀	mulher fada
 🧚‍♂	homem fada
 🧚🏻	fada pele clara
@@ -3682,6 +3907,7 @@ $textwords
 🧚🏿	fada pele escura
 🧚🏿‍♀	mulher fada pele escura
 🧚🏿‍♂	homem fada pele escura
+🧛	vampiro
 🧛‍♀	mulher vampira
 🧛‍♂	homem vampiro
 🧛🏻	vampiro pele clara
@@ -3699,6 +3925,7 @@ $textwords
 🧛🏿	vampiro pele escura
 🧛🏿‍♀	mulher vampira pele escura
 🧛🏿‍♂	homem vampiro pele escura
+🧜	pessoa sereia
 🧜‍♀	sereia
 🧜‍♂	sereio
 🧜🏻	pessoa sereia pele clara
@@ -3716,6 +3943,7 @@ $textwords
 🧜🏿	pessoa sereia pele escura
 🧜🏿‍♀	sereia pele escura
 🧜🏿‍♂	sereio pele escura
+🧝	elfo
 🧝‍♀	elfa
 🧝‍♂	elfo homem
 🧝🏻	elfo pele clara
@@ -3733,30 +3961,183 @@ $textwords
 🧝🏿	elfo pele escura
 🧝🏿‍♀	elfa pele escura
 🧝🏿‍♂	elfo homem pele escura
+🧞	gênio
 🧞‍♀	mulher gênio
 🧞‍♂	homem gênio
+🧟	zumbi
 🧟‍♀	mulher zumbi
 🧟‍♂	homem zumbi
+🧠	cérebro
+🧡	coração laranja
+🧢	boné
+🧣	cachecol
+🧤	luvas
+🧥	casaco
+🧦	meias
+🧧	envelope vermelho
+🧨	bombinha
+🧩	quebra-cabeça
+🧪	tubo de ensaio
+🧫	placa de Petri
+🧬	dna
+🧭	bússola
+🧮	ábaco
+🧯	extintor de incêndio
+🧰	caixa de ferramentas
+🧱	tijolo
+🧲	ímã
+🧳	mala
+🧴	frasco de loção
+🧵	carretel
+🧶	novelo
+🧷	alfinete de segurança
+🧸	ursinho de pelúcia
+🧹	vassoura
+🧺	cesta
+🧻	rolo de papel
+🧼	sabonete
+🧽	esponja
+🧾	recibo
+🧿	olho grego
+🩰	sapatilha de balé
+🩱	maiô
+🩲	cueca
+🩳	shorts
+🩴	chinelo
+🩵	coração azul-claro
+🩶	coração cinza
+🩷	coração rosa
+🩸	gota de sangue
+🩹	atadura adesiva
+🩺	estetoscópio
+🩻	raio x
+🩼	muleta
+🪀	ioiô
+🪁	pipa
+🪂	paraquedas
+🪃	bumerangue
+🪄	varinha mágica
+🪅	pinhata
+🪆	boneca russa
+🪇	maracás
+🪈	flauta
+🪉	harpa
+🪊	trombone
+🪋	meteoro
+🪌	borracha
+🪍	rede com cabo
+🪎	baú de tesouro
+🪏	pá
+🪐	planeta com anéis
+🪑	cadeira
+🪒	lâmina
+🪓	machado
+🪔	lâmpada de óleo
+🪕	banjo
+🪖	capacete militar
+🪗	acordeão
+🪘	tambor comprido
+🪙	moeda
+🪚	serrote
+🪛	chave de fenda
+🪜	escada
+🪝	gancho
+🪞	espelho
+🪟	janela
+🪠	desentupidor
+🪡	agulha de costura
+🪢	nó
+🪣	balde
+🪤	ratoeira
+🪥	escova de dentes
+🪦	lápide
+🪧	placa
+🪨	pedra
+🪩	globo de espelhos
+🪪	cartão de identificação
+🪫	pouca bateria
+🪬	hamsá
+🪭	leque dobrável
+🪮	pente de cabelo
+🪯	khanda
+🪰	mosca
+🪱	minhoca
+🪲	besouro
+🪳	barata
+🪴	vaso com planta
+🪵	madeira
+🪶	pena
+🪷	lótus
+🪸	coral
+🪹	ninho vazio
+🪺	ninho com ovos
+🪻	jacinto
+🪼	água-viva
+🪽	asa
+🪾	árvore seca
+🪿	ganso
+🫀	coração humano
+🫁	pulmões
+🫂	pessoas se abraçando
+🫃	homem grávido
 🫃🏻	homem grávido pele clara
 🫃🏼	homem grávido pele morena clara
 🫃🏽	homem grávido pele morena
 🫃🏾	homem grávido pele morena escura
 🫃🏿	homem grávido pele escura
+🫄	pessoa grávida
 🫄🏻	pessoa grávida pele clara
 🫄🏼	pessoa grávida pele morena clara
 🫄🏽	pessoa grávida pele morena
 🫄🏾	pessoa grávida pele morena escura
 🫄🏿	pessoa grávida pele escura
+🫅	pessoa com coroa
 🫅🏻	pessoa com coroa pele clara
 🫅🏼	pessoa com coroa pele morena clara
 🫅🏽	pessoa com coroa pele morena
 🫅🏾	pessoa com coroa pele morena escura
 🫅🏿	pessoa com coroa pele escura
+🫆	impressão digital
+🫈	criatura peluda
+🫌	borboleta-monarca
+🫍	orca
+🫎	alce
+🫏	burro
+🫐	mirtilos
+🫑	pimentão
+🫒	azeitona
+🫓	pão sírio
+🫔	tamale
+🫕	fondue
+🫖	bule
+🫗	derramando líquido
+🫘	feijões
+🫙	jarro
+🫚	gengibre
+🫛	vagem
+🫜	tubérculo
+🫝	picles
+🫟	respingo
+🫠	rosto derretendo
+🫡	rosto saudando
+🫢	rosto com olhos abertos e mão sobre a boca
+🫣	rosto com olho espiando
+🫤	rosto com boca diagonal
+🫥	rosto com linha pontilhada
+🫦	mordendo o lábio
+🫧	bolhas
+🫨	rosto tremendo
+🫩	rosto com olheiras
+🫪	rosto distorcido
+🫫	rosto rachando
+🫯	nuvem de briga
+🫰	mão com dedo indicador e polegar cruzados
 🫰🏻	mão com dedo indicador e polegar cruzados pele clara
 🫰🏼	mão com dedo indicador e polegar cruzados pele morena clara
 🫰🏽	mão com dedo indicador e polegar cruzados pele morena
 🫰🏾	mão com dedo indicador e polegar cruzados pele morena escura
 🫰🏿	mão com dedo indicador e polegar cruzados pele escura
+🫱	mão para a direita
 🫱🏻	mão para a direita pele clara
 🫱🏻‍🫲🏼	aperto de mãos pele clara e pele morena clara
 🫱🏻‍🫲🏽	aperto de mãos pele clara e pele morena
@@ -3782,46 +4163,55 @@ $textwords
 🫱🏿‍🫲🏼	aperto de mãos pele escura e pele morena clara
 🫱🏿‍🫲🏽	aperto de mãos pele escura e pele morena
 🫱🏿‍🫲🏾	aperto de mãos pele escura e pele morena escura
+🫲	mão para a esquerda
 🫲🏻	mão para a esquerda pele clara
 🫲🏼	mão para a esquerda pele morena clara
 🫲🏽	mão para a esquerda pele morena
 🫲🏾	mão para a esquerda pele morena escura
 🫲🏿	mão para a esquerda pele escura
+🫳	mão com a palma para baixo
 🫳🏻	mão com a palma para baixo pele clara
 🫳🏼	mão com a palma para baixo pele morena clara
 🫳🏽	mão com a palma para baixo pele morena
 🫳🏾	mão com a palma para baixo pele morena escura
 🫳🏿	mão com a palma para baixo pele escura
+🫴	mão com a palma para cima
 🫴🏻	mão com a palma para cima pele clara
 🫴🏼	mão com a palma para cima pele morena clara
 🫴🏽	mão com a palma para cima pele morena
 🫴🏾	mão com a palma para cima pele morena escura
 🫴🏿	mão com a palma para cima pele escura
+🫵	indicador apontando para o visualizador
 🫵🏻	indicador apontando para o visualizador pele clara
 🫵🏼	indicador apontando para o visualizador pele morena clara
 🫵🏽	indicador apontando para o visualizador pele morena
 🫵🏾	indicador apontando para o visualizador pele morena escura
 🫵🏿	indicador apontando para o visualizador pele escura
+🫶	mãos de coração
 🫶🏻	mãos de coração pele clara
 🫶🏼	mãos de coração pele morena clara
 🫶🏽	mãos de coração pele morena
 🫶🏾	mãos de coração pele morena escura
 🫶🏿	mãos de coração pele escura
+🫷	mão empurrando para a esquerda
 🫷🏻	mão empurrando para a esquerda pele clara
 🫷🏼	mão empurrando para a esquerda pele morena clara
 🫷🏽	mão empurrando para a esquerda pele morena
 🫷🏾	mão empurrando para a esquerda pele morena escura
 🫷🏿	mão empurrando para a esquerda pele escura
+🫸	mão empurrando para a direita
 🫸🏻	mão empurrando para a direita pele clara
 🫸🏼	mão empurrando para a direita pele morena clara
 🫸🏽	mão empurrando para a direita pele morena
 🫸🏾	mão empurrando para a direita pele morena escura
 🫸🏿	mão empurrando para a direita pele escura
+🫹	sinal de polegar para a esquerda
 🫹🏻	sinal de polegar para a esquerda pele clara
 🫹🏼	sinal de polegar para a esquerda pele morena clara
 🫹🏽	sinal de polegar para a esquerda pele morena
 🫹🏾	sinal de polegar para a esquerda pele morena escura
 🫹🏿	sinal de polegar para a esquerda pele escura
+🫺	sinal de polegar para a direita
 🫺🏻	sinal de polegar para a direita pele clara
 🫺🏼	sinal de polegar para a direita pele morena clara
 🫺🏽	sinal de polegar para a direita pele morena

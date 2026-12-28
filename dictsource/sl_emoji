@@ -17,7 +17,6 @@ $textwords
 ₩	won
 ₰	nemški pfenig
 ₮	mongolski tugrik
-€	evro
 ฿	tajski baht
 ៛	kamboški riel
 ؋	afgani
@@ -2499,6 +2498,7 @@ $textwords
 🕷	pajek
 🕸	pajkova mreža
 🕹	igralna palica
+🕺	plesalec
 🕺🏻	plesalec svetel ten kože
 🕺🏼	plesalec srednje svetel ten kože
 🕺🏽	plesalec srednji ten kože
@@ -2527,6 +2527,7 @@ $textwords
 🖖🏽	vulkanski pozdrav srednji ten kože
 🖖🏾	vulkanski pozdrav srednje temen ten kože
 🖖🏿	vulkanski pozdrav temen ten kože
+🖤	črno srce
 🖥	namizni računalnik
 🖨	tiskalnik
 🖱	računalniška miška
@@ -2921,6 +2922,17 @@ $textwords
 🛎	hotelski zvonec
 🛏	postelja
 🛐	božji hram
+🛑	znak stop
+🛒	nakupovalni voziček
+🛕	hindujski tempelj
+🛖	koča
+🛗	dvigalo
+🛘	zemeljski plaz
+🛙	svetilnik
+🛜	brezžična povezava
+🛝	tobogan
+🛞	avtomobilsko kolo
+🛟	rešilni obroč
 🛠	kladivo in ključ
 🛡	ščit
 🛢	naftni sod
@@ -2932,11 +2944,37 @@ $textwords
 🛬	prihod letala
 🛰	satelit
 🛳	potniška ladja
+🛴	skiro
+🛵	skuter
+🛶	kanu
+🛷	sanke
+🛸	leteči krožnik
+🛹	rolka
+🛺	rikša z motorjem
+🛻	poltovornjak
+🛼	kotalke
+🟠	oranžen krog
+🟡	rumen krog
+🟢	zelen krog
+🟣	škrlaten krog
+🟤	rjav krog
+🟥	rdeč kvadrat
+🟦	moder kvadrat
+🟧	oranžen kvadrat
+🟨	rumen kvadrat
+🟩	zelen kvadrat
+🟪	škrlaten kvadrat
+🟫	rjav kvadrat
+🟰	znak za enakovrednost
+🤌	prsti stisnjeni skupaj
 🤌🏻	prsti stisnjeni skupaj svetel ten kože
 🤌🏼	prsti stisnjeni skupaj srednje svetel ten kože
 🤌🏽	prsti stisnjeni skupaj srednji ten kože
 🤌🏾	prsti stisnjeni skupaj srednje temen ten kože
 🤌🏿	prsti stisnjeni skupaj temen ten kože
+🤍	belo srce
+🤎	rjavo srce
+🤏	roka s ščepcem
 🤏🏻	roka s ščepcem svetel ten kože
 🤏🏼	roka s ščepcem srednje svetel ten kože
 🤏🏽	roka s ščepcem srednji ten kože
@@ -2956,41 +2994,55 @@ $textwords
 🤘🏽	znak za rogove srednji ten kože
 🤘🏾	znak za rogove srednje temen ten kože
 🤘🏿	znak za rogove temen ten kože
+🤙	pokliči me
 🤙🏻	pokliči me svetel ten kože
 🤙🏼	pokliči me srednje svetel ten kože
 🤙🏽	pokliči me srednji ten kože
 🤙🏾	pokliči me srednje temen ten kože
 🤙🏿	pokliči me temen ten kože
+🤚	dvignjena hrbtna stran dlani
 🤚🏻	dvignjena hrbtna stran dlani svetel ten kože
 🤚🏼	dvignjena hrbtna stran dlani srednje svetel ten kože
 🤚🏽	dvignjena hrbtna stran dlani srednji ten kože
 🤚🏾	dvignjena hrbtna stran dlani srednje temen ten kože
 🤚🏿	dvignjena hrbtna stran dlani temen ten kože
+🤛	pest obrnjena levo
 🤛🏻	pest obrnjena levo svetel ten kože
 🤛🏼	pest obrnjena levo srednje svetel ten kože
 🤛🏽	pest obrnjena levo srednji ten kože
 🤛🏾	pest obrnjena levo srednje temen ten kože
 🤛🏿	pest obrnjena levo temen ten kože
+🤜	pest obrnjena desno
 🤜🏻	pest obrnjena desno svetel ten kože
 🤜🏼	pest obrnjena desno srednje svetel ten kože
 🤜🏽	pest obrnjena desno srednji ten kože
 🤜🏾	pest obrnjena desno srednje temen ten kože
 🤜🏿	pest obrnjena desno temen ten kože
+🤝	rokovanje
 🤝🏻	rokovanje svetel ten kože
 🤝🏼	rokovanje srednje svetel ten kože
 🤝🏽	rokovanje srednji ten kože
 🤝🏾	rokovanje srednje temen ten kože
 🤝🏿	rokovanje temen ten kože
+🤞	prekrižani prsti
 🤞🏻	prekrižani prsti svetel ten kože
 🤞🏼	prekrižani prsti srednje svetel ten kože
 🤞🏽	prekrižani prsti srednji ten kože
 🤞🏾	prekrižani prsti srednje temen ten kože
 🤞🏿	prekrižani prsti temen ten kože
+🤟	znak za ljubim te
 🤟🏻	znak za ljubim te svetel ten kože
 🤟🏼	znak za ljubim te srednje svetel ten kože
 🤟🏽	znak za ljubim te srednji ten kože
 🤟🏾	znak za ljubim te srednje temen ten kože
 🤟🏿	znak za ljubim te temen ten kože
+🤠	obraz s kavbojskim klobukom
+🤡	klovnovski obraz
+🤢	obraz ki se počuti slabo
+🤣	krohotanje
+🤤	obraz ki se slini
+🤥	lažnivi obraz
+🤦	oseba z dlanjo na obrazu
 🤦‍♀	ženska ki obraz prekriva z dlanjo
 🤦‍♂	moški ki obraz prekriva z dlanjo
 🤦🏻	oseba z dlanjo na obrazu svetel ten kože
@@ -3008,31 +3060,46 @@ $textwords
 🤦🏿	oseba z dlanjo na obrazu temen ten kože
 🤦🏿‍♀	ženska ki obraz prekriva z dlanjo temen ten kože
 🤦🏿‍♂	moški ki obraz prekriva z dlanjo temen ten kože
+🤧	obraz ki kiha
+🤨	obraz z dvignjenimi obrvmi
+🤩	obraz z očmi v obliki zvezdic
+🤪	nor obraz
+🤫	obraz s prstom čez usta
+🤬	obraz ki kolne
+🤭	obraz z roko čez usta
+🤮	obraz ki bruha
+🤯	eksplozija v glavi
+🤰	nosečnica
 🤰🏻	nosečnica svetel ten kože
 🤰🏼	nosečnica srednje svetel ten kože
 🤰🏽	nosečnica srednji ten kože
 🤰🏾	nosečnica srednje temen ten kože
 🤰🏿	nosečnica temen ten kože
+🤱	dojenje
 🤱🏻	dojenje svetel ten kože
 🤱🏼	dojenje srednje svetel ten kože
 🤱🏽	dojenje srednji ten kože
 🤱🏾	dojenje srednje temen ten kože
 🤱🏿	dojenje temen ten kože
+🤲	dvignjeni odprti dlani
 🤲🏻	dvignjeni odprti dlani svetel ten kože
 🤲🏼	dvignjeni odprti dlani srednje svetel ten kože
 🤲🏽	dvignjeni odprti dlani srednji ten kože
 🤲🏾	dvignjeni odprti dlani srednje temen ten kože
 🤲🏿	dvignjeni odprti dlani temen ten kože
+🤳	selfi
 🤳🏻	selfi svetel ten kože
 🤳🏼	selfi srednje svetel ten kože
 🤳🏽	selfi srednji ten kože
 🤳🏾	selfi srednje temen ten kože
 🤳🏿	selfi temen ten kože
+🤴	princ
 🤴🏻	princ svetel ten kože
 🤴🏼	princ srednje svetel ten kože
 🤴🏽	princ srednji ten kože
 🤴🏾	princ srednje temen ten kože
 🤴🏿	princ temen ten kože
+🤵	oseba v smokingu
 🤵‍♀	ženska v smokingu
 🤵‍♂	moški v smokingu
 🤵🏻	oseba v smokingu svetel ten kože
@@ -3050,11 +3117,13 @@ $textwords
 🤵🏿	oseba v smokingu temen ten kože
 🤵🏿‍♀	ženska v smokingu temen ten kože
 🤵🏿‍♂	moški v smokingu temen ten kože
+🤶	gospa Božiček
 🤶🏻	gospa Božiček svetel ten kože
 🤶🏼	gospa Božiček srednje svetel ten kože
 🤶🏽	gospa Božiček srednji ten kože
 🤶🏾	gospa Božiček srednje temen ten kože
 🤶🏿	gospa Božiček temen ten kože
+🤷	oseba ki skomiga
 🤷‍♀	ženska ki skomiga z rameni
 🤷‍♂	moški ki skomiga z rameni
 🤷🏻	oseba ki skomiga svetel ten kože
@@ -3072,6 +3141,7 @@ $textwords
 🤷🏿	oseba ki skomiga temen ten kože
 🤷🏿‍♀	ženska ki skomiga z rameni temen ten kože
 🤷🏿‍♂	moški ki skomiga z rameni temen ten kože
+🤸	oseba izvaja kolo
 🤸‍♀	ženska ki dela premet vstran
 🤸‍♂	moški ki dela premet vstran
 🤸🏻	oseba izvaja kolo svetel ten kože
@@ -3089,6 +3159,7 @@ $textwords
 🤸🏿	oseba izvaja kolo temen ten kože
 🤸🏿‍♀	ženska ki dela premet vstran temen ten kože
 🤸🏿‍♂	moški ki dela premet vstran temen ten kože
+🤹	žongliranje
 🤹‍♀	žonglerka
 🤹‍♂	žongler
 🤹🏻	žongliranje svetel ten kože
@@ -3106,6 +3177,8 @@ $textwords
 🤹🏿	žongliranje temen ten kože
 🤹🏿‍♀	žonglerka temen ten kože
 🤹🏿‍♂	žongler temen ten kože
+🤺	sabljanje
+🤼	rokoborba
 🤼‍♀	ženska rokoborba
 🤼‍♂	moška rokoborba
 🤼🏻	rokoborba svetel ten kože
@@ -3123,6 +3196,7 @@ $textwords
 🤼🏿	rokoborba temen ten kože
 🤼🏿‍♀	ženska rokoborba temen ten kože
 🤼🏿‍♂	moška rokoborba temen ten kože
+🤽	vaterpolo
 🤽‍♀	ženski vaterpolo
 🤽‍♂	moški vaterpolo
 🤽🏻	vaterpolo svetel ten kože
@@ -3140,6 +3214,7 @@ $textwords
 🤽🏿	vaterpolo temen ten kože
 🤽🏿‍♀	ženski vaterpolo temen ten kože
 🤽🏿‍♂	moški vaterpolo temen ten kože
+🤾	rokomet
 🤾‍♀	rokometašica
 🤾‍♂	rokometaš
 🤾🏻	rokomet svetel ten kože
@@ -3157,26 +3232,142 @@ $textwords
 🤾🏿	rokomet temen ten kože
 🤾🏿‍♀	rokometašica temen ten kože
 🤾🏿‍♂	rokometaš temen ten kože
+🤿	potapljaška maska
+🥀	ovenela roža
+🥁	boben
+🥂	nazdravljanje
+🥃	kozarec žgane pijače
+🥄	žlica
+🥅	gol
+🥇	zlata medalja
+🥈	srebrna medalja
+🥉	bronasta medalja
+🥊	boksarska rokavica
+🥋	kimono za borilne športe
+🥌	curling
+🥍	lacrosse
+🥎	žoga za softball
+🥏	frizbi
+🥐	rogljič
+🥑	avokado
+🥒	kumara
+🥓	slanina
+🥔	krompir
+🥕	korenje
+🥖	bageta
+🥗	zelena solata
+🥘	kozica s hrano
+🥙	kebab
+🥚	jajce
+🥛	kozarec mleka
+🥜	arašidi
+🥝	kivi
+🥞	palačinke
+🥟	cmok
+🥠	piškotek sreče
+🥡	embalaža za hrano
+🥢	jedilne paličice
+🥣	skodelica z žlico
+🥤	kozarec s slamico
+🥥	kokos
+🥦	brokoli
+🥧	pita
+🥨	presta
+🥩	kos mesa
+🥪	sendvič
+🥫	konzervirana hrana
+🥬	listnata zelenjava
+🥭	mango
+🥮	lunina torta
+🥯	bagel
+🥰	smejoči obraz s srčki
+🥱	zehajoč obraz
+🥲	smejoči obraz s solzo
+🥳	praznujoči obraz
+🥴	okajen obraz
+🥵	vroč obraz
+🥶	mrzel obraz
+🥷	nindža
 🥷🏻	nindža svetel ten kože
 🥷🏼	nindža srednje svetel ten kože
 🥷🏽	nindža srednji ten kože
 🥷🏾	nindža srednje temen ten kože
 🥷🏿	nindža temen ten kože
+🥸	maska
+🥹	obraz ki zadržuje jok
+🥺	proseč obraz
+🥻	sari
+🥼	laboratorijska halja
+🥽	zaščitna očala
+🥾	pohodniški čevelj
+🥿	balerinke
 🦀	rakovica
 🦁	lev
 🦂	škorpijon
 🦃	puran
 🦄	samorog
+🦅	orel
+🦆	raca
+🦇	netopir
+🦈	morski pes
+🦉	sova
+🦊	lisica
+🦋	metulj
+🦌	jelen
+🦍	gorila
+🦎	kuščar
+🦏	nosorog
+🦐	morski rakec
+🦑	ligenj
+🦒	žirafa
+🦓	zebra
+🦔	jež
+🦕	zavropod
+🦖	tiranozaver
+🦗	muren
+🦘	kenguru
+🦙	lama
+🦚	pav
+🦛	povodni konj
+🦜	papagaj
+🦝	rakun
+🦞	jastog
+🦟	komar
+🦠	mikrob
+🦡	jazbec
+🦢	labod
+🦣	mamut
+🦤	dodo
+🦥	lenivec
+🦦	vidra
+🦧	orangutan
+🦨	skunk
+🦩	flamingo
+🦪	ostriga
+🦫	bober
+🦬	bizon
+🦭	tjulenj
+🦮	pes vodnik
+🦯	palica za slepe
+🦰	rdeči lasje
+🦱	kodrasti lasje
+🦲	plešast
+🦳	sivi lasje
+🦴	kost
+🦵	noga
 🦵🏻	noga svetel ten kože
 🦵🏼	noga srednje svetel ten kože
 🦵🏽	noga srednji ten kože
 🦵🏾	noga srednje temen ten kože
 🦵🏿	noga temen ten kože
+🦶	stopalo
 🦶🏻	stopalo svetel ten kože
 🦶🏼	stopalo srednje svetel ten kože
 🦶🏽	stopalo srednji ten kože
 🦶🏾	stopalo srednje temen ten kože
 🦶🏿	stopalo temen ten kože
+🦷	zob
+🦸	superjunak/superjunakinja
 🦸‍♀	superjunakinja
 🦸‍♂	superjunak
 🦸🏻	superjunak/superjunakinja svetel ten kože
@@ -3194,6 +3385,7 @@ $textwords
 🦸🏿	superjunak/superjunakinja temen ten kože
 🦸🏿‍♀	superjunakinja temen ten kože
 🦸🏿‍♂	superjunak temen ten kože
+🦹	super negativec
 🦹‍♀	super negativka
 🦹‍♂	moški super negativec
 🦹🏻	super negativec svetel ten kože
@@ -3211,12 +3403,31 @@ $textwords
 🦹🏿	super negativec temen ten kože
 🦹🏿‍♀	super negativka temen ten kože
 🦹🏿‍♂	moški super negativec temen ten kože
+🦺	varnostni jopič
+🦻	uho s slušnim aparatom
 🦻🏻	uho s slušnim aparatom svetel ten kože
 🦻🏼	uho s slušnim aparatom srednje svetel ten kože
 🦻🏽	uho s slušnim aparatom srednji ten kože
 🦻🏾	uho s slušnim aparatom srednje temen ten kože
 🦻🏿	uho s slušnim aparatom temen ten kože
+🦼	motoriziran invalidski voziček
+🦽	ročni invalidski voziček
+🦾	mehanska roka
+🦿	mehanska noga
 🧀	kos sira
+🧁	kolaček
+🧂	sol
+🧃	tetrapak s pijačo
+🧄	česen
+🧅	čebula
+🧆	falafel
+🧇	vafelj
+🧈	maslo
+🧉	mate čaj
+🧊	ledena kocka
+🧋	čaj s kroglicami
+🧌	trol
+🧍	stoječa oseba
 🧍‍♀	stoječa ženska
 🧍‍♂	stoječ moški
 🧍🏻	stoječa oseba svetel ten kože
@@ -3234,6 +3445,7 @@ $textwords
 🧍🏿	stoječa oseba temen ten kože
 🧍🏿‍♀	stoječa ženska temen ten kože
 🧍🏿‍♂	stoječ moški temen ten kože
+🧎	klečeča oseba
 🧎‍➡	klečeča oseba obrnjeno v desno
 🧎‍♀	klečeča ženska
 🧎‍♀‍➡	klečeča ženska obrnjeno v desno
@@ -3269,6 +3481,7 @@ $textwords
 🧎🏿‍♀‍➡	klečeča ženska temen ten kože in obrnjeno v desno
 🧎🏿‍♂	klečeč moški temen ten kože
 🧎🏿‍♂‍➡	klečeč moški temen ten kože in obrnjeno v desno
+🧏	gluha oseba
 🧏‍♀	gluha ženska
 🧏‍♂	gluh moški
 🧏🏻	gluha oseba svetel ten kože
@@ -3286,6 +3499,8 @@ $textwords
 🧏🏿	gluha oseba temen ten kože
 🧏🏿‍♀	gluha ženska temen ten kože
 🧏🏿‍♂	gluh moški temen ten kože
+🧐	obraz z monoklom
+🧑	odrasla oseba
 🧑‍✈	pilot letala
 🧑‍⚕	delavec v zdravstvu
 🧑‍⚖	varuh zakona
@@ -3575,16 +3790,19 @@ $textwords
 🧑‍🧒	družina odrasla oseba otrok
 🧑‍🧒‍🧒	družina odrasla oseba otrok otrok
 🧑‍🩰	baletka
+🧒	otrok
 🧒🏻	otrok svetel ten kože
 🧒🏼	otrok srednje svetel ten kože
 🧒🏽	otrok srednji ten kože
 🧒🏾	otrok srednje temen ten kože
 🧒🏿	otrok temen ten kože
+🧓	starejši odrasli
 🧓🏻	starejši odrasli svetel ten kože
 🧓🏼	starejši odrasli srednje svetel ten kože
 🧓🏽	starejši odrasli srednji ten kože
 🧓🏾	starejši odrasli srednje temen ten kože
 🧓🏿	starejši odrasli temen ten kože
+🧔	oseba brada
 🧔‍♀	ženska brada
 🧔‍♂	moški brada
 🧔🏻	oseba svetel ten kože in brada
@@ -3602,11 +3820,13 @@ $textwords
 🧔🏿	oseba temen ten kože in brada
 🧔🏿‍♀	ženska temen ten kože in brada
 🧔🏿‍♂	moški temen ten kože in brada
+🧕	ženska z naglavno ruto
 🧕🏻	ženska z naglavno ruto svetel ten kože
 🧕🏼	ženska z naglavno ruto srednje svetel ten kože
 🧕🏽	ženska z naglavno ruto srednji ten kože
 🧕🏾	ženska z naglavno ruto srednje temen ten kože
 🧕🏿	ženska z naglavno ruto temen ten kože
+🧖	oseba v parni savni
 🧖‍♀	ženska v parni savni
 🧖‍♂	moški v parni savni
 🧖🏻	oseba v parni savni svetel ten kože
@@ -3624,6 +3844,7 @@ $textwords
 🧖🏿	oseba v parni savni temen ten kože
 🧖🏿‍♀	ženska v parni savni temen ten kože
 🧖🏿‍♂	moški v parni savni temen ten kože
+🧗	oseba ki pleza
 🧗‍♀	plezalka
 🧗‍♂	plezalec
 🧗🏻	oseba ki pleza svetel ten kože
@@ -3641,6 +3862,7 @@ $textwords
 🧗🏿	oseba ki pleza temen ten kože
 🧗🏿‍♀	plezalka temen ten kože
 🧗🏿‍♂	plezalec temen ten kože
+🧘	oseba v lotusovem položaju
 🧘‍♀	ženska v lotusovem položaju
 🧘‍♂	moški v lotusovem položaju
 🧘🏻	oseba v lotusovem položaju svetel ten kože
@@ -3658,6 +3880,7 @@ $textwords
 🧘🏿	oseba v lotusovem položaju temen ten kože
 🧘🏿‍♀	ženska v lotusovem položaju temen ten kože
 🧘🏿‍♂	moški v lotusovem položaju temen ten kože
+🧙	oseba ki čara
 🧙‍♀	čarovnica
 🧙‍♂	čarovnik
 🧙🏻	oseba ki čara svetel ten kože
@@ -3675,6 +3898,7 @@ $textwords
 🧙🏿	oseba ki čara temen ten kože
 🧙🏿‍♀	čarovnica temen ten kože
 🧙🏿‍♂	čarovnik temen ten kože
+🧚	vilinsko bitje
 🧚‍♀	vila
 🧚‍♂	vilinec
 🧚🏻	vilinsko bitje svetel ten kože
@@ -3692,6 +3916,7 @@ $textwords
 🧚🏿	vilinsko bitje temen ten kože
 🧚🏿‍♀	vila temen ten kože
 🧚🏿‍♂	vilinec temen ten kože
+🧛	vampirji
 🧛‍♀	vampirka
 🧛‍♂	vampir
 🧛🏻	vampirji svetel ten kože
@@ -3709,6 +3934,7 @@ $textwords
 🧛🏿	vampirji temen ten kože
 🧛🏿‍♀	vampirka temen ten kože
 🧛🏿‍♂	vampir temen ten kože
+🧜	morska oseba
 🧜‍♀	morska deklica
 🧜‍♂	morski mož
 🧜🏻	morska oseba svetel ten kože
@@ -3726,6 +3952,7 @@ $textwords
 🧜🏿	morska oseba temen ten kože
 🧜🏿‍♀	morska deklica temen ten kože
 🧜🏿‍♂	morski mož temen ten kože
+🧝	škrati
 🧝‍♀	škratovka
 🧝‍♂	škrat
 🧝🏻	škrati svetel ten kože
@@ -3743,30 +3970,183 @@ $textwords
 🧝🏿	škrati temen ten kože
 🧝🏿‍♀	škratovka temen ten kože
 🧝🏿‍♂	škrat temen ten kože
+🧞	duh iz steklenice
 🧞‍♀	ženski duh iz steklenice
 🧞‍♂	moški duh iz steklenice
+🧟	zombi
 🧟‍♀	zombi ženska
 🧟‍♂	zombi moški
+🧠	možgani
+🧡	oranžno srce
+🧢	kapa s ščitom
+🧣	šal
+🧤	rokavice
+🧥	plašč
+🧦	nogavice
+🧧	rdeča ovojnica
+🧨	petarda
+🧩	delček sestavljanke
+🧪	epruveta
+🧫	petrijevka
+🧬	dnk
+🧭	kompas
+🧮	abak
+🧯	gasilni aparat
+🧰	zaboj za orodje
+🧱	opeka
+🧲	magnet
+🧳	prtljaga
+🧴	steklenička losjona
+🧵	sukanec
+🧶	preja
+🧷	varnostna zaponka
+🧸	medvedek
+🧹	metla
+🧺	košara
+🧻	zvitek papirja
+🧼	milo
+🧽	spužva
+🧾	račun
+🧿	amulet zlobno oko
+🩰	baletni čeveljci
+🩱	enodelne kopalke
+🩲	spodnje hlače
+🩳	kratke hlače
+🩴	japonke
+🩵	svetlomodro srce
+🩶	sivo srce
+🩷	rožnato srce
+🩸	kaplja krvi
+🩹	samolepilni obliž
+🩺	stetoskop
+🩻	rentgen
+🩼	bergla
+🪀	jojo
+🪁	zmaj igrača
+🪂	padalo
+🪃	bumerang
+🪄	čarobna palica
+🪅	pinjata
+🪆	babuška
+🪇	marake
+🪈	flavta
+🪉	harfa
+🪊	pozavna
+🪋	meteor
+🪌	radirka
+🪍	mreža z ročajem
+🪎	skrinja z zakladom
+🪏	lopata
+🪐	planet z obročem
+🪑	stol
+🪒	britev
+🪓	sekira
+🪔	oljna lučka
+🪕	bendžo
+🪖	vojaška čelada
+🪗	harmonika
+🪘	visok boben
+🪙	kovanec
+🪚	lisičja žaga
+🪛	izvijač
+🪜	lestev
+🪝	kljuka
+🪞	zrcalo
+🪟	okno
+🪠	odmaševalnik
+🪡	šivanka
+🪢	vozel
+🪣	vedro
+🪤	mišolovka
+🪥	zobna ščetka
+🪦	nagrobnik
+🪧	plakat
+🪨	skala
+🪩	disko krogla
+🪪	osebni dokument
+🪫	skoraj prazna baterija
+🪬	roka Fatime
+🪭	pahljača
+🪮	glavnik za v lase
+🪯	khanda
+🪰	muha
+🪱	črv
+🪲	hrošč
+🪳	ščurek
+🪴	lončnica
+🪵	les
+🪶	pero
+🪷	lotos
+🪸	korala
+🪹	prazno gnezdo
+🪺	gnezdo z jajcema
+🪻	hijacinta
+🪼	meduza
+🪽	krilo
+🪾	drevo brez listja
+🪿	gos
+🫀	človeško srce
+🫁	pljuča
+🫂	osebi ki se objemata
+🫃	noseč moški
 🫃🏻	noseč moški svetel ten kože
 🫃🏼	noseč moški srednje svetel ten kože
 🫃🏽	noseč moški srednji ten kože
 🫃🏾	noseč moški srednje temen ten kože
 🫃🏿	noseč moški temen ten kože
+🫄	noseča oseba
 🫄🏻	noseča oseba svetel ten kože
 🫄🏼	noseča oseba srednje svetel ten kože
 🫄🏽	noseča oseba srednji ten kože
 🫄🏾	noseča oseba srednje temen ten kože
 🫄🏿	noseča oseba temen ten kože
+🫅	oseba s krono
 🫅🏻	oseba s krono svetel ten kože
 🫅🏼	oseba s krono srednje svetel ten kože
 🫅🏽	oseba s krono srednji ten kože
 🫅🏾	oseba s krono srednje temen ten kože
 🫅🏿	oseba s krono temen ten kože
+🫆	prstni odtis
+🫈	kosmato bitje
+🫌	metulj monarh
+🫍	orka
+🫎	los
+🫏	osel
+🫐	borovnice
+🫑	paprika
+🫒	oliva
+🫓	indijski kruh
+🫔	tamale
+🫕	fondi
+🫖	čajnik
+🫗	zlivanje tekočine
+🫘	fižol
+🫙	kozarec za vlaganje
+🫚	korenina ingverja
+🫛	strok graha
+🫜	korenasta zelenjava
+🫝	kisla kumarica
+🫟	packa
+🫠	taleči se obraz
+🫡	salutirajoč obraz
+🫢	obraz z razprtimi očmi in roko pred usti
+🫣	obraz s pogledujočim očesom
+🫤	obraz s poševnimi usti
+🫥	obraz s črtkasto črto
+🫦	grizenje ustnice
+🫧	mehurčki
+🫨	tresoči se obraz
+🫩	obraz s podočnjaki
+🫪	popačen obraz
+🫫	razpočen obraz
+🫯	spor v oblaku
+🫰	roka s prekrižanima kazalcem in palcem
 🫰🏻	roka s prekrižanima kazalcem in palcem svetel ten kože
 🫰🏼	roka s prekrižanima kazalcem in palcem srednje svetel ten kože
 🫰🏽	roka s prekrižanima kazalcem in palcem srednji ten kože
 🫰🏾	roka s prekrižanima kazalcem in palcem srednje temen ten kože
 🫰🏿	roka s prekrižanima kazalcem in palcem temen ten kože
+🫱	roka obrnjena v desno
 🫱🏻	roka obrnjena v desno svetel ten kože
 🫱🏻‍🫲🏼	rokovanje svetel ten kože in srednje svetel ten kože
 🫱🏻‍🫲🏽	rokovanje svetel ten kože in srednji ten kože
@@ -3792,46 +4172,55 @@ $textwords
 🫱🏿‍🫲🏼	rokovanje temen ten kože in srednje svetel ten kože
 🫱🏿‍🫲🏽	rokovanje temen ten kože in srednji ten kože
 🫱🏿‍🫲🏾	rokovanje temen ten kože in srednje temen ten kože
+🫲	roka obrnjena v levo
 🫲🏻	roka obrnjena v levo svetel ten kože
 🫲🏼	roka obrnjena v levo srednje svetel ten kože
 🫲🏽	roka obrnjena v levo srednji ten kože
 🫲🏾	roka obrnjena v levo srednje temen ten kože
 🫲🏿	roka obrnjena v levo temen ten kože
+🫳	roka z dlanjo navzdol
 🫳🏻	roka z dlanjo navzdol svetel ten kože
 🫳🏼	roka z dlanjo navzdol srednje svetel ten kože
 🫳🏽	roka z dlanjo navzdol srednji ten kože
 🫳🏾	roka z dlanjo navzdol srednje temen ten kože
 🫳🏿	roka z dlanjo navzdol temen ten kože
+🫴	roka z dlanjo navzgor
 🫴🏻	roka z dlanjo navzgor svetel ten kože
 🫴🏼	roka z dlanjo navzgor srednje svetel ten kože
 🫴🏽	roka z dlanjo navzgor srednji ten kože
 🫴🏾	roka z dlanjo navzgor srednje temen ten kože
 🫴🏿	roka z dlanjo navzgor temen ten kože
+🫵	kazalec usmerjen v opazovalca
 🫵🏻	kazalec usmerjen v opazovalca svetel ten kože
 🫵🏼	kazalec usmerjen v opazovalca srednje svetel ten kože
 🫵🏽	kazalec usmerjen v opazovalca srednji ten kože
 🫵🏾	kazalec usmerjen v opazovalca srednje temen ten kože
 🫵🏿	kazalec usmerjen v opazovalca temen ten kože
+🫶	roki sklenjeni v obliki srca
 🫶🏻	roki sklenjeni v obliki srca svetel ten kože
 🫶🏼	roki sklenjeni v obliki srca srednje svetel ten kože
 🫶🏽	roki sklenjeni v obliki srca srednji ten kože
 🫶🏾	roki sklenjeni v obliki srca srednje temen ten kože
 🫶🏿	roki sklenjeni v obliki srca temen ten kože
+🫷	dlan ki potiska v levo
 🫷🏻	dlan ki potiska v levo svetel ten kože
 🫷🏼	dlan ki potiska v levo srednje svetel ten kože
 🫷🏽	dlan ki potiska v levo srednji ten kože
 🫷🏾	dlan ki potiska v levo srednje temen ten kože
 🫷🏿	dlan ki potiska v levo temen ten kože
+🫸	dlan ki potiska v desno
 🫸🏻	dlan ki potiska v desno svetel ten kože
 🫸🏼	dlan ki potiska v desno srednje svetel ten kože
 🫸🏽	dlan ki potiska v desno srednji ten kože
 🫸🏾	dlan ki potiska v desno srednje temen ten kože
 🫸🏿	dlan ki potiska v desno temen ten kože
+🫹	znak palca ki kaže v levo
 🫹🏻	znak palca ki kaže v levo svetel ten kože
 🫹🏼	znak palca ki kaže v levo srednje svetel ten kože
 🫹🏽	znak palca ki kaže v levo srednji ten kože
 🫹🏾	znak palca ki kaže v levo srednje temen ten kože
 🫹🏿	znak palca ki kaže v levo temen ten kože
+🫺	znak palca ki kaže v desno
 🫺🏻	znak palca ki kaže v desno svetel ten kože
 🫺🏼	znak palca ki kaže v desno srednje svetel ten kože
 🫺🏽	znak palca ki kaže v desno srednji ten kože

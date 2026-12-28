@@ -16,7 +16,6 @@ $textwords
 ₩	won
 ₰	penny jerman
 ₮	Tugrik Mongolia
-€	euro
 ฿	Baht Thailand
 ៛	Riel Kamboja
 ؋	Afgani Afganistan
@@ -2498,6 +2497,7 @@ $textwords
 🕷	laba-laba
 🕸	jaring laba-laba
 🕹	joystick
+🕺	pria menari
 🕺🏻	pria menari warna kulit cerah
 🕺🏼	pria menari warna kulit cerah-sedang
 🕺🏽	pria menari warna kulit sedang
@@ -2526,6 +2526,7 @@ $textwords
 🖖🏽	salam vulcan warna kulit sedang
 🖖🏾	salam vulcan warna kulit gelap-sedang
 🖖🏿	salam vulcan warna kulit gelap
+🖤	hati hitam
 🖥	komputer desktop
 🖨	printer
 🖱	mouse komputer
@@ -2920,6 +2921,17 @@ $textwords
 🛎	bel meja
 🛏	tempat tidur
 🛐	tempat ibadah
+🛑	rambu stop
+🛒	troli belanja
+🛕	pura
+🛖	pondok
+🛗	elevator
+🛘	longsor
+🛙	mercusuar
+🛜	nirkabel
+🛝	perosotan
+🛞	roda
+🛟	ban pelampung
 🛠	palu dan kunci inggris
 🛡	perisai
 🛢	drum minyak
@@ -2931,11 +2943,37 @@ $textwords
 🛬	pesawat mendarat
 🛰	satelit
 🛳	kapal penumpang
+🛴	otoped
+🛵	motor skuter
+🛶	kano
+🛷	kereta luncur
+🛸	piring terbang
+🛹	papan luncur
+🛺	bajaj
+🛻	truk pikap
+🛼	sepatu roda
+🟠	lingkaran oranye
+🟡	lingkaran kuning
+🟢	lingkaran hijau
+🟣	lingkaran ungu
+🟤	lingkaran cokelat
+🟥	persegi merah
+🟦	persegi biru
+🟧	persegi oranye
+🟨	persegi kuning
+🟩	persegi hijau
+🟪	persegi ungu
+🟫	persegi cokelat
+🟰	tanda sama dengan tebal
+🤌	jari terkuncup
 🤌🏻	jari terkuncup warna kulit cerah
 🤌🏼	jari terkuncup warna kulit cerah-sedang
 🤌🏽	jari terkuncup warna kulit sedang
 🤌🏾	jari terkuncup warna kulit gelap-sedang
 🤌🏿	jari terkuncup warna kulit gelap
+🤍	hati putih
+🤎	hati cokelat
+🤏	tangan menjepit
 🤏🏻	tangan menjepit warna kulit cerah
 🤏🏼	tangan menjepit warna kulit cerah-sedang
 🤏🏽	tangan menjepit warna kulit sedang
@@ -2955,41 +2993,55 @@ $textwords
 🤘🏽	lambang tanduk warna kulit sedang
 🤘🏾	lambang tanduk warna kulit gelap-sedang
 🤘🏿	lambang tanduk warna kulit gelap
+🤙	panggil saya
 🤙🏻	panggil saya warna kulit cerah
 🤙🏼	panggil saya warna kulit cerah-sedang
 🤙🏽	panggil saya warna kulit sedang
 🤙🏾	panggil saya warna kulit gelap-sedang
 🤙🏿	panggil saya warna kulit gelap
+🤚	angkat tangan
 🤚🏻	angkat tangan warna kulit cerah
 🤚🏼	angkat tangan warna kulit cerah-sedang
 🤚🏽	angkat tangan warna kulit sedang
 🤚🏾	angkat tangan warna kulit gelap-sedang
 🤚🏿	angkat tangan warna kulit gelap
+🤛	tinju kiri
 🤛🏻	tinju kiri warna kulit cerah
 🤛🏼	tinju kiri warna kulit cerah-sedang
 🤛🏽	tinju kiri warna kulit sedang
 🤛🏾	tinju kiri warna kulit gelap-sedang
 🤛🏿	tinju kiri warna kulit gelap
+🤜	tinju kanan
 🤜🏻	tinju kanan warna kulit cerah
 🤜🏼	tinju kanan warna kulit cerah-sedang
 🤜🏽	tinju kanan warna kulit sedang
 🤜🏾	tinju kanan warna kulit gelap-sedang
 🤜🏿	tinju kanan warna kulit gelap
+🤝	jabat tangan
 🤝🏻	jabat tangan warna kulit cerah
 🤝🏼	jabat tangan warna kulit cerah-sedang
 🤝🏽	jabat tangan warna kulit sedang
 🤝🏾	jabat tangan warna kulit gelap-sedang
 🤝🏿	jabat tangan warna kulit gelap
+🤞	jari menyilang
 🤞🏻	jari menyilang warna kulit cerah
 🤞🏼	jari menyilang warna kulit cerah-sedang
 🤞🏽	jari menyilang warna kulit sedang
 🤞🏾	jari menyilang warna kulit gelap-sedang
 🤞🏿	jari menyilang warna kulit gelap
+🤟	gerakan sayang kamu
 🤟🏻	gerakan sayang kamu warna kulit cerah
 🤟🏼	gerakan sayang kamu warna kulit cerah-sedang
 🤟🏽	gerakan sayang kamu warna kulit sedang
 🤟🏾	gerakan sayang kamu warna kulit gelap-sedang
 🤟🏿	gerakan sayang kamu warna kulit gelap
+🤠	wajah koboi
+🤡	badut
+🤢	mual
+🤣	tertawa terbahak-bahak
+🤤	ngiler
+🤥	bohong
+🤦	orang tepuk jidat
 🤦‍♀	wanita tepuk jidat
 🤦‍♂	pria tepuk jidat
 🤦🏻	orang tepuk jidat warna kulit cerah
@@ -3007,31 +3059,46 @@ $textwords
 🤦🏿	orang tepuk jidat warna kulit gelap
 🤦🏿‍♀	wanita tepuk jidat warna kulit gelap
 🤦🏿‍♂	pria tepuk jidat warna kulit gelap
+🤧	bersin
+🤨	wajah dengan alis terangkat
+🤩	wajah dengan mata berbentuk bintang
+🤪	wajah konyol
+🤫	wajah menyuruh diam
+🤬	wajah dengan simbol pada mulut
+🤭	wajah dengan tangan menutup mulut
+🤮	wajah muntah
+🤯	kepala meledak
+🤰	wanita hamil
 🤰🏻	wanita hamil warna kulit cerah
 🤰🏼	wanita hamil warna kulit cerah-sedang
 🤰🏽	wanita hamil warna kulit sedang
 🤰🏾	wanita hamil warna kulit gelap-sedang
 🤰🏿	wanita hamil warna kulit gelap
+🤱	menyusui
 🤱🏻	menyusui warna kulit cerah
 🤱🏼	menyusui warna kulit cerah-sedang
 🤱🏽	menyusui warna kulit sedang
 🤱🏾	menyusui warna kulit gelap-sedang
 🤱🏿	menyusui warna kulit gelap
+🤲	tangan diangkat dan dirapatkan bersama
 🤲🏻	tangan diangkat dan dirapatkan bersama warna kulit cerah
 🤲🏼	tangan diangkat dan dirapatkan bersama warna kulit cerah-sedang
 🤲🏽	tangan diangkat dan dirapatkan bersama warna kulit sedang
 🤲🏾	tangan diangkat dan dirapatkan bersama warna kulit gelap-sedang
 🤲🏿	tangan diangkat dan dirapatkan bersama warna kulit gelap
+🤳	selfie
 🤳🏻	selfie warna kulit cerah
 🤳🏼	selfie warna kulit cerah-sedang
 🤳🏽	selfie warna kulit sedang
 🤳🏾	selfie warna kulit gelap-sedang
 🤳🏿	selfie warna kulit gelap
+🤴	pangeran
 🤴🏻	pangeran warna kulit cerah
 🤴🏼	pangeran warna kulit cerah-sedang
 🤴🏽	pangeran warna kulit sedang
 🤴🏾	pangeran warna kulit gelap-sedang
 🤴🏿	pangeran warna kulit gelap
+🤵	orang bertuksedo
 🤵‍♀	wanita bertuksedo
 🤵‍♂	pria dewasa bertuksedo
 🤵🏻	orang bertuksedo warna kulit cerah
@@ -3049,11 +3116,13 @@ $textwords
 🤵🏿	orang bertuksedo warna kulit gelap
 🤵🏿‍♀	wanita bertuksedo warna kulit gelap
 🤵🏿‍♂	pria dewasa bertuksedo warna kulit gelap
+🤶	Nyonya Sinterklas
 🤶🏻	Nyonya Sinterklas warna kulit cerah
 🤶🏼	Nyonya Sinterklas warna kulit cerah-sedang
 🤶🏽	Nyonya Sinterklas warna kulit sedang
 🤶🏾	Nyonya Sinterklas warna kulit gelap-sedang
 🤶🏿	Nyonya Sinterklas warna kulit gelap
+🤷	orang mengangkat bahu
 🤷‍♀	wanita mengangkat bahu
 🤷‍♂	pria mengangkat bahu
 🤷🏻	orang mengangkat bahu warna kulit cerah
@@ -3071,6 +3140,7 @@ $textwords
 🤷🏿	orang mengangkat bahu warna kulit gelap
 🤷🏿‍♀	wanita mengangkat bahu warna kulit gelap
 🤷🏿‍♂	pria mengangkat bahu warna kulit gelap
+🤸	orang melakukan gerakan meroda
 🤸‍♀	wanita melakukan gerakan meroda
 🤸‍♂	pria melakukan gerakan meroda
 🤸🏻	orang melakukan gerakan meroda warna kulit cerah
@@ -3088,6 +3158,7 @@ $textwords
 🤸🏿	orang melakukan gerakan meroda warna kulit gelap
 🤸🏿‍♀	wanita melakukan gerakan meroda warna kulit gelap
 🤸🏿‍♂	pria melakukan gerakan meroda warna kulit gelap
+🤹	orang melempar
 🤹‍♀	wanita melempar
 🤹‍♂	pria melempar
 🤹🏻	orang melempar warna kulit cerah
@@ -3105,6 +3176,8 @@ $textwords
 🤹🏿	orang melempar warna kulit gelap
 🤹🏿‍♀	wanita melempar warna kulit gelap
 🤹🏿‍♂	pria melempar warna kulit gelap
+🤺	orang berolahraga anggar
+🤼	orang bergulat
 🤼‍♀	wanita bergulat
 🤼‍♂	pria bergulat
 🤼🏻	orang bergulat warna kulit cerah
@@ -3122,6 +3195,7 @@ $textwords
 🤼🏿	orang bergulat warna kulit gelap
 🤼🏿‍♀	wanita bergulat warna kulit gelap
 🤼🏿‍♂	pria bergulat warna kulit gelap
+🤽	orang bermain polo air
 🤽‍♀	wanita bermain polo air
 🤽‍♂	pria bermain polo air
 🤽🏻	orang bermain polo air warna kulit cerah
@@ -3139,6 +3213,7 @@ $textwords
 🤽🏿	orang bermain polo air warna kulit gelap
 🤽🏿‍♀	wanita bermain polo air warna kulit gelap
 🤽🏿‍♂	pria bermain polo air warna kulit gelap
+🤾	orang bermain bola tangan
 🤾‍♀	wanita bermain bola tangan
 🤾‍♂	pria bermain bola tangan
 🤾🏻	orang bermain bola tangan warna kulit cerah
@@ -3156,26 +3231,142 @@ $textwords
 🤾🏿	orang bermain bola tangan warna kulit gelap
 🤾🏿‍♀	wanita bermain bola tangan warna kulit gelap
 🤾🏿‍♂	pria bermain bola tangan warna kulit gelap
+🤿	kacamata selam
+🥀	bunga layu
+🥁	drum
+🥂	mendentingkan gelas
+🥃	gelas tumbler
+🥄	sendok
+🥅	gawang
+🥇	medali emas
+🥈	medali perak
+🥉	medali perunggu
+🥊	sarung tinju
+🥋	seragam beladiri
+🥌	batu curling
+🥍	lacrosse
+🥎	sofbol
+🥏	lempar cakram
+🥐	croissant
+🥑	alpukat
+🥒	ketimun
+🥓	babi asap
+🥔	kentang
+🥕	wortel
+🥖	roti baguette
+🥗	salad hijau
+🥘	wajan dangkal
+🥙	roti tawar isi
+🥚	telur
+🥛	gelas susu
+🥜	kacang tanah
+🥝	buah kiwi
+🥞	panekuk
+🥟	dumpling
+🥠	kue keberuntungan
+🥡	kotak makanan
+🥢	sumpit
+🥣	mangkuk dengan sendok
+🥤	cangkir dengan sedotan
+🥥	kelapa
+🥦	brokoli
+🥧	pai
+🥨	pretzel
+🥩	potongan daging
+🥪	roti lapis
+🥫	makanan kaleng
+🥬	selada hijau
+🥭	mangga
+🥮	kue bulan
+🥯	bagel
+🥰	wajah tersenyum dengan 3 hati
+🥱	wajah menguap
+🥲	wajah tersenyum dengan air mata
+🥳	wajah pesta
+🥴	wajah pusing karena mabuk
+🥵	wajah kepanasan
+🥶	wajah kedinginan
+🥷	ninja
 🥷🏻	ninja warna kulit cerah
 🥷🏼	ninja warna kulit cerah-sedang
 🥷🏽	ninja warna kulit sedang
 🥷🏾	ninja warna kulit gelap-sedang
 🥷🏿	ninja warna kulit gelap
+🥸	wajah menyamar
+🥹	wajah menahan air mata
+🥺	wajah memelas
+🥻	sari
+🥼	jas laboratorium
+🥽	kacamata renang
+🥾	sepatu boot untuk mendaki
+🥿	sepatu flat
 🦀	kepiting
 🦁	singa
 🦂	kalajengking
 🦃	kalkun
 🦄	unicorn
+🦅	elang
+🦆	bebek
+🦇	kelelawar
+🦈	hiu
+🦉	burung hantu
+🦊	rubah
+🦋	kupu-kupu
+🦌	rusa
+🦍	gorila
+🦎	kadal
+🦏	badak
+🦐	udang
+🦑	cumi-cumi
+🦒	jerapah
+🦓	zebra
+🦔	landak
+🦕	sauropod
+🦖	T-Rex
+🦗	jangkrik
+🦘	kanguru
+🦙	llama
+🦚	merak
+🦛	kuda nil
+🦜	nuri
+🦝	rakun
+🦞	lobster
+🦟	nyamuk
+🦠	mikroba
+🦡	musang
+🦢	angsa leher panjang
+🦣	mamut
+🦤	dodo
+🦥	kungkang
+🦦	berang-berang
+🦧	orangutan
+🦨	sigung
+🦩	flamingo
+🦪	tiram
+🦫	biwara
+🦬	bison
+🦭	anjing laut
+🦮	anjing pemandu
+🦯	tongkat tunanetra
+🦰	rambut merah
+🦱	rambut keriting
+🦲	gundul
+🦳	rambut putih
+🦴	tulang
+🦵	tungkai
 🦵🏻	tungkai warna kulit cerah
 🦵🏼	tungkai warna kulit cerah-sedang
 🦵🏽	tungkai warna kulit sedang
 🦵🏾	tungkai warna kulit gelap-sedang
 🦵🏿	tungkai warna kulit gelap
+🦶	telapak kaki
 🦶🏻	telapak kaki warna kulit cerah
 🦶🏼	telapak kaki warna kulit cerah-sedang
 🦶🏽	telapak kaki warna kulit sedang
 🦶🏾	telapak kaki warna kulit gelap-sedang
 🦶🏿	telapak kaki warna kulit gelap
+🦷	gigi
+🦸	pahlawan super
 🦸‍♀	pahlawan super wanita
 🦸‍♂	pahlawan super pria
 🦸🏻	pahlawan super warna kulit cerah
@@ -3193,6 +3384,7 @@ $textwords
 🦸🏿	pahlawan super warna kulit gelap
 🦸🏿‍♀	pahlawan super wanita warna kulit gelap
 🦸🏿‍♂	pahlawan super pria warna kulit gelap
+🦹	penjahat super
 🦹‍♀	penjahat super wanita
 🦹‍♂	penjahat super pria
 🦹🏻	penjahat super warna kulit cerah
@@ -3210,12 +3402,31 @@ $textwords
 🦹🏿	penjahat super warna kulit gelap
 🦹🏿‍♀	penjahat super wanita warna kulit gelap
 🦹🏿‍♂	penjahat super pria warna kulit gelap
+🦺	rompi pengaman
+🦻	telinga dengan alat bantu dengar
 🦻🏻	telinga dengan alat bantu dengar warna kulit cerah
 🦻🏼	telinga dengan alat bantu dengar warna kulit cerah-sedang
 🦻🏽	telinga dengan alat bantu dengar warna kulit sedang
 🦻🏾	telinga dengan alat bantu dengar warna kulit gelap-sedang
 🦻🏿	telinga dengan alat bantu dengar warna kulit gelap
+🦼	kursi roda bermotor
+🦽	kursi roda manual
+🦾	lengan robot
+🦿	tungkai robot
 🧀	irisan keju
+🧁	kue mangkuk
+🧂	garam
+🧃	kotak minuman
+🧄	bawang putih
+🧅	bawang bombay
+🧆	falafel
+🧇	wafel
+🧈	mentega
+🧉	teh mate
+🧊	es batu
+🧋	teh bubble
+🧌	raksasa
+🧍	orang berdiri
 🧍‍♀	wanita berdiri
 🧍‍♂	pria berdiri
 🧍🏻	orang berdiri warna kulit cerah
@@ -3233,6 +3444,7 @@ $textwords
 🧍🏿	orang berdiri warna kulit gelap
 🧍🏿‍♀	wanita berdiri warna kulit gelap
 🧍🏿‍♂	pria berdiri warna kulit gelap
+🧎	orang berlutut
 🧎‍➡	orang berlutut menghadap kanan
 🧎‍♀	wanita berlutut
 🧎‍♀‍➡	wanita berlutut menghadap kanan
@@ -3268,6 +3480,7 @@ $textwords
 🧎🏿‍♀‍➡	wanita berlutut warna kulit gelap menghadap kanan
 🧎🏿‍♂	pria berlutut warna kulit gelap
 🧎🏿‍♂‍➡	pria berlutut warna kulit gelap menghadap kanan
+🧏	orang tuli
 🧏‍♀	wanita tuli
 🧏‍♂	pria tuli
 🧏🏻	orang tuli warna kulit cerah
@@ -3285,6 +3498,8 @@ $textwords
 🧏🏿	orang tuli warna kulit gelap
 🧏🏿‍♀	wanita tuli warna kulit gelap
 🧏🏿‍♂	pria tuli warna kulit gelap
+🧐	wajah dengan monokel
+🧑	dewasa
 🧑‍✈	pilot
 🧑‍⚕	petugas kesehatan
 🧑‍⚖	hakim
@@ -3574,16 +3789,19 @@ $textwords
 🧑‍🧒	keluarga orang dewasa anak
 🧑‍🧒‍🧒	keluarga orang dewasa anak anak
 🧑‍🩰	penari balet
+🧒	anak
 🧒🏻	anak warna kulit cerah
 🧒🏼	anak warna kulit cerah-sedang
 🧒🏽	anak warna kulit sedang
 🧒🏾	anak warna kulit gelap-sedang
 🧒🏿	anak warna kulit gelap
+🧓	lanjut usia
 🧓🏻	lanjut usia warna kulit cerah
 🧓🏼	lanjut usia warna kulit cerah-sedang
 🧓🏽	lanjut usia warna kulit sedang
 🧓🏾	lanjut usia warna kulit gelap-sedang
 🧓🏿	lanjut usia warna kulit gelap
+🧔	orang janggut
 🧔‍♀	wanita janggut
 🧔‍♂	pria janggut
 🧔🏻	orang warna kulit cerah janggut
@@ -3601,11 +3819,13 @@ $textwords
 🧔🏿	orang warna kulit gelap janggut
 🧔🏿‍♀	wanita warna kulit gelap janggut
 🧔🏿‍♂	pria warna kulit gelap janggut
+🧕	wanita dengan kerudung
 🧕🏻	wanita dengan kerudung warna kulit cerah
 🧕🏼	wanita dengan kerudung warna kulit cerah-sedang
 🧕🏽	wanita dengan kerudung warna kulit sedang
 🧕🏾	wanita dengan kerudung warna kulit gelap-sedang
 🧕🏿	wanita dengan kerudung warna kulit gelap
+🧖	orang di ruangan beruap
 🧖‍♀	wanita di ruangan beruap
 🧖‍♂	pria di ruangan beruap
 🧖🏻	orang di ruangan beruap warna kulit cerah
@@ -3623,6 +3843,7 @@ $textwords
 🧖🏿	orang di ruangan beruap warna kulit gelap
 🧖🏿‍♀	wanita di ruangan beruap warna kulit gelap
 🧖🏿‍♂	pria di ruangan beruap warna kulit gelap
+🧗	orang memanjat
 🧗‍♀	wanita memanjat
 🧗‍♂	pria memanjat
 🧗🏻	orang memanjat warna kulit cerah
@@ -3640,6 +3861,7 @@ $textwords
 🧗🏿	orang memanjat warna kulit gelap
 🧗🏿‍♀	wanita memanjat warna kulit gelap
 🧗🏿‍♂	pria memanjat warna kulit gelap
+🧘	orang dalam posisi teratai
 🧘‍♀	wanita dalam posisi teratai
 🧘‍♂	pria dalam posisi teratai
 🧘🏻	orang dalam posisi teratai warna kulit cerah
@@ -3657,6 +3879,7 @@ $textwords
 🧘🏿	orang dalam posisi teratai warna kulit gelap
 🧘🏿‍♀	wanita dalam posisi teratai warna kulit gelap
 🧘🏿‍♂	pria dalam posisi teratai warna kulit gelap
+🧙	magi
 🧙‍♀	magi wanita
 🧙‍♂	magi pria
 🧙🏻	magi warna kulit cerah
@@ -3674,6 +3897,7 @@ $textwords
 🧙🏿	magi warna kulit gelap
 🧙🏿‍♀	magi wanita warna kulit gelap
 🧙🏿‍♂	magi pria warna kulit gelap
+🧚	peri
 🧚‍♀	peri wanita
 🧚‍♂	peri pria
 🧚🏻	peri warna kulit cerah
@@ -3691,6 +3915,7 @@ $textwords
 🧚🏿	peri warna kulit gelap
 🧚🏿‍♀	peri wanita warna kulit gelap
 🧚🏿‍♂	peri pria warna kulit gelap
+🧛	vampir
 🧛‍♀	vampir wanita
 🧛‍♂	vampir pria
 🧛🏻	vampir warna kulit cerah
@@ -3708,6 +3933,7 @@ $textwords
 🧛🏿	vampir warna kulit gelap
 🧛🏿‍♀	vampir wanita warna kulit gelap
 🧛🏿‍♂	vampir pria warna kulit gelap
+🧜	orang duyung
 🧜‍♀	putri duyung
 🧜‍♂	pria duyung
 🧜🏻	orang duyung warna kulit cerah
@@ -3725,6 +3951,7 @@ $textwords
 🧜🏿	orang duyung warna kulit gelap
 🧜🏿‍♀	putri duyung warna kulit gelap
 🧜🏿‍♂	pria duyung warna kulit gelap
+🧝	kurcaci
 🧝‍♀	kurcaci wanita
 🧝‍♂	kurcaci pria
 🧝🏻	kurcaci warna kulit cerah
@@ -3742,30 +3969,183 @@ $textwords
 🧝🏿	kurcaci warna kulit gelap
 🧝🏿‍♀	kurcaci wanita warna kulit gelap
 🧝🏿‍♂	kurcaci pria warna kulit gelap
+🧞	jin
 🧞‍♀	jin wanita
 🧞‍♂	jin pria
+🧟	zombi
 🧟‍♀	zombi wanita
 🧟‍♂	zombi pria
+🧠	otak
+🧡	hati oranye
+🧢	topi berlidah
+🧣	syal
+🧤	sarung tangan
+🧥	mantel
+🧦	kaus kaki
+🧧	amplop merah
+🧨	petasan
+🧩	keping puzzle
+🧪	tabung uji
+🧫	cawan petri
+🧬	dna
+🧭	kompas
+🧮	sempoa
+🧯	alat pemadam api ringan
+🧰	kotak perkakas
+🧱	batu bata
+🧲	magnet
+🧳	koper
+🧴	botol losion
+🧵	benang
+🧶	gulungan benang
+🧷	peniti
+🧸	boneka beruang
+🧹	sapu
+🧺	keranjang
+🧻	gulungan kertas
+🧼	sabun
+🧽	spons
+🧾	kuitansi
+🧿	jimat nazar
+🩰	sepatu balet
+🩱	pakaian renang one-piece
+🩲	celana renang
+🩳	celana pendek
+🩴	sandal jepit
+🩵	hati biru muda
+🩶	hati abu-abu
+🩷	hati merah muda
+🩸	tetesan darah
+🩹	plester luka
+🩺	stetoskop
+🩻	sinar-x
+🩼	kruk
+🪀	yo-yo
+🪁	layang-layang
+🪂	parasut
+🪃	bumerang
+🪄	tongkat ajaib
+🪅	pinata
+🪆	boneka bersarang
+🪇	marakas
+🪈	seruling
+🪉	harpa
+🪊	trombon
+🪋	meteor
+🪌	penghapus
+🪍	jaring dengan gagang
+🪎	peti harta karun
+🪏	sekop
+🪐	planet bercincin
+🪑	bangku
+🪒	pisau cukur
+🪓	kapak
+🪔	lampu diya
+🪕	banjo
+🪖	helm tentara
+🪗	akordeon
+🪘	gendang
+🪙	koin
+🪚	gergaji kayu
+🪛	obeng
+🪜	tangga
+🪝	kait
+🪞	cermin
+🪟	jendela
+🪠	penyedot wc
+🪡	jarum jahit
+🪢	simpul
+🪣	ember
+🪤	perangkap tikus
+🪥	sikat gigi
+🪦	batu nisan
+🪧	plakat
+🪨	batu
+🪩	bola disko
+🪪	kartu identitas
+🪫	baterai lemah
+🪬	hamsa
+🪭	kipas tangan lipat
+🪮	sisir garpu
+🪯	khanda
+🪰	lalat
+🪱	cacing
+🪲	kumbang
+🪳	kecoak
+🪴	tanaman pot
+🪵	kayu
+🪶	bulu
+🪷	teratai
+🪸	terumbu karang
+🪹	sarang burung kosong
+🪺	sarang dengan telur
+🪻	hyacinthus
+🪼	ubur-ubur
+🪽	sayap
+🪾	pohon tanpa daun
+🪿	angsa leher pendek
+🫀	organ jantung
+🫁	paru-paru
+🫂	orang berpelukan
+🫃	pria hamil
 🫃🏻	pria hamil warna kulit cerah
 🫃🏼	pria hamil warna kulit cerah-sedang
 🫃🏽	pria hamil warna kulit sedang
 🫃🏾	pria hamil warna kulit gelap-sedang
 🫃🏿	pria hamil warna kulit gelap
+🫄	orang hamil
 🫄🏻	orang hamil warna kulit cerah
 🫄🏼	orang hamil warna kulit cerah-sedang
 🫄🏽	orang hamil warna kulit sedang
 🫄🏾	orang hamil warna kulit gelap-sedang
 🫄🏿	orang hamil warna kulit gelap
+🫅	orang mengenakan mahkota
 🫅🏻	orang mengenakan mahkota warna kulit cerah
 🫅🏼	orang mengenakan mahkota warna kulit cerah-sedang
 🫅🏽	orang mengenakan mahkota warna kulit sedang
 🫅🏾	orang mengenakan mahkota warna kulit gelap-sedang
 🫅🏿	orang mengenakan mahkota warna kulit gelap
+🫆	sidik jari
+🫈	makhluk berbulu
+🫌	kupu-kupu raja
+🫍	orca
+🫎	rusa besar
+🫏	keledai
+🫐	blueberry
+🫑	paprika
+🫒	zaitun
+🫓	roti pipih
+🫔	tamale
+🫕	fondue
+🫖	teko
+🫗	menuang cairan
+🫘	kacang merah
+🫙	toples
+🫚	akar jahe
+🫛	kacang polong
+🫜	sayuran umbi
+🫝	acar ketimun
+🫟	percikan
+🫠	wajah meleleh
+🫡	wajah memberi hormat
+🫢	wajah dengan mata terbuka dan tangan menutupi mulut
+🫣	wajah dengan mata mengintip
+🫤	wajah dengan mulut diagonal
+🫥	wajah dengan garis titik-titik
+🫦	menggigit bibir
+🫧	gelembung
+🫨	wajah gemetar
+🫩	wajah dengan kantung mata
+🫪	wajah syok
+🫫	wajah retak
+🫯	awan duel
+🫰	tangan dengan jari telunjuk dan ibu jari menyilang
 🫰🏻	tangan dengan jari telunjuk dan ibu jari menyilang warna kulit cerah
 🫰🏼	tangan dengan jari telunjuk dan ibu jari menyilang warna kulit cerah-sedang
 🫰🏽	tangan dengan jari telunjuk dan ibu jari menyilang warna kulit sedang
 🫰🏾	tangan dengan jari telunjuk dan ibu jari menyilang warna kulit gelap-sedang
 🫰🏿	tangan dengan jari telunjuk dan ibu jari menyilang warna kulit gelap
+🫱	tangan menghadap kanan
 🫱🏻	tangan menghadap kanan warna kulit cerah
 🫱🏻‍🫲🏼	jabat tangan warna kulit cerah warna kulit cerah-sedang
 🫱🏻‍🫲🏽	jabat tangan warna kulit cerah warna kulit sedang
@@ -3791,46 +4171,55 @@ $textwords
 🫱🏿‍🫲🏼	jabat tangan warna kulit gelap warna kulit cerah-sedang
 🫱🏿‍🫲🏽	jabat tangan warna kulit gelap warna kulit sedang
 🫱🏿‍🫲🏾	jabat tangan warna kulit gelap warna kulit gelap-sedang
+🫲	tangan menghadap kiri
 🫲🏻	tangan menghadap kiri warna kulit cerah
 🫲🏼	tangan menghadap kiri warna kulit cerah-sedang
 🫲🏽	tangan menghadap kiri warna kulit sedang
 🫲🏾	tangan menghadap kiri warna kulit gelap-sedang
 🫲🏿	tangan menghadap kiri warna kulit gelap
+🫳	telapak tangan menghadap ke bawah
 🫳🏻	telapak tangan menghadap ke bawah warna kulit cerah
 🫳🏼	telapak tangan menghadap ke bawah warna kulit cerah-sedang
 🫳🏽	telapak tangan menghadap ke bawah warna kulit sedang
 🫳🏾	telapak tangan menghadap ke bawah warna kulit gelap-sedang
 🫳🏿	telapak tangan menghadap ke bawah warna kulit gelap
+🫴	telapak tangan menghadap ke atas
 🫴🏻	telapak tangan menghadap ke atas warna kulit cerah
 🫴🏼	telapak tangan menghadap ke atas warna kulit cerah-sedang
 🫴🏽	telapak tangan menghadap ke atas warna kulit sedang
 🫴🏾	telapak tangan menghadap ke atas warna kulit gelap-sedang
 🫴🏿	telapak tangan menghadap ke atas warna kulit gelap
+🫵	jari telunjuk menunjuk penonton
 🫵🏻	jari telunjuk menunjuk penonton warna kulit cerah
 🫵🏼	jari telunjuk menunjuk penonton warna kulit cerah-sedang
 🫵🏽	jari telunjuk menunjuk penonton warna kulit sedang
 🫵🏾	jari telunjuk menunjuk penonton warna kulit gelap-sedang
 🫵🏿	jari telunjuk menunjuk penonton warna kulit gelap
+🫶	tangan membentuk hati
 🫶🏻	tangan membentuk hati warna kulit cerah
 🫶🏼	tangan membentuk hati warna kulit cerah-sedang
 🫶🏽	tangan membentuk hati warna kulit sedang
 🫶🏾	tangan membentuk hati warna kulit gelap-sedang
 🫶🏿	tangan membentuk hati warna kulit gelap
+🫷	tangan mendorong ke kiri
 🫷🏻	tangan mendorong ke kiri warna kulit cerah
 🫷🏼	tangan mendorong ke kiri warna kulit cerah-sedang
 🫷🏽	tangan mendorong ke kiri warna kulit sedang
 🫷🏾	tangan mendorong ke kiri warna kulit gelap-sedang
 🫷🏿	tangan mendorong ke kiri warna kulit gelap
+🫸	tangan mendorong ke kanan
 🫸🏻	tangan mendorong ke kanan warna kulit cerah
 🫸🏼	tangan mendorong ke kanan warna kulit cerah-sedang
 🫸🏽	tangan mendorong ke kanan warna kulit sedang
 🫸🏾	tangan mendorong ke kanan warna kulit gelap-sedang
 🫸🏿	tangan mendorong ke kanan warna kulit gelap
+🫹	isyarat jempol ke kiri
 🫹🏻	isyarat jempol ke kiri warna kulit cerah
 🫹🏼	isyarat jempol ke kiri warna kulit cerah-sedang
 🫹🏽	isyarat jempol ke kiri warna kulit sedang
 🫹🏾	isyarat jempol ke kiri warna kulit gelap-sedang
 🫹🏿	isyarat jempol ke kiri warna kulit gelap
+🫺	isyarat jempol ke kanan
 🫺🏻	isyarat jempol ke kanan warna kulit cerah
 🫺🏼	isyarat jempol ke kanan warna kulit cerah-sedang
 🫺🏽	isyarat jempol ke kanan warna kulit sedang
