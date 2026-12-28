@@ -1,0 +1,79 @@
+Sučelje eSpeak DS9: prijedlog (2026-12-28)
+
+Za pregled i odluke (Gordan).
+
+
+1. ŠTO JE TO
+
+Jedan mali program, radni naziv "eSpeak DS9 postavke", koji se instalira uz glas. Tehnologija po zajedničkim pravilima: C# na .NET Frameworku 4.8, pravi Win32 dijalozi (ne WinForms), sve tipkovnicom, provjereno s JAWS-om i NVDA-om. Tekstovi na hrvatskom i engleskom, iz jezičnih datoteka.
+
+Ima dva dijela (dvije kartice ili dva prozora):
+A) Postavke glasa
+B) Varijante: izrada i uređivanje glasova u realnom vremenu
+
+
+2. A) POSTAVKE GLASA
+
+Ono što smo usput dogovorili da ide u postavke, plus nekoliko stvari koje je dobro moći isključiti:
+
+- Prebacivanje jezika (riječ sa ß njemačkim glasom, gruzijski gruzijskim...). Kvačica, zadano isključeno.
+- Emojiji i simboli: čitaj nazive (zadano uključeno).
+- Brojanje ponavljanja emojija ("tri lice sa suzama"): uključeno.
+- Ukrasna slova kao obična: uključeno.
+- "Ikona" za znakove ikona: uključeno.
+
+Postavke vrijede za korisnika (HKCU) i glas ih čita pri svakom izgovoru, pa promjena djeluje odmah, bez ponovnog pokretanja čitača.
+
+PITANJE A1: želiš li ove četiri kvačice za emojije i slično, ili je dovoljno samo prebacivanje jezika? (Moj prijedlog: sve, jer su jeftine, a netko će htjeti isključiti npr. brojanje.)
+
+
+3. B) VARIJANTE
+
+eSpeak varijanta je mala tekstualna datoteka s parametrima zvuka (tako su nastale i Michael, Alex i ostale iz NVDA-a). Program bi ih prikazao kao popis, a odabranu dao urediti.
+
+Parametri (po eSpeakovoj dokumentaciji), grupirano:
+- Visina: osnovna visina i raspon (pitch).
+- Brzina (speed).
+- Boja glasa: devet formanata, svaki s visinom, jačinom i širinom (formant 0 do 8). Ovo je najvažnije i najsloženije: tu se mijenja "tko govori".
+- Dah: količina daha po formantima (breath, breathw) - šaptavost.
+- Hrapavost (roughness), treperenje (flutter), zvučnost (voicing), jačina suglasnika (consonants).
+- Jeka (echo): kašnjenje i jačina.
+- Ton: frekvencijska krivulja (tone).
+- Naglasak: trajanje, jačina i dodatak po razini naglaska (stressLength, stressAdd, stressAmp).
+- Intonacija (intonation): odabir jedne od ugrađenih melodija rečenice.
+- Spol i dob (gender) - samo opis.
+
+Rad u realnom vremenu:
+- Svaki parametar je klizač (ili polje s brojem). Kad ga pomakneš, program odmah izgovori probnu rečenicu novim postavkama (s malim kašnjenjem, da ne govori na svaki korak strelice).
+- Probnu rečenicu možeš upisati sam; zadana je npr. "Dobar dan, ovo je proba glasa eSpeak DS9."
+- Tipka za ponovno slušanje, tipka za usporedbu s prethodnom verzijom (A/B).
+- Gumbi: Nova (od nule ili kao kopija postojeće), Spremi, Spremi kao, Obriši, Vrati na spremljeno.
+
+Program govori sam, preko vlastitog primjerka motora, a ne preko čitača, pa probni zvuk ne smeta čitaču i ne ovisi o njemu. Izlaz: zadani Windowsov uređaj (ili izbor uređaja - PITANJE B3).
+
+PITANJE B1, kako varijanta postaje glas u JAWS-u i NVDA-u:
+  a) Svaka spremljena varijanta postaje zaseban SAPI glas ("eSpeak DS9 hr Gordan"), kao što je stari eSpeak imao "eSpeak-HR+MICHAEL". Prednost: biraš je u čitaču kao svaki glas, svaki profil JAWS-a može imati svoju. Nedostatak: registracija treba administratorska prava (UAC; kod tebe bez pitanja).
+  b) Jedan glas "eSpeak DS9", a varijantu biraš u postavkama. Prednost: bez administratora, promjena odmah. Nedostatak: ista varijanta u svim čitačima i profilima.
+  Moj prijedlog: a), jer tako rade svi čitači i korisnici to očekuju; uz to b) kao "zadana varijanta" za glas bez oznake.
+
+PITANJE B2, za koje jezike: varijanta vrijedi za bilo koji jezik (u eSpeaku je odvojena od jezika). Glasovi bi se registrirali za jezike koje odabereš (prijedlog: hrvatski i engleski, ostali po izboru u popisu).
+
+PITANJE B3: zvuk probe na zadani uređaj, ili izbor uređaja u programu?
+
+PITANJE B4: postojeće varijante iz NVDA-a (Michael, Alex...) uvesti kao polazne? Licenca: dolaze iz eSpeaka NG (GPLv3), dakle smiju.
+
+
+4. ŠTO NIJE U OVOM PRIJEDLOGU
+
+- Korisnički rječnik izgovora (ispravci za pojedine riječi): moguće kasnije, ali čitači već imaju svoje rječnike.
+- NVDA dodatak: posebno izdanje.
+- Installer: dolazi poslije sučelja, jer mora instalirati i program.
+
+
+5. REDOSLIJED RADA (prijedlog)
+
+1) Postavke glasa u motoru (čitanje iz registra) i dio A sučelja.
+2) Motor kao biblioteka za program (izgovor probe bez SAPI-ja).
+3) Dio B: popis i uređivanje varijanti, proba u realnom vremenu.
+4) Registracija varijanti kao glasova.
+5) Lokalizacija, pomoć, pa installer.
