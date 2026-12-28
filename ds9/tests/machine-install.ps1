@@ -1,24 +1,22 @@
-# Test registration of the x64 eSpeak DS9 voice for all users (HKLM, 64-bit
-# view only, so 32-bit programs do not see it). Needs administrator rights.
+# Test registration of eSpeak DS9 for all users (HKLM): the x64 voice in the
+# 64-bit view and, with -DistX86, the x86 voice in the 32-bit view
+# (WOW6432Node). Both use the same espeak-data. Needs administrator rights.
 # The original eSpeak is not touched (DS9 has its own CLSID).
 # Remove with machine-uninstall.ps1. Writes a log next to this script.
-param([Parameter(Mandatory)] [string] $Dist)
+param(
+    [Parameter(Mandatory)] [string] $Dist,
+    [string] $DistX86 = ''
+)
 $log = Join-Path (Split-Path -Parent $MyInvocation.MyCommand.Path) 'machine-install.log'
 function Log([string] $t) { Add-Content -LiteralPath $log -Value $t -Encoding UTF8 }
-try {
-    $ErrorActionPreference = 'Stop'
+function Register([string] $classes, [string] $speech, [string] $dll, [string] $app) {
     $clsid = '{FF1D7416-98A7-4599-888D-C7CEAF768993}'
-    $app = Join-Path $env:ProgramFiles 'eSpeak DS9 proba'
-    if (Test-Path $app) { Remove-Item -Recurse -Force $app }
-    Copy-Item -Recurse $Dist $app
-
-    $c = "HKLM:\SOFTWARE\Classes\CLSID\$clsid"
+    $c = "$classes\CLSID\$clsid"
     New-Item -Force "$c\InprocServer32" | Out-Null
     Set-ItemProperty $c '(default)' 'eSpeak DS9 TTS Engine'
-    Set-ItemProperty "$c\InprocServer32" '(default)' (Join-Path $app 'espeak_sapi.dll')
+    Set-ItemProperty "$c\InprocServer32" '(default)' $dll
     Set-ItemProperty "$c\InprocServer32" 'ThreadingModel' 'Both'
-
-    $key = 'HKLM:\SOFTWARE\Microsoft\Speech\Voices\Tokens\eSpeakDS9_hr'
+    $key = "$speech\Voices\Tokens\eSpeakDS9_hr"
     New-Item -Force "$key\Attributes" | Out-Null
     Set-ItemProperty $key '(default)' 'eSpeak DS9 hr'
     Set-ItemProperty $key 'CLSID' $clsid
@@ -29,5 +27,18 @@ try {
     Set-ItemProperty "$key\Attributes" 'Age' 'Adult'
     Set-ItemProperty "$key\Attributes" 'Language' '41a'
     Set-ItemProperty "$key\Attributes" 'Vendor' 'eSpeak DS9'
-    Log "installed to $app"
+}
+try {
+    $ErrorActionPreference = 'Stop'
+    $app = Join-Path $env:ProgramFiles 'eSpeak DS9 proba'
+    if (Test-Path $app) { Remove-Item -Recurse -Force $app }
+    Copy-Item -Recurse $Dist $app
+    Register 'HKLM:\SOFTWARE\Classes' 'HKLM:\SOFTWARE\Microsoft\Speech' (Join-Path $app 'espeak_sapi.dll') $app
+    Log "x64 installed to $app"
+    if ($DistX86) {
+        New-Item -ItemType Directory -Force (Join-Path $app 'x86') | Out-Null
+        Copy-Item -Force (Join-Path $DistX86 'espeak_sapi.dll') (Join-Path $app 'x86\espeak_sapi.dll')
+        Register 'HKLM:\SOFTWARE\WOW6432Node\Classes' 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Speech' (Join-Path $app 'x86\espeak_sapi.dll') $app
+        Log "x86 installed to $app\x86"
+    }
 } catch { Log "ERROR $($_.Exception.Message)" }
