@@ -1991,6 +1991,45 @@ bool CheckThousandsGroup(char *word, int group_len)
 }
 
 
+// DS9: a dot is a thousands separator only if the whole dotted sequence has
+// that form: a first group of 1 to 3 digits not starting with 0, followed by
+// groups of exactly 3 digits. Otherwise (192.168.1.1, 12.34.567, 0.500) the
+// number is read as written. In the clause buffer the groups are "1. 234. 567".
+static int DotThousandsOk(Translator *tr, char *word)
+{
+	char *p = word;
+	char sep = tr->langopts.thousands_sep;
+	int len;
+	int n_groups = 0;
+
+	if(sep != '.')
+		return(1);
+
+	// go back to the first group of the sequence
+	while((p[-1] == ' ') && (p[-2] == sep) && IsDigit09(p[-3]))
+	{
+		p -= 2;
+		while(IsDigit09(p[-1])) p--;
+	}
+
+	for(len=0; IsDigit09(p[len]); len++) ;
+	if((len < 1) || (len > 3) || (p[0] == '0'))
+		return(0);
+	p += len;
+
+	while((p[0] == sep) && (p[1] == ' ') && IsDigit09(p[2]))
+	{
+		p += 2;
+		for(len=0; IsDigit09(p[len]); len++) ;
+		if(len != 3)
+			return(0);
+		p += len;
+		n_groups++;
+	}
+	return(n_groups > 0);
+}
+
+
 static int TranslateNumber_1(Translator *tr, char *word, char *ph_out, unsigned int *flags, WORD_TAB *wtab, int control)
 {//=====================================================================================================================
 //  Number translation with various options
@@ -2044,7 +2083,7 @@ static int TranslateNumber_1(Translator *tr, char *word, char *ph_out, unsigned 
 		group_len = 4;
 
 	// is there a previous thousands part (as a previous "word") ?
-	if((n_digits == group_len) && (word[-2] == tr->langopts.thousands_sep) && IsDigit09(word[-3]))
+	if((n_digits == group_len) && (word[-2] == tr->langopts.thousands_sep) && IsDigit09(word[-3]) && DotThousandsOk(tr, word))
 	{
 		prev_thousands = 1;
 	}
@@ -2149,7 +2188,7 @@ static int TranslateNumber_1(Translator *tr, char *word, char *ph_out, unsigned 
 
 	if((tr->langopts.numbers & NUM_ALLOW_SPACE) && (word[n_digits] == ' '))
 		thousands_inc = 1;
-	else if(word[n_digits] == tr->langopts.thousands_sep)
+	else if((word[n_digits] == tr->langopts.thousands_sep) && DotThousandsOk(tr, word))
 		thousands_inc = 2;
 
 	suffix_ix = n_digits+2;
