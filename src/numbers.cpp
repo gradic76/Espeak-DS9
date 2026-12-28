@@ -2027,6 +2027,11 @@ typedef struct {
 
 static const UNIT_PATTERN unit_patterns[] = {
 	// longer patterns first
+	// JAWS (shared Default.JDF, all languages) replaces "°C" with "°Celcius" before
+	// the text reaches the voice; read it as "°C". Gordan, 2026-12-28.
+	{"\xc2\xb0" "celcius", "degc", 0},  // °Celcius (sic, JAWS)
+	{"\xc2\xb0" "celsius", "degc", 0},  // °Celsius
+	{"\xc2\xb0" "fahrenheit", "degf", 0},
 	{"\xc2\xb0" "c", "degc", 0},       // °C
 	{"\xe2\x84\x83", "degc", 0},       // ℃
 	{"\xc2\xb0" "f", "degf", 0},       // °F
