@@ -93,6 +93,30 @@ _ú	$accent
 
 _ar	'Arapsko
 _cyr	tS;'iRilitsa
+// DS9: names of other scripts, said before their letters (2026-12-28; before: English names)
+_zh	k'inEsko
+_ja	j'ap&nsko
+_ko	k'oRejsko
+_he	x'Ebr*ejsko
+_hy	'ARmEnsko
+_ka	gr*'uzIjsko
+_eth	'EtI;,opsko
+_dv	m'aldIfsko
+_hi	d'Ev&n,&gARI
+_bn	b'ENg&lsko
+_gur	p'andZ&psko
+_gu	g'udZAR,&tsko
+_or	'oRIjsko
+_ta	t'amIlsko
+_te	t'ElUSko
+_kn	k'an&tsko
+_ml	m'alAj,&l&msko
+_si	s'iNg&lsko
+_th	t'Ajl&ntsko
+_lo	l'aosko
+_ti	t'ibEt,&nsko
+_my	b'uRm&nsko
+_braille	br*'AjIts&
 
 
 // accent names

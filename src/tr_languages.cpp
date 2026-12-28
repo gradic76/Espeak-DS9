@@ -391,6 +391,21 @@ static const unsigned int replace_cyrillic_latin[] =
 	0x436,0x17e,
 	0x453,0x111,
 	0x45c,0x107,
+	// DS9: other Cyrillic letters (Bulgarian, also Russian and Ukrainian), read with the
+	// same voice instead of being spelled; Gordan, 2026-12-28
+	0x439,'j',                 // й
+	0x449,0x161+('t'<<16),     // щ  št (Bulgarian)
+	0x44a,'a',                 // ъ  (Bulgarian schwa)
+	0x44c,'j',                 // ь  (Bulgarian ьо = jo)
+	0x44e,'j'+('u'<<16),       // ю
+	0x44f,'j'+('a'<<16),       // я
+	0x44d,'e',                 // э
+	0x44b,'i',                 // ы
+	0x451,'j'+('o'<<16),       // ё
+	0x454,'j'+('e'<<16),       // є
+	0x456,'i',                 // і
+	0x457,'j'+('i'<<16),       // ї
+	0x491,'g',                 // ґ
 0};  // ѓ  ѕ  ќ
 
 
