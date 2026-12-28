@@ -33,6 +33,16 @@
 #define USE_MBROLA_LIB
 
 #define PATHSEP '\\'
+
+// DS9: the Microsoft C runtime's iswdigit() also returns true for the
+// superscript digits U+00B2, U+00B3 and U+00B9, so "m²" was spoken as a
+// garbage number ("m nula"). The C standard (and glibc, on which eSpeak was
+// developed) only accepts '0'..'9'. Include the CRT headers first so that
+// their declarations are not affected by the macro.
+#include <ctype.h>
+#include <wchar.h>
+#include <wctype.h>
+#define iswdigit(c)  ((unsigned int)(c) - '0' < 10u)
 #ifndef _WIN64  // DS9: no 64-bit PortAudio library; x64 build writes WAV files only
 #define USE_PORTAUDIO
 #endif
