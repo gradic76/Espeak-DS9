@@ -49,7 +49,7 @@ Veličina: podaci glasa narasli su s 2,4 na 14 MB. Svaki glas učitava samo svoj
 
 32-bitni glas gradi se uz 64-bitni i govori identično (243 primjera, kontrolne rečenice, SAPI). Probna registracija na tvom računalu sada ima oba, s istim imenom "eSpeak DS9 hr": 64-bitni programi (JAWS, NVDA) vide 64-bitni, 32-bitni programi 32-bitni.
 
-Za JAWS-ov problem sa zvučnom karticom: JAWS je 64-bitni program i uzima 64-bitni glas. Je li moguće natjerati ga da koristi 32-bitni, ne znam; to treba isprobati u JAWS-u.
+Za JAWS-ov problem sa zvučnom karticom: Gordan kaže da JAWS radi s 32-bitnim glasovima (i stari 1.48 je 32-bitni), pa bi u JAWS-u trebao biti dostupan i 32-bitni DS9. Oba se zovu "eSpeak DS9 hr"; ako JAWS pokaže dva glasa istog imena ili samo jedan, javi, pa ću 32-bitnom dati posebno ime.
 
 
 USPUT ISPRAVLJENO U IZVORNOM eSPEAKU
