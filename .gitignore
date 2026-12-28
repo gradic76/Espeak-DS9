@@ -1,0 +1,18 @@
+# Private project notes
+CLAUDE.md
+.claude/
+.claude-chat.json
+docs/dnevnik.md
+notes/
+
+# Build output
+bin/
+obj/
+dist/
+build/
+*.obj
+*.pdb
+*.ilk
+
+# Reference sources (downloaded, not part of this repo)
+reference/
