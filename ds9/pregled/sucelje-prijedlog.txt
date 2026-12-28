@@ -10,22 +10,30 @@ Jedan mali program, radni naziv "eSpeak DS9 postavke", koji se instalira uz glas
 Ima dva dijela (dvije kartice ili dva prozora):
 A) Postavke glasa
 B) Varijante: izrada i uređivanje glasova u realnom vremenu
-
+Dvije kartice
 
 2. A) POSTAVKE GLASA
 
 Ono što smo usput dogovorili da ide u postavke, plus nekoliko stvari koje je dobro moći isključiti:
 
-- Prebacivanje jezika (riječ sa ß njemačkim glasom, gruzijski gruzijskim...). Kvačica, zadano isključeno.
-- Emojiji i simboli: čitaj nazive (zadano uključeno).
-- Brojanje ponavljanja emojija ("tri lice sa suzama"): uključeno.
-- Ukrasna slova kao obična: uključeno.
-- "Ikona" za znakove ikona: uključeno.
+Jezik (bilo bi idealno neki combo s tree view i checkovima).
+Podijelio bih jezike po kontinentima, svaki se kontinent otvara s granom jezika od kojih svaki ima svoj checkbox.
+Jezici koji su odabrani automatski se registriraju po potvrdi.
+
+Grupa za osnovne parametre govora
+Brzina (klizač ili spin)
+Visina (klizač ili spin)
+Glasnoća (klizač ili spin)
+Ovdje bi se podesile zadane postavke BVG i takve bi se prenijele u aplikaciju koja ih postavlja u sebe.
+
+- Prebacivanje jezika (riječ sa ß njemačkim glasom, gruzijski gruzijskim...). Kvačica, zadano isključeno. =
+= Automatska promjena jezika (checkbox, not checked)
 
 Postavke vrijede za korisnika (HKCU) i glas ih čita pri svakom izgovoru, pa promjena djeluje odmah, bez ponovnog pokretanja čitača.
 
 PITANJE A1: želiš li ove četiri kvačice za emojije i slično, ili je dovoljno samo prebacivanje jezika? (Moj prijedlog: sve, jer su jeftine, a netko će htjeti isključiti npr. brojanje.)
 
+Pa ja nužno mogu i bez njih no možemo i popuniti prozor.
 
 3. B) VARIJANTE
 
@@ -46,28 +54,35 @@ Parametri (po eSpeakovoj dokumentaciji), grupirano:
 Rad u realnom vremenu:
 - Svaki parametar je klizač (ili polje s brojem). Kad ga pomakneš, program odmah izgovori probnu rečenicu novim postavkama (s malim kašnjenjem, da ne govori na svaki korak strelice).
 - Probnu rečenicu možeš upisati sam; zadana je npr. "Dobar dan, ovo je proba glasa eSpeak DS9."
+
+Obavezno bez ograničenja broja znakova. Korisnik nekad mora poslušati i duži tekst da se odluči što dalje.
+
 - Tipka za ponovno slušanje, tipka za usporedbu s prethodnom verzijom (A/B).
-- Gumbi: Nova (od nule ili kao kopija postojeće), Spremi, Spremi kao, Obriši, Vrati na spremljeno.
 
 Program govori sam, preko vlastitog primjerka motora, a ne preko čitača, pa probni zvuk ne smeta čitaču i ne ovisi o njemu. Izlaz: zadani Windowsov uređaj (ili izbor uređaja - PITANJE B3).
+Workflow.
+Druga kartica, Variant Editor /Uređivač varijanti /svi ostali jezici.
+Ne treba lista varijanti, treba Open tipka kojom se može doći do njih ako se baš želi početi od neke od njih kao osnove. Tipka New za novu varijantu, Tipka Save za spremanje i Save As za spremanje u novu datoteku s drugim imenom. Dakle, klasične konvencijeDa, moglo bi i otvori datoteku za test pa da se može i učitati. Plain text varijante datoteka.. To sve skupa može biti i u izborniku ili da ga ne radimo, jedan button izbornik s tih par opcija.
+Tekst polje u koje se može kopirati tekst za testiranje.
+Tipka Read/Stop, Tipka Bypass.
+Klizači ili spinovi za parametre i mislim da tu više ništa ne treba.
+
 
 PITANJE B1, kako varijanta postaje glas u JAWS-u i NVDA-u:
   a) Svaka spremljena varijanta postaje zaseban SAPI glas ("eSpeak DS9 hr Gordan"), kao što je stari eSpeak imao "eSpeak-HR+MICHAEL". Prednost: biraš je u čitaču kao svaki glas, svaki profil JAWS-a može imati svoju. Nedostatak: registracija treba administratorska prava (UAC; kod tebe bez pitanja).
-  b) Jedan glas "eSpeak DS9", a varijantu biraš u postavkama. Prednost: bez administratora, promjena odmah. Nedostatak: ista varijanta u svim čitačima i profilima.
-  Moj prijedlog: a), jer tako rade svi čitači i korisnici to očekuju; uz to b) kao "zadana varijanta" za glas bez oznake.
 
 PITANJE B2, za koje jezike: varijanta vrijedi za bilo koji jezik (u eSpeaku je odvojena od jezika). Glasovi bi se registrirali za jezike koje odabereš (prijedlog: hrvatski i engleski, ostali po izboru u popisu).
 
-PITANJE B3: zvuk probe na zadani uređaj, ili izbor uređaja u programu?
+PITANJE B3: zvuk probe na zadani uređaj, ili izbor uređaja u programu? Izbor uređaja
 
-PITANJE B4: postojeće varijante iz NVDA-a (Michael, Alex...) uvesti kao polazne? Licenca: dolaze iz eSpeaka NG (GPLv3), dakle smiju.
+PITANJE B4: postojeće varijante iz NVDA-a (Michael, Alex...) uvesti kao polazne? Licenca: dolaze iz eSpeaka NG (GPLv3), dakle smiju. MIslim da Espeak NG ima i još novije varijante ali možemo i ove koje imamo insalirane.
 
 
 4. ŠTO NIJE U OVOM PRIJEDLOGU
 
-- Korisnički rječnik izgovora (ispravci za pojedine riječi): moguće kasnije, ali čitači već imaju svoje rječnike.
-- NVDA dodatak: posebno izdanje.
-- Installer: dolazi poslije sučelja, jer mora instalirati i program.
+- Korisnički rječnik izgovora (ispravci za pojedine riječi): moguće kasnije, ali čitači već imaju svoje rječnike. Ne.
+- NVDA dodatak: posebno izdanje. Razmislit ćemo, najvjerojatnije da.
+- Installer: dolazi poslije sučelja, jer mora instalirati i program. Da.
 
 
 5. REDOSLIJED RADA (prijedlog)
@@ -77,3 +92,22 @@ PITANJE B4: postojeće varijante iz NVDA-a (Michael, Alex...) uvesti kao polazne
 3) Dio B: popis i uređivanje varijanti, proba u realnom vremenu.
 4) Registracija varijanti kao glasova.
 5) Lokalizacija, pomoć, pa installer.
+
+
+ODLUKE (Gordan, 2026-12-29), sažetak
+
+Kartica 1, Postavke:
+- Jezici: stablo s kvačicama, grupirano po kontinentima (kontinent se otvara, jezici imaju kvačice). Označeni jezici registriraju se kao SAPI glasovi kad se postavke potvrde.
+- Osnovni parametri govora: brzina, visina, glasnoća (klizač ili polje s brojem). To su zadane vrijednosti glasa od kojih polazi program koji ga koristi (čitač ih podešava relativno od njih).
+- Automatska promjena jezika: kvačica, zadano isključeno.
+- Kvačice za emojije, brojanje, ukrasna slova i ikone: mogu ostati, nisu nužne.
+
+Kartica 2, Uređivač varijanti (Variant Editor):
+- Bez popisa varijanti. Gumbi po uobičajenim konvencijama: Novo, Otvori (postojeća varijanta kao polazište), Spremi, Spremi kao; uz to Otvori tekst za probu. Može biti i jedan gumb s izbornikom.
+- Polje za probni tekst, bez ograničenja duljine.
+- Gumbi Čitaj/Zaustavi i Bypass (usporedba s polaznom varijantom).
+- Klizači ili polja za parametre.
+- Izbor zvučnog uređaja za probu.
+- Polazne varijante: one iz eSpeaka NG (104, iste su već instalirane kod Gordana).
+
+Ne: korisnički rječnik izgovora. NVDA dodatak: vjerojatno, poslije. Installer: da, poslije sučelja.
