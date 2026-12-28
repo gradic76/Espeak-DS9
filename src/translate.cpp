@@ -1919,6 +1919,29 @@ static int TranslateWord2(Translator *tr, char *word, WORD_TAB *wtab, int pre_pa
 		word_replaced[2] = 0;
 		flags = TranslateWord(translator, word, next_pause, wtab, &word_replaced[2]);
 
+		{
+			// DS9: a vulgar fraction directly after a number ("1½", "2¾") is preceded
+			// by the language's connector word "_frac" if its dictionary has one
+			// (hbs: "i", so "jedan i polovina"); without it the two numbers run together
+			int c_frac;
+			utf8_in(&c_frac, word);
+			if((((c_frac >= 0xbc) && (c_frac <= 0xbe)) || ((c_frac >= 0x2150) && (c_frac <= 0x215e)) || (c_frac == 0x2189))
+				&& IsDigit09(word[-2]))
+			{
+				char ph_frac[30];
+				int len_frac;
+				ph_frac[0] = 0;
+				Lookup(translator, "_frac", ph_frac);
+				len_frac = strlen(ph_frac);
+				if((len_frac > 0) && (len_frac + 1 + strlen(word_phonemes) < N_WORD_PHONEMES))
+				{
+					memmove(&word_phonemes[len_frac+1], word_phonemes, strlen(word_phonemes)+1);
+					memcpy(word_phonemes, ph_frac, len_frac);
+					word_phonemes[len_frac] = phonEND_WORD;
+				}
+			}
+		}
+
 		if(flags & FLAG_SPELLWORD)
 		{
 			// re-translate the word as individual letters, separated by spaces
