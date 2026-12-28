@@ -2046,11 +2046,12 @@ static int ThousandsSequenceOk(Translator *tr, char *word)
 		for(len=0; IsDigit09(p[sep_len+len]); len++) ;
 		if(len != 3)
 		{
-			if(n_groups == 0)
-				return(0);
-			if(sep_len == chain_sep)
-				return(0);
-			break;
+			// a short final group ends the number ("150000.23" in languages that
+			// insert '.' into long digit strings); a short group followed by
+			// another group (192.168.1.1, 12.34.567) means it is not a number
+			if((n_groups > 0) && (len < 3) && (SeparatorAt(tr, &p[sep_len+len]) == 0))
+				break;
+			return(0);
 		}
 		p += sep_len + len;
 		n_groups++;
