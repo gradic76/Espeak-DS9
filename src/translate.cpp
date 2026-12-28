@@ -1927,6 +1927,30 @@ static int TranslateWord2(Translator *tr, char *word, WORD_TAB *wtab, int pre_pa
 		flags = TranslateWord(translator, word, next_pause, wtab, &word_replaced[2]);
 
 		{
+			// DS9: announce another script also when its letters have names in this
+			// language's dictionary (hbs: Hebrew, Arabic); such words do not go
+			// through TranslateLetter(), which normally says the name of the script.
+			// Not for scripts read by another voice (the phonemes start with a switch).
+			int c_al;
+			ALPHABET *al;
+			char ph_al[40];
+			utf8_in(&c_al, word);
+			if(((al = AlphabetFromChar(c_al)) != NULL) && !(al->flags & AL_DONT_NAME)
+				&& (al->offset != translator->langopts.our_alphabet) && (al->offset != translator->langopts.alt_alphabet)
+				&& (al->offset != translator->letter_bits_offset) && (word_phonemes[0] != phonSWITCH)
+				&& Lookup(translator, al->name, ph_al) && (strstr(word_phonemes, ph_al) == NULL))
+			{
+				int len_al = strlen(ph_al);
+				if(len_al + 1 + strlen(word_phonemes) < N_WORD_PHONEMES)
+				{
+					memmove(&word_phonemes[len_al+1], word_phonemes, strlen(word_phonemes)+1);
+					memcpy(word_phonemes, ph_al, len_al);
+					word_phonemes[len_al] = phonEND_WORD;
+				}
+			}
+		}
+
+		{
 			// DS9: a unit with a special character after a number gets the form the
 			// number needs ("2 °C" is "dva stupnja Celzija"); a currency sign before
 			// a number is silent here and spoken after the number (TranslateNumber_1).

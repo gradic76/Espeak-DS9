@@ -930,7 +930,10 @@ int TranslateLetter(Translator *tr, char *word, char *phonemes, int control)
 				}
 			}
 
-			if(!(control & 4) && (al_flags & AL_NOT_CODE))
+			// DS9: in normal reading the character code ("slovo e dva a") is noise, for all
+			// scripts; it is still spoken for full details (control bit 2), and braille
+			// keeps its dot numbers. Gordan, 2026-12-28. Before: only AL_NOT_CODE scripts.
+			if(!(control & 4) && (al_offset != 0x2800))
 			{
 				// don't speak the character code number, unless we want full details of this character
 				speak_letter_number = 0;

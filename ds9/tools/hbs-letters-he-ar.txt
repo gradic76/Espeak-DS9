@@ -1,0 +1,61 @@
+א	alef
+ב	bet
+ג	gimel
+ד	dalet
+ה	he
+ו	vav
+ז	zajin
+ח	het
+ט	tet
+י	jod
+ך	završni kaf
+כ	kaf
+ל	lamed
+ם	završni mem
+מ	mem
+ן	završni nun
+נ	nun
+ס	samek
+ע	ajin
+ף	završni pe
+פ	pe
+ץ	završni cadi
+צ	cadi
+ק	kof
+ר	reš
+ש	šin
+ת	tav
+ء	hemze
+آ	elif s medom
+أ	elif s hemzom
+إ	elif s hemzom ispod
+ا	elif
+ب	be
+ة	te marbuta
+ت	te
+ث	se
+ج	džim
+ح	ha
+خ	hi
+د	dal
+ذ	zal
+ر	ra
+ز	ze
+س	sin
+ش	šin
+ص	sad
+ض	dad
+ط	ta
+ظ	za
+ع	ajn
+غ	gajn
+ف	fe
+ق	kaf
+ك	kef
+ل	lam
+م	mim
+ن	nun
+ه	he
+و	vav
+ى	elif maksura
+ي	je
