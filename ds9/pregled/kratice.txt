@@ -27,10 +27,10 @@ tj.       te je                 to jest
 itd.      i te de               i tako dalje
 i sl.     i es el               i slično
 tzv.      tzv (kao riječ)       takozvani
-odn.      (slovkano)            odnosno
-usp.      (slovkano)            usporedi
-god.      (slovkano)            godine
-mr. sc.   (slovkano)            magistar znanosti
+odn.      odn (kao rijeÄ)       odnosno
+usp.      usp (kao rijeÄ)       usporedi
+god.      god (kao rijeÄ)       godine
+mr. sc.   em er es ce           magistar znanosti
 dr. sc.   de er es ce           doktor znanosti
 
 Prijedlog je da se razvijaju samo kratice koje imaju jedno jedino značenje, kao ove gore. To je u skladu s načelom: ustaljena kratica dobiva svoj naziv, ali se ne pogađa.
