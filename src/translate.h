@@ -753,6 +753,11 @@ int SetTranslator2(const char *name);
 void DeleteTranslator(Translator *tr);
 void ProcessLanguageOptions(LANGUAGE_OPTIONS *langopts);
 int Lookup(Translator *tr, const char *word, char *ph_out);
+// DS9: units of measurement and currency signs (numbers.cpp)
+int UnitAt(const char *p, int *n_words, int *len);
+int UnitForm(Translator *tr, const char *num_end);
+int UnitPhonemes(Translator *tr, int unit, int form, char *ph);
+int UnitIsCurrency(int unit);
 int LookupFlags(Translator *tr, const char *word, unsigned int **flags_out);
 
 int TranslateNumber(Translator *tr, char *word1, char *ph_out, unsigned int *flags, WORD_TAB *wtab, int control);

@@ -1,0 +1,126 @@
+// key	text	condition (hr = all, ?4 = Serbian and Bosnian, ?2 = Serbian)
+_1f	jedna	hr
+_u_degc_1	stupanj Celzija	hr
+_u_degc_2	stupnja Celzija	hr
+_u_degc_3	stupnjeva Celzija	hr
+_u_degf_1	stupanj Fahrenheita	hr
+_u_degf_2	stupnja Fahrenheita	hr
+_u_degf_3	stupnjeva Fahrenheita	hr
+_u_deg_1	stupanj	hr
+_u_deg_2	stupnja	hr
+_u_deg_3	stupnjeva	hr
+_u_amin_1	minuta	hr
+_u_amin_2	minute	hr
+_u_amin_3	minuta	hr
+_u_amin_f	a	hr
+_u_asec_1	sekunda	hr
+_u_asec_2	sekunde	hr
+_u_asec_3	sekundi	hr
+_u_asec_f	a	hr
+_u_mm2_1	kvadratni milimetar	hr
+_u_mm2_2	kvadratna milimetra	hr
+_u_mm2_3	kvadratnih milimetara	hr
+_u_cm2_1	kvadratni centimetar	hr
+_u_cm2_2	kvadratna centimetra	hr
+_u_cm2_3	kvadratnih centimetara	hr
+_u_dm2_1	kvadratni decimetar	hr
+_u_dm2_2	kvadratna decimetra	hr
+_u_dm2_3	kvadratnih decimetara	hr
+_u_km2_1	kvadratni kilometar	hr
+_u_km2_2	kvadratna kilometra	hr
+_u_km2_3	kvadratnih kilometara	hr
+_u_m2_1	kvadratni metar	hr
+_u_m2_2	kvadratna metra	hr
+_u_m2_3	kvadratnih metara	hr
+_u_mm3_1	kubni milimetar	hr
+_u_mm3_2	kubna milimetra	hr
+_u_mm3_3	kubnih milimetara	hr
+_u_cm3_1	kubni centimetar	hr
+_u_cm3_2	kubna centimetra	hr
+_u_cm3_3	kubnih centimetara	hr
+_u_dm3_1	kubni decimetar	hr
+_u_dm3_2	kubna decimetra	hr
+_u_dm3_3	kubnih decimetara	hr
+_u_km3_1	kubni kilometar	hr
+_u_km3_2	kubna kilometra	hr
+_u_km3_3	kubnih kilometara	hr
+_u_m3_1	kubni metar	hr
+_u_m3_2	kubna metra	hr
+_u_m3_3	kubnih metara	hr
+_u_kmh_1	kilometar na sat	hr
+_u_kmh_2	kilometra na sat	hr
+_u_kmh_3	kilometara na sat	hr
+_u_mps_1	metar u sekundi	hr
+_u_mps_2	metra u sekundi	hr
+_u_mps_3	metara u sekundi	hr
+_u_kbps_1	kilobit u sekundi	hr
+_u_kbps_2	kilobita u sekundi	hr
+_u_kbps_3	kilobita u sekundi	hr
+_u_mbps_1	megabit u sekundi	hr
+_u_mbps_2	megabita u sekundi	hr
+_u_mbps_3	megabita u sekundi	hr
+_u_gbps_1	gigabit u sekundi	hr
+_u_gbps_2	gigabita u sekundi	hr
+_u_gbps_3	gigabita u sekundi	hr
+_u_permil_1	promil	hr
+_u_permil_2	promila	hr
+_u_permil_3	promila	hr
+_u_eur_1	euro	hr
+_u_eur_2	eura	hr
+_u_eur_3	eura	hr
+_u_usd_1	dolar	hr
+_u_usd_2	dolara	hr
+_u_usd_3	dolara	hr
+_u_gbp_1	funta	hr
+_u_gbp_2	funte	hr
+_u_gbp_3	funti	hr
+_u_gbp_f	a	hr
+_u_jpy_1	jen	hr
+_u_jpy_2	jena	hr
+_u_jpy_3	jena	hr
+_u_cent_1	cent	hr
+_u_cent_2	centa	hr
+_u_cent_3	centi	hr
+_u_inr_1	rupija	hr
+_u_inr_2	rupije	hr
+_u_inr_3	rupija	hr
+_u_inr_f	a	hr
+_u_rub_1	rubalj	hr
+_u_rub_2	rublja	hr
+_u_rub_3	rubalja	hr
+_u_try_1	lira	hr
+_u_try_2	lire	hr
+_u_try_3	lira	hr
+_u_try_f	a	hr
+_u_krw_1	von	hr
+_u_krw_2	vona	hr
+_u_krw_3	vona	hr
+_u_btc_1	bitkoin	hr
+_u_btc_2	bitkoina	hr
+_u_btc_3	bitkoina	hr
+_u_uah_1	grivnja	hr
+_u_uah_2	grivnje	hr
+_u_uah_3	grivnji	hr
+_u_uah_f	a	hr
+_u_frf_1	franak	hr
+_u_frf_2	franka	hr
+_u_frf_3	franaka	hr
+_u_degc_1	stepen Celzijusa	?4
+_u_degc_2	stepena Celzijusa	?4
+_u_degc_3	stepeni Celzijusa	?4
+_u_degf_1	stepen Farenhajta	?4
+_u_degf_2	stepena Farenhajta	?4
+_u_degf_3	stepeni Farenhajta	?4
+_u_deg_1	stepen	?4
+_u_deg_2	stepena	?4
+_u_deg_3	stepeni	?4
+_u_eur_1	evro	?4
+_u_eur_2	evra	?4
+_u_eur_3	evra	?4
+_u_rub_1	rublja	?2
+_u_rub_2	rublje	?2
+_u_rub_3	rublji	?2
+_u_rub_f	a	?2
+_u_uah_1	grivna	?2
+_u_uah_2	grivne	?2
+_u_uah_3	grivni	?2

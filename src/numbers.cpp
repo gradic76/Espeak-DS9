@@ -1955,6 +1955,9 @@ static int LookupNum3(Translator *tr, int value, char *ph_out, int suppress_null
 			x |= 0x208;  // use #f form for both tens and units
 		}
 
+		if((control & 0x400) && (thousandplex == 0))
+			x |= 8;   // DS9: feminine unit follows (jedna minuta, dvije funte)
+
 		if(LookupNum2(tr, tensunits, thousandplex, x | (control & 0x100), buf2) != 0)
 		{
 			if(tr->langopts.numbers & NUM_SINGLE_AND)
@@ -1992,6 +1995,165 @@ bool CheckThousandsGroup(char *word, int group_len)
 			return(false);
 	}
 	return(true);
+}
+
+
+// DS9: units of measurement and currency signs after (or, for currencies, before)
+// a number. Only units written with a special character are recognised, because
+// units written with letters only (kg, km, mg, ha, V) are ambiguous; Gordan,
+// 2026-12-28. The words come from the language's dictionary:
+//   _u_<id>_1, _u_<id>_2, _u_<id>_3   the three plural forms (1, 2-4, 5+)
+//   _u_<id>_f                         present if the unit is feminine
+// A language without these entries is not affected.
+typedef struct {
+	const char *pattern;   // as in the clause buffer, ASCII letters in lower case
+	const char *id;
+	int currency;          // may also stand before the number ("$5")
+} UNIT_PATTERN;
+
+static const UNIT_PATTERN unit_patterns[] = {
+	// longer patterns first
+	{"\xc2\xb0" "c", "degc", 0},       // °C
+	{"\xe2\x84\x83", "degc", 0},       // ℃
+	{"\xc2\xb0" "f", "degf", 0},       // °F
+	{"\xe2\x84\x89", "degf", 0},       // ℉
+	{"\xc2\xb0", "deg", 0},            // °
+	{"\xe2\x80\xb2", "amin", 0},       // ′
+	{"\xe2\x80\xb3", "asec", 0},       // ″
+	{"mm\xc2\xb2", "mm2", 0},
+	{"cm\xc2\xb2", "cm2", 0},
+	{"dm\xc2\xb2", "dm2", 0},
+	{"km\xc2\xb2", "km2", 0},
+	{"m\xc2\xb2", "m2", 0},
+	{"mm\xc2\xb3", "mm3", 0},
+	{"cm\xc2\xb3", "cm3", 0},
+	{"dm\xc2\xb3", "dm3", 0},
+	{"km\xc2\xb3", "km3", 0},
+	{"m\xc2\xb3", "m3", 0},
+	{"km/h", "kmh", 0},
+	{"m/s", "mps", 0},
+	{"kbit/s", "kbps", 0},
+	{"mbit/s", "mbps", 0},
+	{"gbit/s", "gbps", 0},
+	{"\xe2\x80\xb0", "permil", 0},     // ‰
+	{"\xe2\x82\xac", "eur", 1},        // €
+	{"$", "usd", 1},
+	{"\xc2\xa3", "gbp", 1},            // £
+	{"\xc2\xa5", "jpy", 1},            // ¥
+	{"\xc2\xa2", "cent", 1},           // ¢
+	{"\xe2\x82\xb9", "inr", 1},        // ₹
+	{"\xe2\x82\xbd", "rub", 1},        // ₽
+	{"\xe2\x82\xba", "try", 1},        // ₺
+	{"\xe2\x82\xa9", "krw", 1},        // ₩
+	{"\xe2\x82\xbf", "btc", 1},        // ₿
+	{"\xe2\x82\xb4", "uah", 1},        // ₴
+	{"\xe2\x82\xa3", "frf", 1},        // ₣
+	{NULL, NULL, 0}
+};
+
+int UnitAt(const char *p, int *n_words, int *len)
+{//==============================================
+// Is there a unit at p (start of a word in the clause buffer)?
+// Returns its index in unit_patterns, or -1. *n_words: how many buffer
+// words it takes (the buffer may have spaces inside it, "° c"),
+// *len: number of bytes.
+	int ix;
+	for(ix=0; unit_patterns[ix].pattern != NULL; ix++)
+	{
+		const char *pat = unit_patterns[ix].pattern;
+		const char *q = p;
+		int spaces = 0;
+		while(*pat != 0)
+		{
+			if((*q == ' ') && (q > p) && (q[1] != ' '))
+			{
+				q++;
+				spaces++;
+				continue;
+			}
+			if(tolower((unsigned char)*q) != (unsigned char)*pat)
+				break;
+			q++;
+			pat++;
+		}
+		if((*pat == 0) && ((*q == ' ') || (*q == 0)))
+		{
+			*n_words = spaces + 1;
+			*len = q - p;
+			return(ix);
+		}
+	}
+	return(-1);
+}
+
+int UnitForm(Translator *tr, const char *num_end)
+{//=============================================
+// num_end: the last digit of a number. Returns the plural form 1, 2 or 3
+// (gettext rule for hr, sr, bs); 2 for a decimal number.
+	const char *p = num_end;
+	int n;
+	while(IsDigit09(p[-1])) p--;
+	if((p[-1] == tr->langopts.decimal_sep) && IsDigit09(p[-2]))
+		return(2);
+	n = num_end[0] - '0';
+	if(num_end > p)
+		n += 10 * (num_end[-1] - '0');
+	if(((n % 10) == 1) && (n != 11))
+		return(1);
+	if(((n % 10) >= 2) && ((n % 10) <= 4) && ((n < 12) || (n > 14)))
+		return(2);
+	return(3);
+}
+
+int UnitPhonemes(Translator *tr, int unit, int form, char *ph)
+{//===========================================================
+	char key[30];
+	ph[0] = 0;
+	sprintf(key, "_u_%s_%d", unit_patterns[unit].id, form);
+	return(Lookup(tr, key, ph));
+}
+
+int UnitIsFeminine(Translator *tr, int unit)
+{//========================================
+	char key[30];
+	char ph[N_WORD_PHONEMES];
+	sprintf(key, "_u_%s_f", unit_patterns[unit].id);
+	return(Lookup(tr, key, ph));
+}
+
+int UnitIsCurrency(int unit)
+{
+	return(unit_patterns[unit].currency);
+}
+
+static int SeparatorAt(Translator *tr, const char *p);
+
+static int CurrencyBefore(Translator *tr, char *word)
+{//==================================================
+// A currency sign written before the number ("$5", "€ 10")? word: a group
+// of the number. Returns the unit index or -1.
+	char *p = word;
+	char *start;
+	int n_words, len, unit;
+	// go back over earlier groups of the same number
+	for(;;)
+	{
+		if(IsDigit09(p[-3]) && (SeparatorAt(tr, &p[-2]) == 2))
+			p -= 2;
+		else if(IsDigit09(p[-2]) && (SeparatorAt(tr, &p[-1]) == 1))
+			p -= 1;
+		else
+			break;
+		while(IsDigit09(p[-1])) p--;
+	}
+	start = p;
+	if((p[-1] != ' ') || (p[-2] == ' ') || (p[-2] == 0))
+		return(-1);
+	p -= 2;
+	while((p[-1] != ' ') && (p[-1] != 0)) p--;   // start of the previous word
+	if(((unit = UnitAt(p, &n_words, &len)) >= 0) && (n_words == 1) && (&p[len+1] == start) && unit_patterns[unit].currency)
+		return(unit);
+	return(-1);
 }
 
 
@@ -2366,7 +2528,39 @@ static int TranslateNumber_1(Translator *tr, char *word, char *ph_out, unsigned 
 
 	}
 
-	LookupNum3(tr, value, ph_buf, suppress_null, thousandplex, prev_thousands | ordinal | decimal_point);
+	// DS9: a unit with a special character after the number, or a currency sign
+	// before it. A feminine unit makes the final digits feminine ("jedna minuta",
+	// "dvije funte"), except after a decimal fraction.
+	int unit_after = -1;
+	int unit_before = -1;
+	int unit_fem = 0;
+	if((thousandplex == 0) && (ordinal == 0))
+	{
+		int unit_words, unit_len;
+		char *q = &word[n_digits];
+		if((q[0] == tr->langopts.decimal_sep) && IsDigit09(q[1]))
+		{
+			q++;
+			while(IsDigit09(*q)) q++;
+		}
+		if(q[0] == ' ')
+			unit_after = UnitAt(&q[1], &unit_words, &unit_len);
+		unit_before = CurrencyBefore(tr, word);
+		{
+			// only units for which this language has words
+			char ph_test[N_WORD_PHONEMES];
+			if((unit_after >= 0) && !UnitPhonemes(tr, unit_after, 3, ph_test))
+				unit_after = -1;
+			if((unit_before >= 0) && !UnitPhonemes(tr, unit_before, 3, ph_test))
+				unit_before = -1;
+		}
+		if(unit_after >= 0)
+			unit_before = -1;
+		if((decimal_point == 0) && (((unit_after >= 0) && UnitIsFeminine(tr, unit_after)) || ((unit_before >= 0) && UnitIsFeminine(tr, unit_before))))
+			unit_fem = 0x400;
+	}
+
+	LookupNum3(tr, value, ph_buf, suppress_null, thousandplex, prev_thousands | ordinal | decimal_point | unit_fem);
 	if((thousandplex > 0) && (tr->langopts.numbers2 & 0x200))
 		sprintf(ph_out,"%s%s%c%s%s",ph_zeros,ph_append,phonEND_WORD,ph_buf2,ph_buf);  // say "thousands" before its number
 	else
@@ -2471,7 +2665,19 @@ static int TranslateNumber_1(Translator *tr, char *word, char *ph_out, unsigned 
 			decimal_point = 0;
 		}
 	}
-	if((ph_out[0] != 0) && (ph_out[0] != phonSWITCH))
+	if(unit_before >= 0)
+	{
+		// DS9: currency sign before the number is spoken after it ("$5" is "pet dolara")
+		char ph_unit[N_WORD_PHONEMES];
+		if(UnitPhonemes(tr, unit_before, UnitForm(tr, &word[n_digits-1]), ph_unit))
+		{
+			len = strlen(ph_out);
+			if((len + strlen(ph_unit) + 2) < N_WORD_PHONEMES)
+				sprintf(&ph_out[len], "%c%s", phonEND_WORD, ph_unit);
+		}
+	}
+
+	if((ph_out[0] != 0) && (ph_out[0] != phonSWITCH) && (unit_after < 0))
 	{
 		int next_char;
 		char *p;

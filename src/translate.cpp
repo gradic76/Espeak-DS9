@@ -1927,6 +1927,37 @@ static int TranslateWord2(Translator *tr, char *word, WORD_TAB *wtab, int pre_pa
 		flags = TranslateWord(translator, word, next_pause, wtab, &word_replaced[2]);
 
 		{
+			// DS9: a unit with a special character after a number gets the form the
+			// number needs ("2 °C" is "dva stupnja Celzija"); a currency sign before
+			// a number is silent here and spoken after the number (TranslateNumber_1).
+			// Only if the language's dictionary has the words (_u_<id>_1/2/3).
+			int unit, unit_words, unit_len;
+			char ph_unit[N_WORD_PHONEMES];
+			if((unit = UnitAt(word, &unit_words, &unit_len)) >= 0)
+			{
+				if((word[-1] == ' ') && IsDigit09(word[-2]))
+				{
+					if(UnitPhonemes(translator, unit, UnitForm(translator, &word[-2]), ph_unit))
+					{
+						strcpy(word_phonemes, ph_unit);
+						flags &= ~FLAG_SPELLWORD;
+						if(unit_words > 1)
+						{
+							flags |= FLAG_SKIPWORDS;
+							dictionary_skipwords = unit_words - 1;
+						}
+					}
+				}
+				else if(UnitIsCurrency(unit) && (unit_words == 1) && (word[unit_len] == ' ') && IsDigit09(word[unit_len+1])
+					&& UnitPhonemes(translator, unit, 3, ph_unit))
+				{
+					word_phonemes[0] = 0;
+					flags &= ~FLAG_SPELLWORD;
+				}
+			}
+		}
+
+		{
 			// DS9: a vulgar fraction directly after a number ("1½", "2¾") is preceded
 			// by the language's connector word "_frac" if its dictionary has one
 			// (hbs: "i", so "jedan i polovina"); without it the two numbers run together
