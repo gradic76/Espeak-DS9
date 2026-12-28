@@ -1,0 +1,57 @@
+Rimski brojevi: prije i poslije (2026-12-28)
+
+Pravilo (Gordan): rimski broj se ne pretvara u broj i nema najave "rimsko", nego se slovka. Riječ se smatra rimskim brojem ako je napisana velikim slovima, ima barem dva slova i ispravan je rimski broj do 3999 (MMMCMXCIX). Pojedinačno slovo (I, V, X) i dalje je slovo.
+
+Prijepis izgovora je moj, iz zapisa fonema; uhom nije provjereno.
+
+Luj XIV.
+  prije: Luj rimsko četrnaest
+  sada: Luj iks i ve
+Ivan Pavao II.
+  prije: Ivan Pavao rimsko dva
+  sada: Ivan Pavao i i
+poglavlje III
+  prije: poglavlje rimsko tri
+  sada: poglavlje i i i
+XXI. stoljeće
+  prije: rimsko dvadeset jedan stoljeće
+  sada: iks iks i stoljeće
+Henrik VIII
+  prije: Henrik rimsko osam
+  sada: Henrik ve i i i
+II. svjetski rat
+  prije: rimsko dva svjetski rat
+  sada: i i svjetski rat
+VI smo došli
+  prije: rimsko šest smo došli
+  sada: ve i smo došli
+majica XL
+  prije: majica rimsko četrdeset
+  sada: majica iks el
+LX
+  prije: (čitano kao riječ)
+  sada: el iks
+MMXXVI
+  prije: mmksksvi (besmislica)
+  sada: em em iks iks ve i
+MCMLXIV
+  prije: (čitano kao riječ)
+  sada: em ce em el iks i ve
+MIX
+  prije: miks
+  sada: em i iks (ispravan rimski broj 1009)
+
+Bez promjene:
+
+I. dio: i dio (jedno slovo)
+veličina XXL: iks iks el (nije rimski broj, i prije slovkano)
+M i L: em i el
+CIVIL: civil (nije ispravan rimski broj)
+CD i DVD: ce de i de ve de
+XIVA: ksiva (nije rimski broj, čita se kao riječ)
+DID, MIC, LID: čitaju se kao riječi (nisu ispravni rimski brojevi)
+mix: miks (mala slova)
+
+Usput ispravljeno: izvorni eSpeak nije dopuštao ponovljeni M (MM, MMXXVI), pa takve godine nije prepoznavao.
+
+Drugi jezici se ne mijenjaju: slovkanje je uključeno samo za hrvatski, srpski i bosanski (provjereno en, de, it).
