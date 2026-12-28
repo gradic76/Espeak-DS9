@@ -1819,14 +1819,16 @@ static int IsEmojiLike(int c)
 // DS9: symbols, emoji and private use characters (icons)
 	if((c >= 0x2100) && (c < 0x2c00)) return(1);
 	if((c >= 0x2e00) && (c < 0x3000)) return(1);
-	if((c >= 0xe000) && (c <= 0xf8ff)) return(1);
+	if((c >= 0xe080) && (c <= 0xf8ff)) return(1);   // not eSpeak's markers U+E000..E07F
 	if(c >= 0x1f000) return(1);
 	return(0);
 }
 
 static int IsPrivateUse(int c)
 {
-	return(((c >= 0xe000) && (c <= 0xf8ff)) || ((c >= 0xf0000) && (c <= 0x10fffd)));
+	// U+E000..E07F are eSpeak's own markers (0xe000 + an ASCII character, e.g. a
+	// bracket whose name has already been spoken), not icons
+	return(((c >= 0xe080) && (c <= 0xf8ff)) || ((c >= 0xf0000) && (c <= 0x10fffd)));
 }
 
 static void EmojiAppend(char *out, int out_size, const char *ph, int count, Translator *tr)

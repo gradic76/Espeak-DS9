@@ -1,0 +1,8 @@
+hr|Ovo je - test (u zagradi) i "navodnici", te 'apostrofi'.
+hr|Crtica – en, crtica — em, tri točke… i znak § 5.
+hr|Popis: prvo; drugo! Treće? [uglata] {vitičasta} <manje>.
+hr|Kosa crta a/b, zvjezdica * i ljestve # te @ i & i % i _ i ~ i ^ i | i \.
+hr|- stavka jedan
+hr|1. stavka dva
+hr|Datoteka emojiji-rezultat.txt u mapi D:\Claude\Espeak.
+hr|Rezultat (2026-12-28) i ½ te © ® ™ ° ± × ÷.
