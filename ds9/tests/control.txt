@@ -1,0 +1,10 @@
+hr|Dobar dan, ovo je proba sintetizatora govora. Čađa, šećer, žličica i džep.
+hr|Površina je 25 m² i 3 m³, a temperatura 21 °C.
+hr|Pola je ½, četvrtina ¼, a tri četvrtine ¾.
+hr|Luj XIV. vladao je u 17. stoljeću, poglavlje III.
+hr|Datum 28.12.2026., vrijeme 10:45, cijena 1.234,56 eura, telefon 091 234 5678.
+hr|Je li to pitanje? Da! Možda... (u zagradi) "u navodnicima" - crtica.
+en|The quick brown fox jumps over the lazy dog. It costs $12.50, on 3rd May 2024.
+de|Größe, Straße und Übermut; das kostet 15 Euro.
+sr|Ово је ћирилица: Добар дан.
+ru|Съешь же ещё этих мягких французских булок.
