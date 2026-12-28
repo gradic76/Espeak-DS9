@@ -111,3 +111,14 @@ Kartica 2, Uređivač varijanti (Variant Editor):
 - Polazne varijante: one iz eSpeaka NG (104, iste su već instalirane kod Gordana).
 
 Ne: korisnički rječnik izgovora. NVDA dodatak: vjerojatno, poslije. Installer: da, poslije sučelja.
+
+REGISTRACIJA GLASOVA (Gordan, 2026-12-29), zamjenjuje pitanje B1
+
+Kao u starom Duddingtonovom eSpeaku: svaki registrirani glas je par jezik + varijanta i tako se i prikazuje (npr. "eSpeak DS9 hr + michael"); bez odabrane varijante vrijedi zadana. Za engleski s tri varijante dodaju se tri glasa.
+Tijek na kartici Postavke:
+1. Označi jezik (kvačica u stablu po kontinentima).
+2. Odaberi varijantu (padajući popis).
+3. Dodaj: par ide u popis glasova.
+4. U redu ili Primijeni: tek tada se glasovi registriraju.
+Popis prikazuje registrirane glasove; svaki se može označiti i ukloniti gumbom Ukloni, a registracija se miče nakon potvrde.
+Napomena (Claude): registracija i uklanjanje mijenjaju HKLM (da ih vide JAWS i NVDA), pa program na U redu/Primijeni traži administratorska prava (UAC).
