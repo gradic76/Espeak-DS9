@@ -1,0 +1,9 @@
+⅔	dve trećine
+⅖	dve petine
+√	koren
+∛	treći koren
+∜	četvrti koren
+←	strelica levo
+↔	strelica levo desno
+⇐	dvostruka strelica levo
+⇔	dvostruka strelica levo desno

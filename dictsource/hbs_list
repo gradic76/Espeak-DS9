@@ -192,8 +192,10 @@ _tld	t'ild&
    ⅑	d'EvEt,In&
    ⅒	d'EsEt,In&
    ⅔	dv'ije||tr*'EtS;InE
+?2 ⅔	dv'E||tr*'EtS;InE
    ¾	tr*'i||tS'EtvR2tInE
    ⅖	dv'ije||p'EtInE
+?2 ⅖	dv'E||p'EtInE
    ⅗	tr*'i||p'EtInE
    ⅘	tS'EtIRI||p'EtInE
    ⅚	p'Et||S'EstIn&
@@ -213,8 +215,11 @@ _tld	t'ild&
    ≫	mn'ogo||v'EtS;E||'od
    ∞	b'Eskon,&tSno
    √	k'oRIjen
+?2 √	k'oREn
    ∛	tr*'EtS;I||k'oRIjen
+?2 ∛	tr*'EtS;I||k'oREn
    ∜	tS'EtvR2tI||k'oRIjen
+?2 ∜	tS'EtvR2tI||k'oREn
    ∑	s'um&
    ∏	pr*'odUkt
    ∫	'intEgr*&l
@@ -244,12 +249,16 @@ _tld	t'ild&
    ″	s'EkUnd&
    →	str*'ElIts&||d'Esno
    ←	str*'ElIts&||l'ijevo
+?2 ←	str*'ElIts&||l'Evo
    ↑	str*'ElIts&||g'oRE
    ↓	str*'ElIts&||d'ol^e
    ↔	str*'ElIts&||l'ijevo||d'Esno
+?2 ↔	str*'ElIts&||l'Evo||d'Esno
    ⇒	dv'ostr*Uk&||str*'ElIts&||d'Esno
    ⇐	dv'ostr*Uk&||str*'ElIts&||l'ijevo
+?2 ⇐	dv'ostr*Uk&||str*'ElIts&||l'Evo
    ⇔	dv'ostr*Uk&||str*'ElIts&||l'ijevo||d'Esno
+?2 ⇔	dv'ostr*Uk&||str*'ElIts&||l'Evo||d'Esno
 
    _$    d'ol&R
    _-	m'inus
