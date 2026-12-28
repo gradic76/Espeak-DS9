@@ -367,6 +367,7 @@ _tld	t'ild&
 
    _dpt  _:z'a*Ez_
    _roman  r*'imsko
+   _frac   i       // DS9: connector between a number and a vulgar fraction ("1½" jedan i polovina)
 
 // not Roman numerals
 // vi	vi   // not needed if only all-capitals are spoken as Roman numbers

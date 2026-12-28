@@ -977,6 +977,23 @@ int TranslateLetter(Translator *tr, char *word, char *phonemes, int control)
 		}
 	}
 
+	// DS9: a vulgar fraction directly after a number ("1½", "2¾") is preceded by
+	// the language's connector word "_frac" if its dictionary has one
+	// (hbs: "i", so "jedan i polovina"); without it two numbers would run together
+	if((((letter >= 0xbc) && (letter <= 0xbe)) || ((letter >= 0x2150) && (letter <= 0x215e)) || (letter == 0x2189))
+		&& IsDigit09(word[-2]))
+	{
+		char ph_frac[30];
+		char ph_tmp[80];
+		ph_frac[0] = 0;
+		Lookup(tr, "_frac", ph_frac);
+		if((ph_frac[0] != 0) && (strlen(ph_frac) + strlen(ph_alphabet) + 2 < sizeof(ph_alphabet)))
+		{
+			strcpy(ph_tmp, ph_alphabet);
+			sprintf(ph_alphabet, "%s%c%s", ph_frac, phonEND_WORD, ph_tmp);
+		}
+	}
+
 	len = strlen(phonemes);
 
 	if(tr->langopts.accents & 2)  // 'capital' before or after the word ?
