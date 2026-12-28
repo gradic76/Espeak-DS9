@@ -38,11 +38,11 @@ Kroz SAPI ukrasna slova zvuče kao ista riječ pisana malim slovima.
 
 JEZICI
 
-Nazivi su iz Unicode CLDR 49.1 (prosinac 2026), za 47 jezika: oko 4200 naziva po jeziku, s bojama kože, zastavama i nizovima. Hrvatski je osnova zajedničkog rječnika, a srpske i bosanske razlike upisane su posebno (srpski: "lice sa širokim osmehom").
+Nazivi su iz Unicode CLDR 49.1 (prosinac 2026), za svih 61 jezik koji eSpeak ima, a CLDR pokriva: oko 4200 naziva po jeziku, s bojama kože, zastavama i nizovima. Hrvatski je osnova zajedničkog rječnika, a srpske i bosanske razlike upisane su posebno (srpski: "lice sa širokim osmehom").
 
-Zasad bez emojija: asamski, bengalski, grčki, gudžaratski, hindski, gruzijski, kanadski, malajalamski, nepalski, orijski, pandžapski, singalski, tamilski i teluški. Kod njih se prevođenje rječnika ruši; to su jezici čija slova eSpeak interno sažima. Istražit ću posebno.
+Dopuna istog dana: i asamski, bengalski, grčki, gudžaratski, hindski, gruzijski, kanadski, malajalamski, nepalski, orijski, pandžapski, singalski, tamilski i teluški sada imaju emojije. Pad je bio zbog međuspremnika retka od 200 bajtova u prevoditelju rječnika; nazivi u tim pismima trebaju 2 do 3 bajta po slovu. Primjeri: grčki "Καλημέρα 😀" i tamilski "வணக்கம் 😀" čitaju nazive na svom jeziku.
 
-Veličina: podaci glasa narasli su s 2,4 na 10,6 MB. Svaki glas učitava samo svoj rječnik; hrvatski ima 541 KB.
+Veličina: podaci glasa narasli su s 2,4 na 14 MB. Svaki glas učitava samo svoj rječnik; hrvatski ima 541 KB.
 
 
 32 BITA
