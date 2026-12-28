@@ -42,6 +42,7 @@ extern char word_phonemes[N_WORD_PHONEMES];    // a word translated into phoneme
 static int linenum;
 static int error_count;
 static int text_mode = 0;
+static int text_words = 0;   // DS9: $textwords
 static int debug_flag = 0;
 static int error_need_dictionary = 0;
 
@@ -142,6 +143,7 @@ MNEM_TAB mnem_flags[] = {
 
 	{"$textmode",  200},
 	{"$phonememode", 201},
+	{"$textwords", 202},   // DS9: text of one or more words, translated to phonemes when compiling (emoji names)
 	{NULL,   -1}
 };
 
@@ -511,6 +513,12 @@ static int compile_line(char *linebuf, char *dict_line, int *hash)
 				else if(flagnum == 201)
 				{
 					text_mode = 0;
+					text_words = 0;
+				}
+				else if(flagnum == 202)
+				{
+					text_mode = 1;
+					text_words = 1;
 				}
 				else if(flagnum == BITNUM_FLAG_TEXTMODE)
 				{
@@ -615,7 +623,8 @@ static int compile_line(char *linebuf, char *dict_line, int *hash)
 			break;
 
 		case 4:
-			if(isspace2(c))
+			// DS9: with $textwords the text runs to the end of the line or a comment
+			if(isspace2(c) && (!text_words || (c == '\n') || (c == 0)))
 			{
 				p[0] = 0;   /* terminate phonetic */
 				step = 5;
@@ -636,7 +645,52 @@ static int compile_line(char *linebuf, char *dict_line, int *hash)
 	if(text_mode)
 		text_not_phonemes = 1;
 
-	if(text_not_phonemes)
+	if(text_words && (phonetic != nullstring) && (word[0] != '_'))
+	{
+		// DS9: translate each word of the text into phonemes now, with this
+		// language's rules, and store phonemes (several words, unlike $textmode)
+		char wordbuf[N_WORD_BYTES+4];
+		char *w;
+		char *w_end;
+		int len_ph = 0;
+		int n;
+
+		for(n = strlen(phonetic); (n > 0) && isspace2(phonetic[n-1]); n--)
+			phonetic[n-1] = 0;   // trailing spaces before a comment
+
+		encoded_ph[0] = 0;
+		w = phonetic;
+		while(*w != 0)
+		{
+			while(isspace2(*w)) w++;
+			if(*w == 0)
+				break;
+			for(w_end = w; (*w_end != 0) && !isspace2(*w_end); w_end++) ;
+			n = w_end - w;
+			if(n > N_WORD_BYTES-10)
+				n = N_WORD_BYTES-10;
+			wordbuf[0] = 0;
+			wordbuf[1] = ' ';
+			memcpy(&wordbuf[2], w, n);
+			strcpy(&wordbuf[2+n], "   ");
+			TranslateWord(translator, &wordbuf[2], 0, NULL, NULL);
+			n = strlen(word_phonemes);
+			if((n == 0) && (error_need_dictionary < 3))
+			{
+				error_need_dictionary++;
+				fprintf(f_log,"%5d: Need to compile dictionary again\n",linenum);
+			}
+			if(len_ph + n + 2 >= 160)
+				break;   // too long for an entry (length byte, phoneme buffers): keep the words that fit
+			if(len_ph > 0)
+				encoded_ph[len_ph++] = phonEND_WORD;
+			strcpy(&encoded_ph[len_ph], word_phonemes);
+			len_ph += n;
+			w = w_end;
+		}
+		text_not_phonemes = 0;
+	}
+	else if(text_not_phonemes)
 	{
 		if(word[0] == '_')
 		{
@@ -855,9 +909,10 @@ static int compile_dictlist_file(const char *path, const char* filename)
 	FILE *f_in;
 	char buf[200];
 	char fname[sizeof(path_home)+45];
-	char dict_line[128];
+	char dict_line[256];   // DS9: was 128; emoji entries are longer
 
 	text_mode = 0;
+	text_words = 0;
 
 	// try with and without '.txt' extension
 	sprintf(fname,"%s%s.txt",path,filename);
@@ -1971,6 +2026,7 @@ int CompileDictionary(const char *dsource, const char *dict_name, FILE *log, cha
 		compile_dictlist_file(path,"list");
 	}
 	compile_dictlist_file(path,"extra");
+	compile_dictlist_file(path,"emoji");   // DS9: emoji and other symbol names from CLDR
 
 	compile_dictlist_end(f_out);
 	offset_rules = ftell(f_out);
