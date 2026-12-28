@@ -11,13 +11,13 @@ try {
     Copy-Item -Recurse -Force (Join-Path $in 'dist') $app
     $p = Start-Process "$env:WINDIR\System32\regsvr32.exe" -ArgumentList '/s', "`"$app\espeak_sapi.dll`"" -Wait -PassThru
     Log "regsvr32 exit=$($p.ExitCode)"
-    Log "CLSID InprocServer32: $((Get-ItemProperty 'Registry::HKEY_CLASSES_ROOT\CLSID\{BE985C8D-BE32-4A22-AA93-55C16A6D1D91}\InprocServer32').'(default)')"
+    Log "CLSID InprocServer32: $((Get-ItemProperty 'Registry::HKEY_CLASSES_ROOT\CLSID\{FF1D7416-98A7-4599-888D-C7CEAF768993}\InprocServer32').'(default)')"
 
     $key = 'HKLM:\SOFTWARE\Microsoft\Speech\Voices\Tokens\eSpeakDS9_hr'
     New-Item -Force $key | Out-Null
     New-Item -Force "$key\Attributes" | Out-Null
     Set-ItemProperty $key '(default)' 'eSpeak DS9 hr'
-    Set-ItemProperty $key 'CLSID' '{BE985C8D-BE32-4A22-AA93-55C16A6D1D91}'
+    Set-ItemProperty $key 'CLSID' '{FF1D7416-98A7-4599-888D-C7CEAF768993}'
     Set-ItemProperty $key 'Path' $app
     Set-ItemProperty $key 'VoiceName' 'hr'
     Set-ItemProperty "$key\Attributes" 'Name' 'eSpeak DS9 hr'

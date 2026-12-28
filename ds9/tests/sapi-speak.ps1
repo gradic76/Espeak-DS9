@@ -9,7 +9,8 @@ param(
     [Parameter(Mandatory)] [string] $VoiceName,
     [Parameter(Mandatory)] [string] $TokenKey,
     [Parameter(Mandatory)] [string] $TestFile,
-    [Parameter(Mandatory)] [string] $OutDir
+    [Parameter(Mandatory)] [string] $OutDir,
+    [string] $Hive = "HKEY_LOCAL_MACHINE"
 )
 $ErrorActionPreference = 'Stop'
 New-Item -ItemType Directory -Force $OutDir | Out-Null
@@ -22,7 +23,7 @@ $v = New-Object -ComObject SAPI.SpVoice
 try { $all = $v.GetVoices(); for ($i = 0; $i -lt $all.Count; $i++) { Log "  voice: $($all.Item($i).GetDescription())" } } catch { Log "  voice list ERROR $($_.Exception.Message)" }
 # Token by registry key, because GetVoices fails if any installed voice has a broken token
 $tok = New-Object -ComObject SAPI.SpObjectToken
-$tok.SetId("HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\$TokenKey")
+$tok.SetId("$Hive\SOFTWARE\Microsoft\Speech\Voices\Tokens\$TokenKey")
 $v.Voice = $tok
 $v.EventInterests = 33790   # SVEAllEvents, so SAPI records bookmarks in Status
 Log "Selected: $($v.Voice.GetDescription())"

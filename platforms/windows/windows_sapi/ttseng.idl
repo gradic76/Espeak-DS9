@@ -28,7 +28,7 @@ typedef struct VOICEITEM
 
 //=== CoClass definitions =====================================================
 [
-	uuid(7192AA2F-F759-43e9-91E7-226371EF6B2F),
+	uuid(EBA0B2D7-34BE-4FE7-9DAD-78FF3E51C729),  // DS9: own LIBID (was 7192AA2F-F759-43e9-91E7-226371EF6B2F)
 	version(1.0),
 	helpstring("Simple TTS Engine 1.0 Type Library")
 ]
@@ -38,7 +38,7 @@ library SAMPLETTSENGLib
 	importlib("stdole2.tlb");
 
 	[
-		uuid(BE985C8D-BE32-4A22-AA93-55C16A6D1D91),
+		uuid(FF1D7416-98A7-4599-888D-C7CEAF768993),  // DS9: own CLSID, so DS9 and the original eSpeak can be installed side by side (was BE985C8D-BE32-4A22-AA93-55C16A6D1D91)
 //		uuid(A832755E-9C2A-40b4-89B2-3A92EE705852),
 		helpstring("SampleTTSEngine Class")
 	]
