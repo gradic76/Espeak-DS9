@@ -1,0 +1,68 @@
+½	polovina
+⅓	trećina
+¼	četvrtina
+⅕	petina
+⅙	šestina
+⅐	sedmina
+⅛	osmina
+⅑	devetina
+⅒	desetina
+⅔	dvije trećine
+¾	tri četvrtine
+⅖	dvije petine
+⅗	tri petine
+⅘	četiri petine
+⅚	pet šestina
+⅜	tri osmine
+⅝	pet osmina
+⅞	sedam osmina
+↉	nula trećina
+⁄	kroz
+±	plus minus
+∓	minus plus
+≠	nije jednako
+≈	približno
+≡	identično
+≤	manje ili jednako
+≥	veće ili jednako
+≪	mnogo manje od
+≫	mnogo veće od
+∞	beskonačno
+√	korijen
+∛	treći korijen
+∜	četvrti korijen
+∑	suma
+∏	produkt
+∫	integral
+∂	parcijalno
+∆	delta
+∇	nabla
+∈	element
+∉	nije element
+∩	presjek
+∪	unija
+⊂	podskup
+⊃	nadskup
+∅	prazan skup
+∀	za svaki
+∃	postoji
+¬	ne
+∧	i
+∨	ili
+⋅	puta
+∘	kružić
+−	minus
+‱	promirijada
+№	broj
+℃	stupanj Celzija
+℉	stupanj Fahrenheita
+′	minuta
+″	sekunda
+→	strelica desno
+←	strelica lijevo
+↑	strelica gore
+↓	strelica dolje
+↔	strelica lijevo desno
+⇒	dvostruka strelica desno
+⇐	dvostruka strelica lijevo
+⇔	dvostruka strelica lijevo desno

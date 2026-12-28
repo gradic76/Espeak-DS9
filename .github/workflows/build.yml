@@ -26,6 +26,14 @@ jobs:
           dumpbin /headers out\dist\espeak.exe | findstr /c:"machine"
           dumpbin /exports out\dist\espeak_sapi.dll | findstr /c:"Dll"
 
+      - name: Compiled dictionaries match their sources
+        shell: bash
+        run: |
+          # Recompile the dictionaries DS9 changes and fail if the committed
+          # espeak-data differs from what the sources produce.
+          for v in hr; do out/dist/espeak.exe --path=. --compile=$v; done
+          git diff --exit-code --stat -- espeak-data
+
       - name: Smoke test
         shell: cmd
         run: |

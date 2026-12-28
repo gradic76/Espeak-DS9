@@ -2861,8 +2861,13 @@ if((c == '/') && (tr->langopts.testing & 2) && IsDigit09(next_in) && IsAlpha(pre
 	c = ' ';
 }
 #endif
-			if((c == 0x92) || (c == 0xb4) || (c == 0x2019) || (c == 0x2032))
-				c = '\'';    // 'microsoft' quote or sexed closing single quote, or prime - possibly used as apostrophe
+			if((c == 0x92) || (c == 0xb4) || (c == 0x2019))
+				c = '\'';    // 'microsoft' quote or sexed closing single quote - possibly used as apostrophe
+
+			// DS9: prime (U+2032) is an apostrophe only between two letters; elsewhere
+			// (45° 30′, f′) it keeps its own name from the dictionary
+			if((c == 0x2032) && IsAlpha(prev_out) && IsAlpha(next_in))
+				c = '\'';
 
 			if(((c == 0x2018) || (c == '?')) && IsAlpha(prev_out) && IsAlpha(next_in))
 			{
