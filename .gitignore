@@ -19,3 +19,4 @@ reference/
 out/
 
 *.log
+out-x86/

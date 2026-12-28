@@ -43,7 +43,7 @@
 #include <wchar.h>
 #include <wctype.h>
 #define iswdigit(c)  ((unsigned int)(c) - '0' < 10u)
-#ifndef _WIN64  // DS9: no 64-bit PortAudio library; x64 build writes WAV files only
+#if !defined(_WIN64) && !defined(DS9_NO_PORTAUDIO)  // DS9: no PortAudio in the DS9 builds (x64 and x86); they write WAV files only
 #define USE_PORTAUDIO
 #endif
 #define NO_VARIADIC_MACROS

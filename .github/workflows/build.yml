@@ -6,27 +6,35 @@ on:
   workflow_dispatch:
 
 jobs:
-  windows-x64:
+  windows:
     runs-on: windows-2022
+    strategy:
+      matrix:
+        include:
+          - arch: x64
+            out: out
+          - arch: x86
+            out: out-x86
     steps:
       - uses: actions/checkout@v4
 
       - uses: ilammy/msvc-dev-cmd@v1
         with:
-          arch: x64
+          arch: ${{ matrix.arch }}
 
       - name: Build
         shell: cmd
-        run: ds9\build.cmd
+        run: ds9\build.cmd ${{ matrix.arch }}
 
       - name: Check architecture
         shell: cmd
         run: |
-          dumpbin /headers out\dist\espeak_sapi.dll | findstr /c:"machine"
-          dumpbin /headers out\dist\espeak.exe | findstr /c:"machine"
-          dumpbin /exports out\dist\espeak_sapi.dll | findstr /c:"Dll"
+          dumpbin /headers ${{ matrix.out }}\dist\espeak_sapi.dll | findstr /c:"machine"
+          dumpbin /headers ${{ matrix.out }}\dist\espeak.exe | findstr /c:"machine"
+          dumpbin /exports ${{ matrix.out }}\dist\espeak_sapi.dll | findstr /c:"Dll"
 
       - name: Compiled dictionaries match their sources
+        if: matrix.arch == 'x64'
         shell: bash
         run: |
           # Recompile the dictionaries DS9 changes and fail if the committed
@@ -37,19 +45,19 @@ jobs:
       - name: Smoke test
         shell: cmd
         run: |
-          out\dist\espeak.exe --path=out\dist -v hr -w out\smoke.wav "Dobar dan, ovo je proba."
-          dir out\smoke.wav
+          ${{ matrix.out }}\dist\espeak.exe --path=${{ matrix.out }}\dist -v hr -w ${{ matrix.out }}\smoke.wav "Dobar dan, ovo je proba."
+          dir ${{ matrix.out }}\smoke.wav
 
       - name: Bookmark test
         shell: cmd
-        run: out\tests\marktest.exe out\dist
+        run: ${{ matrix.out }}\tests\marktest.exe ${{ matrix.out }}\dist
 
       - uses: actions/upload-artifact@v4
         with:
-          name: espeak-ds9-x64
-          path: out/dist
+          name: espeak-ds9-${{ matrix.arch }}
+          path: ${{ matrix.out }}/dist
 
       - uses: actions/upload-artifact@v4
         with:
-          name: tests-x64
-          path: out/tests
+          name: tests-${{ matrix.arch }}
+          path: ${{ matrix.out }}/tests

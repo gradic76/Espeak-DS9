@@ -636,6 +636,20 @@ static int GetC(void)
 	if((option_multibyte == espeakCHARS_WCHAR) || (option_multibyte == espeakCHARS_16BIT))
 	{
 		count_characters++;
+		// DS9: UTF-16 surrogate pair (wchar_t is 16 bits on Windows, so SAPI text
+		// has emoji and other characters above U+FFFF in two parts). Combine them
+		// into one character, and count both parts so that text positions
+		// (word events for screen readers) stay in UTF-16 units.
+		if((c1 >= 0xd800) && (c1 <= 0xdbff))
+		{
+			c2 = GetC_get();
+			if((c2 >= 0xdc00) && (c2 <= 0xdfff))
+			{
+				count_characters++;
+				return(0x10000 + ((c1 - 0xd800) << 10) + (c2 - 0xdc00));
+			}
+			ungot2 = c2;   // not a pair: keep the next character
+		}
 		return(c1);   // wchar_t  text
 	}
 

@@ -1783,6 +1783,37 @@ int SetTranslator2(const char *new_language)
 
 
 
+int DecorativeToPlain(int c)
+{//=========================
+// DS9: decorative forms of Latin letters and digits -> plain letters and digits.
+// Mathematical alphanumerics (U+1D400..1D7FF), fullwidth ASCII, circled,
+// parenthesized, squared and negative circled/squared letters.
+	if(c < 0x2000)
+		return(c);
+	if((c >= 0x1d400) && (c <= 0x1d6a3))
+	{
+		int ix = (c - 0x1d400) % 52;   // each style: A..Z then a..z
+		return((ix < 26) ? ('A' + ix) : ('a' + ix - 26));
+	}
+	if((c >= 0x1d7ce) && (c <= 0x1d7ff))
+		return('0' + (c - 0x1d7ce) % 10);   // mathematical digits, five styles
+	if((c >= 0xff01) && (c <= 0xff5e))
+		return(c - 0xfee0);   // fullwidth ASCII
+	if((c >= 0x24b6) && (c <= 0x24cf))
+		return('A' + c - 0x24b6);   // circled capital letters
+	if((c >= 0x24d0) && (c <= 0x24e9))
+		return('a' + c - 0x24d0);   // circled small letters
+	if((c >= 0x249c) && (c <= 0x24b5))
+		return('a' + c - 0x249c);   // parenthesized small letters
+	if((c >= 0x1f130) && (c <= 0x1f149))
+		return('A' + c - 0x1f130);  // squared capital letters
+	if((c >= 0x1f150) && (c <= 0x1f169))
+		return('A' + c - 0x1f150);  // negative circled capital letters
+	if((c >= 0x1f170) && (c <= 0x1f189))
+		return('A' + c - 0x1f170);  // negative squared capital letters
+	return(c);
+}
+
 static int TranslateWord2(Translator *tr, char *word, WORD_TAB *wtab, int pre_pause, int next_pause)
 {//=================================================================================================
 	int flags=0;
@@ -2866,6 +2897,13 @@ void *TranslateClause(Translator *tr, FILE *f_text, const void *vp_input, int *t
 			c = cc;
 		}
 		next_in_nbytes = utf8_in(&next_in,&source[source_index]);
+
+		// DS9: decorative letters and digits (mathematical bold, italic, script...,
+		// fullwidth, circled, squared) are read as the plain letters they show:
+		// "𝐃𝐨𝐛𝐚𝐫 𝐝𝐚𝐧" is "Dobar dan". Gordan, 2026-12-28.
+		c = DecorativeToPlain(c);
+		next_in = DecorativeToPlain(next_in);
+		prev_in = DecorativeToPlain(prev_in);
 
 		if(c == 0)
 		{

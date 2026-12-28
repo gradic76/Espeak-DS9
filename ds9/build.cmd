@@ -1,16 +1,31 @@
 @echo off
-rem Builds the x64 SAPI5 engine (espeak_sapi.dll) and the x64 command-line
-rem program (espeak.exe) from the original eSpeak sources.
-rem Must run in an x64 MSVC developer environment (vcvars64).
+rem Builds the SAPI5 engine (espeak_sapi.dll) and the command-line program
+rem (espeak.exe) from the original eSpeak sources.
+rem Usage: build.cmd [x64|x86]   (default x64)
+rem Must run in an MSVC developer environment for that architecture
+rem (vcvars64 or vcvars32). Output: out\ for x64, out-x86\ for x86.
 rem Follows the original procedure from platforms\windows\*\!ReadMe.txt:
 rem the shared src files are copied next to the Windows-specific headers,
 rem which replace the Linux versions (speech.h, StdAfx.h). The dummy
 rem stdint.h is not copied: modern MSVC has a real one.
 setlocal
 set ROOT=%~dp0..
-set OUT=%ROOT%\out
-set CFLAGS=/nologo /c /O2 /MT /W3 /EHsc /DWIN32 /D_WINDOWS /DNDEBUG /D_CRT_SECURE_NO_WARNINGS /D_CRT_NONSTDC_NO_WARNINGS /we4311 /we4312
+set ARCH=%1
+if "%ARCH%"=="" set ARCH=x64
+if /i "%ARCH%"=="x64" (
+  set OUT=%ROOT%\out
+  set MACHINE=X64
+  set MIDLENV=x64
+) else (
+  set OUT=%ROOT%\out-x86
+  set MACHINE=X86
+  set MIDLENV=win32
+)
+set CFLAGS=/nologo /c /O2 /MT /W3 /EHsc /DWIN32 /D_WINDOWS /DNDEBUG /D_CRT_SECURE_NO_WARNINGS /D_CRT_NONSTDC_NO_WARNINGS /DDS9_NO_PORTAUDIO /we4311 /we4312
+set ENGINE_OBJ=compiledict.obj dictionary.obj intonation.obj klatt.obj numbers.obj phonemelist.obj readclause.obj setlengths.obj sonic.obj speak_lib.obj synth_mbrola.obj synthdata.obj synthesize.obj tr_languages.obj translate.obj voices.obj wavegen.obj
+set SAPI_LIBS=kernel32.lib user32.lib advapi32.lib ole32.lib oleaut32.lib uuid.lib sapi.lib
 
+echo === Building %ARCH% into %OUT% ===
 if exist "%OUT%" rmdir /s /q "%OUT%"
 mkdir "%OUT%\sapi\src" "%OUT%\cmd\src" "%OUT%\dist" || exit /b 1
 
@@ -22,18 +37,18 @@ copy /y "%ROOT%\platforms\windows\windows_sapi\src\StdAfx.h" "%OUT%\sapi\src" >n
 for %%f in (stdafx.cpp stdafx.h ttseng.cpp ttseng.def ttseng.idl ttseng.rc ttsengobj.cpp ttsengobj.h ttsengobj.rgs ttsengver.h resource.h version.rc2) do copy /y "%ROOT%\platforms\windows\windows_sapi\%%f" "%OUT%\sapi" >nul || exit /b 1
 
 pushd "%OUT%\sapi"
-midl /nologo /env x64 /h TtsEng.h /iid TtsEng_i.c /tlb TtsEng.tlb ttseng.idl || exit /b 1
+midl /nologo /env %MIDLENV% /h TtsEng.h /iid TtsEng_i.c /tlb TtsEng.tlb ttseng.idl || exit /b 1
 rc /nologo /fo ttseng.res ttseng.rc || exit /b 1
 cl %CFLAGS% /D_USRDLL /D_ATL_STATIC_REGISTRY stdafx.cpp ttseng.cpp ttsengobj.cpp || exit /b 1
 for %%f in (compiledict dictionary intonation klatt numbers phonemelist readclause setlengths sonic speak_lib synth_mbrola synthdata synthesize tr_languages translate voices wavegen) do cl %CFLAGS% /D_USRDLL /Fo%%f.obj src\%%f.cpp || exit /b 1
-link /nologo /DLL /MACHINE:X64 /DEF:ttseng.def /OUT:espeak_sapi.dll *.obj ttseng.res kernel32.lib user32.lib advapi32.lib ole32.lib oleaut32.lib uuid.lib sapi.lib || exit /b 1
+link /nologo /DLL /MACHINE:%MACHINE% /DEF:ttseng.def /OUT:espeak_sapi.dll stdafx.obj ttseng.obj ttsengobj.obj %ENGINE_OBJ% ttseng.res %SAPI_LIBS% || exit /b 1
 rem Trace build of the SAPI engine: logs to C:\ds9\out\trace.txt (Sandbox tests only).
 cl %CFLAGS% /D_USRDLL /D_ATL_STATIC_REGISTRY /DDS9_TRACE /Fottsengobj_trace.obj ttsengobj.cpp || exit /b 1
-link /nologo /DLL /MACHINE:X64 /DEF:ttseng.def /OUT:espeak_sapi_trace.dll stdafx.obj ttseng.obj ttsengobj_trace.obj compiledict.obj dictionary.obj intonation.obj klatt.obj numbers.obj phonemelist.obj readclause.obj setlengths.obj sonic.obj speak_lib.obj synth_mbrola.obj synthdata.obj synthesize.obj tr_languages.obj translate.obj voices.obj wavegen.obj ttseng.res kernel32.lib user32.lib advapi32.lib ole32.lib oleaut32.lib uuid.lib sapi.lib || exit /b 1
+link /nologo /DLL /MACHINE:%MACHINE% /DEF:ttseng.def /OUT:espeak_sapi_trace.dll stdafx.obj ttseng.obj ttsengobj_trace.obj %ENGINE_OBJ% ttseng.res %SAPI_LIBS% || exit /b 1
 rem Test program: drives the same library objects as the SAPI wrapper, without SAPI.
 copy /y "%ROOT%\ds9\tests\marktest.cpp" . >nul || exit /b 1
 cl %CFLAGS% marktest.cpp || exit /b 1
-link /nologo /MACHINE:X64 /SUBSYSTEM:CONSOLE /OUT:marktest.exe marktest.obj compiledict.obj dictionary.obj intonation.obj klatt.obj numbers.obj phonemelist.obj readclause.obj setlengths.obj sonic.obj speak_lib.obj synth_mbrola.obj synthdata.obj synthesize.obj tr_languages.obj translate.obj voices.obj wavegen.obj kernel32.lib user32.lib advapi32.lib || exit /b 1
+link /nologo /MACHINE:%MACHINE% /SUBSYSTEM:CONSOLE /OUT:marktest.exe marktest.obj %ENGINE_OBJ% kernel32.lib user32.lib advapi32.lib || exit /b 1
 popd
 
 echo === Command-line program ===
@@ -44,7 +59,7 @@ copy /y "%ROOT%\platforms\windows\windows_cmd\StdAfx.h" "%OUT%\cmd" >nul || exit
 
 pushd "%OUT%\cmd"
 for %%f in (compiledict dictionary intonation klatt numbers phonemelist readclause setlengths sonic speak synth_mbrola synthdata synthesize tr_languages translate voices wavegen) do cl %CFLAGS% /D_CONSOLE /Fo%%f.obj src\%%f.cpp || exit /b 1
-link /nologo /MACHINE:X64 /SUBSYSTEM:CONSOLE /OUT:espeak.exe *.obj kernel32.lib user32.lib advapi32.lib winmm.lib || exit /b 1
+link /nologo /MACHINE:%MACHINE% /SUBSYSTEM:CONSOLE /OUT:espeak.exe *.obj kernel32.lib user32.lib advapi32.lib winmm.lib || exit /b 1
 popd
 
 echo === Package ===
