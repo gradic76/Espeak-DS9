@@ -1234,6 +1234,9 @@ int TranslateRoman(Translator *tr, char *word, char *ph_out, WORD_TAB *wtab)
 		return(0);
 	}
 
+	if(tr->langopts.numbers2 & NUM2_ROMAN_SPELL)
+		return(-1);   // DS9: the caller spells the word ("XIV" is "iks i ve"); Gordan, 2026-12-28
+
 	if(CheckDotOrdinal(tr, word_start, word, wtab, 1))
 		wtab[0].flags |= FLAG_ORDINAL;
 

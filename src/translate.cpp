@@ -1049,7 +1049,14 @@ int TranslateWord(Translator *tr, char *word_start, int next_pause, WORD_TAB *wt
 				if((wflags & FLAG_LAST_WORD) || !(wtab[1].flags & FLAG_NOSPACE))
 				{
 					// don't use Roman number if this word is not separated from the next word (eg. "XLTest")
-					if((found = TranslateRoman(tr, word1, phonemes, wtab)) != 0)
+					if((found = TranslateRoman(tr, word1, phonemes, wtab)) < 0)
+					{
+						// DS9: a Roman number in a language with NUM2_ROMAN_SPELL: spell it
+						found = 0;
+						spell_word = 1;
+						dictionary_flags[0] |= FLAG_ABBREV;
+					}
+					else if(found != 0)
 						dictionary_flags[0] |= FLAG_ABBREV;   // prevent emphasis if capitals
 				}
 			}
