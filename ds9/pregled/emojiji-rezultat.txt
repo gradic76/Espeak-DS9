@@ -1,0 +1,57 @@
+Emojiji, ukrasna slova i 32-bitni glas: rezultat (2026-12-28)
+
+Prijepis izgovora je moj, iz zapisa fonema; uhom nije provjereno. Kroz SAPI je provjereno da 64-bitni i 32-bitni glas daju isti zvuk i da emojiji proizvode govor (duljine zapisa), ali ne i što se točno čuje.
+
+
+EMOJIJI (hrvatski)
+
+Bok 😀: bok nasmijano lice
+👍: palac gore
+👍🏽: palac gore maslinasta boja kože
+🇭🇷: zastava Hrvatska
+🇭🇷🇩🇪: zastava Hrvatska, zastava Njemačka
+👨‍👩‍👧: obitelj muškarac žena i djevojčica
+👩‍⚕️: liječnica
+❤️ i ❤: crveno srce
+🥹: lice koje se suzdržava od suza
+🫠: lice koje se topi
+😂😂😂: tri lice sa suzama radosnicama
+15 puta 😂: petnaest lice sa suzama radosnicama
+😀😂: nasmijano lice, lice sa suzama radosnicama
+Bok 😀😀: bok dva nasmijano lice
+🏳️‍🌈: zastava duginih boja
+♪ ☀ ☎: osminka, sunce, telefon
+znak ikone iz aplikacije (privatno područje Unicodea): ikona
+5️⃣: pet (tipka se čita kao broj)
+✓ i ♞: šute (CLDR nema njihov hrvatski naziv; mogu se dodati ručno)
+
+Broj ispred naziva je po uzoru na VoiceOver i ne sklanja se ("tri lice", ne "tri lica").
+
+
+UKRASNA SLOVA
+
+𝐃𝐨𝐛𝐚𝐫 𝐝𝐚𝐧, 𝓓𝓸𝓫𝓪𝓻 𝓭𝓪𝓷, Ｄｏｂａｒ ｄａｎ, Ⓓⓞⓑⓐⓡ, 🅳🅾🅱🅰🆁: dobar dan
+𝟏𝟐𝟑: sto dvadeset tri
+
+Kroz SAPI ukrasna slova zvuče kao ista riječ pisana malim slovima.
+
+
+JEZICI
+
+Nazivi su iz Unicode CLDR 49.1 (prosinac 2026), za 47 jezika: oko 4200 naziva po jeziku, s bojama kože, zastavama i nizovima. Hrvatski je osnova zajedničkog rječnika, a srpske i bosanske razlike upisane su posebno (srpski: "lice sa širokim osmehom").
+
+Zasad bez emojija: asamski, bengalski, grčki, gudžaratski, hindski, gruzijski, kanadski, malajalamski, nepalski, orijski, pandžapski, singalski, tamilski i teluški. Kod njih se prevođenje rječnika ruši; to su jezici čija slova eSpeak interno sažima. Istražit ću posebno.
+
+Veličina: podaci glasa narasli su s 2,4 na 10,6 MB. Svaki glas učitava samo svoj rječnik; hrvatski ima 541 KB.
+
+
+32 BITA
+
+32-bitni glas gradi se uz 64-bitni i govori identično (243 primjera, kontrolne rečenice, SAPI). Probna registracija na tvom računalu sada ima oba, s istim imenom "eSpeak DS9 hr": 64-bitni programi (JAWS, NVDA) vide 64-bitni, 32-bitni programi 32-bitni.
+
+Za JAWS-ov problem sa zvučnom karticom: JAWS je 64-bitni program i uzima 64-bitni glas. Je li moguće natjerati ga da koristi 32-bitni, ne znam; to treba isprobati u JAWS-u.
+
+
+USPUT ISPRAVLJENO U IZVORNOM eSPEAKU
+
+Unos rječnika duži od 127 bajtova kvario je pretragu i zapis rječnika (duljina se čitala kao broj s predznakom). Postojeći rječnici to nisu dosezali, emojiji jesu.
