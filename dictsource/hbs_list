@@ -127,14 +127,15 @@ _tld	t'ild&
 ?4 .	tatSk&	$max3
    €	'euRo
 ?4 €	'evr*o
-   @	_'at
-?2 @	tRgovatSkoi
+   @	pr*'i   // DS9: Gordan 2026-12-28, @ is "pri" (was "at")
+?2 @	pr*'i
    &	_'end
    !	'usklItSnIk
 ?2 !	'uzvItSnIk
    :	dv'ototSk&
 ?4 :	dv'ot&tSk&
-   #	br*'oj_	$max3
+   #	l^'estvE	$max3   // DS9: Gordan 2026-12-28, hr "ljestve", sr "taraba" (was "broj")
+?2 #	t'AR&b&	$max3
    /	kr*'oz_	$max3
    \	b'EkslES	$max3
    ^	ts'iRkumfleks
@@ -265,8 +266,8 @@ _tld	t'ild&
    _*	zvj'ezdits&
 ?2 _*	zv'ezdits&
    _=	j'edn&ko
-   _@	t'r-g'ov&tSko||'a
-?2 _@	et
+   _@	pr*'i   // DS9: was "trgovacko a"
+?2 _@	pr*'i
 
    _(	'otvoRen&||z'agr*ad&
    _)	z'atvoRen&||z'agr*ad&
