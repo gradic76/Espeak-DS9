@@ -124,3 +124,18 @@ _u_rub_f	a	?2
 _u_uah_1	grivna	?2
 _u_uah_2	grivne	?2
 _u_uah_3	grivni	?2
+_u_kelvin_1	kelvin	hr
+_u_kelvin_2	kelvina	hr
+_u_kelvin_3	kelvina	hr
+_u_reaumur_1	stupanj Reomira	hr
+_u_reaumur_2	stupnja Reomira	hr
+_u_reaumur_3	stupnjeva Reomira	hr
+_u_rankine_1	stupanj Renkina	hr
+_u_rankine_2	stupnja Renkina	hr
+_u_rankine_3	stupnjeva Renkina	hr
+_u_reaumur_1	stepen Reomira	?4
+_u_reaumur_2	stepena Reomira	?4
+_u_reaumur_3	stepeni Reomira	?4
+_u_rankine_1	stepen Renkina	?4
+_u_rankine_2	stepena Renkina	?4
+_u_rankine_3	stepeni Renkina	?4

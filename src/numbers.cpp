@@ -2032,6 +2032,13 @@ static const UNIT_PATTERN unit_patterns[] = {
 	{"\xc2\xb0" "celcius", "degc", 0},  // °Celcius (sic, JAWS)
 	{"\xc2\xb0" "celsius", "degc", 0},  // °Celsius
 	{"\xc2\xb0" "fahrenheit", "degf", 0},
+	// other temperature scales (Gordan, 2026-12-28): kelvin only with its own sign or
+	// the old "°K" ("300 K" stays as written: K alone is ambiguous); Reaumur, Rankine
+	{"\xe2\x84\xaa", "kelvin", 0},     // KELVIN SIGN
+	{"\xc2\xb0" "k", "kelvin", 0},      // °K (old notation)
+	{"\xc2\xb0" "r\xc3\xa9", "reaumur", 0},  // °Ré
+	{"\xc2\xb0" "re", "reaumur", 0},   // °Re
+	{"\xc2\xb0" "r", "rankine", 0},    // °R
 	{"\xc2\xb0" "c", "degc", 0},       // °C
 	{"\xe2\x84\x83", "degc", 0},       // ℃
 	{"\xc2\xb0" "f", "degf", 0},       // °F

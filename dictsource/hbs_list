@@ -602,6 +602,22 @@ _tld	t'ild&
 ?4 _u_degf_1	st'EpEn||f'AREnh,Ajt&
 ?4 _u_degf_2	st'EpEn&||f'AREnh,Ajt&
 ?4 _u_degf_3	st'EpEnI||f'AREnh,Ajt&
+// DS9: other temperature scales (2026-12-28)
+   _u_kelvin_1	k'ElvIn
+   _u_kelvin_2	k'ElvIn&
+   _u_kelvin_3	k'ElvIn&
+   _u_reaumur_1	st'up&n^||r*'Eom,IR&
+   _u_reaumur_2	st'upn^&||r*'Eom,IR&
+   _u_reaumur_3	st'upn^ev&||r*'Eom,IR&
+   _u_rankine_1	st'up&n^||r*'ENkIn&
+   _u_rankine_2	st'upn^&||r*'ENkIn&
+   _u_rankine_3	st'upn^ev&||r*'ENkIn&
+?4 _u_reaumur_1	st'EpEn||r*'Eom,IR&
+?4 _u_reaumur_2	st'EpEn&||r*'Eom,IR&
+?4 _u_reaumur_3	st'EpEnI||r*'Eom,IR&
+?4 _u_rankine_1	st'EpEn||r*'ENkIn&
+?4 _u_rankine_2	st'EpEn&||r*'ENkIn&
+?4 _u_rankine_3	st'EpEnI||r*'ENkIn&
 ?4 _u_deg_1	st'EpEn
 ?4 _u_deg_2	st'EpEn&
 ?4 _u_deg_3	st'EpEnI
