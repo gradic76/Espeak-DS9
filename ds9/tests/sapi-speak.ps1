@@ -48,6 +48,11 @@ foreach ($row in [IO.File]::ReadAllLines($TestFile, [Text.Encoding]::UTF8)) {
 }
 
 try {
+    SpeakToFile 'Prvi dio <pitch middle="5">drugi dio</pitch> kraj.' (Join-Path $OutDir 'xml.wav') 8   # SVSFIsXML, no bookmark
+    Log "xml (no bookmark) bytes=$((Get-Item (Join-Path $OutDir 'xml.wav')).Length)"
+} catch { Log "xml (no bookmark) ERROR $($_.Exception.Message)" }
+
+try {
     SpeakToFile 'Prvi dio <bookmark mark="jedan"/> drugi dio <bookmark mark="dva"/> kraj.' (Join-Path $OutDir 'bookmarks.wav') 8   # SVSFIsXML
     Log "bookmark last=$($v.Status.LastBookmark) id=$($v.Status.LastBookmarkId)"
 } catch { Log "bookmark ERROR $($_.Exception.Message)" }

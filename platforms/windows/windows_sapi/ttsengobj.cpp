@@ -23,6 +23,50 @@
 #include "src/speak_lib.h"
 #include "stdio.h"
 
+// DS9: diagnostic trace, only in the trace build (/DDS9_TRACE). Writes what
+// SAPI sends to the engine and what the engine returns to SAPI.
+#ifdef DS9_TRACE
+#include <stdarg.h>
+static void Ds9Trace(const char *fmt, ...)
+{
+	FILE *f = fopen("C:\\ds9\\out\\trace.txt", "a");
+	if(f == NULL) return;
+	va_list ap;
+	va_start(ap, fmt);
+	vfprintf(f, fmt, ap);
+	va_end(ap);
+	fclose(f);
+}
+static void Ds9TraceText(const char *label, const wchar_t *p, unsigned int n)
+{
+	FILE *f = fopen("C:\\ds9\\out\\trace.txt", "a");
+	if(f == NULL) return;
+	fprintf(f, "%s [%u]: ", label, n);
+	for(unsigned int i = 0; i < n && p[i] != 0; i++)
+	{
+		if(p[i] < 32 || p[i] > 126) fprintf(f, "\\x%02x", (unsigned int)p[i]);
+		else fputc((char)p[i], f);
+	}
+	fprintf(f, "\n");
+	fclose(f);
+}
+static int Ds9SafeSynth(const wchar_t *text, unsigned int *exception_code)
+{
+	*exception_code = 0;
+	__try
+	{
+		return espeak_Synth(text,0,0,POS_CHARACTER,0,espeakCHARS_WCHAR | espeakKEEP_NAMEDATA | espeakPHONEMES,NULL,NULL);
+	}
+	__except(*exception_code = GetExceptionCode(), EXCEPTION_EXECUTE_HANDLER)
+	{
+		return -1;
+	}
+}
+#define DS9TRACE(x) Ds9Trace x
+#else
+#define DS9TRACE(x)
+#endif
+
 #define CTRL_EMBEDDED  1
 
 CTTSEngObj *m_EngObj;
@@ -247,10 +291,19 @@ int SynthCallback(short *wav, int numsamples, espeak_EVENT *events)
 #endif
 	}
 	if(n_Events > 0)
-		m_OutputSite->AddEvents(Events, n_Events );
+	{
+#ifdef DS9_TRACE
+		for(int k=0; k<n_Events; k++)
+			DS9TRACE(("event id=%d type=%d offset=%llu wParam=%llu lParam=%lld\n", Events[k].eEventId, Events[k].elParamType, Events[k].ullAudioStreamOffset, (unsigned long long)Events[k].wParam, (long long)Events[k].lParam));
+#endif
+		HRESULT hr_ev = m_OutputSite->AddEvents(Events, n_Events );
+		DS9TRACE(("AddEvents n=%d hr=0x%08X\n", n_Events, (unsigned int)hr_ev));
+		(void)hr_ev;
+	}
 
 	// return the sound data
 	hr = m_OutputSite->Write(wav, numsamples*2, NULL);
+	DS9TRACE(("Write samples=%d hr=0x%08X\n", numsamples, (unsigned int)hr));
 	return(hr);
 }
 
@@ -798,6 +851,14 @@ STDMETHODIMP CTTSEngObj::Speak( DWORD dwSpeakFlags,
     else
     {
 		InitNamedata();
+#ifdef DS9_TRACE
+		DS9TRACE(("=== Speak flags=0x%X\n", (unsigned int)dwSpeakFlags));
+		for(const SPVTEXTFRAG *f = pTextFragList; f != NULL; f = f->pNext)
+		{
+			DS9TRACE(("frag action=%d srcoffset=%u len=%u\n", (int)f->State.eAction, (unsigned int)f->ulTextSrcOffset, (unsigned int)f->ulTextLen));
+			Ds9TraceText("  text", f->pTextStart, f->ulTextLen);
+		}
+#endif
 
         //--- Init some vars
         m_pCurrFrag   = pTextFragList;
@@ -854,9 +915,19 @@ STDMETHODIMP CTTSEngObj::Speak( DWORD dwSpeakFlags,
 
 		if(size > 0)
 		{
+#ifdef DS9_TRACE
+			Ds9TraceText("buffer", TextBuf, size);
+			for(int k=0; k<frag_count; k++)
+				DS9TRACE(("frag_offsets[%d] textix=%u bufix=%u cmdlen=%u\n", k, frag_offsets[k].textix, frag_offsets[k].bufix, frag_offsets[k].cmdlen));
+			unsigned int exc;
+			int r = Ds9SafeSynth(TextBuf, &exc);
+			DS9TRACE(("espeak_Synth result=%d exception=0x%08X\n", r, exc));
+#else
 			espeak_Synth(TextBuf,0,0,POS_CHARACTER,0,espeakCHARS_WCHAR | espeakKEEP_NAMEDATA | espeakPHONEMES,NULL,NULL);
+#endif
 		}
 	}
+	DS9TRACE(("Speak returns hr=0x%08X\n", (unsigned int)hr));
     return hr;
 } /* CTTSEngObj::Speak */
 

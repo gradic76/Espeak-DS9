@@ -27,6 +27,9 @@ rc /nologo /fo ttseng.res ttseng.rc || exit /b 1
 cl %CFLAGS% /D_USRDLL /D_ATL_STATIC_REGISTRY stdafx.cpp ttseng.cpp ttsengobj.cpp || exit /b 1
 for %%f in (compiledict dictionary intonation klatt numbers phonemelist readclause setlengths sonic speak_lib synth_mbrola synthdata synthesize tr_languages translate voices wavegen) do cl %CFLAGS% /D_USRDLL /Fo%%f.obj src\%%f.cpp || exit /b 1
 link /nologo /DLL /MACHINE:X64 /DEF:ttseng.def /OUT:espeak_sapi.dll *.obj ttseng.res kernel32.lib user32.lib advapi32.lib ole32.lib oleaut32.lib uuid.lib sapi.lib || exit /b 1
+rem Trace build of the SAPI engine: logs to C:\ds9\out\trace.txt (Sandbox tests only).
+cl %CFLAGS% /D_USRDLL /D_ATL_STATIC_REGISTRY /DDS9_TRACE /Fottsengobj_trace.obj ttsengobj.cpp || exit /b 1
+link /nologo /DLL /MACHINE:X64 /DEF:ttseng.def /OUT:espeak_sapi_trace.dll stdafx.obj ttseng.obj ttsengobj_trace.obj compiledict.obj dictionary.obj intonation.obj klatt.obj numbers.obj phonemelist.obj readclause.obj setlengths.obj sonic.obj speak_lib.obj synth_mbrola.obj synthdata.obj synthesize.obj tr_languages.obj translate.obj voices.obj wavegen.obj ttseng.res kernel32.lib user32.lib advapi32.lib ole32.lib oleaut32.lib uuid.lib sapi.lib || exit /b 1
 rem Test program: drives the same library objects as the SAPI wrapper, without SAPI.
 copy /y "%ROOT%\ds9\tests\marktest.cpp" . >nul || exit /b 1
 cl %CFLAGS% marktest.cpp || exit /b 1
@@ -51,5 +54,6 @@ xcopy /e /i /q /y "%ROOT%\espeak-data" "%OUT%\dist\espeak-data" >nul || exit /b 
 copy /y "%ROOT%\License.txt" "%OUT%\dist" >nul || exit /b 1
 mkdir "%OUT%\tests" || exit /b 1
 copy /y "%OUT%\sapi\marktest.exe" "%OUT%\tests" >nul || exit /b 1
+copy /y "%OUT%\sapi\espeak_sapi_trace.dll" "%OUT%\tests" >nul || exit /b 1
 echo Build OK
 endlocal

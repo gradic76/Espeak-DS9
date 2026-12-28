@@ -4,7 +4,9 @@
 param(
     [Parameter(Mandatory)] [string] $Dist,
     [Parameter(Mandatory)] [string] $OutDir,
-    [int] $TimeoutSeconds = 240
+    [int] $TimeoutSeconds = 240,
+    # Optional: another engine DLL (e.g. the trace build) used instead of dist\espeak_sapi.dll
+    [string] $EngineDll = ''
 )
 $ErrorActionPreference = 'Stop'
 if (Get-Process WindowsSandboxRemoteSession -ErrorAction SilentlyContinue) { Write-Output 'A Sandbox is already open; close it first.'; exit 2 }
@@ -14,6 +16,7 @@ if (Test-Path $work) { Remove-Item -Recurse -Force $work }
 $in = Join-Path $work 'in'
 New-Item -ItemType Directory -Force $in | Out-Null
 Copy-Item -Recurse $Dist (Join-Path $in 'dist')
+if ($EngineDll) { Copy-Item -Force $EngineDll (Join-Path $in 'dist\espeak_sapi.dll') }
 foreach ($f in 'sandbox-inner.ps1', 'sapi-speak.ps1', 'control.txt') { Copy-Item (Join-Path $here $f) $in }
 if (Test-Path $OutDir) { Remove-Item -Recurse -Force $OutDir }
 New-Item -ItemType Directory -Force $OutDir | Out-Null
