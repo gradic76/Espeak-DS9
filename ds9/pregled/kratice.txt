@@ -26,10 +26,10 @@ npr.      en pe er              na primjer
 tj.       te je                 to jest
 itd.      i te de               i tako dalje
 i sl.     i es el               i slično
-tzv.      tzv (kao riječ)       takozvani
-odn.      odn (kao rijeÄ)       odnosno
-usp.      usp (kao rijeÄ)       usporedi
-god.      god (kao rijeÄ)       godine
+tzv.      te ze ve              takozvani
+odn.      odn (kao riječ)       odnosno
+usp.      usp (kao riječ)       usporedi
+god.      god (kao riječ)       godine
 mr. sc.   em er es ce           magistar znanosti
 dr. sc.   de er es ce           doktor znanosti
 
