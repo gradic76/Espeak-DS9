@@ -3,9 +3,9 @@ _1f	jedna	hr
 _u_degc_1	stupanj Celzija	hr
 _u_degc_2	stupnja Celzija	hr
 _u_degc_3	stupnjeva Celzija	hr
-_u_degf_1	stupanj Fahrenheita	hr
-_u_degf_2	stupnja Fahrenheita	hr
-_u_degf_3	stupnjeva Fahrenheita	hr
+_u_degf_1	stupanj Farenhajta	hr
+_u_degf_2	stupnja Farenhajta	hr
+_u_degf_3	stupnjeva Farenhajta	hr
 _u_deg_1	stupanj	hr
 _u_deg_2	stupnja	hr
 _u_deg_3	stupnjeva	hr

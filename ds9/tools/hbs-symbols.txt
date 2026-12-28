@@ -55,7 +55,7 @@
 ‱	promirijada
 №	broj
 ℃	stupanj Celzija
-℉	stupanj Fahrenheita
+℉	stupanj Farenhajta
 ′	minuta
 ″	sekunda
 →	strelica desno
