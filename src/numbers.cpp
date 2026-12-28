@@ -1186,7 +1186,8 @@ int TranslateRoman(Translator *tr, char *word, char *ph_out, WORD_TAB *wtab)
 		else
 			repeat = 0;
 
-		if((prev > 1) && (prev != 10) && (prev != 100))
+		// DS9: 1000 can repeat like 10 and 100 (MM, MMXXVI); it was missing here
+		if((prev > 1) && (prev != 10) && (prev != 100) && (prev != 1000))
 		{
 			if(value >= prev)
 				return(0);
