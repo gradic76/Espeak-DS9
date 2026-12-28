@@ -7,8 +7,8 @@
 
 #ifdef _ATL_STATIC_REGISTRY
 #include <statreg.h>
-#include <statreg.cpp>
+// DS9: statreg.cpp and atlimpl.cpp no longer exist in modern ATL (implementation is in the headers)
 #endif
 
-#include <atlimpl.cpp>
+
 

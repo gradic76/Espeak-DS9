@@ -23,6 +23,11 @@
 extern CComModule _Module;
 #include <atlcom.h>
 
+// DS9: SPDBG_FUNC came from spdebug.h in the old SAPI SDK; it is a debug-only no-op
+#ifndef SPDBG_FUNC
+#define SPDBG_FUNC(name)
+#endif
+
 //{{AFX_INSERT_LOCATION}}
 // Microsoft Visual C++ will insert additional declarations immediately before the previous line.
 
