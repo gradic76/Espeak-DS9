@@ -17,6 +17,7 @@ $textwords
 ₩	won
 ₰	xu Đức
 ₮	Tugrik Mông Cổ
+€	euro
 ฿	Bạt Thái Lan
 ៛	Riel Campuchia
 ؋	Afghani Afghanistan
@@ -395,8 +396,8 @@ $textwords
 ❗	dấu chấm than đỏ
 ❣	dấu chấm than hình trái tim đậm
 ❤	trái tim màu đỏ
-❤‍🔥	trái tim bốc lửa
-❤‍🩹	trái tim đang lành
+❤🔥	trái tim bốc lửa
+❤🩹	trái tim đang lành
 ℗	bản quyền ghi âm
 ✅	dấu chọn đậm màu trắng
 ✊	nắm đấm giơ lên
@@ -464,24 +465,24 @@ $textwords
 ⛹	người chơi bóng
 ⛺	lều
 ⛽	bơm nhiên liệu
-⛹‍♀	người phụ nữ chơi bóng
-⛹‍♂	người đàn ông chơi bóng
+⛹♀	người phụ nữ chơi bóng
+⛹♂	người đàn ông chơi bóng
 ⛹🏻	người chơi bóng màu da sáng
-⛹🏻‍♀	người phụ nữ chơi bóng màu da sáng
-⛹🏻‍♂	người đàn ông chơi bóng màu da sáng
+⛹🏻♀	người phụ nữ chơi bóng màu da sáng
+⛹🏻♂	người đàn ông chơi bóng màu da sáng
 ⛹🏼	người chơi bóng màu da sáng trung bình
-⛹🏼‍♀	người phụ nữ chơi bóng màu da sáng trung bình
-⛹🏼‍♂	người đàn ông chơi bóng màu da sáng trung bình
+⛹🏼♀	người phụ nữ chơi bóng màu da sáng trung bình
+⛹🏼♂	người đàn ông chơi bóng màu da sáng trung bình
 ⛹🏽	người chơi bóng màu da trung bình
-⛹🏽‍♀	người phụ nữ chơi bóng màu da trung bình
-⛹🏽‍♂	người đàn ông chơi bóng màu da trung bình
+⛹🏽♀	người phụ nữ chơi bóng màu da trung bình
+⛹🏽♂	người đàn ông chơi bóng màu da trung bình
 ⛹🏾	người chơi bóng màu da tối trung bình
-⛹🏾‍♀	người phụ nữ chơi bóng màu da tối trung bình
-⛹🏾‍♂	người đàn ông chơi bóng màu da tối trung bình
+⛹🏾♀	người phụ nữ chơi bóng màu da tối trung bình
+⛹🏾♂	người đàn ông chơi bóng màu da tối trung bình
 ⛹🏿	người chơi bóng màu da tối
-⛹🏿‍♀	người phụ nữ chơi bóng màu da tối
-⛹🏿‍♂	người đàn ông chơi bóng màu da tối
-⛓‍💥	xích bị đứt
+⛹🏿♀	người phụ nữ chơi bóng màu da tối
+⛹🏿♂	người đàn ông chơi bóng màu da tối
+⛓💥	xích bị đứt
 ⭐	ngôi sao
 ⭕	vòng tròn lớn đậm
 ∞	biểu tượng vô cực
@@ -845,7 +846,7 @@ $textwords
 🍂	lá rụng
 🍃	lá rung rinh trong gió
 🍄	nấm
-🍄‍🟫	nấm màu nâu
+🍄🟫	nấm màu nâu
 🍅	cà chua
 🍆	cà tím
 🍇	chùm nho
@@ -853,7 +854,7 @@ $textwords
 🍉	dưa hấu
 🍊	quýt
 🍋	chanh tây
-🍋‍🟩	chanh ta
+🍋🟩	chanh ta
 🍌	chuối
 🍍	dứa
 🍎	táo đỏ
@@ -979,59 +980,59 @@ $textwords
 🏂🏾	người trượt ván tuyết màu da tối trung bình
 🏂🏿	người trượt ván tuyết màu da tối
 🏃	người chạy
-🏃‍➡	người chạy hướng sang phải
-🏃‍♀	người phụ nữ đang chạy
-🏃‍♀‍➡	người phụ nữ đang chạy hướng sang phải
-🏃‍♂	người đàn ông đang chạy
-🏃‍♂‍➡	người đàn ông đang chạy hướng sang phải
+🏃➡	người chạy hướng sang phải
+🏃♀	người phụ nữ đang chạy
+🏃♀➡	người phụ nữ đang chạy hướng sang phải
+🏃♂	người đàn ông đang chạy
+🏃♂➡	người đàn ông đang chạy hướng sang phải
 🏃🏻	người chạy màu da sáng
-🏃🏻‍➡	người chạy màu da sáng hướng sang phải
-🏃🏻‍♀	người phụ nữ đang chạy màu da sáng
-🏃🏻‍♀‍➡	người phụ nữ đang chạy màu da sáng hướng sang phải
-🏃🏻‍♂	người đàn ông đang chạy màu da sáng
-🏃🏻‍♂‍➡	người đàn ông đang chạy màu da sáng hướng sang phải
+🏃🏻➡	người chạy màu da sáng hướng sang phải
+🏃🏻♀	người phụ nữ đang chạy màu da sáng
+🏃🏻♀➡	người phụ nữ đang chạy màu da sáng hướng sang phải
+🏃🏻♂	người đàn ông đang chạy màu da sáng
+🏃🏻♂➡	người đàn ông đang chạy màu da sáng hướng sang phải
 🏃🏼	người chạy màu da sáng trung bình
-🏃🏼‍➡	người chạy màu da sáng trung bình hướng sang phải
-🏃🏼‍♀	người phụ nữ đang chạy màu da sáng trung bình
-🏃🏼‍♀‍➡	người phụ nữ đang chạy màu da sáng trung bình hướng sang phải
-🏃🏼‍♂	người đàn ông đang chạy màu da sáng trung bình
-🏃🏼‍♂‍➡	người đàn ông đang chạy màu da sáng trung bình hướng sang phải
+🏃🏼➡	người chạy màu da sáng trung bình hướng sang phải
+🏃🏼♀	người phụ nữ đang chạy màu da sáng trung bình
+🏃🏼♀➡	người phụ nữ đang chạy màu da sáng trung bình hướng sang phải
+🏃🏼♂	người đàn ông đang chạy màu da sáng trung bình
+🏃🏼♂➡	người đàn ông đang chạy màu da sáng trung bình hướng sang phải
 🏃🏽	người chạy màu da trung bình
-🏃🏽‍➡	người chạy màu da trung bình hướng sang phải
-🏃🏽‍♀	người phụ nữ đang chạy màu da trung bình
-🏃🏽‍♀‍➡	người phụ nữ đang chạy màu da trung bình hướng sang phải
-🏃🏽‍♂	người đàn ông đang chạy màu da trung bình
-🏃🏽‍♂‍➡	người đàn ông đang chạy màu da trung bình hướng sang phải
+🏃🏽➡	người chạy màu da trung bình hướng sang phải
+🏃🏽♀	người phụ nữ đang chạy màu da trung bình
+🏃🏽♀➡	người phụ nữ đang chạy màu da trung bình hướng sang phải
+🏃🏽♂	người đàn ông đang chạy màu da trung bình
+🏃🏽♂➡	người đàn ông đang chạy màu da trung bình hướng sang phải
 🏃🏾	người chạy màu da tối trung bình
-🏃🏾‍➡	người chạy màu da tối trung bình hướng sang phải
-🏃🏾‍♀	người phụ nữ đang chạy màu da tối trung bình
-🏃🏾‍♀‍➡	người phụ nữ đang chạy màu da tối trung bình hướng sang phải
-🏃🏾‍♂	người đàn ông đang chạy màu da tối trung bình
-🏃🏾‍♂‍➡	người đàn ông đang chạy màu da tối trung bình hướng sang phải
+🏃🏾➡	người chạy màu da tối trung bình hướng sang phải
+🏃🏾♀	người phụ nữ đang chạy màu da tối trung bình
+🏃🏾♀➡	người phụ nữ đang chạy màu da tối trung bình hướng sang phải
+🏃🏾♂	người đàn ông đang chạy màu da tối trung bình
+🏃🏾♂➡	người đàn ông đang chạy màu da tối trung bình hướng sang phải
 🏃🏿	người chạy màu da tối
-🏃🏿‍➡	người chạy màu da tối hướng sang phải
-🏃🏿‍♀	người phụ nữ đang chạy màu da tối
-🏃🏿‍♀‍➡	người phụ nữ đang chạy màu da tối hướng sang phải
-🏃🏿‍♂	người đàn ông đang chạy màu da tối
-🏃🏿‍♂‍➡	người đàn ông đang chạy màu da tối hướng sang phải
+🏃🏿➡	người chạy màu da tối hướng sang phải
+🏃🏿♀	người phụ nữ đang chạy màu da tối
+🏃🏿♀➡	người phụ nữ đang chạy màu da tối hướng sang phải
+🏃🏿♂	người đàn ông đang chạy màu da tối
+🏃🏿♂➡	người đàn ông đang chạy màu da tối hướng sang phải
 🏄	người lướt sóng
-🏄‍♀	người phụ nữ lướt sóng
-🏄‍♂	người đàn ông lướt sóng
+🏄♀	người phụ nữ lướt sóng
+🏄♂	người đàn ông lướt sóng
 🏄🏻	người lướt sóng màu da sáng
-🏄🏻‍♀	người phụ nữ lướt sóng màu da sáng
-🏄🏻‍♂	người đàn ông lướt sóng màu da sáng
+🏄🏻♀	người phụ nữ lướt sóng màu da sáng
+🏄🏻♂	người đàn ông lướt sóng màu da sáng
 🏄🏼	người lướt sóng màu da sáng trung bình
-🏄🏼‍♀	người phụ nữ lướt sóng màu da sáng trung bình
-🏄🏼‍♂	người đàn ông lướt sóng màu da sáng trung bình
+🏄🏼♀	người phụ nữ lướt sóng màu da sáng trung bình
+🏄🏼♂	người đàn ông lướt sóng màu da sáng trung bình
 🏄🏽	người lướt sóng màu da trung bình
-🏄🏽‍♀	người phụ nữ lướt sóng màu da trung bình
-🏄🏽‍♂	người đàn ông lướt sóng màu da trung bình
+🏄🏽♀	người phụ nữ lướt sóng màu da trung bình
+🏄🏽♂	người đàn ông lướt sóng màu da trung bình
 🏄🏾	người lướt sóng màu da tối trung bình
-🏄🏾‍♀	người phụ nữ lướt sóng màu da tối trung bình
-🏄🏾‍♂	người đàn ông lướt sóng màu da tối trung bình
+🏄🏾♀	người phụ nữ lướt sóng màu da tối trung bình
+🏄🏾♂	người đàn ông lướt sóng màu da tối trung bình
 🏄🏿	người lướt sóng màu da tối
-🏄🏿‍♀	người phụ nữ lướt sóng màu da tối
-🏄🏿‍♂	người đàn ông lướt sóng màu da tối
+🏄🏿♀	người phụ nữ lướt sóng màu da tối
+🏄🏿♂	người đàn ông lướt sóng màu da tối
 🏅	huy chương thể thao
 🏆	cúp
 🏇	đua ngựa
@@ -1043,59 +1044,59 @@ $textwords
 🏈	bóng bầu dục Mỹ
 🏉	bóng bầu dục
 🏊	người bơi
-🏊‍♀	người phụ nữ đang bơi
-🏊‍♂	người đàn ông đang bơi
+🏊♀	người phụ nữ đang bơi
+🏊♂	người đàn ông đang bơi
 🏊🏻	người bơi màu da sáng
-🏊🏻‍♀	người phụ nữ đang bơi màu da sáng
-🏊🏻‍♂	người đàn ông đang bơi màu da sáng
+🏊🏻♀	người phụ nữ đang bơi màu da sáng
+🏊🏻♂	người đàn ông đang bơi màu da sáng
 🏊🏼	người bơi màu da sáng trung bình
-🏊🏼‍♀	người phụ nữ đang bơi màu da sáng trung bình
-🏊🏼‍♂	người đàn ông đang bơi màu da sáng trung bình
+🏊🏼♀	người phụ nữ đang bơi màu da sáng trung bình
+🏊🏼♂	người đàn ông đang bơi màu da sáng trung bình
 🏊🏽	người bơi màu da trung bình
-🏊🏽‍♀	người phụ nữ đang bơi màu da trung bình
-🏊🏽‍♂	người đàn ông đang bơi màu da trung bình
+🏊🏽♀	người phụ nữ đang bơi màu da trung bình
+🏊🏽♂	người đàn ông đang bơi màu da trung bình
 🏊🏾	người bơi màu da tối trung bình
-🏊🏾‍♀	người phụ nữ đang bơi màu da tối trung bình
-🏊🏾‍♂	người đàn ông đang bơi màu da tối trung bình
+🏊🏾♀	người phụ nữ đang bơi màu da tối trung bình
+🏊🏾♂	người đàn ông đang bơi màu da tối trung bình
 🏊🏿	người bơi màu da tối
-🏊🏿‍♀	người phụ nữ đang bơi màu da tối
-🏊🏿‍♂	người đàn ông đang bơi màu da tối
+🏊🏿♀	người phụ nữ đang bơi màu da tối
+🏊🏿♂	người đàn ông đang bơi màu da tối
 🏋	người cử tạ
-🏋‍♀	người phụ nữ cử tạ
-🏋‍♂	người đàn ông cử tạ
+🏋♀	người phụ nữ cử tạ
+🏋♂	người đàn ông cử tạ
 🏋🏻	người cử tạ màu da sáng
-🏋🏻‍♀	người phụ nữ cử tạ màu da sáng
-🏋🏻‍♂	người đàn ông cử tạ màu da sáng
+🏋🏻♀	người phụ nữ cử tạ màu da sáng
+🏋🏻♂	người đàn ông cử tạ màu da sáng
 🏋🏼	người cử tạ màu da sáng trung bình
-🏋🏼‍♀	người phụ nữ cử tạ màu da sáng trung bình
-🏋🏼‍♂	người đàn ông cử tạ màu da sáng trung bình
+🏋🏼♀	người phụ nữ cử tạ màu da sáng trung bình
+🏋🏼♂	người đàn ông cử tạ màu da sáng trung bình
 🏋🏽	người cử tạ màu da trung bình
-🏋🏽‍♀	người phụ nữ cử tạ màu da trung bình
-🏋🏽‍♂	người đàn ông cử tạ màu da trung bình
+🏋🏽♀	người phụ nữ cử tạ màu da trung bình
+🏋🏽♂	người đàn ông cử tạ màu da trung bình
 🏋🏾	người cử tạ màu da tối trung bình
-🏋🏾‍♀	người phụ nữ cử tạ màu da tối trung bình
-🏋🏾‍♂	người đàn ông cử tạ màu da tối trung bình
+🏋🏾♀	người phụ nữ cử tạ màu da tối trung bình
+🏋🏾♂	người đàn ông cử tạ màu da tối trung bình
 🏋🏿	người cử tạ màu da tối
-🏋🏿‍♀	người phụ nữ cử tạ màu da tối
-🏋🏿‍♂	người đàn ông cử tạ màu da tối
+🏋🏿♀	người phụ nữ cử tạ màu da tối
+🏋🏿♂	người đàn ông cử tạ màu da tối
 🏌	người chơi gôn
-🏌‍♀	người phụ nữ chơi gôn
-🏌‍♂	người đàn ông chơi gôn
+🏌♀	người phụ nữ chơi gôn
+🏌♂	người đàn ông chơi gôn
 🏌🏻	người chơi gôn màu da sáng
-🏌🏻‍♀	người phụ nữ chơi gôn màu da sáng
-🏌🏻‍♂	người đàn ông chơi gôn màu da sáng
+🏌🏻♀	người phụ nữ chơi gôn màu da sáng
+🏌🏻♂	người đàn ông chơi gôn màu da sáng
 🏌🏼	người chơi gôn màu da sáng trung bình
-🏌🏼‍♀	người phụ nữ chơi gôn màu da sáng trung bình
-🏌🏼‍♂	người đàn ông chơi gôn màu da sáng trung bình
+🏌🏼♀	người phụ nữ chơi gôn màu da sáng trung bình
+🏌🏼♂	người đàn ông chơi gôn màu da sáng trung bình
 🏌🏽	người chơi gôn màu da trung bình
-🏌🏽‍♀	người phụ nữ chơi gôn màu da trung bình
-🏌🏽‍♂	người đàn ông chơi gôn màu da trung bình
+🏌🏽♀	người phụ nữ chơi gôn màu da trung bình
+🏌🏽♂	người đàn ông chơi gôn màu da trung bình
 🏌🏾	người chơi gôn màu da tối trung bình
-🏌🏾‍♀	người phụ nữ chơi gôn màu da tối trung bình
-🏌🏾‍♂	người đàn ông chơi gôn màu da tối trung bình
+🏌🏾♀	người phụ nữ chơi gôn màu da tối trung bình
+🏌🏾♂	người đàn ông chơi gôn màu da tối trung bình
 🏌🏿	người chơi gôn màu da tối
-🏌🏿‍♀	người phụ nữ chơi gôn màu da tối
-🏌🏿‍♂	người đàn ông chơi gôn màu da tối
+🏌🏿♀	người phụ nữ chơi gôn màu da tối
+🏌🏿♂	người đàn ông chơi gôn màu da tối
 🏍	xe máy
 🏎	xe đua
 🏏	trò chơi cricket
@@ -1133,10 +1134,10 @@ $textwords
 🏯	lâu đài Nhật Bản
 🏰	lâu đài
 🏳	cờ trắng
-🏳‍⚧	cờ màu xanh hồng và trắng
-🏳‍🌈	cờ cầu vồng
+🏳⚧	cờ màu xanh hồng và trắng
+🏳🌈	cờ cầu vồng
 🏴	cờ đen
-🏴‍☠	cờ cướp biển
+🏴☠	cờ cướp biển
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	cờ Anh Quốc
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	cờ Scotland
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	cờ Xứ Wales
@@ -1154,7 +1155,7 @@ $textwords
 🐆	báo hoa mai
 🐇	thỏ
 🐈	mèo
-🐈‍⬛	mèo đen
+🐈⬛	mèo đen
 🐉	rồng
 🐊	cá sấu
 🐋	cá voi
@@ -1168,7 +1169,7 @@ $textwords
 🐓	gà trống
 🐔	gà
 🐕	chó
-🐕‍🦺	chó hỗ trợ
+🐕🦺	chó hỗ trợ
 🐖	lợn
 🐗	lợn rừng
 🐘	voi
@@ -1186,8 +1187,8 @@ $textwords
 🐤	gà con
 🐥	mặt trước gà con
 🐦	chim
-🐦‍⬛	chim hoét đen
-🐦‍🔥	phượng hoàng
+🐦⬛	chim hoét đen
+🐦🔥	phượng hoàng
 🐧	chim cánh cụt
 🐨	gấu túi
 🐩	chó xù
@@ -1209,14 +1210,14 @@ $textwords
 🐹	mặt hamster
 🐺	chó sói
 🐻	gấu
-🐻‍❄	Gấu trắng Bắc Cực
+🐻❄	Gấu trắng Bắc Cực
 🐼	mặt gấu trúc
 🐽	mũi lợn
 🐾	dấu chân móng vuốt
 🐿	sóc chuột
 👀	đôi mắt
 👁	mắt
-👁‍🗨	mắt trong bong bóng lời nói
+👁🗨	mắt trong bong bóng lời nói
 👂	tai
 👂🏻	tai màu da sáng
 👂🏼	tai màu da sáng trung bình
@@ -1331,662 +1332,662 @@ $textwords
 👧🏾	con gái màu da tối trung bình
 👧🏿	con gái màu da tối
 👨	đàn ông
-👨‍✈	phi công nam
-👨‍❤‍👨	cặp đôi với trái tim đàn ông đàn ông
-👨‍❤‍💋‍👨	nụ hôn đàn ông đàn ông
-👨‍⚕	nhân viên y tế nam
-👨‍⚖	thẩm phán nam
-👨‍🌾	nông dân nam
-👨‍🍳	đầu bếp nam
-👨‍🍼	người cho con bú
-👨‍🎓	sinh viên nam
-👨‍🎤	nam ca sĩ
-👨‍🎨	họa sĩ nam
-👨‍🏫	giáo viên nam
-👨‍🏭	công nhân nhà máy nam
+👨✈	phi công nam
+👨❤👨	cặp đôi với trái tim đàn ông đàn ông
+👨❤💋👨	nụ hôn đàn ông đàn ông
+👨⚕	nhân viên y tế nam
+👨⚖	thẩm phán nam
+👨🌾	nông dân nam
+👨🍳	đầu bếp nam
+👨🍼	người cho con bú
+👨🎓	sinh viên nam
+👨🎤	nam ca sĩ
+👨🎨	họa sĩ nam
+👨🏫	giáo viên nam
+👨🏭	công nhân nhà máy nam
 👨🏻	đàn ông màu da sáng
-👨🏻‍✈	phi công nam màu da sáng
-👨🏻‍❤‍👨🏻	cặp đôi với trái tim đàn ông đàn ông màu da sáng
-👨🏻‍❤‍👨🏼	cặp đôi với trái tim đàn ông đàn ông màu da sáng màu da sáng trung bình
-👨🏻‍❤‍👨🏽	cặp đôi với trái tim đàn ông đàn ông màu da sáng màu da trung bình
-👨🏻‍❤‍👨🏾	cặp đôi với trái tim đàn ông đàn ông màu da sáng màu da tối trung bình
-👨🏻‍❤‍👨🏿	cặp đôi với trái tim đàn ông đàn ông màu da sáng màu da tối
-👨🏻‍❤‍💋‍👨🏻	nụ hôn đàn ông đàn ông màu da sáng
-👨🏻‍❤‍💋‍👨🏼	nụ hôn đàn ông đàn ông màu da sáng màu da sáng trung bình
-👨🏻‍❤‍💋‍👨🏽	nụ hôn đàn ông đàn ông màu da sáng màu da trung bình
-👨🏻‍❤‍💋‍👨🏾	nụ hôn đàn ông đàn ông màu da sáng màu da tối trung bình
-👨🏻‍❤‍💋‍👨🏿	nụ hôn đàn ông đàn ông màu da sáng màu da tối
-👨🏻‍⚕	nhân viên y tế nam màu da sáng
-👨🏻‍⚖	thẩm phán nam màu da sáng
-👨🏻‍🌾	nông dân nam màu da sáng
-👨🏻‍🍳	đầu bếp nam màu da sáng
-👨🏻‍🍼	người cho con bú màu da sáng
-👨🏻‍🎓	sinh viên nam màu da sáng
-👨🏻‍🎤	nam ca sĩ màu da sáng
-👨🏻‍🎨	họa sĩ nam màu da sáng
-👨🏻‍🏫	giáo viên nam màu da sáng
-👨🏻‍🏭	công nhân nhà máy nam màu da sáng
-👨🏻‍🐰‍👨🏼	những người đàn ông đeo tai thỏ màu da sáng màu da sáng trung bình
-👨🏻‍🐰‍👨🏽	những người đàn ông đeo tai thỏ màu da sáng màu da trung bình
-👨🏻‍🐰‍👨🏾	những người đàn ông đeo tai thỏ màu da sáng màu da tối trung bình
-👨🏻‍🐰‍👨🏿	những người đàn ông đeo tai thỏ màu da sáng màu da tối
-👨🏻‍💻	kỹ sư công nghệ nam màu da sáng
-👨🏻‍💼	nhân viên văn phòng nam màu da sáng
-👨🏻‍🔧	thợ máy nam màu da sáng
-👨🏻‍🔬	nhà khoa học nam màu da sáng
-👨🏻‍🚀	phi hành gia nam màu da sáng
-👨🏻‍🚒	lính cứu hỏa nam màu da sáng
-👨🏻‍🤝‍👨🏼	hai người đàn ông nắm tay màu da sáng màu da sáng trung bình
-👨🏻‍🤝‍👨🏽	hai người đàn ông nắm tay màu da sáng màu da trung bình
-👨🏻‍🤝‍👨🏾	hai người đàn ông nắm tay màu da sáng màu da tối trung bình
-👨🏻‍🤝‍👨🏿	hai người đàn ông nắm tay màu da sáng màu da tối
-👨🏻‍🦯	người đàn ông với gậy dò đường màu da sáng
-👨🏻‍🦯‍➡	người đàn ông với gậy dò đường màu da sáng hướng sang phải
-👨🏻‍🦰	đàn ông màu da sáng tóc đỏ
-👨🏻‍🦱	đàn ông màu da sáng tóc xoăn
-👨🏻‍🦲	đàn ông màu da sáng hói
-👨🏻‍🦳	đàn ông màu da sáng tóc trắng
-👨🏻‍🦼	người đàn ông trên xe lăn điện màu da sáng
-👨🏻‍🦼‍➡	người đàn ông trên xe lăn điện màu da sáng hướng sang phải
-👨🏻‍🦽	người đàn ông trên xe lăn tay màu da sáng
-👨🏻‍🦽‍➡	người đàn ông trên xe lăn tay màu da sáng hướng sang phải
-👨🏻‍🫯‍👨🏼	những người đàn ông chơi vật màu da sáng màu da sáng trung bình
-👨🏻‍🫯‍👨🏽	những người đàn ông chơi vật màu da sáng màu da trung bình
-👨🏻‍🫯‍👨🏾	những người đàn ông chơi vật màu da sáng màu da tối trung bình
-👨🏻‍🫯‍👨🏿	những người đàn ông chơi vật màu da sáng màu da tối
+👨🏻✈	phi công nam màu da sáng
+👨🏻❤👨🏻	cặp đôi với trái tim đàn ông đàn ông màu da sáng
+👨🏻❤👨🏼	cặp đôi với trái tim đàn ông đàn ông màu da sáng màu da sáng trung bình
+👨🏻❤👨🏽	cặp đôi với trái tim đàn ông đàn ông màu da sáng màu da trung bình
+👨🏻❤👨🏾	cặp đôi với trái tim đàn ông đàn ông màu da sáng màu da tối trung bình
+👨🏻❤👨🏿	cặp đôi với trái tim đàn ông đàn ông màu da sáng màu da tối
+👨🏻❤💋👨🏻	nụ hôn đàn ông đàn ông màu da sáng
+👨🏻❤💋👨🏼	nụ hôn đàn ông đàn ông màu da sáng màu da sáng trung bình
+👨🏻❤💋👨🏽	nụ hôn đàn ông đàn ông màu da sáng màu da trung bình
+👨🏻❤💋👨🏾	nụ hôn đàn ông đàn ông màu da sáng màu da tối trung bình
+👨🏻❤💋👨🏿	nụ hôn đàn ông đàn ông màu da sáng màu da tối
+👨🏻⚕	nhân viên y tế nam màu da sáng
+👨🏻⚖	thẩm phán nam màu da sáng
+👨🏻🌾	nông dân nam màu da sáng
+👨🏻🍳	đầu bếp nam màu da sáng
+👨🏻🍼	người cho con bú màu da sáng
+👨🏻🎓	sinh viên nam màu da sáng
+👨🏻🎤	nam ca sĩ màu da sáng
+👨🏻🎨	họa sĩ nam màu da sáng
+👨🏻🏫	giáo viên nam màu da sáng
+👨🏻🏭	công nhân nhà máy nam màu da sáng
+👨🏻🐰👨🏼	những người đàn ông đeo tai thỏ màu da sáng màu da sáng trung bình
+👨🏻🐰👨🏽	những người đàn ông đeo tai thỏ màu da sáng màu da trung bình
+👨🏻🐰👨🏾	những người đàn ông đeo tai thỏ màu da sáng màu da tối trung bình
+👨🏻🐰👨🏿	những người đàn ông đeo tai thỏ màu da sáng màu da tối
+👨🏻💻	kỹ sư công nghệ nam màu da sáng
+👨🏻💼	nhân viên văn phòng nam màu da sáng
+👨🏻🔧	thợ máy nam màu da sáng
+👨🏻🔬	nhà khoa học nam màu da sáng
+👨🏻🚀	phi hành gia nam màu da sáng
+👨🏻🚒	lính cứu hỏa nam màu da sáng
+👨🏻🤝👨🏼	hai người đàn ông nắm tay màu da sáng màu da sáng trung bình
+👨🏻🤝👨🏽	hai người đàn ông nắm tay màu da sáng màu da trung bình
+👨🏻🤝👨🏾	hai người đàn ông nắm tay màu da sáng màu da tối trung bình
+👨🏻🤝👨🏿	hai người đàn ông nắm tay màu da sáng màu da tối
+👨🏻🦯	người đàn ông với gậy dò đường màu da sáng
+👨🏻🦯➡	người đàn ông với gậy dò đường màu da sáng hướng sang phải
+👨🏻🦰	đàn ông màu da sáng tóc đỏ
+👨🏻🦱	đàn ông màu da sáng tóc xoăn
+👨🏻🦲	đàn ông màu da sáng hói
+👨🏻🦳	đàn ông màu da sáng tóc trắng
+👨🏻🦼	người đàn ông trên xe lăn điện màu da sáng
+👨🏻🦼➡	người đàn ông trên xe lăn điện màu da sáng hướng sang phải
+👨🏻🦽	người đàn ông trên xe lăn tay màu da sáng
+👨🏻🦽➡	người đàn ông trên xe lăn tay màu da sáng hướng sang phải
+👨🏻🫯👨🏼	những người đàn ông chơi vật màu da sáng màu da sáng trung bình
+👨🏻🫯👨🏽	những người đàn ông chơi vật màu da sáng màu da trung bình
+👨🏻🫯👨🏾	những người đàn ông chơi vật màu da sáng màu da tối trung bình
+👨🏻🫯👨🏿	những người đàn ông chơi vật màu da sáng màu da tối
 👨🏼	đàn ông màu da sáng trung bình
-👨🏼‍✈	phi công nam màu da sáng trung bình
-👨🏼‍❤‍👨🏻	cặp đôi với trái tim đàn ông đàn ông màu da sáng trung bình màu da sáng
-👨🏼‍❤‍👨🏼	cặp đôi với trái tim đàn ông đàn ông màu da sáng trung bình
-👨🏼‍❤‍👨🏽	cặp đôi với trái tim đàn ông đàn ông màu da sáng trung bình màu da trung bình
-👨🏼‍❤‍👨🏾	cặp đôi với trái tim đàn ông đàn ông màu da sáng trung bình màu da tối trung bình
-👨🏼‍❤‍👨🏿	cặp đôi với trái tim đàn ông đàn ông màu da sáng trung bình màu da tối
-👨🏼‍❤‍💋‍👨🏻	nụ hôn đàn ông đàn ông màu da sáng trung bình màu da sáng
-👨🏼‍❤‍💋‍👨🏼	nụ hôn đàn ông đàn ông màu da sáng trung bình
-👨🏼‍❤‍💋‍👨🏽	nụ hôn đàn ông đàn ông màu da sáng trung bình màu da trung bình
-👨🏼‍❤‍💋‍👨🏾	nụ hôn đàn ông đàn ông màu da sáng trung bình màu da tối trung bình
-👨🏼‍❤‍💋‍👨🏿	nụ hôn đàn ông đàn ông màu da sáng trung bình màu da tối
-👨🏼‍⚕	nhân viên y tế nam màu da sáng trung bình
-👨🏼‍⚖	thẩm phán nam màu da sáng trung bình
-👨🏼‍🌾	nông dân nam màu da sáng trung bình
-👨🏼‍🍳	đầu bếp nam màu da sáng trung bình
-👨🏼‍🍼	người cho con bú màu da sáng trung bình
-👨🏼‍🎓	sinh viên nam màu da sáng trung bình
-👨🏼‍🎤	nam ca sĩ màu da sáng trung bình
-👨🏼‍🎨	họa sĩ nam màu da sáng trung bình
-👨🏼‍🏫	giáo viên nam màu da sáng trung bình
-👨🏼‍🏭	công nhân nhà máy nam màu da sáng trung bình
-👨🏼‍🐰‍👨🏻	những người đàn ông đeo tai thỏ màu da sáng trung bình màu da sáng
-👨🏼‍🐰‍👨🏽	những người đàn ông đeo tai thỏ màu da sáng trung bình màu da trung bình
-👨🏼‍🐰‍👨🏾	những người đàn ông đeo tai thỏ màu da sáng trung bình màu da tối trung bình
-👨🏼‍🐰‍👨🏿	những người đàn ông đeo tai thỏ màu da sáng trung bình màu da tối
-👨🏼‍💻	kỹ sư công nghệ nam màu da sáng trung bình
-👨🏼‍💼	nhân viên văn phòng nam màu da sáng trung bình
-👨🏼‍🔧	thợ máy nam màu da sáng trung bình
-👨🏼‍🔬	nhà khoa học nam màu da sáng trung bình
-👨🏼‍🚀	phi hành gia nam màu da sáng trung bình
-👨🏼‍🚒	lính cứu hỏa nam màu da sáng trung bình
-👨🏼‍🤝‍👨🏻	hai người đàn ông nắm tay màu da sáng trung bình màu da sáng
-👨🏼‍🤝‍👨🏽	hai người đàn ông nắm tay màu da sáng trung bình màu da trung bình
-👨🏼‍🤝‍👨🏾	hai người đàn ông nắm tay màu da sáng trung bình màu da tối trung bình
-👨🏼‍🤝‍👨🏿	hai người đàn ông nắm tay màu da sáng trung bình màu da tối
-👨🏼‍🦯	người đàn ông với gậy dò đường màu da sáng trung bình
-👨🏼‍🦯‍➡	người đàn ông với gậy dò đường màu da sáng trung bình hướng sang phải
-👨🏼‍🦰	đàn ông màu da sáng trung bình tóc đỏ
-👨🏼‍🦱	đàn ông màu da sáng trung bình tóc xoăn
-👨🏼‍🦲	đàn ông màu da sáng trung bình hói
-👨🏼‍🦳	đàn ông màu da sáng trung bình tóc trắng
-👨🏼‍🦼	người đàn ông trên xe lăn điện màu da sáng trung bình
-👨🏼‍🦼‍➡	người đàn ông trên xe lăn điện màu da sáng trung bình hướng sang phải
-👨🏼‍🦽	người đàn ông trên xe lăn tay màu da sáng trung bình
-👨🏼‍🦽‍➡	người đàn ông trên xe lăn tay màu da sáng trung bình hướng sang phải
-👨🏼‍🫯‍👨🏻	những người đàn ông chơi vật màu da sáng trung bình màu da sáng
-👨🏼‍🫯‍👨🏽	những người đàn ông chơi vật màu da sáng trung bình màu da trung bình
-👨🏼‍🫯‍👨🏾	những người đàn ông chơi vật màu da sáng trung bình màu da tối trung bình
-👨🏼‍🫯‍👨🏿	những người đàn ông chơi vật màu da sáng trung bình màu da tối
+👨🏼✈	phi công nam màu da sáng trung bình
+👨🏼❤👨🏻	cặp đôi với trái tim đàn ông đàn ông màu da sáng trung bình màu da sáng
+👨🏼❤👨🏼	cặp đôi với trái tim đàn ông đàn ông màu da sáng trung bình
+👨🏼❤👨🏽	cặp đôi với trái tim đàn ông đàn ông màu da sáng trung bình màu da trung bình
+👨🏼❤👨🏾	cặp đôi với trái tim đàn ông đàn ông màu da sáng trung bình màu da tối trung bình
+👨🏼❤👨🏿	cặp đôi với trái tim đàn ông đàn ông màu da sáng trung bình màu da tối
+👨🏼❤💋👨🏻	nụ hôn đàn ông đàn ông màu da sáng trung bình màu da sáng
+👨🏼❤💋👨🏼	nụ hôn đàn ông đàn ông màu da sáng trung bình
+👨🏼❤💋👨🏽	nụ hôn đàn ông đàn ông màu da sáng trung bình màu da trung bình
+👨🏼❤💋👨🏾	nụ hôn đàn ông đàn ông màu da sáng trung bình màu da tối trung bình
+👨🏼❤💋👨🏿	nụ hôn đàn ông đàn ông màu da sáng trung bình màu da tối
+👨🏼⚕	nhân viên y tế nam màu da sáng trung bình
+👨🏼⚖	thẩm phán nam màu da sáng trung bình
+👨🏼🌾	nông dân nam màu da sáng trung bình
+👨🏼🍳	đầu bếp nam màu da sáng trung bình
+👨🏼🍼	người cho con bú màu da sáng trung bình
+👨🏼🎓	sinh viên nam màu da sáng trung bình
+👨🏼🎤	nam ca sĩ màu da sáng trung bình
+👨🏼🎨	họa sĩ nam màu da sáng trung bình
+👨🏼🏫	giáo viên nam màu da sáng trung bình
+👨🏼🏭	công nhân nhà máy nam màu da sáng trung bình
+👨🏼🐰👨🏻	những người đàn ông đeo tai thỏ màu da sáng trung bình màu da sáng
+👨🏼🐰👨🏽	những người đàn ông đeo tai thỏ màu da sáng trung bình màu da trung bình
+👨🏼🐰👨🏾	những người đàn ông đeo tai thỏ màu da sáng trung bình màu da tối trung bình
+👨🏼🐰👨🏿	những người đàn ông đeo tai thỏ màu da sáng trung bình màu da tối
+👨🏼💻	kỹ sư công nghệ nam màu da sáng trung bình
+👨🏼💼	nhân viên văn phòng nam màu da sáng trung bình
+👨🏼🔧	thợ máy nam màu da sáng trung bình
+👨🏼🔬	nhà khoa học nam màu da sáng trung bình
+👨🏼🚀	phi hành gia nam màu da sáng trung bình
+👨🏼🚒	lính cứu hỏa nam màu da sáng trung bình
+👨🏼🤝👨🏻	hai người đàn ông nắm tay màu da sáng trung bình màu da sáng
+👨🏼🤝👨🏽	hai người đàn ông nắm tay màu da sáng trung bình màu da trung bình
+👨🏼🤝👨🏾	hai người đàn ông nắm tay màu da sáng trung bình màu da tối trung bình
+👨🏼🤝👨🏿	hai người đàn ông nắm tay màu da sáng trung bình màu da tối
+👨🏼🦯	người đàn ông với gậy dò đường màu da sáng trung bình
+👨🏼🦯➡	người đàn ông với gậy dò đường màu da sáng trung bình hướng sang phải
+👨🏼🦰	đàn ông màu da sáng trung bình tóc đỏ
+👨🏼🦱	đàn ông màu da sáng trung bình tóc xoăn
+👨🏼🦲	đàn ông màu da sáng trung bình hói
+👨🏼🦳	đàn ông màu da sáng trung bình tóc trắng
+👨🏼🦼	người đàn ông trên xe lăn điện màu da sáng trung bình
+👨🏼🦼➡	người đàn ông trên xe lăn điện màu da sáng trung bình hướng sang phải
+👨🏼🦽	người đàn ông trên xe lăn tay màu da sáng trung bình
+👨🏼🦽➡	người đàn ông trên xe lăn tay màu da sáng trung bình hướng sang phải
+👨🏼🫯👨🏻	những người đàn ông chơi vật màu da sáng trung bình màu da sáng
+👨🏼🫯👨🏽	những người đàn ông chơi vật màu da sáng trung bình màu da trung bình
+👨🏼🫯👨🏾	những người đàn ông chơi vật màu da sáng trung bình màu da tối trung bình
+👨🏼🫯👨🏿	những người đàn ông chơi vật màu da sáng trung bình màu da tối
 👨🏽	đàn ông màu da trung bình
-👨🏽‍✈	phi công nam màu da trung bình
-👨🏽‍❤‍👨🏻	cặp đôi với trái tim đàn ông đàn ông màu da trung bình màu da sáng
-👨🏽‍❤‍👨🏼	cặp đôi với trái tim đàn ông đàn ông màu da trung bình màu da sáng trung bình
-👨🏽‍❤‍👨🏽	cặp đôi với trái tim đàn ông đàn ông màu da trung bình
-👨🏽‍❤‍👨🏾	cặp đôi với trái tim đàn ông đàn ông màu da trung bình màu da tối trung bình
-👨🏽‍❤‍👨🏿	cặp đôi với trái tim đàn ông đàn ông màu da trung bình màu da tối
-👨🏽‍❤‍💋‍👨🏻	nụ hôn đàn ông đàn ông màu da trung bình màu da sáng
-👨🏽‍❤‍💋‍👨🏼	nụ hôn đàn ông đàn ông màu da trung bình màu da sáng trung bình
-👨🏽‍❤‍💋‍👨🏽	nụ hôn đàn ông đàn ông màu da trung bình
-👨🏽‍❤‍💋‍👨🏾	nụ hôn đàn ông đàn ông màu da trung bình màu da tối trung bình
-👨🏽‍❤‍💋‍👨🏿	nụ hôn đàn ông đàn ông màu da trung bình màu da tối
-👨🏽‍⚕	nhân viên y tế nam màu da trung bình
-👨🏽‍⚖	thẩm phán nam màu da trung bình
-👨🏽‍🌾	nông dân nam màu da trung bình
-👨🏽‍🍳	đầu bếp nam màu da trung bình
-👨🏽‍🍼	người cho con bú màu da trung bình
-👨🏽‍🎓	sinh viên nam màu da trung bình
-👨🏽‍🎤	nam ca sĩ màu da trung bình
-👨🏽‍🎨	họa sĩ nam màu da trung bình
-👨🏽‍🏫	giáo viên nam màu da trung bình
-👨🏽‍🏭	công nhân nhà máy nam màu da trung bình
-👨🏽‍🐰‍👨🏻	những người đàn ông đeo tai thỏ màu da trung bình màu da sáng
-👨🏽‍🐰‍👨🏼	những người đàn ông đeo tai thỏ màu da trung bình màu da sáng trung bình
-👨🏽‍🐰‍👨🏾	những người đàn ông đeo tai thỏ màu da trung bình màu da tối trung bình
-👨🏽‍🐰‍👨🏿	những người đàn ông đeo tai thỏ màu da trung bình màu da tối
-👨🏽‍💻	kỹ sư công nghệ nam màu da trung bình
-👨🏽‍💼	nhân viên văn phòng nam màu da trung bình
-👨🏽‍🔧	thợ máy nam màu da trung bình
-👨🏽‍🔬	nhà khoa học nam màu da trung bình
-👨🏽‍🚀	phi hành gia nam màu da trung bình
-👨🏽‍🚒	lính cứu hỏa nam màu da trung bình
-👨🏽‍🤝‍👨🏻	hai người đàn ông nắm tay màu da trung bình màu da sáng
-👨🏽‍🤝‍👨🏼	hai người đàn ông nắm tay màu da trung bình màu da sáng trung bình
-👨🏽‍🤝‍👨🏾	hai người đàn ông nắm tay màu da trung bình màu da tối trung bình
-👨🏽‍🤝‍👨🏿	hai người đàn ông nắm tay màu da trung bình màu da tối
-👨🏽‍🦯	người đàn ông với gậy dò đường màu da trung bình
-👨🏽‍🦯‍➡	người đàn ông với gậy dò đường màu da trung bình hướng sang phải
-👨🏽‍🦰	đàn ông màu da trung bình tóc đỏ
-👨🏽‍🦱	đàn ông màu da trung bình tóc xoăn
-👨🏽‍🦲	đàn ông màu da trung bình hói
-👨🏽‍🦳	đàn ông màu da trung bình tóc trắng
-👨🏽‍🦼	người đàn ông trên xe lăn điện màu da trung bình
-👨🏽‍🦼‍➡	người đàn ông trên xe lăn điện màu da trung bình hướng sang phải
-👨🏽‍🦽	người đàn ông trên xe lăn tay màu da trung bình
-👨🏽‍🦽‍➡	người đàn ông trên xe lăn tay màu da trung bình hướng sang phải
-👨🏽‍🫯‍👨🏻	những người đàn ông chơi vật màu da trung bình màu da sáng
-👨🏽‍🫯‍👨🏼	những người đàn ông chơi vật màu da trung bình màu da sáng trung bình
-👨🏽‍🫯‍👨🏾	những người đàn ông chơi vật màu da trung bình màu da tối trung bình
-👨🏽‍🫯‍👨🏿	những người đàn ông chơi vật màu da trung bình màu da tối
+👨🏽✈	phi công nam màu da trung bình
+👨🏽❤👨🏻	cặp đôi với trái tim đàn ông đàn ông màu da trung bình màu da sáng
+👨🏽❤👨🏼	cặp đôi với trái tim đàn ông đàn ông màu da trung bình màu da sáng trung bình
+👨🏽❤👨🏽	cặp đôi với trái tim đàn ông đàn ông màu da trung bình
+👨🏽❤👨🏾	cặp đôi với trái tim đàn ông đàn ông màu da trung bình màu da tối trung bình
+👨🏽❤👨🏿	cặp đôi với trái tim đàn ông đàn ông màu da trung bình màu da tối
+👨🏽❤💋👨🏻	nụ hôn đàn ông đàn ông màu da trung bình màu da sáng
+👨🏽❤💋👨🏼	nụ hôn đàn ông đàn ông màu da trung bình màu da sáng trung bình
+👨🏽❤💋👨🏽	nụ hôn đàn ông đàn ông màu da trung bình
+👨🏽❤💋👨🏾	nụ hôn đàn ông đàn ông màu da trung bình màu da tối trung bình
+👨🏽❤💋👨🏿	nụ hôn đàn ông đàn ông màu da trung bình màu da tối
+👨🏽⚕	nhân viên y tế nam màu da trung bình
+👨🏽⚖	thẩm phán nam màu da trung bình
+👨🏽🌾	nông dân nam màu da trung bình
+👨🏽🍳	đầu bếp nam màu da trung bình
+👨🏽🍼	người cho con bú màu da trung bình
+👨🏽🎓	sinh viên nam màu da trung bình
+👨🏽🎤	nam ca sĩ màu da trung bình
+👨🏽🎨	họa sĩ nam màu da trung bình
+👨🏽🏫	giáo viên nam màu da trung bình
+👨🏽🏭	công nhân nhà máy nam màu da trung bình
+👨🏽🐰👨🏻	những người đàn ông đeo tai thỏ màu da trung bình màu da sáng
+👨🏽🐰👨🏼	những người đàn ông đeo tai thỏ màu da trung bình màu da sáng trung bình
+👨🏽🐰👨🏾	những người đàn ông đeo tai thỏ màu da trung bình màu da tối trung bình
+👨🏽🐰👨🏿	những người đàn ông đeo tai thỏ màu da trung bình màu da tối
+👨🏽💻	kỹ sư công nghệ nam màu da trung bình
+👨🏽💼	nhân viên văn phòng nam màu da trung bình
+👨🏽🔧	thợ máy nam màu da trung bình
+👨🏽🔬	nhà khoa học nam màu da trung bình
+👨🏽🚀	phi hành gia nam màu da trung bình
+👨🏽🚒	lính cứu hỏa nam màu da trung bình
+👨🏽🤝👨🏻	hai người đàn ông nắm tay màu da trung bình màu da sáng
+👨🏽🤝👨🏼	hai người đàn ông nắm tay màu da trung bình màu da sáng trung bình
+👨🏽🤝👨🏾	hai người đàn ông nắm tay màu da trung bình màu da tối trung bình
+👨🏽🤝👨🏿	hai người đàn ông nắm tay màu da trung bình màu da tối
+👨🏽🦯	người đàn ông với gậy dò đường màu da trung bình
+👨🏽🦯➡	người đàn ông với gậy dò đường màu da trung bình hướng sang phải
+👨🏽🦰	đàn ông màu da trung bình tóc đỏ
+👨🏽🦱	đàn ông màu da trung bình tóc xoăn
+👨🏽🦲	đàn ông màu da trung bình hói
+👨🏽🦳	đàn ông màu da trung bình tóc trắng
+👨🏽🦼	người đàn ông trên xe lăn điện màu da trung bình
+👨🏽🦼➡	người đàn ông trên xe lăn điện màu da trung bình hướng sang phải
+👨🏽🦽	người đàn ông trên xe lăn tay màu da trung bình
+👨🏽🦽➡	người đàn ông trên xe lăn tay màu da trung bình hướng sang phải
+👨🏽🫯👨🏻	những người đàn ông chơi vật màu da trung bình màu da sáng
+👨🏽🫯👨🏼	những người đàn ông chơi vật màu da trung bình màu da sáng trung bình
+👨🏽🫯👨🏾	những người đàn ông chơi vật màu da trung bình màu da tối trung bình
+👨🏽🫯👨🏿	những người đàn ông chơi vật màu da trung bình màu da tối
 👨🏾	đàn ông màu da tối trung bình
-👨🏾‍✈	phi công nam màu da tối trung bình
-👨🏾‍❤‍👨🏻	cặp đôi với trái tim đàn ông đàn ông màu da tối trung bình màu da sáng
-👨🏾‍❤‍👨🏼	cặp đôi với trái tim đàn ông đàn ông màu da tối trung bình màu da sáng trung bình
-👨🏾‍❤‍👨🏽	cặp đôi với trái tim đàn ông đàn ông màu da tối trung bình màu da trung bình
-👨🏾‍❤‍👨🏾	cặp đôi với trái tim đàn ông đàn ông màu da tối trung bình
-👨🏾‍❤‍👨🏿	cặp đôi với trái tim đàn ông đàn ông màu da tối trung bình màu da tối
-👨🏾‍❤‍💋‍👨🏻	nụ hôn đàn ông đàn ông màu da tối trung bình màu da sáng
-👨🏾‍❤‍💋‍👨🏼	nụ hôn đàn ông đàn ông màu da tối trung bình màu da sáng trung bình
-👨🏾‍❤‍💋‍👨🏽	nụ hôn đàn ông đàn ông màu da tối trung bình màu da trung bình
-👨🏾‍❤‍💋‍👨🏾	nụ hôn đàn ông đàn ông màu da tối trung bình
-👨🏾‍❤‍💋‍👨🏿	nụ hôn đàn ông đàn ông màu da tối trung bình màu da tối
-👨🏾‍⚕	nhân viên y tế nam màu da tối trung bình
-👨🏾‍⚖	thẩm phán nam màu da tối trung bình
-👨🏾‍🌾	nông dân nam màu da tối trung bình
-👨🏾‍🍳	đầu bếp nam màu da tối trung bình
-👨🏾‍🍼	người cho con bú màu da tối trung bình
-👨🏾‍🎓	sinh viên nam màu da tối trung bình
-👨🏾‍🎤	nam ca sĩ màu da tối trung bình
-👨🏾‍🎨	họa sĩ nam màu da tối trung bình
-👨🏾‍🏫	giáo viên nam màu da tối trung bình
-👨🏾‍🏭	công nhân nhà máy nam màu da tối trung bình
-👨🏾‍🐰‍👨🏻	những người đàn ông đeo tai thỏ màu da tối trung bình màu da sáng
-👨🏾‍🐰‍👨🏼	những người đàn ông đeo tai thỏ màu da tối trung bình màu da sáng trung bình
-👨🏾‍🐰‍👨🏽	những người đàn ông đeo tai thỏ màu da tối trung bình màu da trung bình
-👨🏾‍🐰‍👨🏿	những người đàn ông đeo tai thỏ màu da tối trung bình màu da tối
-👨🏾‍💻	kỹ sư công nghệ nam màu da tối trung bình
-👨🏾‍💼	nhân viên văn phòng nam màu da tối trung bình
-👨🏾‍🔧	thợ máy nam màu da tối trung bình
-👨🏾‍🔬	nhà khoa học nam màu da tối trung bình
-👨🏾‍🚀	phi hành gia nam màu da tối trung bình
-👨🏾‍🚒	lính cứu hỏa nam màu da tối trung bình
-👨🏾‍🤝‍👨🏻	hai người đàn ông nắm tay màu da tối trung bình màu da sáng
-👨🏾‍🤝‍👨🏼	hai người đàn ông nắm tay màu da tối trung bình màu da sáng trung bình
-👨🏾‍🤝‍👨🏽	hai người đàn ông nắm tay màu da tối trung bình màu da trung bình
-👨🏾‍🤝‍👨🏿	hai người đàn ông nắm tay màu da tối trung bình màu da tối
-👨🏾‍🦯	người đàn ông với gậy dò đường màu da tối trung bình
-👨🏾‍🦯‍➡	người đàn ông với gậy dò đường màu da tối trung bình hướng sang phải
-👨🏾‍🦰	đàn ông màu da tối trung bình tóc đỏ
-👨🏾‍🦱	đàn ông màu da tối trung bình tóc xoăn
-👨🏾‍🦲	đàn ông màu da tối trung bình hói
-👨🏾‍🦳	đàn ông màu da tối trung bình tóc trắng
-👨🏾‍🦼	người đàn ông trên xe lăn điện màu da tối trung bình
-👨🏾‍🦼‍➡	người đàn ông trên xe lăn điện màu da tối trung bình hướng sang phải
-👨🏾‍🦽	người đàn ông trên xe lăn tay màu da tối trung bình
-👨🏾‍🦽‍➡	người đàn ông trên xe lăn tay màu da tối trung bình hướng sang phải
-👨🏾‍🫯‍👨🏻	những người đàn ông chơi vật màu da tối trung bình màu da sáng
-👨🏾‍🫯‍👨🏼	những người đàn ông chơi vật màu da tối trung bình màu da sáng trung bình
-👨🏾‍🫯‍👨🏽	những người đàn ông chơi vật màu da tối trung bình màu da trung bình
-👨🏾‍🫯‍👨🏿	những người đàn ông chơi vật màu da tối trung bình màu da tối
+👨🏾✈	phi công nam màu da tối trung bình
+👨🏾❤👨🏻	cặp đôi với trái tim đàn ông đàn ông màu da tối trung bình màu da sáng
+👨🏾❤👨🏼	cặp đôi với trái tim đàn ông đàn ông màu da tối trung bình màu da sáng trung bình
+👨🏾❤👨🏽	cặp đôi với trái tim đàn ông đàn ông màu da tối trung bình màu da trung bình
+👨🏾❤👨🏾	cặp đôi với trái tim đàn ông đàn ông màu da tối trung bình
+👨🏾❤👨🏿	cặp đôi với trái tim đàn ông đàn ông màu da tối trung bình màu da tối
+👨🏾❤💋👨🏻	nụ hôn đàn ông đàn ông màu da tối trung bình màu da sáng
+👨🏾❤💋👨🏼	nụ hôn đàn ông đàn ông màu da tối trung bình màu da sáng trung bình
+👨🏾❤💋👨🏽	nụ hôn đàn ông đàn ông màu da tối trung bình màu da trung bình
+👨🏾❤💋👨🏾	nụ hôn đàn ông đàn ông màu da tối trung bình
+👨🏾❤💋👨🏿	nụ hôn đàn ông đàn ông màu da tối trung bình màu da tối
+👨🏾⚕	nhân viên y tế nam màu da tối trung bình
+👨🏾⚖	thẩm phán nam màu da tối trung bình
+👨🏾🌾	nông dân nam màu da tối trung bình
+👨🏾🍳	đầu bếp nam màu da tối trung bình
+👨🏾🍼	người cho con bú màu da tối trung bình
+👨🏾🎓	sinh viên nam màu da tối trung bình
+👨🏾🎤	nam ca sĩ màu da tối trung bình
+👨🏾🎨	họa sĩ nam màu da tối trung bình
+👨🏾🏫	giáo viên nam màu da tối trung bình
+👨🏾🏭	công nhân nhà máy nam màu da tối trung bình
+👨🏾🐰👨🏻	những người đàn ông đeo tai thỏ màu da tối trung bình màu da sáng
+👨🏾🐰👨🏼	những người đàn ông đeo tai thỏ màu da tối trung bình màu da sáng trung bình
+👨🏾🐰👨🏽	những người đàn ông đeo tai thỏ màu da tối trung bình màu da trung bình
+👨🏾🐰👨🏿	những người đàn ông đeo tai thỏ màu da tối trung bình màu da tối
+👨🏾💻	kỹ sư công nghệ nam màu da tối trung bình
+👨🏾💼	nhân viên văn phòng nam màu da tối trung bình
+👨🏾🔧	thợ máy nam màu da tối trung bình
+👨🏾🔬	nhà khoa học nam màu da tối trung bình
+👨🏾🚀	phi hành gia nam màu da tối trung bình
+👨🏾🚒	lính cứu hỏa nam màu da tối trung bình
+👨🏾🤝👨🏻	hai người đàn ông nắm tay màu da tối trung bình màu da sáng
+👨🏾🤝👨🏼	hai người đàn ông nắm tay màu da tối trung bình màu da sáng trung bình
+👨🏾🤝👨🏽	hai người đàn ông nắm tay màu da tối trung bình màu da trung bình
+👨🏾🤝👨🏿	hai người đàn ông nắm tay màu da tối trung bình màu da tối
+👨🏾🦯	người đàn ông với gậy dò đường màu da tối trung bình
+👨🏾🦯➡	người đàn ông với gậy dò đường màu da tối trung bình hướng sang phải
+👨🏾🦰	đàn ông màu da tối trung bình tóc đỏ
+👨🏾🦱	đàn ông màu da tối trung bình tóc xoăn
+👨🏾🦲	đàn ông màu da tối trung bình hói
+👨🏾🦳	đàn ông màu da tối trung bình tóc trắng
+👨🏾🦼	người đàn ông trên xe lăn điện màu da tối trung bình
+👨🏾🦼➡	người đàn ông trên xe lăn điện màu da tối trung bình hướng sang phải
+👨🏾🦽	người đàn ông trên xe lăn tay màu da tối trung bình
+👨🏾🦽➡	người đàn ông trên xe lăn tay màu da tối trung bình hướng sang phải
+👨🏾🫯👨🏻	những người đàn ông chơi vật màu da tối trung bình màu da sáng
+👨🏾🫯👨🏼	những người đàn ông chơi vật màu da tối trung bình màu da sáng trung bình
+👨🏾🫯👨🏽	những người đàn ông chơi vật màu da tối trung bình màu da trung bình
+👨🏾🫯👨🏿	những người đàn ông chơi vật màu da tối trung bình màu da tối
 👨🏿	đàn ông màu da tối
-👨🏿‍✈	phi công nam màu da tối
-👨🏿‍❤‍👨🏻	cặp đôi với trái tim đàn ông đàn ông màu da tối màu da sáng
-👨🏿‍❤‍👨🏼	cặp đôi với trái tim đàn ông đàn ông màu da tối màu da sáng trung bình
-👨🏿‍❤‍👨🏽	cặp đôi với trái tim đàn ông đàn ông màu da tối màu da trung bình
-👨🏿‍❤‍👨🏾	cặp đôi với trái tim đàn ông đàn ông màu da tối màu da tối trung bình
-👨🏿‍❤‍👨🏿	cặp đôi với trái tim đàn ông đàn ông màu da tối
-👨🏿‍❤‍💋‍👨🏻	nụ hôn đàn ông đàn ông màu da tối màu da sáng
-👨🏿‍❤‍💋‍👨🏼	nụ hôn đàn ông đàn ông màu da tối màu da sáng trung bình
-👨🏿‍❤‍💋‍👨🏽	nụ hôn đàn ông đàn ông màu da tối màu da trung bình
-👨🏿‍❤‍💋‍👨🏾	nụ hôn đàn ông đàn ông màu da tối màu da tối trung bình
-👨🏿‍❤‍💋‍👨🏿	nụ hôn đàn ông đàn ông màu da tối
-👨🏿‍⚕	nhân viên y tế nam màu da tối
-👨🏿‍⚖	thẩm phán nam màu da tối
-👨🏿‍🌾	nông dân nam màu da tối
-👨🏿‍🍳	đầu bếp nam màu da tối
-👨🏿‍🍼	người cho con bú màu da tối
-👨🏿‍🎓	sinh viên nam màu da tối
-👨🏿‍🎤	nam ca sĩ màu da tối
-👨🏿‍🎨	họa sĩ nam màu da tối
-👨🏿‍🏫	giáo viên nam màu da tối
-👨🏿‍🏭	công nhân nhà máy nam màu da tối
-👨🏿‍🐰‍👨🏻	những người đàn ông đeo tai thỏ màu da tối màu da sáng
-👨🏿‍🐰‍👨🏼	những người đàn ông đeo tai thỏ màu da tối màu da sáng trung bình
-👨🏿‍🐰‍👨🏽	những người đàn ông đeo tai thỏ màu da tối màu da trung bình
-👨🏿‍🐰‍👨🏾	những người đàn ông đeo tai thỏ màu da tối màu da tối trung bình
-👨🏿‍💻	kỹ sư công nghệ nam màu da tối
-👨🏿‍💼	nhân viên văn phòng nam màu da tối
-👨🏿‍🔧	thợ máy nam màu da tối
-👨🏿‍🔬	nhà khoa học nam màu da tối
-👨🏿‍🚀	phi hành gia nam màu da tối
-👨🏿‍🚒	lính cứu hỏa nam màu da tối
-👨🏿‍🤝‍👨🏻	hai người đàn ông nắm tay màu da tối màu da sáng
-👨🏿‍🤝‍👨🏼	hai người đàn ông nắm tay màu da tối màu da sáng trung bình
-👨🏿‍🤝‍👨🏽	hai người đàn ông nắm tay màu da tối màu da trung bình
-👨🏿‍🤝‍👨🏾	hai người đàn ông nắm tay màu da tối màu da tối trung bình
-👨🏿‍🦯	người đàn ông với gậy dò đường màu da tối
-👨🏿‍🦯‍➡	người đàn ông với gậy dò đường màu da tối hướng sang phải
-👨🏿‍🦰	đàn ông màu da tối tóc đỏ
-👨🏿‍🦱	đàn ông màu da tối tóc xoăn
-👨🏿‍🦲	đàn ông màu da tối hói
-👨🏿‍🦳	đàn ông màu da tối tóc trắng
-👨🏿‍🦼	người đàn ông trên xe lăn điện màu da tối
-👨🏿‍🦼‍➡	người đàn ông trên xe lăn điện màu da tối hướng sang phải
-👨🏿‍🦽	người đàn ông trên xe lăn tay màu da tối
-👨🏿‍🦽‍➡	người đàn ông trên xe lăn tay màu da tối hướng sang phải
-👨🏿‍🫯‍👨🏻	những người đàn ông chơi vật màu da tối màu da sáng
-👨🏿‍🫯‍👨🏼	những người đàn ông chơi vật màu da tối màu da sáng trung bình
-👨🏿‍🫯‍👨🏽	những người đàn ông chơi vật màu da tối màu da trung bình
-👨🏿‍🫯‍👨🏾	những người đàn ông chơi vật màu da tối màu da tối trung bình
-👨‍👦	gia đình đàn ông con trai
-👨‍👦‍👦	gia đình đàn ông con trai con trai
-👨‍👧	gia đình đàn ông con gái
-👨‍👧‍👦	gia đình đàn ông con gái con trai
-👨‍👧‍👧	gia đình đàn ông con gái con gái
-👨‍👨‍👦	gia đình đàn ông đàn ông con trai
-👨‍👨‍👦‍👦	gia đình đàn ông đàn ông con trai con trai
-👨‍👨‍👧	gia đình đàn ông đàn ông con gái
-👨‍👨‍👧‍👦	gia đình đàn ông đàn ông con gái con trai
-👨‍👨‍👧‍👧	gia đình đàn ông đàn ông con gái con gái
-👨‍👩‍👦	gia đình đàn ông phụ nữ con trai
-👨‍👩‍👦‍👦	gia đình đàn ông phụ nữ con trai con trai
-👨‍👩‍👧	gia đình đàn ông phụ nữ con gái
-👨‍👩‍👧‍👦	gia đình đàn ông phụ nữ con gái con trai
-👨‍👩‍👧‍👧	gia đình đàn ông phụ nữ con gái con gái
-👨‍💻	kỹ sư công nghệ nam
-👨‍💼	nhân viên văn phòng nam
-👨‍🔧	thợ máy nam
-👨‍🔬	nhà khoa học nam
-👨‍🚀	phi hành gia nam
-👨‍🚒	lính cứu hỏa nam
-👨‍🦯	người đàn ông với gậy dò đường
-👨‍🦯‍➡	người đàn ông với gậy dò đường hướng sang phải
-👨‍🦰	đàn ông tóc đỏ
-👨‍🦱	đàn ông tóc xoăn
-👨‍🦲	đàn ông hói
-👨‍🦳	đàn ông tóc trắng
-👨‍🦼	người đàn ông trên xe lăn điện
-👨‍🦼‍➡	người đàn ông trên xe lăn điện hướng sang phải
-👨‍🦽	người đàn ông trên xe lăn tay
-👨‍🦽‍➡	người đàn ông trên xe lăn tay hướng sang phải
+👨🏿✈	phi công nam màu da tối
+👨🏿❤👨🏻	cặp đôi với trái tim đàn ông đàn ông màu da tối màu da sáng
+👨🏿❤👨🏼	cặp đôi với trái tim đàn ông đàn ông màu da tối màu da sáng trung bình
+👨🏿❤👨🏽	cặp đôi với trái tim đàn ông đàn ông màu da tối màu da trung bình
+👨🏿❤👨🏾	cặp đôi với trái tim đàn ông đàn ông màu da tối màu da tối trung bình
+👨🏿❤👨🏿	cặp đôi với trái tim đàn ông đàn ông màu da tối
+👨🏿❤💋👨🏻	nụ hôn đàn ông đàn ông màu da tối màu da sáng
+👨🏿❤💋👨🏼	nụ hôn đàn ông đàn ông màu da tối màu da sáng trung bình
+👨🏿❤💋👨🏽	nụ hôn đàn ông đàn ông màu da tối màu da trung bình
+👨🏿❤💋👨🏾	nụ hôn đàn ông đàn ông màu da tối màu da tối trung bình
+👨🏿❤💋👨🏿	nụ hôn đàn ông đàn ông màu da tối
+👨🏿⚕	nhân viên y tế nam màu da tối
+👨🏿⚖	thẩm phán nam màu da tối
+👨🏿🌾	nông dân nam màu da tối
+👨🏿🍳	đầu bếp nam màu da tối
+👨🏿🍼	người cho con bú màu da tối
+👨🏿🎓	sinh viên nam màu da tối
+👨🏿🎤	nam ca sĩ màu da tối
+👨🏿🎨	họa sĩ nam màu da tối
+👨🏿🏫	giáo viên nam màu da tối
+👨🏿🏭	công nhân nhà máy nam màu da tối
+👨🏿🐰👨🏻	những người đàn ông đeo tai thỏ màu da tối màu da sáng
+👨🏿🐰👨🏼	những người đàn ông đeo tai thỏ màu da tối màu da sáng trung bình
+👨🏿🐰👨🏽	những người đàn ông đeo tai thỏ màu da tối màu da trung bình
+👨🏿🐰👨🏾	những người đàn ông đeo tai thỏ màu da tối màu da tối trung bình
+👨🏿💻	kỹ sư công nghệ nam màu da tối
+👨🏿💼	nhân viên văn phòng nam màu da tối
+👨🏿🔧	thợ máy nam màu da tối
+👨🏿🔬	nhà khoa học nam màu da tối
+👨🏿🚀	phi hành gia nam màu da tối
+👨🏿🚒	lính cứu hỏa nam màu da tối
+👨🏿🤝👨🏻	hai người đàn ông nắm tay màu da tối màu da sáng
+👨🏿🤝👨🏼	hai người đàn ông nắm tay màu da tối màu da sáng trung bình
+👨🏿🤝👨🏽	hai người đàn ông nắm tay màu da tối màu da trung bình
+👨🏿🤝👨🏾	hai người đàn ông nắm tay màu da tối màu da tối trung bình
+👨🏿🦯	người đàn ông với gậy dò đường màu da tối
+👨🏿🦯➡	người đàn ông với gậy dò đường màu da tối hướng sang phải
+👨🏿🦰	đàn ông màu da tối tóc đỏ
+👨🏿🦱	đàn ông màu da tối tóc xoăn
+👨🏿🦲	đàn ông màu da tối hói
+👨🏿🦳	đàn ông màu da tối tóc trắng
+👨🏿🦼	người đàn ông trên xe lăn điện màu da tối
+👨🏿🦼➡	người đàn ông trên xe lăn điện màu da tối hướng sang phải
+👨🏿🦽	người đàn ông trên xe lăn tay màu da tối
+👨🏿🦽➡	người đàn ông trên xe lăn tay màu da tối hướng sang phải
+👨🏿🫯👨🏻	những người đàn ông chơi vật màu da tối màu da sáng
+👨🏿🫯👨🏼	những người đàn ông chơi vật màu da tối màu da sáng trung bình
+👨🏿🫯👨🏽	những người đàn ông chơi vật màu da tối màu da trung bình
+👨🏿🫯👨🏾	những người đàn ông chơi vật màu da tối màu da tối trung bình
+👨👦	gia đình đàn ông con trai
+👨👦👦	gia đình đàn ông con trai con trai
+👨👧	gia đình đàn ông con gái
+👨👧👦	gia đình đàn ông con gái con trai
+👨👧👧	gia đình đàn ông con gái con gái
+👨👨👦	gia đình đàn ông đàn ông con trai
+👨👨👦👦	gia đình đàn ông đàn ông con trai con trai
+👨👨👧	gia đình đàn ông đàn ông con gái
+👨👨👧👦	gia đình đàn ông đàn ông con gái con trai
+👨👨👧👧	gia đình đàn ông đàn ông con gái con gái
+👨👩👦	gia đình đàn ông phụ nữ con trai
+👨👩👦👦	gia đình đàn ông phụ nữ con trai con trai
+👨👩👧	gia đình đàn ông phụ nữ con gái
+👨👩👧👦	gia đình đàn ông phụ nữ con gái con trai
+👨👩👧👧	gia đình đàn ông phụ nữ con gái con gái
+👨💻	kỹ sư công nghệ nam
+👨💼	nhân viên văn phòng nam
+👨🔧	thợ máy nam
+👨🔬	nhà khoa học nam
+👨🚀	phi hành gia nam
+👨🚒	lính cứu hỏa nam
+👨🦯	người đàn ông với gậy dò đường
+👨🦯➡	người đàn ông với gậy dò đường hướng sang phải
+👨🦰	đàn ông tóc đỏ
+👨🦱	đàn ông tóc xoăn
+👨🦲	đàn ông hói
+👨🦳	đàn ông tóc trắng
+👨🦼	người đàn ông trên xe lăn điện
+👨🦼➡	người đàn ông trên xe lăn điện hướng sang phải
+👨🦽	người đàn ông trên xe lăn tay
+👨🦽➡	người đàn ông trên xe lăn tay hướng sang phải
 👩	phụ nữ
-👩‍✈	phi công nữ
-👩‍❤‍👨	cặp đôi với trái tim phụ nữ đàn ông
-👩‍❤‍👩	cặp đôi với trái tim phụ nữ phụ nữ
-👩‍❤‍💋‍👨	nụ hôn phụ nữ đàn ông
-👩‍❤‍💋‍👩	nụ hôn phụ nữ phụ nữ
-👩‍⚕	nhân viên y tế nữ
-👩‍⚖	thẩm phán nữ
-👩‍🌾	nông dân nữ
-👩‍🍳	đầu bếp nữ
-👩‍🍼	người phụ nữ cho con bú
-👩‍🎓	sinh viên nữ
-👩‍🎤	nữ ca sĩ
-👩‍🎨	họa sĩ nữ
-👩‍🏫	giáo viên nữ
-👩‍🏭	công nhân nhà máy nữ
+👩✈	phi công nữ
+👩❤👨	cặp đôi với trái tim phụ nữ đàn ông
+👩❤👩	cặp đôi với trái tim phụ nữ phụ nữ
+👩❤💋👨	nụ hôn phụ nữ đàn ông
+👩❤💋👩	nụ hôn phụ nữ phụ nữ
+👩⚕	nhân viên y tế nữ
+👩⚖	thẩm phán nữ
+👩🌾	nông dân nữ
+👩🍳	đầu bếp nữ
+👩🍼	người phụ nữ cho con bú
+👩🎓	sinh viên nữ
+👩🎤	nữ ca sĩ
+👩🎨	họa sĩ nữ
+👩🏫	giáo viên nữ
+👩🏭	công nhân nhà máy nữ
 👩🏻	phụ nữ màu da sáng
-👩🏻‍✈	phi công nữ màu da sáng
-👩🏻‍❤‍👨🏻	cặp đôi với trái tim phụ nữ đàn ông màu da sáng
-👩🏻‍❤‍👨🏼	cặp đôi với trái tim phụ nữ đàn ông màu da sáng màu da sáng trung bình
-👩🏻‍❤‍👨🏽	cặp đôi với trái tim phụ nữ đàn ông màu da sáng màu da trung bình
-👩🏻‍❤‍👨🏾	cặp đôi với trái tim phụ nữ đàn ông màu da sáng màu da tối trung bình
-👩🏻‍❤‍👨🏿	cặp đôi với trái tim phụ nữ đàn ông màu da sáng màu da tối
-👩🏻‍❤‍👩🏻	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng
-👩🏻‍❤‍👩🏼	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng màu da sáng trung bình
-👩🏻‍❤‍👩🏽	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng màu da trung bình
-👩🏻‍❤‍👩🏾	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng màu da tối trung bình
-👩🏻‍❤‍👩🏿	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng màu da tối
-👩🏻‍❤‍💋‍👨🏻	nụ hôn phụ nữ đàn ông màu da sáng
-👩🏻‍❤‍💋‍👨🏼	nụ hôn phụ nữ đàn ông màu da sáng màu da sáng trung bình
-👩🏻‍❤‍💋‍👨🏽	nụ hôn phụ nữ đàn ông màu da sáng màu da trung bình
-👩🏻‍❤‍💋‍👨🏾	nụ hôn phụ nữ đàn ông màu da sáng màu da tối trung bình
-👩🏻‍❤‍💋‍👨🏿	nụ hôn phụ nữ đàn ông màu da sáng màu da tối
-👩🏻‍❤‍💋‍👩🏻	nụ hôn phụ nữ phụ nữ màu da sáng
-👩🏻‍❤‍💋‍👩🏼	nụ hôn phụ nữ phụ nữ màu da sáng màu da sáng trung bình
-👩🏻‍❤‍💋‍👩🏽	nụ hôn phụ nữ phụ nữ màu da sáng màu da trung bình
-👩🏻‍❤‍💋‍👩🏾	nụ hôn phụ nữ phụ nữ màu da sáng màu da tối trung bình
-👩🏻‍❤‍💋‍👩🏿	nụ hôn phụ nữ phụ nữ màu da sáng màu da tối
-👩🏻‍⚕	nhân viên y tế nữ màu da sáng
-👩🏻‍⚖	thẩm phán nữ màu da sáng
-👩🏻‍🌾	nông dân nữ màu da sáng
-👩🏻‍🍳	đầu bếp nữ màu da sáng
-👩🏻‍🍼	người phụ nữ cho con bú màu da sáng
-👩🏻‍🎓	sinh viên nữ màu da sáng
-👩🏻‍🎤	nữ ca sĩ màu da sáng
-👩🏻‍🎨	họa sĩ nữ màu da sáng
-👩🏻‍🏫	giáo viên nữ màu da sáng
-👩🏻‍🏭	công nhân nhà máy nữ màu da sáng
-👩🏻‍🐰‍👩🏼	những người phụ nữ đeo tai thỏ màu da sáng màu da sáng trung bình
-👩🏻‍🐰‍👩🏽	những người phụ nữ đeo tai thỏ màu da sáng màu da trung bình
-👩🏻‍🐰‍👩🏾	những người phụ nữ đeo tai thỏ màu da sáng màu da tối trung bình
-👩🏻‍🐰‍👩🏿	những người phụ nữ đeo tai thỏ màu da sáng màu da tối
-👩🏻‍💻	kỹ sư công nghệ nữ màu da sáng
-👩🏻‍💼	nhân viên văn phòng nữ màu da sáng
-👩🏻‍🔧	thợ máy nữ màu da sáng
-👩🏻‍🔬	nhà khoa học nữ màu da sáng
-👩🏻‍🚀	phi hành gia nữ màu da sáng
-👩🏻‍🚒	lính cứu hỏa nữ màu da sáng
-👩🏻‍🤝‍👨🏼	người đàn ông và phụ nữ nắm tay màu da sáng màu da sáng trung bình
-👩🏻‍🤝‍👨🏽	người đàn ông và phụ nữ nắm tay màu da sáng màu da trung bình
-👩🏻‍🤝‍👨🏾	người đàn ông và phụ nữ nắm tay màu da sáng màu da tối trung bình
-👩🏻‍🤝‍👨🏿	người đàn ông và phụ nữ nắm tay màu da sáng màu da tối
-👩🏻‍🤝‍👩🏼	hai người phụ nữ nắm tay màu da sáng màu da sáng trung bình
-👩🏻‍🤝‍👩🏽	hai người phụ nữ nắm tay màu da sáng màu da trung bình
-👩🏻‍🤝‍👩🏾	hai người phụ nữ nắm tay màu da sáng màu da tối trung bình
-👩🏻‍🤝‍👩🏿	hai người phụ nữ nắm tay màu da sáng màu da tối
-👩🏻‍🦯	người phụ nữ với gậy dò đường màu da sáng
-👩🏻‍🦯‍➡	người phụ nữ với gậy dò đường màu da sáng hướng sang phải
-👩🏻‍🦰	phụ nữ màu da sáng tóc đỏ
-👩🏻‍🦱	phụ nữ màu da sáng tóc xoăn
-👩🏻‍🦲	phụ nữ màu da sáng hói
-👩🏻‍🦳	phụ nữ màu da sáng tóc trắng
-👩🏻‍🦼	người phụ nữ trên xe lăn điện màu da sáng
-👩🏻‍🦼‍➡	người phụ nữ trên xe lăn điện màu da sáng hướng sang phải
-👩🏻‍🦽	người phụ nữ trên xe lăn tay màu da sáng
-👩🏻‍🦽‍➡	người phụ nữ trên xe lăn tay màu da sáng hướng sang phải
-👩🏻‍🫯‍👩🏼	những người phụ nữ chơi vật màu da sáng màu da sáng trung bình
-👩🏻‍🫯‍👩🏽	những người phụ nữ chơi vật màu da sáng màu da trung bình
-👩🏻‍🫯‍👩🏾	những người phụ nữ chơi vật màu da sáng màu da tối trung bình
-👩🏻‍🫯‍👩🏿	những người phụ nữ chơi vật màu da sáng màu da tối
+👩🏻✈	phi công nữ màu da sáng
+👩🏻❤👨🏻	cặp đôi với trái tim phụ nữ đàn ông màu da sáng
+👩🏻❤👨🏼	cặp đôi với trái tim phụ nữ đàn ông màu da sáng màu da sáng trung bình
+👩🏻❤👨🏽	cặp đôi với trái tim phụ nữ đàn ông màu da sáng màu da trung bình
+👩🏻❤👨🏾	cặp đôi với trái tim phụ nữ đàn ông màu da sáng màu da tối trung bình
+👩🏻❤👨🏿	cặp đôi với trái tim phụ nữ đàn ông màu da sáng màu da tối
+👩🏻❤👩🏻	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng
+👩🏻❤👩🏼	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng màu da sáng trung bình
+👩🏻❤👩🏽	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng màu da trung bình
+👩🏻❤👩🏾	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng màu da tối trung bình
+👩🏻❤👩🏿	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng màu da tối
+👩🏻❤💋👨🏻	nụ hôn phụ nữ đàn ông màu da sáng
+👩🏻❤💋👨🏼	nụ hôn phụ nữ đàn ông màu da sáng màu da sáng trung bình
+👩🏻❤💋👨🏽	nụ hôn phụ nữ đàn ông màu da sáng màu da trung bình
+👩🏻❤💋👨🏾	nụ hôn phụ nữ đàn ông màu da sáng màu da tối trung bình
+👩🏻❤💋👨🏿	nụ hôn phụ nữ đàn ông màu da sáng màu da tối
+👩🏻❤💋👩🏻	nụ hôn phụ nữ phụ nữ màu da sáng
+👩🏻❤💋👩🏼	nụ hôn phụ nữ phụ nữ màu da sáng màu da sáng trung bình
+👩🏻❤💋👩🏽	nụ hôn phụ nữ phụ nữ màu da sáng màu da trung bình
+👩🏻❤💋👩🏾	nụ hôn phụ nữ phụ nữ màu da sáng màu da tối trung bình
+👩🏻❤💋👩🏿	nụ hôn phụ nữ phụ nữ màu da sáng màu da tối
+👩🏻⚕	nhân viên y tế nữ màu da sáng
+👩🏻⚖	thẩm phán nữ màu da sáng
+👩🏻🌾	nông dân nữ màu da sáng
+👩🏻🍳	đầu bếp nữ màu da sáng
+👩🏻🍼	người phụ nữ cho con bú màu da sáng
+👩🏻🎓	sinh viên nữ màu da sáng
+👩🏻🎤	nữ ca sĩ màu da sáng
+👩🏻🎨	họa sĩ nữ màu da sáng
+👩🏻🏫	giáo viên nữ màu da sáng
+👩🏻🏭	công nhân nhà máy nữ màu da sáng
+👩🏻🐰👩🏼	những người phụ nữ đeo tai thỏ màu da sáng màu da sáng trung bình
+👩🏻🐰👩🏽	những người phụ nữ đeo tai thỏ màu da sáng màu da trung bình
+👩🏻🐰👩🏾	những người phụ nữ đeo tai thỏ màu da sáng màu da tối trung bình
+👩🏻🐰👩🏿	những người phụ nữ đeo tai thỏ màu da sáng màu da tối
+👩🏻💻	kỹ sư công nghệ nữ màu da sáng
+👩🏻💼	nhân viên văn phòng nữ màu da sáng
+👩🏻🔧	thợ máy nữ màu da sáng
+👩🏻🔬	nhà khoa học nữ màu da sáng
+👩🏻🚀	phi hành gia nữ màu da sáng
+👩🏻🚒	lính cứu hỏa nữ màu da sáng
+👩🏻🤝👨🏼	người đàn ông và phụ nữ nắm tay màu da sáng màu da sáng trung bình
+👩🏻🤝👨🏽	người đàn ông và phụ nữ nắm tay màu da sáng màu da trung bình
+👩🏻🤝👨🏾	người đàn ông và phụ nữ nắm tay màu da sáng màu da tối trung bình
+👩🏻🤝👨🏿	người đàn ông và phụ nữ nắm tay màu da sáng màu da tối
+👩🏻🤝👩🏼	hai người phụ nữ nắm tay màu da sáng màu da sáng trung bình
+👩🏻🤝👩🏽	hai người phụ nữ nắm tay màu da sáng màu da trung bình
+👩🏻🤝👩🏾	hai người phụ nữ nắm tay màu da sáng màu da tối trung bình
+👩🏻🤝👩🏿	hai người phụ nữ nắm tay màu da sáng màu da tối
+👩🏻🦯	người phụ nữ với gậy dò đường màu da sáng
+👩🏻🦯➡	người phụ nữ với gậy dò đường màu da sáng hướng sang phải
+👩🏻🦰	phụ nữ màu da sáng tóc đỏ
+👩🏻🦱	phụ nữ màu da sáng tóc xoăn
+👩🏻🦲	phụ nữ màu da sáng hói
+👩🏻🦳	phụ nữ màu da sáng tóc trắng
+👩🏻🦼	người phụ nữ trên xe lăn điện màu da sáng
+👩🏻🦼➡	người phụ nữ trên xe lăn điện màu da sáng hướng sang phải
+👩🏻🦽	người phụ nữ trên xe lăn tay màu da sáng
+👩🏻🦽➡	người phụ nữ trên xe lăn tay màu da sáng hướng sang phải
+👩🏻🫯👩🏼	những người phụ nữ chơi vật màu da sáng màu da sáng trung bình
+👩🏻🫯👩🏽	những người phụ nữ chơi vật màu da sáng màu da trung bình
+👩🏻🫯👩🏾	những người phụ nữ chơi vật màu da sáng màu da tối trung bình
+👩🏻🫯👩🏿	những người phụ nữ chơi vật màu da sáng màu da tối
 👩🏼	phụ nữ màu da sáng trung bình
-👩🏼‍✈	phi công nữ màu da sáng trung bình
-👩🏼‍❤‍👨🏻	cặp đôi với trái tim phụ nữ đàn ông màu da sáng trung bình màu da sáng
-👩🏼‍❤‍👨🏼	cặp đôi với trái tim phụ nữ đàn ông màu da sáng trung bình
-👩🏼‍❤‍👨🏽	cặp đôi với trái tim phụ nữ đàn ông màu da sáng trung bình màu da trung bình
-👩🏼‍❤‍👨🏾	cặp đôi với trái tim phụ nữ đàn ông màu da sáng trung bình màu da tối trung bình
-👩🏼‍❤‍👨🏿	cặp đôi với trái tim phụ nữ đàn ông màu da sáng trung bình màu da tối
-👩🏼‍❤‍👩🏻	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng trung bình màu da sáng
-👩🏼‍❤‍👩🏼	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng trung bình
-👩🏼‍❤‍👩🏽	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng trung bình màu da trung bình
-👩🏼‍❤‍👩🏾	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng trung bình màu da tối trung bình
-👩🏼‍❤‍👩🏿	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng trung bình màu da tối
-👩🏼‍❤‍💋‍👨🏻	nụ hôn phụ nữ đàn ông màu da sáng trung bình màu da sáng
-👩🏼‍❤‍💋‍👨🏼	nụ hôn phụ nữ đàn ông màu da sáng trung bình
-👩🏼‍❤‍💋‍👨🏽	nụ hôn phụ nữ đàn ông màu da sáng trung bình màu da trung bình
-👩🏼‍❤‍💋‍👨🏾	nụ hôn phụ nữ đàn ông màu da sáng trung bình màu da tối trung bình
-👩🏼‍❤‍💋‍👨🏿	nụ hôn phụ nữ đàn ông màu da sáng trung bình màu da tối
-👩🏼‍❤‍💋‍👩🏻	nụ hôn phụ nữ phụ nữ màu da sáng trung bình màu da sáng
-👩🏼‍❤‍💋‍👩🏼	nụ hôn phụ nữ phụ nữ màu da sáng trung bình
-👩🏼‍❤‍💋‍👩🏽	nụ hôn phụ nữ phụ nữ màu da sáng trung bình màu da trung bình
-👩🏼‍❤‍💋‍👩🏾	nụ hôn phụ nữ phụ nữ màu da sáng trung bình màu da tối trung bình
-👩🏼‍❤‍💋‍👩🏿	nụ hôn phụ nữ phụ nữ màu da sáng trung bình màu da tối
-👩🏼‍⚕	nhân viên y tế nữ màu da sáng trung bình
-👩🏼‍⚖	thẩm phán nữ màu da sáng trung bình
-👩🏼‍🌾	nông dân nữ màu da sáng trung bình
-👩🏼‍🍳	đầu bếp nữ màu da sáng trung bình
-👩🏼‍🍼	người phụ nữ cho con bú màu da sáng trung bình
-👩🏼‍🎓	sinh viên nữ màu da sáng trung bình
-👩🏼‍🎤	nữ ca sĩ màu da sáng trung bình
-👩🏼‍🎨	họa sĩ nữ màu da sáng trung bình
-👩🏼‍🏫	giáo viên nữ màu da sáng trung bình
-👩🏼‍🏭	công nhân nhà máy nữ màu da sáng trung bình
-👩🏼‍🐰‍👩🏻	những người phụ nữ đeo tai thỏ màu da sáng trung bình màu da sáng
-👩🏼‍🐰‍👩🏽	những người phụ nữ đeo tai thỏ màu da sáng trung bình màu da trung bình
-👩🏼‍🐰‍👩🏾	những người phụ nữ đeo tai thỏ màu da sáng trung bình màu da tối trung bình
-👩🏼‍🐰‍👩🏿	những người phụ nữ đeo tai thỏ màu da sáng trung bình màu da tối
-👩🏼‍💻	kỹ sư công nghệ nữ màu da sáng trung bình
-👩🏼‍💼	nhân viên văn phòng nữ màu da sáng trung bình
-👩🏼‍🔧	thợ máy nữ màu da sáng trung bình
-👩🏼‍🔬	nhà khoa học nữ màu da sáng trung bình
-👩🏼‍🚀	phi hành gia nữ màu da sáng trung bình
-👩🏼‍🚒	lính cứu hỏa nữ màu da sáng trung bình
-👩🏼‍🤝‍👨🏻	người đàn ông và phụ nữ nắm tay màu da sáng trung bình màu da sáng
-👩🏼‍🤝‍👨🏽	người đàn ông và phụ nữ nắm tay màu da sáng trung bình màu da trung bình
-👩🏼‍🤝‍👨🏾	người đàn ông và phụ nữ nắm tay màu da sáng trung bình màu da tối trung bình
-👩🏼‍🤝‍👨🏿	người đàn ông và phụ nữ nắm tay màu da sáng trung bình màu da tối
-👩🏼‍🤝‍👩🏻	hai người phụ nữ nắm tay màu da sáng trung bình màu da sáng
-👩🏼‍🤝‍👩🏽	hai người phụ nữ nắm tay màu da sáng trung bình màu da trung bình
-👩🏼‍🤝‍👩🏾	hai người phụ nữ nắm tay màu da sáng trung bình màu da tối trung bình
-👩🏼‍🤝‍👩🏿	hai người phụ nữ nắm tay màu da sáng trung bình màu da tối
-👩🏼‍🦯	người phụ nữ với gậy dò đường màu da sáng trung bình
-👩🏼‍🦯‍➡	người phụ nữ với gậy dò đường màu da sáng trung bình hướng sang phải
-👩🏼‍🦰	phụ nữ màu da sáng trung bình tóc đỏ
-👩🏼‍🦱	phụ nữ màu da sáng trung bình tóc xoăn
-👩🏼‍🦲	phụ nữ màu da sáng trung bình hói
-👩🏼‍🦳	phụ nữ màu da sáng trung bình tóc trắng
-👩🏼‍🦼	người phụ nữ trên xe lăn điện màu da sáng trung bình
-👩🏼‍🦼‍➡	người phụ nữ trên xe lăn điện màu da sáng trung bình hướng sang phải
-👩🏼‍🦽	người phụ nữ trên xe lăn tay màu da sáng trung bình
-👩🏼‍🦽‍➡	người phụ nữ trên xe lăn tay màu da sáng trung bình hướng sang phải
-👩🏼‍🫯‍👩🏻	những người phụ nữ chơi vật màu da sáng trung bình màu da sáng
-👩🏼‍🫯‍👩🏽	những người phụ nữ chơi vật màu da sáng trung bình màu da trung bình
-👩🏼‍🫯‍👩🏾	những người phụ nữ chơi vật màu da sáng trung bình màu da tối trung bình
-👩🏼‍🫯‍👩🏿	những người phụ nữ chơi vật màu da sáng trung bình màu da tối
+👩🏼✈	phi công nữ màu da sáng trung bình
+👩🏼❤👨🏻	cặp đôi với trái tim phụ nữ đàn ông màu da sáng trung bình màu da sáng
+👩🏼❤👨🏼	cặp đôi với trái tim phụ nữ đàn ông màu da sáng trung bình
+👩🏼❤👨🏽	cặp đôi với trái tim phụ nữ đàn ông màu da sáng trung bình màu da trung bình
+👩🏼❤👨🏾	cặp đôi với trái tim phụ nữ đàn ông màu da sáng trung bình màu da tối trung bình
+👩🏼❤👨🏿	cặp đôi với trái tim phụ nữ đàn ông màu da sáng trung bình màu da tối
+👩🏼❤👩🏻	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng trung bình màu da sáng
+👩🏼❤👩🏼	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng trung bình
+👩🏼❤👩🏽	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng trung bình màu da trung bình
+👩🏼❤👩🏾	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng trung bình màu da tối trung bình
+👩🏼❤👩🏿	cặp đôi với trái tim phụ nữ phụ nữ màu da sáng trung bình màu da tối
+👩🏼❤💋👨🏻	nụ hôn phụ nữ đàn ông màu da sáng trung bình màu da sáng
+👩🏼❤💋👨🏼	nụ hôn phụ nữ đàn ông màu da sáng trung bình
+👩🏼❤💋👨🏽	nụ hôn phụ nữ đàn ông màu da sáng trung bình màu da trung bình
+👩🏼❤💋👨🏾	nụ hôn phụ nữ đàn ông màu da sáng trung bình màu da tối trung bình
+👩🏼❤💋👨🏿	nụ hôn phụ nữ đàn ông màu da sáng trung bình màu da tối
+👩🏼❤💋👩🏻	nụ hôn phụ nữ phụ nữ màu da sáng trung bình màu da sáng
+👩🏼❤💋👩🏼	nụ hôn phụ nữ phụ nữ màu da sáng trung bình
+👩🏼❤💋👩🏽	nụ hôn phụ nữ phụ nữ màu da sáng trung bình màu da trung bình
+👩🏼❤💋👩🏾	nụ hôn phụ nữ phụ nữ màu da sáng trung bình màu da tối trung bình
+👩🏼❤💋👩🏿	nụ hôn phụ nữ phụ nữ màu da sáng trung bình màu da tối
+👩🏼⚕	nhân viên y tế nữ màu da sáng trung bình
+👩🏼⚖	thẩm phán nữ màu da sáng trung bình
+👩🏼🌾	nông dân nữ màu da sáng trung bình
+👩🏼🍳	đầu bếp nữ màu da sáng trung bình
+👩🏼🍼	người phụ nữ cho con bú màu da sáng trung bình
+👩🏼🎓	sinh viên nữ màu da sáng trung bình
+👩🏼🎤	nữ ca sĩ màu da sáng trung bình
+👩🏼🎨	họa sĩ nữ màu da sáng trung bình
+👩🏼🏫	giáo viên nữ màu da sáng trung bình
+👩🏼🏭	công nhân nhà máy nữ màu da sáng trung bình
+👩🏼🐰👩🏻	những người phụ nữ đeo tai thỏ màu da sáng trung bình màu da sáng
+👩🏼🐰👩🏽	những người phụ nữ đeo tai thỏ màu da sáng trung bình màu da trung bình
+👩🏼🐰👩🏾	những người phụ nữ đeo tai thỏ màu da sáng trung bình màu da tối trung bình
+👩🏼🐰👩🏿	những người phụ nữ đeo tai thỏ màu da sáng trung bình màu da tối
+👩🏼💻	kỹ sư công nghệ nữ màu da sáng trung bình
+👩🏼💼	nhân viên văn phòng nữ màu da sáng trung bình
+👩🏼🔧	thợ máy nữ màu da sáng trung bình
+👩🏼🔬	nhà khoa học nữ màu da sáng trung bình
+👩🏼🚀	phi hành gia nữ màu da sáng trung bình
+👩🏼🚒	lính cứu hỏa nữ màu da sáng trung bình
+👩🏼🤝👨🏻	người đàn ông và phụ nữ nắm tay màu da sáng trung bình màu da sáng
+👩🏼🤝👨🏽	người đàn ông và phụ nữ nắm tay màu da sáng trung bình màu da trung bình
+👩🏼🤝👨🏾	người đàn ông và phụ nữ nắm tay màu da sáng trung bình màu da tối trung bình
+👩🏼🤝👨🏿	người đàn ông và phụ nữ nắm tay màu da sáng trung bình màu da tối
+👩🏼🤝👩🏻	hai người phụ nữ nắm tay màu da sáng trung bình màu da sáng
+👩🏼🤝👩🏽	hai người phụ nữ nắm tay màu da sáng trung bình màu da trung bình
+👩🏼🤝👩🏾	hai người phụ nữ nắm tay màu da sáng trung bình màu da tối trung bình
+👩🏼🤝👩🏿	hai người phụ nữ nắm tay màu da sáng trung bình màu da tối
+👩🏼🦯	người phụ nữ với gậy dò đường màu da sáng trung bình
+👩🏼🦯➡	người phụ nữ với gậy dò đường màu da sáng trung bình hướng sang phải
+👩🏼🦰	phụ nữ màu da sáng trung bình tóc đỏ
+👩🏼🦱	phụ nữ màu da sáng trung bình tóc xoăn
+👩🏼🦲	phụ nữ màu da sáng trung bình hói
+👩🏼🦳	phụ nữ màu da sáng trung bình tóc trắng
+👩🏼🦼	người phụ nữ trên xe lăn điện màu da sáng trung bình
+👩🏼🦼➡	người phụ nữ trên xe lăn điện màu da sáng trung bình hướng sang phải
+👩🏼🦽	người phụ nữ trên xe lăn tay màu da sáng trung bình
+👩🏼🦽➡	người phụ nữ trên xe lăn tay màu da sáng trung bình hướng sang phải
+👩🏼🫯👩🏻	những người phụ nữ chơi vật màu da sáng trung bình màu da sáng
+👩🏼🫯👩🏽	những người phụ nữ chơi vật màu da sáng trung bình màu da trung bình
+👩🏼🫯👩🏾	những người phụ nữ chơi vật màu da sáng trung bình màu da tối trung bình
+👩🏼🫯👩🏿	những người phụ nữ chơi vật màu da sáng trung bình màu da tối
 👩🏽	phụ nữ màu da trung bình
-👩🏽‍✈	phi công nữ màu da trung bình
-👩🏽‍❤‍👨🏻	cặp đôi với trái tim phụ nữ đàn ông màu da trung bình màu da sáng
-👩🏽‍❤‍👨🏼	cặp đôi với trái tim phụ nữ đàn ông màu da trung bình màu da sáng trung bình
-👩🏽‍❤‍👨🏽	cặp đôi với trái tim phụ nữ đàn ông màu da trung bình
-👩🏽‍❤‍👨🏾	cặp đôi với trái tim phụ nữ đàn ông màu da trung bình màu da tối trung bình
-👩🏽‍❤‍👨🏿	cặp đôi với trái tim phụ nữ đàn ông màu da trung bình màu da tối
-👩🏽‍❤‍👩🏻	cặp đôi với trái tim phụ nữ phụ nữ màu da trung bình màu da sáng
-👩🏽‍❤‍👩🏼	cặp đôi với trái tim phụ nữ phụ nữ màu da trung bình màu da sáng trung bình
-👩🏽‍❤‍👩🏽	cặp đôi với trái tim phụ nữ phụ nữ màu da trung bình
-👩🏽‍❤‍👩🏾	cặp đôi với trái tim phụ nữ phụ nữ màu da trung bình màu da tối trung bình
-👩🏽‍❤‍👩🏿	cặp đôi với trái tim phụ nữ phụ nữ màu da trung bình màu da tối
-👩🏽‍❤‍💋‍👨🏻	nụ hôn phụ nữ đàn ông màu da trung bình màu da sáng
-👩🏽‍❤‍💋‍👨🏼	nụ hôn phụ nữ đàn ông màu da trung bình màu da sáng trung bình
-👩🏽‍❤‍💋‍👨🏽	nụ hôn phụ nữ đàn ông màu da trung bình
-👩🏽‍❤‍💋‍👨🏾	nụ hôn phụ nữ đàn ông màu da trung bình màu da tối trung bình
-👩🏽‍❤‍💋‍👨🏿	nụ hôn phụ nữ đàn ông màu da trung bình màu da tối
-👩🏽‍❤‍💋‍👩🏻	nụ hôn phụ nữ phụ nữ màu da trung bình màu da sáng
-👩🏽‍❤‍💋‍👩🏼	nụ hôn phụ nữ phụ nữ màu da trung bình màu da sáng trung bình
-👩🏽‍❤‍💋‍👩🏽	nụ hôn phụ nữ phụ nữ màu da trung bình
-👩🏽‍❤‍💋‍👩🏾	nụ hôn phụ nữ phụ nữ màu da trung bình màu da tối trung bình
-👩🏽‍❤‍💋‍👩🏿	nụ hôn phụ nữ phụ nữ màu da trung bình màu da tối
-👩🏽‍⚕	nhân viên y tế nữ màu da trung bình
-👩🏽‍⚖	thẩm phán nữ màu da trung bình
-👩🏽‍🌾	nông dân nữ màu da trung bình
-👩🏽‍🍳	đầu bếp nữ màu da trung bình
-👩🏽‍🍼	người phụ nữ cho con bú màu da trung bình
-👩🏽‍🎓	sinh viên nữ màu da trung bình
-👩🏽‍🎤	nữ ca sĩ màu da trung bình
-👩🏽‍🎨	họa sĩ nữ màu da trung bình
-👩🏽‍🏫	giáo viên nữ màu da trung bình
-👩🏽‍🏭	công nhân nhà máy nữ màu da trung bình
-👩🏽‍🐰‍👩🏻	những người phụ nữ đeo tai thỏ màu da trung bình màu da sáng
-👩🏽‍🐰‍👩🏼	những người phụ nữ đeo tai thỏ màu da trung bình màu da sáng trung bình
-👩🏽‍🐰‍👩🏾	những người phụ nữ đeo tai thỏ màu da trung bình màu da tối trung bình
-👩🏽‍🐰‍👩🏿	những người phụ nữ đeo tai thỏ màu da trung bình màu da tối
-👩🏽‍💻	kỹ sư công nghệ nữ màu da trung bình
-👩🏽‍💼	nhân viên văn phòng nữ màu da trung bình
-👩🏽‍🔧	thợ máy nữ màu da trung bình
-👩🏽‍🔬	nhà khoa học nữ màu da trung bình
-👩🏽‍🚀	phi hành gia nữ màu da trung bình
-👩🏽‍🚒	lính cứu hỏa nữ màu da trung bình
-👩🏽‍🤝‍👨🏻	người đàn ông và phụ nữ nắm tay màu da trung bình màu da sáng
-👩🏽‍🤝‍👨🏼	người đàn ông và phụ nữ nắm tay màu da trung bình màu da sáng trung bình
-👩🏽‍🤝‍👨🏾	người đàn ông và phụ nữ nắm tay màu da trung bình màu da tối trung bình
-👩🏽‍🤝‍👨🏿	người đàn ông và phụ nữ nắm tay màu da trung bình màu da tối
-👩🏽‍🤝‍👩🏻	hai người phụ nữ nắm tay màu da trung bình màu da sáng
-👩🏽‍🤝‍👩🏼	hai người phụ nữ nắm tay màu da trung bình màu da sáng trung bình
-👩🏽‍🤝‍👩🏾	hai người phụ nữ nắm tay màu da trung bình màu da tối trung bình
-👩🏽‍🤝‍👩🏿	hai người phụ nữ nắm tay màu da trung bình màu da tối
-👩🏽‍🦯	người phụ nữ với gậy dò đường màu da trung bình
-👩🏽‍🦯‍➡	người phụ nữ với gậy dò đường màu da trung bình hướng sang phải
-👩🏽‍🦰	phụ nữ màu da trung bình tóc đỏ
-👩🏽‍🦱	phụ nữ màu da trung bình tóc xoăn
-👩🏽‍🦲	phụ nữ màu da trung bình hói
-👩🏽‍🦳	phụ nữ màu da trung bình tóc trắng
-👩🏽‍🦼	người phụ nữ trên xe lăn điện màu da trung bình
-👩🏽‍🦼‍➡	người phụ nữ trên xe lăn điện màu da trung bình hướng sang phải
-👩🏽‍🦽	người phụ nữ trên xe lăn tay màu da trung bình
-👩🏽‍🦽‍➡	người phụ nữ trên xe lăn tay màu da trung bình hướng sang phải
-👩🏽‍🫯‍👩🏻	những người phụ nữ chơi vật màu da trung bình màu da sáng
-👩🏽‍🫯‍👩🏼	những người phụ nữ chơi vật màu da trung bình màu da sáng trung bình
-👩🏽‍🫯‍👩🏾	những người phụ nữ chơi vật màu da trung bình màu da tối trung bình
-👩🏽‍🫯‍👩🏿	những người phụ nữ chơi vật màu da trung bình màu da tối
+👩🏽✈	phi công nữ màu da trung bình
+👩🏽❤👨🏻	cặp đôi với trái tim phụ nữ đàn ông màu da trung bình màu da sáng
+👩🏽❤👨🏼	cặp đôi với trái tim phụ nữ đàn ông màu da trung bình màu da sáng trung bình
+👩🏽❤👨🏽	cặp đôi với trái tim phụ nữ đàn ông màu da trung bình
+👩🏽❤👨🏾	cặp đôi với trái tim phụ nữ đàn ông màu da trung bình màu da tối trung bình
+👩🏽❤👨🏿	cặp đôi với trái tim phụ nữ đàn ông màu da trung bình màu da tối
+👩🏽❤👩🏻	cặp đôi với trái tim phụ nữ phụ nữ màu da trung bình màu da sáng
+👩🏽❤👩🏼	cặp đôi với trái tim phụ nữ phụ nữ màu da trung bình màu da sáng trung bình
+👩🏽❤👩🏽	cặp đôi với trái tim phụ nữ phụ nữ màu da trung bình
+👩🏽❤👩🏾	cặp đôi với trái tim phụ nữ phụ nữ màu da trung bình màu da tối trung bình
+👩🏽❤👩🏿	cặp đôi với trái tim phụ nữ phụ nữ màu da trung bình màu da tối
+👩🏽❤💋👨🏻	nụ hôn phụ nữ đàn ông màu da trung bình màu da sáng
+👩🏽❤💋👨🏼	nụ hôn phụ nữ đàn ông màu da trung bình màu da sáng trung bình
+👩🏽❤💋👨🏽	nụ hôn phụ nữ đàn ông màu da trung bình
+👩🏽❤💋👨🏾	nụ hôn phụ nữ đàn ông màu da trung bình màu da tối trung bình
+👩🏽❤💋👨🏿	nụ hôn phụ nữ đàn ông màu da trung bình màu da tối
+👩🏽❤💋👩🏻	nụ hôn phụ nữ phụ nữ màu da trung bình màu da sáng
+👩🏽❤💋👩🏼	nụ hôn phụ nữ phụ nữ màu da trung bình màu da sáng trung bình
+👩🏽❤💋👩🏽	nụ hôn phụ nữ phụ nữ màu da trung bình
+👩🏽❤💋👩🏾	nụ hôn phụ nữ phụ nữ màu da trung bình màu da tối trung bình
+👩🏽❤💋👩🏿	nụ hôn phụ nữ phụ nữ màu da trung bình màu da tối
+👩🏽⚕	nhân viên y tế nữ màu da trung bình
+👩🏽⚖	thẩm phán nữ màu da trung bình
+👩🏽🌾	nông dân nữ màu da trung bình
+👩🏽🍳	đầu bếp nữ màu da trung bình
+👩🏽🍼	người phụ nữ cho con bú màu da trung bình
+👩🏽🎓	sinh viên nữ màu da trung bình
+👩🏽🎤	nữ ca sĩ màu da trung bình
+👩🏽🎨	họa sĩ nữ màu da trung bình
+👩🏽🏫	giáo viên nữ màu da trung bình
+👩🏽🏭	công nhân nhà máy nữ màu da trung bình
+👩🏽🐰👩🏻	những người phụ nữ đeo tai thỏ màu da trung bình màu da sáng
+👩🏽🐰👩🏼	những người phụ nữ đeo tai thỏ màu da trung bình màu da sáng trung bình
+👩🏽🐰👩🏾	những người phụ nữ đeo tai thỏ màu da trung bình màu da tối trung bình
+👩🏽🐰👩🏿	những người phụ nữ đeo tai thỏ màu da trung bình màu da tối
+👩🏽💻	kỹ sư công nghệ nữ màu da trung bình
+👩🏽💼	nhân viên văn phòng nữ màu da trung bình
+👩🏽🔧	thợ máy nữ màu da trung bình
+👩🏽🔬	nhà khoa học nữ màu da trung bình
+👩🏽🚀	phi hành gia nữ màu da trung bình
+👩🏽🚒	lính cứu hỏa nữ màu da trung bình
+👩🏽🤝👨🏻	người đàn ông và phụ nữ nắm tay màu da trung bình màu da sáng
+👩🏽🤝👨🏼	người đàn ông và phụ nữ nắm tay màu da trung bình màu da sáng trung bình
+👩🏽🤝👨🏾	người đàn ông và phụ nữ nắm tay màu da trung bình màu da tối trung bình
+👩🏽🤝👨🏿	người đàn ông và phụ nữ nắm tay màu da trung bình màu da tối
+👩🏽🤝👩🏻	hai người phụ nữ nắm tay màu da trung bình màu da sáng
+👩🏽🤝👩🏼	hai người phụ nữ nắm tay màu da trung bình màu da sáng trung bình
+👩🏽🤝👩🏾	hai người phụ nữ nắm tay màu da trung bình màu da tối trung bình
+👩🏽🤝👩🏿	hai người phụ nữ nắm tay màu da trung bình màu da tối
+👩🏽🦯	người phụ nữ với gậy dò đường màu da trung bình
+👩🏽🦯➡	người phụ nữ với gậy dò đường màu da trung bình hướng sang phải
+👩🏽🦰	phụ nữ màu da trung bình tóc đỏ
+👩🏽🦱	phụ nữ màu da trung bình tóc xoăn
+👩🏽🦲	phụ nữ màu da trung bình hói
+👩🏽🦳	phụ nữ màu da trung bình tóc trắng
+👩🏽🦼	người phụ nữ trên xe lăn điện màu da trung bình
+👩🏽🦼➡	người phụ nữ trên xe lăn điện màu da trung bình hướng sang phải
+👩🏽🦽	người phụ nữ trên xe lăn tay màu da trung bình
+👩🏽🦽➡	người phụ nữ trên xe lăn tay màu da trung bình hướng sang phải
+👩🏽🫯👩🏻	những người phụ nữ chơi vật màu da trung bình màu da sáng
+👩🏽🫯👩🏼	những người phụ nữ chơi vật màu da trung bình màu da sáng trung bình
+👩🏽🫯👩🏾	những người phụ nữ chơi vật màu da trung bình màu da tối trung bình
+👩🏽🫯👩🏿	những người phụ nữ chơi vật màu da trung bình màu da tối
 👩🏾	phụ nữ màu da tối trung bình
-👩🏾‍✈	phi công nữ màu da tối trung bình
-👩🏾‍❤‍👨🏻	cặp đôi với trái tim phụ nữ đàn ông màu da tối trung bình màu da sáng
-👩🏾‍❤‍👨🏼	cặp đôi với trái tim phụ nữ đàn ông màu da tối trung bình màu da sáng trung bình
-👩🏾‍❤‍👨🏽	cặp đôi với trái tim phụ nữ đàn ông màu da tối trung bình màu da trung bình
-👩🏾‍❤‍👨🏾	cặp đôi với trái tim phụ nữ đàn ông màu da tối trung bình
-👩🏾‍❤‍👨🏿	cặp đôi với trái tim phụ nữ đàn ông màu da tối trung bình màu da tối
-👩🏾‍❤‍👩🏻	cặp đôi với trái tim phụ nữ phụ nữ màu da tối trung bình màu da sáng
-👩🏾‍❤‍👩🏼	cặp đôi với trái tim phụ nữ phụ nữ màu da tối trung bình màu da sáng trung bình
-👩🏾‍❤‍👩🏽	cặp đôi với trái tim phụ nữ phụ nữ màu da tối trung bình màu da trung bình
-👩🏾‍❤‍👩🏾	cặp đôi với trái tim phụ nữ phụ nữ màu da tối trung bình
-👩🏾‍❤‍👩🏿	cặp đôi với trái tim phụ nữ phụ nữ màu da tối trung bình màu da tối
-👩🏾‍❤‍💋‍👨🏻	nụ hôn phụ nữ đàn ông màu da tối trung bình màu da sáng
-👩🏾‍❤‍💋‍👨🏼	nụ hôn phụ nữ đàn ông màu da tối trung bình màu da sáng trung bình
-👩🏾‍❤‍💋‍👨🏽	nụ hôn phụ nữ đàn ông màu da tối trung bình màu da trung bình
-👩🏾‍❤‍💋‍👨🏾	nụ hôn phụ nữ đàn ông màu da tối trung bình
-👩🏾‍❤‍💋‍👨🏿	nụ hôn phụ nữ đàn ông màu da tối trung bình màu da tối
-👩🏾‍❤‍💋‍👩🏻	nụ hôn phụ nữ phụ nữ màu da tối trung bình màu da sáng
-👩🏾‍❤‍💋‍👩🏼	nụ hôn phụ nữ phụ nữ màu da tối trung bình màu da sáng trung bình
-👩🏾‍❤‍💋‍👩🏽	nụ hôn phụ nữ phụ nữ màu da tối trung bình màu da trung bình
-👩🏾‍❤‍💋‍👩🏾	nụ hôn phụ nữ phụ nữ màu da tối trung bình
-👩🏾‍❤‍💋‍👩🏿	nụ hôn phụ nữ phụ nữ màu da tối trung bình màu da tối
-👩🏾‍⚕	nhân viên y tế nữ màu da tối trung bình
-👩🏾‍⚖	thẩm phán nữ màu da tối trung bình
-👩🏾‍🌾	nông dân nữ màu da tối trung bình
-👩🏾‍🍳	đầu bếp nữ màu da tối trung bình
-👩🏾‍🍼	người phụ nữ cho con bú màu da tối trung bình
-👩🏾‍🎓	sinh viên nữ màu da tối trung bình
-👩🏾‍🎤	nữ ca sĩ màu da tối trung bình
-👩🏾‍🎨	họa sĩ nữ màu da tối trung bình
-👩🏾‍🏫	giáo viên nữ màu da tối trung bình
-👩🏾‍🏭	công nhân nhà máy nữ màu da tối trung bình
-👩🏾‍🐰‍👩🏻	những người phụ nữ đeo tai thỏ màu da tối trung bình màu da sáng
-👩🏾‍🐰‍👩🏼	những người phụ nữ đeo tai thỏ màu da tối trung bình màu da sáng trung bình
-👩🏾‍🐰‍👩🏽	những người phụ nữ đeo tai thỏ màu da tối trung bình màu da trung bình
-👩🏾‍🐰‍👩🏿	những người phụ nữ đeo tai thỏ màu da tối trung bình màu da tối
-👩🏾‍💻	kỹ sư công nghệ nữ màu da tối trung bình
-👩🏾‍💼	nhân viên văn phòng nữ màu da tối trung bình
-👩🏾‍🔧	thợ máy nữ màu da tối trung bình
-👩🏾‍🔬	nhà khoa học nữ màu da tối trung bình
-👩🏾‍🚀	phi hành gia nữ màu da tối trung bình
-👩🏾‍🚒	lính cứu hỏa nữ màu da tối trung bình
-👩🏾‍🤝‍👨🏻	người đàn ông và phụ nữ nắm tay màu da tối trung bình màu da sáng
-👩🏾‍🤝‍👨🏼	người đàn ông và phụ nữ nắm tay màu da tối trung bình màu da sáng trung bình
-👩🏾‍🤝‍👨🏽	người đàn ông và phụ nữ nắm tay màu da tối trung bình màu da trung bình
-👩🏾‍🤝‍👨🏿	người đàn ông và phụ nữ nắm tay màu da tối trung bình màu da tối
-👩🏾‍🤝‍👩🏻	hai người phụ nữ nắm tay màu da tối trung bình màu da sáng
-👩🏾‍🤝‍👩🏼	hai người phụ nữ nắm tay màu da tối trung bình màu da sáng trung bình
-👩🏾‍🤝‍👩🏽	hai người phụ nữ nắm tay màu da tối trung bình màu da trung bình
-👩🏾‍🤝‍👩🏿	hai người phụ nữ nắm tay màu da tối trung bình màu da tối
-👩🏾‍🦯	người phụ nữ với gậy dò đường màu da tối trung bình
-👩🏾‍🦯‍➡	người phụ nữ với gậy dò đường màu da tối trung bình hướng sang phải
-👩🏾‍🦰	phụ nữ màu da tối trung bình tóc đỏ
-👩🏾‍🦱	phụ nữ màu da tối trung bình tóc xoăn
-👩🏾‍🦲	phụ nữ màu da tối trung bình hói
-👩🏾‍🦳	phụ nữ màu da tối trung bình tóc trắng
-👩🏾‍🦼	người phụ nữ trên xe lăn điện màu da tối trung bình
-👩🏾‍🦼‍➡	người phụ nữ trên xe lăn điện màu da tối trung bình hướng sang phải
-👩🏾‍🦽	người phụ nữ trên xe lăn tay màu da tối trung bình
-👩🏾‍🦽‍➡	người phụ nữ trên xe lăn tay màu da tối trung bình hướng sang phải
-👩🏾‍🫯‍👩🏻	những người phụ nữ chơi vật màu da tối trung bình màu da sáng
-👩🏾‍🫯‍👩🏼	những người phụ nữ chơi vật màu da tối trung bình màu da sáng trung bình
-👩🏾‍🫯‍👩🏽	những người phụ nữ chơi vật màu da tối trung bình màu da trung bình
-👩🏾‍🫯‍👩🏿	những người phụ nữ chơi vật màu da tối trung bình màu da tối
+👩🏾✈	phi công nữ màu da tối trung bình
+👩🏾❤👨🏻	cặp đôi với trái tim phụ nữ đàn ông màu da tối trung bình màu da sáng
+👩🏾❤👨🏼	cặp đôi với trái tim phụ nữ đàn ông màu da tối trung bình màu da sáng trung bình
+👩🏾❤👨🏽	cặp đôi với trái tim phụ nữ đàn ông màu da tối trung bình màu da trung bình
+👩🏾❤👨🏾	cặp đôi với trái tim phụ nữ đàn ông màu da tối trung bình
+👩🏾❤👨🏿	cặp đôi với trái tim phụ nữ đàn ông màu da tối trung bình màu da tối
+👩🏾❤👩🏻	cặp đôi với trái tim phụ nữ phụ nữ màu da tối trung bình màu da sáng
+👩🏾❤👩🏼	cặp đôi với trái tim phụ nữ phụ nữ màu da tối trung bình màu da sáng trung bình
+👩🏾❤👩🏽	cặp đôi với trái tim phụ nữ phụ nữ màu da tối trung bình màu da trung bình
+👩🏾❤👩🏾	cặp đôi với trái tim phụ nữ phụ nữ màu da tối trung bình
+👩🏾❤👩🏿	cặp đôi với trái tim phụ nữ phụ nữ màu da tối trung bình màu da tối
+👩🏾❤💋👨🏻	nụ hôn phụ nữ đàn ông màu da tối trung bình màu da sáng
+👩🏾❤💋👨🏼	nụ hôn phụ nữ đàn ông màu da tối trung bình màu da sáng trung bình
+👩🏾❤💋👨🏽	nụ hôn phụ nữ đàn ông màu da tối trung bình màu da trung bình
+👩🏾❤💋👨🏾	nụ hôn phụ nữ đàn ông màu da tối trung bình
+👩🏾❤💋👨🏿	nụ hôn phụ nữ đàn ông màu da tối trung bình màu da tối
+👩🏾❤💋👩🏻	nụ hôn phụ nữ phụ nữ màu da tối trung bình màu da sáng
+👩🏾❤💋👩🏼	nụ hôn phụ nữ phụ nữ màu da tối trung bình màu da sáng trung bình
+👩🏾❤💋👩🏽	nụ hôn phụ nữ phụ nữ màu da tối trung bình màu da trung bình
+👩🏾❤💋👩🏾	nụ hôn phụ nữ phụ nữ màu da tối trung bình
+👩🏾❤💋👩🏿	nụ hôn phụ nữ phụ nữ màu da tối trung bình màu da tối
+👩🏾⚕	nhân viên y tế nữ màu da tối trung bình
+👩🏾⚖	thẩm phán nữ màu da tối trung bình
+👩🏾🌾	nông dân nữ màu da tối trung bình
+👩🏾🍳	đầu bếp nữ màu da tối trung bình
+👩🏾🍼	người phụ nữ cho con bú màu da tối trung bình
+👩🏾🎓	sinh viên nữ màu da tối trung bình
+👩🏾🎤	nữ ca sĩ màu da tối trung bình
+👩🏾🎨	họa sĩ nữ màu da tối trung bình
+👩🏾🏫	giáo viên nữ màu da tối trung bình
+👩🏾🏭	công nhân nhà máy nữ màu da tối trung bình
+👩🏾🐰👩🏻	những người phụ nữ đeo tai thỏ màu da tối trung bình màu da sáng
+👩🏾🐰👩🏼	những người phụ nữ đeo tai thỏ màu da tối trung bình màu da sáng trung bình
+👩🏾🐰👩🏽	những người phụ nữ đeo tai thỏ màu da tối trung bình màu da trung bình
+👩🏾🐰👩🏿	những người phụ nữ đeo tai thỏ màu da tối trung bình màu da tối
+👩🏾💻	kỹ sư công nghệ nữ màu da tối trung bình
+👩🏾💼	nhân viên văn phòng nữ màu da tối trung bình
+👩🏾🔧	thợ máy nữ màu da tối trung bình
+👩🏾🔬	nhà khoa học nữ màu da tối trung bình
+👩🏾🚀	phi hành gia nữ màu da tối trung bình
+👩🏾🚒	lính cứu hỏa nữ màu da tối trung bình
+👩🏾🤝👨🏻	người đàn ông và phụ nữ nắm tay màu da tối trung bình màu da sáng
+👩🏾🤝👨🏼	người đàn ông và phụ nữ nắm tay màu da tối trung bình màu da sáng trung bình
+👩🏾🤝👨🏽	người đàn ông và phụ nữ nắm tay màu da tối trung bình màu da trung bình
+👩🏾🤝👨🏿	người đàn ông và phụ nữ nắm tay màu da tối trung bình màu da tối
+👩🏾🤝👩🏻	hai người phụ nữ nắm tay màu da tối trung bình màu da sáng
+👩🏾🤝👩🏼	hai người phụ nữ nắm tay màu da tối trung bình màu da sáng trung bình
+👩🏾🤝👩🏽	hai người phụ nữ nắm tay màu da tối trung bình màu da trung bình
+👩🏾🤝👩🏿	hai người phụ nữ nắm tay màu da tối trung bình màu da tối
+👩🏾🦯	người phụ nữ với gậy dò đường màu da tối trung bình
+👩🏾🦯➡	người phụ nữ với gậy dò đường màu da tối trung bình hướng sang phải
+👩🏾🦰	phụ nữ màu da tối trung bình tóc đỏ
+👩🏾🦱	phụ nữ màu da tối trung bình tóc xoăn
+👩🏾🦲	phụ nữ màu da tối trung bình hói
+👩🏾🦳	phụ nữ màu da tối trung bình tóc trắng
+👩🏾🦼	người phụ nữ trên xe lăn điện màu da tối trung bình
+👩🏾🦼➡	người phụ nữ trên xe lăn điện màu da tối trung bình hướng sang phải
+👩🏾🦽	người phụ nữ trên xe lăn tay màu da tối trung bình
+👩🏾🦽➡	người phụ nữ trên xe lăn tay màu da tối trung bình hướng sang phải
+👩🏾🫯👩🏻	những người phụ nữ chơi vật màu da tối trung bình màu da sáng
+👩🏾🫯👩🏼	những người phụ nữ chơi vật màu da tối trung bình màu da sáng trung bình
+👩🏾🫯👩🏽	những người phụ nữ chơi vật màu da tối trung bình màu da trung bình
+👩🏾🫯👩🏿	những người phụ nữ chơi vật màu da tối trung bình màu da tối
 👩🏿	phụ nữ màu da tối
-👩🏿‍✈	phi công nữ màu da tối
-👩🏿‍❤‍👨🏻	cặp đôi với trái tim phụ nữ đàn ông màu da tối màu da sáng
-👩🏿‍❤‍👨🏼	cặp đôi với trái tim phụ nữ đàn ông màu da tối màu da sáng trung bình
-👩🏿‍❤‍👨🏽	cặp đôi với trái tim phụ nữ đàn ông màu da tối màu da trung bình
-👩🏿‍❤‍👨🏾	cặp đôi với trái tim phụ nữ đàn ông màu da tối màu da tối trung bình
-👩🏿‍❤‍👨🏿	cặp đôi với trái tim phụ nữ đàn ông màu da tối
-👩🏿‍❤‍👩🏻	cặp đôi với trái tim phụ nữ phụ nữ màu da tối màu da sáng
-👩🏿‍❤‍👩🏼	cặp đôi với trái tim phụ nữ phụ nữ màu da tối màu da sáng trung bình
-👩🏿‍❤‍👩🏽	cặp đôi với trái tim phụ nữ phụ nữ màu da tối màu da trung bình
-👩🏿‍❤‍👩🏾	cặp đôi với trái tim phụ nữ phụ nữ màu da tối màu da tối trung bình
-👩🏿‍❤‍👩🏿	cặp đôi với trái tim phụ nữ phụ nữ màu da tối
-👩🏿‍❤‍💋‍👨🏻	nụ hôn phụ nữ đàn ông màu da tối màu da sáng
-👩🏿‍❤‍💋‍👨🏼	nụ hôn phụ nữ đàn ông màu da tối màu da sáng trung bình
-👩🏿‍❤‍💋‍👨🏽	nụ hôn phụ nữ đàn ông màu da tối màu da trung bình
-👩🏿‍❤‍💋‍👨🏾	nụ hôn phụ nữ đàn ông màu da tối màu da tối trung bình
-👩🏿‍❤‍💋‍👨🏿	nụ hôn phụ nữ đàn ông màu da tối
-👩🏿‍❤‍💋‍👩🏻	nụ hôn phụ nữ phụ nữ màu da tối màu da sáng
-👩🏿‍❤‍💋‍👩🏼	nụ hôn phụ nữ phụ nữ màu da tối màu da sáng trung bình
-👩🏿‍❤‍💋‍👩🏽	nụ hôn phụ nữ phụ nữ màu da tối màu da trung bình
-👩🏿‍❤‍💋‍👩🏾	nụ hôn phụ nữ phụ nữ màu da tối màu da tối trung bình
-👩🏿‍❤‍💋‍👩🏿	nụ hôn phụ nữ phụ nữ màu da tối
-👩🏿‍⚕	nhân viên y tế nữ màu da tối
-👩🏿‍⚖	thẩm phán nữ màu da tối
-👩🏿‍🌾	nông dân nữ màu da tối
-👩🏿‍🍳	đầu bếp nữ màu da tối
-👩🏿‍🍼	người phụ nữ cho con bú màu da tối
-👩🏿‍🎓	sinh viên nữ màu da tối
-👩🏿‍🎤	nữ ca sĩ màu da tối
-👩🏿‍🎨	họa sĩ nữ màu da tối
-👩🏿‍🏫	giáo viên nữ màu da tối
-👩🏿‍🏭	công nhân nhà máy nữ màu da tối
-👩🏿‍🐰‍👩🏻	những người phụ nữ đeo tai thỏ màu da tối màu da sáng
-👩🏿‍🐰‍👩🏼	những người phụ nữ đeo tai thỏ màu da tối màu da sáng trung bình
-👩🏿‍🐰‍👩🏽	những người phụ nữ đeo tai thỏ màu da tối màu da trung bình
-👩🏿‍🐰‍👩🏾	những người phụ nữ đeo tai thỏ màu da tối màu da tối trung bình
-👩🏿‍💻	kỹ sư công nghệ nữ màu da tối
-👩🏿‍💼	nhân viên văn phòng nữ màu da tối
-👩🏿‍🔧	thợ máy nữ màu da tối
-👩🏿‍🔬	nhà khoa học nữ màu da tối
-👩🏿‍🚀	phi hành gia nữ màu da tối
-👩🏿‍🚒	lính cứu hỏa nữ màu da tối
-👩🏿‍🤝‍👨🏻	người đàn ông và phụ nữ nắm tay màu da tối màu da sáng
-👩🏿‍🤝‍👨🏼	người đàn ông và phụ nữ nắm tay màu da tối màu da sáng trung bình
-👩🏿‍🤝‍👨🏽	người đàn ông và phụ nữ nắm tay màu da tối màu da trung bình
-👩🏿‍🤝‍👨🏾	người đàn ông và phụ nữ nắm tay màu da tối màu da tối trung bình
-👩🏿‍🤝‍👩🏻	hai người phụ nữ nắm tay màu da tối màu da sáng
-👩🏿‍🤝‍👩🏼	hai người phụ nữ nắm tay màu da tối màu da sáng trung bình
-👩🏿‍🤝‍👩🏽	hai người phụ nữ nắm tay màu da tối màu da trung bình
-👩🏿‍🤝‍👩🏾	hai người phụ nữ nắm tay màu da tối màu da tối trung bình
-👩🏿‍🦯	người phụ nữ với gậy dò đường màu da tối
-👩🏿‍🦯‍➡	người phụ nữ với gậy dò đường màu da tối hướng sang phải
-👩🏿‍🦰	phụ nữ màu da tối tóc đỏ
-👩🏿‍🦱	phụ nữ màu da tối tóc xoăn
-👩🏿‍🦲	phụ nữ màu da tối hói
-👩🏿‍🦳	phụ nữ màu da tối tóc trắng
-👩🏿‍🦼	người phụ nữ trên xe lăn điện màu da tối
-👩🏿‍🦼‍➡	người phụ nữ trên xe lăn điện màu da tối hướng sang phải
-👩🏿‍🦽	người phụ nữ trên xe lăn tay màu da tối
-👩🏿‍🦽‍➡	người phụ nữ trên xe lăn tay màu da tối hướng sang phải
-👩🏿‍🫯‍👩🏻	những người phụ nữ chơi vật màu da tối màu da sáng
-👩🏿‍🫯‍👩🏼	những người phụ nữ chơi vật màu da tối màu da sáng trung bình
-👩🏿‍🫯‍👩🏽	những người phụ nữ chơi vật màu da tối màu da trung bình
-👩🏿‍🫯‍👩🏾	những người phụ nữ chơi vật màu da tối màu da tối trung bình
-👩‍👦	gia đình phụ nữ con trai
-👩‍👦‍👦	gia đình phụ nữ con trai con trai
-👩‍👧	gia đình phụ nữ con gái
-👩‍👧‍👦	gia đình phụ nữ con gái con trai
-👩‍👧‍👧	gia đình phụ nữ con gái con gái
-👩‍👩‍👦	gia đình phụ nữ phụ nữ con trai
-👩‍👩‍👦‍👦	gia đình phụ nữ phụ nữ con trai con trai
-👩‍👩‍👧	gia đình phụ nữ phụ nữ con gái
-👩‍👩‍👧‍👦	gia đình phụ nữ phụ nữ con gái con trai
-👩‍👩‍👧‍👧	gia đình phụ nữ phụ nữ con gái con gái
-👩‍💻	kỹ sư công nghệ nữ
-👩‍💼	nhân viên văn phòng nữ
-👩‍🔧	thợ máy nữ
-👩‍🔬	nhà khoa học nữ
-👩‍🚀	phi hành gia nữ
-👩‍🚒	lính cứu hỏa nữ
-👩‍🦯	người phụ nữ với gậy dò đường
-👩‍🦯‍➡	người phụ nữ với gậy dò đường hướng sang phải
-👩‍🦰	phụ nữ tóc đỏ
-👩‍🦱	phụ nữ tóc xoăn
-👩‍🦲	phụ nữ hói
-👩‍🦳	phụ nữ tóc trắng
-👩‍🦼	người phụ nữ trên xe lăn điện
-👩‍🦼‍➡	người phụ nữ trên xe lăn điện hướng sang phải
-👩‍🦽	người phụ nữ trên xe lăn tay
-👩‍🦽‍➡	người phụ nữ trên xe lăn tay hướng sang phải
+👩🏿✈	phi công nữ màu da tối
+👩🏿❤👨🏻	cặp đôi với trái tim phụ nữ đàn ông màu da tối màu da sáng
+👩🏿❤👨🏼	cặp đôi với trái tim phụ nữ đàn ông màu da tối màu da sáng trung bình
+👩🏿❤👨🏽	cặp đôi với trái tim phụ nữ đàn ông màu da tối màu da trung bình
+👩🏿❤👨🏾	cặp đôi với trái tim phụ nữ đàn ông màu da tối màu da tối trung bình
+👩🏿❤👨🏿	cặp đôi với trái tim phụ nữ đàn ông màu da tối
+👩🏿❤👩🏻	cặp đôi với trái tim phụ nữ phụ nữ màu da tối màu da sáng
+👩🏿❤👩🏼	cặp đôi với trái tim phụ nữ phụ nữ màu da tối màu da sáng trung bình
+👩🏿❤👩🏽	cặp đôi với trái tim phụ nữ phụ nữ màu da tối màu da trung bình
+👩🏿❤👩🏾	cặp đôi với trái tim phụ nữ phụ nữ màu da tối màu da tối trung bình
+👩🏿❤👩🏿	cặp đôi với trái tim phụ nữ phụ nữ màu da tối
+👩🏿❤💋👨🏻	nụ hôn phụ nữ đàn ông màu da tối màu da sáng
+👩🏿❤💋👨🏼	nụ hôn phụ nữ đàn ông màu da tối màu da sáng trung bình
+👩🏿❤💋👨🏽	nụ hôn phụ nữ đàn ông màu da tối màu da trung bình
+👩🏿❤💋👨🏾	nụ hôn phụ nữ đàn ông màu da tối màu da tối trung bình
+👩🏿❤💋👨🏿	nụ hôn phụ nữ đàn ông màu da tối
+👩🏿❤💋👩🏻	nụ hôn phụ nữ phụ nữ màu da tối màu da sáng
+👩🏿❤💋👩🏼	nụ hôn phụ nữ phụ nữ màu da tối màu da sáng trung bình
+👩🏿❤💋👩🏽	nụ hôn phụ nữ phụ nữ màu da tối màu da trung bình
+👩🏿❤💋👩🏾	nụ hôn phụ nữ phụ nữ màu da tối màu da tối trung bình
+👩🏿❤💋👩🏿	nụ hôn phụ nữ phụ nữ màu da tối
+👩🏿⚕	nhân viên y tế nữ màu da tối
+👩🏿⚖	thẩm phán nữ màu da tối
+👩🏿🌾	nông dân nữ màu da tối
+👩🏿🍳	đầu bếp nữ màu da tối
+👩🏿🍼	người phụ nữ cho con bú màu da tối
+👩🏿🎓	sinh viên nữ màu da tối
+👩🏿🎤	nữ ca sĩ màu da tối
+👩🏿🎨	họa sĩ nữ màu da tối
+👩🏿🏫	giáo viên nữ màu da tối
+👩🏿🏭	công nhân nhà máy nữ màu da tối
+👩🏿🐰👩🏻	những người phụ nữ đeo tai thỏ màu da tối màu da sáng
+👩🏿🐰👩🏼	những người phụ nữ đeo tai thỏ màu da tối màu da sáng trung bình
+👩🏿🐰👩🏽	những người phụ nữ đeo tai thỏ màu da tối màu da trung bình
+👩🏿🐰👩🏾	những người phụ nữ đeo tai thỏ màu da tối màu da tối trung bình
+👩🏿💻	kỹ sư công nghệ nữ màu da tối
+👩🏿💼	nhân viên văn phòng nữ màu da tối
+👩🏿🔧	thợ máy nữ màu da tối
+👩🏿🔬	nhà khoa học nữ màu da tối
+👩🏿🚀	phi hành gia nữ màu da tối
+👩🏿🚒	lính cứu hỏa nữ màu da tối
+👩🏿🤝👨🏻	người đàn ông và phụ nữ nắm tay màu da tối màu da sáng
+👩🏿🤝👨🏼	người đàn ông và phụ nữ nắm tay màu da tối màu da sáng trung bình
+👩🏿🤝👨🏽	người đàn ông và phụ nữ nắm tay màu da tối màu da trung bình
+👩🏿🤝👨🏾	người đàn ông và phụ nữ nắm tay màu da tối màu da tối trung bình
+👩🏿🤝👩🏻	hai người phụ nữ nắm tay màu da tối màu da sáng
+👩🏿🤝👩🏼	hai người phụ nữ nắm tay màu da tối màu da sáng trung bình
+👩🏿🤝👩🏽	hai người phụ nữ nắm tay màu da tối màu da trung bình
+👩🏿🤝👩🏾	hai người phụ nữ nắm tay màu da tối màu da tối trung bình
+👩🏿🦯	người phụ nữ với gậy dò đường màu da tối
+👩🏿🦯➡	người phụ nữ với gậy dò đường màu da tối hướng sang phải
+👩🏿🦰	phụ nữ màu da tối tóc đỏ
+👩🏿🦱	phụ nữ màu da tối tóc xoăn
+👩🏿🦲	phụ nữ màu da tối hói
+👩🏿🦳	phụ nữ màu da tối tóc trắng
+👩🏿🦼	người phụ nữ trên xe lăn điện màu da tối
+👩🏿🦼➡	người phụ nữ trên xe lăn điện màu da tối hướng sang phải
+👩🏿🦽	người phụ nữ trên xe lăn tay màu da tối
+👩🏿🦽➡	người phụ nữ trên xe lăn tay màu da tối hướng sang phải
+👩🏿🫯👩🏻	những người phụ nữ chơi vật màu da tối màu da sáng
+👩🏿🫯👩🏼	những người phụ nữ chơi vật màu da tối màu da sáng trung bình
+👩🏿🫯👩🏽	những người phụ nữ chơi vật màu da tối màu da trung bình
+👩🏿🫯👩🏾	những người phụ nữ chơi vật màu da tối màu da tối trung bình
+👩👦	gia đình phụ nữ con trai
+👩👦👦	gia đình phụ nữ con trai con trai
+👩👧	gia đình phụ nữ con gái
+👩👧👦	gia đình phụ nữ con gái con trai
+👩👧👧	gia đình phụ nữ con gái con gái
+👩👩👦	gia đình phụ nữ phụ nữ con trai
+👩👩👦👦	gia đình phụ nữ phụ nữ con trai con trai
+👩👩👧	gia đình phụ nữ phụ nữ con gái
+👩👩👧👦	gia đình phụ nữ phụ nữ con gái con trai
+👩👩👧👧	gia đình phụ nữ phụ nữ con gái con gái
+👩💻	kỹ sư công nghệ nữ
+👩💼	nhân viên văn phòng nữ
+👩🔧	thợ máy nữ
+👩🔬	nhà khoa học nữ
+👩🚀	phi hành gia nữ
+👩🚒	lính cứu hỏa nữ
+👩🦯	người phụ nữ với gậy dò đường
+👩🦯➡	người phụ nữ với gậy dò đường hướng sang phải
+👩🦰	phụ nữ tóc đỏ
+👩🦱	phụ nữ tóc xoăn
+👩🦲	phụ nữ hói
+👩🦳	phụ nữ tóc trắng
+👩🦼	người phụ nữ trên xe lăn điện
+👩🦼➡	người phụ nữ trên xe lăn điện hướng sang phải
+👩🦽	người phụ nữ trên xe lăn tay
+👩🦽➡	người phụ nữ trên xe lăn tay hướng sang phải
 👪	gia đình
 👫	người đàn ông và phụ nữ nắm tay
 👫🏻	người đàn ông và phụ nữ nắm tay màu da sáng
@@ -2007,77 +2008,77 @@ $textwords
 👭🏾	hai người phụ nữ nắm tay màu da tối trung bình
 👭🏿	hai người phụ nữ nắm tay màu da tối
 👮	cảnh sát
-👮‍♀	cảnh sát nữ
-👮‍♂	cảnh sát nam
+👮♀	cảnh sát nữ
+👮♂	cảnh sát nam
 👮🏻	cảnh sát màu da sáng
-👮🏻‍♀	cảnh sát nữ màu da sáng
-👮🏻‍♂	cảnh sát nam màu da sáng
+👮🏻♀	cảnh sát nữ màu da sáng
+👮🏻♂	cảnh sát nam màu da sáng
 👮🏼	cảnh sát màu da sáng trung bình
-👮🏼‍♀	cảnh sát nữ màu da sáng trung bình
-👮🏼‍♂	cảnh sát nam màu da sáng trung bình
+👮🏼♀	cảnh sát nữ màu da sáng trung bình
+👮🏼♂	cảnh sát nam màu da sáng trung bình
 👮🏽	cảnh sát màu da trung bình
-👮🏽‍♀	cảnh sát nữ màu da trung bình
-👮🏽‍♂	cảnh sát nam màu da trung bình
+👮🏽♀	cảnh sát nữ màu da trung bình
+👮🏽♂	cảnh sát nam màu da trung bình
 👮🏾	cảnh sát màu da tối trung bình
-👮🏾‍♀	cảnh sát nữ màu da tối trung bình
-👮🏾‍♂	cảnh sát nam màu da tối trung bình
+👮🏾♀	cảnh sát nữ màu da tối trung bình
+👮🏾♂	cảnh sát nam màu da tối trung bình
 👮🏿	cảnh sát màu da tối
-👮🏿‍♀	cảnh sát nữ màu da tối
-👮🏿‍♂	cảnh sát nam màu da tối
+👮🏿♀	cảnh sát nữ màu da tối
+👮🏿♂	cảnh sát nam màu da tối
 👯	những người đeo tai thỏ
-👯‍♀	những người phụ nữ đeo tai thỏ
-👯‍♂	những người đàn ông đeo tai thỏ
+👯♀	những người phụ nữ đeo tai thỏ
+👯♂	những người đàn ông đeo tai thỏ
 👯🏻	những người đeo tai thỏ màu da sáng
-👯🏻‍♀	những người phụ nữ đeo tai thỏ màu da sáng
-👯🏻‍♂	những người đàn ông đeo tai thỏ màu da sáng
+👯🏻♀	những người phụ nữ đeo tai thỏ màu da sáng
+👯🏻♂	những người đàn ông đeo tai thỏ màu da sáng
 👯🏼	những người đeo tai thỏ màu da sáng trung bình
-👯🏼‍♀	những người phụ nữ đeo tai thỏ màu da sáng trung bình
-👯🏼‍♂	những người đàn ông đeo tai thỏ màu da sáng trung bình
+👯🏼♀	những người phụ nữ đeo tai thỏ màu da sáng trung bình
+👯🏼♂	những người đàn ông đeo tai thỏ màu da sáng trung bình
 👯🏽	những người đeo tai thỏ màu da trung bình
-👯🏽‍♀	những người phụ nữ đeo tai thỏ màu da trung bình
-👯🏽‍♂	những người đàn ông đeo tai thỏ màu da trung bình
+👯🏽♀	những người phụ nữ đeo tai thỏ màu da trung bình
+👯🏽♂	những người đàn ông đeo tai thỏ màu da trung bình
 👯🏾	những người đeo tai thỏ màu da tối trung bình
-👯🏾‍♀	những người phụ nữ đeo tai thỏ màu da tối trung bình
-👯🏾‍♂	những người đàn ông đeo tai thỏ màu da tối trung bình
+👯🏾♀	những người phụ nữ đeo tai thỏ màu da tối trung bình
+👯🏾♂	những người đàn ông đeo tai thỏ màu da tối trung bình
 👯🏿	những người đeo tai thỏ màu da tối
-👯🏿‍♀	những người phụ nữ đeo tai thỏ màu da tối
-👯🏿‍♂	những người đàn ông đeo tai thỏ màu da tối
+👯🏿♀	những người phụ nữ đeo tai thỏ màu da tối
+👯🏿♂	những người đàn ông đeo tai thỏ màu da tối
 👰	người đội khăn voan
-👰‍♀	người phụ nữ đội khăn voan
-👰‍♂	người đàn ông đội khăn voan
+👰♀	người phụ nữ đội khăn voan
+👰♂	người đàn ông đội khăn voan
 👰🏻	người đội khăn voan màu da sáng
-👰🏻‍♀	người phụ nữ đội khăn voan màu da sáng
-👰🏻‍♂	người đàn ông đội khăn voan màu da sáng
+👰🏻♀	người phụ nữ đội khăn voan màu da sáng
+👰🏻♂	người đàn ông đội khăn voan màu da sáng
 👰🏼	người đội khăn voan màu da sáng trung bình
-👰🏼‍♀	người phụ nữ đội khăn voan màu da sáng trung bình
-👰🏼‍♂	người đàn ông đội khăn voan màu da sáng trung bình
+👰🏼♀	người phụ nữ đội khăn voan màu da sáng trung bình
+👰🏼♂	người đàn ông đội khăn voan màu da sáng trung bình
 👰🏽	người đội khăn voan màu da trung bình
-👰🏽‍♀	người phụ nữ đội khăn voan màu da trung bình
-👰🏽‍♂	người đàn ông đội khăn voan màu da trung bình
+👰🏽♀	người phụ nữ đội khăn voan màu da trung bình
+👰🏽♂	người đàn ông đội khăn voan màu da trung bình
 👰🏾	người đội khăn voan màu da tối trung bình
-👰🏾‍♀	người phụ nữ đội khăn voan màu da tối trung bình
-👰🏾‍♂	người đàn ông đội khăn voan màu da tối trung bình
+👰🏾♀	người phụ nữ đội khăn voan màu da tối trung bình
+👰🏾♂	người đàn ông đội khăn voan màu da tối trung bình
 👰🏿	người đội khăn voan màu da tối
-👰🏿‍♀	người phụ nữ đội khăn voan màu da tối
-👰🏿‍♂	người đàn ông đội khăn voan màu da tối
+👰🏿♀	người phụ nữ đội khăn voan màu da tối
+👰🏿♂	người đàn ông đội khăn voan màu da tối
 👱	người tóc vàng hoe
-👱‍♀	người phụ nữ tóc vàng hoe
-👱‍♂	người đàn ông tóc vàng hoe
+👱♀	người phụ nữ tóc vàng hoe
+👱♂	người đàn ông tóc vàng hoe
 👱🏻	người tóc vàng hoe màu da sáng
-👱🏻‍♀	người phụ nữ tóc vàng hoe màu da sáng
-👱🏻‍♂	người đàn ông tóc vàng hoe màu da sáng
+👱🏻♀	người phụ nữ tóc vàng hoe màu da sáng
+👱🏻♂	người đàn ông tóc vàng hoe màu da sáng
 👱🏼	người tóc vàng hoe màu da sáng trung bình
-👱🏼‍♀	người phụ nữ tóc vàng hoe màu da sáng trung bình
-👱🏼‍♂	người đàn ông tóc vàng hoe màu da sáng trung bình
+👱🏼♀	người phụ nữ tóc vàng hoe màu da sáng trung bình
+👱🏼♂	người đàn ông tóc vàng hoe màu da sáng trung bình
 👱🏽	người tóc vàng hoe màu da trung bình
-👱🏽‍♀	người phụ nữ tóc vàng hoe màu da trung bình
-👱🏽‍♂	người đàn ông tóc vàng hoe màu da trung bình
+👱🏽♀	người phụ nữ tóc vàng hoe màu da trung bình
+👱🏽♂	người đàn ông tóc vàng hoe màu da trung bình
 👱🏾	người tóc vàng hoe màu da tối trung bình
-👱🏾‍♀	người phụ nữ tóc vàng hoe màu da tối trung bình
-👱🏾‍♂	người đàn ông tóc vàng hoe màu da tối trung bình
+👱🏾♀	người phụ nữ tóc vàng hoe màu da tối trung bình
+👱🏾♂	người đàn ông tóc vàng hoe màu da tối trung bình
 👱🏿	người tóc vàng hoe màu da tối
-👱🏿‍♀	người phụ nữ tóc vàng hoe màu da tối
-👱🏿‍♂	người đàn ông tóc vàng hoe màu da tối
+👱🏿♀	người phụ nữ tóc vàng hoe màu da tối
+👱🏿♂	người đàn ông tóc vàng hoe màu da tối
 👲	người đàn ông đội mũ Trung Quốc
 👲🏻	người đàn ông đội mũ Trung Quốc màu da sáng
 👲🏼	người đàn ông đội mũ Trung Quốc màu da sáng trung bình
@@ -2085,23 +2086,23 @@ $textwords
 👲🏾	người đàn ông đội mũ Trung Quốc màu da tối trung bình
 👲🏿	người đàn ông đội mũ Trung Quốc màu da tối
 👳	người đội khăn xếp
-👳‍♀	người phụ nữ đội khăn xếp
-👳‍♂	người đàn ông đội khăn xếp
+👳♀	người phụ nữ đội khăn xếp
+👳♂	người đàn ông đội khăn xếp
 👳🏻	người đội khăn xếp màu da sáng
-👳🏻‍♀	người phụ nữ đội khăn xếp màu da sáng
-👳🏻‍♂	người đàn ông đội khăn xếp màu da sáng
+👳🏻♀	người phụ nữ đội khăn xếp màu da sáng
+👳🏻♂	người đàn ông đội khăn xếp màu da sáng
 👳🏼	người đội khăn xếp màu da sáng trung bình
-👳🏼‍♀	người phụ nữ đội khăn xếp màu da sáng trung bình
-👳🏼‍♂	người đàn ông đội khăn xếp màu da sáng trung bình
+👳🏼♀	người phụ nữ đội khăn xếp màu da sáng trung bình
+👳🏼♂	người đàn ông đội khăn xếp màu da sáng trung bình
 👳🏽	người đội khăn xếp màu da trung bình
-👳🏽‍♀	người phụ nữ đội khăn xếp màu da trung bình
-👳🏽‍♂	người đàn ông đội khăn xếp màu da trung bình
+👳🏽♀	người phụ nữ đội khăn xếp màu da trung bình
+👳🏽♂	người đàn ông đội khăn xếp màu da trung bình
 👳🏾	người đội khăn xếp màu da tối trung bình
-👳🏾‍♀	người phụ nữ đội khăn xếp màu da tối trung bình
-👳🏾‍♂	người đàn ông đội khăn xếp màu da tối trung bình
+👳🏾♀	người phụ nữ đội khăn xếp màu da tối trung bình
+👳🏾♂	người đàn ông đội khăn xếp màu da tối trung bình
 👳🏿	người đội khăn xếp màu da tối
-👳🏿‍♀	người phụ nữ đội khăn xếp màu da tối
-👳🏿‍♂	người đàn ông đội khăn xếp màu da tối
+👳🏿♀	người phụ nữ đội khăn xếp màu da tối
+👳🏿♂	người đàn ông đội khăn xếp màu da tối
 👴	cụ ông
 👴🏻	cụ ông màu da sáng
 👴🏼	cụ ông màu da sáng trung bình
@@ -2121,23 +2122,23 @@ $textwords
 👶🏾	trẻ con màu da tối trung bình
 👶🏿	trẻ con màu da tối
 👷	công nhân xây dựng
-👷‍♀	công nhân xây dựng nữ
-👷‍♂	công nhân xây dựng nam
+👷♀	công nhân xây dựng nữ
+👷♂	công nhân xây dựng nam
 👷🏻	công nhân xây dựng màu da sáng
-👷🏻‍♀	công nhân xây dựng nữ màu da sáng
-👷🏻‍♂	công nhân xây dựng nam màu da sáng
+👷🏻♀	công nhân xây dựng nữ màu da sáng
+👷🏻♂	công nhân xây dựng nam màu da sáng
 👷🏼	công nhân xây dựng màu da sáng trung bình
-👷🏼‍♀	công nhân xây dựng nữ màu da sáng trung bình
-👷🏼‍♂	công nhân xây dựng nam màu da sáng trung bình
+👷🏼♀	công nhân xây dựng nữ màu da sáng trung bình
+👷🏼♂	công nhân xây dựng nam màu da sáng trung bình
 👷🏽	công nhân xây dựng màu da trung bình
-👷🏽‍♀	công nhân xây dựng nữ màu da trung bình
-👷🏽‍♂	công nhân xây dựng nam màu da trung bình
+👷🏽♀	công nhân xây dựng nữ màu da trung bình
+👷🏽♂	công nhân xây dựng nam màu da trung bình
 👷🏾	công nhân xây dựng màu da tối trung bình
-👷🏾‍♀	công nhân xây dựng nữ màu da tối trung bình
-👷🏾‍♂	công nhân xây dựng nam màu da tối trung bình
+👷🏾♀	công nhân xây dựng nữ màu da tối trung bình
+👷🏾♂	công nhân xây dựng nam màu da tối trung bình
 👷🏿	công nhân xây dựng màu da tối
-👷🏿‍♀	công nhân xây dựng nữ màu da tối
-👷🏿‍♂	công nhân xây dựng nam màu da tối
+👷🏿♀	công nhân xây dựng nữ màu da tối
+👷🏿♂	công nhân xây dựng nam màu da tối
 👸	công chúa
 👸🏻	công chúa màu da sáng
 👸🏼	công chúa màu da sáng trung bình
@@ -2158,41 +2159,41 @@ $textwords
 👿	mặt giận giữ có sừng
 💀	đầu lâu
 💁	người ra hiệu trợ giúp
-💁‍♀	người phụ nữ ra hiệu trợ giúp
-💁‍♂	người đàn ông ra hiệu trợ giúp
+💁♀	người phụ nữ ra hiệu trợ giúp
+💁♂	người đàn ông ra hiệu trợ giúp
 💁🏻	người ra hiệu trợ giúp màu da sáng
-💁🏻‍♀	người phụ nữ ra hiệu trợ giúp màu da sáng
-💁🏻‍♂	người đàn ông ra hiệu trợ giúp màu da sáng
+💁🏻♀	người phụ nữ ra hiệu trợ giúp màu da sáng
+💁🏻♂	người đàn ông ra hiệu trợ giúp màu da sáng
 💁🏼	người ra hiệu trợ giúp màu da sáng trung bình
-💁🏼‍♀	người phụ nữ ra hiệu trợ giúp màu da sáng trung bình
-💁🏼‍♂	người đàn ông ra hiệu trợ giúp màu da sáng trung bình
+💁🏼♀	người phụ nữ ra hiệu trợ giúp màu da sáng trung bình
+💁🏼♂	người đàn ông ra hiệu trợ giúp màu da sáng trung bình
 💁🏽	người ra hiệu trợ giúp màu da trung bình
-💁🏽‍♀	người phụ nữ ra hiệu trợ giúp màu da trung bình
-💁🏽‍♂	người đàn ông ra hiệu trợ giúp màu da trung bình
+💁🏽♀	người phụ nữ ra hiệu trợ giúp màu da trung bình
+💁🏽♂	người đàn ông ra hiệu trợ giúp màu da trung bình
 💁🏾	người ra hiệu trợ giúp màu da tối trung bình
-💁🏾‍♀	người phụ nữ ra hiệu trợ giúp màu da tối trung bình
-💁🏾‍♂	người đàn ông ra hiệu trợ giúp màu da tối trung bình
+💁🏾♀	người phụ nữ ra hiệu trợ giúp màu da tối trung bình
+💁🏾♂	người đàn ông ra hiệu trợ giúp màu da tối trung bình
 💁🏿	người ra hiệu trợ giúp màu da tối
-💁🏿‍♀	người phụ nữ ra hiệu trợ giúp màu da tối
-💁🏿‍♂	người đàn ông ra hiệu trợ giúp màu da tối
+💁🏿♀	người phụ nữ ra hiệu trợ giúp màu da tối
+💁🏿♂	người đàn ông ra hiệu trợ giúp màu da tối
 💂	bảo vệ
-💂‍♀	bảo vệ nữ
-💂‍♂	bảo vệ nam
+💂♀	bảo vệ nữ
+💂♂	bảo vệ nam
 💂🏻	bảo vệ màu da sáng
-💂🏻‍♀	bảo vệ nữ màu da sáng
-💂🏻‍♂	bảo vệ nam màu da sáng
+💂🏻♀	bảo vệ nữ màu da sáng
+💂🏻♂	bảo vệ nam màu da sáng
 💂🏼	bảo vệ màu da sáng trung bình
-💂🏼‍♀	bảo vệ nữ màu da sáng trung bình
-💂🏼‍♂	bảo vệ nam màu da sáng trung bình
+💂🏼♀	bảo vệ nữ màu da sáng trung bình
+💂🏼♂	bảo vệ nam màu da sáng trung bình
 💂🏽	bảo vệ màu da trung bình
-💂🏽‍♀	bảo vệ nữ màu da trung bình
-💂🏽‍♂	bảo vệ nam màu da trung bình
+💂🏽♀	bảo vệ nữ màu da trung bình
+💂🏽♂	bảo vệ nam màu da trung bình
 💂🏾	bảo vệ màu da tối trung bình
-💂🏾‍♀	bảo vệ nữ màu da tối trung bình
-💂🏾‍♂	bảo vệ nam màu da tối trung bình
+💂🏾♀	bảo vệ nữ màu da tối trung bình
+💂🏾♂	bảo vệ nam màu da tối trung bình
 💂🏿	bảo vệ màu da tối
-💂🏿‍♀	bảo vệ nữ màu da tối
-💂🏿‍♂	bảo vệ nam màu da tối
+💂🏿♀	bảo vệ nữ màu da tối
+💂🏿♂	bảo vệ nam màu da tối
 💃	người phụ nữ đang khiêu vũ
 💃🏻	người phụ nữ đang khiêu vũ màu da sáng
 💃🏼	người phụ nữ đang khiêu vũ màu da sáng trung bình
@@ -2207,41 +2208,41 @@ $textwords
 💅🏾	sơn móng tay màu da tối trung bình
 💅🏿	sơn móng tay màu da tối
 💆	người được xoa bóp mặt
-💆‍♀	người phụ nữ được xoa bóp mặt
-💆‍♂	người đàn ông được xoa bóp mặt
+💆♀	người phụ nữ được xoa bóp mặt
+💆♂	người đàn ông được xoa bóp mặt
 💆🏻	người được xoa bóp mặt màu da sáng
-💆🏻‍♀	người phụ nữ được xoa bóp mặt màu da sáng
-💆🏻‍♂	người đàn ông được xoa bóp mặt màu da sáng
+💆🏻♀	người phụ nữ được xoa bóp mặt màu da sáng
+💆🏻♂	người đàn ông được xoa bóp mặt màu da sáng
 💆🏼	người được xoa bóp mặt màu da sáng trung bình
-💆🏼‍♀	người phụ nữ được xoa bóp mặt màu da sáng trung bình
-💆🏼‍♂	người đàn ông được xoa bóp mặt màu da sáng trung bình
+💆🏼♀	người phụ nữ được xoa bóp mặt màu da sáng trung bình
+💆🏼♂	người đàn ông được xoa bóp mặt màu da sáng trung bình
 💆🏽	người được xoa bóp mặt màu da trung bình
-💆🏽‍♀	người phụ nữ được xoa bóp mặt màu da trung bình
-💆🏽‍♂	người đàn ông được xoa bóp mặt màu da trung bình
+💆🏽♀	người phụ nữ được xoa bóp mặt màu da trung bình
+💆🏽♂	người đàn ông được xoa bóp mặt màu da trung bình
 💆🏾	người được xoa bóp mặt màu da tối trung bình
-💆🏾‍♀	người phụ nữ được xoa bóp mặt màu da tối trung bình
-💆🏾‍♂	người đàn ông được xoa bóp mặt màu da tối trung bình
+💆🏾♀	người phụ nữ được xoa bóp mặt màu da tối trung bình
+💆🏾♂	người đàn ông được xoa bóp mặt màu da tối trung bình
 💆🏿	người được xoa bóp mặt màu da tối
-💆🏿‍♀	người phụ nữ được xoa bóp mặt màu da tối
-💆🏿‍♂	người đàn ông được xoa bóp mặt màu da tối
+💆🏿♀	người phụ nữ được xoa bóp mặt màu da tối
+💆🏿♂	người đàn ông được xoa bóp mặt màu da tối
 💇	người được cắt tóc
-💇‍♀	người phụ nữ được cắt tóc
-💇‍♂	người đàn ông được cắt tóc
+💇♀	người phụ nữ được cắt tóc
+💇♂	người đàn ông được cắt tóc
 💇🏻	người được cắt tóc màu da sáng
-💇🏻‍♀	người phụ nữ được cắt tóc màu da sáng
-💇🏻‍♂	người đàn ông được cắt tóc màu da sáng
+💇🏻♀	người phụ nữ được cắt tóc màu da sáng
+💇🏻♂	người đàn ông được cắt tóc màu da sáng
 💇🏼	người được cắt tóc màu da sáng trung bình
-💇🏼‍♀	người phụ nữ được cắt tóc màu da sáng trung bình
-💇🏼‍♂	người đàn ông được cắt tóc màu da sáng trung bình
+💇🏼♀	người phụ nữ được cắt tóc màu da sáng trung bình
+💇🏼♂	người đàn ông được cắt tóc màu da sáng trung bình
 💇🏽	người được cắt tóc màu da trung bình
-💇🏽‍♀	người phụ nữ được cắt tóc màu da trung bình
-💇🏽‍♂	người đàn ông được cắt tóc màu da trung bình
+💇🏽♀	người phụ nữ được cắt tóc màu da trung bình
+💇🏽♂	người đàn ông được cắt tóc màu da trung bình
 💇🏾	người được cắt tóc màu da tối trung bình
-💇🏾‍♀	người phụ nữ được cắt tóc màu da tối trung bình
-💇🏾‍♂	người đàn ông được cắt tóc màu da tối trung bình
+💇🏾♀	người phụ nữ được cắt tóc màu da tối trung bình
+💇🏾♂	người đàn ông được cắt tóc màu da tối trung bình
 💇🏿	người được cắt tóc màu da tối
-💇🏿‍♀	người phụ nữ được cắt tóc màu da tối
-💇🏿‍♂	người đàn ông được cắt tóc màu da tối
+💇🏿♀	người phụ nữ được cắt tóc màu da tối
+💇🏿♂	người đàn ông được cắt tóc màu da tối
 💈	biển hiệu của thợ cắt tóc
 💉	ống tiêm
 💊	viên thuốc
@@ -2478,23 +2479,23 @@ $textwords
 🕴🏾	người đàn ông mặc vest đang bay lên màu da tối trung bình
 🕴🏿	người đàn ông mặc vest đang bay lên màu da tối
 🕵	thám tử
-🕵‍♀	thám tử nữ
-🕵‍♂	thám tử nam
+🕵♀	thám tử nữ
+🕵♂	thám tử nam
 🕵🏻	thám tử màu da sáng
-🕵🏻‍♀	thám tử nữ màu da sáng
-🕵🏻‍♂	thám tử nam màu da sáng
+🕵🏻♀	thám tử nữ màu da sáng
+🕵🏻♂	thám tử nam màu da sáng
 🕵🏼	thám tử màu da sáng trung bình
-🕵🏼‍♀	thám tử nữ màu da sáng trung bình
-🕵🏼‍♂	thám tử nam màu da sáng trung bình
+🕵🏼♀	thám tử nữ màu da sáng trung bình
+🕵🏼♂	thám tử nam màu da sáng trung bình
 🕵🏽	thám tử màu da trung bình
-🕵🏽‍♀	thám tử nữ màu da trung bình
-🕵🏽‍♂	thám tử nam màu da trung bình
+🕵🏽♀	thám tử nữ màu da trung bình
+🕵🏽♂	thám tử nam màu da trung bình
 🕵🏾	thám tử màu da tối trung bình
-🕵🏾‍♀	thám tử nữ màu da tối trung bình
-🕵🏾‍♂	thám tử nam màu da tối trung bình
+🕵🏾♀	thám tử nữ màu da tối trung bình
+🕵🏾♂	thám tử nam màu da tối trung bình
 🕵🏿	thám tử màu da tối
-🕵🏿‍♀	thám tử nữ màu da tối
-🕵🏿‍♂	thám tử nam màu da tối
+🕵🏿♀	thám tử nữ màu da tối
+🕵🏿♂	thám tử nam màu da tối
 🕶	kính râm
 🕷	nhện
 🕸	mạng nhện
@@ -2601,7 +2602,7 @@ $textwords
 😬	mặt nhăn nhó
 😭	mặt khóc to
 😮	mặt có miệng há
-😮‍💨	mặt thở ra
+😮💨	mặt thở ra
 😯	mặt làm thinh
 😰	mặt lo lắng và toát mồ hôi
 😱	mặt la hét kinh hãi
@@ -2609,9 +2610,9 @@ $textwords
 😳	mặt đỏ ửng
 😴	mặt đang ngủ
 😵	mặt chóng mặt
-😵‍💫	mặt có đôi mắt xoắn ốc
+😵💫	mặt có đôi mắt xoắn ốc
 😶	mặt không có miệng
-😶‍🌫	mặt trong đám mây
+😶🌫	mặt trong đám mây
 😷	mặt đeo khẩu trang y tế
 😸	mặt mèo cười tươi với hai mắt híp lại
 😹	mặt mèo có nước mắt vui sướng
@@ -2624,85 +2625,85 @@ $textwords
 🙀	mặt mèo mệt lử
 🙁	mặt hơi cau mày
 🙂	mặt cười mỉm
-🙂‍↔	lắc đầu
-🙂‍↕	gật đầu
+🙂↔	lắc đầu
+🙂↕	gật đầu
 🙃	mặt lộn ngược
 🙄	mặt có mắt đu đưa
 🙅	người ra hiệu phản đối
-🙅‍♀	người phụ nữ ra hiệu phản đối
-🙅‍♂	người đàn ông ra hiệu phản đối
+🙅♀	người phụ nữ ra hiệu phản đối
+🙅♂	người đàn ông ra hiệu phản đối
 🙅🏻	người ra hiệu phản đối màu da sáng
-🙅🏻‍♀	người phụ nữ ra hiệu phản đối màu da sáng
-🙅🏻‍♂	người đàn ông ra hiệu phản đối màu da sáng
+🙅🏻♀	người phụ nữ ra hiệu phản đối màu da sáng
+🙅🏻♂	người đàn ông ra hiệu phản đối màu da sáng
 🙅🏼	người ra hiệu phản đối màu da sáng trung bình
-🙅🏼‍♀	người phụ nữ ra hiệu phản đối màu da sáng trung bình
-🙅🏼‍♂	người đàn ông ra hiệu phản đối màu da sáng trung bình
+🙅🏼♀	người phụ nữ ra hiệu phản đối màu da sáng trung bình
+🙅🏼♂	người đàn ông ra hiệu phản đối màu da sáng trung bình
 🙅🏽	người ra hiệu phản đối màu da trung bình
-🙅🏽‍♀	người phụ nữ ra hiệu phản đối màu da trung bình
-🙅🏽‍♂	người đàn ông ra hiệu phản đối màu da trung bình
+🙅🏽♀	người phụ nữ ra hiệu phản đối màu da trung bình
+🙅🏽♂	người đàn ông ra hiệu phản đối màu da trung bình
 🙅🏾	người ra hiệu phản đối màu da tối trung bình
-🙅🏾‍♀	người phụ nữ ra hiệu phản đối màu da tối trung bình
-🙅🏾‍♂	người đàn ông ra hiệu phản đối màu da tối trung bình
+🙅🏾♀	người phụ nữ ra hiệu phản đối màu da tối trung bình
+🙅🏾♂	người đàn ông ra hiệu phản đối màu da tối trung bình
 🙅🏿	người ra hiệu phản đối màu da tối
-🙅🏿‍♀	người phụ nữ ra hiệu phản đối màu da tối
-🙅🏿‍♂	người đàn ông ra hiệu phản đối màu da tối
+🙅🏿♀	người phụ nữ ra hiệu phản đối màu da tối
+🙅🏿♂	người đàn ông ra hiệu phản đối màu da tối
 🙆	người ra hiệu đồng ý
-🙆‍♀	người phụ nữ ra hiệu đồng ý
-🙆‍♂	người đàn ông ra hiệu đồng ý
+🙆♀	người phụ nữ ra hiệu đồng ý
+🙆♂	người đàn ông ra hiệu đồng ý
 🙆🏻	người ra hiệu đồng ý màu da sáng
-🙆🏻‍♀	người phụ nữ ra hiệu đồng ý màu da sáng
-🙆🏻‍♂	người đàn ông ra hiệu đồng ý màu da sáng
+🙆🏻♀	người phụ nữ ra hiệu đồng ý màu da sáng
+🙆🏻♂	người đàn ông ra hiệu đồng ý màu da sáng
 🙆🏼	người ra hiệu đồng ý màu da sáng trung bình
-🙆🏼‍♀	người phụ nữ ra hiệu đồng ý màu da sáng trung bình
-🙆🏼‍♂	người đàn ông ra hiệu đồng ý màu da sáng trung bình
+🙆🏼♀	người phụ nữ ra hiệu đồng ý màu da sáng trung bình
+🙆🏼♂	người đàn ông ra hiệu đồng ý màu da sáng trung bình
 🙆🏽	người ra hiệu đồng ý màu da trung bình
-🙆🏽‍♀	người phụ nữ ra hiệu đồng ý màu da trung bình
-🙆🏽‍♂	người đàn ông ra hiệu đồng ý màu da trung bình
+🙆🏽♀	người phụ nữ ra hiệu đồng ý màu da trung bình
+🙆🏽♂	người đàn ông ra hiệu đồng ý màu da trung bình
 🙆🏾	người ra hiệu đồng ý màu da tối trung bình
-🙆🏾‍♀	người phụ nữ ra hiệu đồng ý màu da tối trung bình
-🙆🏾‍♂	người đàn ông ra hiệu đồng ý màu da tối trung bình
+🙆🏾♀	người phụ nữ ra hiệu đồng ý màu da tối trung bình
+🙆🏾♂	người đàn ông ra hiệu đồng ý màu da tối trung bình
 🙆🏿	người ra hiệu đồng ý màu da tối
-🙆🏿‍♀	người phụ nữ ra hiệu đồng ý màu da tối
-🙆🏿‍♂	người đàn ông ra hiệu đồng ý màu da tối
+🙆🏿♀	người phụ nữ ra hiệu đồng ý màu da tối
+🙆🏿♂	người đàn ông ra hiệu đồng ý màu da tối
 🙇	người đang cúi đầu
-🙇‍♀	người phụ nữ cúi đầu
-🙇‍♂	người đàn ông cúi đầu
+🙇♀	người phụ nữ cúi đầu
+🙇♂	người đàn ông cúi đầu
 🙇🏻	người đang cúi đầu màu da sáng
-🙇🏻‍♀	người phụ nữ cúi đầu màu da sáng
-🙇🏻‍♂	người đàn ông cúi đầu màu da sáng
+🙇🏻♀	người phụ nữ cúi đầu màu da sáng
+🙇🏻♂	người đàn ông cúi đầu màu da sáng
 🙇🏼	người đang cúi đầu màu da sáng trung bình
-🙇🏼‍♀	người phụ nữ cúi đầu màu da sáng trung bình
-🙇🏼‍♂	người đàn ông cúi đầu màu da sáng trung bình
+🙇🏼♀	người phụ nữ cúi đầu màu da sáng trung bình
+🙇🏼♂	người đàn ông cúi đầu màu da sáng trung bình
 🙇🏽	người đang cúi đầu màu da trung bình
-🙇🏽‍♀	người phụ nữ cúi đầu màu da trung bình
-🙇🏽‍♂	người đàn ông cúi đầu màu da trung bình
+🙇🏽♀	người phụ nữ cúi đầu màu da trung bình
+🙇🏽♂	người đàn ông cúi đầu màu da trung bình
 🙇🏾	người đang cúi đầu màu da tối trung bình
-🙇🏾‍♀	người phụ nữ cúi đầu màu da tối trung bình
-🙇🏾‍♂	người đàn ông cúi đầu màu da tối trung bình
+🙇🏾♀	người phụ nữ cúi đầu màu da tối trung bình
+🙇🏾♂	người đàn ông cúi đầu màu da tối trung bình
 🙇🏿	người đang cúi đầu màu da tối
-🙇🏿‍♀	người phụ nữ cúi đầu màu da tối
-🙇🏿‍♂	người đàn ông cúi đầu màu da tối
+🙇🏿♀	người phụ nữ cúi đầu màu da tối
+🙇🏿♂	người đàn ông cúi đầu màu da tối
 🙈	khỉ không nhìn điều xấu
 🙉	khỉ không nghe điều xấu
 🙊	khỉ không nói điều xấu
 🙋	người giơ cao tay
-🙋‍♀	người phụ nữ giơ cao tay
-🙋‍♂	người đàn ông giơ cao tay
+🙋♀	người phụ nữ giơ cao tay
+🙋♂	người đàn ông giơ cao tay
 🙋🏻	người giơ cao tay màu da sáng
-🙋🏻‍♀	người phụ nữ giơ cao tay màu da sáng
-🙋🏻‍♂	người đàn ông giơ cao tay màu da sáng
+🙋🏻♀	người phụ nữ giơ cao tay màu da sáng
+🙋🏻♂	người đàn ông giơ cao tay màu da sáng
 🙋🏼	người giơ cao tay màu da sáng trung bình
-🙋🏼‍♀	người phụ nữ giơ cao tay màu da sáng trung bình
-🙋🏼‍♂	người đàn ông giơ cao tay màu da sáng trung bình
+🙋🏼♀	người phụ nữ giơ cao tay màu da sáng trung bình
+🙋🏼♂	người đàn ông giơ cao tay màu da sáng trung bình
 🙋🏽	người giơ cao tay màu da trung bình
-🙋🏽‍♀	người phụ nữ giơ cao tay màu da trung bình
-🙋🏽‍♂	người đàn ông giơ cao tay màu da trung bình
+🙋🏽♀	người phụ nữ giơ cao tay màu da trung bình
+🙋🏽♂	người đàn ông giơ cao tay màu da trung bình
 🙋🏾	người giơ cao tay màu da tối trung bình
-🙋🏾‍♀	người phụ nữ giơ cao tay màu da tối trung bình
-🙋🏾‍♂	người đàn ông giơ cao tay màu da tối trung bình
+🙋🏾♀	người phụ nữ giơ cao tay màu da tối trung bình
+🙋🏾♂	người đàn ông giơ cao tay màu da tối trung bình
 🙋🏿	người giơ cao tay màu da tối
-🙋🏿‍♀	người phụ nữ giơ cao tay màu da tối
-🙋🏿‍♂	người đàn ông giơ cao tay màu da tối
+🙋🏿♀	người phụ nữ giơ cao tay màu da tối
+🙋🏿♂	người đàn ông giơ cao tay màu da tối
 🙌	hai bàn tay giơ lên
 🙌🏻	hai bàn tay giơ lên màu da sáng
 🙌🏼	hai bàn tay giơ lên màu da sáng trung bình
@@ -2710,41 +2711,41 @@ $textwords
 🙌🏾	hai bàn tay giơ lên màu da tối trung bình
 🙌🏿	hai bàn tay giơ lên màu da tối
 🙍	người đang cau mày
-🙍‍♀	người phụ nữ cau mày
-🙍‍♂	người đàn ông cau mày
+🙍♀	người phụ nữ cau mày
+🙍♂	người đàn ông cau mày
 🙍🏻	người đang cau mày màu da sáng
-🙍🏻‍♀	người phụ nữ cau mày màu da sáng
-🙍🏻‍♂	người đàn ông cau mày màu da sáng
+🙍🏻♀	người phụ nữ cau mày màu da sáng
+🙍🏻♂	người đàn ông cau mày màu da sáng
 🙍🏼	người đang cau mày màu da sáng trung bình
-🙍🏼‍♀	người phụ nữ cau mày màu da sáng trung bình
-🙍🏼‍♂	người đàn ông cau mày màu da sáng trung bình
+🙍🏼♀	người phụ nữ cau mày màu da sáng trung bình
+🙍🏼♂	người đàn ông cau mày màu da sáng trung bình
 🙍🏽	người đang cau mày màu da trung bình
-🙍🏽‍♀	người phụ nữ cau mày màu da trung bình
-🙍🏽‍♂	người đàn ông cau mày màu da trung bình
+🙍🏽♀	người phụ nữ cau mày màu da trung bình
+🙍🏽♂	người đàn ông cau mày màu da trung bình
 🙍🏾	người đang cau mày màu da tối trung bình
-🙍🏾‍♀	người phụ nữ cau mày màu da tối trung bình
-🙍🏾‍♂	người đàn ông cau mày màu da tối trung bình
+🙍🏾♀	người phụ nữ cau mày màu da tối trung bình
+🙍🏾♂	người đàn ông cau mày màu da tối trung bình
 🙍🏿	người đang cau mày màu da tối
-🙍🏿‍♀	người phụ nữ cau mày màu da tối
-🙍🏿‍♂	người đàn ông cau mày màu da tối
+🙍🏿♀	người phụ nữ cau mày màu da tối
+🙍🏿♂	người đàn ông cau mày màu da tối
 🙎	người đang bĩu môi
-🙎‍♀	người phụ nữ bĩu môi
-🙎‍♂	người đàn ông bĩu môi
+🙎♀	người phụ nữ bĩu môi
+🙎♂	người đàn ông bĩu môi
 🙎🏻	người đang bĩu môi màu da sáng
-🙎🏻‍♀	người phụ nữ bĩu môi màu da sáng
-🙎🏻‍♂	người đàn ông bĩu môi màu da sáng
+🙎🏻♀	người phụ nữ bĩu môi màu da sáng
+🙎🏻♂	người đàn ông bĩu môi màu da sáng
 🙎🏼	người đang bĩu môi màu da sáng trung bình
-🙎🏼‍♀	người phụ nữ bĩu môi màu da sáng trung bình
-🙎🏼‍♂	người đàn ông bĩu môi màu da sáng trung bình
+🙎🏼♀	người phụ nữ bĩu môi màu da sáng trung bình
+🙎🏼♂	người đàn ông bĩu môi màu da sáng trung bình
 🙎🏽	người đang bĩu môi màu da trung bình
-🙎🏽‍♀	người phụ nữ bĩu môi màu da trung bình
-🙎🏽‍♂	người đàn ông bĩu môi màu da trung bình
+🙎🏽♀	người phụ nữ bĩu môi màu da trung bình
+🙎🏽♂	người đàn ông bĩu môi màu da trung bình
 🙎🏾	người đang bĩu môi màu da tối trung bình
-🙎🏾‍♀	người phụ nữ bĩu môi màu da tối trung bình
-🙎🏾‍♂	người đàn ông bĩu môi màu da tối trung bình
+🙎🏾♀	người phụ nữ bĩu môi màu da tối trung bình
+🙎🏾♂	người đàn ông bĩu môi màu da tối trung bình
 🙎🏿	người đang bĩu môi màu da tối
-🙎🏿‍♀	người phụ nữ bĩu môi màu da tối
-🙎🏿‍♂	người đàn ông bĩu môi màu da tối
+🙎🏿♀	người phụ nữ bĩu môi màu da tối
+🙎🏿♂	người đàn ông bĩu môi màu da tối
 🙏	chắp tay
 🙏🏻	chắp tay màu da sáng
 🙏🏼	chắp tay màu da sáng trung bình
@@ -2787,23 +2788,23 @@ $textwords
 🚡	cáp treo
 🚢	tàu thủy
 🚣	người chèo thuyền
-🚣‍♀	người phụ nữ chèo thuyền
-🚣‍♂	người đàn ông chèo thuyền
+🚣♀	người phụ nữ chèo thuyền
+🚣♂	người đàn ông chèo thuyền
 🚣🏻	người chèo thuyền màu da sáng
-🚣🏻‍♀	người phụ nữ chèo thuyền màu da sáng
-🚣🏻‍♂	người đàn ông chèo thuyền màu da sáng
+🚣🏻♀	người phụ nữ chèo thuyền màu da sáng
+🚣🏻♂	người đàn ông chèo thuyền màu da sáng
 🚣🏼	người chèo thuyền màu da sáng trung bình
-🚣🏼‍♀	người phụ nữ chèo thuyền màu da sáng trung bình
-🚣🏼‍♂	người đàn ông chèo thuyền màu da sáng trung bình
+🚣🏼♀	người phụ nữ chèo thuyền màu da sáng trung bình
+🚣🏼♂	người đàn ông chèo thuyền màu da sáng trung bình
 🚣🏽	người chèo thuyền màu da trung bình
-🚣🏽‍♀	người phụ nữ chèo thuyền màu da trung bình
-🚣🏽‍♂	người đàn ông chèo thuyền màu da trung bình
+🚣🏽♀	người phụ nữ chèo thuyền màu da trung bình
+🚣🏽♂	người đàn ông chèo thuyền màu da trung bình
 🚣🏾	người chèo thuyền màu da tối trung bình
-🚣🏾‍♀	người phụ nữ chèo thuyền màu da tối trung bình
-🚣🏾‍♂	người đàn ông chèo thuyền màu da tối trung bình
+🚣🏾♀	người phụ nữ chèo thuyền màu da tối trung bình
+🚣🏾♂	người đàn ông chèo thuyền màu da tối trung bình
 🚣🏿	người chèo thuyền màu da tối
-🚣🏿‍♀	người phụ nữ chèo thuyền màu da tối
-🚣🏿‍♂	người đàn ông chèo thuyền màu da tối
+🚣🏿♀	người phụ nữ chèo thuyền màu da tối
+🚣🏿♂	người đàn ông chèo thuyền màu da tối
 🚤	xuồng cao tốc
 🚥	đèn giao thông ngang
 🚦	đèn giao thông dọc
@@ -2821,77 +2822,77 @@ $textwords
 🚲	xe đạp
 🚳	cấm xe đạp
 🚴	người đi xe đạp
-🚴‍♀	người phụ nữ đi xe đạp
-🚴‍♂	người đàn ông đi xe đạp
+🚴♀	người phụ nữ đi xe đạp
+🚴♂	người đàn ông đi xe đạp
 🚴🏻	người đi xe đạp màu da sáng
-🚴🏻‍♀	người phụ nữ đi xe đạp màu da sáng
-🚴🏻‍♂	người đàn ông đi xe đạp màu da sáng
+🚴🏻♀	người phụ nữ đi xe đạp màu da sáng
+🚴🏻♂	người đàn ông đi xe đạp màu da sáng
 🚴🏼	người đi xe đạp màu da sáng trung bình
-🚴🏼‍♀	người phụ nữ đi xe đạp màu da sáng trung bình
-🚴🏼‍♂	người đàn ông đi xe đạp màu da sáng trung bình
+🚴🏼♀	người phụ nữ đi xe đạp màu da sáng trung bình
+🚴🏼♂	người đàn ông đi xe đạp màu da sáng trung bình
 🚴🏽	người đi xe đạp màu da trung bình
-🚴🏽‍♀	người phụ nữ đi xe đạp màu da trung bình
-🚴🏽‍♂	người đàn ông đi xe đạp màu da trung bình
+🚴🏽♀	người phụ nữ đi xe đạp màu da trung bình
+🚴🏽♂	người đàn ông đi xe đạp màu da trung bình
 🚴🏾	người đi xe đạp màu da tối trung bình
-🚴🏾‍♀	người phụ nữ đi xe đạp màu da tối trung bình
-🚴🏾‍♂	người đàn ông đi xe đạp màu da tối trung bình
+🚴🏾♀	người phụ nữ đi xe đạp màu da tối trung bình
+🚴🏾♂	người đàn ông đi xe đạp màu da tối trung bình
 🚴🏿	người đi xe đạp màu da tối
-🚴🏿‍♀	người phụ nữ đi xe đạp màu da tối
-🚴🏿‍♂	người đàn ông đi xe đạp màu da tối
+🚴🏿♀	người phụ nữ đi xe đạp màu da tối
+🚴🏿♂	người đàn ông đi xe đạp màu da tối
 🚵	người đi xe đạp leo núi
-🚵‍♀	người phụ nữ đi xe đạp leo núi
-🚵‍♂	người đàn ông đi xe đạp leo núi
+🚵♀	người phụ nữ đi xe đạp leo núi
+🚵♂	người đàn ông đi xe đạp leo núi
 🚵🏻	người đi xe đạp leo núi màu da sáng
-🚵🏻‍♀	người phụ nữ đi xe đạp leo núi màu da sáng
-🚵🏻‍♂	người đàn ông đi xe đạp leo núi màu da sáng
+🚵🏻♀	người phụ nữ đi xe đạp leo núi màu da sáng
+🚵🏻♂	người đàn ông đi xe đạp leo núi màu da sáng
 🚵🏼	người đi xe đạp leo núi màu da sáng trung bình
-🚵🏼‍♀	người phụ nữ đi xe đạp leo núi màu da sáng trung bình
-🚵🏼‍♂	người đàn ông đi xe đạp leo núi màu da sáng trung bình
+🚵🏼♀	người phụ nữ đi xe đạp leo núi màu da sáng trung bình
+🚵🏼♂	người đàn ông đi xe đạp leo núi màu da sáng trung bình
 🚵🏽	người đi xe đạp leo núi màu da trung bình
-🚵🏽‍♀	người phụ nữ đi xe đạp leo núi màu da trung bình
-🚵🏽‍♂	người đàn ông đi xe đạp leo núi màu da trung bình
+🚵🏽♀	người phụ nữ đi xe đạp leo núi màu da trung bình
+🚵🏽♂	người đàn ông đi xe đạp leo núi màu da trung bình
 🚵🏾	người đi xe đạp leo núi màu da tối trung bình
-🚵🏾‍♀	người phụ nữ đi xe đạp leo núi màu da tối trung bình
-🚵🏾‍♂	người đàn ông đi xe đạp leo núi màu da tối trung bình
+🚵🏾♀	người phụ nữ đi xe đạp leo núi màu da tối trung bình
+🚵🏾♂	người đàn ông đi xe đạp leo núi màu da tối trung bình
 🚵🏿	người đi xe đạp leo núi màu da tối
-🚵🏿‍♀	người phụ nữ đi xe đạp leo núi màu da tối
-🚵🏿‍♂	người đàn ông đi xe đạp leo núi màu da tối
+🚵🏿♀	người phụ nữ đi xe đạp leo núi màu da tối
+🚵🏿♂	người đàn ông đi xe đạp leo núi màu da tối
 🚶	người đi bộ
-🚶‍➡	người đi bộ hướng sang phải
-🚶‍♀	người phụ nữ đi bộ
-🚶‍♀‍➡	người phụ nữ đi bộ hướng sang phải
-🚶‍♂	người đàn ông đi bộ
-🚶‍♂‍➡	người đàn ông đi bộ hướng sang phải
+🚶➡	người đi bộ hướng sang phải
+🚶♀	người phụ nữ đi bộ
+🚶♀➡	người phụ nữ đi bộ hướng sang phải
+🚶♂	người đàn ông đi bộ
+🚶♂➡	người đàn ông đi bộ hướng sang phải
 🚶🏻	người đi bộ màu da sáng
-🚶🏻‍➡	người đi bộ màu da sáng hướng sang phải
-🚶🏻‍♀	người phụ nữ đi bộ màu da sáng
-🚶🏻‍♀‍➡	người phụ nữ đi bộ màu da sáng hướng sang phải
-🚶🏻‍♂	người đàn ông đi bộ màu da sáng
-🚶🏻‍♂‍➡	người đàn ông đi bộ màu da sáng hướng sang phải
+🚶🏻➡	người đi bộ màu da sáng hướng sang phải
+🚶🏻♀	người phụ nữ đi bộ màu da sáng
+🚶🏻♀➡	người phụ nữ đi bộ màu da sáng hướng sang phải
+🚶🏻♂	người đàn ông đi bộ màu da sáng
+🚶🏻♂➡	người đàn ông đi bộ màu da sáng hướng sang phải
 🚶🏼	người đi bộ màu da sáng trung bình
-🚶🏼‍➡	người đi bộ màu da sáng trung bình hướng sang phải
-🚶🏼‍♀	người phụ nữ đi bộ màu da sáng trung bình
-🚶🏼‍♀‍➡	người phụ nữ đi bộ màu da sáng trung bình hướng sang phải
-🚶🏼‍♂	người đàn ông đi bộ màu da sáng trung bình
-🚶🏼‍♂‍➡	người đàn ông đi bộ màu da sáng trung bình hướng sang phải
+🚶🏼➡	người đi bộ màu da sáng trung bình hướng sang phải
+🚶🏼♀	người phụ nữ đi bộ màu da sáng trung bình
+🚶🏼♀➡	người phụ nữ đi bộ màu da sáng trung bình hướng sang phải
+🚶🏼♂	người đàn ông đi bộ màu da sáng trung bình
+🚶🏼♂➡	người đàn ông đi bộ màu da sáng trung bình hướng sang phải
 🚶🏽	người đi bộ màu da trung bình
-🚶🏽‍➡	người đi bộ màu da trung bình hướng sang phải
-🚶🏽‍♀	người phụ nữ đi bộ màu da trung bình
-🚶🏽‍♀‍➡	người phụ nữ đi bộ màu da trung bình hướng sang phải
-🚶🏽‍♂	người đàn ông đi bộ màu da trung bình
-🚶🏽‍♂‍➡	người đàn ông đi bộ màu da trung bình hướng sang phải
+🚶🏽➡	người đi bộ màu da trung bình hướng sang phải
+🚶🏽♀	người phụ nữ đi bộ màu da trung bình
+🚶🏽♀➡	người phụ nữ đi bộ màu da trung bình hướng sang phải
+🚶🏽♂	người đàn ông đi bộ màu da trung bình
+🚶🏽♂➡	người đàn ông đi bộ màu da trung bình hướng sang phải
 🚶🏾	người đi bộ màu da tối trung bình
-🚶🏾‍➡	người đi bộ màu da tối trung bình hướng sang phải
-🚶🏾‍♀	người phụ nữ đi bộ màu da tối trung bình
-🚶🏾‍♀‍➡	người phụ nữ đi bộ màu da tối trung bình hướng sang phải
-🚶🏾‍♂	người đàn ông đi bộ màu da tối trung bình
-🚶🏾‍♂‍➡	người đàn ông đi bộ màu da tối trung bình hướng sang phải
+🚶🏾➡	người đi bộ màu da tối trung bình hướng sang phải
+🚶🏾♀	người phụ nữ đi bộ màu da tối trung bình
+🚶🏾♀➡	người phụ nữ đi bộ màu da tối trung bình hướng sang phải
+🚶🏾♂	người đàn ông đi bộ màu da tối trung bình
+🚶🏾♂➡	người đàn ông đi bộ màu da tối trung bình hướng sang phải
 🚶🏿	người đi bộ màu da tối
-🚶🏿‍➡	người đi bộ màu da tối hướng sang phải
-🚶🏿‍♀	người phụ nữ đi bộ màu da tối
-🚶🏿‍♀‍➡	người phụ nữ đi bộ màu da tối hướng sang phải
-🚶🏿‍♂	người đàn ông đi bộ màu da tối
-🚶🏿‍♂‍➡	người đàn ông đi bộ màu da tối hướng sang phải
+🚶🏿➡	người đi bộ màu da tối hướng sang phải
+🚶🏿♀	người phụ nữ đi bộ màu da tối
+🚶🏿♀➡	người phụ nữ đi bộ màu da tối hướng sang phải
+🚶🏿♂	người đàn ông đi bộ màu da tối
+🚶🏿♂➡	người đàn ông đi bộ màu da tối hướng sang phải
 🚷	cấm người đi bộ
 🚸	qua đường cho trẻ em
 🚹	nhà vệ sinh nam
@@ -3044,23 +3045,23 @@ $textwords
 🤤	mặt chảy dãi
 🤥	mặt nói dối
 🤦	người lấy tay che mặt
-🤦‍♀	người phụ nữ lấy tay che mặt
-🤦‍♂	người đàn ông lấy tay che mặt
+🤦♀	người phụ nữ lấy tay che mặt
+🤦♂	người đàn ông lấy tay che mặt
 🤦🏻	người lấy tay che mặt màu da sáng
-🤦🏻‍♀	người phụ nữ lấy tay che mặt màu da sáng
-🤦🏻‍♂	người đàn ông lấy tay che mặt màu da sáng
+🤦🏻♀	người phụ nữ lấy tay che mặt màu da sáng
+🤦🏻♂	người đàn ông lấy tay che mặt màu da sáng
 🤦🏼	người lấy tay che mặt màu da sáng trung bình
-🤦🏼‍♀	người phụ nữ lấy tay che mặt màu da sáng trung bình
-🤦🏼‍♂	người đàn ông lấy tay che mặt màu da sáng trung bình
+🤦🏼♀	người phụ nữ lấy tay che mặt màu da sáng trung bình
+🤦🏼♂	người đàn ông lấy tay che mặt màu da sáng trung bình
 🤦🏽	người lấy tay che mặt màu da trung bình
-🤦🏽‍♀	người phụ nữ lấy tay che mặt màu da trung bình
-🤦🏽‍♂	người đàn ông lấy tay che mặt màu da trung bình
+🤦🏽♀	người phụ nữ lấy tay che mặt màu da trung bình
+🤦🏽♂	người đàn ông lấy tay che mặt màu da trung bình
 🤦🏾	người lấy tay che mặt màu da tối trung bình
-🤦🏾‍♀	người phụ nữ lấy tay che mặt màu da tối trung bình
-🤦🏾‍♂	người đàn ông lấy tay che mặt màu da tối trung bình
+🤦🏾♀	người phụ nữ lấy tay che mặt màu da tối trung bình
+🤦🏾♂	người đàn ông lấy tay che mặt màu da tối trung bình
 🤦🏿	người lấy tay che mặt màu da tối
-🤦🏿‍♀	người phụ nữ lấy tay che mặt màu da tối
-🤦🏿‍♂	người đàn ông lấy tay che mặt màu da tối
+🤦🏿♀	người phụ nữ lấy tay che mặt màu da tối
+🤦🏿♂	người đàn ông lấy tay che mặt màu da tối
 🤧	mặt hắt hơi
 🤨	mặt với lông mày rướn lên
 🤩	ngưỡng mộ
@@ -3101,23 +3102,23 @@ $textwords
 🤴🏾	hoàng tử màu da tối trung bình
 🤴🏿	hoàng tử màu da tối
 🤵	người mặc bộ vest
-🤵‍♀	người phụ nữ mặc bộ vest
-🤵‍♂	người đàn ông mặc bộ vest
+🤵♀	người phụ nữ mặc bộ vest
+🤵♂	người đàn ông mặc bộ vest
 🤵🏻	người mặc bộ vest màu da sáng
-🤵🏻‍♀	người phụ nữ mặc bộ vest màu da sáng
-🤵🏻‍♂	người đàn ông mặc bộ vest màu da sáng
+🤵🏻♀	người phụ nữ mặc bộ vest màu da sáng
+🤵🏻♂	người đàn ông mặc bộ vest màu da sáng
 🤵🏼	người mặc bộ vest màu da sáng trung bình
-🤵🏼‍♀	người phụ nữ mặc bộ vest màu da sáng trung bình
-🤵🏼‍♂	người đàn ông mặc bộ vest màu da sáng trung bình
+🤵🏼♀	người phụ nữ mặc bộ vest màu da sáng trung bình
+🤵🏼♂	người đàn ông mặc bộ vest màu da sáng trung bình
 🤵🏽	người mặc bộ vest màu da trung bình
-🤵🏽‍♀	người phụ nữ mặc bộ vest màu da trung bình
-🤵🏽‍♂	người đàn ông mặc bộ vest màu da trung bình
+🤵🏽♀	người phụ nữ mặc bộ vest màu da trung bình
+🤵🏽♂	người đàn ông mặc bộ vest màu da trung bình
 🤵🏾	người mặc bộ vest màu da tối trung bình
-🤵🏾‍♀	người phụ nữ mặc bộ vest màu da tối trung bình
-🤵🏾‍♂	người đàn ông mặc bộ vest màu da tối trung bình
+🤵🏾♀	người phụ nữ mặc bộ vest màu da tối trung bình
+🤵🏾♂	người đàn ông mặc bộ vest màu da tối trung bình
 🤵🏿	người mặc bộ vest màu da tối
-🤵🏿‍♀	người phụ nữ mặc bộ vest màu da tối
-🤵🏿‍♂	người đàn ông mặc bộ vest màu da tối
+🤵🏿♀	người phụ nữ mặc bộ vest màu da tối
+🤵🏿♂	người đàn ông mặc bộ vest màu da tối
 🤶	mẹ giáng sinh
 🤶🏻	mẹ giáng sinh màu da sáng
 🤶🏼	mẹ giáng sinh màu da sáng trung bình
@@ -3125,114 +3126,114 @@ $textwords
 🤶🏾	mẹ giáng sinh màu da tối trung bình
 🤶🏿	mẹ giáng sinh màu da tối
 🤷	người nhún vai
-🤷‍♀	người phụ nữ nhún vai
-🤷‍♂	người đàn ông nhún vai
+🤷♀	người phụ nữ nhún vai
+🤷♂	người đàn ông nhún vai
 🤷🏻	người nhún vai màu da sáng
-🤷🏻‍♀	người phụ nữ nhún vai màu da sáng
-🤷🏻‍♂	người đàn ông nhún vai màu da sáng
+🤷🏻♀	người phụ nữ nhún vai màu da sáng
+🤷🏻♂	người đàn ông nhún vai màu da sáng
 🤷🏼	người nhún vai màu da sáng trung bình
-🤷🏼‍♀	người phụ nữ nhún vai màu da sáng trung bình
-🤷🏼‍♂	người đàn ông nhún vai màu da sáng trung bình
+🤷🏼♀	người phụ nữ nhún vai màu da sáng trung bình
+🤷🏼♂	người đàn ông nhún vai màu da sáng trung bình
 🤷🏽	người nhún vai màu da trung bình
-🤷🏽‍♀	người phụ nữ nhún vai màu da trung bình
-🤷🏽‍♂	người đàn ông nhún vai màu da trung bình
+🤷🏽♀	người phụ nữ nhún vai màu da trung bình
+🤷🏽♂	người đàn ông nhún vai màu da trung bình
 🤷🏾	người nhún vai màu da tối trung bình
-🤷🏾‍♀	người phụ nữ nhún vai màu da tối trung bình
-🤷🏾‍♂	người đàn ông nhún vai màu da tối trung bình
+🤷🏾♀	người phụ nữ nhún vai màu da tối trung bình
+🤷🏾♂	người đàn ông nhún vai màu da tối trung bình
 🤷🏿	người nhún vai màu da tối
-🤷🏿‍♀	người phụ nữ nhún vai màu da tối
-🤷🏿‍♂	người đàn ông nhún vai màu da tối
+🤷🏿♀	người phụ nữ nhún vai màu da tối
+🤷🏿♂	người đàn ông nhún vai màu da tối
 🤸	người nhào lộn
-🤸‍♀	người phụ nữ nhào lộn
-🤸‍♂	người đàn ông nhào lộn
+🤸♀	người phụ nữ nhào lộn
+🤸♂	người đàn ông nhào lộn
 🤸🏻	người nhào lộn màu da sáng
-🤸🏻‍♀	người phụ nữ nhào lộn màu da sáng
-🤸🏻‍♂	người đàn ông nhào lộn màu da sáng
+🤸🏻♀	người phụ nữ nhào lộn màu da sáng
+🤸🏻♂	người đàn ông nhào lộn màu da sáng
 🤸🏼	người nhào lộn màu da sáng trung bình
-🤸🏼‍♀	người phụ nữ nhào lộn màu da sáng trung bình
-🤸🏼‍♂	người đàn ông nhào lộn màu da sáng trung bình
+🤸🏼♀	người phụ nữ nhào lộn màu da sáng trung bình
+🤸🏼♂	người đàn ông nhào lộn màu da sáng trung bình
 🤸🏽	người nhào lộn màu da trung bình
-🤸🏽‍♀	người phụ nữ nhào lộn màu da trung bình
-🤸🏽‍♂	người đàn ông nhào lộn màu da trung bình
+🤸🏽♀	người phụ nữ nhào lộn màu da trung bình
+🤸🏽♂	người đàn ông nhào lộn màu da trung bình
 🤸🏾	người nhào lộn màu da tối trung bình
-🤸🏾‍♀	người phụ nữ nhào lộn màu da tối trung bình
-🤸🏾‍♂	người đàn ông nhào lộn màu da tối trung bình
+🤸🏾♀	người phụ nữ nhào lộn màu da tối trung bình
+🤸🏾♂	người đàn ông nhào lộn màu da tối trung bình
 🤸🏿	người nhào lộn màu da tối
-🤸🏿‍♀	người phụ nữ nhào lộn màu da tối
-🤸🏿‍♂	người đàn ông nhào lộn màu da tối
+🤸🏿♀	người phụ nữ nhào lộn màu da tối
+🤸🏿♂	người đàn ông nhào lộn màu da tối
 🤹	người tung hứng
-🤹‍♀	người phụ nữ tung hứng
-🤹‍♂	người đàn ông tung hứng
+🤹♀	người phụ nữ tung hứng
+🤹♂	người đàn ông tung hứng
 🤹🏻	người tung hứng màu da sáng
-🤹🏻‍♀	người phụ nữ tung hứng màu da sáng
-🤹🏻‍♂	người đàn ông tung hứng màu da sáng
+🤹🏻♀	người phụ nữ tung hứng màu da sáng
+🤹🏻♂	người đàn ông tung hứng màu da sáng
 🤹🏼	người tung hứng màu da sáng trung bình
-🤹🏼‍♀	người phụ nữ tung hứng màu da sáng trung bình
-🤹🏼‍♂	người đàn ông tung hứng màu da sáng trung bình
+🤹🏼♀	người phụ nữ tung hứng màu da sáng trung bình
+🤹🏼♂	người đàn ông tung hứng màu da sáng trung bình
 🤹🏽	người tung hứng màu da trung bình
-🤹🏽‍♀	người phụ nữ tung hứng màu da trung bình
-🤹🏽‍♂	người đàn ông tung hứng màu da trung bình
+🤹🏽♀	người phụ nữ tung hứng màu da trung bình
+🤹🏽♂	người đàn ông tung hứng màu da trung bình
 🤹🏾	người tung hứng màu da tối trung bình
-🤹🏾‍♀	người phụ nữ tung hứng màu da tối trung bình
-🤹🏾‍♂	người đàn ông tung hứng màu da tối trung bình
+🤹🏾♀	người phụ nữ tung hứng màu da tối trung bình
+🤹🏾♂	người đàn ông tung hứng màu da tối trung bình
 🤹🏿	người tung hứng màu da tối
-🤹🏿‍♀	người phụ nữ tung hứng màu da tối
-🤹🏿‍♂	người đàn ông tung hứng màu da tối
+🤹🏿♀	người phụ nữ tung hứng màu da tối
+🤹🏿♂	người đàn ông tung hứng màu da tối
 🤺	người đấu kiếm
 🤼	người chơi vật
-🤼‍♀	những người phụ nữ chơi vật
-🤼‍♂	những người đàn ông chơi vật
+🤼♀	những người phụ nữ chơi vật
+🤼♂	những người đàn ông chơi vật
 🤼🏻	người chơi vật màu da sáng
-🤼🏻‍♀	những người phụ nữ chơi vật màu da sáng
-🤼🏻‍♂	những người đàn ông chơi vật màu da sáng
+🤼🏻♀	những người phụ nữ chơi vật màu da sáng
+🤼🏻♂	những người đàn ông chơi vật màu da sáng
 🤼🏼	người chơi vật màu da sáng trung bình
-🤼🏼‍♀	những người phụ nữ chơi vật màu da sáng trung bình
-🤼🏼‍♂	những người đàn ông chơi vật màu da sáng trung bình
+🤼🏼♀	những người phụ nữ chơi vật màu da sáng trung bình
+🤼🏼♂	những người đàn ông chơi vật màu da sáng trung bình
 🤼🏽	người chơi vật màu da trung bình
-🤼🏽‍♀	những người phụ nữ chơi vật màu da trung bình
-🤼🏽‍♂	những người đàn ông chơi vật màu da trung bình
+🤼🏽♀	những người phụ nữ chơi vật màu da trung bình
+🤼🏽♂	những người đàn ông chơi vật màu da trung bình
 🤼🏾	người chơi vật màu da tối trung bình
-🤼🏾‍♀	những người phụ nữ chơi vật màu da tối trung bình
-🤼🏾‍♂	những người đàn ông chơi vật màu da tối trung bình
+🤼🏾♀	những người phụ nữ chơi vật màu da tối trung bình
+🤼🏾♂	những người đàn ông chơi vật màu da tối trung bình
 🤼🏿	người chơi vật màu da tối
-🤼🏿‍♀	những người phụ nữ chơi vật màu da tối
-🤼🏿‍♂	những người đàn ông chơi vật màu da tối
+🤼🏿♀	những người phụ nữ chơi vật màu da tối
+🤼🏿♂	những người đàn ông chơi vật màu da tối
 🤽	người chơi bóng nước
-🤽‍♀	người phụ nữ chơi bóng nước
-🤽‍♂	người đàn ông chơi bóng nước
+🤽♀	người phụ nữ chơi bóng nước
+🤽♂	người đàn ông chơi bóng nước
 🤽🏻	người chơi bóng nước màu da sáng
-🤽🏻‍♀	người phụ nữ chơi bóng nước màu da sáng
-🤽🏻‍♂	người đàn ông chơi bóng nước màu da sáng
+🤽🏻♀	người phụ nữ chơi bóng nước màu da sáng
+🤽🏻♂	người đàn ông chơi bóng nước màu da sáng
 🤽🏼	người chơi bóng nước màu da sáng trung bình
-🤽🏼‍♀	người phụ nữ chơi bóng nước màu da sáng trung bình
-🤽🏼‍♂	người đàn ông chơi bóng nước màu da sáng trung bình
+🤽🏼♀	người phụ nữ chơi bóng nước màu da sáng trung bình
+🤽🏼♂	người đàn ông chơi bóng nước màu da sáng trung bình
 🤽🏽	người chơi bóng nước màu da trung bình
-🤽🏽‍♀	người phụ nữ chơi bóng nước màu da trung bình
-🤽🏽‍♂	người đàn ông chơi bóng nước màu da trung bình
+🤽🏽♀	người phụ nữ chơi bóng nước màu da trung bình
+🤽🏽♂	người đàn ông chơi bóng nước màu da trung bình
 🤽🏾	người chơi bóng nước màu da tối trung bình
-🤽🏾‍♀	người phụ nữ chơi bóng nước màu da tối trung bình
-🤽🏾‍♂	người đàn ông chơi bóng nước màu da tối trung bình
+🤽🏾♀	người phụ nữ chơi bóng nước màu da tối trung bình
+🤽🏾♂	người đàn ông chơi bóng nước màu da tối trung bình
 🤽🏿	người chơi bóng nước màu da tối
-🤽🏿‍♀	người phụ nữ chơi bóng nước màu da tối
-🤽🏿‍♂	người đàn ông chơi bóng nước màu da tối
+🤽🏿♀	người phụ nữ chơi bóng nước màu da tối
+🤽🏿♂	người đàn ông chơi bóng nước màu da tối
 🤾	người chơi bóng ném
-🤾‍♀	người phụ nữ chơi bóng ném
-🤾‍♂	người đàn ông chơi bóng ném
+🤾♀	người phụ nữ chơi bóng ném
+🤾♂	người đàn ông chơi bóng ném
 🤾🏻	người chơi bóng ném màu da sáng
-🤾🏻‍♀	người phụ nữ chơi bóng ném màu da sáng
-🤾🏻‍♂	người đàn ông chơi bóng ném màu da sáng
+🤾🏻♀	người phụ nữ chơi bóng ném màu da sáng
+🤾🏻♂	người đàn ông chơi bóng ném màu da sáng
 🤾🏼	người chơi bóng ném màu da sáng trung bình
-🤾🏼‍♀	người phụ nữ chơi bóng ném màu da sáng trung bình
-🤾🏼‍♂	người đàn ông chơi bóng ném màu da sáng trung bình
+🤾🏼♀	người phụ nữ chơi bóng ném màu da sáng trung bình
+🤾🏼♂	người đàn ông chơi bóng ném màu da sáng trung bình
 🤾🏽	người chơi bóng ném màu da trung bình
-🤾🏽‍♀	người phụ nữ chơi bóng ném màu da trung bình
-🤾🏽‍♂	người đàn ông chơi bóng ném màu da trung bình
+🤾🏽♀	người phụ nữ chơi bóng ném màu da trung bình
+🤾🏽♂	người đàn ông chơi bóng ném màu da trung bình
 🤾🏾	người chơi bóng ném màu da tối trung bình
-🤾🏾‍♀	người phụ nữ chơi bóng ném màu da tối trung bình
-🤾🏾‍♂	người đàn ông chơi bóng ném màu da tối trung bình
+🤾🏾♀	người phụ nữ chơi bóng ném màu da tối trung bình
+🤾🏾♂	người đàn ông chơi bóng ném màu da tối trung bình
 🤾🏿	người chơi bóng ném màu da tối
-🤾🏿‍♀	người phụ nữ chơi bóng ném màu da tối
-🤾🏿‍♂	người đàn ông chơi bóng ném màu da tối
+🤾🏿♀	người phụ nữ chơi bóng ném màu da tối
+🤾🏿♂	người đàn ông chơi bóng ném màu da tối
 🤿	mặt nạ lặn
 🥀	hoa héo
 🥁	trống
@@ -3369,41 +3370,41 @@ $textwords
 🦶🏿	bàn chân màu da tối
 🦷	răng
 🦸	siêu anh hùng
-🦸‍♀	nữ siêu anh hùng
-🦸‍♂	nam siêu anh hùng
+🦸♀	nữ siêu anh hùng
+🦸♂	nam siêu anh hùng
 🦸🏻	siêu anh hùng màu da sáng
-🦸🏻‍♀	nữ siêu anh hùng màu da sáng
-🦸🏻‍♂	nam siêu anh hùng màu da sáng
+🦸🏻♀	nữ siêu anh hùng màu da sáng
+🦸🏻♂	nam siêu anh hùng màu da sáng
 🦸🏼	siêu anh hùng màu da sáng trung bình
-🦸🏼‍♀	nữ siêu anh hùng màu da sáng trung bình
-🦸🏼‍♂	nam siêu anh hùng màu da sáng trung bình
+🦸🏼♀	nữ siêu anh hùng màu da sáng trung bình
+🦸🏼♂	nam siêu anh hùng màu da sáng trung bình
 🦸🏽	siêu anh hùng màu da trung bình
-🦸🏽‍♀	nữ siêu anh hùng màu da trung bình
-🦸🏽‍♂	nam siêu anh hùng màu da trung bình
+🦸🏽♀	nữ siêu anh hùng màu da trung bình
+🦸🏽♂	nam siêu anh hùng màu da trung bình
 🦸🏾	siêu anh hùng màu da tối trung bình
-🦸🏾‍♀	nữ siêu anh hùng màu da tối trung bình
-🦸🏾‍♂	nam siêu anh hùng màu da tối trung bình
+🦸🏾♀	nữ siêu anh hùng màu da tối trung bình
+🦸🏾♂	nam siêu anh hùng màu da tối trung bình
 🦸🏿	siêu anh hùng màu da tối
-🦸🏿‍♀	nữ siêu anh hùng màu da tối
-🦸🏿‍♂	nam siêu anh hùng màu da tối
+🦸🏿♀	nữ siêu anh hùng màu da tối
+🦸🏿♂	nam siêu anh hùng màu da tối
 🦹	nhân vật siêu phản diện
-🦹‍♀	nữ siêu phản diện
-🦹‍♂	nam siêu phản diện
+🦹♀	nữ siêu phản diện
+🦹♂	nam siêu phản diện
 🦹🏻	nhân vật siêu phản diện màu da sáng
-🦹🏻‍♀	nữ siêu phản diện màu da sáng
-🦹🏻‍♂	nam siêu phản diện màu da sáng
+🦹🏻♀	nữ siêu phản diện màu da sáng
+🦹🏻♂	nam siêu phản diện màu da sáng
 🦹🏼	nhân vật siêu phản diện màu da sáng trung bình
-🦹🏼‍♀	nữ siêu phản diện màu da sáng trung bình
-🦹🏼‍♂	nam siêu phản diện màu da sáng trung bình
+🦹🏼♀	nữ siêu phản diện màu da sáng trung bình
+🦹🏼♂	nam siêu phản diện màu da sáng trung bình
 🦹🏽	nhân vật siêu phản diện màu da trung bình
-🦹🏽‍♀	nữ siêu phản diện màu da trung bình
-🦹🏽‍♂	nam siêu phản diện màu da trung bình
+🦹🏽♀	nữ siêu phản diện màu da trung bình
+🦹🏽♂	nam siêu phản diện màu da trung bình
 🦹🏾	nhân vật siêu phản diện màu da tối trung bình
-🦹🏾‍♀	nữ siêu phản diện màu da tối trung bình
-🦹🏾‍♂	nam siêu phản diện màu da tối trung bình
+🦹🏾♀	nữ siêu phản diện màu da tối trung bình
+🦹🏾♂	nam siêu phản diện màu da tối trung bình
 🦹🏿	nhân vật siêu phản diện màu da tối
-🦹🏿‍♀	nữ siêu phản diện màu da tối
-🦹🏿‍♂	nam siêu phản diện màu da tối
+🦹🏿♀	nữ siêu phản diện màu da tối
+🦹🏿♂	nam siêu phản diện màu da tối
 🦺	áo bảo hộ
 🦻	tai đeo thiết bị trợ thính
 🦻🏻	tai đeo thiết bị trợ thính màu da sáng
@@ -3429,368 +3430,368 @@ $textwords
 🧋	trà sữa trân châu
 🧌	người khổng lồ độc ác
 🧍	người đứng
-🧍‍♀	người phụ nữ đứng
-🧍‍♂	người đàn ông đứng
+🧍♀	người phụ nữ đứng
+🧍♂	người đàn ông đứng
 🧍🏻	người đứng màu da sáng
-🧍🏻‍♀	người phụ nữ đứng màu da sáng
-🧍🏻‍♂	người đàn ông đứng màu da sáng
+🧍🏻♀	người phụ nữ đứng màu da sáng
+🧍🏻♂	người đàn ông đứng màu da sáng
 🧍🏼	người đứng màu da sáng trung bình
-🧍🏼‍♀	người phụ nữ đứng màu da sáng trung bình
-🧍🏼‍♂	người đàn ông đứng màu da sáng trung bình
+🧍🏼♀	người phụ nữ đứng màu da sáng trung bình
+🧍🏼♂	người đàn ông đứng màu da sáng trung bình
 🧍🏽	người đứng màu da trung bình
-🧍🏽‍♀	người phụ nữ đứng màu da trung bình
-🧍🏽‍♂	người đàn ông đứng màu da trung bình
+🧍🏽♀	người phụ nữ đứng màu da trung bình
+🧍🏽♂	người đàn ông đứng màu da trung bình
 🧍🏾	người đứng màu da tối trung bình
-🧍🏾‍♀	người phụ nữ đứng màu da tối trung bình
-🧍🏾‍♂	người đàn ông đứng màu da tối trung bình
+🧍🏾♀	người phụ nữ đứng màu da tối trung bình
+🧍🏾♂	người đàn ông đứng màu da tối trung bình
 🧍🏿	người đứng màu da tối
-🧍🏿‍♀	người phụ nữ đứng màu da tối
-🧍🏿‍♂	người đàn ông đứng màu da tối
+🧍🏿♀	người phụ nữ đứng màu da tối
+🧍🏿♂	người đàn ông đứng màu da tối
 🧎	người quỳ
-🧎‍➡	người quỳ hướng sang phải
-🧎‍♀	người phụ nữ quỳ
-🧎‍♀‍➡	người phụ nữ quỳ hướng sang phải
-🧎‍♂	người đàn ông quỳ
-🧎‍♂‍➡	người đàn ông quỳ hướng sang phải
+🧎➡	người quỳ hướng sang phải
+🧎♀	người phụ nữ quỳ
+🧎♀➡	người phụ nữ quỳ hướng sang phải
+🧎♂	người đàn ông quỳ
+🧎♂➡	người đàn ông quỳ hướng sang phải
 🧎🏻	người quỳ màu da sáng
-🧎🏻‍➡	người quỳ màu da sáng hướng sang phải
-🧎🏻‍♀	người phụ nữ quỳ màu da sáng
-🧎🏻‍♀‍➡	người phụ nữ quỳ màu da sáng hướng sang phải
-🧎🏻‍♂	người đàn ông quỳ màu da sáng
-🧎🏻‍♂‍➡	người đàn ông quỳ màu da sáng hướng sang phải
+🧎🏻➡	người quỳ màu da sáng hướng sang phải
+🧎🏻♀	người phụ nữ quỳ màu da sáng
+🧎🏻♀➡	người phụ nữ quỳ màu da sáng hướng sang phải
+🧎🏻♂	người đàn ông quỳ màu da sáng
+🧎🏻♂➡	người đàn ông quỳ màu da sáng hướng sang phải
 🧎🏼	người quỳ màu da sáng trung bình
-🧎🏼‍➡	người quỳ màu da sáng trung bình hướng sang phải
-🧎🏼‍♀	người phụ nữ quỳ màu da sáng trung bình
-🧎🏼‍♀‍➡	người phụ nữ quỳ màu da sáng trung bình hướng sang phải
-🧎🏼‍♂	người đàn ông quỳ màu da sáng trung bình
-🧎🏼‍♂‍➡	người đàn ông quỳ màu da sáng trung bình hướng sang phải
+🧎🏼➡	người quỳ màu da sáng trung bình hướng sang phải
+🧎🏼♀	người phụ nữ quỳ màu da sáng trung bình
+🧎🏼♀➡	người phụ nữ quỳ màu da sáng trung bình hướng sang phải
+🧎🏼♂	người đàn ông quỳ màu da sáng trung bình
+🧎🏼♂➡	người đàn ông quỳ màu da sáng trung bình hướng sang phải
 🧎🏽	người quỳ màu da trung bình
-🧎🏽‍➡	người quỳ màu da trung bình hướng sang phải
-🧎🏽‍♀	người phụ nữ quỳ màu da trung bình
-🧎🏽‍♀‍➡	người phụ nữ quỳ màu da trung bình hướng sang phải
-🧎🏽‍♂	người đàn ông quỳ màu da trung bình
-🧎🏽‍♂‍➡	người đàn ông quỳ màu da trung bình hướng sang phải
+🧎🏽➡	người quỳ màu da trung bình hướng sang phải
+🧎🏽♀	người phụ nữ quỳ màu da trung bình
+🧎🏽♀➡	người phụ nữ quỳ màu da trung bình hướng sang phải
+🧎🏽♂	người đàn ông quỳ màu da trung bình
+🧎🏽♂➡	người đàn ông quỳ màu da trung bình hướng sang phải
 🧎🏾	người quỳ màu da tối trung bình
-🧎🏾‍➡	người quỳ màu da tối trung bình hướng sang phải
-🧎🏾‍♀	người phụ nữ quỳ màu da tối trung bình
-🧎🏾‍♀‍➡	người phụ nữ quỳ màu da tối trung bình hướng sang phải
-🧎🏾‍♂	người đàn ông quỳ màu da tối trung bình
-🧎🏾‍♂‍➡	người đàn ông quỳ màu da tối trung bình hướng sang phải
+🧎🏾➡	người quỳ màu da tối trung bình hướng sang phải
+🧎🏾♀	người phụ nữ quỳ màu da tối trung bình
+🧎🏾♀➡	người phụ nữ quỳ màu da tối trung bình hướng sang phải
+🧎🏾♂	người đàn ông quỳ màu da tối trung bình
+🧎🏾♂➡	người đàn ông quỳ màu da tối trung bình hướng sang phải
 🧎🏿	người quỳ màu da tối
-🧎🏿‍➡	người quỳ màu da tối hướng sang phải
-🧎🏿‍♀	người phụ nữ quỳ màu da tối
-🧎🏿‍♀‍➡	người phụ nữ quỳ màu da tối hướng sang phải
-🧎🏿‍♂	người đàn ông quỳ màu da tối
-🧎🏿‍♂‍➡	người đàn ông quỳ màu da tối hướng sang phải
+🧎🏿➡	người quỳ màu da tối hướng sang phải
+🧎🏿♀	người phụ nữ quỳ màu da tối
+🧎🏿♀➡	người phụ nữ quỳ màu da tối hướng sang phải
+🧎🏿♂	người đàn ông quỳ màu da tối
+🧎🏿♂➡	người đàn ông quỳ màu da tối hướng sang phải
 🧏	người khiếm thính
-🧏‍♀	người phụ nữ khiếm thính
-🧏‍♂	người đàn ông khiếm thính
+🧏♀	người phụ nữ khiếm thính
+🧏♂	người đàn ông khiếm thính
 🧏🏻	người khiếm thính màu da sáng
-🧏🏻‍♀	người phụ nữ khiếm thính màu da sáng
-🧏🏻‍♂	người đàn ông khiếm thính màu da sáng
+🧏🏻♀	người phụ nữ khiếm thính màu da sáng
+🧏🏻♂	người đàn ông khiếm thính màu da sáng
 🧏🏼	người khiếm thính màu da sáng trung bình
-🧏🏼‍♀	người phụ nữ khiếm thính màu da sáng trung bình
-🧏🏼‍♂	người đàn ông khiếm thính màu da sáng trung bình
+🧏🏼♀	người phụ nữ khiếm thính màu da sáng trung bình
+🧏🏼♂	người đàn ông khiếm thính màu da sáng trung bình
 🧏🏽	người khiếm thính màu da trung bình
-🧏🏽‍♀	người phụ nữ khiếm thính màu da trung bình
-🧏🏽‍♂	người đàn ông khiếm thính màu da trung bình
+🧏🏽♀	người phụ nữ khiếm thính màu da trung bình
+🧏🏽♂	người đàn ông khiếm thính màu da trung bình
 🧏🏾	người khiếm thính màu da tối trung bình
-🧏🏾‍♀	người phụ nữ khiếm thính màu da tối trung bình
-🧏🏾‍♂	người đàn ông khiếm thính màu da tối trung bình
+🧏🏾♀	người phụ nữ khiếm thính màu da tối trung bình
+🧏🏾♂	người đàn ông khiếm thính màu da tối trung bình
 🧏🏿	người khiếm thính màu da tối
-🧏🏿‍♀	người phụ nữ khiếm thính màu da tối
-🧏🏿‍♂	người đàn ông khiếm thính màu da tối
+🧏🏿♀	người phụ nữ khiếm thính màu da tối
+🧏🏿♂	người đàn ông khiếm thính màu da tối
 🧐	mặt với kính một mắt
 🧑	người
-🧑‍✈	phi công
-🧑‍⚕	nhân viên y tế
-🧑‍⚖	thẩm phán
-🧑‍🌾	nông dân
-🧑‍🍳	đầu bếp
-🧑‍🍼	người cho em bé bú
-🧑‍🎄	bà già Noel
-🧑‍🎓	sinh viên
-🧑‍🎤	ca sĩ
-🧑‍🎨	họa sĩ
-🧑‍🏫	giáo viên
-🧑‍🏭	công nhân nhà máy
+🧑✈	phi công
+🧑⚕	nhân viên y tế
+🧑⚖	thẩm phán
+🧑🌾	nông dân
+🧑🍳	đầu bếp
+🧑🍼	người cho em bé bú
+🧑🎄	bà già Noel
+🧑🎓	sinh viên
+🧑🎤	ca sĩ
+🧑🎨	họa sĩ
+🧑🏫	giáo viên
+🧑🏭	công nhân nhà máy
 🧑🏻	người màu da sáng
-🧑🏻‍✈	phi công màu da sáng
-🧑🏻‍❤‍💋‍🧑🏼	nụ hôn người người màu da sáng màu da sáng trung bình
-🧑🏻‍❤‍💋‍🧑🏽	nụ hôn người người màu da sáng màu da trung bình
-🧑🏻‍❤‍💋‍🧑🏾	nụ hôn người người màu da sáng màu da tối trung bình
-🧑🏻‍❤‍💋‍🧑🏿	nụ hôn người người màu da sáng màu da tối
-🧑🏻‍❤‍🧑🏼	cặp đôi với trái tim người người màu da sáng màu da sáng trung bình
-🧑🏻‍❤‍🧑🏽	cặp đôi với trái tim người người màu da sáng màu da trung bình
-🧑🏻‍❤‍🧑🏾	cặp đôi với trái tim người người màu da sáng màu da tối trung bình
-🧑🏻‍❤‍🧑🏿	cặp đôi với trái tim người người màu da sáng màu da tối
-🧑🏻‍⚕	nhân viên y tế màu da sáng
-🧑🏻‍⚖	thẩm phán màu da sáng
-🧑🏻‍🌾	nông dân màu da sáng
-🧑🏻‍🍳	đầu bếp màu da sáng
-🧑🏻‍🍼	người cho em bé bú màu da sáng
-🧑🏻‍🎄	bà già Noel màu da sáng
-🧑🏻‍🎓	sinh viên màu da sáng
-🧑🏻‍🎤	ca sĩ màu da sáng
-🧑🏻‍🎨	họa sĩ màu da sáng
-🧑🏻‍🏫	giáo viên màu da sáng
-🧑🏻‍🏭	công nhân nhà máy màu da sáng
-🧑🏻‍🐰‍🧑🏼	những người đeo tai thỏ màu da sáng màu da sáng trung bình
-🧑🏻‍🐰‍🧑🏽	những người đeo tai thỏ màu da sáng màu da trung bình
-🧑🏻‍🐰‍🧑🏾	những người đeo tai thỏ màu da sáng màu da tối trung bình
-🧑🏻‍🐰‍🧑🏿	những người đeo tai thỏ màu da sáng màu da tối
-🧑🏻‍💻	kỹ sư công nghệ màu da sáng
-🧑🏻‍💼	nhân viên văn phòng màu da sáng
-🧑🏻‍🔧	thợ máy màu da sáng
-🧑🏻‍🔬	nhà khoa học màu da sáng
-🧑🏻‍🚀	phi hành gia màu da sáng
-🧑🏻‍🚒	lính cứu hỏa màu da sáng
-🧑🏻‍🤝‍🧑🏻	hai người nắm tay màu da sáng
-🧑🏻‍🤝‍🧑🏼	hai người nắm tay màu da sáng màu da sáng trung bình
-🧑🏻‍🤝‍🧑🏽	hai người nắm tay màu da sáng màu da trung bình
-🧑🏻‍🤝‍🧑🏾	hai người nắm tay màu da sáng màu da tối trung bình
-🧑🏻‍🤝‍🧑🏿	hai người nắm tay màu da sáng màu da tối
-🧑🏻‍🦯	người với gậy dò đường màu da sáng
-🧑🏻‍🦯‍➡	người với gậy dò đường màu da sáng hướng sang phải
-🧑🏻‍🦰	người màu da sáng tóc đỏ
-🧑🏻‍🦱	người màu da sáng tóc xoăn
-🧑🏻‍🦲	người màu da sáng hói
-🧑🏻‍🦳	người màu da sáng tóc trắng
-🧑🏻‍🦼	người trên xe lăn điện màu da sáng
-🧑🏻‍🦼‍➡	người trên xe lăn điện màu da sáng hướng sang phải
-🧑🏻‍🦽	người trên xe lăn tay màu da sáng
-🧑🏻‍🦽‍➡	người trên xe lăn tay màu da sáng hướng sang phải
-🧑🏻‍🩰	vũ công ba lê màu da sáng
-🧑🏻‍🫯‍🧑🏼	người chơi vật màu da sáng màu da sáng trung bình
-🧑🏻‍🫯‍🧑🏽	người chơi vật màu da sáng màu da trung bình
-🧑🏻‍🫯‍🧑🏾	người chơi vật màu da sáng màu da tối trung bình
-🧑🏻‍🫯‍🧑🏿	người chơi vật màu da sáng màu da tối
+🧑🏻✈	phi công màu da sáng
+🧑🏻❤💋🧑🏼	nụ hôn người người màu da sáng màu da sáng trung bình
+🧑🏻❤💋🧑🏽	nụ hôn người người màu da sáng màu da trung bình
+🧑🏻❤💋🧑🏾	nụ hôn người người màu da sáng màu da tối trung bình
+🧑🏻❤💋🧑🏿	nụ hôn người người màu da sáng màu da tối
+🧑🏻❤🧑🏼	cặp đôi với trái tim người người màu da sáng màu da sáng trung bình
+🧑🏻❤🧑🏽	cặp đôi với trái tim người người màu da sáng màu da trung bình
+🧑🏻❤🧑🏾	cặp đôi với trái tim người người màu da sáng màu da tối trung bình
+🧑🏻❤🧑🏿	cặp đôi với trái tim người người màu da sáng màu da tối
+🧑🏻⚕	nhân viên y tế màu da sáng
+🧑🏻⚖	thẩm phán màu da sáng
+🧑🏻🌾	nông dân màu da sáng
+🧑🏻🍳	đầu bếp màu da sáng
+🧑🏻🍼	người cho em bé bú màu da sáng
+🧑🏻🎄	bà già Noel màu da sáng
+🧑🏻🎓	sinh viên màu da sáng
+🧑🏻🎤	ca sĩ màu da sáng
+🧑🏻🎨	họa sĩ màu da sáng
+🧑🏻🏫	giáo viên màu da sáng
+🧑🏻🏭	công nhân nhà máy màu da sáng
+🧑🏻🐰🧑🏼	những người đeo tai thỏ màu da sáng màu da sáng trung bình
+🧑🏻🐰🧑🏽	những người đeo tai thỏ màu da sáng màu da trung bình
+🧑🏻🐰🧑🏾	những người đeo tai thỏ màu da sáng màu da tối trung bình
+🧑🏻🐰🧑🏿	những người đeo tai thỏ màu da sáng màu da tối
+🧑🏻💻	kỹ sư công nghệ màu da sáng
+🧑🏻💼	nhân viên văn phòng màu da sáng
+🧑🏻🔧	thợ máy màu da sáng
+🧑🏻🔬	nhà khoa học màu da sáng
+🧑🏻🚀	phi hành gia màu da sáng
+🧑🏻🚒	lính cứu hỏa màu da sáng
+🧑🏻🤝🧑🏻	hai người nắm tay màu da sáng
+🧑🏻🤝🧑🏼	hai người nắm tay màu da sáng màu da sáng trung bình
+🧑🏻🤝🧑🏽	hai người nắm tay màu da sáng màu da trung bình
+🧑🏻🤝🧑🏾	hai người nắm tay màu da sáng màu da tối trung bình
+🧑🏻🤝🧑🏿	hai người nắm tay màu da sáng màu da tối
+🧑🏻🦯	người với gậy dò đường màu da sáng
+🧑🏻🦯➡	người với gậy dò đường màu da sáng hướng sang phải
+🧑🏻🦰	người màu da sáng tóc đỏ
+🧑🏻🦱	người màu da sáng tóc xoăn
+🧑🏻🦲	người màu da sáng hói
+🧑🏻🦳	người màu da sáng tóc trắng
+🧑🏻🦼	người trên xe lăn điện màu da sáng
+🧑🏻🦼➡	người trên xe lăn điện màu da sáng hướng sang phải
+🧑🏻🦽	người trên xe lăn tay màu da sáng
+🧑🏻🦽➡	người trên xe lăn tay màu da sáng hướng sang phải
+🧑🏻🩰	vũ công ba lê màu da sáng
+🧑🏻🫯🧑🏼	người chơi vật màu da sáng màu da sáng trung bình
+🧑🏻🫯🧑🏽	người chơi vật màu da sáng màu da trung bình
+🧑🏻🫯🧑🏾	người chơi vật màu da sáng màu da tối trung bình
+🧑🏻🫯🧑🏿	người chơi vật màu da sáng màu da tối
 🧑🏼	người màu da sáng trung bình
-🧑🏼‍✈	phi công màu da sáng trung bình
-🧑🏼‍❤‍💋‍🧑🏻	nụ hôn người người màu da sáng trung bình màu da sáng
-🧑🏼‍❤‍💋‍🧑🏽	nụ hôn người người màu da sáng trung bình màu da trung bình
-🧑🏼‍❤‍💋‍🧑🏾	nụ hôn người người màu da sáng trung bình màu da tối trung bình
-🧑🏼‍❤‍💋‍🧑🏿	nụ hôn người người màu da sáng trung bình màu da tối
-🧑🏼‍❤‍🧑🏻	cặp đôi với trái tim người người màu da sáng trung bình màu da sáng
-🧑🏼‍❤‍🧑🏽	cặp đôi với trái tim người người màu da sáng trung bình màu da trung bình
-🧑🏼‍❤‍🧑🏾	cặp đôi với trái tim người người màu da sáng trung bình màu da tối trung bình
-🧑🏼‍❤‍🧑🏿	cặp đôi với trái tim người người màu da sáng trung bình màu da tối
-🧑🏼‍⚕	nhân viên y tế màu da sáng trung bình
-🧑🏼‍⚖	thẩm phán màu da sáng trung bình
-🧑🏼‍🌾	nông dân màu da sáng trung bình
-🧑🏼‍🍳	đầu bếp màu da sáng trung bình
-🧑🏼‍🍼	người cho em bé bú màu da sáng trung bình
-🧑🏼‍🎄	bà già Noel màu da sáng trung bình
-🧑🏼‍🎓	sinh viên màu da sáng trung bình
-🧑🏼‍🎤	ca sĩ màu da sáng trung bình
-🧑🏼‍🎨	họa sĩ màu da sáng trung bình
-🧑🏼‍🏫	giáo viên màu da sáng trung bình
-🧑🏼‍🏭	công nhân nhà máy màu da sáng trung bình
-🧑🏼‍🐰‍🧑🏻	những người đeo tai thỏ màu da sáng trung bình màu da sáng
-🧑🏼‍🐰‍🧑🏽	những người đeo tai thỏ màu da sáng trung bình màu da trung bình
-🧑🏼‍🐰‍🧑🏾	những người đeo tai thỏ màu da sáng trung bình màu da tối trung bình
-🧑🏼‍🐰‍🧑🏿	những người đeo tai thỏ màu da sáng trung bình màu da tối
-🧑🏼‍💻	kỹ sư công nghệ màu da sáng trung bình
-🧑🏼‍💼	nhân viên văn phòng màu da sáng trung bình
-🧑🏼‍🔧	thợ máy màu da sáng trung bình
-🧑🏼‍🔬	nhà khoa học màu da sáng trung bình
-🧑🏼‍🚀	phi hành gia màu da sáng trung bình
-🧑🏼‍🚒	lính cứu hỏa màu da sáng trung bình
-🧑🏼‍🤝‍🧑🏻	hai người nắm tay màu da sáng trung bình màu da sáng
-🧑🏼‍🤝‍🧑🏼	hai người nắm tay màu da sáng trung bình
-🧑🏼‍🤝‍🧑🏽	hai người nắm tay màu da sáng trung bình màu da trung bình
-🧑🏼‍🤝‍🧑🏾	hai người nắm tay màu da sáng trung bình màu da tối trung bình
-🧑🏼‍🤝‍🧑🏿	hai người nắm tay màu da sáng trung bình màu da tối
-🧑🏼‍🦯	người với gậy dò đường màu da sáng trung bình
-🧑🏼‍🦯‍➡	người với gậy dò đường màu da sáng trung bình hướng sang phải
-🧑🏼‍🦰	người màu da sáng trung bình tóc đỏ
-🧑🏼‍🦱	người màu da sáng trung bình tóc xoăn
-🧑🏼‍🦲	người màu da sáng trung bình hói
-🧑🏼‍🦳	người màu da sáng trung bình tóc trắng
-🧑🏼‍🦼	người trên xe lăn điện màu da sáng trung bình
-🧑🏼‍🦼‍➡	người trên xe lăn điện màu da sáng trung bình hướng sang phải
-🧑🏼‍🦽	người trên xe lăn tay màu da sáng trung bình
-🧑🏼‍🦽‍➡	người trên xe lăn tay màu da sáng trung bình hướng sang phải
-🧑🏼‍🩰	vũ công ba lê màu da sáng trung bình
-🧑🏼‍🫯‍🧑🏻	người chơi vật màu da sáng trung bình màu da sáng
-🧑🏼‍🫯‍🧑🏽	người chơi vật màu da sáng trung bình màu da trung bình
-🧑🏼‍🫯‍🧑🏾	người chơi vật màu da sáng trung bình màu da tối trung bình
-🧑🏼‍🫯‍🧑🏿	người chơi vật màu da sáng trung bình màu da tối
+🧑🏼✈	phi công màu da sáng trung bình
+🧑🏼❤💋🧑🏻	nụ hôn người người màu da sáng trung bình màu da sáng
+🧑🏼❤💋🧑🏽	nụ hôn người người màu da sáng trung bình màu da trung bình
+🧑🏼❤💋🧑🏾	nụ hôn người người màu da sáng trung bình màu da tối trung bình
+🧑🏼❤💋🧑🏿	nụ hôn người người màu da sáng trung bình màu da tối
+🧑🏼❤🧑🏻	cặp đôi với trái tim người người màu da sáng trung bình màu da sáng
+🧑🏼❤🧑🏽	cặp đôi với trái tim người người màu da sáng trung bình màu da trung bình
+🧑🏼❤🧑🏾	cặp đôi với trái tim người người màu da sáng trung bình màu da tối trung bình
+🧑🏼❤🧑🏿	cặp đôi với trái tim người người màu da sáng trung bình màu da tối
+🧑🏼⚕	nhân viên y tế màu da sáng trung bình
+🧑🏼⚖	thẩm phán màu da sáng trung bình
+🧑🏼🌾	nông dân màu da sáng trung bình
+🧑🏼🍳	đầu bếp màu da sáng trung bình
+🧑🏼🍼	người cho em bé bú màu da sáng trung bình
+🧑🏼🎄	bà già Noel màu da sáng trung bình
+🧑🏼🎓	sinh viên màu da sáng trung bình
+🧑🏼🎤	ca sĩ màu da sáng trung bình
+🧑🏼🎨	họa sĩ màu da sáng trung bình
+🧑🏼🏫	giáo viên màu da sáng trung bình
+🧑🏼🏭	công nhân nhà máy màu da sáng trung bình
+🧑🏼🐰🧑🏻	những người đeo tai thỏ màu da sáng trung bình màu da sáng
+🧑🏼🐰🧑🏽	những người đeo tai thỏ màu da sáng trung bình màu da trung bình
+🧑🏼🐰🧑🏾	những người đeo tai thỏ màu da sáng trung bình màu da tối trung bình
+🧑🏼🐰🧑🏿	những người đeo tai thỏ màu da sáng trung bình màu da tối
+🧑🏼💻	kỹ sư công nghệ màu da sáng trung bình
+🧑🏼💼	nhân viên văn phòng màu da sáng trung bình
+🧑🏼🔧	thợ máy màu da sáng trung bình
+🧑🏼🔬	nhà khoa học màu da sáng trung bình
+🧑🏼🚀	phi hành gia màu da sáng trung bình
+🧑🏼🚒	lính cứu hỏa màu da sáng trung bình
+🧑🏼🤝🧑🏻	hai người nắm tay màu da sáng trung bình màu da sáng
+🧑🏼🤝🧑🏼	hai người nắm tay màu da sáng trung bình
+🧑🏼🤝🧑🏽	hai người nắm tay màu da sáng trung bình màu da trung bình
+🧑🏼🤝🧑🏾	hai người nắm tay màu da sáng trung bình màu da tối trung bình
+🧑🏼🤝🧑🏿	hai người nắm tay màu da sáng trung bình màu da tối
+🧑🏼🦯	người với gậy dò đường màu da sáng trung bình
+🧑🏼🦯➡	người với gậy dò đường màu da sáng trung bình hướng sang phải
+🧑🏼🦰	người màu da sáng trung bình tóc đỏ
+🧑🏼🦱	người màu da sáng trung bình tóc xoăn
+🧑🏼🦲	người màu da sáng trung bình hói
+🧑🏼🦳	người màu da sáng trung bình tóc trắng
+🧑🏼🦼	người trên xe lăn điện màu da sáng trung bình
+🧑🏼🦼➡	người trên xe lăn điện màu da sáng trung bình hướng sang phải
+🧑🏼🦽	người trên xe lăn tay màu da sáng trung bình
+🧑🏼🦽➡	người trên xe lăn tay màu da sáng trung bình hướng sang phải
+🧑🏼🩰	vũ công ba lê màu da sáng trung bình
+🧑🏼🫯🧑🏻	người chơi vật màu da sáng trung bình màu da sáng
+🧑🏼🫯🧑🏽	người chơi vật màu da sáng trung bình màu da trung bình
+🧑🏼🫯🧑🏾	người chơi vật màu da sáng trung bình màu da tối trung bình
+🧑🏼🫯🧑🏿	người chơi vật màu da sáng trung bình màu da tối
 🧑🏽	người màu da trung bình
-🧑🏽‍✈	phi công màu da trung bình
-🧑🏽‍❤‍💋‍🧑🏻	nụ hôn người người màu da trung bình màu da sáng
-🧑🏽‍❤‍💋‍🧑🏼	nụ hôn người người màu da trung bình màu da sáng trung bình
-🧑🏽‍❤‍💋‍🧑🏾	nụ hôn người người màu da trung bình màu da tối trung bình
-🧑🏽‍❤‍💋‍🧑🏿	nụ hôn người người màu da trung bình màu da tối
-🧑🏽‍❤‍🧑🏻	cặp đôi với trái tim người người màu da trung bình màu da sáng
-🧑🏽‍❤‍🧑🏼	cặp đôi với trái tim người người màu da trung bình màu da sáng trung bình
-🧑🏽‍❤‍🧑🏾	cặp đôi với trái tim người người màu da trung bình màu da tối trung bình
-🧑🏽‍❤‍🧑🏿	cặp đôi với trái tim người người màu da trung bình màu da tối
-🧑🏽‍⚕	nhân viên y tế màu da trung bình
-🧑🏽‍⚖	thẩm phán màu da trung bình
-🧑🏽‍🌾	nông dân màu da trung bình
-🧑🏽‍🍳	đầu bếp màu da trung bình
-🧑🏽‍🍼	người cho em bé bú màu da trung bình
-🧑🏽‍🎄	bà già Noel màu da trung bình
-🧑🏽‍🎓	sinh viên màu da trung bình
-🧑🏽‍🎤	ca sĩ màu da trung bình
-🧑🏽‍🎨	họa sĩ màu da trung bình
-🧑🏽‍🏫	giáo viên màu da trung bình
-🧑🏽‍🏭	công nhân nhà máy màu da trung bình
-🧑🏽‍🐰‍🧑🏻	những người đeo tai thỏ màu da trung bình màu da sáng
-🧑🏽‍🐰‍🧑🏼	những người đeo tai thỏ màu da trung bình màu da sáng trung bình
-🧑🏽‍🐰‍🧑🏾	những người đeo tai thỏ màu da trung bình màu da tối trung bình
-🧑🏽‍🐰‍🧑🏿	những người đeo tai thỏ màu da trung bình màu da tối
-🧑🏽‍💻	kỹ sư công nghệ màu da trung bình
-🧑🏽‍💼	nhân viên văn phòng màu da trung bình
-🧑🏽‍🔧	thợ máy màu da trung bình
-🧑🏽‍🔬	nhà khoa học màu da trung bình
-🧑🏽‍🚀	phi hành gia màu da trung bình
-🧑🏽‍🚒	lính cứu hỏa màu da trung bình
-🧑🏽‍🤝‍🧑🏻	hai người nắm tay màu da trung bình màu da sáng
-🧑🏽‍🤝‍🧑🏼	hai người nắm tay màu da trung bình màu da sáng trung bình
-🧑🏽‍🤝‍🧑🏽	hai người nắm tay màu da trung bình
-🧑🏽‍🤝‍🧑🏾	hai người nắm tay màu da trung bình màu da tối trung bình
-🧑🏽‍🤝‍🧑🏿	hai người nắm tay màu da trung bình màu da tối
-🧑🏽‍🦯	người với gậy dò đường màu da trung bình
-🧑🏽‍🦯‍➡	người với gậy dò đường màu da trung bình hướng sang phải
-🧑🏽‍🦰	người màu da trung bình tóc đỏ
-🧑🏽‍🦱	người màu da trung bình tóc xoăn
-🧑🏽‍🦲	người màu da trung bình hói
-🧑🏽‍🦳	người màu da trung bình tóc trắng
-🧑🏽‍🦼	người trên xe lăn điện màu da trung bình
-🧑🏽‍🦼‍➡	người trên xe lăn điện màu da trung bình hướng sang phải
-🧑🏽‍🦽	người trên xe lăn tay màu da trung bình
-🧑🏽‍🦽‍➡	người trên xe lăn tay màu da trung bình hướng sang phải
-🧑🏽‍🩰	vũ công ba lê màu da trung bình
-🧑🏽‍🫯‍🧑🏻	người chơi vật màu da trung bình màu da sáng
-🧑🏽‍🫯‍🧑🏼	người chơi vật màu da trung bình màu da sáng trung bình
-🧑🏽‍🫯‍🧑🏾	người chơi vật màu da trung bình màu da tối trung bình
-🧑🏽‍🫯‍🧑🏿	người chơi vật màu da trung bình màu da tối
+🧑🏽✈	phi công màu da trung bình
+🧑🏽❤💋🧑🏻	nụ hôn người người màu da trung bình màu da sáng
+🧑🏽❤💋🧑🏼	nụ hôn người người màu da trung bình màu da sáng trung bình
+🧑🏽❤💋🧑🏾	nụ hôn người người màu da trung bình màu da tối trung bình
+🧑🏽❤💋🧑🏿	nụ hôn người người màu da trung bình màu da tối
+🧑🏽❤🧑🏻	cặp đôi với trái tim người người màu da trung bình màu da sáng
+🧑🏽❤🧑🏼	cặp đôi với trái tim người người màu da trung bình màu da sáng trung bình
+🧑🏽❤🧑🏾	cặp đôi với trái tim người người màu da trung bình màu da tối trung bình
+🧑🏽❤🧑🏿	cặp đôi với trái tim người người màu da trung bình màu da tối
+🧑🏽⚕	nhân viên y tế màu da trung bình
+🧑🏽⚖	thẩm phán màu da trung bình
+🧑🏽🌾	nông dân màu da trung bình
+🧑🏽🍳	đầu bếp màu da trung bình
+🧑🏽🍼	người cho em bé bú màu da trung bình
+🧑🏽🎄	bà già Noel màu da trung bình
+🧑🏽🎓	sinh viên màu da trung bình
+🧑🏽🎤	ca sĩ màu da trung bình
+🧑🏽🎨	họa sĩ màu da trung bình
+🧑🏽🏫	giáo viên màu da trung bình
+🧑🏽🏭	công nhân nhà máy màu da trung bình
+🧑🏽🐰🧑🏻	những người đeo tai thỏ màu da trung bình màu da sáng
+🧑🏽🐰🧑🏼	những người đeo tai thỏ màu da trung bình màu da sáng trung bình
+🧑🏽🐰🧑🏾	những người đeo tai thỏ màu da trung bình màu da tối trung bình
+🧑🏽🐰🧑🏿	những người đeo tai thỏ màu da trung bình màu da tối
+🧑🏽💻	kỹ sư công nghệ màu da trung bình
+🧑🏽💼	nhân viên văn phòng màu da trung bình
+🧑🏽🔧	thợ máy màu da trung bình
+🧑🏽🔬	nhà khoa học màu da trung bình
+🧑🏽🚀	phi hành gia màu da trung bình
+🧑🏽🚒	lính cứu hỏa màu da trung bình
+🧑🏽🤝🧑🏻	hai người nắm tay màu da trung bình màu da sáng
+🧑🏽🤝🧑🏼	hai người nắm tay màu da trung bình màu da sáng trung bình
+🧑🏽🤝🧑🏽	hai người nắm tay màu da trung bình
+🧑🏽🤝🧑🏾	hai người nắm tay màu da trung bình màu da tối trung bình
+🧑🏽🤝🧑🏿	hai người nắm tay màu da trung bình màu da tối
+🧑🏽🦯	người với gậy dò đường màu da trung bình
+🧑🏽🦯➡	người với gậy dò đường màu da trung bình hướng sang phải
+🧑🏽🦰	người màu da trung bình tóc đỏ
+🧑🏽🦱	người màu da trung bình tóc xoăn
+🧑🏽🦲	người màu da trung bình hói
+🧑🏽🦳	người màu da trung bình tóc trắng
+🧑🏽🦼	người trên xe lăn điện màu da trung bình
+🧑🏽🦼➡	người trên xe lăn điện màu da trung bình hướng sang phải
+🧑🏽🦽	người trên xe lăn tay màu da trung bình
+🧑🏽🦽➡	người trên xe lăn tay màu da trung bình hướng sang phải
+🧑🏽🩰	vũ công ba lê màu da trung bình
+🧑🏽🫯🧑🏻	người chơi vật màu da trung bình màu da sáng
+🧑🏽🫯🧑🏼	người chơi vật màu da trung bình màu da sáng trung bình
+🧑🏽🫯🧑🏾	người chơi vật màu da trung bình màu da tối trung bình
+🧑🏽🫯🧑🏿	người chơi vật màu da trung bình màu da tối
 🧑🏾	người màu da tối trung bình
-🧑🏾‍✈	phi công màu da tối trung bình
-🧑🏾‍❤‍💋‍🧑🏻	nụ hôn người người màu da tối trung bình màu da sáng
-🧑🏾‍❤‍💋‍🧑🏼	nụ hôn người người màu da tối trung bình màu da sáng trung bình
-🧑🏾‍❤‍💋‍🧑🏽	nụ hôn người người màu da tối trung bình màu da trung bình
-🧑🏾‍❤‍💋‍🧑🏿	nụ hôn người người màu da tối trung bình màu da tối
-🧑🏾‍❤‍🧑🏻	cặp đôi với trái tim người người màu da tối trung bình màu da sáng
-🧑🏾‍❤‍🧑🏼	cặp đôi với trái tim người người màu da tối trung bình màu da sáng trung bình
-🧑🏾‍❤‍🧑🏽	cặp đôi với trái tim người người màu da tối trung bình màu da trung bình
-🧑🏾‍❤‍🧑🏿	cặp đôi với trái tim người người màu da tối trung bình màu da tối
-🧑🏾‍⚕	nhân viên y tế màu da tối trung bình
-🧑🏾‍⚖	thẩm phán màu da tối trung bình
-🧑🏾‍🌾	nông dân màu da tối trung bình
-🧑🏾‍🍳	đầu bếp màu da tối trung bình
-🧑🏾‍🍼	người cho em bé bú màu da tối trung bình
-🧑🏾‍🎄	bà già Noel màu da tối trung bình
-🧑🏾‍🎓	sinh viên màu da tối trung bình
-🧑🏾‍🎤	ca sĩ màu da tối trung bình
-🧑🏾‍🎨	họa sĩ màu da tối trung bình
-🧑🏾‍🏫	giáo viên màu da tối trung bình
-🧑🏾‍🏭	công nhân nhà máy màu da tối trung bình
-🧑🏾‍🐰‍🧑🏻	những người đeo tai thỏ màu da tối trung bình màu da sáng
-🧑🏾‍🐰‍🧑🏼	những người đeo tai thỏ màu da tối trung bình màu da sáng trung bình
-🧑🏾‍🐰‍🧑🏽	những người đeo tai thỏ màu da tối trung bình màu da trung bình
-🧑🏾‍🐰‍🧑🏿	những người đeo tai thỏ màu da tối trung bình màu da tối
-🧑🏾‍💻	kỹ sư công nghệ màu da tối trung bình
-🧑🏾‍💼	nhân viên văn phòng màu da tối trung bình
-🧑🏾‍🔧	thợ máy màu da tối trung bình
-🧑🏾‍🔬	nhà khoa học màu da tối trung bình
-🧑🏾‍🚀	phi hành gia màu da tối trung bình
-🧑🏾‍🚒	lính cứu hỏa màu da tối trung bình
-🧑🏾‍🤝‍🧑🏻	hai người nắm tay màu da tối trung bình màu da sáng
-🧑🏾‍🤝‍🧑🏼	hai người nắm tay màu da tối trung bình màu da sáng trung bình
-🧑🏾‍🤝‍🧑🏽	hai người nắm tay màu da tối trung bình màu da trung bình
-🧑🏾‍🤝‍🧑🏾	hai người nắm tay màu da tối trung bình
-🧑🏾‍🤝‍🧑🏿	hai người nắm tay màu da tối trung bình màu da tối
-🧑🏾‍🦯	người với gậy dò đường màu da tối trung bình
-🧑🏾‍🦯‍➡	người với gậy dò đường màu da tối trung bình hướng sang phải
-🧑🏾‍🦰	người màu da tối trung bình tóc đỏ
-🧑🏾‍🦱	người màu da tối trung bình tóc xoăn
-🧑🏾‍🦲	người màu da tối trung bình hói
-🧑🏾‍🦳	người màu da tối trung bình tóc trắng
-🧑🏾‍🦼	người trên xe lăn điện màu da tối trung bình
-🧑🏾‍🦼‍➡	người trên xe lăn điện màu da tối trung bình hướng sang phải
-🧑🏾‍🦽	người trên xe lăn tay màu da tối trung bình
-🧑🏾‍🦽‍➡	người trên xe lăn tay màu da tối trung bình hướng sang phải
-🧑🏾‍🩰	vũ công ba lê màu da tối trung bình
-🧑🏾‍🫯‍🧑🏻	người chơi vật màu da tối trung bình màu da sáng
-🧑🏾‍🫯‍🧑🏼	người chơi vật màu da tối trung bình màu da sáng trung bình
-🧑🏾‍🫯‍🧑🏽	người chơi vật màu da tối trung bình màu da trung bình
-🧑🏾‍🫯‍🧑🏿	người chơi vật màu da tối trung bình màu da tối
+🧑🏾✈	phi công màu da tối trung bình
+🧑🏾❤💋🧑🏻	nụ hôn người người màu da tối trung bình màu da sáng
+🧑🏾❤💋🧑🏼	nụ hôn người người màu da tối trung bình màu da sáng trung bình
+🧑🏾❤💋🧑🏽	nụ hôn người người màu da tối trung bình màu da trung bình
+🧑🏾❤💋🧑🏿	nụ hôn người người màu da tối trung bình màu da tối
+🧑🏾❤🧑🏻	cặp đôi với trái tim người người màu da tối trung bình màu da sáng
+🧑🏾❤🧑🏼	cặp đôi với trái tim người người màu da tối trung bình màu da sáng trung bình
+🧑🏾❤🧑🏽	cặp đôi với trái tim người người màu da tối trung bình màu da trung bình
+🧑🏾❤🧑🏿	cặp đôi với trái tim người người màu da tối trung bình màu da tối
+🧑🏾⚕	nhân viên y tế màu da tối trung bình
+🧑🏾⚖	thẩm phán màu da tối trung bình
+🧑🏾🌾	nông dân màu da tối trung bình
+🧑🏾🍳	đầu bếp màu da tối trung bình
+🧑🏾🍼	người cho em bé bú màu da tối trung bình
+🧑🏾🎄	bà già Noel màu da tối trung bình
+🧑🏾🎓	sinh viên màu da tối trung bình
+🧑🏾🎤	ca sĩ màu da tối trung bình
+🧑🏾🎨	họa sĩ màu da tối trung bình
+🧑🏾🏫	giáo viên màu da tối trung bình
+🧑🏾🏭	công nhân nhà máy màu da tối trung bình
+🧑🏾🐰🧑🏻	những người đeo tai thỏ màu da tối trung bình màu da sáng
+🧑🏾🐰🧑🏼	những người đeo tai thỏ màu da tối trung bình màu da sáng trung bình
+🧑🏾🐰🧑🏽	những người đeo tai thỏ màu da tối trung bình màu da trung bình
+🧑🏾🐰🧑🏿	những người đeo tai thỏ màu da tối trung bình màu da tối
+🧑🏾💻	kỹ sư công nghệ màu da tối trung bình
+🧑🏾💼	nhân viên văn phòng màu da tối trung bình
+🧑🏾🔧	thợ máy màu da tối trung bình
+🧑🏾🔬	nhà khoa học màu da tối trung bình
+🧑🏾🚀	phi hành gia màu da tối trung bình
+🧑🏾🚒	lính cứu hỏa màu da tối trung bình
+🧑🏾🤝🧑🏻	hai người nắm tay màu da tối trung bình màu da sáng
+🧑🏾🤝🧑🏼	hai người nắm tay màu da tối trung bình màu da sáng trung bình
+🧑🏾🤝🧑🏽	hai người nắm tay màu da tối trung bình màu da trung bình
+🧑🏾🤝🧑🏾	hai người nắm tay màu da tối trung bình
+🧑🏾🤝🧑🏿	hai người nắm tay màu da tối trung bình màu da tối
+🧑🏾🦯	người với gậy dò đường màu da tối trung bình
+🧑🏾🦯➡	người với gậy dò đường màu da tối trung bình hướng sang phải
+🧑🏾🦰	người màu da tối trung bình tóc đỏ
+🧑🏾🦱	người màu da tối trung bình tóc xoăn
+🧑🏾🦲	người màu da tối trung bình hói
+🧑🏾🦳	người màu da tối trung bình tóc trắng
+🧑🏾🦼	người trên xe lăn điện màu da tối trung bình
+🧑🏾🦼➡	người trên xe lăn điện màu da tối trung bình hướng sang phải
+🧑🏾🦽	người trên xe lăn tay màu da tối trung bình
+🧑🏾🦽➡	người trên xe lăn tay màu da tối trung bình hướng sang phải
+🧑🏾🩰	vũ công ba lê màu da tối trung bình
+🧑🏾🫯🧑🏻	người chơi vật màu da tối trung bình màu da sáng
+🧑🏾🫯🧑🏼	người chơi vật màu da tối trung bình màu da sáng trung bình
+🧑🏾🫯🧑🏽	người chơi vật màu da tối trung bình màu da trung bình
+🧑🏾🫯🧑🏿	người chơi vật màu da tối trung bình màu da tối
 🧑🏿	người màu da tối
-🧑🏿‍✈	phi công màu da tối
-🧑🏿‍❤‍💋‍🧑🏻	nụ hôn người người màu da tối màu da sáng
-🧑🏿‍❤‍💋‍🧑🏼	nụ hôn người người màu da tối màu da sáng trung bình
-🧑🏿‍❤‍💋‍🧑🏽	nụ hôn người người màu da tối màu da trung bình
-🧑🏿‍❤‍💋‍🧑🏾	nụ hôn người người màu da tối màu da tối trung bình
-🧑🏿‍❤‍🧑🏻	cặp đôi với trái tim người người màu da tối màu da sáng
-🧑🏿‍❤‍🧑🏼	cặp đôi với trái tim người người màu da tối màu da sáng trung bình
-🧑🏿‍❤‍🧑🏽	cặp đôi với trái tim người người màu da tối màu da trung bình
-🧑🏿‍❤‍🧑🏾	cặp đôi với trái tim người người màu da tối màu da tối trung bình
-🧑🏿‍⚕	nhân viên y tế màu da tối
-🧑🏿‍⚖	thẩm phán màu da tối
-🧑🏿‍🌾	nông dân màu da tối
-🧑🏿‍🍳	đầu bếp màu da tối
-🧑🏿‍🍼	người cho em bé bú màu da tối
-🧑🏿‍🎄	bà già Noel màu da tối
-🧑🏿‍🎓	sinh viên màu da tối
-🧑🏿‍🎤	ca sĩ màu da tối
-🧑🏿‍🎨	họa sĩ màu da tối
-🧑🏿‍🏫	giáo viên màu da tối
-🧑🏿‍🏭	công nhân nhà máy màu da tối
-🧑🏿‍🐰‍🧑🏻	những người đeo tai thỏ màu da tối màu da sáng
-🧑🏿‍🐰‍🧑🏼	những người đeo tai thỏ màu da tối màu da sáng trung bình
-🧑🏿‍🐰‍🧑🏽	những người đeo tai thỏ màu da tối màu da trung bình
-🧑🏿‍🐰‍🧑🏾	những người đeo tai thỏ màu da tối màu da tối trung bình
-🧑🏿‍💻	kỹ sư công nghệ màu da tối
-🧑🏿‍💼	nhân viên văn phòng màu da tối
-🧑🏿‍🔧	thợ máy màu da tối
-🧑🏿‍🔬	nhà khoa học màu da tối
-🧑🏿‍🚀	phi hành gia màu da tối
-🧑🏿‍🚒	lính cứu hỏa màu da tối
-🧑🏿‍🤝‍🧑🏻	hai người nắm tay màu da tối màu da sáng
-🧑🏿‍🤝‍🧑🏼	hai người nắm tay màu da tối màu da sáng trung bình
-🧑🏿‍🤝‍🧑🏽	hai người nắm tay màu da tối màu da trung bình
-🧑🏿‍🤝‍🧑🏾	hai người nắm tay màu da tối màu da tối trung bình
-🧑🏿‍🤝‍🧑🏿	hai người nắm tay màu da tối
-🧑🏿‍🦯	người với gậy dò đường màu da tối
-🧑🏿‍🦯‍➡	người với gậy dò đường màu da tối hướng sang phải
-🧑🏿‍🦰	người màu da tối tóc đỏ
-🧑🏿‍🦱	người màu da tối tóc xoăn
-🧑🏿‍🦲	người màu da tối hói
-🧑🏿‍🦳	người màu da tối tóc trắng
-🧑🏿‍🦼	người trên xe lăn điện màu da tối
-🧑🏿‍🦼‍➡	người trên xe lăn điện màu da tối hướng sang phải
-🧑🏿‍🦽	người trên xe lăn tay màu da tối
-🧑🏿‍🦽‍➡	người trên xe lăn tay màu da tối hướng sang phải
-🧑🏿‍🩰	vũ công ba lê màu da tối
-🧑🏿‍🫯‍🧑🏻	người chơi vật màu da tối màu da sáng
-🧑🏿‍🫯‍🧑🏼	người chơi vật màu da tối màu da sáng trung bình
-🧑🏿‍🫯‍🧑🏽	người chơi vật màu da tối màu da trung bình
-🧑🏿‍🫯‍🧑🏾	người chơi vật màu da tối màu da tối trung bình
-🧑‍💻	kỹ sư công nghệ
-🧑‍💼	nhân viên văn phòng
-🧑‍🔧	thợ máy
-🧑‍🔬	nhà khoa học
-🧑‍🚀	phi hành gia
-🧑‍🚒	lính cứu hỏa
-🧑‍🤝‍🧑	hai người nắm tay
-🧑‍🦯	người với gậy dò đường
-🧑‍🦯‍➡	người với gậy dò đường hướng sang phải
-🧑‍🦰	người tóc đỏ
-🧑‍🦱	người tóc xoăn
-🧑‍🦲	người hói
-🧑‍🦳	người tóc trắng
-🧑‍🦼	người trên xe lăn điện
-🧑‍🦼‍➡	người trên xe lăn điện hướng sang phải
-🧑‍🦽	người trên xe lăn tay
-🧑‍🦽‍➡	người trên xe lăn tay hướng sang phải
-🧑‍🧑‍🧒	gia đình người lớn người lớn trẻ em
-🧑‍🧑‍🧒‍🧒	gia đình người lớn người lớn trẻ em trẻ em
-🧑‍🧒	gia đình người lớn trẻ em
-🧑‍🧒‍🧒	gia đình người lớn trẻ em trẻ em
-🧑‍🩰	vũ công ba lê
+🧑🏿✈	phi công màu da tối
+🧑🏿❤💋🧑🏻	nụ hôn người người màu da tối màu da sáng
+🧑🏿❤💋🧑🏼	nụ hôn người người màu da tối màu da sáng trung bình
+🧑🏿❤💋🧑🏽	nụ hôn người người màu da tối màu da trung bình
+🧑🏿❤💋🧑🏾	nụ hôn người người màu da tối màu da tối trung bình
+🧑🏿❤🧑🏻	cặp đôi với trái tim người người màu da tối màu da sáng
+🧑🏿❤🧑🏼	cặp đôi với trái tim người người màu da tối màu da sáng trung bình
+🧑🏿❤🧑🏽	cặp đôi với trái tim người người màu da tối màu da trung bình
+🧑🏿❤🧑🏾	cặp đôi với trái tim người người màu da tối màu da tối trung bình
+🧑🏿⚕	nhân viên y tế màu da tối
+🧑🏿⚖	thẩm phán màu da tối
+🧑🏿🌾	nông dân màu da tối
+🧑🏿🍳	đầu bếp màu da tối
+🧑🏿🍼	người cho em bé bú màu da tối
+🧑🏿🎄	bà già Noel màu da tối
+🧑🏿🎓	sinh viên màu da tối
+🧑🏿🎤	ca sĩ màu da tối
+🧑🏿🎨	họa sĩ màu da tối
+🧑🏿🏫	giáo viên màu da tối
+🧑🏿🏭	công nhân nhà máy màu da tối
+🧑🏿🐰🧑🏻	những người đeo tai thỏ màu da tối màu da sáng
+🧑🏿🐰🧑🏼	những người đeo tai thỏ màu da tối màu da sáng trung bình
+🧑🏿🐰🧑🏽	những người đeo tai thỏ màu da tối màu da trung bình
+🧑🏿🐰🧑🏾	những người đeo tai thỏ màu da tối màu da tối trung bình
+🧑🏿💻	kỹ sư công nghệ màu da tối
+🧑🏿💼	nhân viên văn phòng màu da tối
+🧑🏿🔧	thợ máy màu da tối
+🧑🏿🔬	nhà khoa học màu da tối
+🧑🏿🚀	phi hành gia màu da tối
+🧑🏿🚒	lính cứu hỏa màu da tối
+🧑🏿🤝🧑🏻	hai người nắm tay màu da tối màu da sáng
+🧑🏿🤝🧑🏼	hai người nắm tay màu da tối màu da sáng trung bình
+🧑🏿🤝🧑🏽	hai người nắm tay màu da tối màu da trung bình
+🧑🏿🤝🧑🏾	hai người nắm tay màu da tối màu da tối trung bình
+🧑🏿🤝🧑🏿	hai người nắm tay màu da tối
+🧑🏿🦯	người với gậy dò đường màu da tối
+🧑🏿🦯➡	người với gậy dò đường màu da tối hướng sang phải
+🧑🏿🦰	người màu da tối tóc đỏ
+🧑🏿🦱	người màu da tối tóc xoăn
+🧑🏿🦲	người màu da tối hói
+🧑🏿🦳	người màu da tối tóc trắng
+🧑🏿🦼	người trên xe lăn điện màu da tối
+🧑🏿🦼➡	người trên xe lăn điện màu da tối hướng sang phải
+🧑🏿🦽	người trên xe lăn tay màu da tối
+🧑🏿🦽➡	người trên xe lăn tay màu da tối hướng sang phải
+🧑🏿🩰	vũ công ba lê màu da tối
+🧑🏿🫯🧑🏻	người chơi vật màu da tối màu da sáng
+🧑🏿🫯🧑🏼	người chơi vật màu da tối màu da sáng trung bình
+🧑🏿🫯🧑🏽	người chơi vật màu da tối màu da trung bình
+🧑🏿🫯🧑🏾	người chơi vật màu da tối màu da tối trung bình
+🧑💻	kỹ sư công nghệ
+🧑💼	nhân viên văn phòng
+🧑🔧	thợ máy
+🧑🔬	nhà khoa học
+🧑🚀	phi hành gia
+🧑🚒	lính cứu hỏa
+🧑🤝🧑	hai người nắm tay
+🧑🦯	người với gậy dò đường
+🧑🦯➡	người với gậy dò đường hướng sang phải
+🧑🦰	người tóc đỏ
+🧑🦱	người tóc xoăn
+🧑🦲	người hói
+🧑🦳	người tóc trắng
+🧑🦼	người trên xe lăn điện
+🧑🦼➡	người trên xe lăn điện hướng sang phải
+🧑🦽	người trên xe lăn tay
+🧑🦽➡	người trên xe lăn tay hướng sang phải
+🧑🧑🧒	gia đình người lớn người lớn trẻ em
+🧑🧑🧒🧒	gia đình người lớn người lớn trẻ em trẻ em
+🧑🧒	gia đình người lớn trẻ em
+🧑🧒🧒	gia đình người lớn trẻ em trẻ em
+🧑🩰	vũ công ba lê
 🧒	trẻ em
 🧒🏻	trẻ em màu da sáng
 🧒🏼	trẻ em màu da sáng trung bình
@@ -3804,23 +3805,23 @@ $textwords
 🧓🏾	người lớn tuổi màu da tối trung bình
 🧓🏿	người lớn tuổi màu da tối
 🧔	người có râu
-🧔‍♀	người phụ nữ có râu
-🧔‍♂	người đàn ông có râu
+🧔♀	người phụ nữ có râu
+🧔♂	người đàn ông có râu
 🧔🏻	người có râu màu da sáng
-🧔🏻‍♀	người phụ nữ có râu màu da sáng
-🧔🏻‍♂	người đàn ông có râu màu da sáng
+🧔🏻♀	người phụ nữ có râu màu da sáng
+🧔🏻♂	người đàn ông có râu màu da sáng
 🧔🏼	người có râu màu da sáng trung bình
-🧔🏼‍♀	người phụ nữ có râu màu da sáng trung bình
-🧔🏼‍♂	người đàn ông có râu màu da sáng trung bình
+🧔🏼♀	người phụ nữ có râu màu da sáng trung bình
+🧔🏼♂	người đàn ông có râu màu da sáng trung bình
 🧔🏽	người có râu màu da trung bình
-🧔🏽‍♀	người phụ nữ có râu màu da trung bình
-🧔🏽‍♂	người đàn ông có râu màu da trung bình
+🧔🏽♀	người phụ nữ có râu màu da trung bình
+🧔🏽♂	người đàn ông có râu màu da trung bình
 🧔🏾	người có râu màu da tối trung bình
-🧔🏾‍♀	người phụ nữ có râu màu da tối trung bình
-🧔🏾‍♂	người đàn ông có râu màu da tối trung bình
+🧔🏾♀	người phụ nữ có râu màu da tối trung bình
+🧔🏾♂	người đàn ông có râu màu da tối trung bình
 🧔🏿	người có râu màu da tối
-🧔🏿‍♀	người phụ nữ có râu màu da tối
-🧔🏿‍♂	người đàn ông có râu màu da tối
+🧔🏿♀	người phụ nữ có râu màu da tối
+🧔🏿♂	người đàn ông có râu màu da tối
 🧕	người phụ nữ quàng khăn trùm đầu
 🧕🏻	người phụ nữ quàng khăn trùm đầu màu da sáng
 🧕🏼	người phụ nữ quàng khăn trùm đầu màu da sáng trung bình
@@ -3828,155 +3829,155 @@ $textwords
 🧕🏾	người phụ nữ quàng khăn trùm đầu màu da tối trung bình
 🧕🏿	người phụ nữ quàng khăn trùm đầu màu da tối
 🧖	người ở trong phòng xông hơi
-🧖‍♀	người phụ nữ ở trong phòng xông hơi
-🧖‍♂	người đàn ông ở trong phòng xông hơi
+🧖♀	người phụ nữ ở trong phòng xông hơi
+🧖♂	người đàn ông ở trong phòng xông hơi
 🧖🏻	người ở trong phòng xông hơi màu da sáng
-🧖🏻‍♀	người phụ nữ ở trong phòng xông hơi màu da sáng
-🧖🏻‍♂	người đàn ông ở trong phòng xông hơi màu da sáng
+🧖🏻♀	người phụ nữ ở trong phòng xông hơi màu da sáng
+🧖🏻♂	người đàn ông ở trong phòng xông hơi màu da sáng
 🧖🏼	người ở trong phòng xông hơi màu da sáng trung bình
-🧖🏼‍♀	người phụ nữ ở trong phòng xông hơi màu da sáng trung bình
-🧖🏼‍♂	người đàn ông ở trong phòng xông hơi màu da sáng trung bình
+🧖🏼♀	người phụ nữ ở trong phòng xông hơi màu da sáng trung bình
+🧖🏼♂	người đàn ông ở trong phòng xông hơi màu da sáng trung bình
 🧖🏽	người ở trong phòng xông hơi màu da trung bình
-🧖🏽‍♀	người phụ nữ ở trong phòng xông hơi màu da trung bình
-🧖🏽‍♂	người đàn ông ở trong phòng xông hơi màu da trung bình
+🧖🏽♀	người phụ nữ ở trong phòng xông hơi màu da trung bình
+🧖🏽♂	người đàn ông ở trong phòng xông hơi màu da trung bình
 🧖🏾	người ở trong phòng xông hơi màu da tối trung bình
-🧖🏾‍♀	người phụ nữ ở trong phòng xông hơi màu da tối trung bình
-🧖🏾‍♂	người đàn ông ở trong phòng xông hơi màu da tối trung bình
+🧖🏾♀	người phụ nữ ở trong phòng xông hơi màu da tối trung bình
+🧖🏾♂	người đàn ông ở trong phòng xông hơi màu da tối trung bình
 🧖🏿	người ở trong phòng xông hơi màu da tối
-🧖🏿‍♀	người phụ nữ ở trong phòng xông hơi màu da tối
-🧖🏿‍♂	người đàn ông ở trong phòng xông hơi màu da tối
+🧖🏿♀	người phụ nữ ở trong phòng xông hơi màu da tối
+🧖🏿♂	người đàn ông ở trong phòng xông hơi màu da tối
 🧗	người đang leo núi
-🧗‍♀	người phụ nữ đang leo núi
-🧗‍♂	người đàn ông đang leo núi
+🧗♀	người phụ nữ đang leo núi
+🧗♂	người đàn ông đang leo núi
 🧗🏻	người đang leo núi màu da sáng
-🧗🏻‍♀	người phụ nữ đang leo núi màu da sáng
-🧗🏻‍♂	người đàn ông đang leo núi màu da sáng
+🧗🏻♀	người phụ nữ đang leo núi màu da sáng
+🧗🏻♂	người đàn ông đang leo núi màu da sáng
 🧗🏼	người đang leo núi màu da sáng trung bình
-🧗🏼‍♀	người phụ nữ đang leo núi màu da sáng trung bình
-🧗🏼‍♂	người đàn ông đang leo núi màu da sáng trung bình
+🧗🏼♀	người phụ nữ đang leo núi màu da sáng trung bình
+🧗🏼♂	người đàn ông đang leo núi màu da sáng trung bình
 🧗🏽	người đang leo núi màu da trung bình
-🧗🏽‍♀	người phụ nữ đang leo núi màu da trung bình
-🧗🏽‍♂	người đàn ông đang leo núi màu da trung bình
+🧗🏽♀	người phụ nữ đang leo núi màu da trung bình
+🧗🏽♂	người đàn ông đang leo núi màu da trung bình
 🧗🏾	người đang leo núi màu da tối trung bình
-🧗🏾‍♀	người phụ nữ đang leo núi màu da tối trung bình
-🧗🏾‍♂	người đàn ông đang leo núi màu da tối trung bình
+🧗🏾♀	người phụ nữ đang leo núi màu da tối trung bình
+🧗🏾♂	người đàn ông đang leo núi màu da tối trung bình
 🧗🏿	người đang leo núi màu da tối
-🧗🏿‍♀	người phụ nữ đang leo núi màu da tối
-🧗🏿‍♂	người đàn ông đang leo núi màu da tối
+🧗🏿♀	người phụ nữ đang leo núi màu da tối
+🧗🏿♂	người đàn ông đang leo núi màu da tối
 🧘	người ngồi kiết già
-🧘‍♀	người phụ nữ ngồi kiết già
-🧘‍♂	người đàn ông ngồi kiết già
+🧘♀	người phụ nữ ngồi kiết già
+🧘♂	người đàn ông ngồi kiết già
 🧘🏻	người ngồi kiết già màu da sáng
-🧘🏻‍♀	người phụ nữ ngồi kiết già màu da sáng
-🧘🏻‍♂	người đàn ông ngồi kiết già màu da sáng
+🧘🏻♀	người phụ nữ ngồi kiết già màu da sáng
+🧘🏻♂	người đàn ông ngồi kiết già màu da sáng
 🧘🏼	người ngồi kiết già màu da sáng trung bình
-🧘🏼‍♀	người phụ nữ ngồi kiết già màu da sáng trung bình
-🧘🏼‍♂	người đàn ông ngồi kiết già màu da sáng trung bình
+🧘🏼♀	người phụ nữ ngồi kiết già màu da sáng trung bình
+🧘🏼♂	người đàn ông ngồi kiết già màu da sáng trung bình
 🧘🏽	người ngồi kiết già màu da trung bình
-🧘🏽‍♀	người phụ nữ ngồi kiết già màu da trung bình
-🧘🏽‍♂	người đàn ông ngồi kiết già màu da trung bình
+🧘🏽♀	người phụ nữ ngồi kiết già màu da trung bình
+🧘🏽♂	người đàn ông ngồi kiết già màu da trung bình
 🧘🏾	người ngồi kiết già màu da tối trung bình
-🧘🏾‍♀	người phụ nữ ngồi kiết già màu da tối trung bình
-🧘🏾‍♂	người đàn ông ngồi kiết già màu da tối trung bình
+🧘🏾♀	người phụ nữ ngồi kiết già màu da tối trung bình
+🧘🏾♂	người đàn ông ngồi kiết già màu da tối trung bình
 🧘🏿	người ngồi kiết già màu da tối
-🧘🏿‍♀	người phụ nữ ngồi kiết già màu da tối
-🧘🏿‍♂	người đàn ông ngồi kiết già màu da tối
+🧘🏿♀	người phụ nữ ngồi kiết già màu da tối
+🧘🏿♂	người đàn ông ngồi kiết già màu da tối
 🧙	pháp sư
-🧙‍♀	pháp sư nữ
-🧙‍♂	pháp sư nam
+🧙♀	pháp sư nữ
+🧙♂	pháp sư nam
 🧙🏻	pháp sư màu da sáng
-🧙🏻‍♀	pháp sư nữ màu da sáng
-🧙🏻‍♂	pháp sư nam màu da sáng
+🧙🏻♀	pháp sư nữ màu da sáng
+🧙🏻♂	pháp sư nam màu da sáng
 🧙🏼	pháp sư màu da sáng trung bình
-🧙🏼‍♀	pháp sư nữ màu da sáng trung bình
-🧙🏼‍♂	pháp sư nam màu da sáng trung bình
+🧙🏼♀	pháp sư nữ màu da sáng trung bình
+🧙🏼♂	pháp sư nam màu da sáng trung bình
 🧙🏽	pháp sư màu da trung bình
-🧙🏽‍♀	pháp sư nữ màu da trung bình
-🧙🏽‍♂	pháp sư nam màu da trung bình
+🧙🏽♀	pháp sư nữ màu da trung bình
+🧙🏽♂	pháp sư nam màu da trung bình
 🧙🏾	pháp sư màu da tối trung bình
-🧙🏾‍♀	pháp sư nữ màu da tối trung bình
-🧙🏾‍♂	pháp sư nam màu da tối trung bình
+🧙🏾♀	pháp sư nữ màu da tối trung bình
+🧙🏾♂	pháp sư nam màu da tối trung bình
 🧙🏿	pháp sư màu da tối
-🧙🏿‍♀	pháp sư nữ màu da tối
-🧙🏿‍♂	pháp sư nam màu da tối
+🧙🏿♀	pháp sư nữ màu da tối
+🧙🏿♂	pháp sư nam màu da tối
 🧚	tiên
-🧚‍♀	bà tiên
-🧚‍♂	ông tiên
+🧚♀	bà tiên
+🧚♂	ông tiên
 🧚🏻	tiên màu da sáng
-🧚🏻‍♀	bà tiên màu da sáng
-🧚🏻‍♂	ông tiên màu da sáng
+🧚🏻♀	bà tiên màu da sáng
+🧚🏻♂	ông tiên màu da sáng
 🧚🏼	tiên màu da sáng trung bình
-🧚🏼‍♀	bà tiên màu da sáng trung bình
-🧚🏼‍♂	ông tiên màu da sáng trung bình
+🧚🏼♀	bà tiên màu da sáng trung bình
+🧚🏼♂	ông tiên màu da sáng trung bình
 🧚🏽	tiên màu da trung bình
-🧚🏽‍♀	bà tiên màu da trung bình
-🧚🏽‍♂	ông tiên màu da trung bình
+🧚🏽♀	bà tiên màu da trung bình
+🧚🏽♂	ông tiên màu da trung bình
 🧚🏾	tiên màu da tối trung bình
-🧚🏾‍♀	bà tiên màu da tối trung bình
-🧚🏾‍♂	ông tiên màu da tối trung bình
+🧚🏾♀	bà tiên màu da tối trung bình
+🧚🏾♂	ông tiên màu da tối trung bình
 🧚🏿	tiên màu da tối
-🧚🏿‍♀	bà tiên màu da tối
-🧚🏿‍♂	ông tiên màu da tối
+🧚🏿♀	bà tiên màu da tối
+🧚🏿♂	ông tiên màu da tối
 🧛	ma cà rồng
-🧛‍♀	ma cà rồng nữ
-🧛‍♂	ma cà rồng nam
+🧛♀	ma cà rồng nữ
+🧛♂	ma cà rồng nam
 🧛🏻	ma cà rồng màu da sáng
-🧛🏻‍♀	ma cà rồng nữ màu da sáng
-🧛🏻‍♂	ma cà rồng nam màu da sáng
+🧛🏻♀	ma cà rồng nữ màu da sáng
+🧛🏻♂	ma cà rồng nam màu da sáng
 🧛🏼	ma cà rồng màu da sáng trung bình
-🧛🏼‍♀	ma cà rồng nữ màu da sáng trung bình
-🧛🏼‍♂	ma cà rồng nam màu da sáng trung bình
+🧛🏼♀	ma cà rồng nữ màu da sáng trung bình
+🧛🏼♂	ma cà rồng nam màu da sáng trung bình
 🧛🏽	ma cà rồng màu da trung bình
-🧛🏽‍♀	ma cà rồng nữ màu da trung bình
-🧛🏽‍♂	ma cà rồng nam màu da trung bình
+🧛🏽♀	ma cà rồng nữ màu da trung bình
+🧛🏽♂	ma cà rồng nam màu da trung bình
 🧛🏾	ma cà rồng màu da tối trung bình
-🧛🏾‍♀	ma cà rồng nữ màu da tối trung bình
-🧛🏾‍♂	ma cà rồng nam màu da tối trung bình
+🧛🏾♀	ma cà rồng nữ màu da tối trung bình
+🧛🏾♂	ma cà rồng nam màu da tối trung bình
 🧛🏿	ma cà rồng màu da tối
-🧛🏿‍♀	ma cà rồng nữ màu da tối
-🧛🏿‍♂	ma cà rồng nam màu da tối
+🧛🏿♀	ma cà rồng nữ màu da tối
+🧛🏿♂	ma cà rồng nam màu da tối
 🧜	người cá
-🧜‍♀	nàng tiên cá
-🧜‍♂	chàng tiên cá
+🧜♀	nàng tiên cá
+🧜♂	chàng tiên cá
 🧜🏻	người cá màu da sáng
-🧜🏻‍♀	nàng tiên cá màu da sáng
-🧜🏻‍♂	chàng tiên cá màu da sáng
+🧜🏻♀	nàng tiên cá màu da sáng
+🧜🏻♂	chàng tiên cá màu da sáng
 🧜🏼	người cá màu da sáng trung bình
-🧜🏼‍♀	nàng tiên cá màu da sáng trung bình
-🧜🏼‍♂	chàng tiên cá màu da sáng trung bình
+🧜🏼♀	nàng tiên cá màu da sáng trung bình
+🧜🏼♂	chàng tiên cá màu da sáng trung bình
 🧜🏽	người cá màu da trung bình
-🧜🏽‍♀	nàng tiên cá màu da trung bình
-🧜🏽‍♂	chàng tiên cá màu da trung bình
+🧜🏽♀	nàng tiên cá màu da trung bình
+🧜🏽♂	chàng tiên cá màu da trung bình
 🧜🏾	người cá màu da tối trung bình
-🧜🏾‍♀	nàng tiên cá màu da tối trung bình
-🧜🏾‍♂	chàng tiên cá màu da tối trung bình
+🧜🏾♀	nàng tiên cá màu da tối trung bình
+🧜🏾♂	chàng tiên cá màu da tối trung bình
 🧜🏿	người cá màu da tối
-🧜🏿‍♀	nàng tiên cá màu da tối
-🧜🏿‍♂	chàng tiên cá màu da tối
+🧜🏿♀	nàng tiên cá màu da tối
+🧜🏿♂	chàng tiên cá màu da tối
 🧝	yêu ma
-🧝‍♀	nữ quỷ
-🧝‍♂	nam quỷ
+🧝♀	nữ quỷ
+🧝♂	nam quỷ
 🧝🏻	yêu ma màu da sáng
-🧝🏻‍♀	nữ quỷ màu da sáng
-🧝🏻‍♂	nam quỷ màu da sáng
+🧝🏻♀	nữ quỷ màu da sáng
+🧝🏻♂	nam quỷ màu da sáng
 🧝🏼	yêu ma màu da sáng trung bình
-🧝🏼‍♀	nữ quỷ màu da sáng trung bình
-🧝🏼‍♂	nam quỷ màu da sáng trung bình
+🧝🏼♀	nữ quỷ màu da sáng trung bình
+🧝🏼♂	nam quỷ màu da sáng trung bình
 🧝🏽	yêu ma màu da trung bình
-🧝🏽‍♀	nữ quỷ màu da trung bình
-🧝🏽‍♂	nam quỷ màu da trung bình
+🧝🏽♀	nữ quỷ màu da trung bình
+🧝🏽♂	nam quỷ màu da trung bình
 🧝🏾	yêu ma màu da tối trung bình
-🧝🏾‍♀	nữ quỷ màu da tối trung bình
-🧝🏾‍♂	nam quỷ màu da tối trung bình
+🧝🏾♀	nữ quỷ màu da tối trung bình
+🧝🏾♂	nam quỷ màu da tối trung bình
 🧝🏿	yêu ma màu da tối
-🧝🏿‍♀	nữ quỷ màu da tối
-🧝🏿‍♂	nam quỷ màu da tối
+🧝🏿♀	nữ quỷ màu da tối
+🧝🏿♂	nam quỷ màu da tối
 🧞	thần
-🧞‍♀	nữ thần
-🧞‍♂	nam thần
+🧞♀	nữ thần
+🧞♂	nam thần
 🧟	xác chết sống lại
-🧟‍♀	xác chết nữ sống lại
-🧟‍♂	xác chết nam sống lại
+🧟♀	xác chết nữ sống lại
+🧟♂	xác chết nam sống lại
 🧠	não
 🧡	trái tim màu cam
 🧢	mũ lưỡi trai
@@ -4149,30 +4150,30 @@ $textwords
 🫰🏿	bàn tay với ngón trỏ và ngón cái bắt chéo màu da tối
 🫱	bàn tay hướng sang bên phải
 🫱🏻	bàn tay hướng sang bên phải màu da sáng
-🫱🏻‍🫲🏼	bắt tay màu da sáng màu da sáng trung bình
-🫱🏻‍🫲🏽	bắt tay màu da sáng màu da trung bình
-🫱🏻‍🫲🏾	bắt tay màu da sáng màu da tối trung bình
-🫱🏻‍🫲🏿	bắt tay màu da sáng màu da tối
+🫱🏻🫲🏼	bắt tay màu da sáng màu da sáng trung bình
+🫱🏻🫲🏽	bắt tay màu da sáng màu da trung bình
+🫱🏻🫲🏾	bắt tay màu da sáng màu da tối trung bình
+🫱🏻🫲🏿	bắt tay màu da sáng màu da tối
 🫱🏼	bàn tay hướng sang bên phải màu da sáng trung bình
-🫱🏼‍🫲🏻	bắt tay màu da sáng trung bình màu da sáng
-🫱🏼‍🫲🏽	bắt tay màu da sáng trung bình màu da trung bình
-🫱🏼‍🫲🏾	bắt tay màu da sáng trung bình màu da tối trung bình
-🫱🏼‍🫲🏿	bắt tay màu da sáng trung bình màu da tối
+🫱🏼🫲🏻	bắt tay màu da sáng trung bình màu da sáng
+🫱🏼🫲🏽	bắt tay màu da sáng trung bình màu da trung bình
+🫱🏼🫲🏾	bắt tay màu da sáng trung bình màu da tối trung bình
+🫱🏼🫲🏿	bắt tay màu da sáng trung bình màu da tối
 🫱🏽	bàn tay hướng sang bên phải màu da trung bình
-🫱🏽‍🫲🏻	bắt tay màu da trung bình màu da sáng
-🫱🏽‍🫲🏼	bắt tay màu da trung bình màu da sáng trung bình
-🫱🏽‍🫲🏾	bắt tay màu da trung bình màu da tối trung bình
-🫱🏽‍🫲🏿	bắt tay màu da trung bình màu da tối
+🫱🏽🫲🏻	bắt tay màu da trung bình màu da sáng
+🫱🏽🫲🏼	bắt tay màu da trung bình màu da sáng trung bình
+🫱🏽🫲🏾	bắt tay màu da trung bình màu da tối trung bình
+🫱🏽🫲🏿	bắt tay màu da trung bình màu da tối
 🫱🏾	bàn tay hướng sang bên phải màu da tối trung bình
-🫱🏾‍🫲🏻	bắt tay màu da tối trung bình màu da sáng
-🫱🏾‍🫲🏼	bắt tay màu da tối trung bình màu da sáng trung bình
-🫱🏾‍🫲🏽	bắt tay màu da tối trung bình màu da trung bình
-🫱🏾‍🫲🏿	bắt tay màu da tối trung bình màu da tối
+🫱🏾🫲🏻	bắt tay màu da tối trung bình màu da sáng
+🫱🏾🫲🏼	bắt tay màu da tối trung bình màu da sáng trung bình
+🫱🏾🫲🏽	bắt tay màu da tối trung bình màu da trung bình
+🫱🏾🫲🏿	bắt tay màu da tối trung bình màu da tối
 🫱🏿	bàn tay hướng sang bên phải màu da tối
-🫱🏿‍🫲🏻	bắt tay màu da tối màu da sáng
-🫱🏿‍🫲🏼	bắt tay màu da tối màu da sáng trung bình
-🫱🏿‍🫲🏽	bắt tay màu da tối màu da trung bình
-🫱🏿‍🫲🏾	bắt tay màu da tối màu da tối trung bình
+🫱🏿🫲🏻	bắt tay màu da tối màu da sáng
+🫱🏿🫲🏼	bắt tay màu da tối màu da sáng trung bình
+🫱🏿🫲🏽	bắt tay màu da tối màu da trung bình
+🫱🏿🫲🏾	bắt tay màu da tối màu da tối trung bình
 🫲	bàn tay hướng sang bên trái
 🫲🏻	bàn tay hướng sang bên trái màu da sáng
 🫲🏼	bàn tay hướng sang bên trái màu da sáng trung bình

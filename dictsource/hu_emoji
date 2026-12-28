@@ -385,8 +385,8 @@ $textwords
 ❗	piros felkiáltójel
 ❣	nagy szív alakú felkiáltójel
 ❤	vörös szív
-❤‍🔥	lángoló szív
-❤‍🩹	gyógyuló szív
+❤🔥	lángoló szív
+❤🩹	gyógyuló szív
 ℗	hangrögzítési szerzői jog
 ✅	vastag fehér pipa
 ✊	felemelt ököl
@@ -454,24 +454,24 @@ $textwords
 ⛹	ember labdával
 ⛺	sátor
 ⛽	benzinkút
-⛹‍♀	nő labdával
-⛹‍♂	férfi labdával
+⛹♀	nő labdával
+⛹♂	férfi labdával
 ⛹🏻	ember labdával világos bőrtónus
-⛹🏻‍♀	nő labdával világos bőrtónus
-⛹🏻‍♂	férfi labdával világos bőrtónus
+⛹🏻♀	nő labdával világos bőrtónus
+⛹🏻♂	férfi labdával világos bőrtónus
 ⛹🏼	ember labdával közepesen világos bőrtónus
-⛹🏼‍♀	nő labdával közepesen világos bőrtónus
-⛹🏼‍♂	férfi labdával közepesen világos bőrtónus
+⛹🏼♀	nő labdával közepesen világos bőrtónus
+⛹🏼♂	férfi labdával közepesen világos bőrtónus
 ⛹🏽	ember labdával közepes bőrtónus
-⛹🏽‍♀	nő labdával közepes bőrtónus
-⛹🏽‍♂	férfi labdával közepes bőrtónus
+⛹🏽♀	nő labdával közepes bőrtónus
+⛹🏽♂	férfi labdával közepes bőrtónus
 ⛹🏾	ember labdával közepesen sötét bőrtónus
-⛹🏾‍♀	nő labdával közepesen sötét bőrtónus
-⛹🏾‍♂	férfi labdával közepesen sötét bőrtónus
+⛹🏾♀	nő labdával közepesen sötét bőrtónus
+⛹🏾♂	férfi labdával közepesen sötét bőrtónus
 ⛹🏿	ember labdával sötét bőrtónus
-⛹🏿‍♀	nő labdával sötét bőrtónus
-⛹🏿‍♂	férfi labdával sötét bőrtónus
-⛓‍💥	elszakadt lánc
+⛹🏿♀	nő labdával sötét bőrtónus
+⛹🏿♂	férfi labdával sötét bőrtónus
+⛓💥	elszakadt lánc
 ⭐	csillag
 ⭕	nagy vastag kör
 Ⓜ	bekarikázott M betű
@@ -833,7 +833,7 @@ $textwords
 🍂	lehullott levél
 🍃	szélfútta levél
 🍄	gomba
-🍄‍🟫	barna gomba
+🍄🟫	barna gomba
 🍅	paradicsom
 🍆	padlizsán
 🍇	szőlő
@@ -841,7 +841,7 @@ $textwords
 🍉	görögdinnye
 🍊	mandarin
 🍋	citrom
-🍋‍🟩	lime
+🍋🟩	lime
 🍌	banán
 🍍	ananász
 🍎	piros alma
@@ -967,59 +967,59 @@ $textwords
 🏂🏾	snowboardozó közepesen sötét bőrtónus
 🏂🏿	snowboardozó sötét bőrtónus
 🏃	futó
-🏃‍➡	futó jobbra néző
-🏃‍♀	futó nő
-🏃‍♀‍➡	futó nő jobbra néző
-🏃‍♂	futó férfi
-🏃‍♂‍➡	futó férfi jobbra néző
+🏃➡	futó jobbra néző
+🏃♀	futó nő
+🏃♀➡	futó nő jobbra néző
+🏃♂	futó férfi
+🏃♂➡	futó férfi jobbra néző
 🏃🏻	futó világos bőrtónus
-🏃🏻‍➡	futó világos bőrtónus és jobbra néző
-🏃🏻‍♀	futó nő világos bőrtónus
-🏃🏻‍♀‍➡	futó nő világos bőrtónus és jobbra néző
-🏃🏻‍♂	futó férfi világos bőrtónus
-🏃🏻‍♂‍➡	futó férfi világos bőrtónus és jobbra néző
+🏃🏻➡	futó világos bőrtónus és jobbra néző
+🏃🏻♀	futó nő világos bőrtónus
+🏃🏻♀➡	futó nő világos bőrtónus és jobbra néző
+🏃🏻♂	futó férfi világos bőrtónus
+🏃🏻♂➡	futó férfi világos bőrtónus és jobbra néző
 🏃🏼	futó közepesen világos bőrtónus
-🏃🏼‍➡	futó közepesen világos bőrtónus és jobbra néző
-🏃🏼‍♀	futó nő közepesen világos bőrtónus
-🏃🏼‍♀‍➡	futó nő közepesen világos bőrtónus és jobbra néző
-🏃🏼‍♂	futó férfi közepesen világos bőrtónus
-🏃🏼‍♂‍➡	futó férfi közepesen világos bőrtónus és jobbra néző
+🏃🏼➡	futó közepesen világos bőrtónus és jobbra néző
+🏃🏼♀	futó nő közepesen világos bőrtónus
+🏃🏼♀➡	futó nő közepesen világos bőrtónus és jobbra néző
+🏃🏼♂	futó férfi közepesen világos bőrtónus
+🏃🏼♂➡	futó férfi közepesen világos bőrtónus és jobbra néző
 🏃🏽	futó közepes bőrtónus
-🏃🏽‍➡	futó közepes bőrtónus és jobbra néző
-🏃🏽‍♀	futó nő közepes bőrtónus
-🏃🏽‍♀‍➡	futó nő közepes bőrtónus és jobbra néző
-🏃🏽‍♂	futó férfi közepes bőrtónus
-🏃🏽‍♂‍➡	futó férfi közepes bőrtónus és jobbra néző
+🏃🏽➡	futó közepes bőrtónus és jobbra néző
+🏃🏽♀	futó nő közepes bőrtónus
+🏃🏽♀➡	futó nő közepes bőrtónus és jobbra néző
+🏃🏽♂	futó férfi közepes bőrtónus
+🏃🏽♂➡	futó férfi közepes bőrtónus és jobbra néző
 🏃🏾	futó közepesen sötét bőrtónus
-🏃🏾‍➡	futó közepesen sötét bőrtónus és jobbra néző
-🏃🏾‍♀	futó nő közepesen sötét bőrtónus
-🏃🏾‍♀‍➡	futó nő közepesen sötét bőrtónus és jobbra néző
-🏃🏾‍♂	futó férfi közepesen sötét bőrtónus
-🏃🏾‍♂‍➡	futó férfi közepesen sötét bőrtónus és jobbra néző
+🏃🏾➡	futó közepesen sötét bőrtónus és jobbra néző
+🏃🏾♀	futó nő közepesen sötét bőrtónus
+🏃🏾♀➡	futó nő közepesen sötét bőrtónus és jobbra néző
+🏃🏾♂	futó férfi közepesen sötét bőrtónus
+🏃🏾♂➡	futó férfi közepesen sötét bőrtónus és jobbra néző
 🏃🏿	futó sötét bőrtónus
-🏃🏿‍➡	futó sötét bőrtónus és jobbra néző
-🏃🏿‍♀	futó nő sötét bőrtónus
-🏃🏿‍♀‍➡	futó nő sötét bőrtónus és jobbra néző
-🏃🏿‍♂	futó férfi sötét bőrtónus
-🏃🏿‍♂‍➡	futó férfi sötét bőrtónus és jobbra néző
+🏃🏿➡	futó sötét bőrtónus és jobbra néző
+🏃🏿♀	futó nő sötét bőrtónus
+🏃🏿♀➡	futó nő sötét bőrtónus és jobbra néző
+🏃🏿♂	futó férfi sötét bőrtónus
+🏃🏿♂➡	futó férfi sötét bőrtónus és jobbra néző
 🏄	szörföző
-🏄‍♀	szörföző nő
-🏄‍♂	szörföző férfi
+🏄♀	szörföző nő
+🏄♂	szörföző férfi
 🏄🏻	szörföző világos bőrtónus
-🏄🏻‍♀	szörföző nő világos bőrtónus
-🏄🏻‍♂	szörföző férfi világos bőrtónus
+🏄🏻♀	szörföző nő világos bőrtónus
+🏄🏻♂	szörföző férfi világos bőrtónus
 🏄🏼	szörföző közepesen világos bőrtónus
-🏄🏼‍♀	szörföző nő közepesen világos bőrtónus
-🏄🏼‍♂	szörföző férfi közepesen világos bőrtónus
+🏄🏼♀	szörföző nő közepesen világos bőrtónus
+🏄🏼♂	szörföző férfi közepesen világos bőrtónus
 🏄🏽	szörföző közepes bőrtónus
-🏄🏽‍♀	szörföző nő közepes bőrtónus
-🏄🏽‍♂	szörföző férfi közepes bőrtónus
+🏄🏽♀	szörföző nő közepes bőrtónus
+🏄🏽♂	szörföző férfi közepes bőrtónus
 🏄🏾	szörföző közepesen sötét bőrtónus
-🏄🏾‍♀	szörföző nő közepesen sötét bőrtónus
-🏄🏾‍♂	szörföző férfi közepesen sötét bőrtónus
+🏄🏾♀	szörföző nő közepesen sötét bőrtónus
+🏄🏾♂	szörföző férfi közepesen sötét bőrtónus
 🏄🏿	szörföző sötét bőrtónus
-🏄🏿‍♀	szörföző nő sötét bőrtónus
-🏄🏿‍♂	szörföző férfi sötét bőrtónus
+🏄🏿♀	szörföző nő sötét bőrtónus
+🏄🏿♂	szörföző férfi sötét bőrtónus
 🏅	sportérem
 🏆	kupa
 🏇	lóverseny
@@ -1031,59 +1031,59 @@ $textwords
 🏈	amerikai foci
 🏉	rögbi
 🏊	úszó
-🏊‍♀	úszó nő
-🏊‍♂	úszó férfi
+🏊♀	úszó nő
+🏊♂	úszó férfi
 🏊🏻	úszó világos bőrtónus
-🏊🏻‍♀	úszó nő világos bőrtónus
-🏊🏻‍♂	úszó férfi világos bőrtónus
+🏊🏻♀	úszó nő világos bőrtónus
+🏊🏻♂	úszó férfi világos bőrtónus
 🏊🏼	úszó közepesen világos bőrtónus
-🏊🏼‍♀	úszó nő közepesen világos bőrtónus
-🏊🏼‍♂	úszó férfi közepesen világos bőrtónus
+🏊🏼♀	úszó nő közepesen világos bőrtónus
+🏊🏼♂	úszó férfi közepesen világos bőrtónus
 🏊🏽	úszó közepes bőrtónus
-🏊🏽‍♀	úszó nő közepes bőrtónus
-🏊🏽‍♂	úszó férfi közepes bőrtónus
+🏊🏽♀	úszó nő közepes bőrtónus
+🏊🏽♂	úszó férfi közepes bőrtónus
 🏊🏾	úszó közepesen sötét bőrtónus
-🏊🏾‍♀	úszó nő közepesen sötét bőrtónus
-🏊🏾‍♂	úszó férfi közepesen sötét bőrtónus
+🏊🏾♀	úszó nő közepesen sötét bőrtónus
+🏊🏾♂	úszó férfi közepesen sötét bőrtónus
 🏊🏿	úszó sötét bőrtónus
-🏊🏿‍♀	úszó nő sötét bőrtónus
-🏊🏿‍♂	úszó férfi sötét bőrtónus
+🏊🏿♀	úszó nő sötét bőrtónus
+🏊🏿♂	úszó férfi sötét bőrtónus
 🏋	súlyemelő
-🏋‍♀	súlyemelő nő
-🏋‍♂	súlyemelő férfi
+🏋♀	súlyemelő nő
+🏋♂	súlyemelő férfi
 🏋🏻	súlyemelő világos bőrtónus
-🏋🏻‍♀	súlyemelő nő világos bőrtónus
-🏋🏻‍♂	súlyemelő férfi világos bőrtónus
+🏋🏻♀	súlyemelő nő világos bőrtónus
+🏋🏻♂	súlyemelő férfi világos bőrtónus
 🏋🏼	súlyemelő közepesen világos bőrtónus
-🏋🏼‍♀	súlyemelő nő közepesen világos bőrtónus
-🏋🏼‍♂	súlyemelő férfi közepesen világos bőrtónus
+🏋🏼♀	súlyemelő nő közepesen világos bőrtónus
+🏋🏼♂	súlyemelő férfi közepesen világos bőrtónus
 🏋🏽	súlyemelő közepes bőrtónus
-🏋🏽‍♀	súlyemelő nő közepes bőrtónus
-🏋🏽‍♂	súlyemelő férfi közepes bőrtónus
+🏋🏽♀	súlyemelő nő közepes bőrtónus
+🏋🏽♂	súlyemelő férfi közepes bőrtónus
 🏋🏾	súlyemelő közepesen sötét bőrtónus
-🏋🏾‍♀	súlyemelő nő közepesen sötét bőrtónus
-🏋🏾‍♂	súlyemelő férfi közepesen sötét bőrtónus
+🏋🏾♀	súlyemelő nő közepesen sötét bőrtónus
+🏋🏾♂	súlyemelő férfi közepesen sötét bőrtónus
 🏋🏿	súlyemelő sötét bőrtónus
-🏋🏿‍♀	súlyemelő nő sötét bőrtónus
-🏋🏿‍♂	súlyemelő férfi sötét bőrtónus
+🏋🏿♀	súlyemelő nő sötét bőrtónus
+🏋🏿♂	súlyemelő férfi sötét bőrtónus
 🏌	golfozó
-🏌‍♀	golfozó nő
-🏌‍♂	golfozó férfi
+🏌♀	golfozó nő
+🏌♂	golfozó férfi
 🏌🏻	golfozó világos bőrtónus
-🏌🏻‍♀	golfozó nő világos bőrtónus
-🏌🏻‍♂	golfozó férfi világos bőrtónus
+🏌🏻♀	golfozó nő világos bőrtónus
+🏌🏻♂	golfozó férfi világos bőrtónus
 🏌🏼	golfozó közepesen világos bőrtónus
-🏌🏼‍♀	golfozó nő közepesen világos bőrtónus
-🏌🏼‍♂	golfozó férfi közepesen világos bőrtónus
+🏌🏼♀	golfozó nő közepesen világos bőrtónus
+🏌🏼♂	golfozó férfi közepesen világos bőrtónus
 🏌🏽	golfozó közepes bőrtónus
-🏌🏽‍♀	golfozó nő közepes bőrtónus
-🏌🏽‍♂	golfozó férfi közepes bőrtónus
+🏌🏽♀	golfozó nő közepes bőrtónus
+🏌🏽♂	golfozó férfi közepes bőrtónus
 🏌🏾	golfozó közepesen sötét bőrtónus
-🏌🏾‍♀	golfozó nő közepesen sötét bőrtónus
-🏌🏾‍♂	golfozó férfi közepesen sötét bőrtónus
+🏌🏾♀	golfozó nő közepesen sötét bőrtónus
+🏌🏾♂	golfozó férfi közepesen sötét bőrtónus
 🏌🏿	golfozó sötét bőrtónus
-🏌🏿‍♀	golfozó nő sötét bőrtónus
-🏌🏿‍♂	golfozó férfi sötét bőrtónus
+🏌🏿♀	golfozó nő sötét bőrtónus
+🏌🏿♂	golfozó férfi sötét bőrtónus
 🏍	motorkerékpár
 🏎	versenyautó
 🏏	krikett
@@ -1121,10 +1121,10 @@ $textwords
 🏯	japán kastély
 🏰	vár
 🏳	lengő fehér zászló
-🏳‍⚧	transznemű zászló
-🏳‍🌈	szivárványszínű zászló
+🏳⚧	transznemű zászló
+🏳🌈	szivárványszínű zászló
 🏴	lengő fekete zászló
-🏴‍☠	kalózzászló
+🏴☠	kalózzászló
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	zászló Anglia
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	zászló Skócia
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	zászló Wales
@@ -1142,7 +1142,7 @@ $textwords
 🐆	leopárd
 🐇	nyúl
 🐈	macska
-🐈‍⬛	fekete macska
+🐈⬛	fekete macska
 🐉	sárkány
 🐊	krokodil
 🐋	bálna
@@ -1156,7 +1156,7 @@ $textwords
 🐓	kakas
 🐔	tyúk
 🐕	kutya
-🐕‍🦺	segítőkutya
+🐕🦺	segítőkutya
 🐖	disznó
 🐗	vaddisznó
 🐘	elefánt
@@ -1174,8 +1174,8 @@ $textwords
 🐤	naposcsibe
 🐥	előre néző kiscsibe
 🐦	madár
-🐦‍⬛	fekete madár
-🐦‍🔥	főnix
+🐦⬛	fekete madár
+🐦🔥	főnix
 🐧	pingvin
 🐨	koala
 🐩	pudli
@@ -1197,14 +1197,14 @@ $textwords
 🐹	hörcsögfej
 🐺	farkasfej
 🐻	medvefej
-🐻‍❄	jegesmedve
+🐻❄	jegesmedve
 🐼	pandafej
 🐽	malacorr
 🐾	mancsnyomok
 🐿	mókus
 👀	szemek
 👁	szem
-👁‍🗨	szem szövegbuborékban
+👁🗨	szem szövegbuborékban
 👂	fül
 👂🏻	fül világos bőrtónus
 👂🏼	fül közepesen világos bőrtónus
@@ -1319,662 +1319,662 @@ $textwords
 👧🏾	lány közepesen sötét bőrtónus
 👧🏿	lány sötét bőrtónus
 👨	férfi
-👨‍✈	pilóta
-👨‍❤‍👨	pár szívvel férfi és férfi
-👨‍❤‍💋‍👨	csók férfi és férfi
-👨‍⚕	doktor
-👨‍⚖	bíró
-👨‍🌾	gazda
-👨‍🍳	szakács
-👨‍🍼	kisbabát etető férfi
-👨‍🎓	férfi tanuló
-👨‍🎤	férfi énekes
-👨‍🎨	férfi művész
-👨‍🏫	tanár
-👨‍🏭	férfi munkás
+👨✈	pilóta
+👨❤👨	pár szívvel férfi és férfi
+👨❤💋👨	csók férfi és férfi
+👨⚕	doktor
+👨⚖	bíró
+👨🌾	gazda
+👨🍳	szakács
+👨🍼	kisbabát etető férfi
+👨🎓	férfi tanuló
+👨🎤	férfi énekes
+👨🎨	férfi művész
+👨🏫	tanár
+👨🏭	férfi munkás
 👨🏻	férfi világos bőrtónus
-👨🏻‍✈	pilóta világos bőrtónus
-👨🏻‍❤‍👨🏻	pár szívvel férfi férfi és világos bőrtónus
-👨🏻‍❤‍👨🏼	pár szívvel férfi férfi világos bőrtónus és közepesen világos bőrtónus
-👨🏻‍❤‍👨🏽	pár szívvel férfi férfi világos bőrtónus és közepes bőrtónus
-👨🏻‍❤‍👨🏾	pár szívvel férfi férfi világos bőrtónus és közepesen sötét bőrtónus
-👨🏻‍❤‍👨🏿	pár szívvel férfi férfi világos bőrtónus és sötét bőrtónus
-👨🏻‍❤‍💋‍👨🏻	csók férfi férfi és világos bőrtónus
-👨🏻‍❤‍💋‍👨🏼	csók férfi férfi világos bőrtónus és közepesen világos bőrtónus
-👨🏻‍❤‍💋‍👨🏽	csók férfi férfi világos bőrtónus és közepes bőrtónus
-👨🏻‍❤‍💋‍👨🏾	csók férfi férfi világos bőrtónus és közepesen sötét bőrtónus
-👨🏻‍❤‍💋‍👨🏿	csók férfi férfi világos bőrtónus és sötét bőrtónus
-👨🏻‍⚕	doktor világos bőrtónus
-👨🏻‍⚖	bíró világos bőrtónus
-👨🏻‍🌾	gazda világos bőrtónus
-👨🏻‍🍳	szakács világos bőrtónus
-👨🏻‍🍼	kisbabát etető férfi világos bőrtónus
-👨🏻‍🎓	férfi tanuló világos bőrtónus
-👨🏻‍🎤	férfi énekes világos bőrtónus
-👨🏻‍🎨	férfi művész világos bőrtónus
-👨🏻‍🏫	tanár világos bőrtónus
-👨🏻‍🏭	férfi munkás világos bőrtónus
-👨🏻‍🐰‍👨🏼	bulizó férfiak világos bőrtónus és közepesen világos bőrtónus
-👨🏻‍🐰‍👨🏽	bulizó férfiak világos bőrtónus és közepes bőrtónus
-👨🏻‍🐰‍👨🏾	bulizó férfiak világos bőrtónus és közepesen sötét bőrtónus
-👨🏻‍🐰‍👨🏿	bulizó férfiak világos bőrtónus és sötét bőrtónus
-👨🏻‍💻	programozó férfi világos bőrtónus
-👨🏻‍💼	férfi irodista világos bőrtónus
-👨🏻‍🔧	szerelő világos bőrtónus
-👨🏻‍🔬	férfi tudós világos bőrtónus
-👨🏻‍🚀	űrhajós világos bőrtónus
-👨🏻‍🚒	tűzoltó világos bőrtónus
-👨🏻‍🤝‍👨🏼	kézen fogva álló férfiak világos bőrtónus és közepesen világos bőrtónus
-👨🏻‍🤝‍👨🏽	kézen fogva álló férfiak világos bőrtónus és közepes bőrtónus
-👨🏻‍🤝‍👨🏾	kézen fogva álló férfiak világos bőrtónus és közepesen sötét bőrtónus
-👨🏻‍🤝‍👨🏿	kézen fogva álló férfiak világos bőrtónus és sötét bőrtónus
-👨🏻‍🦯	férfi fehér bottal világos bőrtónus
-👨🏻‍🦯‍➡	férfi fehér bottal világos bőrtónus és jobbra néző
-👨🏻‍🦰	férfi világos bőrtónus és vörös haj
-👨🏻‍🦱	férfi világos bőrtónus és göndör haj
-👨🏻‍🦲	férfi világos bőrtónus és kopasz
-👨🏻‍🦳	férfi világos bőrtónus és ősz haj
-👨🏻‍🦼	férfi motoros kerekesszékben világos bőrtónus
-👨🏻‍🦼‍➡	férfi motoros kerekesszékben világos bőrtónus és jobbra néző
-👨🏻‍🦽	férfi kézi hajtású kerekesszékben világos bőrtónus
-👨🏻‍🦽‍➡	férfi kézi hajtású kerekesszékben világos bőrtónus és jobbra néző
-👨🏻‍🫯‍👨🏼	birkózó férfiak világos bőrtónus és közepesen világos bőrtónus
-👨🏻‍🫯‍👨🏽	birkózó férfiak világos bőrtónus és közepes bőrtónus
-👨🏻‍🫯‍👨🏾	birkózó férfiak világos bőrtónus és közepesen sötét bőrtónus
-👨🏻‍🫯‍👨🏿	birkózó férfiak világos bőrtónus és sötét bőrtónus
+👨🏻✈	pilóta világos bőrtónus
+👨🏻❤👨🏻	pár szívvel férfi férfi és világos bőrtónus
+👨🏻❤👨🏼	pár szívvel férfi férfi világos bőrtónus és közepesen világos bőrtónus
+👨🏻❤👨🏽	pár szívvel férfi férfi világos bőrtónus és közepes bőrtónus
+👨🏻❤👨🏾	pár szívvel férfi férfi világos bőrtónus és közepesen sötét bőrtónus
+👨🏻❤👨🏿	pár szívvel férfi férfi világos bőrtónus és sötét bőrtónus
+👨🏻❤💋👨🏻	csók férfi férfi és világos bőrtónus
+👨🏻❤💋👨🏼	csók férfi férfi világos bőrtónus és közepesen világos bőrtónus
+👨🏻❤💋👨🏽	csók férfi férfi világos bőrtónus és közepes bőrtónus
+👨🏻❤💋👨🏾	csók férfi férfi világos bőrtónus és közepesen sötét bőrtónus
+👨🏻❤💋👨🏿	csók férfi férfi világos bőrtónus és sötét bőrtónus
+👨🏻⚕	doktor világos bőrtónus
+👨🏻⚖	bíró világos bőrtónus
+👨🏻🌾	gazda világos bőrtónus
+👨🏻🍳	szakács világos bőrtónus
+👨🏻🍼	kisbabát etető férfi világos bőrtónus
+👨🏻🎓	férfi tanuló világos bőrtónus
+👨🏻🎤	férfi énekes világos bőrtónus
+👨🏻🎨	férfi művész világos bőrtónus
+👨🏻🏫	tanár világos bőrtónus
+👨🏻🏭	férfi munkás világos bőrtónus
+👨🏻🐰👨🏼	bulizó férfiak világos bőrtónus és közepesen világos bőrtónus
+👨🏻🐰👨🏽	bulizó férfiak világos bőrtónus és közepes bőrtónus
+👨🏻🐰👨🏾	bulizó férfiak világos bőrtónus és közepesen sötét bőrtónus
+👨🏻🐰👨🏿	bulizó férfiak világos bőrtónus és sötét bőrtónus
+👨🏻💻	programozó férfi világos bőrtónus
+👨🏻💼	férfi irodista világos bőrtónus
+👨🏻🔧	szerelő világos bőrtónus
+👨🏻🔬	férfi tudós világos bőrtónus
+👨🏻🚀	űrhajós világos bőrtónus
+👨🏻🚒	tűzoltó világos bőrtónus
+👨🏻🤝👨🏼	kézen fogva álló férfiak világos bőrtónus és közepesen világos bőrtónus
+👨🏻🤝👨🏽	kézen fogva álló férfiak világos bőrtónus és közepes bőrtónus
+👨🏻🤝👨🏾	kézen fogva álló férfiak világos bőrtónus és közepesen sötét bőrtónus
+👨🏻🤝👨🏿	kézen fogva álló férfiak világos bőrtónus és sötét bőrtónus
+👨🏻🦯	férfi fehér bottal világos bőrtónus
+👨🏻🦯➡	férfi fehér bottal világos bőrtónus és jobbra néző
+👨🏻🦰	férfi világos bőrtónus és vörös haj
+👨🏻🦱	férfi világos bőrtónus és göndör haj
+👨🏻🦲	férfi világos bőrtónus és kopasz
+👨🏻🦳	férfi világos bőrtónus és ősz haj
+👨🏻🦼	férfi motoros kerekesszékben világos bőrtónus
+👨🏻🦼➡	férfi motoros kerekesszékben világos bőrtónus és jobbra néző
+👨🏻🦽	férfi kézi hajtású kerekesszékben világos bőrtónus
+👨🏻🦽➡	férfi kézi hajtású kerekesszékben világos bőrtónus és jobbra néző
+👨🏻🫯👨🏼	birkózó férfiak világos bőrtónus és közepesen világos bőrtónus
+👨🏻🫯👨🏽	birkózó férfiak világos bőrtónus és közepes bőrtónus
+👨🏻🫯👨🏾	birkózó férfiak világos bőrtónus és közepesen sötét bőrtónus
+👨🏻🫯👨🏿	birkózó férfiak világos bőrtónus és sötét bőrtónus
 👨🏼	férfi közepesen világos bőrtónus
-👨🏼‍✈	pilóta közepesen világos bőrtónus
-👨🏼‍❤‍👨🏻	pár szívvel férfi férfi közepesen világos bőrtónus és világos bőrtónus
-👨🏼‍❤‍👨🏼	pár szívvel férfi férfi és közepesen világos bőrtónus
-👨🏼‍❤‍👨🏽	pár szívvel férfi férfi közepesen világos bőrtónus és közepes bőrtónus
-👨🏼‍❤‍👨🏾	pár szívvel férfi férfi közepesen világos bőrtónus és közepesen sötét bőrtónus
-👨🏼‍❤‍👨🏿	pár szívvel férfi férfi közepesen világos bőrtónus és sötét bőrtónus
-👨🏼‍❤‍💋‍👨🏻	csók férfi férfi közepesen világos bőrtónus és világos bőrtónus
-👨🏼‍❤‍💋‍👨🏼	csók férfi férfi és közepesen világos bőrtónus
-👨🏼‍❤‍💋‍👨🏽	csók férfi férfi közepesen világos bőrtónus és közepes bőrtónus
-👨🏼‍❤‍💋‍👨🏾	csók férfi férfi közepesen világos bőrtónus és közepesen sötét bőrtónus
-👨🏼‍❤‍💋‍👨🏿	csók férfi férfi közepesen világos bőrtónus és sötét bőrtónus
-👨🏼‍⚕	doktor közepesen világos bőrtónus
-👨🏼‍⚖	bíró közepesen világos bőrtónus
-👨🏼‍🌾	gazda közepesen világos bőrtónus
-👨🏼‍🍳	szakács közepesen világos bőrtónus
-👨🏼‍🍼	kisbabát etető férfi közepesen világos bőrtónus
-👨🏼‍🎓	férfi tanuló közepesen világos bőrtónus
-👨🏼‍🎤	férfi énekes közepesen világos bőrtónus
-👨🏼‍🎨	férfi művész közepesen világos bőrtónus
-👨🏼‍🏫	tanár közepesen világos bőrtónus
-👨🏼‍🏭	férfi munkás közepesen világos bőrtónus
-👨🏼‍🐰‍👨🏻	bulizó férfiak közepesen világos bőrtónus és világos bőrtónus
-👨🏼‍🐰‍👨🏽	bulizó férfiak közepesen világos bőrtónus és közepes bőrtónus
-👨🏼‍🐰‍👨🏾	bulizó férfiak közepesen világos bőrtónus és közepesen sötét bőrtónus
-👨🏼‍🐰‍👨🏿	bulizó férfiak közepesen világos bőrtónus és sötét bőrtónus
-👨🏼‍💻	programozó férfi közepesen világos bőrtónus
-👨🏼‍💼	férfi irodista közepesen világos bőrtónus
-👨🏼‍🔧	szerelő közepesen világos bőrtónus
-👨🏼‍🔬	férfi tudós közepesen világos bőrtónus
-👨🏼‍🚀	űrhajós közepesen világos bőrtónus
-👨🏼‍🚒	tűzoltó közepesen világos bőrtónus
-👨🏼‍🤝‍👨🏻	kézen fogva álló férfiak közepesen világos bőrtónus és világos bőrtónus
-👨🏼‍🤝‍👨🏽	kézen fogva álló férfiak közepesen világos bőrtónus és közepes bőrtónus
-👨🏼‍🤝‍👨🏾	kézen fogva álló férfiak közepesen világos bőrtónus és közepesen sötét bőrtónus
-👨🏼‍🤝‍👨🏿	kézen fogva álló férfiak közepesen világos bőrtónus és sötét bőrtónus
-👨🏼‍🦯	férfi fehér bottal közepesen világos bőrtónus
-👨🏼‍🦯‍➡	férfi fehér bottal közepesen világos bőrtónus és jobbra néző
-👨🏼‍🦰	férfi közepesen világos bőrtónus és vörös haj
-👨🏼‍🦱	férfi közepesen világos bőrtónus és göndör haj
-👨🏼‍🦲	férfi közepesen világos bőrtónus és kopasz
-👨🏼‍🦳	férfi közepesen világos bőrtónus és ősz haj
-👨🏼‍🦼	férfi motoros kerekesszékben közepesen világos bőrtónus
-👨🏼‍🦼‍➡	férfi motoros kerekesszékben közepesen világos bőrtónus és jobbra néző
-👨🏼‍🦽	férfi kézi hajtású kerekesszékben közepesen világos bőrtónus
-👨🏼‍🦽‍➡	férfi kézi hajtású kerekesszékben közepesen világos bőrtónus és jobbra néző
-👨🏼‍🫯‍👨🏻	birkózó férfiak közepesen világos bőrtónus és világos bőrtónus
-👨🏼‍🫯‍👨🏽	birkózó férfiak közepesen világos bőrtónus és közepes bőrtónus
-👨🏼‍🫯‍👨🏾	birkózó férfiak közepesen világos bőrtónus és közepesen sötét bőrtónus
-👨🏼‍🫯‍👨🏿	birkózó férfiak közepesen világos bőrtónus és sötét bőrtónus
+👨🏼✈	pilóta közepesen világos bőrtónus
+👨🏼❤👨🏻	pár szívvel férfi férfi közepesen világos bőrtónus és világos bőrtónus
+👨🏼❤👨🏼	pár szívvel férfi férfi és közepesen világos bőrtónus
+👨🏼❤👨🏽	pár szívvel férfi férfi közepesen világos bőrtónus és közepes bőrtónus
+👨🏼❤👨🏾	pár szívvel férfi férfi közepesen világos bőrtónus és közepesen sötét bőrtónus
+👨🏼❤👨🏿	pár szívvel férfi férfi közepesen világos bőrtónus és sötét bőrtónus
+👨🏼❤💋👨🏻	csók férfi férfi közepesen világos bőrtónus és világos bőrtónus
+👨🏼❤💋👨🏼	csók férfi férfi és közepesen világos bőrtónus
+👨🏼❤💋👨🏽	csók férfi férfi közepesen világos bőrtónus és közepes bőrtónus
+👨🏼❤💋👨🏾	csók férfi férfi közepesen világos bőrtónus és közepesen sötét bőrtónus
+👨🏼❤💋👨🏿	csók férfi férfi közepesen világos bőrtónus és sötét bőrtónus
+👨🏼⚕	doktor közepesen világos bőrtónus
+👨🏼⚖	bíró közepesen világos bőrtónus
+👨🏼🌾	gazda közepesen világos bőrtónus
+👨🏼🍳	szakács közepesen világos bőrtónus
+👨🏼🍼	kisbabát etető férfi közepesen világos bőrtónus
+👨🏼🎓	férfi tanuló közepesen világos bőrtónus
+👨🏼🎤	férfi énekes közepesen világos bőrtónus
+👨🏼🎨	férfi művész közepesen világos bőrtónus
+👨🏼🏫	tanár közepesen világos bőrtónus
+👨🏼🏭	férfi munkás közepesen világos bőrtónus
+👨🏼🐰👨🏻	bulizó férfiak közepesen világos bőrtónus és világos bőrtónus
+👨🏼🐰👨🏽	bulizó férfiak közepesen világos bőrtónus és közepes bőrtónus
+👨🏼🐰👨🏾	bulizó férfiak közepesen világos bőrtónus és közepesen sötét bőrtónus
+👨🏼🐰👨🏿	bulizó férfiak közepesen világos bőrtónus és sötét bőrtónus
+👨🏼💻	programozó férfi közepesen világos bőrtónus
+👨🏼💼	férfi irodista közepesen világos bőrtónus
+👨🏼🔧	szerelő közepesen világos bőrtónus
+👨🏼🔬	férfi tudós közepesen világos bőrtónus
+👨🏼🚀	űrhajós közepesen világos bőrtónus
+👨🏼🚒	tűzoltó közepesen világos bőrtónus
+👨🏼🤝👨🏻	kézen fogva álló férfiak közepesen világos bőrtónus és világos bőrtónus
+👨🏼🤝👨🏽	kézen fogva álló férfiak közepesen világos bőrtónus és közepes bőrtónus
+👨🏼🤝👨🏾	kézen fogva álló férfiak közepesen világos bőrtónus és közepesen sötét bőrtónus
+👨🏼🤝👨🏿	kézen fogva álló férfiak közepesen világos bőrtónus és sötét bőrtónus
+👨🏼🦯	férfi fehér bottal közepesen világos bőrtónus
+👨🏼🦯➡	férfi fehér bottal közepesen világos bőrtónus és jobbra néző
+👨🏼🦰	férfi közepesen világos bőrtónus és vörös haj
+👨🏼🦱	férfi közepesen világos bőrtónus és göndör haj
+👨🏼🦲	férfi közepesen világos bőrtónus és kopasz
+👨🏼🦳	férfi közepesen világos bőrtónus és ősz haj
+👨🏼🦼	férfi motoros kerekesszékben közepesen világos bőrtónus
+👨🏼🦼➡	férfi motoros kerekesszékben közepesen világos bőrtónus és jobbra néző
+👨🏼🦽	férfi kézi hajtású kerekesszékben közepesen világos bőrtónus
+👨🏼🦽➡	férfi kézi hajtású kerekesszékben közepesen világos bőrtónus és jobbra néző
+👨🏼🫯👨🏻	birkózó férfiak közepesen világos bőrtónus és világos bőrtónus
+👨🏼🫯👨🏽	birkózó férfiak közepesen világos bőrtónus és közepes bőrtónus
+👨🏼🫯👨🏾	birkózó férfiak közepesen világos bőrtónus és közepesen sötét bőrtónus
+👨🏼🫯👨🏿	birkózó férfiak közepesen világos bőrtónus és sötét bőrtónus
 👨🏽	férfi közepes bőrtónus
-👨🏽‍✈	pilóta közepes bőrtónus
-👨🏽‍❤‍👨🏻	pár szívvel férfi férfi közepes bőrtónus és világos bőrtónus
-👨🏽‍❤‍👨🏼	pár szívvel férfi férfi közepes bőrtónus és közepesen világos bőrtónus
-👨🏽‍❤‍👨🏽	pár szívvel férfi férfi és közepes bőrtónus
-👨🏽‍❤‍👨🏾	pár szívvel férfi férfi közepes bőrtónus és közepesen sötét bőrtónus
-👨🏽‍❤‍👨🏿	pár szívvel férfi férfi közepes bőrtónus és sötét bőrtónus
-👨🏽‍❤‍💋‍👨🏻	csók férfi férfi közepes bőrtónus és világos bőrtónus
-👨🏽‍❤‍💋‍👨🏼	csók férfi férfi közepes bőrtónus és közepesen világos bőrtónus
-👨🏽‍❤‍💋‍👨🏽	csók férfi férfi és közepes bőrtónus
-👨🏽‍❤‍💋‍👨🏾	csók férfi férfi közepes bőrtónus és közepesen sötét bőrtónus
-👨🏽‍❤‍💋‍👨🏿	csók férfi férfi közepes bőrtónus és sötét bőrtónus
-👨🏽‍⚕	doktor közepes bőrtónus
-👨🏽‍⚖	bíró közepes bőrtónus
-👨🏽‍🌾	gazda közepes bőrtónus
-👨🏽‍🍳	szakács közepes bőrtónus
-👨🏽‍🍼	kisbabát etető férfi közepes bőrtónus
-👨🏽‍🎓	férfi tanuló közepes bőrtónus
-👨🏽‍🎤	férfi énekes közepes bőrtónus
-👨🏽‍🎨	férfi művész közepes bőrtónus
-👨🏽‍🏫	tanár közepes bőrtónus
-👨🏽‍🏭	férfi munkás közepes bőrtónus
-👨🏽‍🐰‍👨🏻	bulizó férfiak közepes bőrtónus és világos bőrtónus
-👨🏽‍🐰‍👨🏼	bulizó férfiak közepes bőrtónus és közepesen világos bőrtónus
-👨🏽‍🐰‍👨🏾	bulizó férfiak közepes bőrtónus és közepesen sötét bőrtónus
-👨🏽‍🐰‍👨🏿	bulizó férfiak közepes bőrtónus és sötét bőrtónus
-👨🏽‍💻	programozó férfi közepes bőrtónus
-👨🏽‍💼	férfi irodista közepes bőrtónus
-👨🏽‍🔧	szerelő közepes bőrtónus
-👨🏽‍🔬	férfi tudós közepes bőrtónus
-👨🏽‍🚀	űrhajós közepes bőrtónus
-👨🏽‍🚒	tűzoltó közepes bőrtónus
-👨🏽‍🤝‍👨🏻	kézen fogva álló férfiak közepes bőrtónus és világos bőrtónus
-👨🏽‍🤝‍👨🏼	kézen fogva álló férfiak közepes bőrtónus és közepesen világos bőrtónus
-👨🏽‍🤝‍👨🏾	kézen fogva álló férfiak közepes bőrtónus és közepesen sötét bőrtónus
-👨🏽‍🤝‍👨🏿	kézen fogva álló férfiak közepes bőrtónus és sötét bőrtónus
-👨🏽‍🦯	férfi fehér bottal közepes bőrtónus
-👨🏽‍🦯‍➡	férfi fehér bottal közepes bőrtónus és jobbra néző
-👨🏽‍🦰	férfi közepes bőrtónus és vörös haj
-👨🏽‍🦱	férfi közepes bőrtónus és göndör haj
-👨🏽‍🦲	férfi közepes bőrtónus és kopasz
-👨🏽‍🦳	férfi közepes bőrtónus és ősz haj
-👨🏽‍🦼	férfi motoros kerekesszékben közepes bőrtónus
-👨🏽‍🦼‍➡	férfi motoros kerekesszékben közepes bőrtónus és jobbra néző
-👨🏽‍🦽	férfi kézi hajtású kerekesszékben közepes bőrtónus
-👨🏽‍🦽‍➡	férfi kézi hajtású kerekesszékben közepes bőrtónus és jobbra néző
-👨🏽‍🫯‍👨🏻	birkózó férfiak közepes bőrtónus és világos bőrtónus
-👨🏽‍🫯‍👨🏼	birkózó férfiak közepes bőrtónus és közepesen világos bőrtónus
-👨🏽‍🫯‍👨🏾	birkózó férfiak közepes bőrtónus és közepesen sötét bőrtónus
-👨🏽‍🫯‍👨🏿	birkózó férfiak közepes bőrtónus és sötét bőrtónus
+👨🏽✈	pilóta közepes bőrtónus
+👨🏽❤👨🏻	pár szívvel férfi férfi közepes bőrtónus és világos bőrtónus
+👨🏽❤👨🏼	pár szívvel férfi férfi közepes bőrtónus és közepesen világos bőrtónus
+👨🏽❤👨🏽	pár szívvel férfi férfi és közepes bőrtónus
+👨🏽❤👨🏾	pár szívvel férfi férfi közepes bőrtónus és közepesen sötét bőrtónus
+👨🏽❤👨🏿	pár szívvel férfi férfi közepes bőrtónus és sötét bőrtónus
+👨🏽❤💋👨🏻	csók férfi férfi közepes bőrtónus és világos bőrtónus
+👨🏽❤💋👨🏼	csók férfi férfi közepes bőrtónus és közepesen világos bőrtónus
+👨🏽❤💋👨🏽	csók férfi férfi és közepes bőrtónus
+👨🏽❤💋👨🏾	csók férfi férfi közepes bőrtónus és közepesen sötét bőrtónus
+👨🏽❤💋👨🏿	csók férfi férfi közepes bőrtónus és sötét bőrtónus
+👨🏽⚕	doktor közepes bőrtónus
+👨🏽⚖	bíró közepes bőrtónus
+👨🏽🌾	gazda közepes bőrtónus
+👨🏽🍳	szakács közepes bőrtónus
+👨🏽🍼	kisbabát etető férfi közepes bőrtónus
+👨🏽🎓	férfi tanuló közepes bőrtónus
+👨🏽🎤	férfi énekes közepes bőrtónus
+👨🏽🎨	férfi művész közepes bőrtónus
+👨🏽🏫	tanár közepes bőrtónus
+👨🏽🏭	férfi munkás közepes bőrtónus
+👨🏽🐰👨🏻	bulizó férfiak közepes bőrtónus és világos bőrtónus
+👨🏽🐰👨🏼	bulizó férfiak közepes bőrtónus és közepesen világos bőrtónus
+👨🏽🐰👨🏾	bulizó férfiak közepes bőrtónus és közepesen sötét bőrtónus
+👨🏽🐰👨🏿	bulizó férfiak közepes bőrtónus és sötét bőrtónus
+👨🏽💻	programozó férfi közepes bőrtónus
+👨🏽💼	férfi irodista közepes bőrtónus
+👨🏽🔧	szerelő közepes bőrtónus
+👨🏽🔬	férfi tudós közepes bőrtónus
+👨🏽🚀	űrhajós közepes bőrtónus
+👨🏽🚒	tűzoltó közepes bőrtónus
+👨🏽🤝👨🏻	kézen fogva álló férfiak közepes bőrtónus és világos bőrtónus
+👨🏽🤝👨🏼	kézen fogva álló férfiak közepes bőrtónus és közepesen világos bőrtónus
+👨🏽🤝👨🏾	kézen fogva álló férfiak közepes bőrtónus és közepesen sötét bőrtónus
+👨🏽🤝👨🏿	kézen fogva álló férfiak közepes bőrtónus és sötét bőrtónus
+👨🏽🦯	férfi fehér bottal közepes bőrtónus
+👨🏽🦯➡	férfi fehér bottal közepes bőrtónus és jobbra néző
+👨🏽🦰	férfi közepes bőrtónus és vörös haj
+👨🏽🦱	férfi közepes bőrtónus és göndör haj
+👨🏽🦲	férfi közepes bőrtónus és kopasz
+👨🏽🦳	férfi közepes bőrtónus és ősz haj
+👨🏽🦼	férfi motoros kerekesszékben közepes bőrtónus
+👨🏽🦼➡	férfi motoros kerekesszékben közepes bőrtónus és jobbra néző
+👨🏽🦽	férfi kézi hajtású kerekesszékben közepes bőrtónus
+👨🏽🦽➡	férfi kézi hajtású kerekesszékben közepes bőrtónus és jobbra néző
+👨🏽🫯👨🏻	birkózó férfiak közepes bőrtónus és világos bőrtónus
+👨🏽🫯👨🏼	birkózó férfiak közepes bőrtónus és közepesen világos bőrtónus
+👨🏽🫯👨🏾	birkózó férfiak közepes bőrtónus és közepesen sötét bőrtónus
+👨🏽🫯👨🏿	birkózó férfiak közepes bőrtónus és sötét bőrtónus
 👨🏾	férfi közepesen sötét bőrtónus
-👨🏾‍✈	pilóta közepesen sötét bőrtónus
-👨🏾‍❤‍👨🏻	pár szívvel férfi férfi közepesen sötét bőrtónus és világos bőrtónus
-👨🏾‍❤‍👨🏼	pár szívvel férfi férfi közepesen sötét bőrtónus és közepesen világos bőrtónus
-👨🏾‍❤‍👨🏽	pár szívvel férfi férfi közepesen sötét bőrtónus és közepes bőrtónus
-👨🏾‍❤‍👨🏾	pár szívvel férfi férfi és közepesen sötét bőrtónus
-👨🏾‍❤‍👨🏿	pár szívvel férfi férfi közepesen sötét bőrtónus és sötét bőrtónus
-👨🏾‍❤‍💋‍👨🏻	csók férfi férfi közepesen sötét bőrtónus és világos bőrtónus
-👨🏾‍❤‍💋‍👨🏼	csók férfi férfi közepesen sötét bőrtónus és közepesen világos bőrtónus
-👨🏾‍❤‍💋‍👨🏽	csók férfi férfi közepesen sötét bőrtónus és közepes bőrtónus
-👨🏾‍❤‍💋‍👨🏾	csók férfi férfi és közepesen sötét bőrtónus
-👨🏾‍❤‍💋‍👨🏿	csók férfi férfi közepesen sötét bőrtónus és sötét bőrtónus
-👨🏾‍⚕	doktor közepesen sötét bőrtónus
-👨🏾‍⚖	bíró közepesen sötét bőrtónus
-👨🏾‍🌾	gazda közepesen sötét bőrtónus
-👨🏾‍🍳	szakács közepesen sötét bőrtónus
-👨🏾‍🍼	kisbabát etető férfi közepesen sötét bőrtónus
-👨🏾‍🎓	férfi tanuló közepesen sötét bőrtónus
-👨🏾‍🎤	férfi énekes közepesen sötét bőrtónus
-👨🏾‍🎨	férfi művész közepesen sötét bőrtónus
-👨🏾‍🏫	tanár közepesen sötét bőrtónus
-👨🏾‍🏭	férfi munkás közepesen sötét bőrtónus
-👨🏾‍🐰‍👨🏻	bulizó férfiak közepesen sötét bőrtónus és világos bőrtónus
-👨🏾‍🐰‍👨🏼	bulizó férfiak közepesen sötét bőrtónus és közepesen világos bőrtónus
-👨🏾‍🐰‍👨🏽	bulizó férfiak közepesen sötét bőrtónus és közepes bőrtónus
-👨🏾‍🐰‍👨🏿	bulizó férfiak közepesen sötét bőrtónus és sötét bőrtónus
-👨🏾‍💻	programozó férfi közepesen sötét bőrtónus
-👨🏾‍💼	férfi irodista közepesen sötét bőrtónus
-👨🏾‍🔧	szerelő közepesen sötét bőrtónus
-👨🏾‍🔬	férfi tudós közepesen sötét bőrtónus
-👨🏾‍🚀	űrhajós közepesen sötét bőrtónus
-👨🏾‍🚒	tűzoltó közepesen sötét bőrtónus
-👨🏾‍🤝‍👨🏻	kézen fogva álló férfiak közepesen sötét bőrtónus és világos bőrtónus
-👨🏾‍🤝‍👨🏼	kézen fogva álló férfiak közepesen sötét bőrtónus és közepesen világos bőrtónus
-👨🏾‍🤝‍👨🏽	kézen fogva álló férfiak közepesen sötét bőrtónus és közepes bőrtónus
-👨🏾‍🤝‍👨🏿	kézen fogva álló férfiak közepesen sötét bőrtónus és sötét bőrtónus
-👨🏾‍🦯	férfi fehér bottal közepesen sötét bőrtónus
-👨🏾‍🦯‍➡	férfi fehér bottal közepesen sötét bőrtónus és jobbra néző
-👨🏾‍🦰	férfi közepesen sötét bőrtónus és vörös haj
-👨🏾‍🦱	férfi közepesen sötét bőrtónus és göndör haj
-👨🏾‍🦲	férfi közepesen sötét bőrtónus és kopasz
-👨🏾‍🦳	férfi közepesen sötét bőrtónus és ősz haj
-👨🏾‍🦼	férfi motoros kerekesszékben közepesen sötét bőrtónus
-👨🏾‍🦼‍➡	férfi motoros kerekesszékben közepesen sötét bőrtónus és jobbra néző
-👨🏾‍🦽	férfi kézi hajtású kerekesszékben közepesen sötét bőrtónus
-👨🏾‍🦽‍➡	férfi kézi hajtású kerekesszékben közepesen sötét bőrtónus és jobbra néző
-👨🏾‍🫯‍👨🏻	birkózó férfiak közepesen sötét bőrtónus és világos bőrtónus
-👨🏾‍🫯‍👨🏼	birkózó férfiak közepesen sötét bőrtónus és közepesen világos bőrtónus
-👨🏾‍🫯‍👨🏽	birkózó férfiak közepesen sötét bőrtónus és közepes bőrtónus
-👨🏾‍🫯‍👨🏿	birkózó férfiak közepesen sötét bőrtónus és sötét bőrtónus
+👨🏾✈	pilóta közepesen sötét bőrtónus
+👨🏾❤👨🏻	pár szívvel férfi férfi közepesen sötét bőrtónus és világos bőrtónus
+👨🏾❤👨🏼	pár szívvel férfi férfi közepesen sötét bőrtónus és közepesen világos bőrtónus
+👨🏾❤👨🏽	pár szívvel férfi férfi közepesen sötét bőrtónus és közepes bőrtónus
+👨🏾❤👨🏾	pár szívvel férfi férfi és közepesen sötét bőrtónus
+👨🏾❤👨🏿	pár szívvel férfi férfi közepesen sötét bőrtónus és sötét bőrtónus
+👨🏾❤💋👨🏻	csók férfi férfi közepesen sötét bőrtónus és világos bőrtónus
+👨🏾❤💋👨🏼	csók férfi férfi közepesen sötét bőrtónus és közepesen világos bőrtónus
+👨🏾❤💋👨🏽	csók férfi férfi közepesen sötét bőrtónus és közepes bőrtónus
+👨🏾❤💋👨🏾	csók férfi férfi és közepesen sötét bőrtónus
+👨🏾❤💋👨🏿	csók férfi férfi közepesen sötét bőrtónus és sötét bőrtónus
+👨🏾⚕	doktor közepesen sötét bőrtónus
+👨🏾⚖	bíró közepesen sötét bőrtónus
+👨🏾🌾	gazda közepesen sötét bőrtónus
+👨🏾🍳	szakács közepesen sötét bőrtónus
+👨🏾🍼	kisbabát etető férfi közepesen sötét bőrtónus
+👨🏾🎓	férfi tanuló közepesen sötét bőrtónus
+👨🏾🎤	férfi énekes közepesen sötét bőrtónus
+👨🏾🎨	férfi művész közepesen sötét bőrtónus
+👨🏾🏫	tanár közepesen sötét bőrtónus
+👨🏾🏭	férfi munkás közepesen sötét bőrtónus
+👨🏾🐰👨🏻	bulizó férfiak közepesen sötét bőrtónus és világos bőrtónus
+👨🏾🐰👨🏼	bulizó férfiak közepesen sötét bőrtónus és közepesen világos bőrtónus
+👨🏾🐰👨🏽	bulizó férfiak közepesen sötét bőrtónus és közepes bőrtónus
+👨🏾🐰👨🏿	bulizó férfiak közepesen sötét bőrtónus és sötét bőrtónus
+👨🏾💻	programozó férfi közepesen sötét bőrtónus
+👨🏾💼	férfi irodista közepesen sötét bőrtónus
+👨🏾🔧	szerelő közepesen sötét bőrtónus
+👨🏾🔬	férfi tudós közepesen sötét bőrtónus
+👨🏾🚀	űrhajós közepesen sötét bőrtónus
+👨🏾🚒	tűzoltó közepesen sötét bőrtónus
+👨🏾🤝👨🏻	kézen fogva álló férfiak közepesen sötét bőrtónus és világos bőrtónus
+👨🏾🤝👨🏼	kézen fogva álló férfiak közepesen sötét bőrtónus és közepesen világos bőrtónus
+👨🏾🤝👨🏽	kézen fogva álló férfiak közepesen sötét bőrtónus és közepes bőrtónus
+👨🏾🤝👨🏿	kézen fogva álló férfiak közepesen sötét bőrtónus és sötét bőrtónus
+👨🏾🦯	férfi fehér bottal közepesen sötét bőrtónus
+👨🏾🦯➡	férfi fehér bottal közepesen sötét bőrtónus és jobbra néző
+👨🏾🦰	férfi közepesen sötét bőrtónus és vörös haj
+👨🏾🦱	férfi közepesen sötét bőrtónus és göndör haj
+👨🏾🦲	férfi közepesen sötét bőrtónus és kopasz
+👨🏾🦳	férfi közepesen sötét bőrtónus és ősz haj
+👨🏾🦼	férfi motoros kerekesszékben közepesen sötét bőrtónus
+👨🏾🦼➡	férfi motoros kerekesszékben közepesen sötét bőrtónus és jobbra néző
+👨🏾🦽	férfi kézi hajtású kerekesszékben közepesen sötét bőrtónus
+👨🏾🦽➡	férfi kézi hajtású kerekesszékben közepesen sötét bőrtónus és jobbra néző
+👨🏾🫯👨🏻	birkózó férfiak közepesen sötét bőrtónus és világos bőrtónus
+👨🏾🫯👨🏼	birkózó férfiak közepesen sötét bőrtónus és közepesen világos bőrtónus
+👨🏾🫯👨🏽	birkózó férfiak közepesen sötét bőrtónus és közepes bőrtónus
+👨🏾🫯👨🏿	birkózó férfiak közepesen sötét bőrtónus és sötét bőrtónus
 👨🏿	férfi sötét bőrtónus
-👨🏿‍✈	pilóta sötét bőrtónus
-👨🏿‍❤‍👨🏻	pár szívvel férfi férfi sötét bőrtónus és világos bőrtónus
-👨🏿‍❤‍👨🏼	pár szívvel férfi férfi sötét bőrtónus és közepesen világos bőrtónus
-👨🏿‍❤‍👨🏽	pár szívvel férfi férfi sötét bőrtónus és közepes bőrtónus
-👨🏿‍❤‍👨🏾	pár szívvel férfi férfi sötét bőrtónus és közepesen sötét bőrtónus
-👨🏿‍❤‍👨🏿	pár szívvel férfi férfi és sötét bőrtónus
-👨🏿‍❤‍💋‍👨🏻	csók férfi férfi sötét bőrtónus és világos bőrtónus
-👨🏿‍❤‍💋‍👨🏼	csók férfi férfi sötét bőrtónus és közepesen világos bőrtónus
-👨🏿‍❤‍💋‍👨🏽	csók férfi férfi sötét bőrtónus és közepes bőrtónus
-👨🏿‍❤‍💋‍👨🏾	csók férfi férfi sötét bőrtónus és közepesen sötét bőrtónus
-👨🏿‍❤‍💋‍👨🏿	csók férfi férfi és sötét bőrtónus
-👨🏿‍⚕	doktor sötét bőrtónus
-👨🏿‍⚖	bíró sötét bőrtónus
-👨🏿‍🌾	gazda sötét bőrtónus
-👨🏿‍🍳	szakács sötét bőrtónus
-👨🏿‍🍼	kisbabát etető férfi sötét bőrtónus
-👨🏿‍🎓	férfi tanuló sötét bőrtónus
-👨🏿‍🎤	férfi énekes sötét bőrtónus
-👨🏿‍🎨	férfi művész sötét bőrtónus
-👨🏿‍🏫	tanár sötét bőrtónus
-👨🏿‍🏭	férfi munkás sötét bőrtónus
-👨🏿‍🐰‍👨🏻	bulizó férfiak sötét bőrtónus és világos bőrtónus
-👨🏿‍🐰‍👨🏼	bulizó férfiak sötét bőrtónus és közepesen világos bőrtónus
-👨🏿‍🐰‍👨🏽	bulizó férfiak sötét bőrtónus és közepes bőrtónus
-👨🏿‍🐰‍👨🏾	bulizó férfiak sötét bőrtónus és közepesen sötét bőrtónus
-👨🏿‍💻	programozó férfi sötét bőrtónus
-👨🏿‍💼	férfi irodista sötét bőrtónus
-👨🏿‍🔧	szerelő sötét bőrtónus
-👨🏿‍🔬	férfi tudós sötét bőrtónus
-👨🏿‍🚀	űrhajós sötét bőrtónus
-👨🏿‍🚒	tűzoltó sötét bőrtónus
-👨🏿‍🤝‍👨🏻	kézen fogva álló férfiak sötét bőrtónus és világos bőrtónus
-👨🏿‍🤝‍👨🏼	kézen fogva álló férfiak sötét bőrtónus és közepesen világos bőrtónus
-👨🏿‍🤝‍👨🏽	kézen fogva álló férfiak sötét bőrtónus és közepes bőrtónus
-👨🏿‍🤝‍👨🏾	kézen fogva álló férfiak sötét bőrtónus és közepesen sötét bőrtónus
-👨🏿‍🦯	férfi fehér bottal sötét bőrtónus
-👨🏿‍🦯‍➡	férfi fehér bottal sötét bőrtónus és jobbra néző
-👨🏿‍🦰	férfi sötét bőrtónus és vörös haj
-👨🏿‍🦱	férfi sötét bőrtónus és göndör haj
-👨🏿‍🦲	férfi sötét bőrtónus és kopasz
-👨🏿‍🦳	férfi sötét bőrtónus és ősz haj
-👨🏿‍🦼	férfi motoros kerekesszékben sötét bőrtónus
-👨🏿‍🦼‍➡	férfi motoros kerekesszékben sötét bőrtónus és jobbra néző
-👨🏿‍🦽	férfi kézi hajtású kerekesszékben sötét bőrtónus
-👨🏿‍🦽‍➡	férfi kézi hajtású kerekesszékben sötét bőrtónus és jobbra néző
-👨🏿‍🫯‍👨🏻	birkózó férfiak sötét bőrtónus és világos bőrtónus
-👨🏿‍🫯‍👨🏼	birkózó férfiak sötét bőrtónus és közepesen világos bőrtónus
-👨🏿‍🫯‍👨🏽	birkózó férfiak sötét bőrtónus és közepes bőrtónus
-👨🏿‍🫯‍👨🏾	birkózó férfiak sötét bőrtónus és közepesen sötét bőrtónus
-👨‍👦	család férfi és fiú
-👨‍👦‍👦	család férfi fiú és fiú
-👨‍👧	család férfi és lány
-👨‍👧‍👦	család férfi lány és fiú
-👨‍👧‍👧	család férfi lány és lány
-👨‍👨‍👦	család férfi férfi és fiú
-👨‍👨‍👦‍👦	család férfi férfi fiú és fiú
-👨‍👨‍👧	család férfi férfi és lány
-👨‍👨‍👧‍👦	család férfi férfi lány és fiú
-👨‍👨‍👧‍👧	család férfi férfi lány és lány
-👨‍👩‍👦	család férfi nő és fiú
-👨‍👩‍👦‍👦	család férfi nő fiú és fiú
-👨‍👩‍👧	család férfi nő és lány
-👨‍👩‍👧‍👦	család férfi nő lány és fiú
-👨‍👩‍👧‍👧	család férfi nő lány és lány
-👨‍💻	programozó férfi
-👨‍💼	férfi irodista
-👨‍🔧	szerelő
-👨‍🔬	férfi tudós
-👨‍🚀	űrhajós
-👨‍🚒	tűzoltó
-👨‍🦯	férfi fehér bottal
-👨‍🦯‍➡	férfi fehér bottal jobbra néző
-👨‍🦰	férfi vörös haj
-👨‍🦱	férfi göndör haj
-👨‍🦲	férfi kopasz
-👨‍🦳	férfi ősz haj
-👨‍🦼	férfi motoros kerekesszékben
-👨‍🦼‍➡	férfi motoros kerekesszékben jobbra néző
-👨‍🦽	férfi kézi hajtású kerekesszékben
-👨‍🦽‍➡	férfi kézi hajtású kerekesszékben jobbra néző
+👨🏿✈	pilóta sötét bőrtónus
+👨🏿❤👨🏻	pár szívvel férfi férfi sötét bőrtónus és világos bőrtónus
+👨🏿❤👨🏼	pár szívvel férfi férfi sötét bőrtónus és közepesen világos bőrtónus
+👨🏿❤👨🏽	pár szívvel férfi férfi sötét bőrtónus és közepes bőrtónus
+👨🏿❤👨🏾	pár szívvel férfi férfi sötét bőrtónus és közepesen sötét bőrtónus
+👨🏿❤👨🏿	pár szívvel férfi férfi és sötét bőrtónus
+👨🏿❤💋👨🏻	csók férfi férfi sötét bőrtónus és világos bőrtónus
+👨🏿❤💋👨🏼	csók férfi férfi sötét bőrtónus és közepesen világos bőrtónus
+👨🏿❤💋👨🏽	csók férfi férfi sötét bőrtónus és közepes bőrtónus
+👨🏿❤💋👨🏾	csók férfi férfi sötét bőrtónus és közepesen sötét bőrtónus
+👨🏿❤💋👨🏿	csók férfi férfi és sötét bőrtónus
+👨🏿⚕	doktor sötét bőrtónus
+👨🏿⚖	bíró sötét bőrtónus
+👨🏿🌾	gazda sötét bőrtónus
+👨🏿🍳	szakács sötét bőrtónus
+👨🏿🍼	kisbabát etető férfi sötét bőrtónus
+👨🏿🎓	férfi tanuló sötét bőrtónus
+👨🏿🎤	férfi énekes sötét bőrtónus
+👨🏿🎨	férfi művész sötét bőrtónus
+👨🏿🏫	tanár sötét bőrtónus
+👨🏿🏭	férfi munkás sötét bőrtónus
+👨🏿🐰👨🏻	bulizó férfiak sötét bőrtónus és világos bőrtónus
+👨🏿🐰👨🏼	bulizó férfiak sötét bőrtónus és közepesen világos bőrtónus
+👨🏿🐰👨🏽	bulizó férfiak sötét bőrtónus és közepes bőrtónus
+👨🏿🐰👨🏾	bulizó férfiak sötét bőrtónus és közepesen sötét bőrtónus
+👨🏿💻	programozó férfi sötét bőrtónus
+👨🏿💼	férfi irodista sötét bőrtónus
+👨🏿🔧	szerelő sötét bőrtónus
+👨🏿🔬	férfi tudós sötét bőrtónus
+👨🏿🚀	űrhajós sötét bőrtónus
+👨🏿🚒	tűzoltó sötét bőrtónus
+👨🏿🤝👨🏻	kézen fogva álló férfiak sötét bőrtónus és világos bőrtónus
+👨🏿🤝👨🏼	kézen fogva álló férfiak sötét bőrtónus és közepesen világos bőrtónus
+👨🏿🤝👨🏽	kézen fogva álló férfiak sötét bőrtónus és közepes bőrtónus
+👨🏿🤝👨🏾	kézen fogva álló férfiak sötét bőrtónus és közepesen sötét bőrtónus
+👨🏿🦯	férfi fehér bottal sötét bőrtónus
+👨🏿🦯➡	férfi fehér bottal sötét bőrtónus és jobbra néző
+👨🏿🦰	férfi sötét bőrtónus és vörös haj
+👨🏿🦱	férfi sötét bőrtónus és göndör haj
+👨🏿🦲	férfi sötét bőrtónus és kopasz
+👨🏿🦳	férfi sötét bőrtónus és ősz haj
+👨🏿🦼	férfi motoros kerekesszékben sötét bőrtónus
+👨🏿🦼➡	férfi motoros kerekesszékben sötét bőrtónus és jobbra néző
+👨🏿🦽	férfi kézi hajtású kerekesszékben sötét bőrtónus
+👨🏿🦽➡	férfi kézi hajtású kerekesszékben sötét bőrtónus és jobbra néző
+👨🏿🫯👨🏻	birkózó férfiak sötét bőrtónus és világos bőrtónus
+👨🏿🫯👨🏼	birkózó férfiak sötét bőrtónus és közepesen világos bőrtónus
+👨🏿🫯👨🏽	birkózó férfiak sötét bőrtónus és közepes bőrtónus
+👨🏿🫯👨🏾	birkózó férfiak sötét bőrtónus és közepesen sötét bőrtónus
+👨👦	család férfi és fiú
+👨👦👦	család férfi fiú és fiú
+👨👧	család férfi és lány
+👨👧👦	család férfi lány és fiú
+👨👧👧	család férfi lány és lány
+👨👨👦	család férfi férfi és fiú
+👨👨👦👦	család férfi férfi fiú és fiú
+👨👨👧	család férfi férfi és lány
+👨👨👧👦	család férfi férfi lány és fiú
+👨👨👧👧	család férfi férfi lány és lány
+👨👩👦	család férfi nő és fiú
+👨👩👦👦	család férfi nő fiú és fiú
+👨👩👧	család férfi nő és lány
+👨👩👧👦	család férfi nő lány és fiú
+👨👩👧👧	család férfi nő lány és lány
+👨💻	programozó férfi
+👨💼	férfi irodista
+👨🔧	szerelő
+👨🔬	férfi tudós
+👨🚀	űrhajós
+👨🚒	tűzoltó
+👨🦯	férfi fehér bottal
+👨🦯➡	férfi fehér bottal jobbra néző
+👨🦰	férfi vörös haj
+👨🦱	férfi göndör haj
+👨🦲	férfi kopasz
+👨🦳	férfi ősz haj
+👨🦼	férfi motoros kerekesszékben
+👨🦼➡	férfi motoros kerekesszékben jobbra néző
+👨🦽	férfi kézi hajtású kerekesszékben
+👨🦽➡	férfi kézi hajtású kerekesszékben jobbra néző
 👩	nő
-👩‍✈	pilótanő
-👩‍❤‍👨	pár szívvel nő és férfi
-👩‍❤‍👩	pár szívvel nő és nő
-👩‍❤‍💋‍👨	csók nő és férfi
-👩‍❤‍💋‍👩	csók nő és nő
-👩‍⚕	doktornő
-👩‍⚖	bírónő
-👩‍🌾	női gazda
-👩‍🍳	szakácsnő
-👩‍🍼	kisbabát etető nő
-👩‍🎓	női tanuló
-👩‍🎤	női énekes
-👩‍🎨	női művész
-👩‍🏫	tanárnő
-👩‍🏭	női munkás
+👩✈	pilótanő
+👩❤👨	pár szívvel nő és férfi
+👩❤👩	pár szívvel nő és nő
+👩❤💋👨	csók nő és férfi
+👩❤💋👩	csók nő és nő
+👩⚕	doktornő
+👩⚖	bírónő
+👩🌾	női gazda
+👩🍳	szakácsnő
+👩🍼	kisbabát etető nő
+👩🎓	női tanuló
+👩🎤	női énekes
+👩🎨	női művész
+👩🏫	tanárnő
+👩🏭	női munkás
 👩🏻	nő világos bőrtónus
-👩🏻‍✈	pilótanő világos bőrtónus
-👩🏻‍❤‍👨🏻	pár szívvel nő férfi és világos bőrtónus
-👩🏻‍❤‍👨🏼	pár szívvel nő férfi világos bőrtónus és közepesen világos bőrtónus
-👩🏻‍❤‍👨🏽	pár szívvel nő férfi világos bőrtónus és közepes bőrtónus
-👩🏻‍❤‍👨🏾	pár szívvel nő férfi világos bőrtónus és közepesen sötét bőrtónus
-👩🏻‍❤‍👨🏿	pár szívvel nő férfi világos bőrtónus és sötét bőrtónus
-👩🏻‍❤‍👩🏻	pár szívvel nő nő és világos bőrtónus
-👩🏻‍❤‍👩🏼	pár szívvel nő nő világos bőrtónus és közepesen világos bőrtónus
-👩🏻‍❤‍👩🏽	pár szívvel nő nő világos bőrtónus és közepes bőrtónus
-👩🏻‍❤‍👩🏾	pár szívvel nő nő világos bőrtónus és közepesen sötét bőrtónus
-👩🏻‍❤‍👩🏿	pár szívvel nő nő világos bőrtónus és sötét bőrtónus
-👩🏻‍❤‍💋‍👨🏻	csók nő férfi és világos bőrtónus
-👩🏻‍❤‍💋‍👨🏼	csók nő férfi világos bőrtónus és közepesen világos bőrtónus
-👩🏻‍❤‍💋‍👨🏽	csók nő férfi világos bőrtónus és közepes bőrtónus
-👩🏻‍❤‍💋‍👨🏾	csók nő férfi világos bőrtónus és közepesen sötét bőrtónus
-👩🏻‍❤‍💋‍👨🏿	csók nő férfi világos bőrtónus és sötét bőrtónus
-👩🏻‍❤‍💋‍👩🏻	csók nő nő és világos bőrtónus
-👩🏻‍❤‍💋‍👩🏼	csók nő nő világos bőrtónus és közepesen világos bőrtónus
-👩🏻‍❤‍💋‍👩🏽	csók nő nő világos bőrtónus és közepes bőrtónus
-👩🏻‍❤‍💋‍👩🏾	csók nő nő világos bőrtónus és közepesen sötét bőrtónus
-👩🏻‍❤‍💋‍👩🏿	csók nő nő világos bőrtónus és sötét bőrtónus
-👩🏻‍⚕	doktornő világos bőrtónus
-👩🏻‍⚖	bírónő világos bőrtónus
-👩🏻‍🌾	női gazda világos bőrtónus
-👩🏻‍🍳	szakácsnő világos bőrtónus
-👩🏻‍🍼	kisbabát etető nő világos bőrtónus
-👩🏻‍🎓	női tanuló világos bőrtónus
-👩🏻‍🎤	női énekes világos bőrtónus
-👩🏻‍🎨	női művész világos bőrtónus
-👩🏻‍🏫	tanárnő világos bőrtónus
-👩🏻‍🏭	női munkás világos bőrtónus
-👩🏻‍🐰‍👩🏼	bulizó nők világos bőrtónus és közepesen világos bőrtónus
-👩🏻‍🐰‍👩🏽	bulizó nők világos bőrtónus és közepes bőrtónus
-👩🏻‍🐰‍👩🏾	bulizó nők világos bőrtónus és közepesen sötét bőrtónus
-👩🏻‍🐰‍👩🏿	bulizó nők világos bőrtónus és sötét bőrtónus
-👩🏻‍💻	programozó nő világos bőrtónus
-👩🏻‍💼	női irodista világos bőrtónus
-👩🏻‍🔧	szerelőnő világos bőrtónus
-👩🏻‍🔬	női tudós világos bőrtónus
-👩🏻‍🚀	űrhajósnő világos bőrtónus
-👩🏻‍🚒	tűzoltónő világos bőrtónus
-👩🏻‍🤝‍👨🏼	kézen fogva álló férfi és nő világos bőrtónus és közepesen világos bőrtónus
-👩🏻‍🤝‍👨🏽	kézen fogva álló férfi és nő világos bőrtónus és közepes bőrtónus
-👩🏻‍🤝‍👨🏾	kézen fogva álló férfi és nő világos bőrtónus és közepesen sötét bőrtónus
-👩🏻‍🤝‍👨🏿	kézen fogva álló férfi és nő világos bőrtónus és sötét bőrtónus
-👩🏻‍🤝‍👩🏼	kézen fogva álló nők világos bőrtónus és közepesen világos bőrtónus
-👩🏻‍🤝‍👩🏽	kézen fogva álló nők világos bőrtónus és közepes bőrtónus
-👩🏻‍🤝‍👩🏾	kézen fogva álló nők világos bőrtónus és közepesen sötét bőrtónus
-👩🏻‍🤝‍👩🏿	kézen fogva álló nők világos bőrtónus és sötét bőrtónus
-👩🏻‍🦯	nő fehér bottal világos bőrtónus
-👩🏻‍🦯‍➡	nő fehér bottal világos bőrtónus és jobbra néző
-👩🏻‍🦰	nő világos bőrtónus és vörös haj
-👩🏻‍🦱	nő világos bőrtónus és göndör haj
-👩🏻‍🦲	nő világos bőrtónus és kopasz
-👩🏻‍🦳	nő világos bőrtónus és ősz haj
-👩🏻‍🦼	nő motoros kerekesszékben világos bőrtónus
-👩🏻‍🦼‍➡	nő motoros kerekesszékben világos bőrtónus és jobbra néző
-👩🏻‍🦽	nő kézi hajtású kerekesszékben világos bőrtónus
-👩🏻‍🦽‍➡	nő kézi hajtású kerekesszékben világos bőrtónus és jobbra néző
-👩🏻‍🫯‍👩🏼	birkózó nők világos bőrtónus és közepesen világos bőrtónus
-👩🏻‍🫯‍👩🏽	birkózó nők világos bőrtónus és közepes bőrtónus
-👩🏻‍🫯‍👩🏾	birkózó nők világos bőrtónus és közepesen sötét bőrtónus
-👩🏻‍🫯‍👩🏿	birkózó nők világos bőrtónus és sötét bőrtónus
+👩🏻✈	pilótanő világos bőrtónus
+👩🏻❤👨🏻	pár szívvel nő férfi és világos bőrtónus
+👩🏻❤👨🏼	pár szívvel nő férfi világos bőrtónus és közepesen világos bőrtónus
+👩🏻❤👨🏽	pár szívvel nő férfi világos bőrtónus és közepes bőrtónus
+👩🏻❤👨🏾	pár szívvel nő férfi világos bőrtónus és közepesen sötét bőrtónus
+👩🏻❤👨🏿	pár szívvel nő férfi világos bőrtónus és sötét bőrtónus
+👩🏻❤👩🏻	pár szívvel nő nő és világos bőrtónus
+👩🏻❤👩🏼	pár szívvel nő nő világos bőrtónus és közepesen világos bőrtónus
+👩🏻❤👩🏽	pár szívvel nő nő világos bőrtónus és közepes bőrtónus
+👩🏻❤👩🏾	pár szívvel nő nő világos bőrtónus és közepesen sötét bőrtónus
+👩🏻❤👩🏿	pár szívvel nő nő világos bőrtónus és sötét bőrtónus
+👩🏻❤💋👨🏻	csók nő férfi és világos bőrtónus
+👩🏻❤💋👨🏼	csók nő férfi világos bőrtónus és közepesen világos bőrtónus
+👩🏻❤💋👨🏽	csók nő férfi világos bőrtónus és közepes bőrtónus
+👩🏻❤💋👨🏾	csók nő férfi világos bőrtónus és közepesen sötét bőrtónus
+👩🏻❤💋👨🏿	csók nő férfi világos bőrtónus és sötét bőrtónus
+👩🏻❤💋👩🏻	csók nő nő és világos bőrtónus
+👩🏻❤💋👩🏼	csók nő nő világos bőrtónus és közepesen világos bőrtónus
+👩🏻❤💋👩🏽	csók nő nő világos bőrtónus és közepes bőrtónus
+👩🏻❤💋👩🏾	csók nő nő világos bőrtónus és közepesen sötét bőrtónus
+👩🏻❤💋👩🏿	csók nő nő világos bőrtónus és sötét bőrtónus
+👩🏻⚕	doktornő világos bőrtónus
+👩🏻⚖	bírónő világos bőrtónus
+👩🏻🌾	női gazda világos bőrtónus
+👩🏻🍳	szakácsnő világos bőrtónus
+👩🏻🍼	kisbabát etető nő világos bőrtónus
+👩🏻🎓	női tanuló világos bőrtónus
+👩🏻🎤	női énekes világos bőrtónus
+👩🏻🎨	női művész világos bőrtónus
+👩🏻🏫	tanárnő világos bőrtónus
+👩🏻🏭	női munkás világos bőrtónus
+👩🏻🐰👩🏼	bulizó nők világos bőrtónus és közepesen világos bőrtónus
+👩🏻🐰👩🏽	bulizó nők világos bőrtónus és közepes bőrtónus
+👩🏻🐰👩🏾	bulizó nők világos bőrtónus és közepesen sötét bőrtónus
+👩🏻🐰👩🏿	bulizó nők világos bőrtónus és sötét bőrtónus
+👩🏻💻	programozó nő világos bőrtónus
+👩🏻💼	női irodista világos bőrtónus
+👩🏻🔧	szerelőnő világos bőrtónus
+👩🏻🔬	női tudós világos bőrtónus
+👩🏻🚀	űrhajósnő világos bőrtónus
+👩🏻🚒	tűzoltónő világos bőrtónus
+👩🏻🤝👨🏼	kézen fogva álló férfi és nő világos bőrtónus és közepesen világos bőrtónus
+👩🏻🤝👨🏽	kézen fogva álló férfi és nő világos bőrtónus és közepes bőrtónus
+👩🏻🤝👨🏾	kézen fogva álló férfi és nő világos bőrtónus és közepesen sötét bőrtónus
+👩🏻🤝👨🏿	kézen fogva álló férfi és nő világos bőrtónus és sötét bőrtónus
+👩🏻🤝👩🏼	kézen fogva álló nők világos bőrtónus és közepesen világos bőrtónus
+👩🏻🤝👩🏽	kézen fogva álló nők világos bőrtónus és közepes bőrtónus
+👩🏻🤝👩🏾	kézen fogva álló nők világos bőrtónus és közepesen sötét bőrtónus
+👩🏻🤝👩🏿	kézen fogva álló nők világos bőrtónus és sötét bőrtónus
+👩🏻🦯	nő fehér bottal világos bőrtónus
+👩🏻🦯➡	nő fehér bottal világos bőrtónus és jobbra néző
+👩🏻🦰	nő világos bőrtónus és vörös haj
+👩🏻🦱	nő világos bőrtónus és göndör haj
+👩🏻🦲	nő világos bőrtónus és kopasz
+👩🏻🦳	nő világos bőrtónus és ősz haj
+👩🏻🦼	nő motoros kerekesszékben világos bőrtónus
+👩🏻🦼➡	nő motoros kerekesszékben világos bőrtónus és jobbra néző
+👩🏻🦽	nő kézi hajtású kerekesszékben világos bőrtónus
+👩🏻🦽➡	nő kézi hajtású kerekesszékben világos bőrtónus és jobbra néző
+👩🏻🫯👩🏼	birkózó nők világos bőrtónus és közepesen világos bőrtónus
+👩🏻🫯👩🏽	birkózó nők világos bőrtónus és közepes bőrtónus
+👩🏻🫯👩🏾	birkózó nők világos bőrtónus és közepesen sötét bőrtónus
+👩🏻🫯👩🏿	birkózó nők világos bőrtónus és sötét bőrtónus
 👩🏼	nő közepesen világos bőrtónus
-👩🏼‍✈	pilótanő közepesen világos bőrtónus
-👩🏼‍❤‍👨🏻	pár szívvel nő férfi közepesen világos bőrtónus és világos bőrtónus
-👩🏼‍❤‍👨🏼	pár szívvel nő férfi és közepesen világos bőrtónus
-👩🏼‍❤‍👨🏽	pár szívvel nő férfi közepesen világos bőrtónus és közepes bőrtónus
-👩🏼‍❤‍👨🏾	pár szívvel nő férfi közepesen világos bőrtónus és közepesen sötét bőrtónus
-👩🏼‍❤‍👨🏿	pár szívvel nő férfi közepesen világos bőrtónus és sötét bőrtónus
-👩🏼‍❤‍👩🏻	pár szívvel nő nő közepesen világos bőrtónus és világos bőrtónus
-👩🏼‍❤‍👩🏼	pár szívvel nő nő és közepesen világos bőrtónus
-👩🏼‍❤‍👩🏽	pár szívvel nő nő közepesen világos bőrtónus és közepes bőrtónus
-👩🏼‍❤‍👩🏾	pár szívvel nő nő közepesen világos bőrtónus és közepesen sötét bőrtónus
-👩🏼‍❤‍👩🏿	pár szívvel nő nő közepesen világos bőrtónus és sötét bőrtónus
-👩🏼‍❤‍💋‍👨🏻	csók nő férfi közepesen világos bőrtónus és világos bőrtónus
-👩🏼‍❤‍💋‍👨🏼	csók nő férfi és közepesen világos bőrtónus
-👩🏼‍❤‍💋‍👨🏽	csók nő férfi közepesen világos bőrtónus és közepes bőrtónus
-👩🏼‍❤‍💋‍👨🏾	csók nő férfi közepesen világos bőrtónus és közepesen sötét bőrtónus
-👩🏼‍❤‍💋‍👨🏿	csók nő férfi közepesen világos bőrtónus és sötét bőrtónus
-👩🏼‍❤‍💋‍👩🏻	csók nő nő közepesen világos bőrtónus és világos bőrtónus
-👩🏼‍❤‍💋‍👩🏼	csók nő nő és közepesen világos bőrtónus
-👩🏼‍❤‍💋‍👩🏽	csók nő nő közepesen világos bőrtónus és közepes bőrtónus
-👩🏼‍❤‍💋‍👩🏾	csók nő nő közepesen világos bőrtónus és közepesen sötét bőrtónus
-👩🏼‍❤‍💋‍👩🏿	csók nő nő közepesen világos bőrtónus és sötét bőrtónus
-👩🏼‍⚕	doktornő közepesen világos bőrtónus
-👩🏼‍⚖	bírónő közepesen világos bőrtónus
-👩🏼‍🌾	női gazda közepesen világos bőrtónus
-👩🏼‍🍳	szakácsnő közepesen világos bőrtónus
-👩🏼‍🍼	kisbabát etető nő közepesen világos bőrtónus
-👩🏼‍🎓	női tanuló közepesen világos bőrtónus
-👩🏼‍🎤	női énekes közepesen világos bőrtónus
-👩🏼‍🎨	női művész közepesen világos bőrtónus
-👩🏼‍🏫	tanárnő közepesen világos bőrtónus
-👩🏼‍🏭	női munkás közepesen világos bőrtónus
-👩🏼‍🐰‍👩🏻	bulizó nők közepesen világos bőrtónus és világos bőrtónus
-👩🏼‍🐰‍👩🏽	bulizó nők közepesen világos bőrtónus és közepes bőrtónus
-👩🏼‍🐰‍👩🏾	bulizó nők közepesen világos bőrtónus és közepesen sötét bőrtónus
-👩🏼‍🐰‍👩🏿	bulizó nők közepesen világos bőrtónus és sötét bőrtónus
-👩🏼‍💻	programozó nő közepesen világos bőrtónus
-👩🏼‍💼	női irodista közepesen világos bőrtónus
-👩🏼‍🔧	szerelőnő közepesen világos bőrtónus
-👩🏼‍🔬	női tudós közepesen világos bőrtónus
-👩🏼‍🚀	űrhajósnő közepesen világos bőrtónus
-👩🏼‍🚒	tűzoltónő közepesen világos bőrtónus
-👩🏼‍🤝‍👨🏻	kézen fogva álló férfi és nő közepesen világos bőrtónus és világos bőrtónus
-👩🏼‍🤝‍👨🏽	kézen fogva álló férfi és nő közepesen világos bőrtónus és közepes bőrtónus
-👩🏼‍🤝‍👨🏾	kézen fogva álló férfi és nő közepesen világos bőrtónus és közepesen sötét bőrtónus
-👩🏼‍🤝‍👨🏿	kézen fogva álló férfi és nő közepesen világos bőrtónus és sötét bőrtónus
-👩🏼‍🤝‍👩🏻	kézen fogva álló nők közepesen világos bőrtónus és világos bőrtónus
-👩🏼‍🤝‍👩🏽	kézen fogva álló nők közepesen világos bőrtónus és közepes bőrtónus
-👩🏼‍🤝‍👩🏾	kézen fogva álló nők közepesen világos bőrtónus és közepesen sötét bőrtónus
-👩🏼‍🤝‍👩🏿	kézen fogva álló nők közepesen világos bőrtónus és sötét bőrtónus
-👩🏼‍🦯	nő fehér bottal közepesen világos bőrtónus
-👩🏼‍🦯‍➡	nő fehér bottal közepesen világos bőrtónus és jobbra néző
-👩🏼‍🦰	nő közepesen világos bőrtónus és vörös haj
-👩🏼‍🦱	nő közepesen világos bőrtónus és göndör haj
-👩🏼‍🦲	nő közepesen világos bőrtónus és kopasz
-👩🏼‍🦳	nő közepesen világos bőrtónus és ősz haj
-👩🏼‍🦼	nő motoros kerekesszékben közepesen világos bőrtónus
-👩🏼‍🦼‍➡	nő motoros kerekesszékben közepesen világos bőrtónus és jobbra néző
-👩🏼‍🦽	nő kézi hajtású kerekesszékben közepesen világos bőrtónus
-👩🏼‍🦽‍➡	nő kézi hajtású kerekesszékben közepesen világos bőrtónus és jobbra néző
-👩🏼‍🫯‍👩🏻	birkózó nők közepesen világos bőrtónus és világos bőrtónus
-👩🏼‍🫯‍👩🏽	birkózó nők közepesen világos bőrtónus és közepes bőrtónus
-👩🏼‍🫯‍👩🏾	birkózó nők közepesen világos bőrtónus és közepesen sötét bőrtónus
-👩🏼‍🫯‍👩🏿	birkózó nők közepesen világos bőrtónus és sötét bőrtónus
+👩🏼✈	pilótanő közepesen világos bőrtónus
+👩🏼❤👨🏻	pár szívvel nő férfi közepesen világos bőrtónus és világos bőrtónus
+👩🏼❤👨🏼	pár szívvel nő férfi és közepesen világos bőrtónus
+👩🏼❤👨🏽	pár szívvel nő férfi közepesen világos bőrtónus és közepes bőrtónus
+👩🏼❤👨🏾	pár szívvel nő férfi közepesen világos bőrtónus és közepesen sötét bőrtónus
+👩🏼❤👨🏿	pár szívvel nő férfi közepesen világos bőrtónus és sötét bőrtónus
+👩🏼❤👩🏻	pár szívvel nő nő közepesen világos bőrtónus és világos bőrtónus
+👩🏼❤👩🏼	pár szívvel nő nő és közepesen világos bőrtónus
+👩🏼❤👩🏽	pár szívvel nő nő közepesen világos bőrtónus és közepes bőrtónus
+👩🏼❤👩🏾	pár szívvel nő nő közepesen világos bőrtónus és közepesen sötét bőrtónus
+👩🏼❤👩🏿	pár szívvel nő nő közepesen világos bőrtónus és sötét bőrtónus
+👩🏼❤💋👨🏻	csók nő férfi közepesen világos bőrtónus és világos bőrtónus
+👩🏼❤💋👨🏼	csók nő férfi és közepesen világos bőrtónus
+👩🏼❤💋👨🏽	csók nő férfi közepesen világos bőrtónus és közepes bőrtónus
+👩🏼❤💋👨🏾	csók nő férfi közepesen világos bőrtónus és közepesen sötét bőrtónus
+👩🏼❤💋👨🏿	csók nő férfi közepesen világos bőrtónus és sötét bőrtónus
+👩🏼❤💋👩🏻	csók nő nő közepesen világos bőrtónus és világos bőrtónus
+👩🏼❤💋👩🏼	csók nő nő és közepesen világos bőrtónus
+👩🏼❤💋👩🏽	csók nő nő közepesen világos bőrtónus és közepes bőrtónus
+👩🏼❤💋👩🏾	csók nő nő közepesen világos bőrtónus és közepesen sötét bőrtónus
+👩🏼❤💋👩🏿	csók nő nő közepesen világos bőrtónus és sötét bőrtónus
+👩🏼⚕	doktornő közepesen világos bőrtónus
+👩🏼⚖	bírónő közepesen világos bőrtónus
+👩🏼🌾	női gazda közepesen világos bőrtónus
+👩🏼🍳	szakácsnő közepesen világos bőrtónus
+👩🏼🍼	kisbabát etető nő közepesen világos bőrtónus
+👩🏼🎓	női tanuló közepesen világos bőrtónus
+👩🏼🎤	női énekes közepesen világos bőrtónus
+👩🏼🎨	női művész közepesen világos bőrtónus
+👩🏼🏫	tanárnő közepesen világos bőrtónus
+👩🏼🏭	női munkás közepesen világos bőrtónus
+👩🏼🐰👩🏻	bulizó nők közepesen világos bőrtónus és világos bőrtónus
+👩🏼🐰👩🏽	bulizó nők közepesen világos bőrtónus és közepes bőrtónus
+👩🏼🐰👩🏾	bulizó nők közepesen világos bőrtónus és közepesen sötét bőrtónus
+👩🏼🐰👩🏿	bulizó nők közepesen világos bőrtónus és sötét bőrtónus
+👩🏼💻	programozó nő közepesen világos bőrtónus
+👩🏼💼	női irodista közepesen világos bőrtónus
+👩🏼🔧	szerelőnő közepesen világos bőrtónus
+👩🏼🔬	női tudós közepesen világos bőrtónus
+👩🏼🚀	űrhajósnő közepesen világos bőrtónus
+👩🏼🚒	tűzoltónő közepesen világos bőrtónus
+👩🏼🤝👨🏻	kézen fogva álló férfi és nő közepesen világos bőrtónus és világos bőrtónus
+👩🏼🤝👨🏽	kézen fogva álló férfi és nő közepesen világos bőrtónus és közepes bőrtónus
+👩🏼🤝👨🏾	kézen fogva álló férfi és nő közepesen világos bőrtónus és közepesen sötét bőrtónus
+👩🏼🤝👨🏿	kézen fogva álló férfi és nő közepesen világos bőrtónus és sötét bőrtónus
+👩🏼🤝👩🏻	kézen fogva álló nők közepesen világos bőrtónus és világos bőrtónus
+👩🏼🤝👩🏽	kézen fogva álló nők közepesen világos bőrtónus és közepes bőrtónus
+👩🏼🤝👩🏾	kézen fogva álló nők közepesen világos bőrtónus és közepesen sötét bőrtónus
+👩🏼🤝👩🏿	kézen fogva álló nők közepesen világos bőrtónus és sötét bőrtónus
+👩🏼🦯	nő fehér bottal közepesen világos bőrtónus
+👩🏼🦯➡	nő fehér bottal közepesen világos bőrtónus és jobbra néző
+👩🏼🦰	nő közepesen világos bőrtónus és vörös haj
+👩🏼🦱	nő közepesen világos bőrtónus és göndör haj
+👩🏼🦲	nő közepesen világos bőrtónus és kopasz
+👩🏼🦳	nő közepesen világos bőrtónus és ősz haj
+👩🏼🦼	nő motoros kerekesszékben közepesen világos bőrtónus
+👩🏼🦼➡	nő motoros kerekesszékben közepesen világos bőrtónus és jobbra néző
+👩🏼🦽	nő kézi hajtású kerekesszékben közepesen világos bőrtónus
+👩🏼🦽➡	nő kézi hajtású kerekesszékben közepesen világos bőrtónus és jobbra néző
+👩🏼🫯👩🏻	birkózó nők közepesen világos bőrtónus és világos bőrtónus
+👩🏼🫯👩🏽	birkózó nők közepesen világos bőrtónus és közepes bőrtónus
+👩🏼🫯👩🏾	birkózó nők közepesen világos bőrtónus és közepesen sötét bőrtónus
+👩🏼🫯👩🏿	birkózó nők közepesen világos bőrtónus és sötét bőrtónus
 👩🏽	nő közepes bőrtónus
-👩🏽‍✈	pilótanő közepes bőrtónus
-👩🏽‍❤‍👨🏻	pár szívvel nő férfi közepes bőrtónus és világos bőrtónus
-👩🏽‍❤‍👨🏼	pár szívvel nő férfi közepes bőrtónus és közepesen világos bőrtónus
-👩🏽‍❤‍👨🏽	pár szívvel nő férfi és közepes bőrtónus
-👩🏽‍❤‍👨🏾	pár szívvel nő férfi közepes bőrtónus és közepesen sötét bőrtónus
-👩🏽‍❤‍👨🏿	pár szívvel nő férfi közepes bőrtónus és sötét bőrtónus
-👩🏽‍❤‍👩🏻	pár szívvel nő nő közepes bőrtónus és világos bőrtónus
-👩🏽‍❤‍👩🏼	pár szívvel nő nő közepes bőrtónus és közepesen világos bőrtónus
-👩🏽‍❤‍👩🏽	pár szívvel nő nő és közepes bőrtónus
-👩🏽‍❤‍👩🏾	pár szívvel nő nő közepes bőrtónus és közepesen sötét bőrtónus
-👩🏽‍❤‍👩🏿	pár szívvel nő nő közepes bőrtónus és sötét bőrtónus
-👩🏽‍❤‍💋‍👨🏻	csók nő férfi közepes bőrtónus és világos bőrtónus
-👩🏽‍❤‍💋‍👨🏼	csók nő férfi közepes bőrtónus és közepesen világos bőrtónus
-👩🏽‍❤‍💋‍👨🏽	csók nő férfi és közepes bőrtónus
-👩🏽‍❤‍💋‍👨🏾	csók nő férfi közepes bőrtónus és közepesen sötét bőrtónus
-👩🏽‍❤‍💋‍👨🏿	csók nő férfi közepes bőrtónus és sötét bőrtónus
-👩🏽‍❤‍💋‍👩🏻	csók nő nő közepes bőrtónus és világos bőrtónus
-👩🏽‍❤‍💋‍👩🏼	csók nő nő közepes bőrtónus és közepesen világos bőrtónus
-👩🏽‍❤‍💋‍👩🏽	csók nő nő és közepes bőrtónus
-👩🏽‍❤‍💋‍👩🏾	csók nő nő közepes bőrtónus és közepesen sötét bőrtónus
-👩🏽‍❤‍💋‍👩🏿	csók nő nő közepes bőrtónus és sötét bőrtónus
-👩🏽‍⚕	doktornő közepes bőrtónus
-👩🏽‍⚖	bírónő közepes bőrtónus
-👩🏽‍🌾	női gazda közepes bőrtónus
-👩🏽‍🍳	szakácsnő közepes bőrtónus
-👩🏽‍🍼	kisbabát etető nő közepes bőrtónus
-👩🏽‍🎓	női tanuló közepes bőrtónus
-👩🏽‍🎤	női énekes közepes bőrtónus
-👩🏽‍🎨	női művész közepes bőrtónus
-👩🏽‍🏫	tanárnő közepes bőrtónus
-👩🏽‍🏭	női munkás közepes bőrtónus
-👩🏽‍🐰‍👩🏻	bulizó nők közepes bőrtónus és világos bőrtónus
-👩🏽‍🐰‍👩🏼	bulizó nők közepes bőrtónus és közepesen világos bőrtónus
-👩🏽‍🐰‍👩🏾	bulizó nők közepes bőrtónus és közepesen sötét bőrtónus
-👩🏽‍🐰‍👩🏿	bulizó nők közepes bőrtónus és sötét bőrtónus
-👩🏽‍💻	programozó nő közepes bőrtónus
-👩🏽‍💼	női irodista közepes bőrtónus
-👩🏽‍🔧	szerelőnő közepes bőrtónus
-👩🏽‍🔬	női tudós közepes bőrtónus
-👩🏽‍🚀	űrhajósnő közepes bőrtónus
-👩🏽‍🚒	tűzoltónő közepes bőrtónus
-👩🏽‍🤝‍👨🏻	kézen fogva álló férfi és nő közepes bőrtónus és világos bőrtónus
-👩🏽‍🤝‍👨🏼	kézen fogva álló férfi és nő közepes bőrtónus és közepesen világos bőrtónus
-👩🏽‍🤝‍👨🏾	kézen fogva álló férfi és nő közepes bőrtónus és közepesen sötét bőrtónus
-👩🏽‍🤝‍👨🏿	kézen fogva álló férfi és nő közepes bőrtónus és sötét bőrtónus
-👩🏽‍🤝‍👩🏻	kézen fogva álló nők közepes bőrtónus és világos bőrtónus
-👩🏽‍🤝‍👩🏼	kézen fogva álló nők közepes bőrtónus és közepesen világos bőrtónus
-👩🏽‍🤝‍👩🏾	kézen fogva álló nők közepes bőrtónus és közepesen sötét bőrtónus
-👩🏽‍🤝‍👩🏿	kézen fogva álló nők közepes bőrtónus és sötét bőrtónus
-👩🏽‍🦯	nő fehér bottal közepes bőrtónus
-👩🏽‍🦯‍➡	nő fehér bottal közepes bőrtónus és jobbra néző
-👩🏽‍🦰	nő közepes bőrtónus és vörös haj
-👩🏽‍🦱	nő közepes bőrtónus és göndör haj
-👩🏽‍🦲	nő közepes bőrtónus és kopasz
-👩🏽‍🦳	nő közepes bőrtónus és ősz haj
-👩🏽‍🦼	nő motoros kerekesszékben közepes bőrtónus
-👩🏽‍🦼‍➡	nő motoros kerekesszékben közepes bőrtónus és jobbra néző
-👩🏽‍🦽	nő kézi hajtású kerekesszékben közepes bőrtónus
-👩🏽‍🦽‍➡	nő kézi hajtású kerekesszékben közepes bőrtónus és jobbra néző
-👩🏽‍🫯‍👩🏻	birkózó nők közepes bőrtónus és világos bőrtónus
-👩🏽‍🫯‍👩🏼	birkózó nők közepes bőrtónus és közepesen világos bőrtónus
-👩🏽‍🫯‍👩🏾	birkózó nők közepes bőrtónus és közepesen sötét bőrtónus
-👩🏽‍🫯‍👩🏿	birkózó nők közepes bőrtónus és sötét bőrtónus
+👩🏽✈	pilótanő közepes bőrtónus
+👩🏽❤👨🏻	pár szívvel nő férfi közepes bőrtónus és világos bőrtónus
+👩🏽❤👨🏼	pár szívvel nő férfi közepes bőrtónus és közepesen világos bőrtónus
+👩🏽❤👨🏽	pár szívvel nő férfi és közepes bőrtónus
+👩🏽❤👨🏾	pár szívvel nő férfi közepes bőrtónus és közepesen sötét bőrtónus
+👩🏽❤👨🏿	pár szívvel nő férfi közepes bőrtónus és sötét bőrtónus
+👩🏽❤👩🏻	pár szívvel nő nő közepes bőrtónus és világos bőrtónus
+👩🏽❤👩🏼	pár szívvel nő nő közepes bőrtónus és közepesen világos bőrtónus
+👩🏽❤👩🏽	pár szívvel nő nő és közepes bőrtónus
+👩🏽❤👩🏾	pár szívvel nő nő közepes bőrtónus és közepesen sötét bőrtónus
+👩🏽❤👩🏿	pár szívvel nő nő közepes bőrtónus és sötét bőrtónus
+👩🏽❤💋👨🏻	csók nő férfi közepes bőrtónus és világos bőrtónus
+👩🏽❤💋👨🏼	csók nő férfi közepes bőrtónus és közepesen világos bőrtónus
+👩🏽❤💋👨🏽	csók nő férfi és közepes bőrtónus
+👩🏽❤💋👨🏾	csók nő férfi közepes bőrtónus és közepesen sötét bőrtónus
+👩🏽❤💋👨🏿	csók nő férfi közepes bőrtónus és sötét bőrtónus
+👩🏽❤💋👩🏻	csók nő nő közepes bőrtónus és világos bőrtónus
+👩🏽❤💋👩🏼	csók nő nő közepes bőrtónus és közepesen világos bőrtónus
+👩🏽❤💋👩🏽	csók nő nő és közepes bőrtónus
+👩🏽❤💋👩🏾	csók nő nő közepes bőrtónus és közepesen sötét bőrtónus
+👩🏽❤💋👩🏿	csók nő nő közepes bőrtónus és sötét bőrtónus
+👩🏽⚕	doktornő közepes bőrtónus
+👩🏽⚖	bírónő közepes bőrtónus
+👩🏽🌾	női gazda közepes bőrtónus
+👩🏽🍳	szakácsnő közepes bőrtónus
+👩🏽🍼	kisbabát etető nő közepes bőrtónus
+👩🏽🎓	női tanuló közepes bőrtónus
+👩🏽🎤	női énekes közepes bőrtónus
+👩🏽🎨	női művész közepes bőrtónus
+👩🏽🏫	tanárnő közepes bőrtónus
+👩🏽🏭	női munkás közepes bőrtónus
+👩🏽🐰👩🏻	bulizó nők közepes bőrtónus és világos bőrtónus
+👩🏽🐰👩🏼	bulizó nők közepes bőrtónus és közepesen világos bőrtónus
+👩🏽🐰👩🏾	bulizó nők közepes bőrtónus és közepesen sötét bőrtónus
+👩🏽🐰👩🏿	bulizó nők közepes bőrtónus és sötét bőrtónus
+👩🏽💻	programozó nő közepes bőrtónus
+👩🏽💼	női irodista közepes bőrtónus
+👩🏽🔧	szerelőnő közepes bőrtónus
+👩🏽🔬	női tudós közepes bőrtónus
+👩🏽🚀	űrhajósnő közepes bőrtónus
+👩🏽🚒	tűzoltónő közepes bőrtónus
+👩🏽🤝👨🏻	kézen fogva álló férfi és nő közepes bőrtónus és világos bőrtónus
+👩🏽🤝👨🏼	kézen fogva álló férfi és nő közepes bőrtónus és közepesen világos bőrtónus
+👩🏽🤝👨🏾	kézen fogva álló férfi és nő közepes bőrtónus és közepesen sötét bőrtónus
+👩🏽🤝👨🏿	kézen fogva álló férfi és nő közepes bőrtónus és sötét bőrtónus
+👩🏽🤝👩🏻	kézen fogva álló nők közepes bőrtónus és világos bőrtónus
+👩🏽🤝👩🏼	kézen fogva álló nők közepes bőrtónus és közepesen világos bőrtónus
+👩🏽🤝👩🏾	kézen fogva álló nők közepes bőrtónus és közepesen sötét bőrtónus
+👩🏽🤝👩🏿	kézen fogva álló nők közepes bőrtónus és sötét bőrtónus
+👩🏽🦯	nő fehér bottal közepes bőrtónus
+👩🏽🦯➡	nő fehér bottal közepes bőrtónus és jobbra néző
+👩🏽🦰	nő közepes bőrtónus és vörös haj
+👩🏽🦱	nő közepes bőrtónus és göndör haj
+👩🏽🦲	nő közepes bőrtónus és kopasz
+👩🏽🦳	nő közepes bőrtónus és ősz haj
+👩🏽🦼	nő motoros kerekesszékben közepes bőrtónus
+👩🏽🦼➡	nő motoros kerekesszékben közepes bőrtónus és jobbra néző
+👩🏽🦽	nő kézi hajtású kerekesszékben közepes bőrtónus
+👩🏽🦽➡	nő kézi hajtású kerekesszékben közepes bőrtónus és jobbra néző
+👩🏽🫯👩🏻	birkózó nők közepes bőrtónus és világos bőrtónus
+👩🏽🫯👩🏼	birkózó nők közepes bőrtónus és közepesen világos bőrtónus
+👩🏽🫯👩🏾	birkózó nők közepes bőrtónus és közepesen sötét bőrtónus
+👩🏽🫯👩🏿	birkózó nők közepes bőrtónus és sötét bőrtónus
 👩🏾	nő közepesen sötét bőrtónus
-👩🏾‍✈	pilótanő közepesen sötét bőrtónus
-👩🏾‍❤‍👨🏻	pár szívvel nő férfi közepesen sötét bőrtónus és világos bőrtónus
-👩🏾‍❤‍👨🏼	pár szívvel nő férfi közepesen sötét bőrtónus és közepesen világos bőrtónus
-👩🏾‍❤‍👨🏽	pár szívvel nő férfi közepesen sötét bőrtónus és közepes bőrtónus
-👩🏾‍❤‍👨🏾	pár szívvel nő férfi és közepesen sötét bőrtónus
-👩🏾‍❤‍👨🏿	pár szívvel nő férfi közepesen sötét bőrtónus és sötét bőrtónus
-👩🏾‍❤‍👩🏻	pár szívvel nő nő közepesen sötét bőrtónus és világos bőrtónus
-👩🏾‍❤‍👩🏼	pár szívvel nő nő közepesen sötét bőrtónus és közepesen világos bőrtónus
-👩🏾‍❤‍👩🏽	pár szívvel nő nő közepesen sötét bőrtónus és közepes bőrtónus
-👩🏾‍❤‍👩🏾	pár szívvel nő nő és közepesen sötét bőrtónus
-👩🏾‍❤‍👩🏿	pár szívvel nő nő közepesen sötét bőrtónus és sötét bőrtónus
-👩🏾‍❤‍💋‍👨🏻	csók nő férfi közepesen sötét bőrtónus és világos bőrtónus
-👩🏾‍❤‍💋‍👨🏼	csók nő férfi közepesen sötét bőrtónus és közepesen világos bőrtónus
-👩🏾‍❤‍💋‍👨🏽	csók nő férfi közepesen sötét bőrtónus és közepes bőrtónus
-👩🏾‍❤‍💋‍👨🏾	csók nő férfi és közepesen sötét bőrtónus
-👩🏾‍❤‍💋‍👨🏿	csók nő férfi közepesen sötét bőrtónus és sötét bőrtónus
-👩🏾‍❤‍💋‍👩🏻	csók nő nő közepesen sötét bőrtónus és világos bőrtónus
-👩🏾‍❤‍💋‍👩🏼	csók nő nő közepesen sötét bőrtónus és közepesen világos bőrtónus
-👩🏾‍❤‍💋‍👩🏽	csók nő nő közepesen sötét bőrtónus és közepes bőrtónus
-👩🏾‍❤‍💋‍👩🏾	csók nő nő és közepesen sötét bőrtónus
-👩🏾‍❤‍💋‍👩🏿	csók nő nő közepesen sötét bőrtónus és sötét bőrtónus
-👩🏾‍⚕	doktornő közepesen sötét bőrtónus
-👩🏾‍⚖	bírónő közepesen sötét bőrtónus
-👩🏾‍🌾	női gazda közepesen sötét bőrtónus
-👩🏾‍🍳	szakácsnő közepesen sötét bőrtónus
-👩🏾‍🍼	kisbabát etető nő közepesen sötét bőrtónus
-👩🏾‍🎓	női tanuló közepesen sötét bőrtónus
-👩🏾‍🎤	női énekes közepesen sötét bőrtónus
-👩🏾‍🎨	női művész közepesen sötét bőrtónus
-👩🏾‍🏫	tanárnő közepesen sötét bőrtónus
-👩🏾‍🏭	női munkás közepesen sötét bőrtónus
-👩🏾‍🐰‍👩🏻	bulizó nők közepesen sötét bőrtónus és világos bőrtónus
-👩🏾‍🐰‍👩🏼	bulizó nők közepesen sötét bőrtónus és közepesen világos bőrtónus
-👩🏾‍🐰‍👩🏽	bulizó nők közepesen sötét bőrtónus és közepes bőrtónus
-👩🏾‍🐰‍👩🏿	bulizó nők közepesen sötét bőrtónus és sötét bőrtónus
-👩🏾‍💻	programozó nő közepesen sötét bőrtónus
-👩🏾‍💼	női irodista közepesen sötét bőrtónus
-👩🏾‍🔧	szerelőnő közepesen sötét bőrtónus
-👩🏾‍🔬	női tudós közepesen sötét bőrtónus
-👩🏾‍🚀	űrhajósnő közepesen sötét bőrtónus
-👩🏾‍🚒	tűzoltónő közepesen sötét bőrtónus
-👩🏾‍🤝‍👨🏻	kézen fogva álló férfi és nő közepesen sötét bőrtónus és világos bőrtónus
-👩🏾‍🤝‍👨🏼	kézen fogva álló férfi és nő közepesen sötét bőrtónus és közepesen világos bőrtónus
-👩🏾‍🤝‍👨🏽	kézen fogva álló férfi és nő közepesen sötét bőrtónus és közepes bőrtónus
-👩🏾‍🤝‍👨🏿	kézen fogva álló férfi és nő közepesen sötét bőrtónus és sötét bőrtónus
-👩🏾‍🤝‍👩🏻	kézen fogva álló nők közepesen sötét bőrtónus és világos bőrtónus
-👩🏾‍🤝‍👩🏼	kézen fogva álló nők közepesen sötét bőrtónus és közepesen világos bőrtónus
-👩🏾‍🤝‍👩🏽	kézen fogva álló nők közepesen sötét bőrtónus és közepes bőrtónus
-👩🏾‍🤝‍👩🏿	kézen fogva álló nők közepesen sötét bőrtónus és sötét bőrtónus
-👩🏾‍🦯	nő fehér bottal közepesen sötét bőrtónus
-👩🏾‍🦯‍➡	nő fehér bottal közepesen sötét bőrtónus és jobbra néző
-👩🏾‍🦰	nő közepesen sötét bőrtónus és vörös haj
-👩🏾‍🦱	nő közepesen sötét bőrtónus és göndör haj
-👩🏾‍🦲	nő közepesen sötét bőrtónus és kopasz
-👩🏾‍🦳	nő közepesen sötét bőrtónus és ősz haj
-👩🏾‍🦼	nő motoros kerekesszékben közepesen sötét bőrtónus
-👩🏾‍🦼‍➡	nő motoros kerekesszékben közepesen sötét bőrtónus és jobbra néző
-👩🏾‍🦽	nő kézi hajtású kerekesszékben közepesen sötét bőrtónus
-👩🏾‍🦽‍➡	nő kézi hajtású kerekesszékben közepesen sötét bőrtónus és jobbra néző
-👩🏾‍🫯‍👩🏻	birkózó nők közepesen sötét bőrtónus és világos bőrtónus
-👩🏾‍🫯‍👩🏼	birkózó nők közepesen sötét bőrtónus és közepesen világos bőrtónus
-👩🏾‍🫯‍👩🏽	birkózó nők közepesen sötét bőrtónus és közepes bőrtónus
-👩🏾‍🫯‍👩🏿	birkózó nők közepesen sötét bőrtónus és sötét bőrtónus
+👩🏾✈	pilótanő közepesen sötét bőrtónus
+👩🏾❤👨🏻	pár szívvel nő férfi közepesen sötét bőrtónus és világos bőrtónus
+👩🏾❤👨🏼	pár szívvel nő férfi közepesen sötét bőrtónus és közepesen világos bőrtónus
+👩🏾❤👨🏽	pár szívvel nő férfi közepesen sötét bőrtónus és közepes bőrtónus
+👩🏾❤👨🏾	pár szívvel nő férfi és közepesen sötét bőrtónus
+👩🏾❤👨🏿	pár szívvel nő férfi közepesen sötét bőrtónus és sötét bőrtónus
+👩🏾❤👩🏻	pár szívvel nő nő közepesen sötét bőrtónus és világos bőrtónus
+👩🏾❤👩🏼	pár szívvel nő nő közepesen sötét bőrtónus és közepesen világos bőrtónus
+👩🏾❤👩🏽	pár szívvel nő nő közepesen sötét bőrtónus és közepes bőrtónus
+👩🏾❤👩🏾	pár szívvel nő nő és közepesen sötét bőrtónus
+👩🏾❤👩🏿	pár szívvel nő nő közepesen sötét bőrtónus és sötét bőrtónus
+👩🏾❤💋👨🏻	csók nő férfi közepesen sötét bőrtónus és világos bőrtónus
+👩🏾❤💋👨🏼	csók nő férfi közepesen sötét bőrtónus és közepesen világos bőrtónus
+👩🏾❤💋👨🏽	csók nő férfi közepesen sötét bőrtónus és közepes bőrtónus
+👩🏾❤💋👨🏾	csók nő férfi és közepesen sötét bőrtónus
+👩🏾❤💋👨🏿	csók nő férfi közepesen sötét bőrtónus és sötét bőrtónus
+👩🏾❤💋👩🏻	csók nő nő közepesen sötét bőrtónus és világos bőrtónus
+👩🏾❤💋👩🏼	csók nő nő közepesen sötét bőrtónus és közepesen világos bőrtónus
+👩🏾❤💋👩🏽	csók nő nő közepesen sötét bőrtónus és közepes bőrtónus
+👩🏾❤💋👩🏾	csók nő nő és közepesen sötét bőrtónus
+👩🏾❤💋👩🏿	csók nő nő közepesen sötét bőrtónus és sötét bőrtónus
+👩🏾⚕	doktornő közepesen sötét bőrtónus
+👩🏾⚖	bírónő közepesen sötét bőrtónus
+👩🏾🌾	női gazda közepesen sötét bőrtónus
+👩🏾🍳	szakácsnő közepesen sötét bőrtónus
+👩🏾🍼	kisbabát etető nő közepesen sötét bőrtónus
+👩🏾🎓	női tanuló közepesen sötét bőrtónus
+👩🏾🎤	női énekes közepesen sötét bőrtónus
+👩🏾🎨	női művész közepesen sötét bőrtónus
+👩🏾🏫	tanárnő közepesen sötét bőrtónus
+👩🏾🏭	női munkás közepesen sötét bőrtónus
+👩🏾🐰👩🏻	bulizó nők közepesen sötét bőrtónus és világos bőrtónus
+👩🏾🐰👩🏼	bulizó nők közepesen sötét bőrtónus és közepesen világos bőrtónus
+👩🏾🐰👩🏽	bulizó nők közepesen sötét bőrtónus és közepes bőrtónus
+👩🏾🐰👩🏿	bulizó nők közepesen sötét bőrtónus és sötét bőrtónus
+👩🏾💻	programozó nő közepesen sötét bőrtónus
+👩🏾💼	női irodista közepesen sötét bőrtónus
+👩🏾🔧	szerelőnő közepesen sötét bőrtónus
+👩🏾🔬	női tudós közepesen sötét bőrtónus
+👩🏾🚀	űrhajósnő közepesen sötét bőrtónus
+👩🏾🚒	tűzoltónő közepesen sötét bőrtónus
+👩🏾🤝👨🏻	kézen fogva álló férfi és nő közepesen sötét bőrtónus és világos bőrtónus
+👩🏾🤝👨🏼	kézen fogva álló férfi és nő közepesen sötét bőrtónus és közepesen világos bőrtónus
+👩🏾🤝👨🏽	kézen fogva álló férfi és nő közepesen sötét bőrtónus és közepes bőrtónus
+👩🏾🤝👨🏿	kézen fogva álló férfi és nő közepesen sötét bőrtónus és sötét bőrtónus
+👩🏾🤝👩🏻	kézen fogva álló nők közepesen sötét bőrtónus és világos bőrtónus
+👩🏾🤝👩🏼	kézen fogva álló nők közepesen sötét bőrtónus és közepesen világos bőrtónus
+👩🏾🤝👩🏽	kézen fogva álló nők közepesen sötét bőrtónus és közepes bőrtónus
+👩🏾🤝👩🏿	kézen fogva álló nők közepesen sötét bőrtónus és sötét bőrtónus
+👩🏾🦯	nő fehér bottal közepesen sötét bőrtónus
+👩🏾🦯➡	nő fehér bottal közepesen sötét bőrtónus és jobbra néző
+👩🏾🦰	nő közepesen sötét bőrtónus és vörös haj
+👩🏾🦱	nő közepesen sötét bőrtónus és göndör haj
+👩🏾🦲	nő közepesen sötét bőrtónus és kopasz
+👩🏾🦳	nő közepesen sötét bőrtónus és ősz haj
+👩🏾🦼	nő motoros kerekesszékben közepesen sötét bőrtónus
+👩🏾🦼➡	nő motoros kerekesszékben közepesen sötét bőrtónus és jobbra néző
+👩🏾🦽	nő kézi hajtású kerekesszékben közepesen sötét bőrtónus
+👩🏾🦽➡	nő kézi hajtású kerekesszékben közepesen sötét bőrtónus és jobbra néző
+👩🏾🫯👩🏻	birkózó nők közepesen sötét bőrtónus és világos bőrtónus
+👩🏾🫯👩🏼	birkózó nők közepesen sötét bőrtónus és közepesen világos bőrtónus
+👩🏾🫯👩🏽	birkózó nők közepesen sötét bőrtónus és közepes bőrtónus
+👩🏾🫯👩🏿	birkózó nők közepesen sötét bőrtónus és sötét bőrtónus
 👩🏿	nő sötét bőrtónus
-👩🏿‍✈	pilótanő sötét bőrtónus
-👩🏿‍❤‍👨🏻	pár szívvel nő férfi sötét bőrtónus és világos bőrtónus
-👩🏿‍❤‍👨🏼	pár szívvel nő férfi sötét bőrtónus és közepesen világos bőrtónus
-👩🏿‍❤‍👨🏽	pár szívvel nő férfi sötét bőrtónus és közepes bőrtónus
-👩🏿‍❤‍👨🏾	pár szívvel nő férfi sötét bőrtónus és közepesen sötét bőrtónus
-👩🏿‍❤‍👨🏿	pár szívvel nő férfi és sötét bőrtónus
-👩🏿‍❤‍👩🏻	pár szívvel nő nő sötét bőrtónus és világos bőrtónus
-👩🏿‍❤‍👩🏼	pár szívvel nő nő sötét bőrtónus és közepesen világos bőrtónus
-👩🏿‍❤‍👩🏽	pár szívvel nő nő sötét bőrtónus és közepes bőrtónus
-👩🏿‍❤‍👩🏾	pár szívvel nő nő sötét bőrtónus és közepesen sötét bőrtónus
-👩🏿‍❤‍👩🏿	pár szívvel nő nő és sötét bőrtónus
-👩🏿‍❤‍💋‍👨🏻	csók nő férfi sötét bőrtónus és világos bőrtónus
-👩🏿‍❤‍💋‍👨🏼	csók nő férfi sötét bőrtónus és közepesen világos bőrtónus
-👩🏿‍❤‍💋‍👨🏽	csók nő férfi sötét bőrtónus és közepes bőrtónus
-👩🏿‍❤‍💋‍👨🏾	csók nő férfi sötét bőrtónus és közepesen sötét bőrtónus
-👩🏿‍❤‍💋‍👨🏿	csók nő férfi és sötét bőrtónus
-👩🏿‍❤‍💋‍👩🏻	csók nő nő sötét bőrtónus és világos bőrtónus
-👩🏿‍❤‍💋‍👩🏼	csók nő nő sötét bőrtónus és közepesen világos bőrtónus
-👩🏿‍❤‍💋‍👩🏽	csók nő nő sötét bőrtónus és közepes bőrtónus
-👩🏿‍❤‍💋‍👩🏾	csók nő nő sötét bőrtónus és közepesen sötét bőrtónus
-👩🏿‍❤‍💋‍👩🏿	csók nő nő és sötét bőrtónus
-👩🏿‍⚕	doktornő sötét bőrtónus
-👩🏿‍⚖	bírónő sötét bőrtónus
-👩🏿‍🌾	női gazda sötét bőrtónus
-👩🏿‍🍳	szakácsnő sötét bőrtónus
-👩🏿‍🍼	kisbabát etető nő sötét bőrtónus
-👩🏿‍🎓	női tanuló sötét bőrtónus
-👩🏿‍🎤	női énekes sötét bőrtónus
-👩🏿‍🎨	női művész sötét bőrtónus
-👩🏿‍🏫	tanárnő sötét bőrtónus
-👩🏿‍🏭	női munkás sötét bőrtónus
-👩🏿‍🐰‍👩🏻	bulizó nők sötét bőrtónus és világos bőrtónus
-👩🏿‍🐰‍👩🏼	bulizó nők sötét bőrtónus és közepesen világos bőrtónus
-👩🏿‍🐰‍👩🏽	bulizó nők sötét bőrtónus és közepes bőrtónus
-👩🏿‍🐰‍👩🏾	bulizó nők sötét bőrtónus és közepesen sötét bőrtónus
-👩🏿‍💻	programozó nő sötét bőrtónus
-👩🏿‍💼	női irodista sötét bőrtónus
-👩🏿‍🔧	szerelőnő sötét bőrtónus
-👩🏿‍🔬	női tudós sötét bőrtónus
-👩🏿‍🚀	űrhajósnő sötét bőrtónus
-👩🏿‍🚒	tűzoltónő sötét bőrtónus
-👩🏿‍🤝‍👨🏻	kézen fogva álló férfi és nő sötét bőrtónus és világos bőrtónus
-👩🏿‍🤝‍👨🏼	kézen fogva álló férfi és nő sötét bőrtónus és közepesen világos bőrtónus
-👩🏿‍🤝‍👨🏽	kézen fogva álló férfi és nő sötét bőrtónus és közepes bőrtónus
-👩🏿‍🤝‍👨🏾	kézen fogva álló férfi és nő sötét bőrtónus és közepesen sötét bőrtónus
-👩🏿‍🤝‍👩🏻	kézen fogva álló nők sötét bőrtónus és világos bőrtónus
-👩🏿‍🤝‍👩🏼	kézen fogva álló nők sötét bőrtónus és közepesen világos bőrtónus
-👩🏿‍🤝‍👩🏽	kézen fogva álló nők sötét bőrtónus és közepes bőrtónus
-👩🏿‍🤝‍👩🏾	kézen fogva álló nők sötét bőrtónus és közepesen sötét bőrtónus
-👩🏿‍🦯	nő fehér bottal sötét bőrtónus
-👩🏿‍🦯‍➡	nő fehér bottal sötét bőrtónus és jobbra néző
-👩🏿‍🦰	nő sötét bőrtónus és vörös haj
-👩🏿‍🦱	nő sötét bőrtónus és göndör haj
-👩🏿‍🦲	nő sötét bőrtónus és kopasz
-👩🏿‍🦳	nő sötét bőrtónus és ősz haj
-👩🏿‍🦼	nő motoros kerekesszékben sötét bőrtónus
-👩🏿‍🦼‍➡	nő motoros kerekesszékben sötét bőrtónus és jobbra néző
-👩🏿‍🦽	nő kézi hajtású kerekesszékben sötét bőrtónus
-👩🏿‍🦽‍➡	nő kézi hajtású kerekesszékben sötét bőrtónus és jobbra néző
-👩🏿‍🫯‍👩🏻	birkózó nők sötét bőrtónus és világos bőrtónus
-👩🏿‍🫯‍👩🏼	birkózó nők sötét bőrtónus és közepesen világos bőrtónus
-👩🏿‍🫯‍👩🏽	birkózó nők sötét bőrtónus és közepes bőrtónus
-👩🏿‍🫯‍👩🏾	birkózó nők sötét bőrtónus és közepesen sötét bőrtónus
-👩‍👦	család nő és fiú
-👩‍👦‍👦	család nő fiú és fiú
-👩‍👧	család nő és lány
-👩‍👧‍👦	család nő lány és fiú
-👩‍👧‍👧	család nő lány és lány
-👩‍👩‍👦	család nő nő és fiú
-👩‍👩‍👦‍👦	család nő nő fiú és fiú
-👩‍👩‍👧	család nő nő és lány
-👩‍👩‍👧‍👦	család nő nő lány és fiú
-👩‍👩‍👧‍👧	család nő nő lány és lány
-👩‍💻	programozó nő
-👩‍💼	női irodista
-👩‍🔧	szerelőnő
-👩‍🔬	női tudós
-👩‍🚀	űrhajósnő
-👩‍🚒	tűzoltónő
-👩‍🦯	nő fehér bottal
-👩‍🦯‍➡	nő fehér bottal jobbra néző
-👩‍🦰	nő vörös haj
-👩‍🦱	nő göndör haj
-👩‍🦲	nő kopasz
-👩‍🦳	nő ősz haj
-👩‍🦼	nő motoros kerekesszékben
-👩‍🦼‍➡	nő motoros kerekesszékben jobbra néző
-👩‍🦽	nő kézi hajtású kerekesszékben
-👩‍🦽‍➡	nő kézi hajtású kerekesszékben jobbra néző
+👩🏿✈	pilótanő sötét bőrtónus
+👩🏿❤👨🏻	pár szívvel nő férfi sötét bőrtónus és világos bőrtónus
+👩🏿❤👨🏼	pár szívvel nő férfi sötét bőrtónus és közepesen világos bőrtónus
+👩🏿❤👨🏽	pár szívvel nő férfi sötét bőrtónus és közepes bőrtónus
+👩🏿❤👨🏾	pár szívvel nő férfi sötét bőrtónus és közepesen sötét bőrtónus
+👩🏿❤👨🏿	pár szívvel nő férfi és sötét bőrtónus
+👩🏿❤👩🏻	pár szívvel nő nő sötét bőrtónus és világos bőrtónus
+👩🏿❤👩🏼	pár szívvel nő nő sötét bőrtónus és közepesen világos bőrtónus
+👩🏿❤👩🏽	pár szívvel nő nő sötét bőrtónus és közepes bőrtónus
+👩🏿❤👩🏾	pár szívvel nő nő sötét bőrtónus és közepesen sötét bőrtónus
+👩🏿❤👩🏿	pár szívvel nő nő és sötét bőrtónus
+👩🏿❤💋👨🏻	csók nő férfi sötét bőrtónus és világos bőrtónus
+👩🏿❤💋👨🏼	csók nő férfi sötét bőrtónus és közepesen világos bőrtónus
+👩🏿❤💋👨🏽	csók nő férfi sötét bőrtónus és közepes bőrtónus
+👩🏿❤💋👨🏾	csók nő férfi sötét bőrtónus és közepesen sötét bőrtónus
+👩🏿❤💋👨🏿	csók nő férfi és sötét bőrtónus
+👩🏿❤💋👩🏻	csók nő nő sötét bőrtónus és világos bőrtónus
+👩🏿❤💋👩🏼	csók nő nő sötét bőrtónus és közepesen világos bőrtónus
+👩🏿❤💋👩🏽	csók nő nő sötét bőrtónus és közepes bőrtónus
+👩🏿❤💋👩🏾	csók nő nő sötét bőrtónus és közepesen sötét bőrtónus
+👩🏿❤💋👩🏿	csók nő nő és sötét bőrtónus
+👩🏿⚕	doktornő sötét bőrtónus
+👩🏿⚖	bírónő sötét bőrtónus
+👩🏿🌾	női gazda sötét bőrtónus
+👩🏿🍳	szakácsnő sötét bőrtónus
+👩🏿🍼	kisbabát etető nő sötét bőrtónus
+👩🏿🎓	női tanuló sötét bőrtónus
+👩🏿🎤	női énekes sötét bőrtónus
+👩🏿🎨	női művész sötét bőrtónus
+👩🏿🏫	tanárnő sötét bőrtónus
+👩🏿🏭	női munkás sötét bőrtónus
+👩🏿🐰👩🏻	bulizó nők sötét bőrtónus és világos bőrtónus
+👩🏿🐰👩🏼	bulizó nők sötét bőrtónus és közepesen világos bőrtónus
+👩🏿🐰👩🏽	bulizó nők sötét bőrtónus és közepes bőrtónus
+👩🏿🐰👩🏾	bulizó nők sötét bőrtónus és közepesen sötét bőrtónus
+👩🏿💻	programozó nő sötét bőrtónus
+👩🏿💼	női irodista sötét bőrtónus
+👩🏿🔧	szerelőnő sötét bőrtónus
+👩🏿🔬	női tudós sötét bőrtónus
+👩🏿🚀	űrhajósnő sötét bőrtónus
+👩🏿🚒	tűzoltónő sötét bőrtónus
+👩🏿🤝👨🏻	kézen fogva álló férfi és nő sötét bőrtónus és világos bőrtónus
+👩🏿🤝👨🏼	kézen fogva álló férfi és nő sötét bőrtónus és közepesen világos bőrtónus
+👩🏿🤝👨🏽	kézen fogva álló férfi és nő sötét bőrtónus és közepes bőrtónus
+👩🏿🤝👨🏾	kézen fogva álló férfi és nő sötét bőrtónus és közepesen sötét bőrtónus
+👩🏿🤝👩🏻	kézen fogva álló nők sötét bőrtónus és világos bőrtónus
+👩🏿🤝👩🏼	kézen fogva álló nők sötét bőrtónus és közepesen világos bőrtónus
+👩🏿🤝👩🏽	kézen fogva álló nők sötét bőrtónus és közepes bőrtónus
+👩🏿🤝👩🏾	kézen fogva álló nők sötét bőrtónus és közepesen sötét bőrtónus
+👩🏿🦯	nő fehér bottal sötét bőrtónus
+👩🏿🦯➡	nő fehér bottal sötét bőrtónus és jobbra néző
+👩🏿🦰	nő sötét bőrtónus és vörös haj
+👩🏿🦱	nő sötét bőrtónus és göndör haj
+👩🏿🦲	nő sötét bőrtónus és kopasz
+👩🏿🦳	nő sötét bőrtónus és ősz haj
+👩🏿🦼	nő motoros kerekesszékben sötét bőrtónus
+👩🏿🦼➡	nő motoros kerekesszékben sötét bőrtónus és jobbra néző
+👩🏿🦽	nő kézi hajtású kerekesszékben sötét bőrtónus
+👩🏿🦽➡	nő kézi hajtású kerekesszékben sötét bőrtónus és jobbra néző
+👩🏿🫯👩🏻	birkózó nők sötét bőrtónus és világos bőrtónus
+👩🏿🫯👩🏼	birkózó nők sötét bőrtónus és közepesen világos bőrtónus
+👩🏿🫯👩🏽	birkózó nők sötét bőrtónus és közepes bőrtónus
+👩🏿🫯👩🏾	birkózó nők sötét bőrtónus és közepesen sötét bőrtónus
+👩👦	család nő és fiú
+👩👦👦	család nő fiú és fiú
+👩👧	család nő és lány
+👩👧👦	család nő lány és fiú
+👩👧👧	család nő lány és lány
+👩👩👦	család nő nő és fiú
+👩👩👦👦	család nő nő fiú és fiú
+👩👩👧	család nő nő és lány
+👩👩👧👦	család nő nő lány és fiú
+👩👩👧👧	család nő nő lány és lány
+👩💻	programozó nő
+👩💼	női irodista
+👩🔧	szerelőnő
+👩🔬	női tudós
+👩🚀	űrhajósnő
+👩🚒	tűzoltónő
+👩🦯	nő fehér bottal
+👩🦯➡	nő fehér bottal jobbra néző
+👩🦰	nő vörös haj
+👩🦱	nő göndör haj
+👩🦲	nő kopasz
+👩🦳	nő ősz haj
+👩🦼	nő motoros kerekesszékben
+👩🦼➡	nő motoros kerekesszékben jobbra néző
+👩🦽	nő kézi hajtású kerekesszékben
+👩🦽➡	nő kézi hajtású kerekesszékben jobbra néző
 👪	család
 👫	kézen fogva álló férfi és nő
 👫🏻	kézen fogva álló férfi és nő világos bőrtónus
@@ -1995,77 +1995,77 @@ $textwords
 👭🏾	kézen fogva álló nők közepesen sötét bőrtónus
 👭🏿	kézen fogva álló nők sötét bőrtónus
 👮	zsaru
-👮‍♀	rendőrnő
-👮‍♂	rendőr
+👮♀	rendőrnő
+👮♂	rendőr
 👮🏻	zsaru világos bőrtónus
-👮🏻‍♀	rendőrnő világos bőrtónus
-👮🏻‍♂	rendőr világos bőrtónus
+👮🏻♀	rendőrnő világos bőrtónus
+👮🏻♂	rendőr világos bőrtónus
 👮🏼	zsaru közepesen világos bőrtónus
-👮🏼‍♀	rendőrnő közepesen világos bőrtónus
-👮🏼‍♂	rendőr közepesen világos bőrtónus
+👮🏼♀	rendőrnő közepesen világos bőrtónus
+👮🏼♂	rendőr közepesen világos bőrtónus
 👮🏽	zsaru közepes bőrtónus
-👮🏽‍♀	rendőrnő közepes bőrtónus
-👮🏽‍♂	rendőr közepes bőrtónus
+👮🏽♀	rendőrnő közepes bőrtónus
+👮🏽♂	rendőr közepes bőrtónus
 👮🏾	zsaru közepesen sötét bőrtónus
-👮🏾‍♀	rendőrnő közepesen sötét bőrtónus
-👮🏾‍♂	rendőr közepesen sötét bőrtónus
+👮🏾♀	rendőrnő közepesen sötét bőrtónus
+👮🏾♂	rendőr közepesen sötét bőrtónus
 👮🏿	zsaru sötét bőrtónus
-👮🏿‍♀	rendőrnő sötét bőrtónus
-👮🏿‍♂	rendőr sötét bőrtónus
+👮🏿♀	rendőrnő sötét bőrtónus
+👮🏿♂	rendőr sötét bőrtónus
 👯	bulizó emberek
-👯‍♀	bulizó nők
-👯‍♂	bulizó férfiak
+👯♀	bulizó nők
+👯♂	bulizó férfiak
 👯🏻	bulizó emberek világos bőrtónus
-👯🏻‍♀	bulizó nők világos bőrtónus
-👯🏻‍♂	bulizó férfiak világos bőrtónus
+👯🏻♀	bulizó nők világos bőrtónus
+👯🏻♂	bulizó férfiak világos bőrtónus
 👯🏼	bulizó emberek közepesen világos bőrtónus
-👯🏼‍♀	bulizó nők közepesen világos bőrtónus
-👯🏼‍♂	bulizó férfiak közepesen világos bőrtónus
+👯🏼♀	bulizó nők közepesen világos bőrtónus
+👯🏼♂	bulizó férfiak közepesen világos bőrtónus
 👯🏽	bulizó emberek közepes bőrtónus
-👯🏽‍♀	bulizó nők közepes bőrtónus
-👯🏽‍♂	bulizó férfiak közepes bőrtónus
+👯🏽♀	bulizó nők közepes bőrtónus
+👯🏽♂	bulizó férfiak közepes bőrtónus
 👯🏾	bulizó emberek közepesen sötét bőrtónus
-👯🏾‍♀	bulizó nők közepesen sötét bőrtónus
-👯🏾‍♂	bulizó férfiak közepesen sötét bőrtónus
+👯🏾♀	bulizó nők közepesen sötét bőrtónus
+👯🏾♂	bulizó férfiak közepesen sötét bőrtónus
 👯🏿	bulizó emberek sötét bőrtónus
-👯🏿‍♀	bulizó nők sötét bőrtónus
-👯🏿‍♂	bulizó férfiak sötét bőrtónus
+👯🏿♀	bulizó nők sötét bőrtónus
+👯🏿♂	bulizó férfiak sötét bőrtónus
 👰	ember fátyollal
-👰‍♀	nő fátyollal
-👰‍♂	férfi fátyollal
+👰♀	nő fátyollal
+👰♂	férfi fátyollal
 👰🏻	ember fátyollal világos bőrtónus
-👰🏻‍♀	nő fátyollal világos bőrtónus
-👰🏻‍♂	férfi fátyollal világos bőrtónus
+👰🏻♀	nő fátyollal világos bőrtónus
+👰🏻♂	férfi fátyollal világos bőrtónus
 👰🏼	ember fátyollal közepesen világos bőrtónus
-👰🏼‍♀	nő fátyollal közepesen világos bőrtónus
-👰🏼‍♂	férfi fátyollal közepesen világos bőrtónus
+👰🏼♀	nő fátyollal közepesen világos bőrtónus
+👰🏼♂	férfi fátyollal közepesen világos bőrtónus
 👰🏽	ember fátyollal közepes bőrtónus
-👰🏽‍♀	nő fátyollal közepes bőrtónus
-👰🏽‍♂	férfi fátyollal közepes bőrtónus
+👰🏽♀	nő fátyollal közepes bőrtónus
+👰🏽♂	férfi fátyollal közepes bőrtónus
 👰🏾	ember fátyollal közepesen sötét bőrtónus
-👰🏾‍♀	nő fátyollal közepesen sötét bőrtónus
-👰🏾‍♂	férfi fátyollal közepesen sötét bőrtónus
+👰🏾♀	nő fátyollal közepesen sötét bőrtónus
+👰🏾♂	férfi fátyollal közepesen sötét bőrtónus
 👰🏿	ember fátyollal sötét bőrtónus
-👰🏿‍♀	nő fátyollal sötét bőrtónus
-👰🏿‍♂	férfi fátyollal sötét bőrtónus
+👰🏿♀	nő fátyollal sötét bőrtónus
+👰🏿♂	férfi fátyollal sötét bőrtónus
 👱	szőke hajú ember
-👱‍♀	szőke nő
-👱‍♂	szőke férfi
+👱♀	szőke nő
+👱♂	szőke férfi
 👱🏻	szőke hajú ember világos bőrtónus
-👱🏻‍♀	szőke nő világos bőrtónus
-👱🏻‍♂	szőke férfi világos bőrtónus
+👱🏻♀	szőke nő világos bőrtónus
+👱🏻♂	szőke férfi világos bőrtónus
 👱🏼	szőke hajú ember közepesen világos bőrtónus
-👱🏼‍♀	szőke nő közepesen világos bőrtónus
-👱🏼‍♂	szőke férfi közepesen világos bőrtónus
+👱🏼♀	szőke nő közepesen világos bőrtónus
+👱🏼♂	szőke férfi közepesen világos bőrtónus
 👱🏽	szőke hajú ember közepes bőrtónus
-👱🏽‍♀	szőke nő közepes bőrtónus
-👱🏽‍♂	szőke férfi közepes bőrtónus
+👱🏽♀	szőke nő közepes bőrtónus
+👱🏽♂	szőke férfi közepes bőrtónus
 👱🏾	szőke hajú ember közepesen sötét bőrtónus
-👱🏾‍♀	szőke nő közepesen sötét bőrtónus
-👱🏾‍♂	szőke férfi közepesen sötét bőrtónus
+👱🏾♀	szőke nő közepesen sötét bőrtónus
+👱🏾♂	szőke férfi közepesen sötét bőrtónus
 👱🏿	szőke hajú ember sötét bőrtónus
-👱🏿‍♀	szőke nő sötét bőrtónus
-👱🏿‍♂	szőke férfi sötét bőrtónus
+👱🏿♀	szőke nő sötét bőrtónus
+👱🏿♂	szőke férfi sötét bőrtónus
 👲	kínai sapkás ember
 👲🏻	kínai sapkás ember világos bőrtónus
 👲🏼	kínai sapkás ember közepesen világos bőrtónus
@@ -2073,23 +2073,23 @@ $textwords
 👲🏾	kínai sapkás ember közepesen sötét bőrtónus
 👲🏿	kínai sapkás ember sötét bőrtónus
 👳	turbános ember
-👳‍♀	turbános nő
-👳‍♂	turbános férfi
+👳♀	turbános nő
+👳♂	turbános férfi
 👳🏻	turbános ember világos bőrtónus
-👳🏻‍♀	turbános nő világos bőrtónus
-👳🏻‍♂	turbános férfi világos bőrtónus
+👳🏻♀	turbános nő világos bőrtónus
+👳🏻♂	turbános férfi világos bőrtónus
 👳🏼	turbános ember közepesen világos bőrtónus
-👳🏼‍♀	turbános nő közepesen világos bőrtónus
-👳🏼‍♂	turbános férfi közepesen világos bőrtónus
+👳🏼♀	turbános nő közepesen világos bőrtónus
+👳🏼♂	turbános férfi közepesen világos bőrtónus
 👳🏽	turbános ember közepes bőrtónus
-👳🏽‍♀	turbános nő közepes bőrtónus
-👳🏽‍♂	turbános férfi közepes bőrtónus
+👳🏽♀	turbános nő közepes bőrtónus
+👳🏽♂	turbános férfi közepes bőrtónus
 👳🏾	turbános ember közepesen sötét bőrtónus
-👳🏾‍♀	turbános nő közepesen sötét bőrtónus
-👳🏾‍♂	turbános férfi közepesen sötét bőrtónus
+👳🏾♀	turbános nő közepesen sötét bőrtónus
+👳🏾♂	turbános férfi közepesen sötét bőrtónus
 👳🏿	turbános ember sötét bőrtónus
-👳🏿‍♀	turbános nő sötét bőrtónus
-👳🏿‍♂	turbános férfi sötét bőrtónus
+👳🏿♀	turbános nő sötét bőrtónus
+👳🏿♂	turbános férfi sötét bőrtónus
 👴	idős férfi
 👴🏻	idős férfi világos bőrtónus
 👴🏼	idős férfi közepesen világos bőrtónus
@@ -2109,23 +2109,23 @@ $textwords
 👶🏾	baba közepesen sötét bőrtónus
 👶🏿	baba sötét bőrtónus
 👷	építőmunkás
-👷‍♀	építőmunkás nő
-👷‍♂	építőmunkás férfi
+👷♀	építőmunkás nő
+👷♂	építőmunkás férfi
 👷🏻	építőmunkás világos bőrtónus
-👷🏻‍♀	építőmunkás nő világos bőrtónus
-👷🏻‍♂	építőmunkás férfi világos bőrtónus
+👷🏻♀	építőmunkás nő világos bőrtónus
+👷🏻♂	építőmunkás férfi világos bőrtónus
 👷🏼	építőmunkás közepesen világos bőrtónus
-👷🏼‍♀	építőmunkás nő közepesen világos bőrtónus
-👷🏼‍♂	építőmunkás férfi közepesen világos bőrtónus
+👷🏼♀	építőmunkás nő közepesen világos bőrtónus
+👷🏼♂	építőmunkás férfi közepesen világos bőrtónus
 👷🏽	építőmunkás közepes bőrtónus
-👷🏽‍♀	építőmunkás nő közepes bőrtónus
-👷🏽‍♂	építőmunkás férfi közepes bőrtónus
+👷🏽♀	építőmunkás nő közepes bőrtónus
+👷🏽♂	építőmunkás férfi közepes bőrtónus
 👷🏾	építőmunkás közepesen sötét bőrtónus
-👷🏾‍♀	építőmunkás nő közepesen sötét bőrtónus
-👷🏾‍♂	építőmunkás férfi közepesen sötét bőrtónus
+👷🏾♀	építőmunkás nő közepesen sötét bőrtónus
+👷🏾♂	építőmunkás férfi közepesen sötét bőrtónus
 👷🏿	építőmunkás sötét bőrtónus
-👷🏿‍♀	építőmunkás nő sötét bőrtónus
-👷🏿‍♂	építőmunkás férfi sötét bőrtónus
+👷🏿♀	építőmunkás nő sötét bőrtónus
+👷🏿♂	építőmunkás férfi sötét bőrtónus
 👸	hercegnő
 👸🏻	hercegnő világos bőrtónus
 👸🏼	hercegnő közepesen világos bőrtónus
@@ -2146,41 +2146,41 @@ $textwords
 👿	mérges arc szarvakkal
 💀	koponya
 💁	ember az információs pultnál
-💁‍♀	nyitott tenyerű nő
-💁‍♂	nyitott tenyerű férfi
+💁♀	nyitott tenyerű nő
+💁♂	nyitott tenyerű férfi
 💁🏻	ember az információs pultnál világos bőrtónus
-💁🏻‍♀	nyitott tenyerű nő világos bőrtónus
-💁🏻‍♂	nyitott tenyerű férfi világos bőrtónus
+💁🏻♀	nyitott tenyerű nő világos bőrtónus
+💁🏻♂	nyitott tenyerű férfi világos bőrtónus
 💁🏼	ember az információs pultnál közepesen világos bőrtónus
-💁🏼‍♀	nyitott tenyerű nő közepesen világos bőrtónus
-💁🏼‍♂	nyitott tenyerű férfi közepesen világos bőrtónus
+💁🏼♀	nyitott tenyerű nő közepesen világos bőrtónus
+💁🏼♂	nyitott tenyerű férfi közepesen világos bőrtónus
 💁🏽	ember az információs pultnál közepes bőrtónus
-💁🏽‍♀	nyitott tenyerű nő közepes bőrtónus
-💁🏽‍♂	nyitott tenyerű férfi közepes bőrtónus
+💁🏽♀	nyitott tenyerű nő közepes bőrtónus
+💁🏽♂	nyitott tenyerű férfi közepes bőrtónus
 💁🏾	ember az információs pultnál közepesen sötét bőrtónus
-💁🏾‍♀	nyitott tenyerű nő közepesen sötét bőrtónus
-💁🏾‍♂	nyitott tenyerű férfi közepesen sötét bőrtónus
+💁🏾♀	nyitott tenyerű nő közepesen sötét bőrtónus
+💁🏾♂	nyitott tenyerű férfi közepesen sötét bőrtónus
 💁🏿	ember az információs pultnál sötét bőrtónus
-💁🏿‍♀	nyitott tenyerű nő sötét bőrtónus
-💁🏿‍♂	nyitott tenyerű férfi sötét bőrtónus
+💁🏿♀	nyitott tenyerű nő sötét bőrtónus
+💁🏿♂	nyitott tenyerű férfi sötét bőrtónus
 💂	gárdista
-💂‍♀	női őr
-💂‍♂	őr
+💂♀	női őr
+💂♂	őr
 💂🏻	gárdista világos bőrtónus
-💂🏻‍♀	női őr világos bőrtónus
-💂🏻‍♂	őr világos bőrtónus
+💂🏻♀	női őr világos bőrtónus
+💂🏻♂	őr világos bőrtónus
 💂🏼	gárdista közepesen világos bőrtónus
-💂🏼‍♀	női őr közepesen világos bőrtónus
-💂🏼‍♂	őr közepesen világos bőrtónus
+💂🏼♀	női őr közepesen világos bőrtónus
+💂🏼♂	őr közepesen világos bőrtónus
 💂🏽	gárdista közepes bőrtónus
-💂🏽‍♀	női őr közepes bőrtónus
-💂🏽‍♂	őr közepes bőrtónus
+💂🏽♀	női őr közepes bőrtónus
+💂🏽♂	őr közepes bőrtónus
 💂🏾	gárdista közepesen sötét bőrtónus
-💂🏾‍♀	női őr közepesen sötét bőrtónus
-💂🏾‍♂	őr közepesen sötét bőrtónus
+💂🏾♀	női őr közepesen sötét bőrtónus
+💂🏾♂	őr közepesen sötét bőrtónus
 💂🏿	gárdista sötét bőrtónus
-💂🏿‍♀	női őr sötét bőrtónus
-💂🏿‍♂	őr sötét bőrtónus
+💂🏿♀	női őr sötét bőrtónus
+💂🏿♂	őr sötét bőrtónus
 💃	táncoló nő
 💃🏻	táncoló nő világos bőrtónus
 💃🏼	táncoló nő közepesen világos bőrtónus
@@ -2195,41 +2195,41 @@ $textwords
 💅🏾	körömlakk közepesen sötét bőrtónus
 💅🏿	körömlakk sötét bőrtónus
 💆	arcmasszázs
-💆‍♀	nő arcmasszázson
-💆‍♂	férfi arcmasszázson
+💆♀	nő arcmasszázson
+💆♂	férfi arcmasszázson
 💆🏻	arcmasszázs világos bőrtónus
-💆🏻‍♀	nő arcmasszázson világos bőrtónus
-💆🏻‍♂	férfi arcmasszázson világos bőrtónus
+💆🏻♀	nő arcmasszázson világos bőrtónus
+💆🏻♂	férfi arcmasszázson világos bőrtónus
 💆🏼	arcmasszázs közepesen világos bőrtónus
-💆🏼‍♀	nő arcmasszázson közepesen világos bőrtónus
-💆🏼‍♂	férfi arcmasszázson közepesen világos bőrtónus
+💆🏼♀	nő arcmasszázson közepesen világos bőrtónus
+💆🏼♂	férfi arcmasszázson közepesen világos bőrtónus
 💆🏽	arcmasszázs közepes bőrtónus
-💆🏽‍♀	nő arcmasszázson közepes bőrtónus
-💆🏽‍♂	férfi arcmasszázson közepes bőrtónus
+💆🏽♀	nő arcmasszázson közepes bőrtónus
+💆🏽♂	férfi arcmasszázson közepes bőrtónus
 💆🏾	arcmasszázs közepesen sötét bőrtónus
-💆🏾‍♀	nő arcmasszázson közepesen sötét bőrtónus
-💆🏾‍♂	férfi arcmasszázson közepesen sötét bőrtónus
+💆🏾♀	nő arcmasszázson közepesen sötét bőrtónus
+💆🏾♂	férfi arcmasszázson közepesen sötét bőrtónus
 💆🏿	arcmasszázs sötét bőrtónus
-💆🏿‍♀	nő arcmasszázson sötét bőrtónus
-💆🏿‍♂	férfi arcmasszázson sötét bőrtónus
+💆🏿♀	nő arcmasszázson sötét bőrtónus
+💆🏿♂	férfi arcmasszázson sötét bőrtónus
 💇	hajvágás
-💇‍♀	nő fodrásznál
-💇‍♂	férfi fodrásznál
+💇♀	nő fodrásznál
+💇♂	férfi fodrásznál
 💇🏻	hajvágás világos bőrtónus
-💇🏻‍♀	nő fodrásznál világos bőrtónus
-💇🏻‍♂	férfi fodrásznál világos bőrtónus
+💇🏻♀	nő fodrásznál világos bőrtónus
+💇🏻♂	férfi fodrásznál világos bőrtónus
 💇🏼	hajvágás közepesen világos bőrtónus
-💇🏼‍♀	nő fodrásznál közepesen világos bőrtónus
-💇🏼‍♂	férfi fodrásznál közepesen világos bőrtónus
+💇🏼♀	nő fodrásznál közepesen világos bőrtónus
+💇🏼♂	férfi fodrásznál közepesen világos bőrtónus
 💇🏽	hajvágás közepes bőrtónus
-💇🏽‍♀	nő fodrásznál közepes bőrtónus
-💇🏽‍♂	férfi fodrásznál közepes bőrtónus
+💇🏽♀	nő fodrásznál közepes bőrtónus
+💇🏽♂	férfi fodrásznál közepes bőrtónus
 💇🏾	hajvágás közepesen sötét bőrtónus
-💇🏾‍♀	nő fodrásznál közepesen sötét bőrtónus
-💇🏾‍♂	férfi fodrásznál közepesen sötét bőrtónus
+💇🏾♀	nő fodrásznál közepesen sötét bőrtónus
+💇🏾♂	férfi fodrásznál közepesen sötét bőrtónus
 💇🏿	hajvágás sötét bőrtónus
-💇🏿‍♀	nő fodrásznál sötét bőrtónus
-💇🏿‍♂	férfi fodrásznál sötét bőrtónus
+💇🏿♀	nő fodrásznál sötét bőrtónus
+💇🏿♂	férfi fodrásznál sötét bőrtónus
 💈	fodrászcégér
 💉	fecskendő
 💊	tabletta
@@ -2466,23 +2466,23 @@ $textwords
 🕴🏾	öltönyös lebegő ember közepesen sötét bőrtónus
 🕴🏿	öltönyös lebegő ember sötét bőrtónus
 🕵	detektív
-🕵‍♀	nyomozónő
-🕵‍♂	nyomozó
+🕵♀	nyomozónő
+🕵♂	nyomozó
 🕵🏻	detektív világos bőrtónus
-🕵🏻‍♀	nyomozónő világos bőrtónus
-🕵🏻‍♂	nyomozó világos bőrtónus
+🕵🏻♀	nyomozónő világos bőrtónus
+🕵🏻♂	nyomozó világos bőrtónus
 🕵🏼	detektív közepesen világos bőrtónus
-🕵🏼‍♀	nyomozónő közepesen világos bőrtónus
-🕵🏼‍♂	nyomozó közepesen világos bőrtónus
+🕵🏼♀	nyomozónő közepesen világos bőrtónus
+🕵🏼♂	nyomozó közepesen világos bőrtónus
 🕵🏽	detektív közepes bőrtónus
-🕵🏽‍♀	nyomozónő közepes bőrtónus
-🕵🏽‍♂	nyomozó közepes bőrtónus
+🕵🏽♀	nyomozónő közepes bőrtónus
+🕵🏽♂	nyomozó közepes bőrtónus
 🕵🏾	detektív közepesen sötét bőrtónus
-🕵🏾‍♀	nyomozónő közepesen sötét bőrtónus
-🕵🏾‍♂	nyomozó közepesen sötét bőrtónus
+🕵🏾♀	nyomozónő közepesen sötét bőrtónus
+🕵🏾♂	nyomozó közepesen sötét bőrtónus
 🕵🏿	detektív sötét bőrtónus
-🕵🏿‍♀	nyomozónő sötét bőrtónus
-🕵🏿‍♂	nyomozó sötét bőrtónus
+🕵🏿♀	nyomozónő sötét bőrtónus
+🕵🏿♂	nyomozó sötét bőrtónus
 🕶	napszemüveg
 🕷	pók
 🕸	pókháló
@@ -2589,7 +2589,7 @@ $textwords
 😬	grimaszoló arc
 😭	zokogó arc
 😮	arc nyitott szájjal
-😮‍💨	levegőt kifújó arc
+😮💨	levegőt kifújó arc
 😯	meglepődött arc
 😰	aggódó arc nyitott szájjal és verejtékkel
 😱	félelemtől sikoltó arc
@@ -2597,9 +2597,9 @@ $textwords
 😳	elpirult arc
 😴	alvó arc
 😵	szédülő arc
-😵‍💫	spirálszemű arc
+😵💫	spirálszemű arc
 😶	száj nélküli arc
-😶‍🌫	arc a felhőben
+😶🌫	arc a felhőben
 😷	arc egészségügyi maszkkal
 😸	nevető macska mosolygó szemmel
 😹	macska örömkönnyekkel
@@ -2612,85 +2612,85 @@ $textwords
 🙀	kimerült macska
 🙁	kissé komor arc
 🙂	finoman mosolygó arc
-🙂‍↔	vízszintes fejrázás
-🙂‍↕	függőleges fejrázás
+🙂↔	vízszintes fejrázás
+🙂↕	függőleges fejrázás
 🙃	arc fejjel lefelé
 🙄	szemét forgató arc
 🙅	tiltás mutatása
-🙅‍♀	tiltást mutató nő
-🙅‍♂	tiltást mutató férfi
+🙅♀	tiltást mutató nő
+🙅♂	tiltást mutató férfi
 🙅🏻	tiltás mutatása világos bőrtónus
-🙅🏻‍♀	tiltást mutató nő világos bőrtónus
-🙅🏻‍♂	tiltást mutató férfi világos bőrtónus
+🙅🏻♀	tiltást mutató nő világos bőrtónus
+🙅🏻♂	tiltást mutató férfi világos bőrtónus
 🙅🏼	tiltás mutatása közepesen világos bőrtónus
-🙅🏼‍♀	tiltást mutató nő közepesen világos bőrtónus
-🙅🏼‍♂	tiltást mutató férfi közepesen világos bőrtónus
+🙅🏼♀	tiltást mutató nő közepesen világos bőrtónus
+🙅🏼♂	tiltást mutató férfi közepesen világos bőrtónus
 🙅🏽	tiltás mutatása közepes bőrtónus
-🙅🏽‍♀	tiltást mutató nő közepes bőrtónus
-🙅🏽‍♂	tiltást mutató férfi közepes bőrtónus
+🙅🏽♀	tiltást mutató nő közepes bőrtónus
+🙅🏽♂	tiltást mutató férfi közepes bőrtónus
 🙅🏾	tiltás mutatása közepesen sötét bőrtónus
-🙅🏾‍♀	tiltást mutató nő közepesen sötét bőrtónus
-🙅🏾‍♂	tiltást mutató férfi közepesen sötét bőrtónus
+🙅🏾♀	tiltást mutató nő közepesen sötét bőrtónus
+🙅🏾♂	tiltást mutató férfi közepesen sötét bőrtónus
 🙅🏿	tiltás mutatása sötét bőrtónus
-🙅🏿‍♀	tiltást mutató nő sötét bőrtónus
-🙅🏿‍♂	tiltást mutató férfi sötét bőrtónus
+🙅🏿♀	tiltást mutató nő sötét bőrtónus
+🙅🏿♂	tiltást mutató férfi sötét bőrtónus
 🙆	beleegyezés mutatása
-🙆‍♀	beleegyezést mutató nő
-🙆‍♂	beleegyezést mutató férfi
+🙆♀	beleegyezést mutató nő
+🙆♂	beleegyezést mutató férfi
 🙆🏻	beleegyezés mutatása világos bőrtónus
-🙆🏻‍♀	beleegyezést mutató nő világos bőrtónus
-🙆🏻‍♂	beleegyezést mutató férfi világos bőrtónus
+🙆🏻♀	beleegyezést mutató nő világos bőrtónus
+🙆🏻♂	beleegyezést mutató férfi világos bőrtónus
 🙆🏼	beleegyezés mutatása közepesen világos bőrtónus
-🙆🏼‍♀	beleegyezést mutató nő közepesen világos bőrtónus
-🙆🏼‍♂	beleegyezést mutató férfi közepesen világos bőrtónus
+🙆🏼♀	beleegyezést mutató nő közepesen világos bőrtónus
+🙆🏼♂	beleegyezést mutató férfi közepesen világos bőrtónus
 🙆🏽	beleegyezés mutatása közepes bőrtónus
-🙆🏽‍♀	beleegyezést mutató nő közepes bőrtónus
-🙆🏽‍♂	beleegyezést mutató férfi közepes bőrtónus
+🙆🏽♀	beleegyezést mutató nő közepes bőrtónus
+🙆🏽♂	beleegyezést mutató férfi közepes bőrtónus
 🙆🏾	beleegyezés mutatása közepesen sötét bőrtónus
-🙆🏾‍♀	beleegyezést mutató nő közepesen sötét bőrtónus
-🙆🏾‍♂	beleegyezést mutató férfi közepesen sötét bőrtónus
+🙆🏾♀	beleegyezést mutató nő közepesen sötét bőrtónus
+🙆🏾♂	beleegyezést mutató férfi közepesen sötét bőrtónus
 🙆🏿	beleegyezés mutatása sötét bőrtónus
-🙆🏿‍♀	beleegyezést mutató nő sötét bőrtónus
-🙆🏿‍♂	beleegyezést mutató férfi sötét bőrtónus
+🙆🏿♀	beleegyezést mutató nő sötét bőrtónus
+🙆🏿♂	beleegyezést mutató férfi sötét bőrtónus
 🙇	meghajló ember
-🙇‍♀	meghajló nő
-🙇‍♂	meghajló férfi
+🙇♀	meghajló nő
+🙇♂	meghajló férfi
 🙇🏻	meghajló ember világos bőrtónus
-🙇🏻‍♀	meghajló nő világos bőrtónus
-🙇🏻‍♂	meghajló férfi világos bőrtónus
+🙇🏻♀	meghajló nő világos bőrtónus
+🙇🏻♂	meghajló férfi világos bőrtónus
 🙇🏼	meghajló ember közepesen világos bőrtónus
-🙇🏼‍♀	meghajló nő közepesen világos bőrtónus
-🙇🏼‍♂	meghajló férfi közepesen világos bőrtónus
+🙇🏼♀	meghajló nő közepesen világos bőrtónus
+🙇🏼♂	meghajló férfi közepesen világos bőrtónus
 🙇🏽	meghajló ember közepes bőrtónus
-🙇🏽‍♀	meghajló nő közepes bőrtónus
-🙇🏽‍♂	meghajló férfi közepes bőrtónus
+🙇🏽♀	meghajló nő közepes bőrtónus
+🙇🏽♂	meghajló férfi közepes bőrtónus
 🙇🏾	meghajló ember közepesen sötét bőrtónus
-🙇🏾‍♀	meghajló nő közepesen sötét bőrtónus
-🙇🏾‍♂	meghajló férfi közepesen sötét bőrtónus
+🙇🏾♀	meghajló nő közepesen sötét bőrtónus
+🙇🏾♂	meghajló férfi közepesen sötét bőrtónus
 🙇🏿	meghajló ember sötét bőrtónus
-🙇🏿‍♀	meghajló nő sötét bőrtónus
-🙇🏿‍♂	meghajló férfi sötét bőrtónus
+🙇🏿♀	meghajló nő sötét bőrtónus
+🙇🏿♂	meghajló férfi sötét bőrtónus
 🙈	nem láttam semmit
 🙉	nem hallottam semmit
 🙊	nem szólok semmit
 🙋	vidáman intő ember
-🙋‍♀	vidáman intő nő
-🙋‍♂	vidáman intő férfi
+🙋♀	vidáman intő nő
+🙋♂	vidáman intő férfi
 🙋🏻	vidáman intő ember világos bőrtónus
-🙋🏻‍♀	vidáman intő nő világos bőrtónus
-🙋🏻‍♂	vidáman intő férfi világos bőrtónus
+🙋🏻♀	vidáman intő nő világos bőrtónus
+🙋🏻♂	vidáman intő férfi világos bőrtónus
 🙋🏼	vidáman intő ember közepesen világos bőrtónus
-🙋🏼‍♀	vidáman intő nő közepesen világos bőrtónus
-🙋🏼‍♂	vidáman intő férfi közepesen világos bőrtónus
+🙋🏼♀	vidáman intő nő közepesen világos bőrtónus
+🙋🏼♂	vidáman intő férfi közepesen világos bőrtónus
 🙋🏽	vidáman intő ember közepes bőrtónus
-🙋🏽‍♀	vidáman intő nő közepes bőrtónus
-🙋🏽‍♂	vidáman intő férfi közepes bőrtónus
+🙋🏽♀	vidáman intő nő közepes bőrtónus
+🙋🏽♂	vidáman intő férfi közepes bőrtónus
 🙋🏾	vidáman intő ember közepesen sötét bőrtónus
-🙋🏾‍♀	vidáman intő nő közepesen sötét bőrtónus
-🙋🏾‍♂	vidáman intő férfi közepesen sötét bőrtónus
+🙋🏾♀	vidáman intő nő közepesen sötét bőrtónus
+🙋🏾♂	vidáman intő férfi közepesen sötét bőrtónus
 🙋🏿	vidáman intő ember sötét bőrtónus
-🙋🏿‍♀	vidáman intő nő sötét bőrtónus
-🙋🏿‍♂	vidáman intő férfi sötét bőrtónus
+🙋🏿♀	vidáman intő nő sötét bőrtónus
+🙋🏿♂	vidáman intő férfi sötét bőrtónus
 🙌	kezét felemelő ember
 🙌🏻	kezét felemelő ember világos bőrtónus
 🙌🏼	kezét felemelő ember közepesen világos bőrtónus
@@ -2698,41 +2698,41 @@ $textwords
 🙌🏾	kezét felemelő ember közepesen sötét bőrtónus
 🙌🏿	kezét felemelő ember sötét bőrtónus
 🙍	rosszalló ember
-🙍‍♀	rosszalló nő
-🙍‍♂	rosszalló férfi
+🙍♀	rosszalló nő
+🙍♂	rosszalló férfi
 🙍🏻	rosszalló ember világos bőrtónus
-🙍🏻‍♀	rosszalló nő világos bőrtónus
-🙍🏻‍♂	rosszalló férfi világos bőrtónus
+🙍🏻♀	rosszalló nő világos bőrtónus
+🙍🏻♂	rosszalló férfi világos bőrtónus
 🙍🏼	rosszalló ember közepesen világos bőrtónus
-🙍🏼‍♀	rosszalló nő közepesen világos bőrtónus
-🙍🏼‍♂	rosszalló férfi közepesen világos bőrtónus
+🙍🏼♀	rosszalló nő közepesen világos bőrtónus
+🙍🏼♂	rosszalló férfi közepesen világos bőrtónus
 🙍🏽	rosszalló ember közepes bőrtónus
-🙍🏽‍♀	rosszalló nő közepes bőrtónus
-🙍🏽‍♂	rosszalló férfi közepes bőrtónus
+🙍🏽♀	rosszalló nő közepes bőrtónus
+🙍🏽♂	rosszalló férfi közepes bőrtónus
 🙍🏾	rosszalló ember közepesen sötét bőrtónus
-🙍🏾‍♀	rosszalló nő közepesen sötét bőrtónus
-🙍🏾‍♂	rosszalló férfi közepesen sötét bőrtónus
+🙍🏾♀	rosszalló nő közepesen sötét bőrtónus
+🙍🏾♂	rosszalló férfi közepesen sötét bőrtónus
 🙍🏿	rosszalló ember sötét bőrtónus
-🙍🏿‍♀	rosszalló nő sötét bőrtónus
-🙍🏿‍♂	rosszalló férfi sötét bőrtónus
+🙍🏿♀	rosszalló nő sötét bőrtónus
+🙍🏿♂	rosszalló férfi sötét bőrtónus
 🙎	duzzogó ember
-🙎‍♀	duzzogó nő
-🙎‍♂	duzzogó férfi
+🙎♀	duzzogó nő
+🙎♂	duzzogó férfi
 🙎🏻	duzzogó ember világos bőrtónus
-🙎🏻‍♀	duzzogó nő világos bőrtónus
-🙎🏻‍♂	duzzogó férfi világos bőrtónus
+🙎🏻♀	duzzogó nő világos bőrtónus
+🙎🏻♂	duzzogó férfi világos bőrtónus
 🙎🏼	duzzogó ember közepesen világos bőrtónus
-🙎🏼‍♀	duzzogó nő közepesen világos bőrtónus
-🙎🏼‍♂	duzzogó férfi közepesen világos bőrtónus
+🙎🏼♀	duzzogó nő közepesen világos bőrtónus
+🙎🏼♂	duzzogó férfi közepesen világos bőrtónus
 🙎🏽	duzzogó ember közepes bőrtónus
-🙎🏽‍♀	duzzogó nő közepes bőrtónus
-🙎🏽‍♂	duzzogó férfi közepes bőrtónus
+🙎🏽♀	duzzogó nő közepes bőrtónus
+🙎🏽♂	duzzogó férfi közepes bőrtónus
 🙎🏾	duzzogó ember közepesen sötét bőrtónus
-🙎🏾‍♀	duzzogó nő közepesen sötét bőrtónus
-🙎🏾‍♂	duzzogó férfi közepesen sötét bőrtónus
+🙎🏾♀	duzzogó nő közepesen sötét bőrtónus
+🙎🏾♂	duzzogó férfi közepesen sötét bőrtónus
 🙎🏿	duzzogó ember sötét bőrtónus
-🙎🏿‍♀	duzzogó nő sötét bőrtónus
-🙎🏿‍♂	duzzogó férfi sötét bőrtónus
+🙎🏿♀	duzzogó nő sötét bőrtónus
+🙎🏿♂	duzzogó férfi sötét bőrtónus
 🙏	összetett kéz
 🙏🏻	összetett kéz világos bőrtónus
 🙏🏼	összetett kéz közepesen világos bőrtónus
@@ -2775,23 +2775,23 @@ $textwords
 🚡	kötélpályás felvonó
 🚢	hajó
 🚣	evező ember
-🚣‍♀	evező nő
-🚣‍♂	evező férfi
+🚣♀	evező nő
+🚣♂	evező férfi
 🚣🏻	evező ember világos bőrtónus
-🚣🏻‍♀	evező nő világos bőrtónus
-🚣🏻‍♂	evező férfi világos bőrtónus
+🚣🏻♀	evező nő világos bőrtónus
+🚣🏻♂	evező férfi világos bőrtónus
 🚣🏼	evező ember közepesen világos bőrtónus
-🚣🏼‍♀	evező nő közepesen világos bőrtónus
-🚣🏼‍♂	evező férfi közepesen világos bőrtónus
+🚣🏼♀	evező nő közepesen világos bőrtónus
+🚣🏼♂	evező férfi közepesen világos bőrtónus
 🚣🏽	evező ember közepes bőrtónus
-🚣🏽‍♀	evező nő közepes bőrtónus
-🚣🏽‍♂	evező férfi közepes bőrtónus
+🚣🏽♀	evező nő közepes bőrtónus
+🚣🏽♂	evező férfi közepes bőrtónus
 🚣🏾	evező ember közepesen sötét bőrtónus
-🚣🏾‍♀	evező nő közepesen sötét bőrtónus
-🚣🏾‍♂	evező férfi közepesen sötét bőrtónus
+🚣🏾♀	evező nő közepesen sötét bőrtónus
+🚣🏾♂	evező férfi közepesen sötét bőrtónus
 🚣🏿	evező ember sötét bőrtónus
-🚣🏿‍♀	evező nő sötét bőrtónus
-🚣🏿‍♂	evező férfi sötét bőrtónus
+🚣🏿♀	evező nő sötét bőrtónus
+🚣🏿♂	evező férfi sötét bőrtónus
 🚤	motoros siklócsónak
 🚥	vízszintes közlekedési lámpa
 🚦	függőleges közlekedési lámpa
@@ -2809,77 +2809,77 @@ $textwords
 🚲	kerékpár
 🚳	kerékpározni tilos
 🚴	kerékpáros
-🚴‍♀	kerékpáros nő
-🚴‍♂	kerékpáros férfi
+🚴♀	kerékpáros nő
+🚴♂	kerékpáros férfi
 🚴🏻	kerékpáros világos bőrtónus
-🚴🏻‍♀	kerékpáros nő világos bőrtónus
-🚴🏻‍♂	kerékpáros férfi világos bőrtónus
+🚴🏻♀	kerékpáros nő világos bőrtónus
+🚴🏻♂	kerékpáros férfi világos bőrtónus
 🚴🏼	kerékpáros közepesen világos bőrtónus
-🚴🏼‍♀	kerékpáros nő közepesen világos bőrtónus
-🚴🏼‍♂	kerékpáros férfi közepesen világos bőrtónus
+🚴🏼♀	kerékpáros nő közepesen világos bőrtónus
+🚴🏼♂	kerékpáros férfi közepesen világos bőrtónus
 🚴🏽	kerékpáros közepes bőrtónus
-🚴🏽‍♀	kerékpáros nő közepes bőrtónus
-🚴🏽‍♂	kerékpáros férfi közepes bőrtónus
+🚴🏽♀	kerékpáros nő közepes bőrtónus
+🚴🏽♂	kerékpáros férfi közepes bőrtónus
 🚴🏾	kerékpáros közepesen sötét bőrtónus
-🚴🏾‍♀	kerékpáros nő közepesen sötét bőrtónus
-🚴🏾‍♂	kerékpáros férfi közepesen sötét bőrtónus
+🚴🏾♀	kerékpáros nő közepesen sötét bőrtónus
+🚴🏾♂	kerékpáros férfi közepesen sötét bőrtónus
 🚴🏿	kerékpáros sötét bőrtónus
-🚴🏿‍♀	kerékpáros nő sötét bőrtónus
-🚴🏿‍♂	kerékpáros férfi sötét bőrtónus
+🚴🏿♀	kerékpáros nő sötét bőrtónus
+🚴🏿♂	kerékpáros férfi sötét bőrtónus
 🚵	hegyikerékpáros
-🚵‍♀	hegyikerékpáros nő
-🚵‍♂	hegyikerékpáros férfi
+🚵♀	hegyikerékpáros nő
+🚵♂	hegyikerékpáros férfi
 🚵🏻	hegyikerékpáros világos bőrtónus
-🚵🏻‍♀	hegyikerékpáros nő világos bőrtónus
-🚵🏻‍♂	hegyikerékpáros férfi világos bőrtónus
+🚵🏻♀	hegyikerékpáros nő világos bőrtónus
+🚵🏻♂	hegyikerékpáros férfi világos bőrtónus
 🚵🏼	hegyikerékpáros közepesen világos bőrtónus
-🚵🏼‍♀	hegyikerékpáros nő közepesen világos bőrtónus
-🚵🏼‍♂	hegyikerékpáros férfi közepesen világos bőrtónus
+🚵🏼♀	hegyikerékpáros nő közepesen világos bőrtónus
+🚵🏼♂	hegyikerékpáros férfi közepesen világos bőrtónus
 🚵🏽	hegyikerékpáros közepes bőrtónus
-🚵🏽‍♀	hegyikerékpáros nő közepes bőrtónus
-🚵🏽‍♂	hegyikerékpáros férfi közepes bőrtónus
+🚵🏽♀	hegyikerékpáros nő közepes bőrtónus
+🚵🏽♂	hegyikerékpáros férfi közepes bőrtónus
 🚵🏾	hegyikerékpáros közepesen sötét bőrtónus
-🚵🏾‍♀	hegyikerékpáros nő közepesen sötét bőrtónus
-🚵🏾‍♂	hegyikerékpáros férfi közepesen sötét bőrtónus
+🚵🏾♀	hegyikerékpáros nő közepesen sötét bőrtónus
+🚵🏾♂	hegyikerékpáros férfi közepesen sötét bőrtónus
 🚵🏿	hegyikerékpáros sötét bőrtónus
-🚵🏿‍♀	hegyikerékpáros nő sötét bőrtónus
-🚵🏿‍♂	hegyikerékpáros férfi sötét bőrtónus
+🚵🏿♀	hegyikerékpáros nő sötét bőrtónus
+🚵🏿♂	hegyikerékpáros férfi sötét bőrtónus
 🚶	gyalogos
-🚶‍➡	gyalogos jobbra néző
-🚶‍♀	sétáló nő
-🚶‍♀‍➡	sétáló nő jobbra néző
-🚶‍♂	sétáló férfi
-🚶‍♂‍➡	sétáló férfi jobbra néző
+🚶➡	gyalogos jobbra néző
+🚶♀	sétáló nő
+🚶♀➡	sétáló nő jobbra néző
+🚶♂	sétáló férfi
+🚶♂➡	sétáló férfi jobbra néző
 🚶🏻	gyalogos világos bőrtónus
-🚶🏻‍➡	gyalogos világos bőrtónus és jobbra néző
-🚶🏻‍♀	sétáló nő világos bőrtónus
-🚶🏻‍♀‍➡	sétáló nő világos bőrtónus és jobbra néző
-🚶🏻‍♂	sétáló férfi világos bőrtónus
-🚶🏻‍♂‍➡	sétáló férfi világos bőrtónus és jobbra néző
+🚶🏻➡	gyalogos világos bőrtónus és jobbra néző
+🚶🏻♀	sétáló nő világos bőrtónus
+🚶🏻♀➡	sétáló nő világos bőrtónus és jobbra néző
+🚶🏻♂	sétáló férfi világos bőrtónus
+🚶🏻♂➡	sétáló férfi világos bőrtónus és jobbra néző
 🚶🏼	gyalogos közepesen világos bőrtónus
-🚶🏼‍➡	gyalogos közepesen világos bőrtónus és jobbra néző
-🚶🏼‍♀	sétáló nő közepesen világos bőrtónus
-🚶🏼‍♀‍➡	sétáló nő közepesen világos bőrtónus és jobbra néző
-🚶🏼‍♂	sétáló férfi közepesen világos bőrtónus
-🚶🏼‍♂‍➡	sétáló férfi közepesen világos bőrtónus és jobbra néző
+🚶🏼➡	gyalogos közepesen világos bőrtónus és jobbra néző
+🚶🏼♀	sétáló nő közepesen világos bőrtónus
+🚶🏼♀➡	sétáló nő közepesen világos bőrtónus és jobbra néző
+🚶🏼♂	sétáló férfi közepesen világos bőrtónus
+🚶🏼♂➡	sétáló férfi közepesen világos bőrtónus és jobbra néző
 🚶🏽	gyalogos közepes bőrtónus
-🚶🏽‍➡	gyalogos közepes bőrtónus és jobbra néző
-🚶🏽‍♀	sétáló nő közepes bőrtónus
-🚶🏽‍♀‍➡	sétáló nő közepes bőrtónus és jobbra néző
-🚶🏽‍♂	sétáló férfi közepes bőrtónus
-🚶🏽‍♂‍➡	sétáló férfi közepes bőrtónus és jobbra néző
+🚶🏽➡	gyalogos közepes bőrtónus és jobbra néző
+🚶🏽♀	sétáló nő közepes bőrtónus
+🚶🏽♀➡	sétáló nő közepes bőrtónus és jobbra néző
+🚶🏽♂	sétáló férfi közepes bőrtónus
+🚶🏽♂➡	sétáló férfi közepes bőrtónus és jobbra néző
 🚶🏾	gyalogos közepesen sötét bőrtónus
-🚶🏾‍➡	gyalogos közepesen sötét bőrtónus és jobbra néző
-🚶🏾‍♀	sétáló nő közepesen sötét bőrtónus
-🚶🏾‍♀‍➡	sétáló nő közepesen sötét bőrtónus és jobbra néző
-🚶🏾‍♂	sétáló férfi közepesen sötét bőrtónus
-🚶🏾‍♂‍➡	sétáló férfi közepesen sötét bőrtónus és jobbra néző
+🚶🏾➡	gyalogos közepesen sötét bőrtónus és jobbra néző
+🚶🏾♀	sétáló nő közepesen sötét bőrtónus
+🚶🏾♀➡	sétáló nő közepesen sötét bőrtónus és jobbra néző
+🚶🏾♂	sétáló férfi közepesen sötét bőrtónus
+🚶🏾♂➡	sétáló férfi közepesen sötét bőrtónus és jobbra néző
 🚶🏿	gyalogos sötét bőrtónus
-🚶🏿‍➡	gyalogos sötét bőrtónus és jobbra néző
-🚶🏿‍♀	sétáló nő sötét bőrtónus
-🚶🏿‍♀‍➡	sétáló nő sötét bőrtónus és jobbra néző
-🚶🏿‍♂	sétáló férfi sötét bőrtónus
-🚶🏿‍♂‍➡	sétáló férfi sötét bőrtónus és jobbra néző
+🚶🏿➡	gyalogos sötét bőrtónus és jobbra néző
+🚶🏿♀	sétáló nő sötét bőrtónus
+🚶🏿♀➡	sétáló nő sötét bőrtónus és jobbra néző
+🚶🏿♂	sétáló férfi sötét bőrtónus
+🚶🏿♂➡	sétáló férfi sötét bőrtónus és jobbra néző
 🚷	nem gyalogos zóna
 🚸	átkelő gyermekek
 🚹	férfimosdó
@@ -3032,23 +3032,23 @@ $textwords
 🤤	nyáladzó fej
 🤥	hazudó arc
 🤦	kézbe temetett arc
-🤦‍♀	arcát a kezébe temető nő
-🤦‍♂	arcát a kezébe temető férfi
+🤦♀	arcát a kezébe temető nő
+🤦♂	arcát a kezébe temető férfi
 🤦🏻	kézbe temetett arc világos bőrtónus
-🤦🏻‍♀	arcát a kezébe temető nő világos bőrtónus
-🤦🏻‍♂	arcát a kezébe temető férfi világos bőrtónus
+🤦🏻♀	arcát a kezébe temető nő világos bőrtónus
+🤦🏻♂	arcát a kezébe temető férfi világos bőrtónus
 🤦🏼	kézbe temetett arc közepesen világos bőrtónus
-🤦🏼‍♀	arcát a kezébe temető nő közepesen világos bőrtónus
-🤦🏼‍♂	arcát a kezébe temető férfi közepesen világos bőrtónus
+🤦🏼♀	arcát a kezébe temető nő közepesen világos bőrtónus
+🤦🏼♂	arcát a kezébe temető férfi közepesen világos bőrtónus
 🤦🏽	kézbe temetett arc közepes bőrtónus
-🤦🏽‍♀	arcát a kezébe temető nő közepes bőrtónus
-🤦🏽‍♂	arcát a kezébe temető férfi közepes bőrtónus
+🤦🏽♀	arcát a kezébe temető nő közepes bőrtónus
+🤦🏽♂	arcát a kezébe temető férfi közepes bőrtónus
 🤦🏾	kézbe temetett arc közepesen sötét bőrtónus
-🤦🏾‍♀	arcát a kezébe temető nő közepesen sötét bőrtónus
-🤦🏾‍♂	arcát a kezébe temető férfi közepesen sötét bőrtónus
+🤦🏾♀	arcát a kezébe temető nő közepesen sötét bőrtónus
+🤦🏾♂	arcát a kezébe temető férfi közepesen sötét bőrtónus
 🤦🏿	kézbe temetett arc sötét bőrtónus
-🤦🏿‍♀	arcát a kezébe temető nő sötét bőrtónus
-🤦🏿‍♂	arcát a kezébe temető férfi sötét bőrtónus
+🤦🏿♀	arcát a kezébe temető nő sötét bőrtónus
+🤦🏿♂	arcát a kezébe temető férfi sötét bőrtónus
 🤧	tüsszentő arc
 🤨	felhúzott szemöldökű arc
 🤩	csillagszemű
@@ -3089,23 +3089,23 @@ $textwords
 🤴🏾	herceg közepesen sötét bőrtónus
 🤴🏿	herceg sötét bőrtónus
 🤵	szmokingos ember
-🤵‍♀	szmokingos nő
-🤵‍♂	szmokingos férfi
+🤵♀	szmokingos nő
+🤵♂	szmokingos férfi
 🤵🏻	szmokingos ember világos bőrtónus
-🤵🏻‍♀	szmokingos nő világos bőrtónus
-🤵🏻‍♂	szmokingos férfi világos bőrtónus
+🤵🏻♀	szmokingos nő világos bőrtónus
+🤵🏻♂	szmokingos férfi világos bőrtónus
 🤵🏼	szmokingos ember közepesen világos bőrtónus
-🤵🏼‍♀	szmokingos nő közepesen világos bőrtónus
-🤵🏼‍♂	szmokingos férfi közepesen világos bőrtónus
+🤵🏼♀	szmokingos nő közepesen világos bőrtónus
+🤵🏼♂	szmokingos férfi közepesen világos bőrtónus
 🤵🏽	szmokingos ember közepes bőrtónus
-🤵🏽‍♀	szmokingos nő közepes bőrtónus
-🤵🏽‍♂	szmokingos férfi közepes bőrtónus
+🤵🏽♀	szmokingos nő közepes bőrtónus
+🤵🏽♂	szmokingos férfi közepes bőrtónus
 🤵🏾	szmokingos ember közepesen sötét bőrtónus
-🤵🏾‍♀	szmokingos nő közepesen sötét bőrtónus
-🤵🏾‍♂	szmokingos férfi közepesen sötét bőrtónus
+🤵🏾♀	szmokingos nő közepesen sötét bőrtónus
+🤵🏾♂	szmokingos férfi közepesen sötét bőrtónus
 🤵🏿	szmokingos ember sötét bőrtónus
-🤵🏿‍♀	szmokingos nő sötét bőrtónus
-🤵🏿‍♂	szmokingos férfi sötét bőrtónus
+🤵🏿♀	szmokingos nő sötét bőrtónus
+🤵🏿♂	szmokingos férfi sötét bőrtónus
 🤶	mikulás ruhás anyó
 🤶🏻	mikulás ruhás anyó világos bőrtónus
 🤶🏼	mikulás ruhás anyó közepesen világos bőrtónus
@@ -3113,114 +3113,114 @@ $textwords
 🤶🏾	mikulás ruhás anyó közepesen sötét bőrtónus
 🤶🏿	mikulás ruhás anyó sötét bőrtónus
 🤷	vállrándítás
-🤷‍♀	vállrándító nő
-🤷‍♂	vállrándító férfi
+🤷♀	vállrándító nő
+🤷♂	vállrándító férfi
 🤷🏻	vállrándítás világos bőrtónus
-🤷🏻‍♀	vállrándító nő világos bőrtónus
-🤷🏻‍♂	vállrándító férfi világos bőrtónus
+🤷🏻♀	vállrándító nő világos bőrtónus
+🤷🏻♂	vállrándító férfi világos bőrtónus
 🤷🏼	vállrándítás közepesen világos bőrtónus
-🤷🏼‍♀	vállrándító nő közepesen világos bőrtónus
-🤷🏼‍♂	vállrándító férfi közepesen világos bőrtónus
+🤷🏼♀	vállrándító nő közepesen világos bőrtónus
+🤷🏼♂	vállrándító férfi közepesen világos bőrtónus
 🤷🏽	vállrándítás közepes bőrtónus
-🤷🏽‍♀	vállrándító nő közepes bőrtónus
-🤷🏽‍♂	vállrándító férfi közepes bőrtónus
+🤷🏽♀	vállrándító nő közepes bőrtónus
+🤷🏽♂	vállrándító férfi közepes bőrtónus
 🤷🏾	vállrándítás közepesen sötét bőrtónus
-🤷🏾‍♀	vállrándító nő közepesen sötét bőrtónus
-🤷🏾‍♂	vállrándító férfi közepesen sötét bőrtónus
+🤷🏾♀	vállrándító nő közepesen sötét bőrtónus
+🤷🏾♂	vállrándító férfi közepesen sötét bőrtónus
 🤷🏿	vállrándítás sötét bőrtónus
-🤷🏿‍♀	vállrándító nő sötét bőrtónus
-🤷🏿‍♂	vállrándító férfi sötét bőrtónus
+🤷🏿♀	vállrándító nő sötét bőrtónus
+🤷🏿♂	vállrándító férfi sötét bőrtónus
 🤸	cigánykerék
-🤸‍♀	cigánykerekező nő
-🤸‍♂	cigánykerekező férfi
+🤸♀	cigánykerekező nő
+🤸♂	cigánykerekező férfi
 🤸🏻	cigánykerék világos bőrtónus
-🤸🏻‍♀	cigánykerekező nő világos bőrtónus
-🤸🏻‍♂	cigánykerekező férfi világos bőrtónus
+🤸🏻♀	cigánykerekező nő világos bőrtónus
+🤸🏻♂	cigánykerekező férfi világos bőrtónus
 🤸🏼	cigánykerék közepesen világos bőrtónus
-🤸🏼‍♀	cigánykerekező nő közepesen világos bőrtónus
-🤸🏼‍♂	cigánykerekező férfi közepesen világos bőrtónus
+🤸🏼♀	cigánykerekező nő közepesen világos bőrtónus
+🤸🏼♂	cigánykerekező férfi közepesen világos bőrtónus
 🤸🏽	cigánykerék közepes bőrtónus
-🤸🏽‍♀	cigánykerekező nő közepes bőrtónus
-🤸🏽‍♂	cigánykerekező férfi közepes bőrtónus
+🤸🏽♀	cigánykerekező nő közepes bőrtónus
+🤸🏽♂	cigánykerekező férfi közepes bőrtónus
 🤸🏾	cigánykerék közepesen sötét bőrtónus
-🤸🏾‍♀	cigánykerekező nő közepesen sötét bőrtónus
-🤸🏾‍♂	cigánykerekező férfi közepesen sötét bőrtónus
+🤸🏾♀	cigánykerekező nő közepesen sötét bőrtónus
+🤸🏾♂	cigánykerekező férfi közepesen sötét bőrtónus
 🤸🏿	cigánykerék sötét bőrtónus
-🤸🏿‍♀	cigánykerekező nő sötét bőrtónus
-🤸🏿‍♂	cigánykerekező férfi sötét bőrtónus
+🤸🏿♀	cigánykerekező nő sötét bőrtónus
+🤸🏿♂	cigánykerekező férfi sötét bőrtónus
 🤹	zsonglőr
-🤹‍♀	zsonglőr nő
-🤹‍♂	zsonglőr férfi
+🤹♀	zsonglőr nő
+🤹♂	zsonglőr férfi
 🤹🏻	zsonglőr világos bőrtónus
-🤹🏻‍♀	zsonglőr nő világos bőrtónus
-🤹🏻‍♂	zsonglőr férfi világos bőrtónus
+🤹🏻♀	zsonglőr nő világos bőrtónus
+🤹🏻♂	zsonglőr férfi világos bőrtónus
 🤹🏼	zsonglőr közepesen világos bőrtónus
-🤹🏼‍♀	zsonglőr nő közepesen világos bőrtónus
-🤹🏼‍♂	zsonglőr férfi közepesen világos bőrtónus
+🤹🏼♀	zsonglőr nő közepesen világos bőrtónus
+🤹🏼♂	zsonglőr férfi közepesen világos bőrtónus
 🤹🏽	zsonglőr közepes bőrtónus
-🤹🏽‍♀	zsonglőr nő közepes bőrtónus
-🤹🏽‍♂	zsonglőr férfi közepes bőrtónus
+🤹🏽♀	zsonglőr nő közepes bőrtónus
+🤹🏽♂	zsonglőr férfi közepes bőrtónus
 🤹🏾	zsonglőr közepesen sötét bőrtónus
-🤹🏾‍♀	zsonglőr nő közepesen sötét bőrtónus
-🤹🏾‍♂	zsonglőr férfi közepesen sötét bőrtónus
+🤹🏾♀	zsonglőr nő közepesen sötét bőrtónus
+🤹🏾♂	zsonglőr férfi közepesen sötét bőrtónus
 🤹🏿	zsonglőr sötét bőrtónus
-🤹🏿‍♀	zsonglőr nő sötét bőrtónus
-🤹🏿‍♂	zsonglőr férfi sötét bőrtónus
+🤹🏿♀	zsonglőr nő sötét bőrtónus
+🤹🏿♂	zsonglőr férfi sötét bőrtónus
 🤺	vívó
 🤼	birkózók
-🤼‍♀	birkózó nők
-🤼‍♂	birkózó férfiak
+🤼♀	birkózó nők
+🤼♂	birkózó férfiak
 🤼🏻	birkózók világos bőrtónus
-🤼🏻‍♀	birkózó nők világos bőrtónus
-🤼🏻‍♂	birkózó férfiak világos bőrtónus
+🤼🏻♀	birkózó nők világos bőrtónus
+🤼🏻♂	birkózó férfiak világos bőrtónus
 🤼🏼	birkózók közepesen világos bőrtónus
-🤼🏼‍♀	birkózó nők közepesen világos bőrtónus
-🤼🏼‍♂	birkózó férfiak közepesen világos bőrtónus
+🤼🏼♀	birkózó nők közepesen világos bőrtónus
+🤼🏼♂	birkózó férfiak közepesen világos bőrtónus
 🤼🏽	birkózók közepes bőrtónus
-🤼🏽‍♀	birkózó nők közepes bőrtónus
-🤼🏽‍♂	birkózó férfiak közepes bőrtónus
+🤼🏽♀	birkózó nők közepes bőrtónus
+🤼🏽♂	birkózó férfiak közepes bőrtónus
 🤼🏾	birkózók közepesen sötét bőrtónus
-🤼🏾‍♀	birkózó nők közepesen sötét bőrtónus
-🤼🏾‍♂	birkózó férfiak közepesen sötét bőrtónus
+🤼🏾♀	birkózó nők közepesen sötét bőrtónus
+🤼🏾♂	birkózó férfiak közepesen sötét bőrtónus
 🤼🏿	birkózók sötét bőrtónus
-🤼🏿‍♀	birkózó nők sötét bőrtónus
-🤼🏿‍♂	birkózó férfiak sötét bőrtónus
+🤼🏿♀	birkózó nők sötét bőrtónus
+🤼🏿♂	birkózó férfiak sötét bőrtónus
 🤽	vízilabda
-🤽‍♀	vízilabdázó nő
-🤽‍♂	vízilabdázó férfi
+🤽♀	vízilabdázó nő
+🤽♂	vízilabdázó férfi
 🤽🏻	vízilabda világos bőrtónus
-🤽🏻‍♀	vízilabdázó nő világos bőrtónus
-🤽🏻‍♂	vízilabdázó férfi világos bőrtónus
+🤽🏻♀	vízilabdázó nő világos bőrtónus
+🤽🏻♂	vízilabdázó férfi világos bőrtónus
 🤽🏼	vízilabda közepesen világos bőrtónus
-🤽🏼‍♀	vízilabdázó nő közepesen világos bőrtónus
-🤽🏼‍♂	vízilabdázó férfi közepesen világos bőrtónus
+🤽🏼♀	vízilabdázó nő közepesen világos bőrtónus
+🤽🏼♂	vízilabdázó férfi közepesen világos bőrtónus
 🤽🏽	vízilabda közepes bőrtónus
-🤽🏽‍♀	vízilabdázó nő közepes bőrtónus
-🤽🏽‍♂	vízilabdázó férfi közepes bőrtónus
+🤽🏽♀	vízilabdázó nő közepes bőrtónus
+🤽🏽♂	vízilabdázó férfi közepes bőrtónus
 🤽🏾	vízilabda közepesen sötét bőrtónus
-🤽🏾‍♀	vízilabdázó nő közepesen sötét bőrtónus
-🤽🏾‍♂	vízilabdázó férfi közepesen sötét bőrtónus
+🤽🏾♀	vízilabdázó nő közepesen sötét bőrtónus
+🤽🏾♂	vízilabdázó férfi közepesen sötét bőrtónus
 🤽🏿	vízilabda sötét bőrtónus
-🤽🏿‍♀	vízilabdázó nő sötét bőrtónus
-🤽🏿‍♂	vízilabdázó férfi sötét bőrtónus
+🤽🏿♀	vízilabdázó nő sötét bőrtónus
+🤽🏿♂	vízilabdázó férfi sötét bőrtónus
 🤾	kézilabda
-🤾‍♀	kézilabdázó nő
-🤾‍♂	kézilabdázó férfi
+🤾♀	kézilabdázó nő
+🤾♂	kézilabdázó férfi
 🤾🏻	kézilabda világos bőrtónus
-🤾🏻‍♀	kézilabdázó nő világos bőrtónus
-🤾🏻‍♂	kézilabdázó férfi világos bőrtónus
+🤾🏻♀	kézilabdázó nő világos bőrtónus
+🤾🏻♂	kézilabdázó férfi világos bőrtónus
 🤾🏼	kézilabda közepesen világos bőrtónus
-🤾🏼‍♀	kézilabdázó nő közepesen világos bőrtónus
-🤾🏼‍♂	kézilabdázó férfi közepesen világos bőrtónus
+🤾🏼♀	kézilabdázó nő közepesen világos bőrtónus
+🤾🏼♂	kézilabdázó férfi közepesen világos bőrtónus
 🤾🏽	kézilabda közepes bőrtónus
-🤾🏽‍♀	kézilabdázó nő közepes bőrtónus
-🤾🏽‍♂	kézilabdázó férfi közepes bőrtónus
+🤾🏽♀	kézilabdázó nő közepes bőrtónus
+🤾🏽♂	kézilabdázó férfi közepes bőrtónus
 🤾🏾	kézilabda közepesen sötét bőrtónus
-🤾🏾‍♀	kézilabdázó nő közepesen sötét bőrtónus
-🤾🏾‍♂	kézilabdázó férfi közepesen sötét bőrtónus
+🤾🏾♀	kézilabdázó nő közepesen sötét bőrtónus
+🤾🏾♂	kézilabdázó férfi közepesen sötét bőrtónus
 🤾🏿	kézilabda sötét bőrtónus
-🤾🏿‍♀	kézilabdázó nő sötét bőrtónus
-🤾🏿‍♂	kézilabdázó férfi sötét bőrtónus
+🤾🏿♀	kézilabdázó nő sötét bőrtónus
+🤾🏿♂	kézilabdázó férfi sötét bőrtónus
 🤿	búvármaszk
 🥀	hervadt virág
 🥁	dob
@@ -3357,41 +3357,41 @@ $textwords
 🦶🏿	lábfej sötét bőrtónus
 🦷	fog
 🦸	szuperhős
-🦸‍♀	női szuperhős
-🦸‍♂	férfi szuperhős
+🦸♀	női szuperhős
+🦸♂	férfi szuperhős
 🦸🏻	szuperhős világos bőrtónus
-🦸🏻‍♀	női szuperhős világos bőrtónus
-🦸🏻‍♂	férfi szuperhős világos bőrtónus
+🦸🏻♀	női szuperhős világos bőrtónus
+🦸🏻♂	férfi szuperhős világos bőrtónus
 🦸🏼	szuperhős közepesen világos bőrtónus
-🦸🏼‍♀	női szuperhős közepesen világos bőrtónus
-🦸🏼‍♂	férfi szuperhős közepesen világos bőrtónus
+🦸🏼♀	női szuperhős közepesen világos bőrtónus
+🦸🏼♂	férfi szuperhős közepesen világos bőrtónus
 🦸🏽	szuperhős közepes bőrtónus
-🦸🏽‍♀	női szuperhős közepes bőrtónus
-🦸🏽‍♂	férfi szuperhős közepes bőrtónus
+🦸🏽♀	női szuperhős közepes bőrtónus
+🦸🏽♂	férfi szuperhős közepes bőrtónus
 🦸🏾	szuperhős közepesen sötét bőrtónus
-🦸🏾‍♀	női szuperhős közepesen sötét bőrtónus
-🦸🏾‍♂	férfi szuperhős közepesen sötét bőrtónus
+🦸🏾♀	női szuperhős közepesen sötét bőrtónus
+🦸🏾♂	férfi szuperhős közepesen sötét bőrtónus
 🦸🏿	szuperhős sötét bőrtónus
-🦸🏿‍♀	női szuperhős sötét bőrtónus
-🦸🏿‍♂	férfi szuperhős sötét bőrtónus
+🦸🏿♀	női szuperhős sötét bőrtónus
+🦸🏿♂	férfi szuperhős sötét bőrtónus
 🦹	főgonosz
-🦹‍♀	női főgonosz
-🦹‍♂	férfi főgonosz
+🦹♀	női főgonosz
+🦹♂	férfi főgonosz
 🦹🏻	főgonosz világos bőrtónus
-🦹🏻‍♀	női főgonosz világos bőrtónus
-🦹🏻‍♂	férfi főgonosz világos bőrtónus
+🦹🏻♀	női főgonosz világos bőrtónus
+🦹🏻♂	férfi főgonosz világos bőrtónus
 🦹🏼	főgonosz közepesen világos bőrtónus
-🦹🏼‍♀	női főgonosz közepesen világos bőrtónus
-🦹🏼‍♂	férfi főgonosz közepesen világos bőrtónus
+🦹🏼♀	női főgonosz közepesen világos bőrtónus
+🦹🏼♂	férfi főgonosz közepesen világos bőrtónus
 🦹🏽	főgonosz közepes bőrtónus
-🦹🏽‍♀	női főgonosz közepes bőrtónus
-🦹🏽‍♂	férfi főgonosz közepes bőrtónus
+🦹🏽♀	női főgonosz közepes bőrtónus
+🦹🏽♂	férfi főgonosz közepes bőrtónus
 🦹🏾	főgonosz közepesen sötét bőrtónus
-🦹🏾‍♀	női főgonosz közepesen sötét bőrtónus
-🦹🏾‍♂	férfi főgonosz közepesen sötét bőrtónus
+🦹🏾♀	női főgonosz közepesen sötét bőrtónus
+🦹🏾♂	férfi főgonosz közepesen sötét bőrtónus
 🦹🏿	főgonosz sötét bőrtónus
-🦹🏿‍♀	női főgonosz sötét bőrtónus
-🦹🏿‍♂	férfi főgonosz sötét bőrtónus
+🦹🏿♀	női főgonosz sötét bőrtónus
+🦹🏿♂	férfi főgonosz sötét bőrtónus
 🦺	mentőmellény
 🦻	fül hallókészülékkel
 🦻🏻	fül hallókészülékkel világos bőrtónus
@@ -3417,368 +3417,368 @@ $textwords
 🧋	buborékos tea
 🧌	troll
 🧍	álló ember
-🧍‍♀	álló nő
-🧍‍♂	álló férfi
+🧍♀	álló nő
+🧍♂	álló férfi
 🧍🏻	álló ember világos bőrtónus
-🧍🏻‍♀	álló nő világos bőrtónus
-🧍🏻‍♂	álló férfi világos bőrtónus
+🧍🏻♀	álló nő világos bőrtónus
+🧍🏻♂	álló férfi világos bőrtónus
 🧍🏼	álló ember közepesen világos bőrtónus
-🧍🏼‍♀	álló nő közepesen világos bőrtónus
-🧍🏼‍♂	álló férfi közepesen világos bőrtónus
+🧍🏼♀	álló nő közepesen világos bőrtónus
+🧍🏼♂	álló férfi közepesen világos bőrtónus
 🧍🏽	álló ember közepes bőrtónus
-🧍🏽‍♀	álló nő közepes bőrtónus
-🧍🏽‍♂	álló férfi közepes bőrtónus
+🧍🏽♀	álló nő közepes bőrtónus
+🧍🏽♂	álló férfi közepes bőrtónus
 🧍🏾	álló ember közepesen sötét bőrtónus
-🧍🏾‍♀	álló nő közepesen sötét bőrtónus
-🧍🏾‍♂	álló férfi közepesen sötét bőrtónus
+🧍🏾♀	álló nő közepesen sötét bőrtónus
+🧍🏾♂	álló férfi közepesen sötét bőrtónus
 🧍🏿	álló ember sötét bőrtónus
-🧍🏿‍♀	álló nő sötét bőrtónus
-🧍🏿‍♂	álló férfi sötét bőrtónus
+🧍🏿♀	álló nő sötét bőrtónus
+🧍🏿♂	álló férfi sötét bőrtónus
 🧎	térdelő ember
-🧎‍➡	térdelő ember jobbra néző
-🧎‍♀	térdelő nő
-🧎‍♀‍➡	térdelő nő jobbra néző
-🧎‍♂	térdelő férfi
-🧎‍♂‍➡	térdelő férfi jobbra néző
+🧎➡	térdelő ember jobbra néző
+🧎♀	térdelő nő
+🧎♀➡	térdelő nő jobbra néző
+🧎♂	térdelő férfi
+🧎♂➡	térdelő férfi jobbra néző
 🧎🏻	térdelő ember világos bőrtónus
-🧎🏻‍➡	térdelő ember világos bőrtónus és jobbra néző
-🧎🏻‍♀	térdelő nő világos bőrtónus
-🧎🏻‍♀‍➡	térdelő nő világos bőrtónus és jobbra néző
-🧎🏻‍♂	térdelő férfi világos bőrtónus
-🧎🏻‍♂‍➡	térdelő férfi világos bőrtónus és jobbra néző
+🧎🏻➡	térdelő ember világos bőrtónus és jobbra néző
+🧎🏻♀	térdelő nő világos bőrtónus
+🧎🏻♀➡	térdelő nő világos bőrtónus és jobbra néző
+🧎🏻♂	térdelő férfi világos bőrtónus
+🧎🏻♂➡	térdelő férfi világos bőrtónus és jobbra néző
 🧎🏼	térdelő ember közepesen világos bőrtónus
-🧎🏼‍➡	térdelő ember közepesen világos bőrtónus és jobbra néző
-🧎🏼‍♀	térdelő nő közepesen világos bőrtónus
-🧎🏼‍♀‍➡	térdelő nő közepesen világos bőrtónus és jobbra néző
-🧎🏼‍♂	térdelő férfi közepesen világos bőrtónus
-🧎🏼‍♂‍➡	térdelő férfi közepesen világos bőrtónus és jobbra néző
+🧎🏼➡	térdelő ember közepesen világos bőrtónus és jobbra néző
+🧎🏼♀	térdelő nő közepesen világos bőrtónus
+🧎🏼♀➡	térdelő nő közepesen világos bőrtónus és jobbra néző
+🧎🏼♂	térdelő férfi közepesen világos bőrtónus
+🧎🏼♂➡	térdelő férfi közepesen világos bőrtónus és jobbra néző
 🧎🏽	térdelő ember közepes bőrtónus
-🧎🏽‍➡	térdelő ember közepes bőrtónus és jobbra néző
-🧎🏽‍♀	térdelő nő közepes bőrtónus
-🧎🏽‍♀‍➡	térdelő nő közepes bőrtónus és jobbra néző
-🧎🏽‍♂	térdelő férfi közepes bőrtónus
-🧎🏽‍♂‍➡	térdelő férfi közepes bőrtónus és jobbra néző
+🧎🏽➡	térdelő ember közepes bőrtónus és jobbra néző
+🧎🏽♀	térdelő nő közepes bőrtónus
+🧎🏽♀➡	térdelő nő közepes bőrtónus és jobbra néző
+🧎🏽♂	térdelő férfi közepes bőrtónus
+🧎🏽♂➡	térdelő férfi közepes bőrtónus és jobbra néző
 🧎🏾	térdelő ember közepesen sötét bőrtónus
-🧎🏾‍➡	térdelő ember közepesen sötét bőrtónus és jobbra néző
-🧎🏾‍♀	térdelő nő közepesen sötét bőrtónus
-🧎🏾‍♀‍➡	térdelő nő közepesen sötét bőrtónus és jobbra néző
-🧎🏾‍♂	térdelő férfi közepesen sötét bőrtónus
-🧎🏾‍♂‍➡	térdelő férfi közepesen sötét bőrtónus és jobbra néző
+🧎🏾➡	térdelő ember közepesen sötét bőrtónus és jobbra néző
+🧎🏾♀	térdelő nő közepesen sötét bőrtónus
+🧎🏾♀➡	térdelő nő közepesen sötét bőrtónus és jobbra néző
+🧎🏾♂	térdelő férfi közepesen sötét bőrtónus
+🧎🏾♂➡	térdelő férfi közepesen sötét bőrtónus és jobbra néző
 🧎🏿	térdelő ember sötét bőrtónus
-🧎🏿‍➡	térdelő ember sötét bőrtónus és jobbra néző
-🧎🏿‍♀	térdelő nő sötét bőrtónus
-🧎🏿‍♀‍➡	térdelő nő sötét bőrtónus és jobbra néző
-🧎🏿‍♂	térdelő férfi sötét bőrtónus
-🧎🏿‍♂‍➡	térdelő férfi sötét bőrtónus és jobbra néző
+🧎🏿➡	térdelő ember sötét bőrtónus és jobbra néző
+🧎🏿♀	térdelő nő sötét bőrtónus
+🧎🏿♀➡	térdelő nő sötét bőrtónus és jobbra néző
+🧎🏿♂	térdelő férfi sötét bőrtónus
+🧎🏿♂➡	térdelő férfi sötét bőrtónus és jobbra néző
 🧏	siket ember
-🧏‍♀	siket nő
-🧏‍♂	siket férfi
+🧏♀	siket nő
+🧏♂	siket férfi
 🧏🏻	siket ember világos bőrtónus
-🧏🏻‍♀	siket nő világos bőrtónus
-🧏🏻‍♂	siket férfi világos bőrtónus
+🧏🏻♀	siket nő világos bőrtónus
+🧏🏻♂	siket férfi világos bőrtónus
 🧏🏼	siket ember közepesen világos bőrtónus
-🧏🏼‍♀	siket nő közepesen világos bőrtónus
-🧏🏼‍♂	siket férfi közepesen világos bőrtónus
+🧏🏼♀	siket nő közepesen világos bőrtónus
+🧏🏼♂	siket férfi közepesen világos bőrtónus
 🧏🏽	siket ember közepes bőrtónus
-🧏🏽‍♀	siket nő közepes bőrtónus
-🧏🏽‍♂	siket férfi közepes bőrtónus
+🧏🏽♀	siket nő közepes bőrtónus
+🧏🏽♂	siket férfi közepes bőrtónus
 🧏🏾	siket ember közepesen sötét bőrtónus
-🧏🏾‍♀	siket nő közepesen sötét bőrtónus
-🧏🏾‍♂	siket férfi közepesen sötét bőrtónus
+🧏🏾♀	siket nő közepesen sötét bőrtónus
+🧏🏾♂	siket férfi közepesen sötét bőrtónus
 🧏🏿	siket ember sötét bőrtónus
-🧏🏿‍♀	siket nő sötét bőrtónus
-🧏🏿‍♂	siket férfi sötét bőrtónus
+🧏🏿♀	siket nő sötét bőrtónus
+🧏🏿♂	siket férfi sötét bőrtónus
 🧐	arc monoklival
 🧑	felnőtt
-🧑‍✈	pilóta / pilótanő
-🧑‍⚕	egészségügyi dolgozó
-🧑‍⚖	bíró / bírónő
-🧑‍🌾	gazda / női gazda
-🧑‍🍳	szakács / szakácsnő
-🧑‍🍼	kisbabát etető személy
-🧑‍🎄	télapó
-🧑‍🎓	diák
-🧑‍🎤	énekes
-🧑‍🎨	művész
-🧑‍🏫	tanár / tanárnő
-🧑‍🏭	munkás
+🧑✈	pilóta / pilótanő
+🧑⚕	egészségügyi dolgozó
+🧑⚖	bíró / bírónő
+🧑🌾	gazda / női gazda
+🧑🍳	szakács / szakácsnő
+🧑🍼	kisbabát etető személy
+🧑🎄	télapó
+🧑🎓	diák
+🧑🎤	énekes
+🧑🎨	művész
+🧑🏫	tanár / tanárnő
+🧑🏭	munkás
 🧑🏻	felnőtt világos bőrtónus
-🧑🏻‍✈	pilóta / pilótanő világos bőrtónus
-🧑🏻‍❤‍💋‍🧑🏼	csók felnőtt felnőtt világos bőrtónus és közepesen világos bőrtónus
-🧑🏻‍❤‍💋‍🧑🏽	csók felnőtt felnőtt világos bőrtónus és közepes bőrtónus
-🧑🏻‍❤‍💋‍🧑🏾	csók felnőtt felnőtt világos bőrtónus és közepesen sötét bőrtónus
-🧑🏻‍❤‍💋‍🧑🏿	csók felnőtt felnőtt világos bőrtónus és sötét bőrtónus
-🧑🏻‍❤‍🧑🏼	pár szívvel felnőtt felnőtt világos bőrtónus és közepesen világos bőrtónus
-🧑🏻‍❤‍🧑🏽	pár szívvel felnőtt felnőtt világos bőrtónus és közepes bőrtónus
-🧑🏻‍❤‍🧑🏾	pár szívvel felnőtt felnőtt világos bőrtónus és közepesen sötét bőrtónus
-🧑🏻‍❤‍🧑🏿	pár szívvel felnőtt felnőtt világos bőrtónus és sötét bőrtónus
-🧑🏻‍⚕	egészségügyi dolgozó világos bőrtónus
-🧑🏻‍⚖	bíró / bírónő világos bőrtónus
-🧑🏻‍🌾	gazda / női gazda világos bőrtónus
-🧑🏻‍🍳	szakács / szakácsnő világos bőrtónus
-🧑🏻‍🍼	kisbabát etető személy világos bőrtónus
-🧑🏻‍🎄	télapó világos bőrtónus
-🧑🏻‍🎓	diák világos bőrtónus
-🧑🏻‍🎤	énekes világos bőrtónus
-🧑🏻‍🎨	művész világos bőrtónus
-🧑🏻‍🏫	tanár / tanárnő világos bőrtónus
-🧑🏻‍🏭	munkás világos bőrtónus
-🧑🏻‍🐰‍🧑🏼	bulizó emberek világos bőrtónus és közepesen világos bőrtónus
-🧑🏻‍🐰‍🧑🏽	bulizó emberek világos bőrtónus és közepes bőrtónus
-🧑🏻‍🐰‍🧑🏾	bulizó emberek világos bőrtónus és közepesen sötét bőrtónus
-🧑🏻‍🐰‍🧑🏿	bulizó emberek világos bőrtónus és sötét bőrtónus
-🧑🏻‍💻	informatikus világos bőrtónus
-🧑🏻‍💼	irodai dolgozó világos bőrtónus
-🧑🏻‍🔧	szerelő / szerelőnő világos bőrtónus
-🧑🏻‍🔬	tudás világos bőrtónus
-🧑🏻‍🚀	űrhajós / űrhajósnő világos bőrtónus
-🧑🏻‍🚒	tűzoltó / tűzoltónő világos bőrtónus
-🧑🏻‍🤝‍🧑🏻	egymás kezét fogó emberek világos bőrtónus
-🧑🏻‍🤝‍🧑🏼	egymás kezét fogó emberek világos bőrtónus és közepesen világos bőrtónus
-🧑🏻‍🤝‍🧑🏽	egymás kezét fogó emberek világos bőrtónus és közepes bőrtónus
-🧑🏻‍🤝‍🧑🏾	egymás kezét fogó emberek világos bőrtónus és közepesen sötét bőrtónus
-🧑🏻‍🤝‍🧑🏿	egymás kezét fogó emberek világos bőrtónus és sötét bőrtónus
-🧑🏻‍🦯	ember fehér bottal világos bőrtónus
-🧑🏻‍🦯‍➡	ember fehér bottal világos bőrtónus és jobbra néző
-🧑🏻‍🦰	felnőtt világos bőrtónus és vörös haj
-🧑🏻‍🦱	felnőtt világos bőrtónus és göndör haj
-🧑🏻‍🦲	felnőtt világos bőrtónus és kopasz
-🧑🏻‍🦳	felnőtt világos bőrtónus és ősz haj
-🧑🏻‍🦼	ember motoros kerekesszékben világos bőrtónus
-🧑🏻‍🦼‍➡	ember motoros kerekesszékben világos bőrtónus és jobbra néző
-🧑🏻‍🦽	kerekesszékes ember világos bőrtónus
-🧑🏻‍🦽‍➡	kerekesszékes ember világos bőrtónus és jobbra néző
-🧑🏻‍🩰	balett-táncos világos bőrtónus
-🧑🏻‍🫯‍🧑🏼	birkózók világos bőrtónus és közepesen világos bőrtónus
-🧑🏻‍🫯‍🧑🏽	birkózók világos bőrtónus és közepes bőrtónus
-🧑🏻‍🫯‍🧑🏾	birkózók világos bőrtónus és közepesen sötét bőrtónus
-🧑🏻‍🫯‍🧑🏿	birkózók világos bőrtónus és sötét bőrtónus
+🧑🏻✈	pilóta / pilótanő világos bőrtónus
+🧑🏻❤💋🧑🏼	csók felnőtt felnőtt világos bőrtónus és közepesen világos bőrtónus
+🧑🏻❤💋🧑🏽	csók felnőtt felnőtt világos bőrtónus és közepes bőrtónus
+🧑🏻❤💋🧑🏾	csók felnőtt felnőtt világos bőrtónus és közepesen sötét bőrtónus
+🧑🏻❤💋🧑🏿	csók felnőtt felnőtt világos bőrtónus és sötét bőrtónus
+🧑🏻❤🧑🏼	pár szívvel felnőtt felnőtt világos bőrtónus és közepesen világos bőrtónus
+🧑🏻❤🧑🏽	pár szívvel felnőtt felnőtt világos bőrtónus és közepes bőrtónus
+🧑🏻❤🧑🏾	pár szívvel felnőtt felnőtt világos bőrtónus és közepesen sötét bőrtónus
+🧑🏻❤🧑🏿	pár szívvel felnőtt felnőtt világos bőrtónus és sötét bőrtónus
+🧑🏻⚕	egészségügyi dolgozó világos bőrtónus
+🧑🏻⚖	bíró / bírónő világos bőrtónus
+🧑🏻🌾	gazda / női gazda világos bőrtónus
+🧑🏻🍳	szakács / szakácsnő világos bőrtónus
+🧑🏻🍼	kisbabát etető személy világos bőrtónus
+🧑🏻🎄	télapó világos bőrtónus
+🧑🏻🎓	diák világos bőrtónus
+🧑🏻🎤	énekes világos bőrtónus
+🧑🏻🎨	művész világos bőrtónus
+🧑🏻🏫	tanár / tanárnő világos bőrtónus
+🧑🏻🏭	munkás világos bőrtónus
+🧑🏻🐰🧑🏼	bulizó emberek világos bőrtónus és közepesen világos bőrtónus
+🧑🏻🐰🧑🏽	bulizó emberek világos bőrtónus és közepes bőrtónus
+🧑🏻🐰🧑🏾	bulizó emberek világos bőrtónus és közepesen sötét bőrtónus
+🧑🏻🐰🧑🏿	bulizó emberek világos bőrtónus és sötét bőrtónus
+🧑🏻💻	informatikus világos bőrtónus
+🧑🏻💼	irodai dolgozó világos bőrtónus
+🧑🏻🔧	szerelő / szerelőnő világos bőrtónus
+🧑🏻🔬	tudás világos bőrtónus
+🧑🏻🚀	űrhajós / űrhajósnő világos bőrtónus
+🧑🏻🚒	tűzoltó / tűzoltónő világos bőrtónus
+🧑🏻🤝🧑🏻	egymás kezét fogó emberek világos bőrtónus
+🧑🏻🤝🧑🏼	egymás kezét fogó emberek világos bőrtónus és közepesen világos bőrtónus
+🧑🏻🤝🧑🏽	egymás kezét fogó emberek világos bőrtónus és közepes bőrtónus
+🧑🏻🤝🧑🏾	egymás kezét fogó emberek világos bőrtónus és közepesen sötét bőrtónus
+🧑🏻🤝🧑🏿	egymás kezét fogó emberek világos bőrtónus és sötét bőrtónus
+🧑🏻🦯	ember fehér bottal világos bőrtónus
+🧑🏻🦯➡	ember fehér bottal világos bőrtónus és jobbra néző
+🧑🏻🦰	felnőtt világos bőrtónus és vörös haj
+🧑🏻🦱	felnőtt világos bőrtónus és göndör haj
+🧑🏻🦲	felnőtt világos bőrtónus és kopasz
+🧑🏻🦳	felnőtt világos bőrtónus és ősz haj
+🧑🏻🦼	ember motoros kerekesszékben világos bőrtónus
+🧑🏻🦼➡	ember motoros kerekesszékben világos bőrtónus és jobbra néző
+🧑🏻🦽	kerekesszékes ember világos bőrtónus
+🧑🏻🦽➡	kerekesszékes ember világos bőrtónus és jobbra néző
+🧑🏻🩰	balett-táncos világos bőrtónus
+🧑🏻🫯🧑🏼	birkózók világos bőrtónus és közepesen világos bőrtónus
+🧑🏻🫯🧑🏽	birkózók világos bőrtónus és közepes bőrtónus
+🧑🏻🫯🧑🏾	birkózók világos bőrtónus és közepesen sötét bőrtónus
+🧑🏻🫯🧑🏿	birkózók világos bőrtónus és sötét bőrtónus
 🧑🏼	felnőtt közepesen világos bőrtónus
-🧑🏼‍✈	pilóta / pilótanő közepesen világos bőrtónus
-🧑🏼‍❤‍💋‍🧑🏻	csók felnőtt felnőtt közepesen világos bőrtónus és világos bőrtónus
-🧑🏼‍❤‍💋‍🧑🏽	csók felnőtt felnőtt közepesen világos bőrtónus és közepes bőrtónus
-🧑🏼‍❤‍💋‍🧑🏾	csók felnőtt felnőtt közepesen világos bőrtónus és közepesen sötét bőrtónus
-🧑🏼‍❤‍💋‍🧑🏿	csók felnőtt felnőtt közepesen világos bőrtónus és sötét bőrtónus
-🧑🏼‍❤‍🧑🏻	pár szívvel felnőtt felnőtt közepesen világos bőrtónus és világos bőrtónus
-🧑🏼‍❤‍🧑🏽	pár szívvel felnőtt felnőtt közepesen világos bőrtónus és közepes bőrtónus
-🧑🏼‍❤‍🧑🏾	pár szívvel felnőtt felnőtt közepesen világos bőrtónus és közepesen sötét bőrtónus
-🧑🏼‍❤‍🧑🏿	pár szívvel felnőtt felnőtt közepesen világos bőrtónus és sötét bőrtónus
-🧑🏼‍⚕	egészségügyi dolgozó közepesen világos bőrtónus
-🧑🏼‍⚖	bíró / bírónő közepesen világos bőrtónus
-🧑🏼‍🌾	gazda / női gazda közepesen világos bőrtónus
-🧑🏼‍🍳	szakács / szakácsnő közepesen világos bőrtónus
-🧑🏼‍🍼	kisbabát etető személy közepesen világos bőrtónus
-🧑🏼‍🎄	télapó közepesen világos bőrtónus
-🧑🏼‍🎓	diák közepesen világos bőrtónus
-🧑🏼‍🎤	énekes közepesen világos bőrtónus
-🧑🏼‍🎨	művész közepesen világos bőrtónus
-🧑🏼‍🏫	tanár / tanárnő közepesen világos bőrtónus
-🧑🏼‍🏭	munkás közepesen világos bőrtónus
-🧑🏼‍🐰‍🧑🏻	bulizó emberek közepesen világos bőrtónus és világos bőrtónus
-🧑🏼‍🐰‍🧑🏽	bulizó emberek közepesen világos bőrtónus és közepes bőrtónus
-🧑🏼‍🐰‍🧑🏾	bulizó emberek közepesen világos bőrtónus és közepesen sötét bőrtónus
-🧑🏼‍🐰‍🧑🏿	bulizó emberek közepesen világos bőrtónus és sötét bőrtónus
-🧑🏼‍💻	informatikus közepesen világos bőrtónus
-🧑🏼‍💼	irodai dolgozó közepesen világos bőrtónus
-🧑🏼‍🔧	szerelő / szerelőnő közepesen világos bőrtónus
-🧑🏼‍🔬	tudás közepesen világos bőrtónus
-🧑🏼‍🚀	űrhajós / űrhajósnő közepesen világos bőrtónus
-🧑🏼‍🚒	tűzoltó / tűzoltónő közepesen világos bőrtónus
-🧑🏼‍🤝‍🧑🏻	egymás kezét fogó emberek közepesen világos bőrtónus és világos bőrtónus
-🧑🏼‍🤝‍🧑🏼	egymás kezét fogó emberek közepesen világos bőrtónus
-🧑🏼‍🤝‍🧑🏽	egymás kezét fogó emberek közepesen világos bőrtónus és közepes bőrtónus
-🧑🏼‍🤝‍🧑🏾	egymás kezét fogó emberek közepesen világos bőrtónus és közepesen sötét bőrtónus
-🧑🏼‍🤝‍🧑🏿	egymás kezét fogó emberek közepesen világos bőrtónus és sötét bőrtónus
-🧑🏼‍🦯	ember fehér bottal közepesen világos bőrtónus
-🧑🏼‍🦯‍➡	ember fehér bottal közepesen világos bőrtónus és jobbra néző
-🧑🏼‍🦰	felnőtt közepesen világos bőrtónus és vörös haj
-🧑🏼‍🦱	felnőtt közepesen világos bőrtónus és göndör haj
-🧑🏼‍🦲	felnőtt közepesen világos bőrtónus és kopasz
-🧑🏼‍🦳	felnőtt közepesen világos bőrtónus és ősz haj
-🧑🏼‍🦼	ember motoros kerekesszékben közepesen világos bőrtónus
-🧑🏼‍🦼‍➡	ember motoros kerekesszékben közepesen világos bőrtónus és jobbra néző
-🧑🏼‍🦽	kerekesszékes ember közepesen világos bőrtónus
-🧑🏼‍🦽‍➡	kerekesszékes ember közepesen világos bőrtónus és jobbra néző
-🧑🏼‍🩰	balett-táncos közepesen világos bőrtónus
-🧑🏼‍🫯‍🧑🏻	birkózók közepesen világos bőrtónus és világos bőrtónus
-🧑🏼‍🫯‍🧑🏽	birkózók közepesen világos bőrtónus és közepes bőrtónus
-🧑🏼‍🫯‍🧑🏾	birkózók közepesen világos bőrtónus és közepesen sötét bőrtónus
-🧑🏼‍🫯‍🧑🏿	birkózók közepesen világos bőrtónus és sötét bőrtónus
+🧑🏼✈	pilóta / pilótanő közepesen világos bőrtónus
+🧑🏼❤💋🧑🏻	csók felnőtt felnőtt közepesen világos bőrtónus és világos bőrtónus
+🧑🏼❤💋🧑🏽	csók felnőtt felnőtt közepesen világos bőrtónus és közepes bőrtónus
+🧑🏼❤💋🧑🏾	csók felnőtt felnőtt közepesen világos bőrtónus és közepesen sötét bőrtónus
+🧑🏼❤💋🧑🏿	csók felnőtt felnőtt közepesen világos bőrtónus és sötét bőrtónus
+🧑🏼❤🧑🏻	pár szívvel felnőtt felnőtt közepesen világos bőrtónus és világos bőrtónus
+🧑🏼❤🧑🏽	pár szívvel felnőtt felnőtt közepesen világos bőrtónus és közepes bőrtónus
+🧑🏼❤🧑🏾	pár szívvel felnőtt felnőtt közepesen világos bőrtónus és közepesen sötét bőrtónus
+🧑🏼❤🧑🏿	pár szívvel felnőtt felnőtt közepesen világos bőrtónus és sötét bőrtónus
+🧑🏼⚕	egészségügyi dolgozó közepesen világos bőrtónus
+🧑🏼⚖	bíró / bírónő közepesen világos bőrtónus
+🧑🏼🌾	gazda / női gazda közepesen világos bőrtónus
+🧑🏼🍳	szakács / szakácsnő közepesen világos bőrtónus
+🧑🏼🍼	kisbabát etető személy közepesen világos bőrtónus
+🧑🏼🎄	télapó közepesen világos bőrtónus
+🧑🏼🎓	diák közepesen világos bőrtónus
+🧑🏼🎤	énekes közepesen világos bőrtónus
+🧑🏼🎨	művész közepesen világos bőrtónus
+🧑🏼🏫	tanár / tanárnő közepesen világos bőrtónus
+🧑🏼🏭	munkás közepesen világos bőrtónus
+🧑🏼🐰🧑🏻	bulizó emberek közepesen világos bőrtónus és világos bőrtónus
+🧑🏼🐰🧑🏽	bulizó emberek közepesen világos bőrtónus és közepes bőrtónus
+🧑🏼🐰🧑🏾	bulizó emberek közepesen világos bőrtónus és közepesen sötét bőrtónus
+🧑🏼🐰🧑🏿	bulizó emberek közepesen világos bőrtónus és sötét bőrtónus
+🧑🏼💻	informatikus közepesen világos bőrtónus
+🧑🏼💼	irodai dolgozó közepesen világos bőrtónus
+🧑🏼🔧	szerelő / szerelőnő közepesen világos bőrtónus
+🧑🏼🔬	tudás közepesen világos bőrtónus
+🧑🏼🚀	űrhajós / űrhajósnő közepesen világos bőrtónus
+🧑🏼🚒	tűzoltó / tűzoltónő közepesen világos bőrtónus
+🧑🏼🤝🧑🏻	egymás kezét fogó emberek közepesen világos bőrtónus és világos bőrtónus
+🧑🏼🤝🧑🏼	egymás kezét fogó emberek közepesen világos bőrtónus
+🧑🏼🤝🧑🏽	egymás kezét fogó emberek közepesen világos bőrtónus és közepes bőrtónus
+🧑🏼🤝🧑🏾	egymás kezét fogó emberek közepesen világos bőrtónus és közepesen sötét bőrtónus
+🧑🏼🤝🧑🏿	egymás kezét fogó emberek közepesen világos bőrtónus és sötét bőrtónus
+🧑🏼🦯	ember fehér bottal közepesen világos bőrtónus
+🧑🏼🦯➡	ember fehér bottal közepesen világos bőrtónus és jobbra néző
+🧑🏼🦰	felnőtt közepesen világos bőrtónus és vörös haj
+🧑🏼🦱	felnőtt közepesen világos bőrtónus és göndör haj
+🧑🏼🦲	felnőtt közepesen világos bőrtónus és kopasz
+🧑🏼🦳	felnőtt közepesen világos bőrtónus és ősz haj
+🧑🏼🦼	ember motoros kerekesszékben közepesen világos bőrtónus
+🧑🏼🦼➡	ember motoros kerekesszékben közepesen világos bőrtónus és jobbra néző
+🧑🏼🦽	kerekesszékes ember közepesen világos bőrtónus
+🧑🏼🦽➡	kerekesszékes ember közepesen világos bőrtónus és jobbra néző
+🧑🏼🩰	balett-táncos közepesen világos bőrtónus
+🧑🏼🫯🧑🏻	birkózók közepesen világos bőrtónus és világos bőrtónus
+🧑🏼🫯🧑🏽	birkózók közepesen világos bőrtónus és közepes bőrtónus
+🧑🏼🫯🧑🏾	birkózók közepesen világos bőrtónus és közepesen sötét bőrtónus
+🧑🏼🫯🧑🏿	birkózók közepesen világos bőrtónus és sötét bőrtónus
 🧑🏽	felnőtt közepes bőrtónus
-🧑🏽‍✈	pilóta / pilótanő közepes bőrtónus
-🧑🏽‍❤‍💋‍🧑🏻	csók felnőtt felnőtt közepes bőrtónus és világos bőrtónus
-🧑🏽‍❤‍💋‍🧑🏼	csók felnőtt felnőtt közepes bőrtónus és közepesen világos bőrtónus
-🧑🏽‍❤‍💋‍🧑🏾	csók felnőtt felnőtt közepes bőrtónus és közepesen sötét bőrtónus
-🧑🏽‍❤‍💋‍🧑🏿	csók felnőtt felnőtt közepes bőrtónus és sötét bőrtónus
-🧑🏽‍❤‍🧑🏻	pár szívvel felnőtt felnőtt közepes bőrtónus és világos bőrtónus
-🧑🏽‍❤‍🧑🏼	pár szívvel felnőtt felnőtt közepes bőrtónus és közepesen világos bőrtónus
-🧑🏽‍❤‍🧑🏾	pár szívvel felnőtt felnőtt közepes bőrtónus és közepesen sötét bőrtónus
-🧑🏽‍❤‍🧑🏿	pár szívvel felnőtt felnőtt közepes bőrtónus és sötét bőrtónus
-🧑🏽‍⚕	egészségügyi dolgozó közepes bőrtónus
-🧑🏽‍⚖	bíró / bírónő közepes bőrtónus
-🧑🏽‍🌾	gazda / női gazda közepes bőrtónus
-🧑🏽‍🍳	szakács / szakácsnő közepes bőrtónus
-🧑🏽‍🍼	kisbabát etető személy közepes bőrtónus
-🧑🏽‍🎄	télapó közepes bőrtónus
-🧑🏽‍🎓	diák közepes bőrtónus
-🧑🏽‍🎤	énekes közepes bőrtónus
-🧑🏽‍🎨	művész közepes bőrtónus
-🧑🏽‍🏫	tanár / tanárnő közepes bőrtónus
-🧑🏽‍🏭	munkás közepes bőrtónus
-🧑🏽‍🐰‍🧑🏻	bulizó emberek közepes bőrtónus és világos bőrtónus
-🧑🏽‍🐰‍🧑🏼	bulizó emberek közepes bőrtónus és közepesen világos bőrtónus
-🧑🏽‍🐰‍🧑🏾	bulizó emberek közepes bőrtónus és közepesen sötét bőrtónus
-🧑🏽‍🐰‍🧑🏿	bulizó emberek közepes bőrtónus és sötét bőrtónus
-🧑🏽‍💻	informatikus közepes bőrtónus
-🧑🏽‍💼	irodai dolgozó közepes bőrtónus
-🧑🏽‍🔧	szerelő / szerelőnő közepes bőrtónus
-🧑🏽‍🔬	tudás közepes bőrtónus
-🧑🏽‍🚀	űrhajós / űrhajósnő közepes bőrtónus
-🧑🏽‍🚒	tűzoltó / tűzoltónő közepes bőrtónus
-🧑🏽‍🤝‍🧑🏻	egymás kezét fogó emberek közepes bőrtónus és világos bőrtónus
-🧑🏽‍🤝‍🧑🏼	egymás kezét fogó emberek közepes bőrtónus és közepesen világos bőrtónus
-🧑🏽‍🤝‍🧑🏽	egymás kezét fogó emberek közepes bőrtónus
-🧑🏽‍🤝‍🧑🏾	egymás kezét fogó emberek közepes bőrtónus és közepesen sötét bőrtónus
-🧑🏽‍🤝‍🧑🏿	egymás kezét fogó emberek közepes bőrtónus és sötét bőrtónus
-🧑🏽‍🦯	ember fehér bottal közepes bőrtónus
-🧑🏽‍🦯‍➡	ember fehér bottal közepes bőrtónus és jobbra néző
-🧑🏽‍🦰	felnőtt közepes bőrtónus és vörös haj
-🧑🏽‍🦱	felnőtt közepes bőrtónus és göndör haj
-🧑🏽‍🦲	felnőtt közepes bőrtónus és kopasz
-🧑🏽‍🦳	felnőtt közepes bőrtónus és ősz haj
-🧑🏽‍🦼	ember motoros kerekesszékben közepes bőrtónus
-🧑🏽‍🦼‍➡	ember motoros kerekesszékben közepes bőrtónus és jobbra néző
-🧑🏽‍🦽	kerekesszékes ember közepes bőrtónus
-🧑🏽‍🦽‍➡	kerekesszékes ember közepes bőrtónus és jobbra néző
-🧑🏽‍🩰	balett-táncos közepes bőrtónus
-🧑🏽‍🫯‍🧑🏻	birkózók közepes bőrtónus és világos bőrtónus
-🧑🏽‍🫯‍🧑🏼	birkózók közepes bőrtónus és közepesen világos bőrtónus
-🧑🏽‍🫯‍🧑🏾	birkózók közepes bőrtónus és közepesen sötét bőrtónus
-🧑🏽‍🫯‍🧑🏿	birkózók közepes bőrtónus és sötét bőrtónus
+🧑🏽✈	pilóta / pilótanő közepes bőrtónus
+🧑🏽❤💋🧑🏻	csók felnőtt felnőtt közepes bőrtónus és világos bőrtónus
+🧑🏽❤💋🧑🏼	csók felnőtt felnőtt közepes bőrtónus és közepesen világos bőrtónus
+🧑🏽❤💋🧑🏾	csók felnőtt felnőtt közepes bőrtónus és közepesen sötét bőrtónus
+🧑🏽❤💋🧑🏿	csók felnőtt felnőtt közepes bőrtónus és sötét bőrtónus
+🧑🏽❤🧑🏻	pár szívvel felnőtt felnőtt közepes bőrtónus és világos bőrtónus
+🧑🏽❤🧑🏼	pár szívvel felnőtt felnőtt közepes bőrtónus és közepesen világos bőrtónus
+🧑🏽❤🧑🏾	pár szívvel felnőtt felnőtt közepes bőrtónus és közepesen sötét bőrtónus
+🧑🏽❤🧑🏿	pár szívvel felnőtt felnőtt közepes bőrtónus és sötét bőrtónus
+🧑🏽⚕	egészségügyi dolgozó közepes bőrtónus
+🧑🏽⚖	bíró / bírónő közepes bőrtónus
+🧑🏽🌾	gazda / női gazda közepes bőrtónus
+🧑🏽🍳	szakács / szakácsnő közepes bőrtónus
+🧑🏽🍼	kisbabát etető személy közepes bőrtónus
+🧑🏽🎄	télapó közepes bőrtónus
+🧑🏽🎓	diák közepes bőrtónus
+🧑🏽🎤	énekes közepes bőrtónus
+🧑🏽🎨	művész közepes bőrtónus
+🧑🏽🏫	tanár / tanárnő közepes bőrtónus
+🧑🏽🏭	munkás közepes bőrtónus
+🧑🏽🐰🧑🏻	bulizó emberek közepes bőrtónus és világos bőrtónus
+🧑🏽🐰🧑🏼	bulizó emberek közepes bőrtónus és közepesen világos bőrtónus
+🧑🏽🐰🧑🏾	bulizó emberek közepes bőrtónus és közepesen sötét bőrtónus
+🧑🏽🐰🧑🏿	bulizó emberek közepes bőrtónus és sötét bőrtónus
+🧑🏽💻	informatikus közepes bőrtónus
+🧑🏽💼	irodai dolgozó közepes bőrtónus
+🧑🏽🔧	szerelő / szerelőnő közepes bőrtónus
+🧑🏽🔬	tudás közepes bőrtónus
+🧑🏽🚀	űrhajós / űrhajósnő közepes bőrtónus
+🧑🏽🚒	tűzoltó / tűzoltónő közepes bőrtónus
+🧑🏽🤝🧑🏻	egymás kezét fogó emberek közepes bőrtónus és világos bőrtónus
+🧑🏽🤝🧑🏼	egymás kezét fogó emberek közepes bőrtónus és közepesen világos bőrtónus
+🧑🏽🤝🧑🏽	egymás kezét fogó emberek közepes bőrtónus
+🧑🏽🤝🧑🏾	egymás kezét fogó emberek közepes bőrtónus és közepesen sötét bőrtónus
+🧑🏽🤝🧑🏿	egymás kezét fogó emberek közepes bőrtónus és sötét bőrtónus
+🧑🏽🦯	ember fehér bottal közepes bőrtónus
+🧑🏽🦯➡	ember fehér bottal közepes bőrtónus és jobbra néző
+🧑🏽🦰	felnőtt közepes bőrtónus és vörös haj
+🧑🏽🦱	felnőtt közepes bőrtónus és göndör haj
+🧑🏽🦲	felnőtt közepes bőrtónus és kopasz
+🧑🏽🦳	felnőtt közepes bőrtónus és ősz haj
+🧑🏽🦼	ember motoros kerekesszékben közepes bőrtónus
+🧑🏽🦼➡	ember motoros kerekesszékben közepes bőrtónus és jobbra néző
+🧑🏽🦽	kerekesszékes ember közepes bőrtónus
+🧑🏽🦽➡	kerekesszékes ember közepes bőrtónus és jobbra néző
+🧑🏽🩰	balett-táncos közepes bőrtónus
+🧑🏽🫯🧑🏻	birkózók közepes bőrtónus és világos bőrtónus
+🧑🏽🫯🧑🏼	birkózók közepes bőrtónus és közepesen világos bőrtónus
+🧑🏽🫯🧑🏾	birkózók közepes bőrtónus és közepesen sötét bőrtónus
+🧑🏽🫯🧑🏿	birkózók közepes bőrtónus és sötét bőrtónus
 🧑🏾	felnőtt közepesen sötét bőrtónus
-🧑🏾‍✈	pilóta / pilótanő közepesen sötét bőrtónus
-🧑🏾‍❤‍💋‍🧑🏻	csók felnőtt felnőtt közepesen sötét bőrtónus és világos bőrtónus
-🧑🏾‍❤‍💋‍🧑🏼	csók felnőtt felnőtt közepesen sötét bőrtónus és közepesen világos bőrtónus
-🧑🏾‍❤‍💋‍🧑🏽	csók felnőtt felnőtt közepesen sötét bőrtónus és közepes bőrtónus
-🧑🏾‍❤‍💋‍🧑🏿	csók felnőtt felnőtt közepesen sötét bőrtónus és sötét bőrtónus
-🧑🏾‍❤‍🧑🏻	pár szívvel felnőtt felnőtt közepesen sötét bőrtónus és világos bőrtónus
-🧑🏾‍❤‍🧑🏼	pár szívvel felnőtt felnőtt közepesen sötét bőrtónus és közepesen világos bőrtónus
-🧑🏾‍❤‍🧑🏽	pár szívvel felnőtt felnőtt közepesen sötét bőrtónus és közepes bőrtónus
-🧑🏾‍❤‍🧑🏿	pár szívvel felnőtt felnőtt közepesen sötét bőrtónus és sötét bőrtónus
-🧑🏾‍⚕	egészségügyi dolgozó közepesen sötét bőrtónus
-🧑🏾‍⚖	bíró / bírónő közepesen sötét bőrtónus
-🧑🏾‍🌾	gazda / női gazda közepesen sötét bőrtónus
-🧑🏾‍🍳	szakács / szakácsnő közepesen sötét bőrtónus
-🧑🏾‍🍼	kisbabát etető személy közepesen sötét bőrtónus
-🧑🏾‍🎄	télapó közepesen sötét bőrtónus
-🧑🏾‍🎓	diák közepesen sötét bőrtónus
-🧑🏾‍🎤	énekes közepesen sötét bőrtónus
-🧑🏾‍🎨	művész közepesen sötét bőrtónus
-🧑🏾‍🏫	tanár / tanárnő közepesen sötét bőrtónus
-🧑🏾‍🏭	munkás közepesen sötét bőrtónus
-🧑🏾‍🐰‍🧑🏻	bulizó emberek közepesen sötét bőrtónus és világos bőrtónus
-🧑🏾‍🐰‍🧑🏼	bulizó emberek közepesen sötét bőrtónus és közepesen világos bőrtónus
-🧑🏾‍🐰‍🧑🏽	bulizó emberek közepesen sötét bőrtónus és közepes bőrtónus
-🧑🏾‍🐰‍🧑🏿	bulizó emberek közepesen sötét bőrtónus és sötét bőrtónus
-🧑🏾‍💻	informatikus közepesen sötét bőrtónus
-🧑🏾‍💼	irodai dolgozó közepesen sötét bőrtónus
-🧑🏾‍🔧	szerelő / szerelőnő közepesen sötét bőrtónus
-🧑🏾‍🔬	tudás közepesen sötét bőrtónus
-🧑🏾‍🚀	űrhajós / űrhajósnő közepesen sötét bőrtónus
-🧑🏾‍🚒	tűzoltó / tűzoltónő közepesen sötét bőrtónus
-🧑🏾‍🤝‍🧑🏻	egymás kezét fogó emberek közepesen sötét bőrtónus és világos bőrtónus
-🧑🏾‍🤝‍🧑🏼	egymás kezét fogó emberek közepesen sötét bőrtónus és közepesen világos bőrtónus
-🧑🏾‍🤝‍🧑🏽	egymás kezét fogó emberek közepesen sötét bőrtónus és közepes bőrtónus
-🧑🏾‍🤝‍🧑🏾	egymás kezét fogó emberek közepesen sötét bőrtónus
-🧑🏾‍🤝‍🧑🏿	egymás kezét fogó emberek közepesen sötét bőrtónus és sötét bőrtónus
-🧑🏾‍🦯	ember fehér bottal közepesen sötét bőrtónus
-🧑🏾‍🦯‍➡	ember fehér bottal közepesen sötét bőrtónus és jobbra néző
-🧑🏾‍🦰	felnőtt közepesen sötét bőrtónus és vörös haj
-🧑🏾‍🦱	felnőtt közepesen sötét bőrtónus és göndör haj
-🧑🏾‍🦲	felnőtt közepesen sötét bőrtónus és kopasz
-🧑🏾‍🦳	felnőtt közepesen sötét bőrtónus és ősz haj
-🧑🏾‍🦼	ember motoros kerekesszékben közepesen sötét bőrtónus
-🧑🏾‍🦼‍➡	ember motoros kerekesszékben közepesen sötét bőrtónus és jobbra néző
-🧑🏾‍🦽	kerekesszékes ember közepesen sötét bőrtónus
-🧑🏾‍🦽‍➡	kerekesszékes ember közepesen sötét bőrtónus és jobbra néző
-🧑🏾‍🩰	balett-táncos közepesen sötét bőrtónus
-🧑🏾‍🫯‍🧑🏻	birkózók közepesen sötét bőrtónus és világos bőrtónus
-🧑🏾‍🫯‍🧑🏼	birkózók közepesen sötét bőrtónus és közepesen világos bőrtónus
-🧑🏾‍🫯‍🧑🏽	birkózók közepesen sötét bőrtónus és közepes bőrtónus
-🧑🏾‍🫯‍🧑🏿	birkózók közepesen sötét bőrtónus és sötét bőrtónus
+🧑🏾✈	pilóta / pilótanő közepesen sötét bőrtónus
+🧑🏾❤💋🧑🏻	csók felnőtt felnőtt közepesen sötét bőrtónus és világos bőrtónus
+🧑🏾❤💋🧑🏼	csók felnőtt felnőtt közepesen sötét bőrtónus és közepesen világos bőrtónus
+🧑🏾❤💋🧑🏽	csók felnőtt felnőtt közepesen sötét bőrtónus és közepes bőrtónus
+🧑🏾❤💋🧑🏿	csók felnőtt felnőtt közepesen sötét bőrtónus és sötét bőrtónus
+🧑🏾❤🧑🏻	pár szívvel felnőtt felnőtt közepesen sötét bőrtónus és világos bőrtónus
+🧑🏾❤🧑🏼	pár szívvel felnőtt felnőtt közepesen sötét bőrtónus és közepesen világos bőrtónus
+🧑🏾❤🧑🏽	pár szívvel felnőtt felnőtt közepesen sötét bőrtónus és közepes bőrtónus
+🧑🏾❤🧑🏿	pár szívvel felnőtt felnőtt közepesen sötét bőrtónus és sötét bőrtónus
+🧑🏾⚕	egészségügyi dolgozó közepesen sötét bőrtónus
+🧑🏾⚖	bíró / bírónő közepesen sötét bőrtónus
+🧑🏾🌾	gazda / női gazda közepesen sötét bőrtónus
+🧑🏾🍳	szakács / szakácsnő közepesen sötét bőrtónus
+🧑🏾🍼	kisbabát etető személy közepesen sötét bőrtónus
+🧑🏾🎄	télapó közepesen sötét bőrtónus
+🧑🏾🎓	diák közepesen sötét bőrtónus
+🧑🏾🎤	énekes közepesen sötét bőrtónus
+🧑🏾🎨	művész közepesen sötét bőrtónus
+🧑🏾🏫	tanár / tanárnő közepesen sötét bőrtónus
+🧑🏾🏭	munkás közepesen sötét bőrtónus
+🧑🏾🐰🧑🏻	bulizó emberek közepesen sötét bőrtónus és világos bőrtónus
+🧑🏾🐰🧑🏼	bulizó emberek közepesen sötét bőrtónus és közepesen világos bőrtónus
+🧑🏾🐰🧑🏽	bulizó emberek közepesen sötét bőrtónus és közepes bőrtónus
+🧑🏾🐰🧑🏿	bulizó emberek közepesen sötét bőrtónus és sötét bőrtónus
+🧑🏾💻	informatikus közepesen sötét bőrtónus
+🧑🏾💼	irodai dolgozó közepesen sötét bőrtónus
+🧑🏾🔧	szerelő / szerelőnő közepesen sötét bőrtónus
+🧑🏾🔬	tudás közepesen sötét bőrtónus
+🧑🏾🚀	űrhajós / űrhajósnő közepesen sötét bőrtónus
+🧑🏾🚒	tűzoltó / tűzoltónő közepesen sötét bőrtónus
+🧑🏾🤝🧑🏻	egymás kezét fogó emberek közepesen sötét bőrtónus és világos bőrtónus
+🧑🏾🤝🧑🏼	egymás kezét fogó emberek közepesen sötét bőrtónus és közepesen világos bőrtónus
+🧑🏾🤝🧑🏽	egymás kezét fogó emberek közepesen sötét bőrtónus és közepes bőrtónus
+🧑🏾🤝🧑🏾	egymás kezét fogó emberek közepesen sötét bőrtónus
+🧑🏾🤝🧑🏿	egymás kezét fogó emberek közepesen sötét bőrtónus és sötét bőrtónus
+🧑🏾🦯	ember fehér bottal közepesen sötét bőrtónus
+🧑🏾🦯➡	ember fehér bottal közepesen sötét bőrtónus és jobbra néző
+🧑🏾🦰	felnőtt közepesen sötét bőrtónus és vörös haj
+🧑🏾🦱	felnőtt közepesen sötét bőrtónus és göndör haj
+🧑🏾🦲	felnőtt közepesen sötét bőrtónus és kopasz
+🧑🏾🦳	felnőtt közepesen sötét bőrtónus és ősz haj
+🧑🏾🦼	ember motoros kerekesszékben közepesen sötét bőrtónus
+🧑🏾🦼➡	ember motoros kerekesszékben közepesen sötét bőrtónus és jobbra néző
+🧑🏾🦽	kerekesszékes ember közepesen sötét bőrtónus
+🧑🏾🦽➡	kerekesszékes ember közepesen sötét bőrtónus és jobbra néző
+🧑🏾🩰	balett-táncos közepesen sötét bőrtónus
+🧑🏾🫯🧑🏻	birkózók közepesen sötét bőrtónus és világos bőrtónus
+🧑🏾🫯🧑🏼	birkózók közepesen sötét bőrtónus és közepesen világos bőrtónus
+🧑🏾🫯🧑🏽	birkózók közepesen sötét bőrtónus és közepes bőrtónus
+🧑🏾🫯🧑🏿	birkózók közepesen sötét bőrtónus és sötét bőrtónus
 🧑🏿	felnőtt sötét bőrtónus
-🧑🏿‍✈	pilóta / pilótanő sötét bőrtónus
-🧑🏿‍❤‍💋‍🧑🏻	csók felnőtt felnőtt sötét bőrtónus és világos bőrtónus
-🧑🏿‍❤‍💋‍🧑🏼	csók felnőtt felnőtt sötét bőrtónus és közepesen világos bőrtónus
-🧑🏿‍❤‍💋‍🧑🏽	csók felnőtt felnőtt sötét bőrtónus és közepes bőrtónus
-🧑🏿‍❤‍💋‍🧑🏾	csók felnőtt felnőtt sötét bőrtónus és közepesen sötét bőrtónus
-🧑🏿‍❤‍🧑🏻	pár szívvel felnőtt felnőtt sötét bőrtónus és világos bőrtónus
-🧑🏿‍❤‍🧑🏼	pár szívvel felnőtt felnőtt sötét bőrtónus és közepesen világos bőrtónus
-🧑🏿‍❤‍🧑🏽	pár szívvel felnőtt felnőtt sötét bőrtónus és közepes bőrtónus
-🧑🏿‍❤‍🧑🏾	pár szívvel felnőtt felnőtt sötét bőrtónus és közepesen sötét bőrtónus
-🧑🏿‍⚕	egészségügyi dolgozó sötét bőrtónus
-🧑🏿‍⚖	bíró / bírónő sötét bőrtónus
-🧑🏿‍🌾	gazda / női gazda sötét bőrtónus
-🧑🏿‍🍳	szakács / szakácsnő sötét bőrtónus
-🧑🏿‍🍼	kisbabát etető személy sötét bőrtónus
-🧑🏿‍🎄	télapó sötét bőrtónus
-🧑🏿‍🎓	diák sötét bőrtónus
-🧑🏿‍🎤	énekes sötét bőrtónus
-🧑🏿‍🎨	művész sötét bőrtónus
-🧑🏿‍🏫	tanár / tanárnő sötét bőrtónus
-🧑🏿‍🏭	munkás sötét bőrtónus
-🧑🏿‍🐰‍🧑🏻	bulizó emberek sötét bőrtónus és világos bőrtónus
-🧑🏿‍🐰‍🧑🏼	bulizó emberek sötét bőrtónus és közepesen világos bőrtónus
-🧑🏿‍🐰‍🧑🏽	bulizó emberek sötét bőrtónus és közepes bőrtónus
-🧑🏿‍🐰‍🧑🏾	bulizó emberek sötét bőrtónus és közepesen sötét bőrtónus
-🧑🏿‍💻	informatikus sötét bőrtónus
-🧑🏿‍💼	irodai dolgozó sötét bőrtónus
-🧑🏿‍🔧	szerelő / szerelőnő sötét bőrtónus
-🧑🏿‍🔬	tudás sötét bőrtónus
-🧑🏿‍🚀	űrhajós / űrhajósnő sötét bőrtónus
-🧑🏿‍🚒	tűzoltó / tűzoltónő sötét bőrtónus
-🧑🏿‍🤝‍🧑🏻	egymás kezét fogó emberek sötét bőrtónus és világos bőrtónus
-🧑🏿‍🤝‍🧑🏼	egymás kezét fogó emberek sötét bőrtónus és közepesen világos bőrtónus
-🧑🏿‍🤝‍🧑🏽	egymás kezét fogó emberek sötét bőrtónus és közepes bőrtónus
-🧑🏿‍🤝‍🧑🏾	egymás kezét fogó emberek sötét bőrtónus és közepesen sötét bőrtónus
-🧑🏿‍🤝‍🧑🏿	egymás kezét fogó emberek sötét bőrtónus
-🧑🏿‍🦯	ember fehér bottal sötét bőrtónus
-🧑🏿‍🦯‍➡	ember fehér bottal sötét bőrtónus és jobbra néző
-🧑🏿‍🦰	felnőtt sötét bőrtónus és vörös haj
-🧑🏿‍🦱	felnőtt sötét bőrtónus és göndör haj
-🧑🏿‍🦲	felnőtt sötét bőrtónus és kopasz
-🧑🏿‍🦳	felnőtt sötét bőrtónus és ősz haj
-🧑🏿‍🦼	ember motoros kerekesszékben sötét bőrtónus
-🧑🏿‍🦼‍➡	ember motoros kerekesszékben sötét bőrtónus és jobbra néző
-🧑🏿‍🦽	kerekesszékes ember sötét bőrtónus
-🧑🏿‍🦽‍➡	kerekesszékes ember sötét bőrtónus és jobbra néző
-🧑🏿‍🩰	balett-táncos sötét bőrtónus
-🧑🏿‍🫯‍🧑🏻	birkózók sötét bőrtónus és világos bőrtónus
-🧑🏿‍🫯‍🧑🏼	birkózók sötét bőrtónus és közepesen világos bőrtónus
-🧑🏿‍🫯‍🧑🏽	birkózók sötét bőrtónus és közepes bőrtónus
-🧑🏿‍🫯‍🧑🏾	birkózók sötét bőrtónus és közepesen sötét bőrtónus
-🧑‍💻	informatikus
-🧑‍💼	irodai dolgozó
-🧑‍🔧	szerelő / szerelőnő
-🧑‍🔬	tudás
-🧑‍🚀	űrhajós / űrhajósnő
-🧑‍🚒	tűzoltó / tűzoltónő
-🧑‍🤝‍🧑	egymás kezét fogó emberek
-🧑‍🦯	ember fehér bottal
-🧑‍🦯‍➡	ember fehér bottal jobbra néző
-🧑‍🦰	felnőtt vörös haj
-🧑‍🦱	felnőtt göndör haj
-🧑‍🦲	felnőtt kopasz
-🧑‍🦳	felnőtt ősz haj
-🧑‍🦼	ember motoros kerekesszékben
-🧑‍🦼‍➡	ember motoros kerekesszékben jobbra néző
-🧑‍🦽	kerekesszékes ember
-🧑‍🦽‍➡	kerekesszékes ember jobbra néző
-🧑‍🧑‍🧒	család felnőtt felnőtt gyerek
-🧑‍🧑‍🧒‍🧒	család felnőtt felnőtt gyerek gyerek
-🧑‍🧒	család felnőtt gyerek
-🧑‍🧒‍🧒	család felnőtt gyerek gyerek
-🧑‍🩰	balett-táncos
+🧑🏿✈	pilóta / pilótanő sötét bőrtónus
+🧑🏿❤💋🧑🏻	csók felnőtt felnőtt sötét bőrtónus és világos bőrtónus
+🧑🏿❤💋🧑🏼	csók felnőtt felnőtt sötét bőrtónus és közepesen világos bőrtónus
+🧑🏿❤💋🧑🏽	csók felnőtt felnőtt sötét bőrtónus és közepes bőrtónus
+🧑🏿❤💋🧑🏾	csók felnőtt felnőtt sötét bőrtónus és közepesen sötét bőrtónus
+🧑🏿❤🧑🏻	pár szívvel felnőtt felnőtt sötét bőrtónus és világos bőrtónus
+🧑🏿❤🧑🏼	pár szívvel felnőtt felnőtt sötét bőrtónus és közepesen világos bőrtónus
+🧑🏿❤🧑🏽	pár szívvel felnőtt felnőtt sötét bőrtónus és közepes bőrtónus
+🧑🏿❤🧑🏾	pár szívvel felnőtt felnőtt sötét bőrtónus és közepesen sötét bőrtónus
+🧑🏿⚕	egészségügyi dolgozó sötét bőrtónus
+🧑🏿⚖	bíró / bírónő sötét bőrtónus
+🧑🏿🌾	gazda / női gazda sötét bőrtónus
+🧑🏿🍳	szakács / szakácsnő sötét bőrtónus
+🧑🏿🍼	kisbabát etető személy sötét bőrtónus
+🧑🏿🎄	télapó sötét bőrtónus
+🧑🏿🎓	diák sötét bőrtónus
+🧑🏿🎤	énekes sötét bőrtónus
+🧑🏿🎨	művész sötét bőrtónus
+🧑🏿🏫	tanár / tanárnő sötét bőrtónus
+🧑🏿🏭	munkás sötét bőrtónus
+🧑🏿🐰🧑🏻	bulizó emberek sötét bőrtónus és világos bőrtónus
+🧑🏿🐰🧑🏼	bulizó emberek sötét bőrtónus és közepesen világos bőrtónus
+🧑🏿🐰🧑🏽	bulizó emberek sötét bőrtónus és közepes bőrtónus
+🧑🏿🐰🧑🏾	bulizó emberek sötét bőrtónus és közepesen sötét bőrtónus
+🧑🏿💻	informatikus sötét bőrtónus
+🧑🏿💼	irodai dolgozó sötét bőrtónus
+🧑🏿🔧	szerelő / szerelőnő sötét bőrtónus
+🧑🏿🔬	tudás sötét bőrtónus
+🧑🏿🚀	űrhajós / űrhajósnő sötét bőrtónus
+🧑🏿🚒	tűzoltó / tűzoltónő sötét bőrtónus
+🧑🏿🤝🧑🏻	egymás kezét fogó emberek sötét bőrtónus és világos bőrtónus
+🧑🏿🤝🧑🏼	egymás kezét fogó emberek sötét bőrtónus és közepesen világos bőrtónus
+🧑🏿🤝🧑🏽	egymás kezét fogó emberek sötét bőrtónus és közepes bőrtónus
+🧑🏿🤝🧑🏾	egymás kezét fogó emberek sötét bőrtónus és közepesen sötét bőrtónus
+🧑🏿🤝🧑🏿	egymás kezét fogó emberek sötét bőrtónus
+🧑🏿🦯	ember fehér bottal sötét bőrtónus
+🧑🏿🦯➡	ember fehér bottal sötét bőrtónus és jobbra néző
+🧑🏿🦰	felnőtt sötét bőrtónus és vörös haj
+🧑🏿🦱	felnőtt sötét bőrtónus és göndör haj
+🧑🏿🦲	felnőtt sötét bőrtónus és kopasz
+🧑🏿🦳	felnőtt sötét bőrtónus és ősz haj
+🧑🏿🦼	ember motoros kerekesszékben sötét bőrtónus
+🧑🏿🦼➡	ember motoros kerekesszékben sötét bőrtónus és jobbra néző
+🧑🏿🦽	kerekesszékes ember sötét bőrtónus
+🧑🏿🦽➡	kerekesszékes ember sötét bőrtónus és jobbra néző
+🧑🏿🩰	balett-táncos sötét bőrtónus
+🧑🏿🫯🧑🏻	birkózók sötét bőrtónus és világos bőrtónus
+🧑🏿🫯🧑🏼	birkózók sötét bőrtónus és közepesen világos bőrtónus
+🧑🏿🫯🧑🏽	birkózók sötét bőrtónus és közepes bőrtónus
+🧑🏿🫯🧑🏾	birkózók sötét bőrtónus és közepesen sötét bőrtónus
+🧑💻	informatikus
+🧑💼	irodai dolgozó
+🧑🔧	szerelő / szerelőnő
+🧑🔬	tudás
+🧑🚀	űrhajós / űrhajósnő
+🧑🚒	tűzoltó / tűzoltónő
+🧑🤝🧑	egymás kezét fogó emberek
+🧑🦯	ember fehér bottal
+🧑🦯➡	ember fehér bottal jobbra néző
+🧑🦰	felnőtt vörös haj
+🧑🦱	felnőtt göndör haj
+🧑🦲	felnőtt kopasz
+🧑🦳	felnőtt ősz haj
+🧑🦼	ember motoros kerekesszékben
+🧑🦼➡	ember motoros kerekesszékben jobbra néző
+🧑🦽	kerekesszékes ember
+🧑🦽➡	kerekesszékes ember jobbra néző
+🧑🧑🧒	család felnőtt felnőtt gyerek
+🧑🧑🧒🧒	család felnőtt felnőtt gyerek gyerek
+🧑🧒	család felnőtt gyerek
+🧑🧒🧒	család felnőtt gyerek gyerek
+🧑🩰	balett-táncos
 🧒	gyerek
 🧒🏻	gyerek világos bőrtónus
 🧒🏼	gyerek közepesen világos bőrtónus
@@ -3792,23 +3792,23 @@ $textwords
 🧓🏾	idősebb felnőtt közepesen sötét bőrtónus
 🧓🏿	idősebb felnőtt sötét bőrtónus
 🧔	szakállas ember
-🧔‍♀	nő szakáll
-🧔‍♂	férfi szakáll
+🧔♀	nő szakáll
+🧔♂	férfi szakáll
 🧔🏻	szakállas ember világos bőrtónus
-🧔🏻‍♀	nő világos bőrtónus és szakáll
-🧔🏻‍♂	férfi világos bőrtónus és szakáll
+🧔🏻♀	nő világos bőrtónus és szakáll
+🧔🏻♂	férfi világos bőrtónus és szakáll
 🧔🏼	szakállas ember közepesen világos bőrtónus
-🧔🏼‍♀	nő közepesen világos bőrtónus és szakáll
-🧔🏼‍♂	férfi közepesen világos bőrtónus és szakáll
+🧔🏼♀	nő közepesen világos bőrtónus és szakáll
+🧔🏼♂	férfi közepesen világos bőrtónus és szakáll
 🧔🏽	szakállas ember közepes bőrtónus
-🧔🏽‍♀	nő közepes bőrtónus és szakáll
-🧔🏽‍♂	férfi közepes bőrtónus és szakáll
+🧔🏽♀	nő közepes bőrtónus és szakáll
+🧔🏽♂	férfi közepes bőrtónus és szakáll
 🧔🏾	szakállas ember közepesen sötét bőrtónus
-🧔🏾‍♀	nő közepesen sötét bőrtónus és szakáll
-🧔🏾‍♂	férfi közepesen sötét bőrtónus és szakáll
+🧔🏾♀	nő közepesen sötét bőrtónus és szakáll
+🧔🏾♂	férfi közepesen sötét bőrtónus és szakáll
 🧔🏿	szakállas ember sötét bőrtónus
-🧔🏿‍♀	nő sötét bőrtónus és szakáll
-🧔🏿‍♂	férfi sötét bőrtónus és szakáll
+🧔🏿♀	nő sötét bőrtónus és szakáll
+🧔🏿♂	férfi sötét bőrtónus és szakáll
 🧕	nő fejkendővel
 🧕🏻	nő fejkendővel világos bőrtónus
 🧕🏼	nő fejkendővel közepesen világos bőrtónus
@@ -3816,155 +3816,155 @@ $textwords
 🧕🏾	nő fejkendővel közepesen sötét bőrtónus
 🧕🏿	nő fejkendővel sötét bőrtónus
 🧖	ember a gőzfürdőben
-🧖‍♀	nő a gőzfürdőben
-🧖‍♂	férfi a gőzfürdőben
+🧖♀	nő a gőzfürdőben
+🧖♂	férfi a gőzfürdőben
 🧖🏻	ember a gőzfürdőben világos bőrtónus
-🧖🏻‍♀	nő a gőzfürdőben világos bőrtónus
-🧖🏻‍♂	férfi a gőzfürdőben világos bőrtónus
+🧖🏻♀	nő a gőzfürdőben világos bőrtónus
+🧖🏻♂	férfi a gőzfürdőben világos bőrtónus
 🧖🏼	ember a gőzfürdőben közepesen világos bőrtónus
-🧖🏼‍♀	nő a gőzfürdőben közepesen világos bőrtónus
-🧖🏼‍♂	férfi a gőzfürdőben közepesen világos bőrtónus
+🧖🏼♀	nő a gőzfürdőben közepesen világos bőrtónus
+🧖🏼♂	férfi a gőzfürdőben közepesen világos bőrtónus
 🧖🏽	ember a gőzfürdőben közepes bőrtónus
-🧖🏽‍♀	nő a gőzfürdőben közepes bőrtónus
-🧖🏽‍♂	férfi a gőzfürdőben közepes bőrtónus
+🧖🏽♀	nő a gőzfürdőben közepes bőrtónus
+🧖🏽♂	férfi a gőzfürdőben közepes bőrtónus
 🧖🏾	ember a gőzfürdőben közepesen sötét bőrtónus
-🧖🏾‍♀	nő a gőzfürdőben közepesen sötét bőrtónus
-🧖🏾‍♂	férfi a gőzfürdőben közepesen sötét bőrtónus
+🧖🏾♀	nő a gőzfürdőben közepesen sötét bőrtónus
+🧖🏾♂	férfi a gőzfürdőben közepesen sötét bőrtónus
 🧖🏿	ember a gőzfürdőben sötét bőrtónus
-🧖🏿‍♀	nő a gőzfürdőben sötét bőrtónus
-🧖🏿‍♂	férfi a gőzfürdőben sötét bőrtónus
+🧖🏿♀	nő a gőzfürdőben sötét bőrtónus
+🧖🏿♂	férfi a gőzfürdőben sötét bőrtónus
 🧗	mászó ember
-🧗‍♀	mászó nő
-🧗‍♂	mászó férfi
+🧗♀	mászó nő
+🧗♂	mászó férfi
 🧗🏻	mászó ember világos bőrtónus
-🧗🏻‍♀	mászó nő világos bőrtónus
-🧗🏻‍♂	mászó férfi világos bőrtónus
+🧗🏻♀	mászó nő világos bőrtónus
+🧗🏻♂	mászó férfi világos bőrtónus
 🧗🏼	mászó ember közepesen világos bőrtónus
-🧗🏼‍♀	mászó nő közepesen világos bőrtónus
-🧗🏼‍♂	mászó férfi közepesen világos bőrtónus
+🧗🏼♀	mászó nő közepesen világos bőrtónus
+🧗🏼♂	mászó férfi közepesen világos bőrtónus
 🧗🏽	mászó ember közepes bőrtónus
-🧗🏽‍♀	mászó nő közepes bőrtónus
-🧗🏽‍♂	mászó férfi közepes bőrtónus
+🧗🏽♀	mászó nő közepes bőrtónus
+🧗🏽♂	mászó férfi közepes bőrtónus
 🧗🏾	mászó ember közepesen sötét bőrtónus
-🧗🏾‍♀	mászó nő közepesen sötét bőrtónus
-🧗🏾‍♂	mászó férfi közepesen sötét bőrtónus
+🧗🏾♀	mászó nő közepesen sötét bőrtónus
+🧗🏾♂	mászó férfi közepesen sötét bőrtónus
 🧗🏿	mászó ember sötét bőrtónus
-🧗🏿‍♀	mászó nő sötét bőrtónus
-🧗🏿‍♂	mászó férfi sötét bőrtónus
+🧗🏿♀	mászó nő sötét bőrtónus
+🧗🏿♂	mászó férfi sötét bőrtónus
 🧘	ember lótuszülésben
-🧘‍♀	nő lótuszülésben
-🧘‍♂	férfi lótuszülésben
+🧘♀	nő lótuszülésben
+🧘♂	férfi lótuszülésben
 🧘🏻	ember lótuszülésben világos bőrtónus
-🧘🏻‍♀	nő lótuszülésben világos bőrtónus
-🧘🏻‍♂	férfi lótuszülésben világos bőrtónus
+🧘🏻♀	nő lótuszülésben világos bőrtónus
+🧘🏻♂	férfi lótuszülésben világos bőrtónus
 🧘🏼	ember lótuszülésben közepesen világos bőrtónus
-🧘🏼‍♀	nő lótuszülésben közepesen világos bőrtónus
-🧘🏼‍♂	férfi lótuszülésben közepesen világos bőrtónus
+🧘🏼♀	nő lótuszülésben közepesen világos bőrtónus
+🧘🏼♂	férfi lótuszülésben közepesen világos bőrtónus
 🧘🏽	ember lótuszülésben közepes bőrtónus
-🧘🏽‍♀	nő lótuszülésben közepes bőrtónus
-🧘🏽‍♂	férfi lótuszülésben közepes bőrtónus
+🧘🏽♀	nő lótuszülésben közepes bőrtónus
+🧘🏽♂	férfi lótuszülésben közepes bőrtónus
 🧘🏾	ember lótuszülésben közepesen sötét bőrtónus
-🧘🏾‍♀	nő lótuszülésben közepesen sötét bőrtónus
-🧘🏾‍♂	férfi lótuszülésben közepesen sötét bőrtónus
+🧘🏾♀	nő lótuszülésben közepesen sötét bőrtónus
+🧘🏾♂	férfi lótuszülésben közepesen sötét bőrtónus
 🧘🏿	ember lótuszülésben sötét bőrtónus
-🧘🏿‍♀	nő lótuszülésben sötét bőrtónus
-🧘🏿‍♂	férfi lótuszülésben sötét bőrtónus
+🧘🏿♀	nő lótuszülésben sötét bőrtónus
+🧘🏿♂	férfi lótuszülésben sötét bőrtónus
 🧙	varázsló
-🧙‍♀	varázslónő
-🧙‍♂	férfi varázsló
+🧙♀	varázslónő
+🧙♂	férfi varázsló
 🧙🏻	varázsló világos bőrtónus
-🧙🏻‍♀	varázslónő világos bőrtónus
-🧙🏻‍♂	férfi varázsló világos bőrtónus
+🧙🏻♀	varázslónő világos bőrtónus
+🧙🏻♂	férfi varázsló világos bőrtónus
 🧙🏼	varázsló közepesen világos bőrtónus
-🧙🏼‍♀	varázslónő közepesen világos bőrtónus
-🧙🏼‍♂	férfi varázsló közepesen világos bőrtónus
+🧙🏼♀	varázslónő közepesen világos bőrtónus
+🧙🏼♂	férfi varázsló közepesen világos bőrtónus
 🧙🏽	varázsló közepes bőrtónus
-🧙🏽‍♀	varázslónő közepes bőrtónus
-🧙🏽‍♂	férfi varázsló közepes bőrtónus
+🧙🏽♀	varázslónő közepes bőrtónus
+🧙🏽♂	férfi varázsló közepes bőrtónus
 🧙🏾	varázsló közepesen sötét bőrtónus
-🧙🏾‍♀	varázslónő közepesen sötét bőrtónus
-🧙🏾‍♂	férfi varázsló közepesen sötét bőrtónus
+🧙🏾♀	varázslónő közepesen sötét bőrtónus
+🧙🏾♂	férfi varázsló közepesen sötét bőrtónus
 🧙🏿	varázsló sötét bőrtónus
-🧙🏿‍♀	varázslónő sötét bőrtónus
-🧙🏿‍♂	férfi varázsló sötét bőrtónus
+🧙🏿♀	varázslónő sötét bőrtónus
+🧙🏿♂	férfi varázsló sötét bőrtónus
 🧚	tündér
-🧚‍♀	női tündér
-🧚‍♂	férfi tündér
+🧚♀	női tündér
+🧚♂	férfi tündér
 🧚🏻	tündér világos bőrtónus
-🧚🏻‍♀	női tündér világos bőrtónus
-🧚🏻‍♂	férfi tündér világos bőrtónus
+🧚🏻♀	női tündér világos bőrtónus
+🧚🏻♂	férfi tündér világos bőrtónus
 🧚🏼	tündér közepesen világos bőrtónus
-🧚🏼‍♀	női tündér közepesen világos bőrtónus
-🧚🏼‍♂	férfi tündér közepesen világos bőrtónus
+🧚🏼♀	női tündér közepesen világos bőrtónus
+🧚🏼♂	férfi tündér közepesen világos bőrtónus
 🧚🏽	tündér közepes bőrtónus
-🧚🏽‍♀	női tündér közepes bőrtónus
-🧚🏽‍♂	férfi tündér közepes bőrtónus
+🧚🏽♀	női tündér közepes bőrtónus
+🧚🏽♂	férfi tündér közepes bőrtónus
 🧚🏾	tündér közepesen sötét bőrtónus
-🧚🏾‍♀	női tündér közepesen sötét bőrtónus
-🧚🏾‍♂	férfi tündér közepesen sötét bőrtónus
+🧚🏾♀	női tündér közepesen sötét bőrtónus
+🧚🏾♂	férfi tündér közepesen sötét bőrtónus
 🧚🏿	tündér sötét bőrtónus
-🧚🏿‍♀	női tündér sötét bőrtónus
-🧚🏿‍♂	férfi tündér sötét bőrtónus
+🧚🏿♀	női tündér sötét bőrtónus
+🧚🏿♂	férfi tündér sötét bőrtónus
 🧛	vámpír
-🧛‍♀	női vámpír
-🧛‍♂	férfi vámpír
+🧛♀	női vámpír
+🧛♂	férfi vámpír
 🧛🏻	vámpír világos bőrtónus
-🧛🏻‍♀	női vámpír világos bőrtónus
-🧛🏻‍♂	férfi vámpír világos bőrtónus
+🧛🏻♀	női vámpír világos bőrtónus
+🧛🏻♂	férfi vámpír világos bőrtónus
 🧛🏼	vámpír közepesen világos bőrtónus
-🧛🏼‍♀	női vámpír közepesen világos bőrtónus
-🧛🏼‍♂	férfi vámpír közepesen világos bőrtónus
+🧛🏼♀	női vámpír közepesen világos bőrtónus
+🧛🏼♂	férfi vámpír közepesen világos bőrtónus
 🧛🏽	vámpír közepes bőrtónus
-🧛🏽‍♀	női vámpír közepes bőrtónus
-🧛🏽‍♂	férfi vámpír közepes bőrtónus
+🧛🏽♀	női vámpír közepes bőrtónus
+🧛🏽♂	férfi vámpír közepes bőrtónus
 🧛🏾	vámpír közepesen sötét bőrtónus
-🧛🏾‍♀	női vámpír közepesen sötét bőrtónus
-🧛🏾‍♂	férfi vámpír közepesen sötét bőrtónus
+🧛🏾♀	női vámpír közepesen sötét bőrtónus
+🧛🏾♂	férfi vámpír közepesen sötét bőrtónus
 🧛🏿	vámpír sötét bőrtónus
-🧛🏿‍♀	női vámpír sötét bőrtónus
-🧛🏿‍♂	férfi vámpír sötét bőrtónus
+🧛🏿♀	női vámpír sötét bőrtónus
+🧛🏿♂	férfi vámpír sötét bőrtónus
 🧜	sellő
-🧜‍♀	sellőlány
-🧜‍♂	férfi sellő
+🧜♀	sellőlány
+🧜♂	férfi sellő
 🧜🏻	sellő világos bőrtónus
-🧜🏻‍♀	sellőlány világos bőrtónus
-🧜🏻‍♂	férfi sellő világos bőrtónus
+🧜🏻♀	sellőlány világos bőrtónus
+🧜🏻♂	férfi sellő világos bőrtónus
 🧜🏼	sellő közepesen világos bőrtónus
-🧜🏼‍♀	sellőlány közepesen világos bőrtónus
-🧜🏼‍♂	férfi sellő közepesen világos bőrtónus
+🧜🏼♀	sellőlány közepesen világos bőrtónus
+🧜🏼♂	férfi sellő közepesen világos bőrtónus
 🧜🏽	sellő közepes bőrtónus
-🧜🏽‍♀	sellőlány közepes bőrtónus
-🧜🏽‍♂	férfi sellő közepes bőrtónus
+🧜🏽♀	sellőlány közepes bőrtónus
+🧜🏽♂	férfi sellő közepes bőrtónus
 🧜🏾	sellő közepesen sötét bőrtónus
-🧜🏾‍♀	sellőlány közepesen sötét bőrtónus
-🧜🏾‍♂	férfi sellő közepesen sötét bőrtónus
+🧜🏾♀	sellőlány közepesen sötét bőrtónus
+🧜🏾♂	férfi sellő közepesen sötét bőrtónus
 🧜🏿	sellő sötét bőrtónus
-🧜🏿‍♀	sellőlány sötét bőrtónus
-🧜🏿‍♂	férfi sellő sötét bőrtónus
+🧜🏿♀	sellőlány sötét bőrtónus
+🧜🏿♂	férfi sellő sötét bőrtónus
 🧝	tünde
-🧝‍♀	női tünde
-🧝‍♂	férfi tünde
+🧝♀	női tünde
+🧝♂	férfi tünde
 🧝🏻	tünde világos bőrtónus
-🧝🏻‍♀	női tünde világos bőrtónus
-🧝🏻‍♂	férfi tünde világos bőrtónus
+🧝🏻♀	női tünde világos bőrtónus
+🧝🏻♂	férfi tünde világos bőrtónus
 🧝🏼	tünde közepesen világos bőrtónus
-🧝🏼‍♀	női tünde közepesen világos bőrtónus
-🧝🏼‍♂	férfi tünde közepesen világos bőrtónus
+🧝🏼♀	női tünde közepesen világos bőrtónus
+🧝🏼♂	férfi tünde közepesen világos bőrtónus
 🧝🏽	tünde közepes bőrtónus
-🧝🏽‍♀	női tünde közepes bőrtónus
-🧝🏽‍♂	férfi tünde közepes bőrtónus
+🧝🏽♀	női tünde közepes bőrtónus
+🧝🏽♂	férfi tünde közepes bőrtónus
 🧝🏾	tünde közepesen sötét bőrtónus
-🧝🏾‍♀	női tünde közepesen sötét bőrtónus
-🧝🏾‍♂	férfi tünde közepesen sötét bőrtónus
+🧝🏾♀	női tünde közepesen sötét bőrtónus
+🧝🏾♂	férfi tünde közepesen sötét bőrtónus
 🧝🏿	tünde sötét bőrtónus
-🧝🏿‍♀	női tünde sötét bőrtónus
-🧝🏿‍♂	férfi tünde sötét bőrtónus
+🧝🏿♀	női tünde sötét bőrtónus
+🧝🏿♂	férfi tünde sötét bőrtónus
 🧞	dzsinn
-🧞‍♀	női dzsinn
-🧞‍♂	férfi dzsinn
+🧞♀	női dzsinn
+🧞♂	férfi dzsinn
 🧟	zombi
-🧟‍♀	női zombi
-🧟‍♂	férfi zombi
+🧟♀	női zombi
+🧟♂	férfi zombi
 🧠	agy
 🧡	narancssárga szív
 🧢	sildes sapka
@@ -4137,30 +4137,30 @@ $textwords
 🫰🏿	keresztezett mutató- és hüvelykujjú kéz sötét bőrtónus
 🫱	jobbra néző kéz
 🫱🏻	jobbra néző kéz világos bőrtónus
-🫱🏻‍🫲🏼	kézfogás világos bőrtónus és közepesen világos bőrtónus
-🫱🏻‍🫲🏽	kézfogás világos bőrtónus és közepes bőrtónus
-🫱🏻‍🫲🏾	kézfogás világos bőrtónus és közepesen sötét bőrtónus
-🫱🏻‍🫲🏿	kézfogás világos bőrtónus és sötét bőrtónus
+🫱🏻🫲🏼	kézfogás világos bőrtónus és közepesen világos bőrtónus
+🫱🏻🫲🏽	kézfogás világos bőrtónus és közepes bőrtónus
+🫱🏻🫲🏾	kézfogás világos bőrtónus és közepesen sötét bőrtónus
+🫱🏻🫲🏿	kézfogás világos bőrtónus és sötét bőrtónus
 🫱🏼	jobbra néző kéz közepesen világos bőrtónus
-🫱🏼‍🫲🏻	kézfogás közepesen világos bőrtónus és világos bőrtónus
-🫱🏼‍🫲🏽	kézfogás közepesen világos bőrtónus és közepes bőrtónus
-🫱🏼‍🫲🏾	kézfogás közepesen világos bőrtónus és közepesen sötét bőrtónus
-🫱🏼‍🫲🏿	kézfogás közepesen világos bőrtónus és sötét bőrtónus
+🫱🏼🫲🏻	kézfogás közepesen világos bőrtónus és világos bőrtónus
+🫱🏼🫲🏽	kézfogás közepesen világos bőrtónus és közepes bőrtónus
+🫱🏼🫲🏾	kézfogás közepesen világos bőrtónus és közepesen sötét bőrtónus
+🫱🏼🫲🏿	kézfogás közepesen világos bőrtónus és sötét bőrtónus
 🫱🏽	jobbra néző kéz közepes bőrtónus
-🫱🏽‍🫲🏻	kézfogás közepes bőrtónus és világos bőrtónus
-🫱🏽‍🫲🏼	kézfogás közepes bőrtónus és közepesen világos bőrtónus
-🫱🏽‍🫲🏾	kézfogás közepes bőrtónus és közepesen sötét bőrtónus
-🫱🏽‍🫲🏿	kézfogás közepes bőrtónus és sötét bőrtónus
+🫱🏽🫲🏻	kézfogás közepes bőrtónus és világos bőrtónus
+🫱🏽🫲🏼	kézfogás közepes bőrtónus és közepesen világos bőrtónus
+🫱🏽🫲🏾	kézfogás közepes bőrtónus és közepesen sötét bőrtónus
+🫱🏽🫲🏿	kézfogás közepes bőrtónus és sötét bőrtónus
 🫱🏾	jobbra néző kéz közepesen sötét bőrtónus
-🫱🏾‍🫲🏻	kézfogás közepesen sötét bőrtónus és világos bőrtónus
-🫱🏾‍🫲🏼	kézfogás közepesen sötét bőrtónus és közepesen világos bőrtónus
-🫱🏾‍🫲🏽	kézfogás közepesen sötét bőrtónus és közepes bőrtónus
-🫱🏾‍🫲🏿	kézfogás közepesen sötét bőrtónus és sötét bőrtónus
+🫱🏾🫲🏻	kézfogás közepesen sötét bőrtónus és világos bőrtónus
+🫱🏾🫲🏼	kézfogás közepesen sötét bőrtónus és közepesen világos bőrtónus
+🫱🏾🫲🏽	kézfogás közepesen sötét bőrtónus és közepes bőrtónus
+🫱🏾🫲🏿	kézfogás közepesen sötét bőrtónus és sötét bőrtónus
 🫱🏿	jobbra néző kéz sötét bőrtónus
-🫱🏿‍🫲🏻	kézfogás sötét bőrtónus és világos bőrtónus
-🫱🏿‍🫲🏼	kézfogás sötét bőrtónus és közepesen világos bőrtónus
-🫱🏿‍🫲🏽	kézfogás sötét bőrtónus és közepes bőrtónus
-🫱🏿‍🫲🏾	kézfogás sötét bőrtónus és közepesen sötét bőrtónus
+🫱🏿🫲🏻	kézfogás sötét bőrtónus és világos bőrtónus
+🫱🏿🫲🏼	kézfogás sötét bőrtónus és közepesen világos bőrtónus
+🫱🏿🫲🏽	kézfogás sötét bőrtónus és közepes bőrtónus
+🫱🏿🫲🏾	kézfogás sötét bőrtónus és közepesen sötét bőrtónus
 🫲	balra néző kéz
 🫲🏻	balra néző kéz világos bőrtónus
 🫲🏼	balra néző kéz közepesen világos bőrtónus

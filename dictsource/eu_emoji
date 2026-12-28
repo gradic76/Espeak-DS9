@@ -17,6 +17,7 @@ $textwords
 ₩	wona
 ₰	penny alemana
 ₮	tugrik mongoliarra
+€	euroa
 ฿	baht thailandiarra
 ៛	riel kanbodiarra
 ؋	afgani afganiarra
@@ -395,8 +396,8 @@ $textwords
 ❗	harridura-marka gorria
 ❣	bihotz-itxurako harridura-marka
 ❤	bihotz gorria
-❤‍🔥	sutan dagoen bihotza
-❤‍🩹	sendatzen ari den bihotza
+❤🔥	sutan dagoen bihotza
+❤🩹	sendatzen ari den bihotza
 ℗	soinu-grabaketaren copyrighta
 ✅	tiletaren botoia
 ✊	ukabil altxatua
@@ -464,24 +465,24 @@ $textwords
 ⛹	baloi bat duen pertsona
 ⛺	denda
 ⛽	gasolina-bonba
-⛹‍♀	baloi bat duen emakumea
-⛹‍♂	baloi bat duen gizona
+⛹♀	baloi bat duen emakumea
+⛹♂	baloi bat duen gizona
 ⛹🏻	baloi bat duen pertsona 1–2 mota
-⛹🏻‍♀	baloi bat duen emakumea 1–2 mota
-⛹🏻‍♂	baloi bat duen gizona 1–2 mota
+⛹🏻♀	baloi bat duen emakumea 1–2 mota
+⛹🏻♂	baloi bat duen gizona 1–2 mota
 ⛹🏼	baloi bat duen pertsona 3 mota
-⛹🏼‍♀	baloi bat duen emakumea 3 mota
-⛹🏼‍♂	baloi bat duen gizona 3 mota
+⛹🏼♀	baloi bat duen emakumea 3 mota
+⛹🏼♂	baloi bat duen gizona 3 mota
 ⛹🏽	baloi bat duen pertsona bitarteko azal-tonua
-⛹🏽‍♀	baloi bat duen emakumea bitarteko azal-tonua
-⛹🏽‍♂	baloi bat duen gizona bitarteko azal-tonua
+⛹🏽♀	baloi bat duen emakumea bitarteko azal-tonua
+⛹🏽♂	baloi bat duen gizona bitarteko azal-tonua
 ⛹🏾	baloi bat duen pertsona 5 mota
-⛹🏾‍♀	baloi bat duen emakumea 5 mota
-⛹🏾‍♂	baloi bat duen gizona 5 mota
+⛹🏾♀	baloi bat duen emakumea 5 mota
+⛹🏾♂	baloi bat duen gizona 5 mota
 ⛹🏿	baloi bat duen pertsona 6 mota
-⛹🏿‍♀	baloi bat duen emakumea 6 mota
-⛹🏿‍♂	baloi bat duen gizona 6 mota
-⛓‍💥	kate hautsia
+⛹🏿♀	baloi bat duen emakumea 6 mota
+⛹🏿♂	baloi bat duen gizona 6 mota
+⛓💥	kate hautsia
 ⭐	izarra
 ⭕	zirkulu gorri hutsa
 ∞	infinitu-ikurra
@@ -845,7 +846,7 @@ $textwords
 🍂	eroritako hostoa
 🍃	haizeaz hegan ari den hostoa
 🍄	barrengorria
-🍄‍🟫	perretxiko marroia
+🍄🟫	perretxiko marroia
 🍅	tomatea
 🍆	alberjinia
 🍇	mahatsa
@@ -853,7 +854,7 @@ $textwords
 🍉	sandia
 🍊	mandarina
 🍋	limoia
-🍋‍🟩	lima
+🍋🟩	lima
 🍌	banana
 🍍	anana
 🍎	sagar gorria
@@ -979,59 +980,59 @@ $textwords
 🏂🏾	snowboardlaria 5 mota
 🏂🏿	snowboardlaria 6 mota
 🏃	korrika ari den pertsona
-🏃‍➡	korrika ari den pertsona eskuinera begira
-🏃‍♀	korrika ari den emakumea
-🏃‍♀‍➡	korrika ari den emakumea eskuinera begira
-🏃‍♂	korrika ari den gizona
-🏃‍♂‍➡	korrika ari den gizona eskuinera begira
+🏃➡	korrika ari den pertsona eskuinera begira
+🏃♀	korrika ari den emakumea
+🏃♀➡	korrika ari den emakumea eskuinera begira
+🏃♂	korrika ari den gizona
+🏃♂➡	korrika ari den gizona eskuinera begira
 🏃🏻	korrika ari den pertsona 1–2 mota
-🏃🏻‍➡	korrika ari den pertsona 1–2 mota eta eskuinera begira
-🏃🏻‍♀	korrika ari den emakumea 1–2 mota
-🏃🏻‍♀‍➡	korrika ari den emakumea 1–2 mota eta eskuinera begira
-🏃🏻‍♂	korrika ari den gizona 1–2 mota
-🏃🏻‍♂‍➡	korrika ari den gizona 1–2 mota eta eskuinera begira
+🏃🏻➡	korrika ari den pertsona 1–2 mota eta eskuinera begira
+🏃🏻♀	korrika ari den emakumea 1–2 mota
+🏃🏻♀➡	korrika ari den emakumea 1–2 mota eta eskuinera begira
+🏃🏻♂	korrika ari den gizona 1–2 mota
+🏃🏻♂➡	korrika ari den gizona 1–2 mota eta eskuinera begira
 🏃🏼	korrika ari den pertsona 3 mota
-🏃🏼‍➡	korrika ari den pertsona 3 mota eta eskuinera begira
-🏃🏼‍♀	korrika ari den emakumea 3 mota
-🏃🏼‍♀‍➡	korrika ari den emakumea 3 mota eta eskuinera begira
-🏃🏼‍♂	korrika ari den gizona 3 mota
-🏃🏼‍♂‍➡	korrika ari den gizona 3 mota eta eskuinera begira
+🏃🏼➡	korrika ari den pertsona 3 mota eta eskuinera begira
+🏃🏼♀	korrika ari den emakumea 3 mota
+🏃🏼♀➡	korrika ari den emakumea 3 mota eta eskuinera begira
+🏃🏼♂	korrika ari den gizona 3 mota
+🏃🏼♂➡	korrika ari den gizona 3 mota eta eskuinera begira
 🏃🏽	korrika ari den pertsona bitarteko azal-tonua
-🏃🏽‍➡	korrika ari den pertsona bitarteko azal-tonua eta eskuinera begira
-🏃🏽‍♀	korrika ari den emakumea bitarteko azal-tonua
-🏃🏽‍♀‍➡	korrika ari den emakumea bitarteko azal-tonua eta eskuinera begira
-🏃🏽‍♂	korrika ari den gizona bitarteko azal-tonua
-🏃🏽‍♂‍➡	korrika ari den gizona bitarteko azal-tonua eta eskuinera begira
+🏃🏽➡	korrika ari den pertsona bitarteko azal-tonua eta eskuinera begira
+🏃🏽♀	korrika ari den emakumea bitarteko azal-tonua
+🏃🏽♀➡	korrika ari den emakumea bitarteko azal-tonua eta eskuinera begira
+🏃🏽♂	korrika ari den gizona bitarteko azal-tonua
+🏃🏽♂➡	korrika ari den gizona bitarteko azal-tonua eta eskuinera begira
 🏃🏾	korrika ari den pertsona 5 mota
-🏃🏾‍➡	korrika ari den pertsona 5 mota eta eskuinera begira
-🏃🏾‍♀	korrika ari den emakumea 5 mota
-🏃🏾‍♀‍➡	korrika ari den emakumea 5 mota eta eskuinera begira
-🏃🏾‍♂	korrika ari den gizona 5 mota
-🏃🏾‍♂‍➡	korrika ari den gizona 5 mota eta eskuinera begira
+🏃🏾➡	korrika ari den pertsona 5 mota eta eskuinera begira
+🏃🏾♀	korrika ari den emakumea 5 mota
+🏃🏾♀➡	korrika ari den emakumea 5 mota eta eskuinera begira
+🏃🏾♂	korrika ari den gizona 5 mota
+🏃🏾♂➡	korrika ari den gizona 5 mota eta eskuinera begira
 🏃🏿	korrika ari den pertsona 6 mota
-🏃🏿‍➡	korrika ari den pertsona 6 mota eta eskuinera begira
-🏃🏿‍♀	korrika ari den emakumea 6 mota
-🏃🏿‍♀‍➡	korrika ari den emakumea 6 mota eta eskuinera begira
-🏃🏿‍♂	korrika ari den gizona 6 mota
-🏃🏿‍♂‍➡	korrika ari den gizona 6 mota eta eskuinera begira
+🏃🏿➡	korrika ari den pertsona 6 mota eta eskuinera begira
+🏃🏿♀	korrika ari den emakumea 6 mota
+🏃🏿♀➡	korrika ari den emakumea 6 mota eta eskuinera begira
+🏃🏿♂	korrika ari den gizona 6 mota
+🏃🏿♂➡	korrika ari den gizona 6 mota eta eskuinera begira
 🏄	surflaria
-🏄‍♀	emakume surflaria
-🏄‍♂	gizon surflaria
+🏄♀	emakume surflaria
+🏄♂	gizon surflaria
 🏄🏻	surflaria 1–2 mota
-🏄🏻‍♀	emakume surflaria 1–2 mota
-🏄🏻‍♂	gizon surflaria 1–2 mota
+🏄🏻♀	emakume surflaria 1–2 mota
+🏄🏻♂	gizon surflaria 1–2 mota
 🏄🏼	surflaria 3 mota
-🏄🏼‍♀	emakume surflaria 3 mota
-🏄🏼‍♂	gizon surflaria 3 mota
+🏄🏼♀	emakume surflaria 3 mota
+🏄🏼♂	gizon surflaria 3 mota
 🏄🏽	surflaria bitarteko azal-tonua
-🏄🏽‍♀	emakume surflaria bitarteko azal-tonua
-🏄🏽‍♂	gizon surflaria bitarteko azal-tonua
+🏄🏽♀	emakume surflaria bitarteko azal-tonua
+🏄🏽♂	gizon surflaria bitarteko azal-tonua
 🏄🏾	surflaria 5 mota
-🏄🏾‍♀	emakume surflaria 5 mota
-🏄🏾‍♂	gizon surflaria 5 mota
+🏄🏾♀	emakume surflaria 5 mota
+🏄🏾♂	gizon surflaria 5 mota
 🏄🏿	surflaria 6 mota
-🏄🏿‍♀	emakume surflaria 6 mota
-🏄🏿‍♂	gizon surflaria 6 mota
+🏄🏿♀	emakume surflaria 6 mota
+🏄🏿♂	gizon surflaria 6 mota
 🏅	kirol-domina
 🏆	trofeoa
 🏇	zaldi-lasterketa
@@ -1043,59 +1044,59 @@ $textwords
 🏈	futbol amerikarra
 🏉	errugbia
 🏊	igerilaria
-🏊‍♀	emakume igerilaria
-🏊‍♂	gizon igerilaria
+🏊♀	emakume igerilaria
+🏊♂	gizon igerilaria
 🏊🏻	igerilaria 1–2 mota
-🏊🏻‍♀	emakume igerilaria 1–2 mota
-🏊🏻‍♂	gizon igerilaria 1–2 mota
+🏊🏻♀	emakume igerilaria 1–2 mota
+🏊🏻♂	gizon igerilaria 1–2 mota
 🏊🏼	igerilaria 3 mota
-🏊🏼‍♀	emakume igerilaria 3 mota
-🏊🏼‍♂	gizon igerilaria 3 mota
+🏊🏼♀	emakume igerilaria 3 mota
+🏊🏼♂	gizon igerilaria 3 mota
 🏊🏽	igerilaria bitarteko azal-tonua
-🏊🏽‍♀	emakume igerilaria bitarteko azal-tonua
-🏊🏽‍♂	gizon igerilaria bitarteko azal-tonua
+🏊🏽♀	emakume igerilaria bitarteko azal-tonua
+🏊🏽♂	gizon igerilaria bitarteko azal-tonua
 🏊🏾	igerilaria 5 mota
-🏊🏾‍♀	emakume igerilaria 5 mota
-🏊🏾‍♂	gizon igerilaria 5 mota
+🏊🏾♀	emakume igerilaria 5 mota
+🏊🏾♂	gizon igerilaria 5 mota
 🏊🏿	igerilaria 6 mota
-🏊🏿‍♀	emakume igerilaria 6 mota
-🏊🏿‍♂	gizon igerilaria 6 mota
+🏊🏿♀	emakume igerilaria 6 mota
+🏊🏿♂	gizon igerilaria 6 mota
 🏋	pisuak altxatzen ari den pertsona
-🏋‍♀	pisuak altxatzen ari den emakumea
-🏋‍♂	pisuak altxatzen ari den gizona
+🏋♀	pisuak altxatzen ari den emakumea
+🏋♂	pisuak altxatzen ari den gizona
 🏋🏻	pisuak altxatzen ari den pertsona 1–2 mota
-🏋🏻‍♀	pisuak altxatzen ari den emakumea 1–2 mota
-🏋🏻‍♂	pisuak altxatzen ari den gizona 1–2 mota
+🏋🏻♀	pisuak altxatzen ari den emakumea 1–2 mota
+🏋🏻♂	pisuak altxatzen ari den gizona 1–2 mota
 🏋🏼	pisuak altxatzen ari den pertsona 3 mota
-🏋🏼‍♀	pisuak altxatzen ari den emakumea 3 mota
-🏋🏼‍♂	pisuak altxatzen ari den gizona 3 mota
+🏋🏼♀	pisuak altxatzen ari den emakumea 3 mota
+🏋🏼♂	pisuak altxatzen ari den gizona 3 mota
 🏋🏽	pisuak altxatzen ari den pertsona bitarteko azal-tonua
-🏋🏽‍♀	pisuak altxatzen ari den emakumea bitarteko azal-tonua
-🏋🏽‍♂	pisuak altxatzen ari den gizona bitarteko azal-tonua
+🏋🏽♀	pisuak altxatzen ari den emakumea bitarteko azal-tonua
+🏋🏽♂	pisuak altxatzen ari den gizona bitarteko azal-tonua
 🏋🏾	pisuak altxatzen ari den pertsona 5 mota
-🏋🏾‍♀	pisuak altxatzen ari den emakumea 5 mota
-🏋🏾‍♂	pisuak altxatzen ari den gizona 5 mota
+🏋🏾♀	pisuak altxatzen ari den emakumea 5 mota
+🏋🏾♂	pisuak altxatzen ari den gizona 5 mota
 🏋🏿	pisuak altxatzen ari den pertsona 6 mota
-🏋🏿‍♀	pisuak altxatzen ari den emakumea 6 mota
-🏋🏿‍♂	pisuak altxatzen ari den gizona 6 mota
+🏋🏿♀	pisuak altxatzen ari den emakumea 6 mota
+🏋🏿♂	pisuak altxatzen ari den gizona 6 mota
 🏌	golflaria
-🏌‍♀	emakume golflaria
-🏌‍♂	gizon golflaria
+🏌♀	emakume golflaria
+🏌♂	gizon golflaria
 🏌🏻	golflaria 1–2 mota
-🏌🏻‍♀	emakume golflaria 1–2 mota
-🏌🏻‍♂	gizon golflaria 1–2 mota
+🏌🏻♀	emakume golflaria 1–2 mota
+🏌🏻♂	gizon golflaria 1–2 mota
 🏌🏼	golflaria 3 mota
-🏌🏼‍♀	emakume golflaria 3 mota
-🏌🏼‍♂	gizon golflaria 3 mota
+🏌🏼♀	emakume golflaria 3 mota
+🏌🏼♂	gizon golflaria 3 mota
 🏌🏽	golflaria bitarteko azal-tonua
-🏌🏽‍♀	emakume golflaria bitarteko azal-tonua
-🏌🏽‍♂	gizon golflaria bitarteko azal-tonua
+🏌🏽♀	emakume golflaria bitarteko azal-tonua
+🏌🏽♂	gizon golflaria bitarteko azal-tonua
 🏌🏾	golflaria 5 mota
-🏌🏾‍♀	emakume golflaria 5 mota
-🏌🏾‍♂	gizon golflaria 5 mota
+🏌🏾♀	emakume golflaria 5 mota
+🏌🏾♂	gizon golflaria 5 mota
 🏌🏿	golflaria 6 mota
-🏌🏿‍♀	emakume golflaria 6 mota
-🏌🏿‍♂	gizon golflaria 6 mota
+🏌🏿♀	emakume golflaria 6 mota
+🏌🏿♂	gizon golflaria 6 mota
 🏍	motozikleta
 🏎	lasterketa-autoa
 🏏	kriketa
@@ -1133,10 +1134,10 @@ $textwords
 🏯	gaztelu japoniarra
 🏰	gaztelua
 🏳	dantzatzen ari den bandera zuria
-🏳‍⚧	bandera transgeneroa
-🏳‍🌈	ortzadarraren bandera
+🏳⚧	bandera transgeneroa
+🏳🌈	ortzadarraren bandera
 🏴	dantzatzen ari den bandera beltza
-🏴‍☠	piraten bandera
+🏴☠	piraten bandera
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	Bandera Ingalaterra
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	Bandera Eskozia
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	Bandera Gales
@@ -1154,7 +1155,7 @@ $textwords
 🐆	lehoinabarra
 🐇	untxia
 🐈	katua
-🐈‍⬛	katu beltza
+🐈⬛	katu beltza
 🐉	herensugea
 🐊	krokodiloa
 🐋	balea
@@ -1168,7 +1169,7 @@ $textwords
 🐓	oilarra
 🐔	oiloa
 🐕	txakur
-🐕‍🦺	laguntza-txakurra
+🐕🦺	laguntza-txakurra
 🐖	txerria
 🐗	basurdea
 🐘	elefantea
@@ -1186,8 +1187,8 @@ $textwords
 🐤	txita
 🐥	aurrera begira dagoen txita
 🐦	txoria
-🐦‍⬛	txori beltza
-🐦‍🔥	fenixa
+🐦⬛	txori beltza
+🐦🔥	fenixa
 🐧	pinguinoa
 🐨	koala
 🐩	canichea
@@ -1209,14 +1210,14 @@ $textwords
 🐹	hamsterra
 🐺	otso
 🐻	hartz
-🐻‍❄	hartz zuria
+🐻❄	hartz zuria
 🐼	panda
 🐽	txerri-sudurra
 🐾	atzapar-aztarnak
 🐿	lurreko urtxintxa
 👀	begiak
 👁	begi
-👁‍🗨	begi bat duen bunbuiloa
+👁🗨	begi bat duen bunbuiloa
 👂	belarri
 👂🏻	belarri 1–2 mota
 👂🏼	belarri 3 mota
@@ -1331,662 +1332,662 @@ $textwords
 👧🏾	neska 5 mota
 👧🏿	neska 6 mota
 👨	gizona
-👨‍✈	gizon pilotua
-👨‍❤‍👨	bihotza erdian duen bikotea gizona eta gizona
-👨‍❤‍💋‍👨	musu gizona eta gizona
-👨‍⚕	gizon sendagilea
-👨‍⚖	gizon epailea
-👨‍🌾	gizon nekazaria
-👨‍🍳	gizon sukaldaria
-👨‍🍼	gizona haurrari janaria ematen
-👨‍🎓	mutil ikaslea
-👨‍🎤	gizon abeslaria
-👨‍🎨	gizon artista
-👨‍🏫	gizon irakaslea
-👨‍🏭	fabrikako gizon langilea
+👨✈	gizon pilotua
+👨❤👨	bihotza erdian duen bikotea gizona eta gizona
+👨❤💋👨	musu gizona eta gizona
+👨⚕	gizon sendagilea
+👨⚖	gizon epailea
+👨🌾	gizon nekazaria
+👨🍳	gizon sukaldaria
+👨🍼	gizona haurrari janaria ematen
+👨🎓	mutil ikaslea
+👨🎤	gizon abeslaria
+👨🎨	gizon artista
+👨🏫	gizon irakaslea
+👨🏭	fabrikako gizon langilea
 👨🏻	gizona 1–2 mota
-👨🏻‍✈	gizon pilotua 1–2 mota
-👨🏻‍❤‍👨🏻	bihotza erdian duen bikotea gizona gizona eta 1–2 mota
-👨🏻‍❤‍👨🏼	bihotza erdian duen bikotea gizona gizona 1–2 mota eta 3 mota
-👨🏻‍❤‍👨🏽	bihotza erdian duen bikotea gizona gizona 1–2 mota eta bitarteko azal-tonua
-👨🏻‍❤‍👨🏾	bihotza erdian duen bikotea gizona gizona 1–2 mota eta 5 mota
-👨🏻‍❤‍👨🏿	bihotza erdian duen bikotea gizona gizona 1–2 mota eta 6 mota
-👨🏻‍❤‍💋‍👨🏻	musu gizona gizona eta 1–2 mota
-👨🏻‍❤‍💋‍👨🏼	musu gizona gizona 1–2 mota eta 3 mota
-👨🏻‍❤‍💋‍👨🏽	musu gizona gizona 1–2 mota eta bitarteko azal-tonua
-👨🏻‍❤‍💋‍👨🏾	musu gizona gizona 1–2 mota eta 5 mota
-👨🏻‍❤‍💋‍👨🏿	musu gizona gizona 1–2 mota eta 6 mota
-👨🏻‍⚕	gizon sendagilea 1–2 mota
-👨🏻‍⚖	gizon epailea 1–2 mota
-👨🏻‍🌾	gizon nekazaria 1–2 mota
-👨🏻‍🍳	gizon sukaldaria 1–2 mota
-👨🏻‍🍼	gizona haurrari janaria ematen 1–2 mota
-👨🏻‍🎓	mutil ikaslea 1–2 mota
-👨🏻‍🎤	gizon abeslaria 1–2 mota
-👨🏻‍🎨	gizon artista 1–2 mota
-👨🏻‍🏫	gizon irakaslea 1–2 mota
-👨🏻‍🏭	fabrikako gizon langilea 1–2 mota
-👨🏻‍🐰‍👨🏼	gizonak untxi-belarriak jantzita 1–2 mota eta 3 mota
-👨🏻‍🐰‍👨🏽	gizonak untxi-belarriak jantzita 1–2 mota eta bitarteko azal-tonua
-👨🏻‍🐰‍👨🏾	gizonak untxi-belarriak jantzita 1–2 mota eta 5 mota
-👨🏻‍🐰‍👨🏿	gizonak untxi-belarriak jantzita 1–2 mota eta 6 mota
-👨🏻‍💻	gizon teknologialaria 1–2 mota
-👨🏻‍💼	gizon bulegaria 1–2 mota
-👨🏻‍🔧	gizon mekanikaria 1–2 mota
-👨🏻‍🔬	gizon zientzialaria 1–2 mota
-👨🏻‍🚀	gizon astronauta 1–2 mota
-👨🏻‍🚒	gizon suhiltzailea 1–2 mota
-👨🏻‍🤝‍👨🏼	bi gizon elkarri eskua ematen 1–2 mota eta 3 mota
-👨🏻‍🤝‍👨🏽	bi gizon elkarri eskua ematen 1–2 mota eta bitarteko azal-tonua
-👨🏻‍🤝‍👨🏾	bi gizon elkarri eskua ematen 1–2 mota eta 5 mota
-👨🏻‍🤝‍👨🏿	bi gizon elkarri eskua ematen 1–2 mota eta 6 mota
-👨🏻‍🦯	itsu-makila daraman gizona 1–2 mota
-👨🏻‍🦯‍➡	itsu-makila daraman gizona 1–2 mota eta eskuinera begira
-👨🏻‍🦰	gizona 1–2 mota eta ilegorri
-👨🏻‍🦱	gizona 1–2 mota eta ile kizkur
-👨🏻‍🦲	gizona 1–2 mota eta burusoil
-👨🏻‍🦳	gizona 1–2 mota eta ilezuri
-👨🏻‍🦼	gurpil-aulki motordunean doan gizona 1–2 mota
-👨🏻‍🦼‍➡	gurpil-aulki motordunean doan gizona 1–2 mota eta eskuinera begira
-👨🏻‍🦽	eskuzko gurpil-aulkian doan gizona 1–2 mota
-👨🏻‍🦽‍➡	eskuzko gurpil-aulkian doan gizona 1–2 mota eta eskuinera begira
-👨🏻‍🫯‍👨🏼	gizonak borrokan 1–2 mota eta 3 mota
-👨🏻‍🫯‍👨🏽	gizonak borrokan 1–2 mota eta bitarteko azal-tonua
-👨🏻‍🫯‍👨🏾	gizonak borrokan 1–2 mota eta 5 mota
-👨🏻‍🫯‍👨🏿	gizonak borrokan 1–2 mota eta 6 mota
+👨🏻✈	gizon pilotua 1–2 mota
+👨🏻❤👨🏻	bihotza erdian duen bikotea gizona gizona eta 1–2 mota
+👨🏻❤👨🏼	bihotza erdian duen bikotea gizona gizona 1–2 mota eta 3 mota
+👨🏻❤👨🏽	bihotza erdian duen bikotea gizona gizona 1–2 mota eta bitarteko azal-tonua
+👨🏻❤👨🏾	bihotza erdian duen bikotea gizona gizona 1–2 mota eta 5 mota
+👨🏻❤👨🏿	bihotza erdian duen bikotea gizona gizona 1–2 mota eta 6 mota
+👨🏻❤💋👨🏻	musu gizona gizona eta 1–2 mota
+👨🏻❤💋👨🏼	musu gizona gizona 1–2 mota eta 3 mota
+👨🏻❤💋👨🏽	musu gizona gizona 1–2 mota eta bitarteko azal-tonua
+👨🏻❤💋👨🏾	musu gizona gizona 1–2 mota eta 5 mota
+👨🏻❤💋👨🏿	musu gizona gizona 1–2 mota eta 6 mota
+👨🏻⚕	gizon sendagilea 1–2 mota
+👨🏻⚖	gizon epailea 1–2 mota
+👨🏻🌾	gizon nekazaria 1–2 mota
+👨🏻🍳	gizon sukaldaria 1–2 mota
+👨🏻🍼	gizona haurrari janaria ematen 1–2 mota
+👨🏻🎓	mutil ikaslea 1–2 mota
+👨🏻🎤	gizon abeslaria 1–2 mota
+👨🏻🎨	gizon artista 1–2 mota
+👨🏻🏫	gizon irakaslea 1–2 mota
+👨🏻🏭	fabrikako gizon langilea 1–2 mota
+👨🏻🐰👨🏼	gizonak untxi-belarriak jantzita 1–2 mota eta 3 mota
+👨🏻🐰👨🏽	gizonak untxi-belarriak jantzita 1–2 mota eta bitarteko azal-tonua
+👨🏻🐰👨🏾	gizonak untxi-belarriak jantzita 1–2 mota eta 5 mota
+👨🏻🐰👨🏿	gizonak untxi-belarriak jantzita 1–2 mota eta 6 mota
+👨🏻💻	gizon teknologialaria 1–2 mota
+👨🏻💼	gizon bulegaria 1–2 mota
+👨🏻🔧	gizon mekanikaria 1–2 mota
+👨🏻🔬	gizon zientzialaria 1–2 mota
+👨🏻🚀	gizon astronauta 1–2 mota
+👨🏻🚒	gizon suhiltzailea 1–2 mota
+👨🏻🤝👨🏼	bi gizon elkarri eskua ematen 1–2 mota eta 3 mota
+👨🏻🤝👨🏽	bi gizon elkarri eskua ematen 1–2 mota eta bitarteko azal-tonua
+👨🏻🤝👨🏾	bi gizon elkarri eskua ematen 1–2 mota eta 5 mota
+👨🏻🤝👨🏿	bi gizon elkarri eskua ematen 1–2 mota eta 6 mota
+👨🏻🦯	itsu-makila daraman gizona 1–2 mota
+👨🏻🦯➡	itsu-makila daraman gizona 1–2 mota eta eskuinera begira
+👨🏻🦰	gizona 1–2 mota eta ilegorri
+👨🏻🦱	gizona 1–2 mota eta ile kizkur
+👨🏻🦲	gizona 1–2 mota eta burusoil
+👨🏻🦳	gizona 1–2 mota eta ilezuri
+👨🏻🦼	gurpil-aulki motordunean doan gizona 1–2 mota
+👨🏻🦼➡	gurpil-aulki motordunean doan gizona 1–2 mota eta eskuinera begira
+👨🏻🦽	eskuzko gurpil-aulkian doan gizona 1–2 mota
+👨🏻🦽➡	eskuzko gurpil-aulkian doan gizona 1–2 mota eta eskuinera begira
+👨🏻🫯👨🏼	gizonak borrokan 1–2 mota eta 3 mota
+👨🏻🫯👨🏽	gizonak borrokan 1–2 mota eta bitarteko azal-tonua
+👨🏻🫯👨🏾	gizonak borrokan 1–2 mota eta 5 mota
+👨🏻🫯👨🏿	gizonak borrokan 1–2 mota eta 6 mota
 👨🏼	gizona 3 mota
-👨🏼‍✈	gizon pilotua 3 mota
-👨🏼‍❤‍👨🏻	bihotza erdian duen bikotea gizona gizona 3 mota eta 1–2 mota
-👨🏼‍❤‍👨🏼	bihotza erdian duen bikotea gizona gizona eta 3 mota
-👨🏼‍❤‍👨🏽	bihotza erdian duen bikotea gizona gizona 3 mota eta bitarteko azal-tonua
-👨🏼‍❤‍👨🏾	bihotza erdian duen bikotea gizona gizona 3 mota eta 5 mota
-👨🏼‍❤‍👨🏿	bihotza erdian duen bikotea gizona gizona 3 mota eta 6 mota
-👨🏼‍❤‍💋‍👨🏻	musu gizona gizona 3 mota eta 1–2 mota
-👨🏼‍❤‍💋‍👨🏼	musu gizona gizona eta 3 mota
-👨🏼‍❤‍💋‍👨🏽	musu gizona gizona 3 mota eta bitarteko azal-tonua
-👨🏼‍❤‍💋‍👨🏾	musu gizona gizona 3 mota eta 5 mota
-👨🏼‍❤‍💋‍👨🏿	musu gizona gizona 3 mota eta 6 mota
-👨🏼‍⚕	gizon sendagilea 3 mota
-👨🏼‍⚖	gizon epailea 3 mota
-👨🏼‍🌾	gizon nekazaria 3 mota
-👨🏼‍🍳	gizon sukaldaria 3 mota
-👨🏼‍🍼	gizona haurrari janaria ematen 3 mota
-👨🏼‍🎓	mutil ikaslea 3 mota
-👨🏼‍🎤	gizon abeslaria 3 mota
-👨🏼‍🎨	gizon artista 3 mota
-👨🏼‍🏫	gizon irakaslea 3 mota
-👨🏼‍🏭	fabrikako gizon langilea 3 mota
-👨🏼‍🐰‍👨🏻	gizonak untxi-belarriak jantzita 3 mota eta 1–2 mota
-👨🏼‍🐰‍👨🏽	gizonak untxi-belarriak jantzita 3 mota eta bitarteko azal-tonua
-👨🏼‍🐰‍👨🏾	gizonak untxi-belarriak jantzita 3 mota eta 5 mota
-👨🏼‍🐰‍👨🏿	gizonak untxi-belarriak jantzita 3 mota eta 6 mota
-👨🏼‍💻	gizon teknologialaria 3 mota
-👨🏼‍💼	gizon bulegaria 3 mota
-👨🏼‍🔧	gizon mekanikaria 3 mota
-👨🏼‍🔬	gizon zientzialaria 3 mota
-👨🏼‍🚀	gizon astronauta 3 mota
-👨🏼‍🚒	gizon suhiltzailea 3 mota
-👨🏼‍🤝‍👨🏻	bi gizon elkarri eskua ematen 3 mota eta 1–2 mota
-👨🏼‍🤝‍👨🏽	bi gizon elkarri eskua ematen 3 mota eta bitarteko azal-tonua
-👨🏼‍🤝‍👨🏾	bi gizon elkarri eskua ematen 3 mota eta 5 mota
-👨🏼‍🤝‍👨🏿	bi gizon elkarri eskua ematen 3 mota eta 6 mota
-👨🏼‍🦯	itsu-makila daraman gizona 3 mota
-👨🏼‍🦯‍➡	itsu-makila daraman gizona 3 mota eta eskuinera begira
-👨🏼‍🦰	gizona 3 mota eta ilegorri
-👨🏼‍🦱	gizona 3 mota eta ile kizkur
-👨🏼‍🦲	gizona 3 mota eta burusoil
-👨🏼‍🦳	gizona 3 mota eta ilezuri
-👨🏼‍🦼	gurpil-aulki motordunean doan gizona 3 mota
-👨🏼‍🦼‍➡	gurpil-aulki motordunean doan gizona 3 mota eta eskuinera begira
-👨🏼‍🦽	eskuzko gurpil-aulkian doan gizona 3 mota
-👨🏼‍🦽‍➡	eskuzko gurpil-aulkian doan gizona 3 mota eta eskuinera begira
-👨🏼‍🫯‍👨🏻	gizonak borrokan 3 mota eta 1–2 mota
-👨🏼‍🫯‍👨🏽	gizonak borrokan 3 mota eta bitarteko azal-tonua
-👨🏼‍🫯‍👨🏾	gizonak borrokan 3 mota eta 5 mota
-👨🏼‍🫯‍👨🏿	gizonak borrokan 3 mota eta 6 mota
+👨🏼✈	gizon pilotua 3 mota
+👨🏼❤👨🏻	bihotza erdian duen bikotea gizona gizona 3 mota eta 1–2 mota
+👨🏼❤👨🏼	bihotza erdian duen bikotea gizona gizona eta 3 mota
+👨🏼❤👨🏽	bihotza erdian duen bikotea gizona gizona 3 mota eta bitarteko azal-tonua
+👨🏼❤👨🏾	bihotza erdian duen bikotea gizona gizona 3 mota eta 5 mota
+👨🏼❤👨🏿	bihotza erdian duen bikotea gizona gizona 3 mota eta 6 mota
+👨🏼❤💋👨🏻	musu gizona gizona 3 mota eta 1–2 mota
+👨🏼❤💋👨🏼	musu gizona gizona eta 3 mota
+👨🏼❤💋👨🏽	musu gizona gizona 3 mota eta bitarteko azal-tonua
+👨🏼❤💋👨🏾	musu gizona gizona 3 mota eta 5 mota
+👨🏼❤💋👨🏿	musu gizona gizona 3 mota eta 6 mota
+👨🏼⚕	gizon sendagilea 3 mota
+👨🏼⚖	gizon epailea 3 mota
+👨🏼🌾	gizon nekazaria 3 mota
+👨🏼🍳	gizon sukaldaria 3 mota
+👨🏼🍼	gizona haurrari janaria ematen 3 mota
+👨🏼🎓	mutil ikaslea 3 mota
+👨🏼🎤	gizon abeslaria 3 mota
+👨🏼🎨	gizon artista 3 mota
+👨🏼🏫	gizon irakaslea 3 mota
+👨🏼🏭	fabrikako gizon langilea 3 mota
+👨🏼🐰👨🏻	gizonak untxi-belarriak jantzita 3 mota eta 1–2 mota
+👨🏼🐰👨🏽	gizonak untxi-belarriak jantzita 3 mota eta bitarteko azal-tonua
+👨🏼🐰👨🏾	gizonak untxi-belarriak jantzita 3 mota eta 5 mota
+👨🏼🐰👨🏿	gizonak untxi-belarriak jantzita 3 mota eta 6 mota
+👨🏼💻	gizon teknologialaria 3 mota
+👨🏼💼	gizon bulegaria 3 mota
+👨🏼🔧	gizon mekanikaria 3 mota
+👨🏼🔬	gizon zientzialaria 3 mota
+👨🏼🚀	gizon astronauta 3 mota
+👨🏼🚒	gizon suhiltzailea 3 mota
+👨🏼🤝👨🏻	bi gizon elkarri eskua ematen 3 mota eta 1–2 mota
+👨🏼🤝👨🏽	bi gizon elkarri eskua ematen 3 mota eta bitarteko azal-tonua
+👨🏼🤝👨🏾	bi gizon elkarri eskua ematen 3 mota eta 5 mota
+👨🏼🤝👨🏿	bi gizon elkarri eskua ematen 3 mota eta 6 mota
+👨🏼🦯	itsu-makila daraman gizona 3 mota
+👨🏼🦯➡	itsu-makila daraman gizona 3 mota eta eskuinera begira
+👨🏼🦰	gizona 3 mota eta ilegorri
+👨🏼🦱	gizona 3 mota eta ile kizkur
+👨🏼🦲	gizona 3 mota eta burusoil
+👨🏼🦳	gizona 3 mota eta ilezuri
+👨🏼🦼	gurpil-aulki motordunean doan gizona 3 mota
+👨🏼🦼➡	gurpil-aulki motordunean doan gizona 3 mota eta eskuinera begira
+👨🏼🦽	eskuzko gurpil-aulkian doan gizona 3 mota
+👨🏼🦽➡	eskuzko gurpil-aulkian doan gizona 3 mota eta eskuinera begira
+👨🏼🫯👨🏻	gizonak borrokan 3 mota eta 1–2 mota
+👨🏼🫯👨🏽	gizonak borrokan 3 mota eta bitarteko azal-tonua
+👨🏼🫯👨🏾	gizonak borrokan 3 mota eta 5 mota
+👨🏼🫯👨🏿	gizonak borrokan 3 mota eta 6 mota
 👨🏽	gizona bitarteko azal-tonua
-👨🏽‍✈	gizon pilotua bitarteko azal-tonua
-👨🏽‍❤‍👨🏻	bihotza erdian duen bikotea gizona gizona bitarteko azal-tonua eta 1–2 mota
-👨🏽‍❤‍👨🏼	bihotza erdian duen bikotea gizona gizona bitarteko azal-tonua eta 3 mota
-👨🏽‍❤‍👨🏽	bihotza erdian duen bikotea gizona gizona eta bitarteko azal-tonua
-👨🏽‍❤‍👨🏾	bihotza erdian duen bikotea gizona gizona bitarteko azal-tonua eta 5 mota
-👨🏽‍❤‍👨🏿	bihotza erdian duen bikotea gizona gizona bitarteko azal-tonua eta 6 mota
-👨🏽‍❤‍💋‍👨🏻	musu gizona gizona bitarteko azal-tonua eta 1–2 mota
-👨🏽‍❤‍💋‍👨🏼	musu gizona gizona bitarteko azal-tonua eta 3 mota
-👨🏽‍❤‍💋‍👨🏽	musu gizona gizona eta bitarteko azal-tonua
-👨🏽‍❤‍💋‍👨🏾	musu gizona gizona bitarteko azal-tonua eta 5 mota
-👨🏽‍❤‍💋‍👨🏿	musu gizona gizona bitarteko azal-tonua eta 6 mota
-👨🏽‍⚕	gizon sendagilea bitarteko azal-tonua
-👨🏽‍⚖	gizon epailea bitarteko azal-tonua
-👨🏽‍🌾	gizon nekazaria bitarteko azal-tonua
-👨🏽‍🍳	gizon sukaldaria bitarteko azal-tonua
-👨🏽‍🍼	gizona haurrari janaria ematen bitarteko azal-tonua
-👨🏽‍🎓	mutil ikaslea bitarteko azal-tonua
-👨🏽‍🎤	gizon abeslaria bitarteko azal-tonua
-👨🏽‍🎨	gizon artista bitarteko azal-tonua
-👨🏽‍🏫	gizon irakaslea bitarteko azal-tonua
-👨🏽‍🏭	fabrikako gizon langilea bitarteko azal-tonua
-👨🏽‍🐰‍👨🏻	gizonak untxi-belarriak jantzita bitarteko azal-tonua eta 1–2 mota
-👨🏽‍🐰‍👨🏼	gizonak untxi-belarriak jantzita bitarteko azal-tonua eta 3 mota
-👨🏽‍🐰‍👨🏾	gizonak untxi-belarriak jantzita bitarteko azal-tonua eta 5 mota
-👨🏽‍🐰‍👨🏿	gizonak untxi-belarriak jantzita bitarteko azal-tonua eta 6 mota
-👨🏽‍💻	gizon teknologialaria bitarteko azal-tonua
-👨🏽‍💼	gizon bulegaria bitarteko azal-tonua
-👨🏽‍🔧	gizon mekanikaria bitarteko azal-tonua
-👨🏽‍🔬	gizon zientzialaria bitarteko azal-tonua
-👨🏽‍🚀	gizon astronauta bitarteko azal-tonua
-👨🏽‍🚒	gizon suhiltzailea bitarteko azal-tonua
-👨🏽‍🤝‍👨🏻	bi gizon elkarri eskua ematen bitarteko azal-tonua eta 1–2 mota
-👨🏽‍🤝‍👨🏼	bi gizon elkarri eskua ematen bitarteko azal-tonua eta 3 mota
-👨🏽‍🤝‍👨🏾	bi gizon elkarri eskua ematen bitarteko azal-tonua eta 5 mota
-👨🏽‍🤝‍👨🏿	bi gizon elkarri eskua ematen bitarteko azal-tonua eta 6 mota
-👨🏽‍🦯	itsu-makila daraman gizona bitarteko azal-tonua
-👨🏽‍🦯‍➡	itsu-makila daraman gizona bitarteko azal-tonua eta eskuinera begira
-👨🏽‍🦰	gizona bitarteko azal-tonua eta ilegorri
-👨🏽‍🦱	gizona bitarteko azal-tonua eta ile kizkur
-👨🏽‍🦲	gizona bitarteko azal-tonua eta burusoil
-👨🏽‍🦳	gizona bitarteko azal-tonua eta ilezuri
-👨🏽‍🦼	gurpil-aulki motordunean doan gizona bitarteko azal-tonua
-👨🏽‍🦼‍➡	gurpil-aulki motordunean doan gizona bitarteko azal-tonua eta eskuinera begira
-👨🏽‍🦽	eskuzko gurpil-aulkian doan gizona bitarteko azal-tonua
-👨🏽‍🦽‍➡	eskuzko gurpil-aulkian doan gizona bitarteko azal-tonua eta eskuinera begira
-👨🏽‍🫯‍👨🏻	gizonak borrokan bitarteko azal-tonua eta 1–2 mota
-👨🏽‍🫯‍👨🏼	gizonak borrokan bitarteko azal-tonua eta 3 mota
-👨🏽‍🫯‍👨🏾	gizonak borrokan bitarteko azal-tonua eta 5 mota
-👨🏽‍🫯‍👨🏿	gizonak borrokan bitarteko azal-tonua eta 6 mota
+👨🏽✈	gizon pilotua bitarteko azal-tonua
+👨🏽❤👨🏻	bihotza erdian duen bikotea gizona gizona bitarteko azal-tonua eta 1–2 mota
+👨🏽❤👨🏼	bihotza erdian duen bikotea gizona gizona bitarteko azal-tonua eta 3 mota
+👨🏽❤👨🏽	bihotza erdian duen bikotea gizona gizona eta bitarteko azal-tonua
+👨🏽❤👨🏾	bihotza erdian duen bikotea gizona gizona bitarteko azal-tonua eta 5 mota
+👨🏽❤👨🏿	bihotza erdian duen bikotea gizona gizona bitarteko azal-tonua eta 6 mota
+👨🏽❤💋👨🏻	musu gizona gizona bitarteko azal-tonua eta 1–2 mota
+👨🏽❤💋👨🏼	musu gizona gizona bitarteko azal-tonua eta 3 mota
+👨🏽❤💋👨🏽	musu gizona gizona eta bitarteko azal-tonua
+👨🏽❤💋👨🏾	musu gizona gizona bitarteko azal-tonua eta 5 mota
+👨🏽❤💋👨🏿	musu gizona gizona bitarteko azal-tonua eta 6 mota
+👨🏽⚕	gizon sendagilea bitarteko azal-tonua
+👨🏽⚖	gizon epailea bitarteko azal-tonua
+👨🏽🌾	gizon nekazaria bitarteko azal-tonua
+👨🏽🍳	gizon sukaldaria bitarteko azal-tonua
+👨🏽🍼	gizona haurrari janaria ematen bitarteko azal-tonua
+👨🏽🎓	mutil ikaslea bitarteko azal-tonua
+👨🏽🎤	gizon abeslaria bitarteko azal-tonua
+👨🏽🎨	gizon artista bitarteko azal-tonua
+👨🏽🏫	gizon irakaslea bitarteko azal-tonua
+👨🏽🏭	fabrikako gizon langilea bitarteko azal-tonua
+👨🏽🐰👨🏻	gizonak untxi-belarriak jantzita bitarteko azal-tonua eta 1–2 mota
+👨🏽🐰👨🏼	gizonak untxi-belarriak jantzita bitarteko azal-tonua eta 3 mota
+👨🏽🐰👨🏾	gizonak untxi-belarriak jantzita bitarteko azal-tonua eta 5 mota
+👨🏽🐰👨🏿	gizonak untxi-belarriak jantzita bitarteko azal-tonua eta 6 mota
+👨🏽💻	gizon teknologialaria bitarteko azal-tonua
+👨🏽💼	gizon bulegaria bitarteko azal-tonua
+👨🏽🔧	gizon mekanikaria bitarteko azal-tonua
+👨🏽🔬	gizon zientzialaria bitarteko azal-tonua
+👨🏽🚀	gizon astronauta bitarteko azal-tonua
+👨🏽🚒	gizon suhiltzailea bitarteko azal-tonua
+👨🏽🤝👨🏻	bi gizon elkarri eskua ematen bitarteko azal-tonua eta 1–2 mota
+👨🏽🤝👨🏼	bi gizon elkarri eskua ematen bitarteko azal-tonua eta 3 mota
+👨🏽🤝👨🏾	bi gizon elkarri eskua ematen bitarteko azal-tonua eta 5 mota
+👨🏽🤝👨🏿	bi gizon elkarri eskua ematen bitarteko azal-tonua eta 6 mota
+👨🏽🦯	itsu-makila daraman gizona bitarteko azal-tonua
+👨🏽🦯➡	itsu-makila daraman gizona bitarteko azal-tonua eta eskuinera begira
+👨🏽🦰	gizona bitarteko azal-tonua eta ilegorri
+👨🏽🦱	gizona bitarteko azal-tonua eta ile kizkur
+👨🏽🦲	gizona bitarteko azal-tonua eta burusoil
+👨🏽🦳	gizona bitarteko azal-tonua eta ilezuri
+👨🏽🦼	gurpil-aulki motordunean doan gizona bitarteko azal-tonua
+👨🏽🦼➡	gurpil-aulki motordunean doan gizona bitarteko azal-tonua eta eskuinera begira
+👨🏽🦽	eskuzko gurpil-aulkian doan gizona bitarteko azal-tonua
+👨🏽🦽➡	eskuzko gurpil-aulkian doan gizona bitarteko azal-tonua eta eskuinera begira
+👨🏽🫯👨🏻	gizonak borrokan bitarteko azal-tonua eta 1–2 mota
+👨🏽🫯👨🏼	gizonak borrokan bitarteko azal-tonua eta 3 mota
+👨🏽🫯👨🏾	gizonak borrokan bitarteko azal-tonua eta 5 mota
+👨🏽🫯👨🏿	gizonak borrokan bitarteko azal-tonua eta 6 mota
 👨🏾	gizona 5 mota
-👨🏾‍✈	gizon pilotua 5 mota
-👨🏾‍❤‍👨🏻	bihotza erdian duen bikotea gizona gizona 5 mota eta 1–2 mota
-👨🏾‍❤‍👨🏼	bihotza erdian duen bikotea gizona gizona 5 mota eta 3 mota
-👨🏾‍❤‍👨🏽	bihotza erdian duen bikotea gizona gizona 5 mota eta bitarteko azal-tonua
-👨🏾‍❤‍👨🏾	bihotza erdian duen bikotea gizona gizona eta 5 mota
-👨🏾‍❤‍👨🏿	bihotza erdian duen bikotea gizona gizona 5 mota eta 6 mota
-👨🏾‍❤‍💋‍👨🏻	musu gizona gizona 5 mota eta 1–2 mota
-👨🏾‍❤‍💋‍👨🏼	musu gizona gizona 5 mota eta 3 mota
-👨🏾‍❤‍💋‍👨🏽	musu gizona gizona 5 mota eta bitarteko azal-tonua
-👨🏾‍❤‍💋‍👨🏾	musu gizona gizona eta 5 mota
-👨🏾‍❤‍💋‍👨🏿	musu gizona gizona 5 mota eta 6 mota
-👨🏾‍⚕	gizon sendagilea 5 mota
-👨🏾‍⚖	gizon epailea 5 mota
-👨🏾‍🌾	gizon nekazaria 5 mota
-👨🏾‍🍳	gizon sukaldaria 5 mota
-👨🏾‍🍼	gizona haurrari janaria ematen 5 mota
-👨🏾‍🎓	mutil ikaslea 5 mota
-👨🏾‍🎤	gizon abeslaria 5 mota
-👨🏾‍🎨	gizon artista 5 mota
-👨🏾‍🏫	gizon irakaslea 5 mota
-👨🏾‍🏭	fabrikako gizon langilea 5 mota
-👨🏾‍🐰‍👨🏻	gizonak untxi-belarriak jantzita 5 mota eta 1–2 mota
-👨🏾‍🐰‍👨🏼	gizonak untxi-belarriak jantzita 5 mota eta 3 mota
-👨🏾‍🐰‍👨🏽	gizonak untxi-belarriak jantzita 5 mota eta bitarteko azal-tonua
-👨🏾‍🐰‍👨🏿	gizonak untxi-belarriak jantzita 5 mota eta 6 mota
-👨🏾‍💻	gizon teknologialaria 5 mota
-👨🏾‍💼	gizon bulegaria 5 mota
-👨🏾‍🔧	gizon mekanikaria 5 mota
-👨🏾‍🔬	gizon zientzialaria 5 mota
-👨🏾‍🚀	gizon astronauta 5 mota
-👨🏾‍🚒	gizon suhiltzailea 5 mota
-👨🏾‍🤝‍👨🏻	bi gizon elkarri eskua ematen 5 mota eta 1–2 mota
-👨🏾‍🤝‍👨🏼	bi gizon elkarri eskua ematen 5 mota eta 3 mota
-👨🏾‍🤝‍👨🏽	bi gizon elkarri eskua ematen 5 mota eta bitarteko azal-tonua
-👨🏾‍🤝‍👨🏿	bi gizon elkarri eskua ematen 5 mota eta 6 mota
-👨🏾‍🦯	itsu-makila daraman gizona 5 mota
-👨🏾‍🦯‍➡	itsu-makila daraman gizona 5 mota eta eskuinera begira
-👨🏾‍🦰	gizona 5 mota eta ilegorri
-👨🏾‍🦱	gizona 5 mota eta ile kizkur
-👨🏾‍🦲	gizona 5 mota eta burusoil
-👨🏾‍🦳	gizona 5 mota eta ilezuri
-👨🏾‍🦼	gurpil-aulki motordunean doan gizona 5 mota
-👨🏾‍🦼‍➡	gurpil-aulki motordunean doan gizona 5 mota eta eskuinera begira
-👨🏾‍🦽	eskuzko gurpil-aulkian doan gizona 5 mota
-👨🏾‍🦽‍➡	eskuzko gurpil-aulkian doan gizona 5 mota eta eskuinera begira
-👨🏾‍🫯‍👨🏻	gizonak borrokan 5 mota eta 1–2 mota
-👨🏾‍🫯‍👨🏼	gizonak borrokan 5 mota eta 3 mota
-👨🏾‍🫯‍👨🏽	gizonak borrokan 5 mota eta bitarteko azal-tonua
-👨🏾‍🫯‍👨🏿	gizonak borrokan 5 mota eta 6 mota
+👨🏾✈	gizon pilotua 5 mota
+👨🏾❤👨🏻	bihotza erdian duen bikotea gizona gizona 5 mota eta 1–2 mota
+👨🏾❤👨🏼	bihotza erdian duen bikotea gizona gizona 5 mota eta 3 mota
+👨🏾❤👨🏽	bihotza erdian duen bikotea gizona gizona 5 mota eta bitarteko azal-tonua
+👨🏾❤👨🏾	bihotza erdian duen bikotea gizona gizona eta 5 mota
+👨🏾❤👨🏿	bihotza erdian duen bikotea gizona gizona 5 mota eta 6 mota
+👨🏾❤💋👨🏻	musu gizona gizona 5 mota eta 1–2 mota
+👨🏾❤💋👨🏼	musu gizona gizona 5 mota eta 3 mota
+👨🏾❤💋👨🏽	musu gizona gizona 5 mota eta bitarteko azal-tonua
+👨🏾❤💋👨🏾	musu gizona gizona eta 5 mota
+👨🏾❤💋👨🏿	musu gizona gizona 5 mota eta 6 mota
+👨🏾⚕	gizon sendagilea 5 mota
+👨🏾⚖	gizon epailea 5 mota
+👨🏾🌾	gizon nekazaria 5 mota
+👨🏾🍳	gizon sukaldaria 5 mota
+👨🏾🍼	gizona haurrari janaria ematen 5 mota
+👨🏾🎓	mutil ikaslea 5 mota
+👨🏾🎤	gizon abeslaria 5 mota
+👨🏾🎨	gizon artista 5 mota
+👨🏾🏫	gizon irakaslea 5 mota
+👨🏾🏭	fabrikako gizon langilea 5 mota
+👨🏾🐰👨🏻	gizonak untxi-belarriak jantzita 5 mota eta 1–2 mota
+👨🏾🐰👨🏼	gizonak untxi-belarriak jantzita 5 mota eta 3 mota
+👨🏾🐰👨🏽	gizonak untxi-belarriak jantzita 5 mota eta bitarteko azal-tonua
+👨🏾🐰👨🏿	gizonak untxi-belarriak jantzita 5 mota eta 6 mota
+👨🏾💻	gizon teknologialaria 5 mota
+👨🏾💼	gizon bulegaria 5 mota
+👨🏾🔧	gizon mekanikaria 5 mota
+👨🏾🔬	gizon zientzialaria 5 mota
+👨🏾🚀	gizon astronauta 5 mota
+👨🏾🚒	gizon suhiltzailea 5 mota
+👨🏾🤝👨🏻	bi gizon elkarri eskua ematen 5 mota eta 1–2 mota
+👨🏾🤝👨🏼	bi gizon elkarri eskua ematen 5 mota eta 3 mota
+👨🏾🤝👨🏽	bi gizon elkarri eskua ematen 5 mota eta bitarteko azal-tonua
+👨🏾🤝👨🏿	bi gizon elkarri eskua ematen 5 mota eta 6 mota
+👨🏾🦯	itsu-makila daraman gizona 5 mota
+👨🏾🦯➡	itsu-makila daraman gizona 5 mota eta eskuinera begira
+👨🏾🦰	gizona 5 mota eta ilegorri
+👨🏾🦱	gizona 5 mota eta ile kizkur
+👨🏾🦲	gizona 5 mota eta burusoil
+👨🏾🦳	gizona 5 mota eta ilezuri
+👨🏾🦼	gurpil-aulki motordunean doan gizona 5 mota
+👨🏾🦼➡	gurpil-aulki motordunean doan gizona 5 mota eta eskuinera begira
+👨🏾🦽	eskuzko gurpil-aulkian doan gizona 5 mota
+👨🏾🦽➡	eskuzko gurpil-aulkian doan gizona 5 mota eta eskuinera begira
+👨🏾🫯👨🏻	gizonak borrokan 5 mota eta 1–2 mota
+👨🏾🫯👨🏼	gizonak borrokan 5 mota eta 3 mota
+👨🏾🫯👨🏽	gizonak borrokan 5 mota eta bitarteko azal-tonua
+👨🏾🫯👨🏿	gizonak borrokan 5 mota eta 6 mota
 👨🏿	gizona 6 mota
-👨🏿‍✈	gizon pilotua 6 mota
-👨🏿‍❤‍👨🏻	bihotza erdian duen bikotea gizona gizona 6 mota eta 1–2 mota
-👨🏿‍❤‍👨🏼	bihotza erdian duen bikotea gizona gizona 6 mota eta 3 mota
-👨🏿‍❤‍👨🏽	bihotza erdian duen bikotea gizona gizona 6 mota eta bitarteko azal-tonua
-👨🏿‍❤‍👨🏾	bihotza erdian duen bikotea gizona gizona 6 mota eta 5 mota
-👨🏿‍❤‍👨🏿	bihotza erdian duen bikotea gizona gizona eta 6 mota
-👨🏿‍❤‍💋‍👨🏻	musu gizona gizona 6 mota eta 1–2 mota
-👨🏿‍❤‍💋‍👨🏼	musu gizona gizona 6 mota eta 3 mota
-👨🏿‍❤‍💋‍👨🏽	musu gizona gizona 6 mota eta bitarteko azal-tonua
-👨🏿‍❤‍💋‍👨🏾	musu gizona gizona 6 mota eta 5 mota
-👨🏿‍❤‍💋‍👨🏿	musu gizona gizona eta 6 mota
-👨🏿‍⚕	gizon sendagilea 6 mota
-👨🏿‍⚖	gizon epailea 6 mota
-👨🏿‍🌾	gizon nekazaria 6 mota
-👨🏿‍🍳	gizon sukaldaria 6 mota
-👨🏿‍🍼	gizona haurrari janaria ematen 6 mota
-👨🏿‍🎓	mutil ikaslea 6 mota
-👨🏿‍🎤	gizon abeslaria 6 mota
-👨🏿‍🎨	gizon artista 6 mota
-👨🏿‍🏫	gizon irakaslea 6 mota
-👨🏿‍🏭	fabrikako gizon langilea 6 mota
-👨🏿‍🐰‍👨🏻	gizonak untxi-belarriak jantzita 6 mota eta 1–2 mota
-👨🏿‍🐰‍👨🏼	gizonak untxi-belarriak jantzita 6 mota eta 3 mota
-👨🏿‍🐰‍👨🏽	gizonak untxi-belarriak jantzita 6 mota eta bitarteko azal-tonua
-👨🏿‍🐰‍👨🏾	gizonak untxi-belarriak jantzita 6 mota eta 5 mota
-👨🏿‍💻	gizon teknologialaria 6 mota
-👨🏿‍💼	gizon bulegaria 6 mota
-👨🏿‍🔧	gizon mekanikaria 6 mota
-👨🏿‍🔬	gizon zientzialaria 6 mota
-👨🏿‍🚀	gizon astronauta 6 mota
-👨🏿‍🚒	gizon suhiltzailea 6 mota
-👨🏿‍🤝‍👨🏻	bi gizon elkarri eskua ematen 6 mota eta 1–2 mota
-👨🏿‍🤝‍👨🏼	bi gizon elkarri eskua ematen 6 mota eta 3 mota
-👨🏿‍🤝‍👨🏽	bi gizon elkarri eskua ematen 6 mota eta bitarteko azal-tonua
-👨🏿‍🤝‍👨🏾	bi gizon elkarri eskua ematen 6 mota eta 5 mota
-👨🏿‍🦯	itsu-makila daraman gizona 6 mota
-👨🏿‍🦯‍➡	itsu-makila daraman gizona 6 mota eta eskuinera begira
-👨🏿‍🦰	gizona 6 mota eta ilegorri
-👨🏿‍🦱	gizona 6 mota eta ile kizkur
-👨🏿‍🦲	gizona 6 mota eta burusoil
-👨🏿‍🦳	gizona 6 mota eta ilezuri
-👨🏿‍🦼	gurpil-aulki motordunean doan gizona 6 mota
-👨🏿‍🦼‍➡	gurpil-aulki motordunean doan gizona 6 mota eta eskuinera begira
-👨🏿‍🦽	eskuzko gurpil-aulkian doan gizona 6 mota
-👨🏿‍🦽‍➡	eskuzko gurpil-aulkian doan gizona 6 mota eta eskuinera begira
-👨🏿‍🫯‍👨🏻	gizonak borrokan 6 mota eta 1–2 mota
-👨🏿‍🫯‍👨🏼	gizonak borrokan 6 mota eta 3 mota
-👨🏿‍🫯‍👨🏽	gizonak borrokan 6 mota eta bitarteko azal-tonua
-👨🏿‍🫯‍👨🏾	gizonak borrokan 6 mota eta 5 mota
-👨‍👦	familia gizona eta mutila
-👨‍👦‍👦	familia gizona mutila eta mutila
-👨‍👧	familia gizona eta neska
-👨‍👧‍👦	familia gizona neska eta mutila
-👨‍👧‍👧	familia gizona neska eta neska
-👨‍👨‍👦	familia gizona gizona eta mutila
-👨‍👨‍👦‍👦	familia gizona gizona mutila eta mutila
-👨‍👨‍👧	familia gizona gizona eta neska
-👨‍👨‍👧‍👦	familia gizona gizona neska eta mutila
-👨‍👨‍👧‍👧	familia gizona gizona neska eta neska
-👨‍👩‍👦	familia gizona emakumea eta mutila
-👨‍👩‍👦‍👦	familia gizona emakumea mutila eta mutila
-👨‍👩‍👧	familia gizona emakumea eta neska
-👨‍👩‍👧‍👦	familia gizona emakumea neska eta mutila
-👨‍👩‍👧‍👧	familia gizona emakumea neska eta neska
-👨‍💻	gizon teknologialaria
-👨‍💼	gizon bulegaria
-👨‍🔧	gizon mekanikaria
-👨‍🔬	gizon zientzialaria
-👨‍🚀	gizon astronauta
-👨‍🚒	gizon suhiltzailea
-👨‍🦯	itsu-makila daraman gizona
-👨‍🦯‍➡	itsu-makila daraman gizona eskuinera begira
-👨‍🦰	gizona ilegorri
-👨‍🦱	gizona ile kizkur
-👨‍🦲	gizona burusoil
-👨‍🦳	gizona ilezuri
-👨‍🦼	gurpil-aulki motordunean doan gizona
-👨‍🦼‍➡	gurpil-aulki motordunean doan gizona eskuinera begira
-👨‍🦽	eskuzko gurpil-aulkian doan gizona
-👨‍🦽‍➡	eskuzko gurpil-aulkian doan gizona eskuinera begira
+👨🏿✈	gizon pilotua 6 mota
+👨🏿❤👨🏻	bihotza erdian duen bikotea gizona gizona 6 mota eta 1–2 mota
+👨🏿❤👨🏼	bihotza erdian duen bikotea gizona gizona 6 mota eta 3 mota
+👨🏿❤👨🏽	bihotza erdian duen bikotea gizona gizona 6 mota eta bitarteko azal-tonua
+👨🏿❤👨🏾	bihotza erdian duen bikotea gizona gizona 6 mota eta 5 mota
+👨🏿❤👨🏿	bihotza erdian duen bikotea gizona gizona eta 6 mota
+👨🏿❤💋👨🏻	musu gizona gizona 6 mota eta 1–2 mota
+👨🏿❤💋👨🏼	musu gizona gizona 6 mota eta 3 mota
+👨🏿❤💋👨🏽	musu gizona gizona 6 mota eta bitarteko azal-tonua
+👨🏿❤💋👨🏾	musu gizona gizona 6 mota eta 5 mota
+👨🏿❤💋👨🏿	musu gizona gizona eta 6 mota
+👨🏿⚕	gizon sendagilea 6 mota
+👨🏿⚖	gizon epailea 6 mota
+👨🏿🌾	gizon nekazaria 6 mota
+👨🏿🍳	gizon sukaldaria 6 mota
+👨🏿🍼	gizona haurrari janaria ematen 6 mota
+👨🏿🎓	mutil ikaslea 6 mota
+👨🏿🎤	gizon abeslaria 6 mota
+👨🏿🎨	gizon artista 6 mota
+👨🏿🏫	gizon irakaslea 6 mota
+👨🏿🏭	fabrikako gizon langilea 6 mota
+👨🏿🐰👨🏻	gizonak untxi-belarriak jantzita 6 mota eta 1–2 mota
+👨🏿🐰👨🏼	gizonak untxi-belarriak jantzita 6 mota eta 3 mota
+👨🏿🐰👨🏽	gizonak untxi-belarriak jantzita 6 mota eta bitarteko azal-tonua
+👨🏿🐰👨🏾	gizonak untxi-belarriak jantzita 6 mota eta 5 mota
+👨🏿💻	gizon teknologialaria 6 mota
+👨🏿💼	gizon bulegaria 6 mota
+👨🏿🔧	gizon mekanikaria 6 mota
+👨🏿🔬	gizon zientzialaria 6 mota
+👨🏿🚀	gizon astronauta 6 mota
+👨🏿🚒	gizon suhiltzailea 6 mota
+👨🏿🤝👨🏻	bi gizon elkarri eskua ematen 6 mota eta 1–2 mota
+👨🏿🤝👨🏼	bi gizon elkarri eskua ematen 6 mota eta 3 mota
+👨🏿🤝👨🏽	bi gizon elkarri eskua ematen 6 mota eta bitarteko azal-tonua
+👨🏿🤝👨🏾	bi gizon elkarri eskua ematen 6 mota eta 5 mota
+👨🏿🦯	itsu-makila daraman gizona 6 mota
+👨🏿🦯➡	itsu-makila daraman gizona 6 mota eta eskuinera begira
+👨🏿🦰	gizona 6 mota eta ilegorri
+👨🏿🦱	gizona 6 mota eta ile kizkur
+👨🏿🦲	gizona 6 mota eta burusoil
+👨🏿🦳	gizona 6 mota eta ilezuri
+👨🏿🦼	gurpil-aulki motordunean doan gizona 6 mota
+👨🏿🦼➡	gurpil-aulki motordunean doan gizona 6 mota eta eskuinera begira
+👨🏿🦽	eskuzko gurpil-aulkian doan gizona 6 mota
+👨🏿🦽➡	eskuzko gurpil-aulkian doan gizona 6 mota eta eskuinera begira
+👨🏿🫯👨🏻	gizonak borrokan 6 mota eta 1–2 mota
+👨🏿🫯👨🏼	gizonak borrokan 6 mota eta 3 mota
+👨🏿🫯👨🏽	gizonak borrokan 6 mota eta bitarteko azal-tonua
+👨🏿🫯👨🏾	gizonak borrokan 6 mota eta 5 mota
+👨👦	familia gizona eta mutila
+👨👦👦	familia gizona mutila eta mutila
+👨👧	familia gizona eta neska
+👨👧👦	familia gizona neska eta mutila
+👨👧👧	familia gizona neska eta neska
+👨👨👦	familia gizona gizona eta mutila
+👨👨👦👦	familia gizona gizona mutila eta mutila
+👨👨👧	familia gizona gizona eta neska
+👨👨👧👦	familia gizona gizona neska eta mutila
+👨👨👧👧	familia gizona gizona neska eta neska
+👨👩👦	familia gizona emakumea eta mutila
+👨👩👦👦	familia gizona emakumea mutila eta mutila
+👨👩👧	familia gizona emakumea eta neska
+👨👩👧👦	familia gizona emakumea neska eta mutila
+👨👩👧👧	familia gizona emakumea neska eta neska
+👨💻	gizon teknologialaria
+👨💼	gizon bulegaria
+👨🔧	gizon mekanikaria
+👨🔬	gizon zientzialaria
+👨🚀	gizon astronauta
+👨🚒	gizon suhiltzailea
+👨🦯	itsu-makila daraman gizona
+👨🦯➡	itsu-makila daraman gizona eskuinera begira
+👨🦰	gizona ilegorri
+👨🦱	gizona ile kizkur
+👨🦲	gizona burusoil
+👨🦳	gizona ilezuri
+👨🦼	gurpil-aulki motordunean doan gizona
+👨🦼➡	gurpil-aulki motordunean doan gizona eskuinera begira
+👨🦽	eskuzko gurpil-aulkian doan gizona
+👨🦽➡	eskuzko gurpil-aulkian doan gizona eskuinera begira
 👩	emakumea
-👩‍✈	emakume pilotua
-👩‍❤‍👨	bihotza erdian duen bikotea emakumea eta gizona
-👩‍❤‍👩	bihotza erdian duen bikotea emakumea eta emakumea
-👩‍❤‍💋‍👨	musu emakumea eta gizona
-👩‍❤‍💋‍👩	musu emakumea eta emakumea
-👩‍⚕	emakume sendagilea
-👩‍⚖	emakume epailea
-👩‍🌾	emakume nekazaria
-👩‍🍳	emakume sukaldaria
-👩‍🍼	emakumea bularra ematen
-👩‍🎓	neska ikaslea
-👩‍🎤	emakume abeslaria
-👩‍🎨	emakume artista
-👩‍🏫	emakume irakaslea
-👩‍🏭	fabrikako emakume langilea
+👩✈	emakume pilotua
+👩❤👨	bihotza erdian duen bikotea emakumea eta gizona
+👩❤👩	bihotza erdian duen bikotea emakumea eta emakumea
+👩❤💋👨	musu emakumea eta gizona
+👩❤💋👩	musu emakumea eta emakumea
+👩⚕	emakume sendagilea
+👩⚖	emakume epailea
+👩🌾	emakume nekazaria
+👩🍳	emakume sukaldaria
+👩🍼	emakumea bularra ematen
+👩🎓	neska ikaslea
+👩🎤	emakume abeslaria
+👩🎨	emakume artista
+👩🏫	emakume irakaslea
+👩🏭	fabrikako emakume langilea
 👩🏻	emakumea 1–2 mota
-👩🏻‍✈	emakume pilotua 1–2 mota
-👩🏻‍❤‍👨🏻	bihotza erdian duen bikotea emakumea gizona eta 1–2 mota
-👩🏻‍❤‍👨🏼	bihotza erdian duen bikotea emakumea gizona 1–2 mota eta 3 mota
-👩🏻‍❤‍👨🏽	bihotza erdian duen bikotea emakumea gizona 1–2 mota eta bitarteko azal-tonua
-👩🏻‍❤‍👨🏾	bihotza erdian duen bikotea emakumea gizona 1–2 mota eta 5 mota
-👩🏻‍❤‍👨🏿	bihotza erdian duen bikotea emakumea gizona 1–2 mota eta 6 mota
-👩🏻‍❤‍👩🏻	bihotza erdian duen bikotea emakumea emakumea eta 1–2 mota
-👩🏻‍❤‍👩🏼	bihotza erdian duen bikotea emakumea emakumea 1–2 mota eta 3 mota
-👩🏻‍❤‍👩🏽	bihotza erdian duen bikotea emakumea emakumea 1–2 mota eta bitarteko azal-tonua
-👩🏻‍❤‍👩🏾	bihotza erdian duen bikotea emakumea emakumea 1–2 mota eta 5 mota
-👩🏻‍❤‍👩🏿	bihotza erdian duen bikotea emakumea emakumea 1–2 mota eta 6 mota
-👩🏻‍❤‍💋‍👨🏻	musu emakumea gizona eta 1–2 mota
-👩🏻‍❤‍💋‍👨🏼	musu emakumea gizona 1–2 mota eta 3 mota
-👩🏻‍❤‍💋‍👨🏽	musu emakumea gizona 1–2 mota eta bitarteko azal-tonua
-👩🏻‍❤‍💋‍👨🏾	musu emakumea gizona 1–2 mota eta 5 mota
-👩🏻‍❤‍💋‍👨🏿	musu emakumea gizona 1–2 mota eta 6 mota
-👩🏻‍❤‍💋‍👩🏻	musu emakumea emakumea eta 1–2 mota
-👩🏻‍❤‍💋‍👩🏼	musu emakumea emakumea 1–2 mota eta 3 mota
-👩🏻‍❤‍💋‍👩🏽	musu emakumea emakumea 1–2 mota eta bitarteko azal-tonua
-👩🏻‍❤‍💋‍👩🏾	musu emakumea emakumea 1–2 mota eta 5 mota
-👩🏻‍❤‍💋‍👩🏿	musu emakumea emakumea 1–2 mota eta 6 mota
-👩🏻‍⚕	emakume sendagilea 1–2 mota
-👩🏻‍⚖	emakume epailea 1–2 mota
-👩🏻‍🌾	emakume nekazaria 1–2 mota
-👩🏻‍🍳	emakume sukaldaria 1–2 mota
-👩🏻‍🍼	emakumea bularra ematen 1–2 mota
-👩🏻‍🎓	neska ikaslea 1–2 mota
-👩🏻‍🎤	emakume abeslaria 1–2 mota
-👩🏻‍🎨	emakume artista 1–2 mota
-👩🏻‍🏫	emakume irakaslea 1–2 mota
-👩🏻‍🏭	fabrikako emakume langilea 1–2 mota
-👩🏻‍🐰‍👩🏼	emakumeak jendea untxi-belarriak jantzita 1–2 mota eta 3 mota
-👩🏻‍🐰‍👩🏽	emakumeak jendea untxi-belarriak jantzita 1–2 mota eta bitarteko azal-tonua
-👩🏻‍🐰‍👩🏾	emakumeak jendea untxi-belarriak jantzita 1–2 mota eta 5 mota
-👩🏻‍🐰‍👩🏿	emakumeak jendea untxi-belarriak jantzita 1–2 mota eta 6 mota
-👩🏻‍💻	emakume teknologialaria 1–2 mota
-👩🏻‍💼	emakume bulegaria 1–2 mota
-👩🏻‍🔧	emakume mekanikaria 1–2 mota
-👩🏻‍🔬	emakume zientzialaria 1–2 mota
-👩🏻‍🚀	emakume astronauta 1–2 mota
-👩🏻‍🚒	emakume suhiltzailea 1–2 mota
-👩🏻‍🤝‍👨🏼	gizon-emakumeak elkarri eskua ematen 1–2 mota eta 3 mota
-👩🏻‍🤝‍👨🏽	gizon-emakumeak elkarri eskua ematen 1–2 mota eta bitarteko azal-tonua
-👩🏻‍🤝‍👨🏾	gizon-emakumeak elkarri eskua ematen 1–2 mota eta 5 mota
-👩🏻‍🤝‍👨🏿	gizon-emakumeak elkarri eskua ematen 1–2 mota eta 6 mota
-👩🏻‍🤝‍👩🏼	bi emakume elkarri eskua ematen 1–2 mota eta 3 mota
-👩🏻‍🤝‍👩🏽	bi emakume elkarri eskua ematen 1–2 mota eta bitarteko azal-tonua
-👩🏻‍🤝‍👩🏾	bi emakume elkarri eskua ematen 1–2 mota eta 5 mota
-👩🏻‍🤝‍👩🏿	bi emakume elkarri eskua ematen 1–2 mota eta 6 mota
-👩🏻‍🦯	itsu-makila daraman emakumea 1–2 mota
-👩🏻‍🦯‍➡	itsu-makila daraman emakumea 1–2 mota eta eskuinera begira
-👩🏻‍🦰	emakumea 1–2 mota eta ilegorri
-👩🏻‍🦱	emakumea 1–2 mota eta ile kizkur
-👩🏻‍🦲	emakumea 1–2 mota eta burusoil
-👩🏻‍🦳	emakumea 1–2 mota eta ilezuri
-👩🏻‍🦼	gurpil-aulki motordunean doan emakumea 1–2 mota
-👩🏻‍🦼‍➡	gurpil-aulki motordunean doan emakumea 1–2 mota eta eskuinera begira
-👩🏻‍🦽	eskuzko gurpil-aulkian doan emakumea 1–2 mota
-👩🏻‍🦽‍➡	eskuzko gurpil-aulkian doan emakumea 1–2 mota eta eskuinera begira
-👩🏻‍🫯‍👩🏼	emakumeak borrokan 1–2 mota eta 3 mota
-👩🏻‍🫯‍👩🏽	emakumeak borrokan 1–2 mota eta bitarteko azal-tonua
-👩🏻‍🫯‍👩🏾	emakumeak borrokan 1–2 mota eta 5 mota
-👩🏻‍🫯‍👩🏿	emakumeak borrokan 1–2 mota eta 6 mota
+👩🏻✈	emakume pilotua 1–2 mota
+👩🏻❤👨🏻	bihotza erdian duen bikotea emakumea gizona eta 1–2 mota
+👩🏻❤👨🏼	bihotza erdian duen bikotea emakumea gizona 1–2 mota eta 3 mota
+👩🏻❤👨🏽	bihotza erdian duen bikotea emakumea gizona 1–2 mota eta bitarteko azal-tonua
+👩🏻❤👨🏾	bihotza erdian duen bikotea emakumea gizona 1–2 mota eta 5 mota
+👩🏻❤👨🏿	bihotza erdian duen bikotea emakumea gizona 1–2 mota eta 6 mota
+👩🏻❤👩🏻	bihotza erdian duen bikotea emakumea emakumea eta 1–2 mota
+👩🏻❤👩🏼	bihotza erdian duen bikotea emakumea emakumea 1–2 mota eta 3 mota
+👩🏻❤👩🏽	bihotza erdian duen bikotea emakumea emakumea 1–2 mota eta bitarteko azal-tonua
+👩🏻❤👩🏾	bihotza erdian duen bikotea emakumea emakumea 1–2 mota eta 5 mota
+👩🏻❤👩🏿	bihotza erdian duen bikotea emakumea emakumea 1–2 mota eta 6 mota
+👩🏻❤💋👨🏻	musu emakumea gizona eta 1–2 mota
+👩🏻❤💋👨🏼	musu emakumea gizona 1–2 mota eta 3 mota
+👩🏻❤💋👨🏽	musu emakumea gizona 1–2 mota eta bitarteko azal-tonua
+👩🏻❤💋👨🏾	musu emakumea gizona 1–2 mota eta 5 mota
+👩🏻❤💋👨🏿	musu emakumea gizona 1–2 mota eta 6 mota
+👩🏻❤💋👩🏻	musu emakumea emakumea eta 1–2 mota
+👩🏻❤💋👩🏼	musu emakumea emakumea 1–2 mota eta 3 mota
+👩🏻❤💋👩🏽	musu emakumea emakumea 1–2 mota eta bitarteko azal-tonua
+👩🏻❤💋👩🏾	musu emakumea emakumea 1–2 mota eta 5 mota
+👩🏻❤💋👩🏿	musu emakumea emakumea 1–2 mota eta 6 mota
+👩🏻⚕	emakume sendagilea 1–2 mota
+👩🏻⚖	emakume epailea 1–2 mota
+👩🏻🌾	emakume nekazaria 1–2 mota
+👩🏻🍳	emakume sukaldaria 1–2 mota
+👩🏻🍼	emakumea bularra ematen 1–2 mota
+👩🏻🎓	neska ikaslea 1–2 mota
+👩🏻🎤	emakume abeslaria 1–2 mota
+👩🏻🎨	emakume artista 1–2 mota
+👩🏻🏫	emakume irakaslea 1–2 mota
+👩🏻🏭	fabrikako emakume langilea 1–2 mota
+👩🏻🐰👩🏼	emakumeak jendea untxi-belarriak jantzita 1–2 mota eta 3 mota
+👩🏻🐰👩🏽	emakumeak jendea untxi-belarriak jantzita 1–2 mota eta bitarteko azal-tonua
+👩🏻🐰👩🏾	emakumeak jendea untxi-belarriak jantzita 1–2 mota eta 5 mota
+👩🏻🐰👩🏿	emakumeak jendea untxi-belarriak jantzita 1–2 mota eta 6 mota
+👩🏻💻	emakume teknologialaria 1–2 mota
+👩🏻💼	emakume bulegaria 1–2 mota
+👩🏻🔧	emakume mekanikaria 1–2 mota
+👩🏻🔬	emakume zientzialaria 1–2 mota
+👩🏻🚀	emakume astronauta 1–2 mota
+👩🏻🚒	emakume suhiltzailea 1–2 mota
+👩🏻🤝👨🏼	gizon-emakumeak elkarri eskua ematen 1–2 mota eta 3 mota
+👩🏻🤝👨🏽	gizon-emakumeak elkarri eskua ematen 1–2 mota eta bitarteko azal-tonua
+👩🏻🤝👨🏾	gizon-emakumeak elkarri eskua ematen 1–2 mota eta 5 mota
+👩🏻🤝👨🏿	gizon-emakumeak elkarri eskua ematen 1–2 mota eta 6 mota
+👩🏻🤝👩🏼	bi emakume elkarri eskua ematen 1–2 mota eta 3 mota
+👩🏻🤝👩🏽	bi emakume elkarri eskua ematen 1–2 mota eta bitarteko azal-tonua
+👩🏻🤝👩🏾	bi emakume elkarri eskua ematen 1–2 mota eta 5 mota
+👩🏻🤝👩🏿	bi emakume elkarri eskua ematen 1–2 mota eta 6 mota
+👩🏻🦯	itsu-makila daraman emakumea 1–2 mota
+👩🏻🦯➡	itsu-makila daraman emakumea 1–2 mota eta eskuinera begira
+👩🏻🦰	emakumea 1–2 mota eta ilegorri
+👩🏻🦱	emakumea 1–2 mota eta ile kizkur
+👩🏻🦲	emakumea 1–2 mota eta burusoil
+👩🏻🦳	emakumea 1–2 mota eta ilezuri
+👩🏻🦼	gurpil-aulki motordunean doan emakumea 1–2 mota
+👩🏻🦼➡	gurpil-aulki motordunean doan emakumea 1–2 mota eta eskuinera begira
+👩🏻🦽	eskuzko gurpil-aulkian doan emakumea 1–2 mota
+👩🏻🦽➡	eskuzko gurpil-aulkian doan emakumea 1–2 mota eta eskuinera begira
+👩🏻🫯👩🏼	emakumeak borrokan 1–2 mota eta 3 mota
+👩🏻🫯👩🏽	emakumeak borrokan 1–2 mota eta bitarteko azal-tonua
+👩🏻🫯👩🏾	emakumeak borrokan 1–2 mota eta 5 mota
+👩🏻🫯👩🏿	emakumeak borrokan 1–2 mota eta 6 mota
 👩🏼	emakumea 3 mota
-👩🏼‍✈	emakume pilotua 3 mota
-👩🏼‍❤‍👨🏻	bihotza erdian duen bikotea emakumea gizona 3 mota eta 1–2 mota
-👩🏼‍❤‍👨🏼	bihotza erdian duen bikotea emakumea gizona eta 3 mota
-👩🏼‍❤‍👨🏽	bihotza erdian duen bikotea emakumea gizona 3 mota eta bitarteko azal-tonua
-👩🏼‍❤‍👨🏾	bihotza erdian duen bikotea emakumea gizona 3 mota eta 5 mota
-👩🏼‍❤‍👨🏿	bihotza erdian duen bikotea emakumea gizona 3 mota eta 6 mota
-👩🏼‍❤‍👩🏻	bihotza erdian duen bikotea emakumea emakumea 3 mota eta 1–2 mota
-👩🏼‍❤‍👩🏼	bihotza erdian duen bikotea emakumea emakumea eta 3 mota
-👩🏼‍❤‍👩🏽	bihotza erdian duen bikotea emakumea emakumea 3 mota eta bitarteko azal-tonua
-👩🏼‍❤‍👩🏾	bihotza erdian duen bikotea emakumea emakumea 3 mota eta 5 mota
-👩🏼‍❤‍👩🏿	bihotza erdian duen bikotea emakumea emakumea 3 mota eta 6 mota
-👩🏼‍❤‍💋‍👨🏻	musu emakumea gizona 3 mota eta 1–2 mota
-👩🏼‍❤‍💋‍👨🏼	musu emakumea gizona eta 3 mota
-👩🏼‍❤‍💋‍👨🏽	musu emakumea gizona 3 mota eta bitarteko azal-tonua
-👩🏼‍❤‍💋‍👨🏾	musu emakumea gizona 3 mota eta 5 mota
-👩🏼‍❤‍💋‍👨🏿	musu emakumea gizona 3 mota eta 6 mota
-👩🏼‍❤‍💋‍👩🏻	musu emakumea emakumea 3 mota eta 1–2 mota
-👩🏼‍❤‍💋‍👩🏼	musu emakumea emakumea eta 3 mota
-👩🏼‍❤‍💋‍👩🏽	musu emakumea emakumea 3 mota eta bitarteko azal-tonua
-👩🏼‍❤‍💋‍👩🏾	musu emakumea emakumea 3 mota eta 5 mota
-👩🏼‍❤‍💋‍👩🏿	musu emakumea emakumea 3 mota eta 6 mota
-👩🏼‍⚕	emakume sendagilea 3 mota
-👩🏼‍⚖	emakume epailea 3 mota
-👩🏼‍🌾	emakume nekazaria 3 mota
-👩🏼‍🍳	emakume sukaldaria 3 mota
-👩🏼‍🍼	emakumea bularra ematen 3 mota
-👩🏼‍🎓	neska ikaslea 3 mota
-👩🏼‍🎤	emakume abeslaria 3 mota
-👩🏼‍🎨	emakume artista 3 mota
-👩🏼‍🏫	emakume irakaslea 3 mota
-👩🏼‍🏭	fabrikako emakume langilea 3 mota
-👩🏼‍🐰‍👩🏻	emakumeak jendea untxi-belarriak jantzita 3 mota eta 1–2 mota
-👩🏼‍🐰‍👩🏽	emakumeak jendea untxi-belarriak jantzita 3 mota eta bitarteko azal-tonua
-👩🏼‍🐰‍👩🏾	emakumeak jendea untxi-belarriak jantzita 3 mota eta 5 mota
-👩🏼‍🐰‍👩🏿	emakumeak jendea untxi-belarriak jantzita 3 mota eta 6 mota
-👩🏼‍💻	emakume teknologialaria 3 mota
-👩🏼‍💼	emakume bulegaria 3 mota
-👩🏼‍🔧	emakume mekanikaria 3 mota
-👩🏼‍🔬	emakume zientzialaria 3 mota
-👩🏼‍🚀	emakume astronauta 3 mota
-👩🏼‍🚒	emakume suhiltzailea 3 mota
-👩🏼‍🤝‍👨🏻	gizon-emakumeak elkarri eskua ematen 3 mota eta 1–2 mota
-👩🏼‍🤝‍👨🏽	gizon-emakumeak elkarri eskua ematen 3 mota eta bitarteko azal-tonua
-👩🏼‍🤝‍👨🏾	gizon-emakumeak elkarri eskua ematen 3 mota eta 5 mota
-👩🏼‍🤝‍👨🏿	gizon-emakumeak elkarri eskua ematen 3 mota eta 6 mota
-👩🏼‍🤝‍👩🏻	bi emakume elkarri eskua ematen 3 mota eta 1–2 mota
-👩🏼‍🤝‍👩🏽	bi emakume elkarri eskua ematen 3 mota eta bitarteko azal-tonua
-👩🏼‍🤝‍👩🏾	bi emakume elkarri eskua ematen 3 mota eta 5 mota
-👩🏼‍🤝‍👩🏿	bi emakume elkarri eskua ematen 3 mota eta 6 mota
-👩🏼‍🦯	itsu-makila daraman emakumea 3 mota
-👩🏼‍🦯‍➡	itsu-makila daraman emakumea 3 mota eta eskuinera begira
-👩🏼‍🦰	emakumea 3 mota eta ilegorri
-👩🏼‍🦱	emakumea 3 mota eta ile kizkur
-👩🏼‍🦲	emakumea 3 mota eta burusoil
-👩🏼‍🦳	emakumea 3 mota eta ilezuri
-👩🏼‍🦼	gurpil-aulki motordunean doan emakumea 3 mota
-👩🏼‍🦼‍➡	gurpil-aulki motordunean doan emakumea 3 mota eta eskuinera begira
-👩🏼‍🦽	eskuzko gurpil-aulkian doan emakumea 3 mota
-👩🏼‍🦽‍➡	eskuzko gurpil-aulkian doan emakumea 3 mota eta eskuinera begira
-👩🏼‍🫯‍👩🏻	emakumeak borrokan 3 mota eta 1–2 mota
-👩🏼‍🫯‍👩🏽	emakumeak borrokan 3 mota eta bitarteko azal-tonua
-👩🏼‍🫯‍👩🏾	emakumeak borrokan 3 mota eta 5 mota
-👩🏼‍🫯‍👩🏿	emakumeak borrokan 3 mota eta 6 mota
+👩🏼✈	emakume pilotua 3 mota
+👩🏼❤👨🏻	bihotza erdian duen bikotea emakumea gizona 3 mota eta 1–2 mota
+👩🏼❤👨🏼	bihotza erdian duen bikotea emakumea gizona eta 3 mota
+👩🏼❤👨🏽	bihotza erdian duen bikotea emakumea gizona 3 mota eta bitarteko azal-tonua
+👩🏼❤👨🏾	bihotza erdian duen bikotea emakumea gizona 3 mota eta 5 mota
+👩🏼❤👨🏿	bihotza erdian duen bikotea emakumea gizona 3 mota eta 6 mota
+👩🏼❤👩🏻	bihotza erdian duen bikotea emakumea emakumea 3 mota eta 1–2 mota
+👩🏼❤👩🏼	bihotza erdian duen bikotea emakumea emakumea eta 3 mota
+👩🏼❤👩🏽	bihotza erdian duen bikotea emakumea emakumea 3 mota eta bitarteko azal-tonua
+👩🏼❤👩🏾	bihotza erdian duen bikotea emakumea emakumea 3 mota eta 5 mota
+👩🏼❤👩🏿	bihotza erdian duen bikotea emakumea emakumea 3 mota eta 6 mota
+👩🏼❤💋👨🏻	musu emakumea gizona 3 mota eta 1–2 mota
+👩🏼❤💋👨🏼	musu emakumea gizona eta 3 mota
+👩🏼❤💋👨🏽	musu emakumea gizona 3 mota eta bitarteko azal-tonua
+👩🏼❤💋👨🏾	musu emakumea gizona 3 mota eta 5 mota
+👩🏼❤💋👨🏿	musu emakumea gizona 3 mota eta 6 mota
+👩🏼❤💋👩🏻	musu emakumea emakumea 3 mota eta 1–2 mota
+👩🏼❤💋👩🏼	musu emakumea emakumea eta 3 mota
+👩🏼❤💋👩🏽	musu emakumea emakumea 3 mota eta bitarteko azal-tonua
+👩🏼❤💋👩🏾	musu emakumea emakumea 3 mota eta 5 mota
+👩🏼❤💋👩🏿	musu emakumea emakumea 3 mota eta 6 mota
+👩🏼⚕	emakume sendagilea 3 mota
+👩🏼⚖	emakume epailea 3 mota
+👩🏼🌾	emakume nekazaria 3 mota
+👩🏼🍳	emakume sukaldaria 3 mota
+👩🏼🍼	emakumea bularra ematen 3 mota
+👩🏼🎓	neska ikaslea 3 mota
+👩🏼🎤	emakume abeslaria 3 mota
+👩🏼🎨	emakume artista 3 mota
+👩🏼🏫	emakume irakaslea 3 mota
+👩🏼🏭	fabrikako emakume langilea 3 mota
+👩🏼🐰👩🏻	emakumeak jendea untxi-belarriak jantzita 3 mota eta 1–2 mota
+👩🏼🐰👩🏽	emakumeak jendea untxi-belarriak jantzita 3 mota eta bitarteko azal-tonua
+👩🏼🐰👩🏾	emakumeak jendea untxi-belarriak jantzita 3 mota eta 5 mota
+👩🏼🐰👩🏿	emakumeak jendea untxi-belarriak jantzita 3 mota eta 6 mota
+👩🏼💻	emakume teknologialaria 3 mota
+👩🏼💼	emakume bulegaria 3 mota
+👩🏼🔧	emakume mekanikaria 3 mota
+👩🏼🔬	emakume zientzialaria 3 mota
+👩🏼🚀	emakume astronauta 3 mota
+👩🏼🚒	emakume suhiltzailea 3 mota
+👩🏼🤝👨🏻	gizon-emakumeak elkarri eskua ematen 3 mota eta 1–2 mota
+👩🏼🤝👨🏽	gizon-emakumeak elkarri eskua ematen 3 mota eta bitarteko azal-tonua
+👩🏼🤝👨🏾	gizon-emakumeak elkarri eskua ematen 3 mota eta 5 mota
+👩🏼🤝👨🏿	gizon-emakumeak elkarri eskua ematen 3 mota eta 6 mota
+👩🏼🤝👩🏻	bi emakume elkarri eskua ematen 3 mota eta 1–2 mota
+👩🏼🤝👩🏽	bi emakume elkarri eskua ematen 3 mota eta bitarteko azal-tonua
+👩🏼🤝👩🏾	bi emakume elkarri eskua ematen 3 mota eta 5 mota
+👩🏼🤝👩🏿	bi emakume elkarri eskua ematen 3 mota eta 6 mota
+👩🏼🦯	itsu-makila daraman emakumea 3 mota
+👩🏼🦯➡	itsu-makila daraman emakumea 3 mota eta eskuinera begira
+👩🏼🦰	emakumea 3 mota eta ilegorri
+👩🏼🦱	emakumea 3 mota eta ile kizkur
+👩🏼🦲	emakumea 3 mota eta burusoil
+👩🏼🦳	emakumea 3 mota eta ilezuri
+👩🏼🦼	gurpil-aulki motordunean doan emakumea 3 mota
+👩🏼🦼➡	gurpil-aulki motordunean doan emakumea 3 mota eta eskuinera begira
+👩🏼🦽	eskuzko gurpil-aulkian doan emakumea 3 mota
+👩🏼🦽➡	eskuzko gurpil-aulkian doan emakumea 3 mota eta eskuinera begira
+👩🏼🫯👩🏻	emakumeak borrokan 3 mota eta 1–2 mota
+👩🏼🫯👩🏽	emakumeak borrokan 3 mota eta bitarteko azal-tonua
+👩🏼🫯👩🏾	emakumeak borrokan 3 mota eta 5 mota
+👩🏼🫯👩🏿	emakumeak borrokan 3 mota eta 6 mota
 👩🏽	emakumea bitarteko azal-tonua
-👩🏽‍✈	emakume pilotua bitarteko azal-tonua
-👩🏽‍❤‍👨🏻	bihotza erdian duen bikotea emakumea gizona bitarteko azal-tonua eta 1–2 mota
-👩🏽‍❤‍👨🏼	bihotza erdian duen bikotea emakumea gizona bitarteko azal-tonua eta 3 mota
-👩🏽‍❤‍👨🏽	bihotza erdian duen bikotea emakumea gizona eta bitarteko azal-tonua
-👩🏽‍❤‍👨🏾	bihotza erdian duen bikotea emakumea gizona bitarteko azal-tonua eta 5 mota
-👩🏽‍❤‍👨🏿	bihotza erdian duen bikotea emakumea gizona bitarteko azal-tonua eta 6 mota
-👩🏽‍❤‍👩🏻	bihotza erdian duen bikotea emakumea emakumea bitarteko azal-tonua eta 1–2 mota
-👩🏽‍❤‍👩🏼	bihotza erdian duen bikotea emakumea emakumea bitarteko azal-tonua eta 3 mota
-👩🏽‍❤‍👩🏽	bihotza erdian duen bikotea emakumea emakumea eta bitarteko azal-tonua
-👩🏽‍❤‍👩🏾	bihotza erdian duen bikotea emakumea emakumea bitarteko azal-tonua eta 5 mota
-👩🏽‍❤‍👩🏿	bihotza erdian duen bikotea emakumea emakumea bitarteko azal-tonua eta 6 mota
-👩🏽‍❤‍💋‍👨🏻	musu emakumea gizona bitarteko azal-tonua eta 1–2 mota
-👩🏽‍❤‍💋‍👨🏼	musu emakumea gizona bitarteko azal-tonua eta 3 mota
-👩🏽‍❤‍💋‍👨🏽	musu emakumea gizona eta bitarteko azal-tonua
-👩🏽‍❤‍💋‍👨🏾	musu emakumea gizona bitarteko azal-tonua eta 5 mota
-👩🏽‍❤‍💋‍👨🏿	musu emakumea gizona bitarteko azal-tonua eta 6 mota
-👩🏽‍❤‍💋‍👩🏻	musu emakumea emakumea bitarteko azal-tonua eta 1–2 mota
-👩🏽‍❤‍💋‍👩🏼	musu emakumea emakumea bitarteko azal-tonua eta 3 mota
-👩🏽‍❤‍💋‍👩🏽	musu emakumea emakumea eta bitarteko azal-tonua
-👩🏽‍❤‍💋‍👩🏾	musu emakumea emakumea bitarteko azal-tonua eta 5 mota
-👩🏽‍❤‍💋‍👩🏿	musu emakumea emakumea bitarteko azal-tonua eta 6 mota
-👩🏽‍⚕	emakume sendagilea bitarteko azal-tonua
-👩🏽‍⚖	emakume epailea bitarteko azal-tonua
-👩🏽‍🌾	emakume nekazaria bitarteko azal-tonua
-👩🏽‍🍳	emakume sukaldaria bitarteko azal-tonua
-👩🏽‍🍼	emakumea bularra ematen bitarteko azal-tonua
-👩🏽‍🎓	neska ikaslea bitarteko azal-tonua
-👩🏽‍🎤	emakume abeslaria bitarteko azal-tonua
-👩🏽‍🎨	emakume artista bitarteko azal-tonua
-👩🏽‍🏫	emakume irakaslea bitarteko azal-tonua
-👩🏽‍🏭	fabrikako emakume langilea bitarteko azal-tonua
-👩🏽‍🐰‍👩🏻	emakumeak jendea untxi-belarriak jantzita bitarteko azal-tonua eta 1–2 mota
-👩🏽‍🐰‍👩🏼	emakumeak jendea untxi-belarriak jantzita bitarteko azal-tonua eta 3 mota
-👩🏽‍🐰‍👩🏾	emakumeak jendea untxi-belarriak jantzita bitarteko azal-tonua eta 5 mota
-👩🏽‍🐰‍👩🏿	emakumeak jendea untxi-belarriak jantzita bitarteko azal-tonua eta 6 mota
-👩🏽‍💻	emakume teknologialaria bitarteko azal-tonua
-👩🏽‍💼	emakume bulegaria bitarteko azal-tonua
-👩🏽‍🔧	emakume mekanikaria bitarteko azal-tonua
-👩🏽‍🔬	emakume zientzialaria bitarteko azal-tonua
-👩🏽‍🚀	emakume astronauta bitarteko azal-tonua
-👩🏽‍🚒	emakume suhiltzailea bitarteko azal-tonua
-👩🏽‍🤝‍👨🏻	gizon-emakumeak elkarri eskua ematen bitarteko azal-tonua eta 1–2 mota
-👩🏽‍🤝‍👨🏼	gizon-emakumeak elkarri eskua ematen bitarteko azal-tonua eta 3 mota
-👩🏽‍🤝‍👨🏾	gizon-emakumeak elkarri eskua ematen bitarteko azal-tonua eta 5 mota
-👩🏽‍🤝‍👨🏿	gizon-emakumeak elkarri eskua ematen bitarteko azal-tonua eta 6 mota
-👩🏽‍🤝‍👩🏻	bi emakume elkarri eskua ematen bitarteko azal-tonua eta 1–2 mota
-👩🏽‍🤝‍👩🏼	bi emakume elkarri eskua ematen bitarteko azal-tonua eta 3 mota
-👩🏽‍🤝‍👩🏾	bi emakume elkarri eskua ematen bitarteko azal-tonua eta 5 mota
-👩🏽‍🤝‍👩🏿	bi emakume elkarri eskua ematen bitarteko azal-tonua eta 6 mota
-👩🏽‍🦯	itsu-makila daraman emakumea bitarteko azal-tonua
-👩🏽‍🦯‍➡	itsu-makila daraman emakumea bitarteko azal-tonua eta eskuinera begira
-👩🏽‍🦰	emakumea bitarteko azal-tonua eta ilegorri
-👩🏽‍🦱	emakumea bitarteko azal-tonua eta ile kizkur
-👩🏽‍🦲	emakumea bitarteko azal-tonua eta burusoil
-👩🏽‍🦳	emakumea bitarteko azal-tonua eta ilezuri
-👩🏽‍🦼	gurpil-aulki motordunean doan emakumea bitarteko azal-tonua
-👩🏽‍🦼‍➡	gurpil-aulki motordunean doan emakumea bitarteko azal-tonua eta eskuinera begira
-👩🏽‍🦽	eskuzko gurpil-aulkian doan emakumea bitarteko azal-tonua
-👩🏽‍🦽‍➡	eskuzko gurpil-aulkian doan emakumea bitarteko azal-tonua eta eskuinera begira
-👩🏽‍🫯‍👩🏻	emakumeak borrokan bitarteko azal-tonua eta 1–2 mota
-👩🏽‍🫯‍👩🏼	emakumeak borrokan bitarteko azal-tonua eta 3 mota
-👩🏽‍🫯‍👩🏾	emakumeak borrokan bitarteko azal-tonua eta 5 mota
-👩🏽‍🫯‍👩🏿	emakumeak borrokan bitarteko azal-tonua eta 6 mota
+👩🏽✈	emakume pilotua bitarteko azal-tonua
+👩🏽❤👨🏻	bihotza erdian duen bikotea emakumea gizona bitarteko azal-tonua eta 1–2 mota
+👩🏽❤👨🏼	bihotza erdian duen bikotea emakumea gizona bitarteko azal-tonua eta 3 mota
+👩🏽❤👨🏽	bihotza erdian duen bikotea emakumea gizona eta bitarteko azal-tonua
+👩🏽❤👨🏾	bihotza erdian duen bikotea emakumea gizona bitarteko azal-tonua eta 5 mota
+👩🏽❤👨🏿	bihotza erdian duen bikotea emakumea gizona bitarteko azal-tonua eta 6 mota
+👩🏽❤👩🏻	bihotza erdian duen bikotea emakumea emakumea bitarteko azal-tonua eta 1–2 mota
+👩🏽❤👩🏼	bihotza erdian duen bikotea emakumea emakumea bitarteko azal-tonua eta 3 mota
+👩🏽❤👩🏽	bihotza erdian duen bikotea emakumea emakumea eta bitarteko azal-tonua
+👩🏽❤👩🏾	bihotza erdian duen bikotea emakumea emakumea bitarteko azal-tonua eta 5 mota
+👩🏽❤👩🏿	bihotza erdian duen bikotea emakumea emakumea bitarteko azal-tonua eta 6 mota
+👩🏽❤💋👨🏻	musu emakumea gizona bitarteko azal-tonua eta 1–2 mota
+👩🏽❤💋👨🏼	musu emakumea gizona bitarteko azal-tonua eta 3 mota
+👩🏽❤💋👨🏽	musu emakumea gizona eta bitarteko azal-tonua
+👩🏽❤💋👨🏾	musu emakumea gizona bitarteko azal-tonua eta 5 mota
+👩🏽❤💋👨🏿	musu emakumea gizona bitarteko azal-tonua eta 6 mota
+👩🏽❤💋👩🏻	musu emakumea emakumea bitarteko azal-tonua eta 1–2 mota
+👩🏽❤💋👩🏼	musu emakumea emakumea bitarteko azal-tonua eta 3 mota
+👩🏽❤💋👩🏽	musu emakumea emakumea eta bitarteko azal-tonua
+👩🏽❤💋👩🏾	musu emakumea emakumea bitarteko azal-tonua eta 5 mota
+👩🏽❤💋👩🏿	musu emakumea emakumea bitarteko azal-tonua eta 6 mota
+👩🏽⚕	emakume sendagilea bitarteko azal-tonua
+👩🏽⚖	emakume epailea bitarteko azal-tonua
+👩🏽🌾	emakume nekazaria bitarteko azal-tonua
+👩🏽🍳	emakume sukaldaria bitarteko azal-tonua
+👩🏽🍼	emakumea bularra ematen bitarteko azal-tonua
+👩🏽🎓	neska ikaslea bitarteko azal-tonua
+👩🏽🎤	emakume abeslaria bitarteko azal-tonua
+👩🏽🎨	emakume artista bitarteko azal-tonua
+👩🏽🏫	emakume irakaslea bitarteko azal-tonua
+👩🏽🏭	fabrikako emakume langilea bitarteko azal-tonua
+👩🏽🐰👩🏻	emakumeak jendea untxi-belarriak jantzita bitarteko azal-tonua eta 1–2 mota
+👩🏽🐰👩🏼	emakumeak jendea untxi-belarriak jantzita bitarteko azal-tonua eta 3 mota
+👩🏽🐰👩🏾	emakumeak jendea untxi-belarriak jantzita bitarteko azal-tonua eta 5 mota
+👩🏽🐰👩🏿	emakumeak jendea untxi-belarriak jantzita bitarteko azal-tonua eta 6 mota
+👩🏽💻	emakume teknologialaria bitarteko azal-tonua
+👩🏽💼	emakume bulegaria bitarteko azal-tonua
+👩🏽🔧	emakume mekanikaria bitarteko azal-tonua
+👩🏽🔬	emakume zientzialaria bitarteko azal-tonua
+👩🏽🚀	emakume astronauta bitarteko azal-tonua
+👩🏽🚒	emakume suhiltzailea bitarteko azal-tonua
+👩🏽🤝👨🏻	gizon-emakumeak elkarri eskua ematen bitarteko azal-tonua eta 1–2 mota
+👩🏽🤝👨🏼	gizon-emakumeak elkarri eskua ematen bitarteko azal-tonua eta 3 mota
+👩🏽🤝👨🏾	gizon-emakumeak elkarri eskua ematen bitarteko azal-tonua eta 5 mota
+👩🏽🤝👨🏿	gizon-emakumeak elkarri eskua ematen bitarteko azal-tonua eta 6 mota
+👩🏽🤝👩🏻	bi emakume elkarri eskua ematen bitarteko azal-tonua eta 1–2 mota
+👩🏽🤝👩🏼	bi emakume elkarri eskua ematen bitarteko azal-tonua eta 3 mota
+👩🏽🤝👩🏾	bi emakume elkarri eskua ematen bitarteko azal-tonua eta 5 mota
+👩🏽🤝👩🏿	bi emakume elkarri eskua ematen bitarteko azal-tonua eta 6 mota
+👩🏽🦯	itsu-makila daraman emakumea bitarteko azal-tonua
+👩🏽🦯➡	itsu-makila daraman emakumea bitarteko azal-tonua eta eskuinera begira
+👩🏽🦰	emakumea bitarteko azal-tonua eta ilegorri
+👩🏽🦱	emakumea bitarteko azal-tonua eta ile kizkur
+👩🏽🦲	emakumea bitarteko azal-tonua eta burusoil
+👩🏽🦳	emakumea bitarteko azal-tonua eta ilezuri
+👩🏽🦼	gurpil-aulki motordunean doan emakumea bitarteko azal-tonua
+👩🏽🦼➡	gurpil-aulki motordunean doan emakumea bitarteko azal-tonua eta eskuinera begira
+👩🏽🦽	eskuzko gurpil-aulkian doan emakumea bitarteko azal-tonua
+👩🏽🦽➡	eskuzko gurpil-aulkian doan emakumea bitarteko azal-tonua eta eskuinera begira
+👩🏽🫯👩🏻	emakumeak borrokan bitarteko azal-tonua eta 1–2 mota
+👩🏽🫯👩🏼	emakumeak borrokan bitarteko azal-tonua eta 3 mota
+👩🏽🫯👩🏾	emakumeak borrokan bitarteko azal-tonua eta 5 mota
+👩🏽🫯👩🏿	emakumeak borrokan bitarteko azal-tonua eta 6 mota
 👩🏾	emakumea 5 mota
-👩🏾‍✈	emakume pilotua 5 mota
-👩🏾‍❤‍👨🏻	bihotza erdian duen bikotea emakumea gizona 5 mota eta 1–2 mota
-👩🏾‍❤‍👨🏼	bihotza erdian duen bikotea emakumea gizona 5 mota eta 3 mota
-👩🏾‍❤‍👨🏽	bihotza erdian duen bikotea emakumea gizona 5 mota eta bitarteko azal-tonua
-👩🏾‍❤‍👨🏾	bihotza erdian duen bikotea emakumea gizona eta 5 mota
-👩🏾‍❤‍👨🏿	bihotza erdian duen bikotea emakumea gizona 5 mota eta 6 mota
-👩🏾‍❤‍👩🏻	bihotza erdian duen bikotea emakumea emakumea 5 mota eta 1–2 mota
-👩🏾‍❤‍👩🏼	bihotza erdian duen bikotea emakumea emakumea 5 mota eta 3 mota
-👩🏾‍❤‍👩🏽	bihotza erdian duen bikotea emakumea emakumea 5 mota eta bitarteko azal-tonua
-👩🏾‍❤‍👩🏾	bihotza erdian duen bikotea emakumea emakumea eta 5 mota
-👩🏾‍❤‍👩🏿	bihotza erdian duen bikotea emakumea emakumea 5 mota eta 6 mota
-👩🏾‍❤‍💋‍👨🏻	musu emakumea gizona 5 mota eta 1–2 mota
-👩🏾‍❤‍💋‍👨🏼	musu emakumea gizona 5 mota eta 3 mota
-👩🏾‍❤‍💋‍👨🏽	musu emakumea gizona 5 mota eta bitarteko azal-tonua
-👩🏾‍❤‍💋‍👨🏾	musu emakumea gizona eta 5 mota
-👩🏾‍❤‍💋‍👨🏿	musu emakumea gizona 5 mota eta 6 mota
-👩🏾‍❤‍💋‍👩🏻	musu emakumea emakumea 5 mota eta 1–2 mota
-👩🏾‍❤‍💋‍👩🏼	musu emakumea emakumea 5 mota eta 3 mota
-👩🏾‍❤‍💋‍👩🏽	musu emakumea emakumea 5 mota eta bitarteko azal-tonua
-👩🏾‍❤‍💋‍👩🏾	musu emakumea emakumea eta 5 mota
-👩🏾‍❤‍💋‍👩🏿	musu emakumea emakumea 5 mota eta 6 mota
-👩🏾‍⚕	emakume sendagilea 5 mota
-👩🏾‍⚖	emakume epailea 5 mota
-👩🏾‍🌾	emakume nekazaria 5 mota
-👩🏾‍🍳	emakume sukaldaria 5 mota
-👩🏾‍🍼	emakumea bularra ematen 5 mota
-👩🏾‍🎓	neska ikaslea 5 mota
-👩🏾‍🎤	emakume abeslaria 5 mota
-👩🏾‍🎨	emakume artista 5 mota
-👩🏾‍🏫	emakume irakaslea 5 mota
-👩🏾‍🏭	fabrikako emakume langilea 5 mota
-👩🏾‍🐰‍👩🏻	emakumeak jendea untxi-belarriak jantzita 5 mota eta 1–2 mota
-👩🏾‍🐰‍👩🏼	emakumeak jendea untxi-belarriak jantzita 5 mota eta 3 mota
-👩🏾‍🐰‍👩🏽	emakumeak jendea untxi-belarriak jantzita 5 mota eta bitarteko azal-tonua
-👩🏾‍🐰‍👩🏿	emakumeak jendea untxi-belarriak jantzita 5 mota eta 6 mota
-👩🏾‍💻	emakume teknologialaria 5 mota
-👩🏾‍💼	emakume bulegaria 5 mota
-👩🏾‍🔧	emakume mekanikaria 5 mota
-👩🏾‍🔬	emakume zientzialaria 5 mota
-👩🏾‍🚀	emakume astronauta 5 mota
-👩🏾‍🚒	emakume suhiltzailea 5 mota
-👩🏾‍🤝‍👨🏻	gizon-emakumeak elkarri eskua ematen 5 mota eta 1–2 mota
-👩🏾‍🤝‍👨🏼	gizon-emakumeak elkarri eskua ematen 5 mota eta 3 mota
-👩🏾‍🤝‍👨🏽	gizon-emakumeak elkarri eskua ematen 5 mota eta bitarteko azal-tonua
-👩🏾‍🤝‍👨🏿	gizon-emakumeak elkarri eskua ematen 5 mota eta 6 mota
-👩🏾‍🤝‍👩🏻	bi emakume elkarri eskua ematen 5 mota eta 1–2 mota
-👩🏾‍🤝‍👩🏼	bi emakume elkarri eskua ematen 5 mota eta 3 mota
-👩🏾‍🤝‍👩🏽	bi emakume elkarri eskua ematen 5 mota eta bitarteko azal-tonua
-👩🏾‍🤝‍👩🏿	bi emakume elkarri eskua ematen 5 mota eta 6 mota
-👩🏾‍🦯	itsu-makila daraman emakumea 5 mota
-👩🏾‍🦯‍➡	itsu-makila daraman emakumea 5 mota eta eskuinera begira
-👩🏾‍🦰	emakumea 5 mota eta ilegorri
-👩🏾‍🦱	emakumea 5 mota eta ile kizkur
-👩🏾‍🦲	emakumea 5 mota eta burusoil
-👩🏾‍🦳	emakumea 5 mota eta ilezuri
-👩🏾‍🦼	gurpil-aulki motordunean doan emakumea 5 mota
-👩🏾‍🦼‍➡	gurpil-aulki motordunean doan emakumea 5 mota eta eskuinera begira
-👩🏾‍🦽	eskuzko gurpil-aulkian doan emakumea 5 mota
-👩🏾‍🦽‍➡	eskuzko gurpil-aulkian doan emakumea 5 mota eta eskuinera begira
-👩🏾‍🫯‍👩🏻	emakumeak borrokan 5 mota eta 1–2 mota
-👩🏾‍🫯‍👩🏼	emakumeak borrokan 5 mota eta 3 mota
-👩🏾‍🫯‍👩🏽	emakumeak borrokan 5 mota eta bitarteko azal-tonua
-👩🏾‍🫯‍👩🏿	emakumeak borrokan 5 mota eta 6 mota
+👩🏾✈	emakume pilotua 5 mota
+👩🏾❤👨🏻	bihotza erdian duen bikotea emakumea gizona 5 mota eta 1–2 mota
+👩🏾❤👨🏼	bihotza erdian duen bikotea emakumea gizona 5 mota eta 3 mota
+👩🏾❤👨🏽	bihotza erdian duen bikotea emakumea gizona 5 mota eta bitarteko azal-tonua
+👩🏾❤👨🏾	bihotza erdian duen bikotea emakumea gizona eta 5 mota
+👩🏾❤👨🏿	bihotza erdian duen bikotea emakumea gizona 5 mota eta 6 mota
+👩🏾❤👩🏻	bihotza erdian duen bikotea emakumea emakumea 5 mota eta 1–2 mota
+👩🏾❤👩🏼	bihotza erdian duen bikotea emakumea emakumea 5 mota eta 3 mota
+👩🏾❤👩🏽	bihotza erdian duen bikotea emakumea emakumea 5 mota eta bitarteko azal-tonua
+👩🏾❤👩🏾	bihotza erdian duen bikotea emakumea emakumea eta 5 mota
+👩🏾❤👩🏿	bihotza erdian duen bikotea emakumea emakumea 5 mota eta 6 mota
+👩🏾❤💋👨🏻	musu emakumea gizona 5 mota eta 1–2 mota
+👩🏾❤💋👨🏼	musu emakumea gizona 5 mota eta 3 mota
+👩🏾❤💋👨🏽	musu emakumea gizona 5 mota eta bitarteko azal-tonua
+👩🏾❤💋👨🏾	musu emakumea gizona eta 5 mota
+👩🏾❤💋👨🏿	musu emakumea gizona 5 mota eta 6 mota
+👩🏾❤💋👩🏻	musu emakumea emakumea 5 mota eta 1–2 mota
+👩🏾❤💋👩🏼	musu emakumea emakumea 5 mota eta 3 mota
+👩🏾❤💋👩🏽	musu emakumea emakumea 5 mota eta bitarteko azal-tonua
+👩🏾❤💋👩🏾	musu emakumea emakumea eta 5 mota
+👩🏾❤💋👩🏿	musu emakumea emakumea 5 mota eta 6 mota
+👩🏾⚕	emakume sendagilea 5 mota
+👩🏾⚖	emakume epailea 5 mota
+👩🏾🌾	emakume nekazaria 5 mota
+👩🏾🍳	emakume sukaldaria 5 mota
+👩🏾🍼	emakumea bularra ematen 5 mota
+👩🏾🎓	neska ikaslea 5 mota
+👩🏾🎤	emakume abeslaria 5 mota
+👩🏾🎨	emakume artista 5 mota
+👩🏾🏫	emakume irakaslea 5 mota
+👩🏾🏭	fabrikako emakume langilea 5 mota
+👩🏾🐰👩🏻	emakumeak jendea untxi-belarriak jantzita 5 mota eta 1–2 mota
+👩🏾🐰👩🏼	emakumeak jendea untxi-belarriak jantzita 5 mota eta 3 mota
+👩🏾🐰👩🏽	emakumeak jendea untxi-belarriak jantzita 5 mota eta bitarteko azal-tonua
+👩🏾🐰👩🏿	emakumeak jendea untxi-belarriak jantzita 5 mota eta 6 mota
+👩🏾💻	emakume teknologialaria 5 mota
+👩🏾💼	emakume bulegaria 5 mota
+👩🏾🔧	emakume mekanikaria 5 mota
+👩🏾🔬	emakume zientzialaria 5 mota
+👩🏾🚀	emakume astronauta 5 mota
+👩🏾🚒	emakume suhiltzailea 5 mota
+👩🏾🤝👨🏻	gizon-emakumeak elkarri eskua ematen 5 mota eta 1–2 mota
+👩🏾🤝👨🏼	gizon-emakumeak elkarri eskua ematen 5 mota eta 3 mota
+👩🏾🤝👨🏽	gizon-emakumeak elkarri eskua ematen 5 mota eta bitarteko azal-tonua
+👩🏾🤝👨🏿	gizon-emakumeak elkarri eskua ematen 5 mota eta 6 mota
+👩🏾🤝👩🏻	bi emakume elkarri eskua ematen 5 mota eta 1–2 mota
+👩🏾🤝👩🏼	bi emakume elkarri eskua ematen 5 mota eta 3 mota
+👩🏾🤝👩🏽	bi emakume elkarri eskua ematen 5 mota eta bitarteko azal-tonua
+👩🏾🤝👩🏿	bi emakume elkarri eskua ematen 5 mota eta 6 mota
+👩🏾🦯	itsu-makila daraman emakumea 5 mota
+👩🏾🦯➡	itsu-makila daraman emakumea 5 mota eta eskuinera begira
+👩🏾🦰	emakumea 5 mota eta ilegorri
+👩🏾🦱	emakumea 5 mota eta ile kizkur
+👩🏾🦲	emakumea 5 mota eta burusoil
+👩🏾🦳	emakumea 5 mota eta ilezuri
+👩🏾🦼	gurpil-aulki motordunean doan emakumea 5 mota
+👩🏾🦼➡	gurpil-aulki motordunean doan emakumea 5 mota eta eskuinera begira
+👩🏾🦽	eskuzko gurpil-aulkian doan emakumea 5 mota
+👩🏾🦽➡	eskuzko gurpil-aulkian doan emakumea 5 mota eta eskuinera begira
+👩🏾🫯👩🏻	emakumeak borrokan 5 mota eta 1–2 mota
+👩🏾🫯👩🏼	emakumeak borrokan 5 mota eta 3 mota
+👩🏾🫯👩🏽	emakumeak borrokan 5 mota eta bitarteko azal-tonua
+👩🏾🫯👩🏿	emakumeak borrokan 5 mota eta 6 mota
 👩🏿	emakumea 6 mota
-👩🏿‍✈	emakume pilotua 6 mota
-👩🏿‍❤‍👨🏻	bihotza erdian duen bikotea emakumea gizona 6 mota eta 1–2 mota
-👩🏿‍❤‍👨🏼	bihotza erdian duen bikotea emakumea gizona 6 mota eta 3 mota
-👩🏿‍❤‍👨🏽	bihotza erdian duen bikotea emakumea gizona 6 mota eta bitarteko azal-tonua
-👩🏿‍❤‍👨🏾	bihotza erdian duen bikotea emakumea gizona 6 mota eta 5 mota
-👩🏿‍❤‍👨🏿	bihotza erdian duen bikotea emakumea gizona eta 6 mota
-👩🏿‍❤‍👩🏻	bihotza erdian duen bikotea emakumea emakumea 6 mota eta 1–2 mota
-👩🏿‍❤‍👩🏼	bihotza erdian duen bikotea emakumea emakumea 6 mota eta 3 mota
-👩🏿‍❤‍👩🏽	bihotza erdian duen bikotea emakumea emakumea 6 mota eta bitarteko azal-tonua
-👩🏿‍❤‍👩🏾	bihotza erdian duen bikotea emakumea emakumea 6 mota eta 5 mota
-👩🏿‍❤‍👩🏿	bihotza erdian duen bikotea emakumea emakumea eta 6 mota
-👩🏿‍❤‍💋‍👨🏻	musu emakumea gizona 6 mota eta 1–2 mota
-👩🏿‍❤‍💋‍👨🏼	musu emakumea gizona 6 mota eta 3 mota
-👩🏿‍❤‍💋‍👨🏽	musu emakumea gizona 6 mota eta bitarteko azal-tonua
-👩🏿‍❤‍💋‍👨🏾	musu emakumea gizona 6 mota eta 5 mota
-👩🏿‍❤‍💋‍👨🏿	musu emakumea gizona eta 6 mota
-👩🏿‍❤‍💋‍👩🏻	musu emakumea emakumea 6 mota eta 1–2 mota
-👩🏿‍❤‍💋‍👩🏼	musu emakumea emakumea 6 mota eta 3 mota
-👩🏿‍❤‍💋‍👩🏽	musu emakumea emakumea 6 mota eta bitarteko azal-tonua
-👩🏿‍❤‍💋‍👩🏾	musu emakumea emakumea 6 mota eta 5 mota
-👩🏿‍❤‍💋‍👩🏿	musu emakumea emakumea eta 6 mota
-👩🏿‍⚕	emakume sendagilea 6 mota
-👩🏿‍⚖	emakume epailea 6 mota
-👩🏿‍🌾	emakume nekazaria 6 mota
-👩🏿‍🍳	emakume sukaldaria 6 mota
-👩🏿‍🍼	emakumea bularra ematen 6 mota
-👩🏿‍🎓	neska ikaslea 6 mota
-👩🏿‍🎤	emakume abeslaria 6 mota
-👩🏿‍🎨	emakume artista 6 mota
-👩🏿‍🏫	emakume irakaslea 6 mota
-👩🏿‍🏭	fabrikako emakume langilea 6 mota
-👩🏿‍🐰‍👩🏻	emakumeak jendea untxi-belarriak jantzita 6 mota eta 1–2 mota
-👩🏿‍🐰‍👩🏼	emakumeak jendea untxi-belarriak jantzita 6 mota eta 3 mota
-👩🏿‍🐰‍👩🏽	emakumeak jendea untxi-belarriak jantzita 6 mota eta bitarteko azal-tonua
-👩🏿‍🐰‍👩🏾	emakumeak jendea untxi-belarriak jantzita 6 mota eta 5 mota
-👩🏿‍💻	emakume teknologialaria 6 mota
-👩🏿‍💼	emakume bulegaria 6 mota
-👩🏿‍🔧	emakume mekanikaria 6 mota
-👩🏿‍🔬	emakume zientzialaria 6 mota
-👩🏿‍🚀	emakume astronauta 6 mota
-👩🏿‍🚒	emakume suhiltzailea 6 mota
-👩🏿‍🤝‍👨🏻	gizon-emakumeak elkarri eskua ematen 6 mota eta 1–2 mota
-👩🏿‍🤝‍👨🏼	gizon-emakumeak elkarri eskua ematen 6 mota eta 3 mota
-👩🏿‍🤝‍👨🏽	gizon-emakumeak elkarri eskua ematen 6 mota eta bitarteko azal-tonua
-👩🏿‍🤝‍👨🏾	gizon-emakumeak elkarri eskua ematen 6 mota eta 5 mota
-👩🏿‍🤝‍👩🏻	bi emakume elkarri eskua ematen 6 mota eta 1–2 mota
-👩🏿‍🤝‍👩🏼	bi emakume elkarri eskua ematen 6 mota eta 3 mota
-👩🏿‍🤝‍👩🏽	bi emakume elkarri eskua ematen 6 mota eta bitarteko azal-tonua
-👩🏿‍🤝‍👩🏾	bi emakume elkarri eskua ematen 6 mota eta 5 mota
-👩🏿‍🦯	itsu-makila daraman emakumea 6 mota
-👩🏿‍🦯‍➡	itsu-makila daraman emakumea 6 mota eta eskuinera begira
-👩🏿‍🦰	emakumea 6 mota eta ilegorri
-👩🏿‍🦱	emakumea 6 mota eta ile kizkur
-👩🏿‍🦲	emakumea 6 mota eta burusoil
-👩🏿‍🦳	emakumea 6 mota eta ilezuri
-👩🏿‍🦼	gurpil-aulki motordunean doan emakumea 6 mota
-👩🏿‍🦼‍➡	gurpil-aulki motordunean doan emakumea 6 mota eta eskuinera begira
-👩🏿‍🦽	eskuzko gurpil-aulkian doan emakumea 6 mota
-👩🏿‍🦽‍➡	eskuzko gurpil-aulkian doan emakumea 6 mota eta eskuinera begira
-👩🏿‍🫯‍👩🏻	emakumeak borrokan 6 mota eta 1–2 mota
-👩🏿‍🫯‍👩🏼	emakumeak borrokan 6 mota eta 3 mota
-👩🏿‍🫯‍👩🏽	emakumeak borrokan 6 mota eta bitarteko azal-tonua
-👩🏿‍🫯‍👩🏾	emakumeak borrokan 6 mota eta 5 mota
-👩‍👦	familia emakumea eta mutila
-👩‍👦‍👦	familia emakumea mutila eta mutila
-👩‍👧	familia emakumea eta neska
-👩‍👧‍👦	familia emakumea neska eta mutila
-👩‍👧‍👧	familia emakumea neska eta neska
-👩‍👩‍👦	familia emakumea emakumea eta mutila
-👩‍👩‍👦‍👦	familia emakumea emakumea mutila eta mutila
-👩‍👩‍👧	familia emakumea emakumea eta neska
-👩‍👩‍👧‍👦	familia emakumea emakumea neska eta mutila
-👩‍👩‍👧‍👧	familia emakumea emakumea neska eta neska
-👩‍💻	emakume teknologialaria
-👩‍💼	emakume bulegaria
-👩‍🔧	emakume mekanikaria
-👩‍🔬	emakume zientzialaria
-👩‍🚀	emakume astronauta
-👩‍🚒	emakume suhiltzailea
-👩‍🦯	itsu-makila daraman emakumea
-👩‍🦯‍➡	itsu-makila daraman emakumea eskuinera begira
-👩‍🦰	emakumea ilegorri
-👩‍🦱	emakumea ile kizkur
-👩‍🦲	emakumea burusoil
-👩‍🦳	emakumea ilezuri
-👩‍🦼	gurpil-aulki motordunean doan emakumea
-👩‍🦼‍➡	gurpil-aulki motordunean doan emakumea eskuinera begira
-👩‍🦽	eskuzko gurpil-aulkian doan emakumea
-👩‍🦽‍➡	eskuzko gurpil-aulkian doan emakumea eskuinera begira
+👩🏿✈	emakume pilotua 6 mota
+👩🏿❤👨🏻	bihotza erdian duen bikotea emakumea gizona 6 mota eta 1–2 mota
+👩🏿❤👨🏼	bihotza erdian duen bikotea emakumea gizona 6 mota eta 3 mota
+👩🏿❤👨🏽	bihotza erdian duen bikotea emakumea gizona 6 mota eta bitarteko azal-tonua
+👩🏿❤👨🏾	bihotza erdian duen bikotea emakumea gizona 6 mota eta 5 mota
+👩🏿❤👨🏿	bihotza erdian duen bikotea emakumea gizona eta 6 mota
+👩🏿❤👩🏻	bihotza erdian duen bikotea emakumea emakumea 6 mota eta 1–2 mota
+👩🏿❤👩🏼	bihotza erdian duen bikotea emakumea emakumea 6 mota eta 3 mota
+👩🏿❤👩🏽	bihotza erdian duen bikotea emakumea emakumea 6 mota eta bitarteko azal-tonua
+👩🏿❤👩🏾	bihotza erdian duen bikotea emakumea emakumea 6 mota eta 5 mota
+👩🏿❤👩🏿	bihotza erdian duen bikotea emakumea emakumea eta 6 mota
+👩🏿❤💋👨🏻	musu emakumea gizona 6 mota eta 1–2 mota
+👩🏿❤💋👨🏼	musu emakumea gizona 6 mota eta 3 mota
+👩🏿❤💋👨🏽	musu emakumea gizona 6 mota eta bitarteko azal-tonua
+👩🏿❤💋👨🏾	musu emakumea gizona 6 mota eta 5 mota
+👩🏿❤💋👨🏿	musu emakumea gizona eta 6 mota
+👩🏿❤💋👩🏻	musu emakumea emakumea 6 mota eta 1–2 mota
+👩🏿❤💋👩🏼	musu emakumea emakumea 6 mota eta 3 mota
+👩🏿❤💋👩🏽	musu emakumea emakumea 6 mota eta bitarteko azal-tonua
+👩🏿❤💋👩🏾	musu emakumea emakumea 6 mota eta 5 mota
+👩🏿❤💋👩🏿	musu emakumea emakumea eta 6 mota
+👩🏿⚕	emakume sendagilea 6 mota
+👩🏿⚖	emakume epailea 6 mota
+👩🏿🌾	emakume nekazaria 6 mota
+👩🏿🍳	emakume sukaldaria 6 mota
+👩🏿🍼	emakumea bularra ematen 6 mota
+👩🏿🎓	neska ikaslea 6 mota
+👩🏿🎤	emakume abeslaria 6 mota
+👩🏿🎨	emakume artista 6 mota
+👩🏿🏫	emakume irakaslea 6 mota
+👩🏿🏭	fabrikako emakume langilea 6 mota
+👩🏿🐰👩🏻	emakumeak jendea untxi-belarriak jantzita 6 mota eta 1–2 mota
+👩🏿🐰👩🏼	emakumeak jendea untxi-belarriak jantzita 6 mota eta 3 mota
+👩🏿🐰👩🏽	emakumeak jendea untxi-belarriak jantzita 6 mota eta bitarteko azal-tonua
+👩🏿🐰👩🏾	emakumeak jendea untxi-belarriak jantzita 6 mota eta 5 mota
+👩🏿💻	emakume teknologialaria 6 mota
+👩🏿💼	emakume bulegaria 6 mota
+👩🏿🔧	emakume mekanikaria 6 mota
+👩🏿🔬	emakume zientzialaria 6 mota
+👩🏿🚀	emakume astronauta 6 mota
+👩🏿🚒	emakume suhiltzailea 6 mota
+👩🏿🤝👨🏻	gizon-emakumeak elkarri eskua ematen 6 mota eta 1–2 mota
+👩🏿🤝👨🏼	gizon-emakumeak elkarri eskua ematen 6 mota eta 3 mota
+👩🏿🤝👨🏽	gizon-emakumeak elkarri eskua ematen 6 mota eta bitarteko azal-tonua
+👩🏿🤝👨🏾	gizon-emakumeak elkarri eskua ematen 6 mota eta 5 mota
+👩🏿🤝👩🏻	bi emakume elkarri eskua ematen 6 mota eta 1–2 mota
+👩🏿🤝👩🏼	bi emakume elkarri eskua ematen 6 mota eta 3 mota
+👩🏿🤝👩🏽	bi emakume elkarri eskua ematen 6 mota eta bitarteko azal-tonua
+👩🏿🤝👩🏾	bi emakume elkarri eskua ematen 6 mota eta 5 mota
+👩🏿🦯	itsu-makila daraman emakumea 6 mota
+👩🏿🦯➡	itsu-makila daraman emakumea 6 mota eta eskuinera begira
+👩🏿🦰	emakumea 6 mota eta ilegorri
+👩🏿🦱	emakumea 6 mota eta ile kizkur
+👩🏿🦲	emakumea 6 mota eta burusoil
+👩🏿🦳	emakumea 6 mota eta ilezuri
+👩🏿🦼	gurpil-aulki motordunean doan emakumea 6 mota
+👩🏿🦼➡	gurpil-aulki motordunean doan emakumea 6 mota eta eskuinera begira
+👩🏿🦽	eskuzko gurpil-aulkian doan emakumea 6 mota
+👩🏿🦽➡	eskuzko gurpil-aulkian doan emakumea 6 mota eta eskuinera begira
+👩🏿🫯👩🏻	emakumeak borrokan 6 mota eta 1–2 mota
+👩🏿🫯👩🏼	emakumeak borrokan 6 mota eta 3 mota
+👩🏿🫯👩🏽	emakumeak borrokan 6 mota eta bitarteko azal-tonua
+👩🏿🫯👩🏾	emakumeak borrokan 6 mota eta 5 mota
+👩👦	familia emakumea eta mutila
+👩👦👦	familia emakumea mutila eta mutila
+👩👧	familia emakumea eta neska
+👩👧👦	familia emakumea neska eta mutila
+👩👧👧	familia emakumea neska eta neska
+👩👩👦	familia emakumea emakumea eta mutila
+👩👩👦👦	familia emakumea emakumea mutila eta mutila
+👩👩👧	familia emakumea emakumea eta neska
+👩👩👧👦	familia emakumea emakumea neska eta mutila
+👩👩👧👧	familia emakumea emakumea neska eta neska
+👩💻	emakume teknologialaria
+👩💼	emakume bulegaria
+👩🔧	emakume mekanikaria
+👩🔬	emakume zientzialaria
+👩🚀	emakume astronauta
+👩🚒	emakume suhiltzailea
+👩🦯	itsu-makila daraman emakumea
+👩🦯➡	itsu-makila daraman emakumea eskuinera begira
+👩🦰	emakumea ilegorri
+👩🦱	emakumea ile kizkur
+👩🦲	emakumea burusoil
+👩🦳	emakumea ilezuri
+👩🦼	gurpil-aulki motordunean doan emakumea
+👩🦼➡	gurpil-aulki motordunean doan emakumea eskuinera begira
+👩🦽	eskuzko gurpil-aulkian doan emakumea
+👩🦽➡	eskuzko gurpil-aulkian doan emakumea eskuinera begira
 👪	familia
 👫	gizon-emakumeak elkarri eskua ematen
 👫🏻	gizon-emakumeak elkarri eskua ematen 1–2 mota
@@ -2007,77 +2008,77 @@ $textwords
 👭🏾	bi emakume elkarri eskua ematen 5 mota
 👭🏿	bi emakume elkarri eskua ematen 6 mota
 👮	polizia
-👮‍♀	emakume polizia
-👮‍♂	gizon polizia
+👮♀	emakume polizia
+👮♂	gizon polizia
 👮🏻	polizia 1–2 mota
-👮🏻‍♀	emakume polizia 1–2 mota
-👮🏻‍♂	gizon polizia 1–2 mota
+👮🏻♀	emakume polizia 1–2 mota
+👮🏻♂	gizon polizia 1–2 mota
 👮🏼	polizia 3 mota
-👮🏼‍♀	emakume polizia 3 mota
-👮🏼‍♂	gizon polizia 3 mota
+👮🏼♀	emakume polizia 3 mota
+👮🏼♂	gizon polizia 3 mota
 👮🏽	polizia bitarteko azal-tonua
-👮🏽‍♀	emakume polizia bitarteko azal-tonua
-👮🏽‍♂	gizon polizia bitarteko azal-tonua
+👮🏽♀	emakume polizia bitarteko azal-tonua
+👮🏽♂	gizon polizia bitarteko azal-tonua
 👮🏾	polizia 5 mota
-👮🏾‍♀	emakume polizia 5 mota
-👮🏾‍♂	gizon polizia 5 mota
+👮🏾♀	emakume polizia 5 mota
+👮🏾♂	gizon polizia 5 mota
 👮🏿	polizia 6 mota
-👮🏿‍♀	emakume polizia 6 mota
-👮🏿‍♂	gizon polizia 6 mota
+👮🏿♀	emakume polizia 6 mota
+👮🏿♂	gizon polizia 6 mota
 👯	jendea untxi-belarriak jantzita
-👯‍♀	emakumeak jendea untxi-belarriak jantzita
-👯‍♂	gizonak untxi-belarriak jantzita
+👯♀	emakumeak jendea untxi-belarriak jantzita
+👯♂	gizonak untxi-belarriak jantzita
 👯🏻	jendea untxi-belarriak jantzita 1–2 mota
-👯🏻‍♀	emakumeak jendea untxi-belarriak jantzita 1–2 mota
-👯🏻‍♂	gizonak untxi-belarriak jantzita 1–2 mota
+👯🏻♀	emakumeak jendea untxi-belarriak jantzita 1–2 mota
+👯🏻♂	gizonak untxi-belarriak jantzita 1–2 mota
 👯🏼	jendea untxi-belarriak jantzita 3 mota
-👯🏼‍♀	emakumeak jendea untxi-belarriak jantzita 3 mota
-👯🏼‍♂	gizonak untxi-belarriak jantzita 3 mota
+👯🏼♀	emakumeak jendea untxi-belarriak jantzita 3 mota
+👯🏼♂	gizonak untxi-belarriak jantzita 3 mota
 👯🏽	jendea untxi-belarriak jantzita bitarteko azal-tonua
-👯🏽‍♀	emakumeak jendea untxi-belarriak jantzita bitarteko azal-tonua
-👯🏽‍♂	gizonak untxi-belarriak jantzita bitarteko azal-tonua
+👯🏽♀	emakumeak jendea untxi-belarriak jantzita bitarteko azal-tonua
+👯🏽♂	gizonak untxi-belarriak jantzita bitarteko azal-tonua
 👯🏾	jendea untxi-belarriak jantzita 5 mota
-👯🏾‍♀	emakumeak jendea untxi-belarriak jantzita 5 mota
-👯🏾‍♂	gizonak untxi-belarriak jantzita 5 mota
+👯🏾♀	emakumeak jendea untxi-belarriak jantzita 5 mota
+👯🏾♂	gizonak untxi-belarriak jantzita 5 mota
 👯🏿	jendea untxi-belarriak jantzita 6 mota
-👯🏿‍♀	emakumeak jendea untxi-belarriak jantzita 6 mota
-👯🏿‍♂	gizonak untxi-belarriak jantzita 6 mota
+👯🏿♀	emakumeak jendea untxi-belarriak jantzita 6 mota
+👯🏿♂	gizonak untxi-belarriak jantzita 6 mota
 👰	beloa daraman pertsona
-👰‍♀	beloa daraman emakumea
-👰‍♂	beloa daraman gizona
+👰♀	beloa daraman emakumea
+👰♂	beloa daraman gizona
 👰🏻	beloa daraman pertsona 1–2 mota
-👰🏻‍♀	beloa daraman emakumea 1–2 mota
-👰🏻‍♂	beloa daraman gizona 1–2 mota
+👰🏻♀	beloa daraman emakumea 1–2 mota
+👰🏻♂	beloa daraman gizona 1–2 mota
 👰🏼	beloa daraman pertsona 3 mota
-👰🏼‍♀	beloa daraman emakumea 3 mota
-👰🏼‍♂	beloa daraman gizona 3 mota
+👰🏼♀	beloa daraman emakumea 3 mota
+👰🏼♂	beloa daraman gizona 3 mota
 👰🏽	beloa daraman pertsona bitarteko azal-tonua
-👰🏽‍♀	beloa daraman emakumea bitarteko azal-tonua
-👰🏽‍♂	beloa daraman gizona bitarteko azal-tonua
+👰🏽♀	beloa daraman emakumea bitarteko azal-tonua
+👰🏽♂	beloa daraman gizona bitarteko azal-tonua
 👰🏾	beloa daraman pertsona 5 mota
-👰🏾‍♀	beloa daraman emakumea 5 mota
-👰🏾‍♂	beloa daraman gizona 5 mota
+👰🏾♀	beloa daraman emakumea 5 mota
+👰🏾♂	beloa daraman gizona 5 mota
 👰🏿	beloa daraman pertsona 6 mota
-👰🏿‍♀	beloa daraman emakumea 6 mota
-👰🏿‍♂	beloa daraman gizona 6 mota
+👰🏿♀	beloa daraman emakumea 6 mota
+👰🏿♂	beloa daraman gizona 6 mota
 👱	pertsona ilehoria
-👱‍♀	emakume ilehoria
-👱‍♂	gizon ilehoria
+👱♀	emakume ilehoria
+👱♂	gizon ilehoria
 👱🏻	pertsona ilehoria 1–2 mota
-👱🏻‍♀	emakume ilehoria 1–2 mota
-👱🏻‍♂	gizon ilehoria 1–2 mota
+👱🏻♀	emakume ilehoria 1–2 mota
+👱🏻♂	gizon ilehoria 1–2 mota
 👱🏼	pertsona ilehoria 3 mota
-👱🏼‍♀	emakume ilehoria 3 mota
-👱🏼‍♂	gizon ilehoria 3 mota
+👱🏼♀	emakume ilehoria 3 mota
+👱🏼♂	gizon ilehoria 3 mota
 👱🏽	pertsona ilehoria bitarteko azal-tonua
-👱🏽‍♀	emakume ilehoria bitarteko azal-tonua
-👱🏽‍♂	gizon ilehoria bitarteko azal-tonua
+👱🏽♀	emakume ilehoria bitarteko azal-tonua
+👱🏽♂	gizon ilehoria bitarteko azal-tonua
 👱🏾	pertsona ilehoria 5 mota
-👱🏾‍♀	emakume ilehoria 5 mota
-👱🏾‍♂	gizon ilehoria 5 mota
+👱🏾♀	emakume ilehoria 5 mota
+👱🏾♂	gizon ilehoria 5 mota
 👱🏿	pertsona ilehoria 6 mota
-👱🏿‍♀	emakume ilehoria 6 mota
-👱🏿‍♂	gizon ilehoria 6 mota
+👱🏿♀	emakume ilehoria 6 mota
+👱🏿♂	gizon ilehoria 6 mota
 👲	txano txinatarra daraman pertsona
 👲🏻	txano txinatarra daraman pertsona 1–2 mota
 👲🏼	txano txinatarra daraman pertsona 3 mota
@@ -2085,23 +2086,23 @@ $textwords
 👲🏾	txano txinatarra daraman pertsona 5 mota
 👲🏿	txano txinatarra daraman pertsona 6 mota
 👳	turbantea duen petsona
-👳‍♀	turbantea duen emakumea
-👳‍♂	turbantea duen gizona
+👳♀	turbantea duen emakumea
+👳♂	turbantea duen gizona
 👳🏻	turbantea duen petsona 1–2 mota
-👳🏻‍♀	turbantea duen emakumea 1–2 mota
-👳🏻‍♂	turbantea duen gizona 1–2 mota
+👳🏻♀	turbantea duen emakumea 1–2 mota
+👳🏻♂	turbantea duen gizona 1–2 mota
 👳🏼	turbantea duen petsona 3 mota
-👳🏼‍♀	turbantea duen emakumea 3 mota
-👳🏼‍♂	turbantea duen gizona 3 mota
+👳🏼♀	turbantea duen emakumea 3 mota
+👳🏼♂	turbantea duen gizona 3 mota
 👳🏽	turbantea duen petsona bitarteko azal-tonua
-👳🏽‍♀	turbantea duen emakumea bitarteko azal-tonua
-👳🏽‍♂	turbantea duen gizona bitarteko azal-tonua
+👳🏽♀	turbantea duen emakumea bitarteko azal-tonua
+👳🏽♂	turbantea duen gizona bitarteko azal-tonua
 👳🏾	turbantea duen petsona 5 mota
-👳🏾‍♀	turbantea duen emakumea 5 mota
-👳🏾‍♂	turbantea duen gizona 5 mota
+👳🏾♀	turbantea duen emakumea 5 mota
+👳🏾♂	turbantea duen gizona 5 mota
 👳🏿	turbantea duen petsona 6 mota
-👳🏿‍♀	turbantea duen emakumea 6 mota
-👳🏿‍♂	turbantea duen gizona 6 mota
+👳🏿♀	turbantea duen emakumea 6 mota
+👳🏿♂	turbantea duen gizona 6 mota
 👴	aitona
 👴🏻	aitona 1–2 mota
 👴🏼	aitona 3 mota
@@ -2121,23 +2122,23 @@ $textwords
 👶🏾	haurtxoa 5 mota
 👶🏿	haurtxoa 6 mota
 👷	eskulangilea
-👷‍♀	emakume eskulangilea
-👷‍♂	gizon eskulangilea
+👷♀	emakume eskulangilea
+👷♂	gizon eskulangilea
 👷🏻	eskulangilea 1–2 mota
-👷🏻‍♀	emakume eskulangilea 1–2 mota
-👷🏻‍♂	gizon eskulangilea 1–2 mota
+👷🏻♀	emakume eskulangilea 1–2 mota
+👷🏻♂	gizon eskulangilea 1–2 mota
 👷🏼	eskulangilea 3 mota
-👷🏼‍♀	emakume eskulangilea 3 mota
-👷🏼‍♂	gizon eskulangilea 3 mota
+👷🏼♀	emakume eskulangilea 3 mota
+👷🏼♂	gizon eskulangilea 3 mota
 👷🏽	eskulangilea bitarteko azal-tonua
-👷🏽‍♀	emakume eskulangilea bitarteko azal-tonua
-👷🏽‍♂	gizon eskulangilea bitarteko azal-tonua
+👷🏽♀	emakume eskulangilea bitarteko azal-tonua
+👷🏽♂	gizon eskulangilea bitarteko azal-tonua
 👷🏾	eskulangilea 5 mota
-👷🏾‍♀	emakume eskulangilea 5 mota
-👷🏾‍♂	gizon eskulangilea 5 mota
+👷🏾♀	emakume eskulangilea 5 mota
+👷🏾♂	gizon eskulangilea 5 mota
 👷🏿	eskulangilea 6 mota
-👷🏿‍♀	emakume eskulangilea 6 mota
-👷🏿‍♂	gizon eskulangilea 6 mota
+👷🏿♀	emakume eskulangilea 6 mota
+👷🏿♂	gizon eskulangilea 6 mota
 👸	printzesa
 👸🏻	printzesa 1–2 mota
 👸🏼	printzesa 3 mota
@@ -2158,41 +2159,41 @@ $textwords
 👿	deabrua
 💀	buru-hezurra
 💁	eskean dabilen pertsona
-💁‍♀	eskean dabilen emakumea
-💁‍♂	eskean dabilen gizona
+💁♀	eskean dabilen emakumea
+💁♂	eskean dabilen gizona
 💁🏻	eskean dabilen pertsona 1–2 mota
-💁🏻‍♀	eskean dabilen emakumea 1–2 mota
-💁🏻‍♂	eskean dabilen gizona 1–2 mota
+💁🏻♀	eskean dabilen emakumea 1–2 mota
+💁🏻♂	eskean dabilen gizona 1–2 mota
 💁🏼	eskean dabilen pertsona 3 mota
-💁🏼‍♀	eskean dabilen emakumea 3 mota
-💁🏼‍♂	eskean dabilen gizona 3 mota
+💁🏼♀	eskean dabilen emakumea 3 mota
+💁🏼♂	eskean dabilen gizona 3 mota
 💁🏽	eskean dabilen pertsona bitarteko azal-tonua
-💁🏽‍♀	eskean dabilen emakumea bitarteko azal-tonua
-💁🏽‍♂	eskean dabilen gizona bitarteko azal-tonua
+💁🏽♀	eskean dabilen emakumea bitarteko azal-tonua
+💁🏽♂	eskean dabilen gizona bitarteko azal-tonua
 💁🏾	eskean dabilen pertsona 5 mota
-💁🏾‍♀	eskean dabilen emakumea 5 mota
-💁🏾‍♂	eskean dabilen gizona 5 mota
+💁🏾♀	eskean dabilen emakumea 5 mota
+💁🏾♂	eskean dabilen gizona 5 mota
 💁🏿	eskean dabilen pertsona 6 mota
-💁🏿‍♀	eskean dabilen emakumea 6 mota
-💁🏿‍♂	eskean dabilen gizona 6 mota
+💁🏿♀	eskean dabilen emakumea 6 mota
+💁🏿♂	eskean dabilen gizona 6 mota
 💂	zaindaria
-💂‍♀	emakume zaindaria
-💂‍♂	gizon zaindaria
+💂♀	emakume zaindaria
+💂♂	gizon zaindaria
 💂🏻	zaindaria 1–2 mota
-💂🏻‍♀	emakume zaindaria 1–2 mota
-💂🏻‍♂	gizon zaindaria 1–2 mota
+💂🏻♀	emakume zaindaria 1–2 mota
+💂🏻♂	gizon zaindaria 1–2 mota
 💂🏼	zaindaria 3 mota
-💂🏼‍♀	emakume zaindaria 3 mota
-💂🏼‍♂	gizon zaindaria 3 mota
+💂🏼♀	emakume zaindaria 3 mota
+💂🏼♂	gizon zaindaria 3 mota
 💂🏽	zaindaria bitarteko azal-tonua
-💂🏽‍♀	emakume zaindaria bitarteko azal-tonua
-💂🏽‍♂	gizon zaindaria bitarteko azal-tonua
+💂🏽♀	emakume zaindaria bitarteko azal-tonua
+💂🏽♂	gizon zaindaria bitarteko azal-tonua
 💂🏾	zaindaria 5 mota
-💂🏾‍♀	emakume zaindaria 5 mota
-💂🏾‍♂	gizon zaindaria 5 mota
+💂🏾♀	emakume zaindaria 5 mota
+💂🏾♂	gizon zaindaria 5 mota
 💂🏿	zaindaria 6 mota
-💂🏿‍♀	emakume zaindaria 6 mota
-💂🏿‍♂	gizon zaindaria 6 mota
+💂🏿♀	emakume zaindaria 6 mota
+💂🏿♂	gizon zaindaria 6 mota
 💃	dantzan ari den emakumea
 💃🏻	dantzan ari den emakumea 1–2 mota
 💃🏼	dantzan ari den emakumea 3 mota
@@ -2207,41 +2208,41 @@ $textwords
 💅🏾	azazkaletako esmaltea 5 mota
 💅🏿	azazkaletako esmaltea 6 mota
 💆	masajea egiten ari dioten pertsona
-💆‍♀	masajea jasotzen ari den emakumea
-💆‍♂	masajea jasotzen ari den pertsona
+💆♀	masajea jasotzen ari den emakumea
+💆♂	masajea jasotzen ari den pertsona
 💆🏻	masajea egiten ari dioten pertsona 1–2 mota
-💆🏻‍♀	masajea jasotzen ari den emakumea 1–2 mota
-💆🏻‍♂	masajea jasotzen ari den pertsona 1–2 mota
+💆🏻♀	masajea jasotzen ari den emakumea 1–2 mota
+💆🏻♂	masajea jasotzen ari den pertsona 1–2 mota
 💆🏼	masajea egiten ari dioten pertsona 3 mota
-💆🏼‍♀	masajea jasotzen ari den emakumea 3 mota
-💆🏼‍♂	masajea jasotzen ari den pertsona 3 mota
+💆🏼♀	masajea jasotzen ari den emakumea 3 mota
+💆🏼♂	masajea jasotzen ari den pertsona 3 mota
 💆🏽	masajea egiten ari dioten pertsona bitarteko azal-tonua
-💆🏽‍♀	masajea jasotzen ari den emakumea bitarteko azal-tonua
-💆🏽‍♂	masajea jasotzen ari den pertsona bitarteko azal-tonua
+💆🏽♀	masajea jasotzen ari den emakumea bitarteko azal-tonua
+💆🏽♂	masajea jasotzen ari den pertsona bitarteko azal-tonua
 💆🏾	masajea egiten ari dioten pertsona 5 mota
-💆🏾‍♀	masajea jasotzen ari den emakumea 5 mota
-💆🏾‍♂	masajea jasotzen ari den pertsona 5 mota
+💆🏾♀	masajea jasotzen ari den emakumea 5 mota
+💆🏾♂	masajea jasotzen ari den pertsona 5 mota
 💆🏿	masajea egiten ari dioten pertsona 6 mota
-💆🏿‍♀	masajea jasotzen ari den emakumea 6 mota
-💆🏿‍♂	masajea jasotzen ari den pertsona 6 mota
+💆🏿♀	masajea jasotzen ari den emakumea 6 mota
+💆🏿♂	masajea jasotzen ari den pertsona 6 mota
 💇	ilea mozten ari dioten pertsona
-💇‍♀	ilea mozten ari dioten emakumea
-💇‍♂	ilea mozten ari dioten gizona
+💇♀	ilea mozten ari dioten emakumea
+💇♂	ilea mozten ari dioten gizona
 💇🏻	ilea mozten ari dioten pertsona 1–2 mota
-💇🏻‍♀	ilea mozten ari dioten emakumea 1–2 mota
-💇🏻‍♂	ilea mozten ari dioten gizona 1–2 mota
+💇🏻♀	ilea mozten ari dioten emakumea 1–2 mota
+💇🏻♂	ilea mozten ari dioten gizona 1–2 mota
 💇🏼	ilea mozten ari dioten pertsona 3 mota
-💇🏼‍♀	ilea mozten ari dioten emakumea 3 mota
-💇🏼‍♂	ilea mozten ari dioten gizona 3 mota
+💇🏼♀	ilea mozten ari dioten emakumea 3 mota
+💇🏼♂	ilea mozten ari dioten gizona 3 mota
 💇🏽	ilea mozten ari dioten pertsona bitarteko azal-tonua
-💇🏽‍♀	ilea mozten ari dioten emakumea bitarteko azal-tonua
-💇🏽‍♂	ilea mozten ari dioten gizona bitarteko azal-tonua
+💇🏽♀	ilea mozten ari dioten emakumea bitarteko azal-tonua
+💇🏽♂	ilea mozten ari dioten gizona bitarteko azal-tonua
 💇🏾	ilea mozten ari dioten pertsona 5 mota
-💇🏾‍♀	ilea mozten ari dioten emakumea 5 mota
-💇🏾‍♂	ilea mozten ari dioten gizona 5 mota
+💇🏾♀	ilea mozten ari dioten emakumea 5 mota
+💇🏾♂	ilea mozten ari dioten gizona 5 mota
 💇🏿	ilea mozten ari dioten pertsona 6 mota
-💇🏿‍♀	ilea mozten ari dioten emakumea 6 mota
-💇🏿‍♂	ilea mozten ari dioten gizona 6 mota
+💇🏿♀	ilea mozten ari dioten emakumea 6 mota
+💇🏿♂	ilea mozten ari dioten gizona 6 mota
 💈	bizarginaren adierazle birakaria
 💉	xiringa
 💊	pilula
@@ -2478,23 +2479,23 @@ $textwords
 🕴🏾	trajea daraman eta lebitatzen ari den gizona 5 mota
 🕴🏿	trajea daraman eta lebitatzen ari den gizona 6 mota
 🕵	detektibea
-🕵‍♀	emakume detektibea
-🕵‍♂	gizon detektibea
+🕵♀	emakume detektibea
+🕵♂	gizon detektibea
 🕵🏻	detektibea 1–2 mota
-🕵🏻‍♀	emakume detektibea 1–2 mota
-🕵🏻‍♂	gizon detektibea 1–2 mota
+🕵🏻♀	emakume detektibea 1–2 mota
+🕵🏻♂	gizon detektibea 1–2 mota
 🕵🏼	detektibea 3 mota
-🕵🏼‍♀	emakume detektibea 3 mota
-🕵🏼‍♂	gizon detektibea 3 mota
+🕵🏼♀	emakume detektibea 3 mota
+🕵🏼♂	gizon detektibea 3 mota
 🕵🏽	detektibea bitarteko azal-tonua
-🕵🏽‍♀	emakume detektibea bitarteko azal-tonua
-🕵🏽‍♂	gizon detektibea bitarteko azal-tonua
+🕵🏽♀	emakume detektibea bitarteko azal-tonua
+🕵🏽♂	gizon detektibea bitarteko azal-tonua
 🕵🏾	detektibea 5 mota
-🕵🏾‍♀	emakume detektibea 5 mota
-🕵🏾‍♂	gizon detektibea 5 mota
+🕵🏾♀	emakume detektibea 5 mota
+🕵🏾♂	gizon detektibea 5 mota
 🕵🏿	detektibea 6 mota
-🕵🏿‍♀	emakume detektibea 6 mota
-🕵🏿‍♂	gizon detektibea 6 mota
+🕵🏿♀	emakume detektibea 6 mota
+🕵🏿♂	gizon detektibea 6 mota
 🕶	eguzkitako betaurrekoak
 🕷	armiarma
 🕸	armiarma-sarea
@@ -2601,7 +2602,7 @@ $textwords
 😬	imintzio-aurpegia
 😭	negar eta negar ari den aurpegia
 😮	ahoa irekita duen aurpegia
-😮‍💨	arnasa botatzen ari den aurpegia
+😮💨	arnasa botatzen ari den aurpegia
 😯	harridura-aurpegia
 😰	ahoa irekita eta izerdi hotza duen aurpegia
 😱	beldurrez oihuka ari den aurpegia
@@ -2609,9 +2610,9 @@ $textwords
 😳	aurpegi gorritua
 😴	lo dagoen aurpegia
 😵	zorabio-aurpegia
-😵‍💫	kiribil-begiak dituen aurpegia
+😵💫	kiribil-begiak dituen aurpegia
 😶	ahorik gabeko aurpegia
-😶‍🌫	hodei artean dagoen aurpegia
+😶🌫	hodei artean dagoen aurpegia
 😷	mediku-maskara daraman aurpegia
 😸	begiez barre egiten ari den katu-aurpegia
 😹	pozez negar ari den katu-aurpegia
@@ -2624,85 +2625,85 @@ $textwords
 🙀	leher eginda dagoen katu-aurpegia
 🙁	aurpegi apur bat kopetiluna
 🙂	apur bat irribarre egiten ari den aurpegia
-🙂‍↔	horizontalki mugitzen ari den burua
-🙂‍↕	bertikalki mugitzen ari den burua
+🙂↔	horizontalki mugitzen ari den burua
+🙂↕	bertikalki mugitzen ari den burua
 🙃	buruz behera dagoen aurpegia
 🙄	begiak bueltaka dituen aurpegia
 🙅	ados ez dagoela adierazten ari den pertsona
-🙅‍♀	ezezko keinua egiten ari den emakumea
-🙅‍♂	ados ez dagoela adierazten ari den gizona
+🙅♀	ezezko keinua egiten ari den emakumea
+🙅♂	ados ez dagoela adierazten ari den gizona
 🙅🏻	ados ez dagoela adierazten ari den pertsona 1–2 mota
-🙅🏻‍♀	ezezko keinua egiten ari den emakumea 1–2 mota
-🙅🏻‍♂	ados ez dagoela adierazten ari den gizona 1–2 mota
+🙅🏻♀	ezezko keinua egiten ari den emakumea 1–2 mota
+🙅🏻♂	ados ez dagoela adierazten ari den gizona 1–2 mota
 🙅🏼	ados ez dagoela adierazten ari den pertsona 3 mota
-🙅🏼‍♀	ezezko keinua egiten ari den emakumea 3 mota
-🙅🏼‍♂	ados ez dagoela adierazten ari den gizona 3 mota
+🙅🏼♀	ezezko keinua egiten ari den emakumea 3 mota
+🙅🏼♂	ados ez dagoela adierazten ari den gizona 3 mota
 🙅🏽	ados ez dagoela adierazten ari den pertsona bitarteko azal-tonua
-🙅🏽‍♀	ezezko keinua egiten ari den emakumea bitarteko azal-tonua
-🙅🏽‍♂	ados ez dagoela adierazten ari den gizona bitarteko azal-tonua
+🙅🏽♀	ezezko keinua egiten ari den emakumea bitarteko azal-tonua
+🙅🏽♂	ados ez dagoela adierazten ari den gizona bitarteko azal-tonua
 🙅🏾	ados ez dagoela adierazten ari den pertsona 5 mota
-🙅🏾‍♀	ezezko keinua egiten ari den emakumea 5 mota
-🙅🏾‍♂	ados ez dagoela adierazten ari den gizona 5 mota
+🙅🏾♀	ezezko keinua egiten ari den emakumea 5 mota
+🙅🏾♂	ados ez dagoela adierazten ari den gizona 5 mota
 🙅🏿	ados ez dagoela adierazten ari den pertsona 6 mota
-🙅🏿‍♀	ezezko keinua egiten ari den emakumea 6 mota
-🙅🏿‍♂	ados ez dagoela adierazten ari den gizona 6 mota
+🙅🏿♀	ezezko keinua egiten ari den emakumea 6 mota
+🙅🏿♂	ados ez dagoela adierazten ari den gizona 6 mota
 🙆	ados dagoela adierazten ari den pertsona
-🙆‍♀	ados dagoela adierazten ari den emakumea
-🙆‍♂	ados dagoela adierazten ari den gizona
+🙆♀	ados dagoela adierazten ari den emakumea
+🙆♂	ados dagoela adierazten ari den gizona
 🙆🏻	ados dagoela adierazten ari den pertsona 1–2 mota
-🙆🏻‍♀	ados dagoela adierazten ari den emakumea 1–2 mota
-🙆🏻‍♂	ados dagoela adierazten ari den gizona 1–2 mota
+🙆🏻♀	ados dagoela adierazten ari den emakumea 1–2 mota
+🙆🏻♂	ados dagoela adierazten ari den gizona 1–2 mota
 🙆🏼	ados dagoela adierazten ari den pertsona 3 mota
-🙆🏼‍♀	ados dagoela adierazten ari den emakumea 3 mota
-🙆🏼‍♂	ados dagoela adierazten ari den gizona 3 mota
+🙆🏼♀	ados dagoela adierazten ari den emakumea 3 mota
+🙆🏼♂	ados dagoela adierazten ari den gizona 3 mota
 🙆🏽	ados dagoela adierazten ari den pertsona bitarteko azal-tonua
-🙆🏽‍♀	ados dagoela adierazten ari den emakumea bitarteko azal-tonua
-🙆🏽‍♂	ados dagoela adierazten ari den gizona bitarteko azal-tonua
+🙆🏽♀	ados dagoela adierazten ari den emakumea bitarteko azal-tonua
+🙆🏽♂	ados dagoela adierazten ari den gizona bitarteko azal-tonua
 🙆🏾	ados dagoela adierazten ari den pertsona 5 mota
-🙆🏾‍♀	ados dagoela adierazten ari den emakumea 5 mota
-🙆🏾‍♂	ados dagoela adierazten ari den gizona 5 mota
+🙆🏾♀	ados dagoela adierazten ari den emakumea 5 mota
+🙆🏾♂	ados dagoela adierazten ari den gizona 5 mota
 🙆🏿	ados dagoela adierazten ari den pertsona 6 mota
-🙆🏿‍♀	ados dagoela adierazten ari den emakumea 6 mota
-🙆🏿‍♂	ados dagoela adierazten ari den gizona 6 mota
+🙆🏿♀	ados dagoela adierazten ari den emakumea 6 mota
+🙆🏿♂	ados dagoela adierazten ari den gizona 6 mota
 🙇	burua makurtzen ari den pertsona
-🙇‍♀	burua makurtzen ari den emakumea
-🙇‍♂	burua makurtzen ari den gizona
+🙇♀	burua makurtzen ari den emakumea
+🙇♂	burua makurtzen ari den gizona
 🙇🏻	burua makurtzen ari den pertsona 1–2 mota
-🙇🏻‍♀	burua makurtzen ari den emakumea 1–2 mota
-🙇🏻‍♂	burua makurtzen ari den gizona 1–2 mota
+🙇🏻♀	burua makurtzen ari den emakumea 1–2 mota
+🙇🏻♂	burua makurtzen ari den gizona 1–2 mota
 🙇🏼	burua makurtzen ari den pertsona 3 mota
-🙇🏼‍♀	burua makurtzen ari den emakumea 3 mota
-🙇🏼‍♂	burua makurtzen ari den gizona 3 mota
+🙇🏼♀	burua makurtzen ari den emakumea 3 mota
+🙇🏼♂	burua makurtzen ari den gizona 3 mota
 🙇🏽	burua makurtzen ari den pertsona bitarteko azal-tonua
-🙇🏽‍♀	burua makurtzen ari den emakumea bitarteko azal-tonua
-🙇🏽‍♂	burua makurtzen ari den gizona bitarteko azal-tonua
+🙇🏽♀	burua makurtzen ari den emakumea bitarteko azal-tonua
+🙇🏽♂	burua makurtzen ari den gizona bitarteko azal-tonua
 🙇🏾	burua makurtzen ari den pertsona 5 mota
-🙇🏾‍♀	burua makurtzen ari den emakumea 5 mota
-🙇🏾‍♂	burua makurtzen ari den gizona 5 mota
+🙇🏾♀	burua makurtzen ari den emakumea 5 mota
+🙇🏾♂	burua makurtzen ari den gizona 5 mota
 🙇🏿	burua makurtzen ari den pertsona 6 mota
-🙇🏿‍♀	burua makurtzen ari den emakumea 6 mota
-🙇🏿‍♂	burua makurtzen ari den gizona 6 mota
+🙇🏿♀	burua makurtzen ari den emakumea 6 mota
+🙇🏿♂	burua makurtzen ari den gizona 6 mota
 🙈	gauza txarrik ikusi nahi ez duen tximua
 🙉	gauza txarrik entzun nahi ez duen tximua
 🙊	gauza txarrik esan nahi ez duen tximua
 🙋	eskua altxatzen ari den pertsona
-🙋‍♀	eskua altxatzen ari den emakumea
-🙋‍♂	eskua altxatzen ari den gizona
+🙋♀	eskua altxatzen ari den emakumea
+🙋♂	eskua altxatzen ari den gizona
 🙋🏻	eskua altxatzen ari den pertsona 1–2 mota
-🙋🏻‍♀	eskua altxatzen ari den emakumea 1–2 mota
-🙋🏻‍♂	eskua altxatzen ari den gizona 1–2 mota
+🙋🏻♀	eskua altxatzen ari den emakumea 1–2 mota
+🙋🏻♂	eskua altxatzen ari den gizona 1–2 mota
 🙋🏼	eskua altxatzen ari den pertsona 3 mota
-🙋🏼‍♀	eskua altxatzen ari den emakumea 3 mota
-🙋🏼‍♂	eskua altxatzen ari den gizona 3 mota
+🙋🏼♀	eskua altxatzen ari den emakumea 3 mota
+🙋🏼♂	eskua altxatzen ari den gizona 3 mota
 🙋🏽	eskua altxatzen ari den pertsona bitarteko azal-tonua
-🙋🏽‍♀	eskua altxatzen ari den emakumea bitarteko azal-tonua
-🙋🏽‍♂	eskua altxatzen ari den gizona bitarteko azal-tonua
+🙋🏽♀	eskua altxatzen ari den emakumea bitarteko azal-tonua
+🙋🏽♂	eskua altxatzen ari den gizona bitarteko azal-tonua
 🙋🏾	eskua altxatzen ari den pertsona 5 mota
-🙋🏾‍♀	eskua altxatzen ari den emakumea 5 mota
-🙋🏾‍♂	eskua altxatzen ari den gizona 5 mota
+🙋🏾♀	eskua altxatzen ari den emakumea 5 mota
+🙋🏾♂	eskua altxatzen ari den gizona 5 mota
 🙋🏿	eskua altxatzen ari den pertsona 6 mota
-🙋🏿‍♀	eskua altxatzen ari den emakumea 6 mota
-🙋🏿‍♂	eskua altxatzen ari den gizona 6 mota
+🙋🏿♀	eskua altxatzen ari den emakumea 6 mota
+🙋🏿♂	eskua altxatzen ari den gizona 6 mota
 🙌	eskuak altxatzen ari den pertsona
 🙌🏻	eskuak altxatzen ari den pertsona 1–2 mota
 🙌🏼	eskuak altxatzen ari den pertsona 3 mota
@@ -2710,41 +2711,41 @@ $textwords
 🙌🏾	eskuak altxatzen ari den pertsona 5 mota
 🙌🏿	eskuak altxatzen ari den pertsona 6 mota
 🙍	kopeta zimurtzen ari den pertsona
-🙍‍♀	kopeta zimurtzen ari den emakumea
-🙍‍♂	kopeta zimurtzen ari den gizona
+🙍♀	kopeta zimurtzen ari den emakumea
+🙍♂	kopeta zimurtzen ari den gizona
 🙍🏻	kopeta zimurtzen ari den pertsona 1–2 mota
-🙍🏻‍♀	kopeta zimurtzen ari den emakumea 1–2 mota
-🙍🏻‍♂	kopeta zimurtzen ari den gizona 1–2 mota
+🙍🏻♀	kopeta zimurtzen ari den emakumea 1–2 mota
+🙍🏻♂	kopeta zimurtzen ari den gizona 1–2 mota
 🙍🏼	kopeta zimurtzen ari den pertsona 3 mota
-🙍🏼‍♀	kopeta zimurtzen ari den emakumea 3 mota
-🙍🏼‍♂	kopeta zimurtzen ari den gizona 3 mota
+🙍🏼♀	kopeta zimurtzen ari den emakumea 3 mota
+🙍🏼♂	kopeta zimurtzen ari den gizona 3 mota
 🙍🏽	kopeta zimurtzen ari den pertsona bitarteko azal-tonua
-🙍🏽‍♀	kopeta zimurtzen ari den emakumea bitarteko azal-tonua
-🙍🏽‍♂	kopeta zimurtzen ari den gizona bitarteko azal-tonua
+🙍🏽♀	kopeta zimurtzen ari den emakumea bitarteko azal-tonua
+🙍🏽♂	kopeta zimurtzen ari den gizona bitarteko azal-tonua
 🙍🏾	kopeta zimurtzen ari den pertsona 5 mota
-🙍🏾‍♀	kopeta zimurtzen ari den emakumea 5 mota
-🙍🏾‍♂	kopeta zimurtzen ari den gizona 5 mota
+🙍🏾♀	kopeta zimurtzen ari den emakumea 5 mota
+🙍🏾♂	kopeta zimurtzen ari den gizona 5 mota
 🙍🏿	kopeta zimurtzen ari den pertsona 6 mota
-🙍🏿‍♀	kopeta zimurtzen ari den emakumea 6 mota
-🙍🏿‍♂	kopeta zimurtzen ari den gizona 6 mota
+🙍🏿♀	kopeta zimurtzen ari den emakumea 6 mota
+🙍🏿♂	kopeta zimurtzen ari den gizona 6 mota
 🙎	pertsona muturtua
-🙎‍♀	emakume muturtua
-🙎‍♂	gizon muturtua
+🙎♀	emakume muturtua
+🙎♂	gizon muturtua
 🙎🏻	pertsona muturtua 1–2 mota
-🙎🏻‍♀	emakume muturtua 1–2 mota
-🙎🏻‍♂	gizon muturtua 1–2 mota
+🙎🏻♀	emakume muturtua 1–2 mota
+🙎🏻♂	gizon muturtua 1–2 mota
 🙎🏼	pertsona muturtua 3 mota
-🙎🏼‍♀	emakume muturtua 3 mota
-🙎🏼‍♂	gizon muturtua 3 mota
+🙎🏼♀	emakume muturtua 3 mota
+🙎🏼♂	gizon muturtua 3 mota
 🙎🏽	pertsona muturtua bitarteko azal-tonua
-🙎🏽‍♀	emakume muturtua bitarteko azal-tonua
-🙎🏽‍♂	gizon muturtua bitarteko azal-tonua
+🙎🏽♀	emakume muturtua bitarteko azal-tonua
+🙎🏽♂	gizon muturtua bitarteko azal-tonua
 🙎🏾	pertsona muturtua 5 mota
-🙎🏾‍♀	emakume muturtua 5 mota
-🙎🏾‍♂	gizon muturtua 5 mota
+🙎🏾♀	emakume muturtua 5 mota
+🙎🏾♂	gizon muturtua 5 mota
 🙎🏿	pertsona muturtua 6 mota
-🙎🏿‍♀	emakume muturtua 6 mota
-🙎🏿‍♂	gizon muturtua 6 mota
+🙎🏿♀	emakume muturtua 6 mota
+🙎🏿♂	gizon muturtua 6 mota
 🙏	erregutzen ari diren eskuak
 🙏🏻	erregutzen ari diren eskuak 1–2 mota
 🙏🏼	erregutzen ari diren eskuak 3 mota
@@ -2787,23 +2788,23 @@ $textwords
 🚡	mendiko teleferikoa
 🚢	itsasontzia
 🚣	arraunlaria
-🚣‍♀	emakume arraunlaria
-🚣‍♂	gizon arraunlaria
+🚣♀	emakume arraunlaria
+🚣♂	gizon arraunlaria
 🚣🏻	arraunlaria 1–2 mota
-🚣🏻‍♀	emakume arraunlaria 1–2 mota
-🚣🏻‍♂	gizon arraunlaria 1–2 mota
+🚣🏻♀	emakume arraunlaria 1–2 mota
+🚣🏻♂	gizon arraunlaria 1–2 mota
 🚣🏼	arraunlaria 3 mota
-🚣🏼‍♀	emakume arraunlaria 3 mota
-🚣🏼‍♂	gizon arraunlaria 3 mota
+🚣🏼♀	emakume arraunlaria 3 mota
+🚣🏼♂	gizon arraunlaria 3 mota
 🚣🏽	arraunlaria bitarteko azal-tonua
-🚣🏽‍♀	emakume arraunlaria bitarteko azal-tonua
-🚣🏽‍♂	gizon arraunlaria bitarteko azal-tonua
+🚣🏽♀	emakume arraunlaria bitarteko azal-tonua
+🚣🏽♂	gizon arraunlaria bitarteko azal-tonua
 🚣🏾	arraunlaria 5 mota
-🚣🏾‍♀	emakume arraunlaria 5 mota
-🚣🏾‍♂	gizon arraunlaria 5 mota
+🚣🏾♀	emakume arraunlaria 5 mota
+🚣🏾♂	gizon arraunlaria 5 mota
 🚣🏿	arraunlaria 6 mota
-🚣🏿‍♀	emakume arraunlaria 6 mota
-🚣🏿‍♂	gizon arraunlaria 6 mota
+🚣🏿♀	emakume arraunlaria 6 mota
+🚣🏿♂	gizon arraunlaria 6 mota
 🚤	abiadura handiko txalupa
 🚥	semaforo horizontala
 🚦	semaforo bertikala
@@ -2821,77 +2822,77 @@ $textwords
 🚲	ziklomotorra
 🚳	bizikletarik ez
 🚴	txirrindularia
-🚴‍♀	emakume txirrindularia
-🚴‍♂	gizon txirrindularia
+🚴♀	emakume txirrindularia
+🚴♂	gizon txirrindularia
 🚴🏻	txirrindularia 1–2 mota
-🚴🏻‍♀	emakume txirrindularia 1–2 mota
-🚴🏻‍♂	gizon txirrindularia 1–2 mota
+🚴🏻♀	emakume txirrindularia 1–2 mota
+🚴🏻♂	gizon txirrindularia 1–2 mota
 🚴🏼	txirrindularia 3 mota
-🚴🏼‍♀	emakume txirrindularia 3 mota
-🚴🏼‍♂	gizon txirrindularia 3 mota
+🚴🏼♀	emakume txirrindularia 3 mota
+🚴🏼♂	gizon txirrindularia 3 mota
 🚴🏽	txirrindularia bitarteko azal-tonua
-🚴🏽‍♀	emakume txirrindularia bitarteko azal-tonua
-🚴🏽‍♂	gizon txirrindularia bitarteko azal-tonua
+🚴🏽♀	emakume txirrindularia bitarteko azal-tonua
+🚴🏽♂	gizon txirrindularia bitarteko azal-tonua
 🚴🏾	txirrindularia 5 mota
-🚴🏾‍♀	emakume txirrindularia 5 mota
-🚴🏾‍♂	gizon txirrindularia 5 mota
+🚴🏾♀	emakume txirrindularia 5 mota
+🚴🏾♂	gizon txirrindularia 5 mota
 🚴🏿	txirrindularia 6 mota
-🚴🏿‍♀	emakume txirrindularia 6 mota
-🚴🏿‍♂	gizon txirrindularia 6 mota
+🚴🏿♀	emakume txirrindularia 6 mota
+🚴🏿♂	gizon txirrindularia 6 mota
 🚵	mendiko bizikletan dabilen pertsona
-🚵‍♀	mendiko bizikletan dabilen emakumea
-🚵‍♂	mendiko bizikletan dabilen gizona
+🚵♀	mendiko bizikletan dabilen emakumea
+🚵♂	mendiko bizikletan dabilen gizona
 🚵🏻	mendiko bizikletan dabilen pertsona 1–2 mota
-🚵🏻‍♀	mendiko bizikletan dabilen emakumea 1–2 mota
-🚵🏻‍♂	mendiko bizikletan dabilen gizona 1–2 mota
+🚵🏻♀	mendiko bizikletan dabilen emakumea 1–2 mota
+🚵🏻♂	mendiko bizikletan dabilen gizona 1–2 mota
 🚵🏼	mendiko bizikletan dabilen pertsona 3 mota
-🚵🏼‍♀	mendiko bizikletan dabilen emakumea 3 mota
-🚵🏼‍♂	mendiko bizikletan dabilen gizona 3 mota
+🚵🏼♀	mendiko bizikletan dabilen emakumea 3 mota
+🚵🏼♂	mendiko bizikletan dabilen gizona 3 mota
 🚵🏽	mendiko bizikletan dabilen pertsona bitarteko azal-tonua
-🚵🏽‍♀	mendiko bizikletan dabilen emakumea bitarteko azal-tonua
-🚵🏽‍♂	mendiko bizikletan dabilen gizona bitarteko azal-tonua
+🚵🏽♀	mendiko bizikletan dabilen emakumea bitarteko azal-tonua
+🚵🏽♂	mendiko bizikletan dabilen gizona bitarteko azal-tonua
 🚵🏾	mendiko bizikletan dabilen pertsona 5 mota
-🚵🏾‍♀	mendiko bizikletan dabilen emakumea 5 mota
-🚵🏾‍♂	mendiko bizikletan dabilen gizona 5 mota
+🚵🏾♀	mendiko bizikletan dabilen emakumea 5 mota
+🚵🏾♂	mendiko bizikletan dabilen gizona 5 mota
 🚵🏿	mendiko bizikletan dabilen pertsona 6 mota
-🚵🏿‍♀	mendiko bizikletan dabilen emakumea 6 mota
-🚵🏿‍♂	mendiko bizikletan dabilen gizona 6 mota
+🚵🏿♀	mendiko bizikletan dabilen emakumea 6 mota
+🚵🏿♂	mendiko bizikletan dabilen gizona 6 mota
 🚶	oinez ari den pertsona
-🚶‍➡	oinez ari den pertsona eskuinera begira
-🚶‍♀	oinez ari den emakumea
-🚶‍♀‍➡	oinez ari den emakumea eskuinera begira
-🚶‍♂	oinez ari den gizona
-🚶‍♂‍➡	oinez ari den gizona eskuinera begira
+🚶➡	oinez ari den pertsona eskuinera begira
+🚶♀	oinez ari den emakumea
+🚶♀➡	oinez ari den emakumea eskuinera begira
+🚶♂	oinez ari den gizona
+🚶♂➡	oinez ari den gizona eskuinera begira
 🚶🏻	oinez ari den pertsona 1–2 mota
-🚶🏻‍➡	oinez ari den pertsona 1–2 mota eta eskuinera begira
-🚶🏻‍♀	oinez ari den emakumea 1–2 mota
-🚶🏻‍♀‍➡	oinez ari den emakumea 1–2 mota eta eskuinera begira
-🚶🏻‍♂	oinez ari den gizona 1–2 mota
-🚶🏻‍♂‍➡	oinez ari den gizona 1–2 mota eta eskuinera begira
+🚶🏻➡	oinez ari den pertsona 1–2 mota eta eskuinera begira
+🚶🏻♀	oinez ari den emakumea 1–2 mota
+🚶🏻♀➡	oinez ari den emakumea 1–2 mota eta eskuinera begira
+🚶🏻♂	oinez ari den gizona 1–2 mota
+🚶🏻♂➡	oinez ari den gizona 1–2 mota eta eskuinera begira
 🚶🏼	oinez ari den pertsona 3 mota
-🚶🏼‍➡	oinez ari den pertsona 3 mota eta eskuinera begira
-🚶🏼‍♀	oinez ari den emakumea 3 mota
-🚶🏼‍♀‍➡	oinez ari den emakumea 3 mota eta eskuinera begira
-🚶🏼‍♂	oinez ari den gizona 3 mota
-🚶🏼‍♂‍➡	oinez ari den gizona 3 mota eta eskuinera begira
+🚶🏼➡	oinez ari den pertsona 3 mota eta eskuinera begira
+🚶🏼♀	oinez ari den emakumea 3 mota
+🚶🏼♀➡	oinez ari den emakumea 3 mota eta eskuinera begira
+🚶🏼♂	oinez ari den gizona 3 mota
+🚶🏼♂➡	oinez ari den gizona 3 mota eta eskuinera begira
 🚶🏽	oinez ari den pertsona bitarteko azal-tonua
-🚶🏽‍➡	oinez ari den pertsona bitarteko azal-tonua eta eskuinera begira
-🚶🏽‍♀	oinez ari den emakumea bitarteko azal-tonua
-🚶🏽‍♀‍➡	oinez ari den emakumea bitarteko azal-tonua eta eskuinera begira
-🚶🏽‍♂	oinez ari den gizona bitarteko azal-tonua
-🚶🏽‍♂‍➡	oinez ari den gizona bitarteko azal-tonua eta eskuinera begira
+🚶🏽➡	oinez ari den pertsona bitarteko azal-tonua eta eskuinera begira
+🚶🏽♀	oinez ari den emakumea bitarteko azal-tonua
+🚶🏽♀➡	oinez ari den emakumea bitarteko azal-tonua eta eskuinera begira
+🚶🏽♂	oinez ari den gizona bitarteko azal-tonua
+🚶🏽♂➡	oinez ari den gizona bitarteko azal-tonua eta eskuinera begira
 🚶🏾	oinez ari den pertsona 5 mota
-🚶🏾‍➡	oinez ari den pertsona 5 mota eta eskuinera begira
-🚶🏾‍♀	oinez ari den emakumea 5 mota
-🚶🏾‍♀‍➡	oinez ari den emakumea 5 mota eta eskuinera begira
-🚶🏾‍♂	oinez ari den gizona 5 mota
-🚶🏾‍♂‍➡	oinez ari den gizona 5 mota eta eskuinera begira
+🚶🏾➡	oinez ari den pertsona 5 mota eta eskuinera begira
+🚶🏾♀	oinez ari den emakumea 5 mota
+🚶🏾♀➡	oinez ari den emakumea 5 mota eta eskuinera begira
+🚶🏾♂	oinez ari den gizona 5 mota
+🚶🏾♂➡	oinez ari den gizona 5 mota eta eskuinera begira
 🚶🏿	oinez ari den pertsona 6 mota
-🚶🏿‍➡	oinez ari den pertsona 6 mota eta eskuinera begira
-🚶🏿‍♀	oinez ari den emakumea 6 mota
-🚶🏿‍♀‍➡	oinez ari den emakumea 6 mota eta eskuinera begira
-🚶🏿‍♂	oinez ari den gizona 6 mota
-🚶🏿‍♂‍➡	oinez ari den gizona 6 mota eta eskuinera begira
+🚶🏿➡	oinez ari den pertsona 6 mota eta eskuinera begira
+🚶🏿♀	oinez ari den emakumea 6 mota
+🚶🏿♀➡	oinez ari den emakumea 6 mota eta eskuinera begira
+🚶🏿♂	oinez ari den gizona 6 mota
+🚶🏿♂➡	oinez ari den gizona 6 mota eta eskuinera begira
 🚷	oinezkorik ez
 🚸	haurrek zeharkatzen duten errepidea
 🚹	gizonen komuna
@@ -3044,23 +3045,23 @@ $textwords
 🤤	aurpegia lerdea dariola
 🤥	aurpegi gezurtia
 🤦	esku-azpia aurpegian
-🤦‍♀	esku-azpia aurpegian duen emakumea
-🤦‍♂	esku-azpia aurpegian duen gizona
+🤦♀	esku-azpia aurpegian duen emakumea
+🤦♂	esku-azpia aurpegian duen gizona
 🤦🏻	esku-azpia aurpegian 1–2 mota
-🤦🏻‍♀	esku-azpia aurpegian duen emakumea 1–2 mota
-🤦🏻‍♂	esku-azpia aurpegian duen gizona 1–2 mota
+🤦🏻♀	esku-azpia aurpegian duen emakumea 1–2 mota
+🤦🏻♂	esku-azpia aurpegian duen gizona 1–2 mota
 🤦🏼	esku-azpia aurpegian 3 mota
-🤦🏼‍♀	esku-azpia aurpegian duen emakumea 3 mota
-🤦🏼‍♂	esku-azpia aurpegian duen gizona 3 mota
+🤦🏼♀	esku-azpia aurpegian duen emakumea 3 mota
+🤦🏼♂	esku-azpia aurpegian duen gizona 3 mota
 🤦🏽	esku-azpia aurpegian bitarteko azal-tonua
-🤦🏽‍♀	esku-azpia aurpegian duen emakumea bitarteko azal-tonua
-🤦🏽‍♂	esku-azpia aurpegian duen gizona bitarteko azal-tonua
+🤦🏽♀	esku-azpia aurpegian duen emakumea bitarteko azal-tonua
+🤦🏽♂	esku-azpia aurpegian duen gizona bitarteko azal-tonua
 🤦🏾	esku-azpia aurpegian 5 mota
-🤦🏾‍♀	esku-azpia aurpegian duen emakumea 5 mota
-🤦🏾‍♂	esku-azpia aurpegian duen gizona 5 mota
+🤦🏾♀	esku-azpia aurpegian duen emakumea 5 mota
+🤦🏾♂	esku-azpia aurpegian duen gizona 5 mota
 🤦🏿	esku-azpia aurpegian 6 mota
-🤦🏿‍♀	esku-azpia aurpegian duen emakumea 6 mota
-🤦🏿‍♂	esku-azpia aurpegian duen gizona 6 mota
+🤦🏿♀	esku-azpia aurpegian duen emakumea 6 mota
+🤦🏿♂	esku-azpia aurpegian duen gizona 6 mota
 🤧	aurpegia mukiak kentzen
 🤨	bekaina jasota duen aurpegia
 🤩	izar
@@ -3101,23 +3102,23 @@ $textwords
 🤴🏾	printzea 5 mota
 🤴🏿	printzea 6 mota
 🤵	pertsona esmokinean
-🤵‍♀	emakumea esmokinean
-🤵‍♂	gizona esmokinean
+🤵♀	emakumea esmokinean
+🤵♂	gizona esmokinean
 🤵🏻	pertsona esmokinean 1–2 mota
-🤵🏻‍♀	emakumea esmokinean 1–2 mota
-🤵🏻‍♂	gizona esmokinean 1–2 mota
+🤵🏻♀	emakumea esmokinean 1–2 mota
+🤵🏻♂	gizona esmokinean 1–2 mota
 🤵🏼	pertsona esmokinean 3 mota
-🤵🏼‍♀	emakumea esmokinean 3 mota
-🤵🏼‍♂	gizona esmokinean 3 mota
+🤵🏼♀	emakumea esmokinean 3 mota
+🤵🏼♂	gizona esmokinean 3 mota
 🤵🏽	pertsona esmokinean bitarteko azal-tonua
-🤵🏽‍♀	emakumea esmokinean bitarteko azal-tonua
-🤵🏽‍♂	gizona esmokinean bitarteko azal-tonua
+🤵🏽♀	emakumea esmokinean bitarteko azal-tonua
+🤵🏽♂	gizona esmokinean bitarteko azal-tonua
 🤵🏾	pertsona esmokinean 5 mota
-🤵🏾‍♀	emakumea esmokinean 5 mota
-🤵🏾‍♂	gizona esmokinean 5 mota
+🤵🏾♀	emakumea esmokinean 5 mota
+🤵🏾♂	gizona esmokinean 5 mota
 🤵🏿	pertsona esmokinean 6 mota
-🤵🏿‍♀	emakumea esmokinean 6 mota
-🤵🏿‍♂	gizona esmokinean 6 mota
+🤵🏿♀	emakumea esmokinean 6 mota
+🤵🏿♂	gizona esmokinean 6 mota
 🤶	gabonetako ama
 🤶🏻	gabonetako ama 1–2 mota
 🤶🏼	gabonetako ama 3 mota
@@ -3125,114 +3126,114 @@ $textwords
 🤶🏾	gabonetako ama 5 mota
 🤶🏿	gabonetako ama 6 mota
 🤷	sorbaldak altxatu
-🤷‍♀	sorbaldak altxatzen ari den emakumea
-🤷‍♂	sorbaldak altxatzen ari den gizona
+🤷♀	sorbaldak altxatzen ari den emakumea
+🤷♂	sorbaldak altxatzen ari den gizona
 🤷🏻	sorbaldak altxatu 1–2 mota
-🤷🏻‍♀	sorbaldak altxatzen ari den emakumea 1–2 mota
-🤷🏻‍♂	sorbaldak altxatzen ari den gizona 1–2 mota
+🤷🏻♀	sorbaldak altxatzen ari den emakumea 1–2 mota
+🤷🏻♂	sorbaldak altxatzen ari den gizona 1–2 mota
 🤷🏼	sorbaldak altxatu 3 mota
-🤷🏼‍♀	sorbaldak altxatzen ari den emakumea 3 mota
-🤷🏼‍♂	sorbaldak altxatzen ari den gizona 3 mota
+🤷🏼♀	sorbaldak altxatzen ari den emakumea 3 mota
+🤷🏼♂	sorbaldak altxatzen ari den gizona 3 mota
 🤷🏽	sorbaldak altxatu bitarteko azal-tonua
-🤷🏽‍♀	sorbaldak altxatzen ari den emakumea bitarteko azal-tonua
-🤷🏽‍♂	sorbaldak altxatzen ari den gizona bitarteko azal-tonua
+🤷🏽♀	sorbaldak altxatzen ari den emakumea bitarteko azal-tonua
+🤷🏽♂	sorbaldak altxatzen ari den gizona bitarteko azal-tonua
 🤷🏾	sorbaldak altxatu 5 mota
-🤷🏾‍♀	sorbaldak altxatzen ari den emakumea 5 mota
-🤷🏾‍♂	sorbaldak altxatzen ari den gizona 5 mota
+🤷🏾♀	sorbaldak altxatzen ari den emakumea 5 mota
+🤷🏾♂	sorbaldak altxatzen ari den gizona 5 mota
 🤷🏿	sorbaldak altxatu 6 mota
-🤷🏿‍♀	sorbaldak altxatzen ari den emakumea 6 mota
-🤷🏿‍♂	sorbaldak altxatzen ari den gizona 6 mota
+🤷🏿♀	sorbaldak altxatzen ari den emakumea 6 mota
+🤷🏿♂	sorbaldak altxatzen ari den gizona 6 mota
 🤸	alboko gurpila
-🤸‍♀	gurpil-ariketa egiten ari den emakumea
-🤸‍♂	gurpil-ariketa egiten ari den gizona
+🤸♀	gurpil-ariketa egiten ari den emakumea
+🤸♂	gurpil-ariketa egiten ari den gizona
 🤸🏻	alboko gurpila 1–2 mota
-🤸🏻‍♀	gurpil-ariketa egiten ari den emakumea 1–2 mota
-🤸🏻‍♂	gurpil-ariketa egiten ari den gizona 1–2 mota
+🤸🏻♀	gurpil-ariketa egiten ari den emakumea 1–2 mota
+🤸🏻♂	gurpil-ariketa egiten ari den gizona 1–2 mota
 🤸🏼	alboko gurpila 3 mota
-🤸🏼‍♀	gurpil-ariketa egiten ari den emakumea 3 mota
-🤸🏼‍♂	gurpil-ariketa egiten ari den gizona 3 mota
+🤸🏼♀	gurpil-ariketa egiten ari den emakumea 3 mota
+🤸🏼♂	gurpil-ariketa egiten ari den gizona 3 mota
 🤸🏽	alboko gurpila bitarteko azal-tonua
-🤸🏽‍♀	gurpil-ariketa egiten ari den emakumea bitarteko azal-tonua
-🤸🏽‍♂	gurpil-ariketa egiten ari den gizona bitarteko azal-tonua
+🤸🏽♀	gurpil-ariketa egiten ari den emakumea bitarteko azal-tonua
+🤸🏽♂	gurpil-ariketa egiten ari den gizona bitarteko azal-tonua
 🤸🏾	alboko gurpila 5 mota
-🤸🏾‍♀	gurpil-ariketa egiten ari den emakumea 5 mota
-🤸🏾‍♂	gurpil-ariketa egiten ari den gizona 5 mota
+🤸🏾♀	gurpil-ariketa egiten ari den emakumea 5 mota
+🤸🏾♂	gurpil-ariketa egiten ari den gizona 5 mota
 🤸🏿	alboko gurpila 6 mota
-🤸🏿‍♀	gurpil-ariketa egiten ari den emakumea 6 mota
-🤸🏿‍♂	gurpil-ariketa egiten ari den gizona 6 mota
+🤸🏿♀	gurpil-ariketa egiten ari den emakumea 6 mota
+🤸🏿♂	gurpil-ariketa egiten ari den gizona 6 mota
 🤹	malabarismoa
-🤹‍♀	emakumea malabarismotan
-🤹‍♂	gizona malabarismotan
+🤹♀	emakumea malabarismotan
+🤹♂	gizona malabarismotan
 🤹🏻	malabarismoa 1–2 mota
-🤹🏻‍♀	emakumea malabarismotan 1–2 mota
-🤹🏻‍♂	gizona malabarismotan 1–2 mota
+🤹🏻♀	emakumea malabarismotan 1–2 mota
+🤹🏻♂	gizona malabarismotan 1–2 mota
 🤹🏼	malabarismoa 3 mota
-🤹🏼‍♀	emakumea malabarismotan 3 mota
-🤹🏼‍♂	gizona malabarismotan 3 mota
+🤹🏼♀	emakumea malabarismotan 3 mota
+🤹🏼♂	gizona malabarismotan 3 mota
 🤹🏽	malabarismoa bitarteko azal-tonua
-🤹🏽‍♀	emakumea malabarismotan bitarteko azal-tonua
-🤹🏽‍♂	gizona malabarismotan bitarteko azal-tonua
+🤹🏽♀	emakumea malabarismotan bitarteko azal-tonua
+🤹🏽♂	gizona malabarismotan bitarteko azal-tonua
 🤹🏾	malabarismoa 5 mota
-🤹🏾‍♀	emakumea malabarismotan 5 mota
-🤹🏾‍♂	gizona malabarismotan 5 mota
+🤹🏾♀	emakumea malabarismotan 5 mota
+🤹🏾♂	gizona malabarismotan 5 mota
 🤹🏿	malabarismoa 6 mota
-🤹🏿‍♀	emakumea malabarismotan 6 mota
-🤹🏿‍♂	gizona malabarismotan 6 mota
+🤹🏿♀	emakumea malabarismotan 6 mota
+🤹🏿♂	gizona malabarismotan 6 mota
 🤺	eskrimalaria
 🤼	borrokalariak
-🤼‍♀	emakumeak borrokan
-🤼‍♂	gizonak borrokan
+🤼♀	emakumeak borrokan
+🤼♂	gizonak borrokan
 🤼🏻	borrokalariak 1–2 mota
-🤼🏻‍♀	emakumeak borrokan 1–2 mota
-🤼🏻‍♂	gizonak borrokan 1–2 mota
+🤼🏻♀	emakumeak borrokan 1–2 mota
+🤼🏻♂	gizonak borrokan 1–2 mota
 🤼🏼	borrokalariak 3 mota
-🤼🏼‍♀	emakumeak borrokan 3 mota
-🤼🏼‍♂	gizonak borrokan 3 mota
+🤼🏼♀	emakumeak borrokan 3 mota
+🤼🏼♂	gizonak borrokan 3 mota
 🤼🏽	borrokalariak bitarteko azal-tonua
-🤼🏽‍♀	emakumeak borrokan bitarteko azal-tonua
-🤼🏽‍♂	gizonak borrokan bitarteko azal-tonua
+🤼🏽♀	emakumeak borrokan bitarteko azal-tonua
+🤼🏽♂	gizonak borrokan bitarteko azal-tonua
 🤼🏾	borrokalariak 5 mota
-🤼🏾‍♀	emakumeak borrokan 5 mota
-🤼🏾‍♂	gizonak borrokan 5 mota
+🤼🏾♀	emakumeak borrokan 5 mota
+🤼🏾♂	gizonak borrokan 5 mota
 🤼🏿	borrokalariak 6 mota
-🤼🏿‍♀	emakumeak borrokan 6 mota
-🤼🏿‍♂	gizonak borrokan 6 mota
+🤼🏿♀	emakumeak borrokan 6 mota
+🤼🏿♂	gizonak borrokan 6 mota
 🤽	waterpoloa
-🤽‍♀	emakumea waterpoloan jolasten
-🤽‍♂	gizona waterpoloan jolasten
+🤽♀	emakumea waterpoloan jolasten
+🤽♂	gizona waterpoloan jolasten
 🤽🏻	waterpoloa 1–2 mota
-🤽🏻‍♀	emakumea waterpoloan jolasten 1–2 mota
-🤽🏻‍♂	gizona waterpoloan jolasten 1–2 mota
+🤽🏻♀	emakumea waterpoloan jolasten 1–2 mota
+🤽🏻♂	gizona waterpoloan jolasten 1–2 mota
 🤽🏼	waterpoloa 3 mota
-🤽🏼‍♀	emakumea waterpoloan jolasten 3 mota
-🤽🏼‍♂	gizona waterpoloan jolasten 3 mota
+🤽🏼♀	emakumea waterpoloan jolasten 3 mota
+🤽🏼♂	gizona waterpoloan jolasten 3 mota
 🤽🏽	waterpoloa bitarteko azal-tonua
-🤽🏽‍♀	emakumea waterpoloan jolasten bitarteko azal-tonua
-🤽🏽‍♂	gizona waterpoloan jolasten bitarteko azal-tonua
+🤽🏽♀	emakumea waterpoloan jolasten bitarteko azal-tonua
+🤽🏽♂	gizona waterpoloan jolasten bitarteko azal-tonua
 🤽🏾	waterpoloa 5 mota
-🤽🏾‍♀	emakumea waterpoloan jolasten 5 mota
-🤽🏾‍♂	gizona waterpoloan jolasten 5 mota
+🤽🏾♀	emakumea waterpoloan jolasten 5 mota
+🤽🏾♂	gizona waterpoloan jolasten 5 mota
 🤽🏿	waterpoloa 6 mota
-🤽🏿‍♀	emakumea waterpoloan jolasten 6 mota
-🤽🏿‍♂	gizona waterpoloan jolasten 6 mota
+🤽🏿♀	emakumea waterpoloan jolasten 6 mota
+🤽🏿♂	gizona waterpoloan jolasten 6 mota
 🤾	eskubaloia
-🤾‍♀	emakumea eskubaloian jolasten
-🤾‍♂	gizona eskubaloian jolasten
+🤾♀	emakumea eskubaloian jolasten
+🤾♂	gizona eskubaloian jolasten
 🤾🏻	eskubaloia 1–2 mota
-🤾🏻‍♀	emakumea eskubaloian jolasten 1–2 mota
-🤾🏻‍♂	gizona eskubaloian jolasten 1–2 mota
+🤾🏻♀	emakumea eskubaloian jolasten 1–2 mota
+🤾🏻♂	gizona eskubaloian jolasten 1–2 mota
 🤾🏼	eskubaloia 3 mota
-🤾🏼‍♀	emakumea eskubaloian jolasten 3 mota
-🤾🏼‍♂	gizona eskubaloian jolasten 3 mota
+🤾🏼♀	emakumea eskubaloian jolasten 3 mota
+🤾🏼♂	gizona eskubaloian jolasten 3 mota
 🤾🏽	eskubaloia bitarteko azal-tonua
-🤾🏽‍♀	emakumea eskubaloian jolasten bitarteko azal-tonua
-🤾🏽‍♂	gizona eskubaloian jolasten bitarteko azal-tonua
+🤾🏽♀	emakumea eskubaloian jolasten bitarteko azal-tonua
+🤾🏽♂	gizona eskubaloian jolasten bitarteko azal-tonua
 🤾🏾	eskubaloia 5 mota
-🤾🏾‍♀	emakumea eskubaloian jolasten 5 mota
-🤾🏾‍♂	gizona eskubaloian jolasten 5 mota
+🤾🏾♀	emakumea eskubaloian jolasten 5 mota
+🤾🏾♂	gizona eskubaloian jolasten 5 mota
 🤾🏿	eskubaloia 6 mota
-🤾🏿‍♀	emakumea eskubaloian jolasten 6 mota
-🤾🏿‍♂	gizona eskubaloian jolasten 6 mota
+🤾🏿♀	emakumea eskubaloian jolasten 6 mota
+🤾🏿♂	gizona eskubaloian jolasten 6 mota
 🤿	urpekari-maskara
 🥀	lore zimela
 🥁	danborra
@@ -3369,41 +3370,41 @@ $textwords
 🦶🏿	oin 6 mota
 🦷	hortz
 🦸	superheroi
-🦸‍♀	emakumezko superheroi
-🦸‍♂	gizonezko superheroi
+🦸♀	emakumezko superheroi
+🦸♂	gizonezko superheroi
 🦸🏻	superheroi 1–2 mota
-🦸🏻‍♀	emakumezko superheroi 1–2 mota
-🦸🏻‍♂	gizonezko superheroi 1–2 mota
+🦸🏻♀	emakumezko superheroi 1–2 mota
+🦸🏻♂	gizonezko superheroi 1–2 mota
 🦸🏼	superheroi 3 mota
-🦸🏼‍♀	emakumezko superheroi 3 mota
-🦸🏼‍♂	gizonezko superheroi 3 mota
+🦸🏼♀	emakumezko superheroi 3 mota
+🦸🏼♂	gizonezko superheroi 3 mota
 🦸🏽	superheroi bitarteko azal-tonua
-🦸🏽‍♀	emakumezko superheroi bitarteko azal-tonua
-🦸🏽‍♂	gizonezko superheroi bitarteko azal-tonua
+🦸🏽♀	emakumezko superheroi bitarteko azal-tonua
+🦸🏽♂	gizonezko superheroi bitarteko azal-tonua
 🦸🏾	superheroi 5 mota
-🦸🏾‍♀	emakumezko superheroi 5 mota
-🦸🏾‍♂	gizonezko superheroi 5 mota
+🦸🏾♀	emakumezko superheroi 5 mota
+🦸🏾♂	gizonezko superheroi 5 mota
 🦸🏿	superheroi 6 mota
-🦸🏿‍♀	emakumezko superheroi 6 mota
-🦸🏿‍♂	gizonezko superheroi 6 mota
+🦸🏿♀	emakumezko superheroi 6 mota
+🦸🏿♂	gizonezko superheroi 6 mota
 🦹	superbilau
-🦹‍♀	emakumezko superbilau
-🦹‍♂	gizonezko superbilau
+🦹♀	emakumezko superbilau
+🦹♂	gizonezko superbilau
 🦹🏻	superbilau 1–2 mota
-🦹🏻‍♀	emakumezko superbilau 1–2 mota
-🦹🏻‍♂	gizonezko superbilau 1–2 mota
+🦹🏻♀	emakumezko superbilau 1–2 mota
+🦹🏻♂	gizonezko superbilau 1–2 mota
 🦹🏼	superbilau 3 mota
-🦹🏼‍♀	emakumezko superbilau 3 mota
-🦹🏼‍♂	gizonezko superbilau 3 mota
+🦹🏼♀	emakumezko superbilau 3 mota
+🦹🏼♂	gizonezko superbilau 3 mota
 🦹🏽	superbilau bitarteko azal-tonua
-🦹🏽‍♀	emakumezko superbilau bitarteko azal-tonua
-🦹🏽‍♂	gizonezko superbilau bitarteko azal-tonua
+🦹🏽♀	emakumezko superbilau bitarteko azal-tonua
+🦹🏽♂	gizonezko superbilau bitarteko azal-tonua
 🦹🏾	superbilau 5 mota
-🦹🏾‍♀	emakumezko superbilau 5 mota
-🦹🏾‍♂	gizonezko superbilau 5 mota
+🦹🏾♀	emakumezko superbilau 5 mota
+🦹🏾♂	gizonezko superbilau 5 mota
 🦹🏿	superbilau 6 mota
-🦹🏿‍♀	emakumezko superbilau 6 mota
-🦹🏿‍♂	gizonezko superbilau 6 mota
+🦹🏿♀	emakumezko superbilau 6 mota
+🦹🏿♂	gizonezko superbilau 6 mota
 🦺	segurtasun-jaka
 🦻	audifonoa duen belarria
 🦻🏻	audifonoa duen belarria 1–2 mota
@@ -3429,368 +3430,368 @@ $textwords
 🧋	te burbuiladun
 🧌	trolla
 🧍	zutik dagoen pertsona
-🧍‍♀	zutik dagoen emakumea
-🧍‍♂	zutik dagoen gizona
+🧍♀	zutik dagoen emakumea
+🧍♂	zutik dagoen gizona
 🧍🏻	zutik dagoen pertsona 1–2 mota
-🧍🏻‍♀	zutik dagoen emakumea 1–2 mota
-🧍🏻‍♂	zutik dagoen gizona 1–2 mota
+🧍🏻♀	zutik dagoen emakumea 1–2 mota
+🧍🏻♂	zutik dagoen gizona 1–2 mota
 🧍🏼	zutik dagoen pertsona 3 mota
-🧍🏼‍♀	zutik dagoen emakumea 3 mota
-🧍🏼‍♂	zutik dagoen gizona 3 mota
+🧍🏼♀	zutik dagoen emakumea 3 mota
+🧍🏼♂	zutik dagoen gizona 3 mota
 🧍🏽	zutik dagoen pertsona bitarteko azal-tonua
-🧍🏽‍♀	zutik dagoen emakumea bitarteko azal-tonua
-🧍🏽‍♂	zutik dagoen gizona bitarteko azal-tonua
+🧍🏽♀	zutik dagoen emakumea bitarteko azal-tonua
+🧍🏽♂	zutik dagoen gizona bitarteko azal-tonua
 🧍🏾	zutik dagoen pertsona 5 mota
-🧍🏾‍♀	zutik dagoen emakumea 5 mota
-🧍🏾‍♂	zutik dagoen gizona 5 mota
+🧍🏾♀	zutik dagoen emakumea 5 mota
+🧍🏾♂	zutik dagoen gizona 5 mota
 🧍🏿	zutik dagoen pertsona 6 mota
-🧍🏿‍♀	zutik dagoen emakumea 6 mota
-🧍🏿‍♂	zutik dagoen gizona 6 mota
+🧍🏿♀	zutik dagoen emakumea 6 mota
+🧍🏿♂	zutik dagoen gizona 6 mota
 🧎	belauniko dagoen pertsona
-🧎‍➡	belauniko dagoen pertsona eskuinera begira
-🧎‍♀	belauniko dagoen emakumea
-🧎‍♀‍➡	belauniko dagoen emakumea eskuinera begira
-🧎‍♂	belauniko dagoen gizona
-🧎‍♂‍➡	belauniko dagoen gizona eskuinera begira
+🧎➡	belauniko dagoen pertsona eskuinera begira
+🧎♀	belauniko dagoen emakumea
+🧎♀➡	belauniko dagoen emakumea eskuinera begira
+🧎♂	belauniko dagoen gizona
+🧎♂➡	belauniko dagoen gizona eskuinera begira
 🧎🏻	belauniko dagoen pertsona 1–2 mota
-🧎🏻‍➡	belauniko dagoen pertsona 1–2 mota eta eskuinera begira
-🧎🏻‍♀	belauniko dagoen emakumea 1–2 mota
-🧎🏻‍♀‍➡	belauniko dagoen emakumea 1–2 mota eta eskuinera begira
-🧎🏻‍♂	belauniko dagoen gizona 1–2 mota
-🧎🏻‍♂‍➡	belauniko dagoen gizona 1–2 mota eta eskuinera begira
+🧎🏻➡	belauniko dagoen pertsona 1–2 mota eta eskuinera begira
+🧎🏻♀	belauniko dagoen emakumea 1–2 mota
+🧎🏻♀➡	belauniko dagoen emakumea 1–2 mota eta eskuinera begira
+🧎🏻♂	belauniko dagoen gizona 1–2 mota
+🧎🏻♂➡	belauniko dagoen gizona 1–2 mota eta eskuinera begira
 🧎🏼	belauniko dagoen pertsona 3 mota
-🧎🏼‍➡	belauniko dagoen pertsona 3 mota eta eskuinera begira
-🧎🏼‍♀	belauniko dagoen emakumea 3 mota
-🧎🏼‍♀‍➡	belauniko dagoen emakumea 3 mota eta eskuinera begira
-🧎🏼‍♂	belauniko dagoen gizona 3 mota
-🧎🏼‍♂‍➡	belauniko dagoen gizona 3 mota eta eskuinera begira
+🧎🏼➡	belauniko dagoen pertsona 3 mota eta eskuinera begira
+🧎🏼♀	belauniko dagoen emakumea 3 mota
+🧎🏼♀➡	belauniko dagoen emakumea 3 mota eta eskuinera begira
+🧎🏼♂	belauniko dagoen gizona 3 mota
+🧎🏼♂➡	belauniko dagoen gizona 3 mota eta eskuinera begira
 🧎🏽	belauniko dagoen pertsona bitarteko azal-tonua
-🧎🏽‍➡	belauniko dagoen pertsona bitarteko azal-tonua eta eskuinera begira
-🧎🏽‍♀	belauniko dagoen emakumea bitarteko azal-tonua
-🧎🏽‍♀‍➡	belauniko dagoen emakumea bitarteko azal-tonua eta eskuinera begira
-🧎🏽‍♂	belauniko dagoen gizona bitarteko azal-tonua
-🧎🏽‍♂‍➡	belauniko dagoen gizona bitarteko azal-tonua eta eskuinera begira
+🧎🏽➡	belauniko dagoen pertsona bitarteko azal-tonua eta eskuinera begira
+🧎🏽♀	belauniko dagoen emakumea bitarteko azal-tonua
+🧎🏽♀➡	belauniko dagoen emakumea bitarteko azal-tonua eta eskuinera begira
+🧎🏽♂	belauniko dagoen gizona bitarteko azal-tonua
+🧎🏽♂➡	belauniko dagoen gizona bitarteko azal-tonua eta eskuinera begira
 🧎🏾	belauniko dagoen pertsona 5 mota
-🧎🏾‍➡	belauniko dagoen pertsona 5 mota eta eskuinera begira
-🧎🏾‍♀	belauniko dagoen emakumea 5 mota
-🧎🏾‍♀‍➡	belauniko dagoen emakumea 5 mota eta eskuinera begira
-🧎🏾‍♂	belauniko dagoen gizona 5 mota
-🧎🏾‍♂‍➡	belauniko dagoen gizona 5 mota eta eskuinera begira
+🧎🏾➡	belauniko dagoen pertsona 5 mota eta eskuinera begira
+🧎🏾♀	belauniko dagoen emakumea 5 mota
+🧎🏾♀➡	belauniko dagoen emakumea 5 mota eta eskuinera begira
+🧎🏾♂	belauniko dagoen gizona 5 mota
+🧎🏾♂➡	belauniko dagoen gizona 5 mota eta eskuinera begira
 🧎🏿	belauniko dagoen pertsona 6 mota
-🧎🏿‍➡	belauniko dagoen pertsona 6 mota eta eskuinera begira
-🧎🏿‍♀	belauniko dagoen emakumea 6 mota
-🧎🏿‍♀‍➡	belauniko dagoen emakumea 6 mota eta eskuinera begira
-🧎🏿‍♂	belauniko dagoen gizona 6 mota
-🧎🏿‍♂‍➡	belauniko dagoen gizona 6 mota eta eskuinera begira
+🧎🏿➡	belauniko dagoen pertsona 6 mota eta eskuinera begira
+🧎🏿♀	belauniko dagoen emakumea 6 mota
+🧎🏿♀➡	belauniko dagoen emakumea 6 mota eta eskuinera begira
+🧎🏿♂	belauniko dagoen gizona 6 mota
+🧎🏿♂➡	belauniko dagoen gizona 6 mota eta eskuinera begira
 🧏	gorra
-🧏‍♀	emakume gorra
-🧏‍♂	gizon gorra
+🧏♀	emakume gorra
+🧏♂	gizon gorra
 🧏🏻	gorra 1–2 mota
-🧏🏻‍♀	emakume gorra 1–2 mota
-🧏🏻‍♂	gizon gorra 1–2 mota
+🧏🏻♀	emakume gorra 1–2 mota
+🧏🏻♂	gizon gorra 1–2 mota
 🧏🏼	gorra 3 mota
-🧏🏼‍♀	emakume gorra 3 mota
-🧏🏼‍♂	gizon gorra 3 mota
+🧏🏼♀	emakume gorra 3 mota
+🧏🏼♂	gizon gorra 3 mota
 🧏🏽	gorra bitarteko azal-tonua
-🧏🏽‍♀	emakume gorra bitarteko azal-tonua
-🧏🏽‍♂	gizon gorra bitarteko azal-tonua
+🧏🏽♀	emakume gorra bitarteko azal-tonua
+🧏🏽♂	gizon gorra bitarteko azal-tonua
 🧏🏾	gorra 5 mota
-🧏🏾‍♀	emakume gorra 5 mota
-🧏🏾‍♂	gizon gorra 5 mota
+🧏🏾♀	emakume gorra 5 mota
+🧏🏾♂	gizon gorra 5 mota
 🧏🏿	gorra 6 mota
-🧏🏿‍♀	emakume gorra 6 mota
-🧏🏿‍♂	gizon gorra 6 mota
+🧏🏿♀	emakume gorra 6 mota
+🧏🏿♂	gizon gorra 6 mota
 🧐	monokulo bat duen aurpegia
 🧑	pertsona
-🧑‍✈	pilotua
-🧑‍⚕	sendagilea
-🧑‍⚖	epailea
-🧑‍🌾	nekazaria
-🧑‍🍳	sukaldaria
-🧑‍🍼	haurra elikatzen
-🧑‍🎄	bizarzuri
-🧑‍🎓	ikaslea
-🧑‍🎤	abeslaria
-🧑‍🎨	artista
-🧑‍🏫	irakaslea
-🧑‍🏭	fabrikako langilea
+🧑✈	pilotua
+🧑⚕	sendagilea
+🧑⚖	epailea
+🧑🌾	nekazaria
+🧑🍳	sukaldaria
+🧑🍼	haurra elikatzen
+🧑🎄	bizarzuri
+🧑🎓	ikaslea
+🧑🎤	abeslaria
+🧑🎨	artista
+🧑🏫	irakaslea
+🧑🏭	fabrikako langilea
 🧑🏻	pertsona 1–2 mota
-🧑🏻‍✈	pilotua 1–2 mota
-🧑🏻‍❤‍💋‍🧑🏼	musu pertsona pertsona 1–2 mota eta 3 mota
-🧑🏻‍❤‍💋‍🧑🏽	musu pertsona pertsona 1–2 mota eta bitarteko azal-tonua
-🧑🏻‍❤‍💋‍🧑🏾	musu pertsona pertsona 1–2 mota eta 5 mota
-🧑🏻‍❤‍💋‍🧑🏿	musu pertsona pertsona 1–2 mota eta 6 mota
-🧑🏻‍❤‍🧑🏼	bihotza erdian duen bikotea pertsona pertsona 1–2 mota eta 3 mota
-🧑🏻‍❤‍🧑🏽	bihotza erdian duen bikotea pertsona pertsona 1–2 mota eta bitarteko azal-tonua
-🧑🏻‍❤‍🧑🏾	bihotza erdian duen bikotea pertsona pertsona 1–2 mota eta 5 mota
-🧑🏻‍❤‍🧑🏿	bihotza erdian duen bikotea pertsona pertsona 1–2 mota eta 6 mota
-🧑🏻‍⚕	sendagilea 1–2 mota
-🧑🏻‍⚖	epailea 1–2 mota
-🧑🏻‍🌾	nekazaria 1–2 mota
-🧑🏻‍🍳	sukaldaria 1–2 mota
-🧑🏻‍🍼	haurra elikatzen 1–2 mota
-🧑🏻‍🎄	bizarzuri 1–2 mota
-🧑🏻‍🎓	ikaslea 1–2 mota
-🧑🏻‍🎤	abeslaria 1–2 mota
-🧑🏻‍🎨	artista 1–2 mota
-🧑🏻‍🏫	irakaslea 1–2 mota
-🧑🏻‍🏭	fabrikako langilea 1–2 mota
-🧑🏻‍🐰‍🧑🏼	jendea untxi-belarriak jantzita 1–2 mota eta 3 mota
-🧑🏻‍🐰‍🧑🏽	jendea untxi-belarriak jantzita 1–2 mota eta bitarteko azal-tonua
-🧑🏻‍🐰‍🧑🏾	jendea untxi-belarriak jantzita 1–2 mota eta 5 mota
-🧑🏻‍🐰‍🧑🏿	jendea untxi-belarriak jantzita 1–2 mota eta 6 mota
-🧑🏻‍💻	teknologialaria 1–2 mota
-🧑🏻‍💼	bulegaria 1–2 mota
-🧑🏻‍🔧	mekanikaria 1–2 mota
-🧑🏻‍🔬	zientzialaria 1–2 mota
-🧑🏻‍🚀	astronauta 1–2 mota
-🧑🏻‍🚒	suhiltzailea 1–2 mota
-🧑🏻‍🤝‍🧑🏻	bi pertsona elkarri eskua ematen 1–2 mota
-🧑🏻‍🤝‍🧑🏼	bi pertsona elkarri eskua ematen 1–2 mota eta 3 mota
-🧑🏻‍🤝‍🧑🏽	bi pertsona elkarri eskua ematen 1–2 mota eta bitarteko azal-tonua
-🧑🏻‍🤝‍🧑🏾	bi pertsona elkarri eskua ematen 1–2 mota eta 5 mota
-🧑🏻‍🤝‍🧑🏿	bi pertsona elkarri eskua ematen 1–2 mota eta 6 mota
-🧑🏻‍🦯	itsu-makila daraman pertsona 1–2 mota
-🧑🏻‍🦯‍➡	itsu-makila daraman pertsona 1–2 mota eta eskuinera begira
-🧑🏻‍🦰	pertsona 1–2 mota eta ilegorri
-🧑🏻‍🦱	pertsona 1–2 mota eta ile kizkur
-🧑🏻‍🦲	pertsona 1–2 mota eta burusoil
-🧑🏻‍🦳	pertsona 1–2 mota eta ilezuri
-🧑🏻‍🦼	gurpil-aulki motordunean doan pertsona 1–2 mota
-🧑🏻‍🦼‍➡	gurpil-aulki motordunean doan pertsona 1–2 mota eta eskuinera begira
-🧑🏻‍🦽	eskuzko gurpil-aulkian doan pertsona 1–2 mota
-🧑🏻‍🦽‍➡	eskuzko gurpil-aulkian doan pertsona 1–2 mota eta eskuinera begira
-🧑🏻‍🩰	ballet-dantzaria 1–2 mota
-🧑🏻‍🫯‍🧑🏼	borrokalariak 1–2 mota eta 3 mota
-🧑🏻‍🫯‍🧑🏽	borrokalariak 1–2 mota eta bitarteko azal-tonua
-🧑🏻‍🫯‍🧑🏾	borrokalariak 1–2 mota eta 5 mota
-🧑🏻‍🫯‍🧑🏿	borrokalariak 1–2 mota eta 6 mota
+🧑🏻✈	pilotua 1–2 mota
+🧑🏻❤💋🧑🏼	musu pertsona pertsona 1–2 mota eta 3 mota
+🧑🏻❤💋🧑🏽	musu pertsona pertsona 1–2 mota eta bitarteko azal-tonua
+🧑🏻❤💋🧑🏾	musu pertsona pertsona 1–2 mota eta 5 mota
+🧑🏻❤💋🧑🏿	musu pertsona pertsona 1–2 mota eta 6 mota
+🧑🏻❤🧑🏼	bihotza erdian duen bikotea pertsona pertsona 1–2 mota eta 3 mota
+🧑🏻❤🧑🏽	bihotza erdian duen bikotea pertsona pertsona 1–2 mota eta bitarteko azal-tonua
+🧑🏻❤🧑🏾	bihotza erdian duen bikotea pertsona pertsona 1–2 mota eta 5 mota
+🧑🏻❤🧑🏿	bihotza erdian duen bikotea pertsona pertsona 1–2 mota eta 6 mota
+🧑🏻⚕	sendagilea 1–2 mota
+🧑🏻⚖	epailea 1–2 mota
+🧑🏻🌾	nekazaria 1–2 mota
+🧑🏻🍳	sukaldaria 1–2 mota
+🧑🏻🍼	haurra elikatzen 1–2 mota
+🧑🏻🎄	bizarzuri 1–2 mota
+🧑🏻🎓	ikaslea 1–2 mota
+🧑🏻🎤	abeslaria 1–2 mota
+🧑🏻🎨	artista 1–2 mota
+🧑🏻🏫	irakaslea 1–2 mota
+🧑🏻🏭	fabrikako langilea 1–2 mota
+🧑🏻🐰🧑🏼	jendea untxi-belarriak jantzita 1–2 mota eta 3 mota
+🧑🏻🐰🧑🏽	jendea untxi-belarriak jantzita 1–2 mota eta bitarteko azal-tonua
+🧑🏻🐰🧑🏾	jendea untxi-belarriak jantzita 1–2 mota eta 5 mota
+🧑🏻🐰🧑🏿	jendea untxi-belarriak jantzita 1–2 mota eta 6 mota
+🧑🏻💻	teknologialaria 1–2 mota
+🧑🏻💼	bulegaria 1–2 mota
+🧑🏻🔧	mekanikaria 1–2 mota
+🧑🏻🔬	zientzialaria 1–2 mota
+🧑🏻🚀	astronauta 1–2 mota
+🧑🏻🚒	suhiltzailea 1–2 mota
+🧑🏻🤝🧑🏻	bi pertsona elkarri eskua ematen 1–2 mota
+🧑🏻🤝🧑🏼	bi pertsona elkarri eskua ematen 1–2 mota eta 3 mota
+🧑🏻🤝🧑🏽	bi pertsona elkarri eskua ematen 1–2 mota eta bitarteko azal-tonua
+🧑🏻🤝🧑🏾	bi pertsona elkarri eskua ematen 1–2 mota eta 5 mota
+🧑🏻🤝🧑🏿	bi pertsona elkarri eskua ematen 1–2 mota eta 6 mota
+🧑🏻🦯	itsu-makila daraman pertsona 1–2 mota
+🧑🏻🦯➡	itsu-makila daraman pertsona 1–2 mota eta eskuinera begira
+🧑🏻🦰	pertsona 1–2 mota eta ilegorri
+🧑🏻🦱	pertsona 1–2 mota eta ile kizkur
+🧑🏻🦲	pertsona 1–2 mota eta burusoil
+🧑🏻🦳	pertsona 1–2 mota eta ilezuri
+🧑🏻🦼	gurpil-aulki motordunean doan pertsona 1–2 mota
+🧑🏻🦼➡	gurpil-aulki motordunean doan pertsona 1–2 mota eta eskuinera begira
+🧑🏻🦽	eskuzko gurpil-aulkian doan pertsona 1–2 mota
+🧑🏻🦽➡	eskuzko gurpil-aulkian doan pertsona 1–2 mota eta eskuinera begira
+🧑🏻🩰	ballet-dantzaria 1–2 mota
+🧑🏻🫯🧑🏼	borrokalariak 1–2 mota eta 3 mota
+🧑🏻🫯🧑🏽	borrokalariak 1–2 mota eta bitarteko azal-tonua
+🧑🏻🫯🧑🏾	borrokalariak 1–2 mota eta 5 mota
+🧑🏻🫯🧑🏿	borrokalariak 1–2 mota eta 6 mota
 🧑🏼	pertsona 3 mota
-🧑🏼‍✈	pilotua 3 mota
-🧑🏼‍❤‍💋‍🧑🏻	musu pertsona pertsona 3 mota eta 1–2 mota
-🧑🏼‍❤‍💋‍🧑🏽	musu pertsona pertsona 3 mota eta bitarteko azal-tonua
-🧑🏼‍❤‍💋‍🧑🏾	musu pertsona pertsona 3 mota eta 5 mota
-🧑🏼‍❤‍💋‍🧑🏿	musu pertsona pertsona 3 mota eta 6 mota
-🧑🏼‍❤‍🧑🏻	bihotza erdian duen bikotea pertsona pertsona 3 mota eta 1–2 mota
-🧑🏼‍❤‍🧑🏽	bihotza erdian duen bikotea pertsona pertsona 3 mota eta bitarteko azal-tonua
-🧑🏼‍❤‍🧑🏾	bihotza erdian duen bikotea pertsona pertsona 3 mota eta 5 mota
-🧑🏼‍❤‍🧑🏿	bihotza erdian duen bikotea pertsona pertsona 3 mota eta 6 mota
-🧑🏼‍⚕	sendagilea 3 mota
-🧑🏼‍⚖	epailea 3 mota
-🧑🏼‍🌾	nekazaria 3 mota
-🧑🏼‍🍳	sukaldaria 3 mota
-🧑🏼‍🍼	haurra elikatzen 3 mota
-🧑🏼‍🎄	bizarzuri 3 mota
-🧑🏼‍🎓	ikaslea 3 mota
-🧑🏼‍🎤	abeslaria 3 mota
-🧑🏼‍🎨	artista 3 mota
-🧑🏼‍🏫	irakaslea 3 mota
-🧑🏼‍🏭	fabrikako langilea 3 mota
-🧑🏼‍🐰‍🧑🏻	jendea untxi-belarriak jantzita 3 mota eta 1–2 mota
-🧑🏼‍🐰‍🧑🏽	jendea untxi-belarriak jantzita 3 mota eta bitarteko azal-tonua
-🧑🏼‍🐰‍🧑🏾	jendea untxi-belarriak jantzita 3 mota eta 5 mota
-🧑🏼‍🐰‍🧑🏿	jendea untxi-belarriak jantzita 3 mota eta 6 mota
-🧑🏼‍💻	teknologialaria 3 mota
-🧑🏼‍💼	bulegaria 3 mota
-🧑🏼‍🔧	mekanikaria 3 mota
-🧑🏼‍🔬	zientzialaria 3 mota
-🧑🏼‍🚀	astronauta 3 mota
-🧑🏼‍🚒	suhiltzailea 3 mota
-🧑🏼‍🤝‍🧑🏻	bi pertsona elkarri eskua ematen 3 mota eta 1–2 mota
-🧑🏼‍🤝‍🧑🏼	bi pertsona elkarri eskua ematen 3 mota
-🧑🏼‍🤝‍🧑🏽	bi pertsona elkarri eskua ematen 3 mota eta bitarteko azal-tonua
-🧑🏼‍🤝‍🧑🏾	bi pertsona elkarri eskua ematen 3 mota eta 5 mota
-🧑🏼‍🤝‍🧑🏿	bi pertsona elkarri eskua ematen 3 mota eta 6 mota
-🧑🏼‍🦯	itsu-makila daraman pertsona 3 mota
-🧑🏼‍🦯‍➡	itsu-makila daraman pertsona 3 mota eta eskuinera begira
-🧑🏼‍🦰	pertsona 3 mota eta ilegorri
-🧑🏼‍🦱	pertsona 3 mota eta ile kizkur
-🧑🏼‍🦲	pertsona 3 mota eta burusoil
-🧑🏼‍🦳	pertsona 3 mota eta ilezuri
-🧑🏼‍🦼	gurpil-aulki motordunean doan pertsona 3 mota
-🧑🏼‍🦼‍➡	gurpil-aulki motordunean doan pertsona 3 mota eta eskuinera begira
-🧑🏼‍🦽	eskuzko gurpil-aulkian doan pertsona 3 mota
-🧑🏼‍🦽‍➡	eskuzko gurpil-aulkian doan pertsona 3 mota eta eskuinera begira
-🧑🏼‍🩰	ballet-dantzaria 3 mota
-🧑🏼‍🫯‍🧑🏻	borrokalariak 3 mota eta 1–2 mota
-🧑🏼‍🫯‍🧑🏽	borrokalariak 3 mota eta bitarteko azal-tonua
-🧑🏼‍🫯‍🧑🏾	borrokalariak 3 mota eta 5 mota
-🧑🏼‍🫯‍🧑🏿	borrokalariak 3 mota eta 6 mota
+🧑🏼✈	pilotua 3 mota
+🧑🏼❤💋🧑🏻	musu pertsona pertsona 3 mota eta 1–2 mota
+🧑🏼❤💋🧑🏽	musu pertsona pertsona 3 mota eta bitarteko azal-tonua
+🧑🏼❤💋🧑🏾	musu pertsona pertsona 3 mota eta 5 mota
+🧑🏼❤💋🧑🏿	musu pertsona pertsona 3 mota eta 6 mota
+🧑🏼❤🧑🏻	bihotza erdian duen bikotea pertsona pertsona 3 mota eta 1–2 mota
+🧑🏼❤🧑🏽	bihotza erdian duen bikotea pertsona pertsona 3 mota eta bitarteko azal-tonua
+🧑🏼❤🧑🏾	bihotza erdian duen bikotea pertsona pertsona 3 mota eta 5 mota
+🧑🏼❤🧑🏿	bihotza erdian duen bikotea pertsona pertsona 3 mota eta 6 mota
+🧑🏼⚕	sendagilea 3 mota
+🧑🏼⚖	epailea 3 mota
+🧑🏼🌾	nekazaria 3 mota
+🧑🏼🍳	sukaldaria 3 mota
+🧑🏼🍼	haurra elikatzen 3 mota
+🧑🏼🎄	bizarzuri 3 mota
+🧑🏼🎓	ikaslea 3 mota
+🧑🏼🎤	abeslaria 3 mota
+🧑🏼🎨	artista 3 mota
+🧑🏼🏫	irakaslea 3 mota
+🧑🏼🏭	fabrikako langilea 3 mota
+🧑🏼🐰🧑🏻	jendea untxi-belarriak jantzita 3 mota eta 1–2 mota
+🧑🏼🐰🧑🏽	jendea untxi-belarriak jantzita 3 mota eta bitarteko azal-tonua
+🧑🏼🐰🧑🏾	jendea untxi-belarriak jantzita 3 mota eta 5 mota
+🧑🏼🐰🧑🏿	jendea untxi-belarriak jantzita 3 mota eta 6 mota
+🧑🏼💻	teknologialaria 3 mota
+🧑🏼💼	bulegaria 3 mota
+🧑🏼🔧	mekanikaria 3 mota
+🧑🏼🔬	zientzialaria 3 mota
+🧑🏼🚀	astronauta 3 mota
+🧑🏼🚒	suhiltzailea 3 mota
+🧑🏼🤝🧑🏻	bi pertsona elkarri eskua ematen 3 mota eta 1–2 mota
+🧑🏼🤝🧑🏼	bi pertsona elkarri eskua ematen 3 mota
+🧑🏼🤝🧑🏽	bi pertsona elkarri eskua ematen 3 mota eta bitarteko azal-tonua
+🧑🏼🤝🧑🏾	bi pertsona elkarri eskua ematen 3 mota eta 5 mota
+🧑🏼🤝🧑🏿	bi pertsona elkarri eskua ematen 3 mota eta 6 mota
+🧑🏼🦯	itsu-makila daraman pertsona 3 mota
+🧑🏼🦯➡	itsu-makila daraman pertsona 3 mota eta eskuinera begira
+🧑🏼🦰	pertsona 3 mota eta ilegorri
+🧑🏼🦱	pertsona 3 mota eta ile kizkur
+🧑🏼🦲	pertsona 3 mota eta burusoil
+🧑🏼🦳	pertsona 3 mota eta ilezuri
+🧑🏼🦼	gurpil-aulki motordunean doan pertsona 3 mota
+🧑🏼🦼➡	gurpil-aulki motordunean doan pertsona 3 mota eta eskuinera begira
+🧑🏼🦽	eskuzko gurpil-aulkian doan pertsona 3 mota
+🧑🏼🦽➡	eskuzko gurpil-aulkian doan pertsona 3 mota eta eskuinera begira
+🧑🏼🩰	ballet-dantzaria 3 mota
+🧑🏼🫯🧑🏻	borrokalariak 3 mota eta 1–2 mota
+🧑🏼🫯🧑🏽	borrokalariak 3 mota eta bitarteko azal-tonua
+🧑🏼🫯🧑🏾	borrokalariak 3 mota eta 5 mota
+🧑🏼🫯🧑🏿	borrokalariak 3 mota eta 6 mota
 🧑🏽	pertsona bitarteko azal-tonua
-🧑🏽‍✈	pilotua bitarteko azal-tonua
-🧑🏽‍❤‍💋‍🧑🏻	musu pertsona pertsona bitarteko azal-tonua eta 1–2 mota
-🧑🏽‍❤‍💋‍🧑🏼	musu pertsona pertsona bitarteko azal-tonua eta 3 mota
-🧑🏽‍❤‍💋‍🧑🏾	musu pertsona pertsona bitarteko azal-tonua eta 5 mota
-🧑🏽‍❤‍💋‍🧑🏿	musu pertsona pertsona bitarteko azal-tonua eta 6 mota
-🧑🏽‍❤‍🧑🏻	bihotza erdian duen bikotea pertsona pertsona bitarteko azal-tonua eta 1–2 mota
-🧑🏽‍❤‍🧑🏼	bihotza erdian duen bikotea pertsona pertsona bitarteko azal-tonua eta 3 mota
-🧑🏽‍❤‍🧑🏾	bihotza erdian duen bikotea pertsona pertsona bitarteko azal-tonua eta 5 mota
-🧑🏽‍❤‍🧑🏿	bihotza erdian duen bikotea pertsona pertsona bitarteko azal-tonua eta 6 mota
-🧑🏽‍⚕	sendagilea bitarteko azal-tonua
-🧑🏽‍⚖	epailea bitarteko azal-tonua
-🧑🏽‍🌾	nekazaria bitarteko azal-tonua
-🧑🏽‍🍳	sukaldaria bitarteko azal-tonua
-🧑🏽‍🍼	haurra elikatzen bitarteko azal-tonua
-🧑🏽‍🎄	bizarzuri bitarteko azal-tonua
-🧑🏽‍🎓	ikaslea bitarteko azal-tonua
-🧑🏽‍🎤	abeslaria bitarteko azal-tonua
-🧑🏽‍🎨	artista bitarteko azal-tonua
-🧑🏽‍🏫	irakaslea bitarteko azal-tonua
-🧑🏽‍🏭	fabrikako langilea bitarteko azal-tonua
-🧑🏽‍🐰‍🧑🏻	jendea untxi-belarriak jantzita bitarteko azal-tonua eta 1–2 mota
-🧑🏽‍🐰‍🧑🏼	jendea untxi-belarriak jantzita bitarteko azal-tonua eta 3 mota
-🧑🏽‍🐰‍🧑🏾	jendea untxi-belarriak jantzita bitarteko azal-tonua eta 5 mota
-🧑🏽‍🐰‍🧑🏿	jendea untxi-belarriak jantzita bitarteko azal-tonua eta 6 mota
-🧑🏽‍💻	teknologialaria bitarteko azal-tonua
-🧑🏽‍💼	bulegaria bitarteko azal-tonua
-🧑🏽‍🔧	mekanikaria bitarteko azal-tonua
-🧑🏽‍🔬	zientzialaria bitarteko azal-tonua
-🧑🏽‍🚀	astronauta bitarteko azal-tonua
-🧑🏽‍🚒	suhiltzailea bitarteko azal-tonua
-🧑🏽‍🤝‍🧑🏻	bi pertsona elkarri eskua ematen bitarteko azal-tonua eta 1–2 mota
-🧑🏽‍🤝‍🧑🏼	bi pertsona elkarri eskua ematen bitarteko azal-tonua eta 3 mota
-🧑🏽‍🤝‍🧑🏽	bi pertsona elkarri eskua ematen bitarteko azal-tonua
-🧑🏽‍🤝‍🧑🏾	bi pertsona elkarri eskua ematen bitarteko azal-tonua eta 5 mota
-🧑🏽‍🤝‍🧑🏿	bi pertsona elkarri eskua ematen bitarteko azal-tonua eta 6 mota
-🧑🏽‍🦯	itsu-makila daraman pertsona bitarteko azal-tonua
-🧑🏽‍🦯‍➡	itsu-makila daraman pertsona bitarteko azal-tonua eta eskuinera begira
-🧑🏽‍🦰	pertsona bitarteko azal-tonua eta ilegorri
-🧑🏽‍🦱	pertsona bitarteko azal-tonua eta ile kizkur
-🧑🏽‍🦲	pertsona bitarteko azal-tonua eta burusoil
-🧑🏽‍🦳	pertsona bitarteko azal-tonua eta ilezuri
-🧑🏽‍🦼	gurpil-aulki motordunean doan pertsona bitarteko azal-tonua
-🧑🏽‍🦼‍➡	gurpil-aulki motordunean doan pertsona bitarteko azal-tonua eta eskuinera begira
-🧑🏽‍🦽	eskuzko gurpil-aulkian doan pertsona bitarteko azal-tonua
-🧑🏽‍🦽‍➡	eskuzko gurpil-aulkian doan pertsona bitarteko azal-tonua eta eskuinera begira
-🧑🏽‍🩰	ballet-dantzaria bitarteko azal-tonua
-🧑🏽‍🫯‍🧑🏻	borrokalariak bitarteko azal-tonua eta 1–2 mota
-🧑🏽‍🫯‍🧑🏼	borrokalariak bitarteko azal-tonua eta 3 mota
-🧑🏽‍🫯‍🧑🏾	borrokalariak bitarteko azal-tonua eta 5 mota
-🧑🏽‍🫯‍🧑🏿	borrokalariak bitarteko azal-tonua eta 6 mota
+🧑🏽✈	pilotua bitarteko azal-tonua
+🧑🏽❤💋🧑🏻	musu pertsona pertsona bitarteko azal-tonua eta 1–2 mota
+🧑🏽❤💋🧑🏼	musu pertsona pertsona bitarteko azal-tonua eta 3 mota
+🧑🏽❤💋🧑🏾	musu pertsona pertsona bitarteko azal-tonua eta 5 mota
+🧑🏽❤💋🧑🏿	musu pertsona pertsona bitarteko azal-tonua eta 6 mota
+🧑🏽❤🧑🏻	bihotza erdian duen bikotea pertsona pertsona bitarteko azal-tonua eta 1–2 mota
+🧑🏽❤🧑🏼	bihotza erdian duen bikotea pertsona pertsona bitarteko azal-tonua eta 3 mota
+🧑🏽❤🧑🏾	bihotza erdian duen bikotea pertsona pertsona bitarteko azal-tonua eta 5 mota
+🧑🏽❤🧑🏿	bihotza erdian duen bikotea pertsona pertsona bitarteko azal-tonua eta 6 mota
+🧑🏽⚕	sendagilea bitarteko azal-tonua
+🧑🏽⚖	epailea bitarteko azal-tonua
+🧑🏽🌾	nekazaria bitarteko azal-tonua
+🧑🏽🍳	sukaldaria bitarteko azal-tonua
+🧑🏽🍼	haurra elikatzen bitarteko azal-tonua
+🧑🏽🎄	bizarzuri bitarteko azal-tonua
+🧑🏽🎓	ikaslea bitarteko azal-tonua
+🧑🏽🎤	abeslaria bitarteko azal-tonua
+🧑🏽🎨	artista bitarteko azal-tonua
+🧑🏽🏫	irakaslea bitarteko azal-tonua
+🧑🏽🏭	fabrikako langilea bitarteko azal-tonua
+🧑🏽🐰🧑🏻	jendea untxi-belarriak jantzita bitarteko azal-tonua eta 1–2 mota
+🧑🏽🐰🧑🏼	jendea untxi-belarriak jantzita bitarteko azal-tonua eta 3 mota
+🧑🏽🐰🧑🏾	jendea untxi-belarriak jantzita bitarteko azal-tonua eta 5 mota
+🧑🏽🐰🧑🏿	jendea untxi-belarriak jantzita bitarteko azal-tonua eta 6 mota
+🧑🏽💻	teknologialaria bitarteko azal-tonua
+🧑🏽💼	bulegaria bitarteko azal-tonua
+🧑🏽🔧	mekanikaria bitarteko azal-tonua
+🧑🏽🔬	zientzialaria bitarteko azal-tonua
+🧑🏽🚀	astronauta bitarteko azal-tonua
+🧑🏽🚒	suhiltzailea bitarteko azal-tonua
+🧑🏽🤝🧑🏻	bi pertsona elkarri eskua ematen bitarteko azal-tonua eta 1–2 mota
+🧑🏽🤝🧑🏼	bi pertsona elkarri eskua ematen bitarteko azal-tonua eta 3 mota
+🧑🏽🤝🧑🏽	bi pertsona elkarri eskua ematen bitarteko azal-tonua
+🧑🏽🤝🧑🏾	bi pertsona elkarri eskua ematen bitarteko azal-tonua eta 5 mota
+🧑🏽🤝🧑🏿	bi pertsona elkarri eskua ematen bitarteko azal-tonua eta 6 mota
+🧑🏽🦯	itsu-makila daraman pertsona bitarteko azal-tonua
+🧑🏽🦯➡	itsu-makila daraman pertsona bitarteko azal-tonua eta eskuinera begira
+🧑🏽🦰	pertsona bitarteko azal-tonua eta ilegorri
+🧑🏽🦱	pertsona bitarteko azal-tonua eta ile kizkur
+🧑🏽🦲	pertsona bitarteko azal-tonua eta burusoil
+🧑🏽🦳	pertsona bitarteko azal-tonua eta ilezuri
+🧑🏽🦼	gurpil-aulki motordunean doan pertsona bitarteko azal-tonua
+🧑🏽🦼➡	gurpil-aulki motordunean doan pertsona bitarteko azal-tonua eta eskuinera begira
+🧑🏽🦽	eskuzko gurpil-aulkian doan pertsona bitarteko azal-tonua
+🧑🏽🦽➡	eskuzko gurpil-aulkian doan pertsona bitarteko azal-tonua eta eskuinera begira
+🧑🏽🩰	ballet-dantzaria bitarteko azal-tonua
+🧑🏽🫯🧑🏻	borrokalariak bitarteko azal-tonua eta 1–2 mota
+🧑🏽🫯🧑🏼	borrokalariak bitarteko azal-tonua eta 3 mota
+🧑🏽🫯🧑🏾	borrokalariak bitarteko azal-tonua eta 5 mota
+🧑🏽🫯🧑🏿	borrokalariak bitarteko azal-tonua eta 6 mota
 🧑🏾	pertsona 5 mota
-🧑🏾‍✈	pilotua 5 mota
-🧑🏾‍❤‍💋‍🧑🏻	musu pertsona pertsona 5 mota eta 1–2 mota
-🧑🏾‍❤‍💋‍🧑🏼	musu pertsona pertsona 5 mota eta 3 mota
-🧑🏾‍❤‍💋‍🧑🏽	musu pertsona pertsona 5 mota eta bitarteko azal-tonua
-🧑🏾‍❤‍💋‍🧑🏿	musu pertsona pertsona 5 mota eta 6 mota
-🧑🏾‍❤‍🧑🏻	bihotza erdian duen bikotea pertsona pertsona 5 mota eta 1–2 mota
-🧑🏾‍❤‍🧑🏼	bihotza erdian duen bikotea pertsona pertsona 5 mota eta 3 mota
-🧑🏾‍❤‍🧑🏽	bihotza erdian duen bikotea pertsona pertsona 5 mota eta bitarteko azal-tonua
-🧑🏾‍❤‍🧑🏿	bihotza erdian duen bikotea pertsona pertsona 5 mota eta 6 mota
-🧑🏾‍⚕	sendagilea 5 mota
-🧑🏾‍⚖	epailea 5 mota
-🧑🏾‍🌾	nekazaria 5 mota
-🧑🏾‍🍳	sukaldaria 5 mota
-🧑🏾‍🍼	haurra elikatzen 5 mota
-🧑🏾‍🎄	bizarzuri 5 mota
-🧑🏾‍🎓	ikaslea 5 mota
-🧑🏾‍🎤	abeslaria 5 mota
-🧑🏾‍🎨	artista 5 mota
-🧑🏾‍🏫	irakaslea 5 mota
-🧑🏾‍🏭	fabrikako langilea 5 mota
-🧑🏾‍🐰‍🧑🏻	jendea untxi-belarriak jantzita 5 mota eta 1–2 mota
-🧑🏾‍🐰‍🧑🏼	jendea untxi-belarriak jantzita 5 mota eta 3 mota
-🧑🏾‍🐰‍🧑🏽	jendea untxi-belarriak jantzita 5 mota eta bitarteko azal-tonua
-🧑🏾‍🐰‍🧑🏿	jendea untxi-belarriak jantzita 5 mota eta 6 mota
-🧑🏾‍💻	teknologialaria 5 mota
-🧑🏾‍💼	bulegaria 5 mota
-🧑🏾‍🔧	mekanikaria 5 mota
-🧑🏾‍🔬	zientzialaria 5 mota
-🧑🏾‍🚀	astronauta 5 mota
-🧑🏾‍🚒	suhiltzailea 5 mota
-🧑🏾‍🤝‍🧑🏻	bi pertsona elkarri eskua ematen 5 mota eta 1–2 mota
-🧑🏾‍🤝‍🧑🏼	bi pertsona elkarri eskua ematen 5 mota eta 3 mota
-🧑🏾‍🤝‍🧑🏽	bi pertsona elkarri eskua ematen 5 mota eta bitarteko azal-tonua
-🧑🏾‍🤝‍🧑🏾	bi pertsona elkarri eskua ematen 5 mota
-🧑🏾‍🤝‍🧑🏿	bi pertsona elkarri eskua ematen 5 mota eta 6 mota
-🧑🏾‍🦯	itsu-makila daraman pertsona 5 mota
-🧑🏾‍🦯‍➡	itsu-makila daraman pertsona 5 mota eta eskuinera begira
-🧑🏾‍🦰	pertsona 5 mota eta ilegorri
-🧑🏾‍🦱	pertsona 5 mota eta ile kizkur
-🧑🏾‍🦲	pertsona 5 mota eta burusoil
-🧑🏾‍🦳	pertsona 5 mota eta ilezuri
-🧑🏾‍🦼	gurpil-aulki motordunean doan pertsona 5 mota
-🧑🏾‍🦼‍➡	gurpil-aulki motordunean doan pertsona 5 mota eta eskuinera begira
-🧑🏾‍🦽	eskuzko gurpil-aulkian doan pertsona 5 mota
-🧑🏾‍🦽‍➡	eskuzko gurpil-aulkian doan pertsona 5 mota eta eskuinera begira
-🧑🏾‍🩰	ballet-dantzaria 5 mota
-🧑🏾‍🫯‍🧑🏻	borrokalariak 5 mota eta 1–2 mota
-🧑🏾‍🫯‍🧑🏼	borrokalariak 5 mota eta 3 mota
-🧑🏾‍🫯‍🧑🏽	borrokalariak 5 mota eta bitarteko azal-tonua
-🧑🏾‍🫯‍🧑🏿	borrokalariak 5 mota eta 6 mota
+🧑🏾✈	pilotua 5 mota
+🧑🏾❤💋🧑🏻	musu pertsona pertsona 5 mota eta 1–2 mota
+🧑🏾❤💋🧑🏼	musu pertsona pertsona 5 mota eta 3 mota
+🧑🏾❤💋🧑🏽	musu pertsona pertsona 5 mota eta bitarteko azal-tonua
+🧑🏾❤💋🧑🏿	musu pertsona pertsona 5 mota eta 6 mota
+🧑🏾❤🧑🏻	bihotza erdian duen bikotea pertsona pertsona 5 mota eta 1–2 mota
+🧑🏾❤🧑🏼	bihotza erdian duen bikotea pertsona pertsona 5 mota eta 3 mota
+🧑🏾❤🧑🏽	bihotza erdian duen bikotea pertsona pertsona 5 mota eta bitarteko azal-tonua
+🧑🏾❤🧑🏿	bihotza erdian duen bikotea pertsona pertsona 5 mota eta 6 mota
+🧑🏾⚕	sendagilea 5 mota
+🧑🏾⚖	epailea 5 mota
+🧑🏾🌾	nekazaria 5 mota
+🧑🏾🍳	sukaldaria 5 mota
+🧑🏾🍼	haurra elikatzen 5 mota
+🧑🏾🎄	bizarzuri 5 mota
+🧑🏾🎓	ikaslea 5 mota
+🧑🏾🎤	abeslaria 5 mota
+🧑🏾🎨	artista 5 mota
+🧑🏾🏫	irakaslea 5 mota
+🧑🏾🏭	fabrikako langilea 5 mota
+🧑🏾🐰🧑🏻	jendea untxi-belarriak jantzita 5 mota eta 1–2 mota
+🧑🏾🐰🧑🏼	jendea untxi-belarriak jantzita 5 mota eta 3 mota
+🧑🏾🐰🧑🏽	jendea untxi-belarriak jantzita 5 mota eta bitarteko azal-tonua
+🧑🏾🐰🧑🏿	jendea untxi-belarriak jantzita 5 mota eta 6 mota
+🧑🏾💻	teknologialaria 5 mota
+🧑🏾💼	bulegaria 5 mota
+🧑🏾🔧	mekanikaria 5 mota
+🧑🏾🔬	zientzialaria 5 mota
+🧑🏾🚀	astronauta 5 mota
+🧑🏾🚒	suhiltzailea 5 mota
+🧑🏾🤝🧑🏻	bi pertsona elkarri eskua ematen 5 mota eta 1–2 mota
+🧑🏾🤝🧑🏼	bi pertsona elkarri eskua ematen 5 mota eta 3 mota
+🧑🏾🤝🧑🏽	bi pertsona elkarri eskua ematen 5 mota eta bitarteko azal-tonua
+🧑🏾🤝🧑🏾	bi pertsona elkarri eskua ematen 5 mota
+🧑🏾🤝🧑🏿	bi pertsona elkarri eskua ematen 5 mota eta 6 mota
+🧑🏾🦯	itsu-makila daraman pertsona 5 mota
+🧑🏾🦯➡	itsu-makila daraman pertsona 5 mota eta eskuinera begira
+🧑🏾🦰	pertsona 5 mota eta ilegorri
+🧑🏾🦱	pertsona 5 mota eta ile kizkur
+🧑🏾🦲	pertsona 5 mota eta burusoil
+🧑🏾🦳	pertsona 5 mota eta ilezuri
+🧑🏾🦼	gurpil-aulki motordunean doan pertsona 5 mota
+🧑🏾🦼➡	gurpil-aulki motordunean doan pertsona 5 mota eta eskuinera begira
+🧑🏾🦽	eskuzko gurpil-aulkian doan pertsona 5 mota
+🧑🏾🦽➡	eskuzko gurpil-aulkian doan pertsona 5 mota eta eskuinera begira
+🧑🏾🩰	ballet-dantzaria 5 mota
+🧑🏾🫯🧑🏻	borrokalariak 5 mota eta 1–2 mota
+🧑🏾🫯🧑🏼	borrokalariak 5 mota eta 3 mota
+🧑🏾🫯🧑🏽	borrokalariak 5 mota eta bitarteko azal-tonua
+🧑🏾🫯🧑🏿	borrokalariak 5 mota eta 6 mota
 🧑🏿	pertsona 6 mota
-🧑🏿‍✈	pilotua 6 mota
-🧑🏿‍❤‍💋‍🧑🏻	musu pertsona pertsona 6 mota eta 1–2 mota
-🧑🏿‍❤‍💋‍🧑🏼	musu pertsona pertsona 6 mota eta 3 mota
-🧑🏿‍❤‍💋‍🧑🏽	musu pertsona pertsona 6 mota eta bitarteko azal-tonua
-🧑🏿‍❤‍💋‍🧑🏾	musu pertsona pertsona 6 mota eta 5 mota
-🧑🏿‍❤‍🧑🏻	bihotza erdian duen bikotea pertsona pertsona 6 mota eta 1–2 mota
-🧑🏿‍❤‍🧑🏼	bihotza erdian duen bikotea pertsona pertsona 6 mota eta 3 mota
-🧑🏿‍❤‍🧑🏽	bihotza erdian duen bikotea pertsona pertsona 6 mota eta bitarteko azal-tonua
-🧑🏿‍❤‍🧑🏾	bihotza erdian duen bikotea pertsona pertsona 6 mota eta 5 mota
-🧑🏿‍⚕	sendagilea 6 mota
-🧑🏿‍⚖	epailea 6 mota
-🧑🏿‍🌾	nekazaria 6 mota
-🧑🏿‍🍳	sukaldaria 6 mota
-🧑🏿‍🍼	haurra elikatzen 6 mota
-🧑🏿‍🎄	bizarzuri 6 mota
-🧑🏿‍🎓	ikaslea 6 mota
-🧑🏿‍🎤	abeslaria 6 mota
-🧑🏿‍🎨	artista 6 mota
-🧑🏿‍🏫	irakaslea 6 mota
-🧑🏿‍🏭	fabrikako langilea 6 mota
-🧑🏿‍🐰‍🧑🏻	jendea untxi-belarriak jantzita 6 mota eta 1–2 mota
-🧑🏿‍🐰‍🧑🏼	jendea untxi-belarriak jantzita 6 mota eta 3 mota
-🧑🏿‍🐰‍🧑🏽	jendea untxi-belarriak jantzita 6 mota eta bitarteko azal-tonua
-🧑🏿‍🐰‍🧑🏾	jendea untxi-belarriak jantzita 6 mota eta 5 mota
-🧑🏿‍💻	teknologialaria 6 mota
-🧑🏿‍💼	bulegaria 6 mota
-🧑🏿‍🔧	mekanikaria 6 mota
-🧑🏿‍🔬	zientzialaria 6 mota
-🧑🏿‍🚀	astronauta 6 mota
-🧑🏿‍🚒	suhiltzailea 6 mota
-🧑🏿‍🤝‍🧑🏻	bi pertsona elkarri eskua ematen 6 mota eta 1–2 mota
-🧑🏿‍🤝‍🧑🏼	bi pertsona elkarri eskua ematen 6 mota eta 3 mota
-🧑🏿‍🤝‍🧑🏽	bi pertsona elkarri eskua ematen 6 mota eta bitarteko azal-tonua
-🧑🏿‍🤝‍🧑🏾	bi pertsona elkarri eskua ematen 6 mota eta 5 mota
-🧑🏿‍🤝‍🧑🏿	bi pertsona elkarri eskua ematen 6 mota
-🧑🏿‍🦯	itsu-makila daraman pertsona 6 mota
-🧑🏿‍🦯‍➡	itsu-makila daraman pertsona 6 mota eta eskuinera begira
-🧑🏿‍🦰	pertsona 6 mota eta ilegorri
-🧑🏿‍🦱	pertsona 6 mota eta ile kizkur
-🧑🏿‍🦲	pertsona 6 mota eta burusoil
-🧑🏿‍🦳	pertsona 6 mota eta ilezuri
-🧑🏿‍🦼	gurpil-aulki motordunean doan pertsona 6 mota
-🧑🏿‍🦼‍➡	gurpil-aulki motordunean doan pertsona 6 mota eta eskuinera begira
-🧑🏿‍🦽	eskuzko gurpil-aulkian doan pertsona 6 mota
-🧑🏿‍🦽‍➡	eskuzko gurpil-aulkian doan pertsona 6 mota eta eskuinera begira
-🧑🏿‍🩰	ballet-dantzaria 6 mota
-🧑🏿‍🫯‍🧑🏻	borrokalariak 6 mota eta 1–2 mota
-🧑🏿‍🫯‍🧑🏼	borrokalariak 6 mota eta 3 mota
-🧑🏿‍🫯‍🧑🏽	borrokalariak 6 mota eta bitarteko azal-tonua
-🧑🏿‍🫯‍🧑🏾	borrokalariak 6 mota eta 5 mota
-🧑‍💻	teknologialaria
-🧑‍💼	bulegaria
-🧑‍🔧	mekanikaria
-🧑‍🔬	zientzialaria
-🧑‍🚀	astronauta
-🧑‍🚒	suhiltzailea
-🧑‍🤝‍🧑	bi pertsona elkarri eskua ematen
-🧑‍🦯	itsu-makila daraman pertsona
-🧑‍🦯‍➡	itsu-makila daraman pertsona eskuinera begira
-🧑‍🦰	pertsona ilegorri
-🧑‍🦱	pertsona ile kizkur
-🧑‍🦲	pertsona burusoil
-🧑‍🦳	pertsona ilezuri
-🧑‍🦼	gurpil-aulki motordunean doan pertsona
-🧑‍🦼‍➡	gurpil-aulki motordunean doan pertsona eskuinera begira
-🧑‍🦽	eskuzko gurpil-aulkian doan pertsona
-🧑‍🦽‍➡	eskuzko gurpil-aulkian doan pertsona eskuinera begira
-🧑‍🧑‍🧒	familia nagusia nagusia haurra
-🧑‍🧑‍🧒‍🧒	familia nagusia nagusia haurra haurra
-🧑‍🧒	familia nagusia haurra
-🧑‍🧒‍🧒	familia nagusia haurra haurra
-🧑‍🩰	ballet-dantzaria
+🧑🏿✈	pilotua 6 mota
+🧑🏿❤💋🧑🏻	musu pertsona pertsona 6 mota eta 1–2 mota
+🧑🏿❤💋🧑🏼	musu pertsona pertsona 6 mota eta 3 mota
+🧑🏿❤💋🧑🏽	musu pertsona pertsona 6 mota eta bitarteko azal-tonua
+🧑🏿❤💋🧑🏾	musu pertsona pertsona 6 mota eta 5 mota
+🧑🏿❤🧑🏻	bihotza erdian duen bikotea pertsona pertsona 6 mota eta 1–2 mota
+🧑🏿❤🧑🏼	bihotza erdian duen bikotea pertsona pertsona 6 mota eta 3 mota
+🧑🏿❤🧑🏽	bihotza erdian duen bikotea pertsona pertsona 6 mota eta bitarteko azal-tonua
+🧑🏿❤🧑🏾	bihotza erdian duen bikotea pertsona pertsona 6 mota eta 5 mota
+🧑🏿⚕	sendagilea 6 mota
+🧑🏿⚖	epailea 6 mota
+🧑🏿🌾	nekazaria 6 mota
+🧑🏿🍳	sukaldaria 6 mota
+🧑🏿🍼	haurra elikatzen 6 mota
+🧑🏿🎄	bizarzuri 6 mota
+🧑🏿🎓	ikaslea 6 mota
+🧑🏿🎤	abeslaria 6 mota
+🧑🏿🎨	artista 6 mota
+🧑🏿🏫	irakaslea 6 mota
+🧑🏿🏭	fabrikako langilea 6 mota
+🧑🏿🐰🧑🏻	jendea untxi-belarriak jantzita 6 mota eta 1–2 mota
+🧑🏿🐰🧑🏼	jendea untxi-belarriak jantzita 6 mota eta 3 mota
+🧑🏿🐰🧑🏽	jendea untxi-belarriak jantzita 6 mota eta bitarteko azal-tonua
+🧑🏿🐰🧑🏾	jendea untxi-belarriak jantzita 6 mota eta 5 mota
+🧑🏿💻	teknologialaria 6 mota
+🧑🏿💼	bulegaria 6 mota
+🧑🏿🔧	mekanikaria 6 mota
+🧑🏿🔬	zientzialaria 6 mota
+🧑🏿🚀	astronauta 6 mota
+🧑🏿🚒	suhiltzailea 6 mota
+🧑🏿🤝🧑🏻	bi pertsona elkarri eskua ematen 6 mota eta 1–2 mota
+🧑🏿🤝🧑🏼	bi pertsona elkarri eskua ematen 6 mota eta 3 mota
+🧑🏿🤝🧑🏽	bi pertsona elkarri eskua ematen 6 mota eta bitarteko azal-tonua
+🧑🏿🤝🧑🏾	bi pertsona elkarri eskua ematen 6 mota eta 5 mota
+🧑🏿🤝🧑🏿	bi pertsona elkarri eskua ematen 6 mota
+🧑🏿🦯	itsu-makila daraman pertsona 6 mota
+🧑🏿🦯➡	itsu-makila daraman pertsona 6 mota eta eskuinera begira
+🧑🏿🦰	pertsona 6 mota eta ilegorri
+🧑🏿🦱	pertsona 6 mota eta ile kizkur
+🧑🏿🦲	pertsona 6 mota eta burusoil
+🧑🏿🦳	pertsona 6 mota eta ilezuri
+🧑🏿🦼	gurpil-aulki motordunean doan pertsona 6 mota
+🧑🏿🦼➡	gurpil-aulki motordunean doan pertsona 6 mota eta eskuinera begira
+🧑🏿🦽	eskuzko gurpil-aulkian doan pertsona 6 mota
+🧑🏿🦽➡	eskuzko gurpil-aulkian doan pertsona 6 mota eta eskuinera begira
+🧑🏿🩰	ballet-dantzaria 6 mota
+🧑🏿🫯🧑🏻	borrokalariak 6 mota eta 1–2 mota
+🧑🏿🫯🧑🏼	borrokalariak 6 mota eta 3 mota
+🧑🏿🫯🧑🏽	borrokalariak 6 mota eta bitarteko azal-tonua
+🧑🏿🫯🧑🏾	borrokalariak 6 mota eta 5 mota
+🧑💻	teknologialaria
+🧑💼	bulegaria
+🧑🔧	mekanikaria
+🧑🔬	zientzialaria
+🧑🚀	astronauta
+🧑🚒	suhiltzailea
+🧑🤝🧑	bi pertsona elkarri eskua ematen
+🧑🦯	itsu-makila daraman pertsona
+🧑🦯➡	itsu-makila daraman pertsona eskuinera begira
+🧑🦰	pertsona ilegorri
+🧑🦱	pertsona ile kizkur
+🧑🦲	pertsona burusoil
+🧑🦳	pertsona ilezuri
+🧑🦼	gurpil-aulki motordunean doan pertsona
+🧑🦼➡	gurpil-aulki motordunean doan pertsona eskuinera begira
+🧑🦽	eskuzko gurpil-aulkian doan pertsona
+🧑🦽➡	eskuzko gurpil-aulkian doan pertsona eskuinera begira
+🧑🧑🧒	familia nagusia nagusia haurra
+🧑🧑🧒🧒	familia nagusia nagusia haurra haurra
+🧑🧒	familia nagusia haurra
+🧑🧒🧒	familia nagusia haurra haurra
+🧑🩰	ballet-dantzaria
 🧒	haur
 🧒🏻	haur 1–2 mota
 🧒🏼	haur 3 mota
@@ -3804,23 +3805,23 @@ $textwords
 🧓🏾	agure 5 mota
 🧓🏿	agure 6 mota
 🧔	pertsona bizarduna
-🧔‍♀	emakumea bizarra
-🧔‍♂	gizona bizarra
+🧔♀	emakumea bizarra
+🧔♂	gizona bizarra
 🧔🏻	pertsona bizarduna 1–2 mota
-🧔🏻‍♀	emakumea 1–2 mota eta bizarra
-🧔🏻‍♂	gizona 1–2 mota eta bizarra
+🧔🏻♀	emakumea 1–2 mota eta bizarra
+🧔🏻♂	gizona 1–2 mota eta bizarra
 🧔🏼	pertsona bizarduna 3 mota
-🧔🏼‍♀	emakumea 3 mota eta bizarra
-🧔🏼‍♂	gizona 3 mota eta bizarra
+🧔🏼♀	emakumea 3 mota eta bizarra
+🧔🏼♂	gizona 3 mota eta bizarra
 🧔🏽	pertsona bizarduna bitarteko azal-tonua
-🧔🏽‍♀	emakumea bitarteko azal-tonua eta bizarra
-🧔🏽‍♂	gizona bitarteko azal-tonua eta bizarra
+🧔🏽♀	emakumea bitarteko azal-tonua eta bizarra
+🧔🏽♂	gizona bitarteko azal-tonua eta bizarra
 🧔🏾	pertsona bizarduna 5 mota
-🧔🏾‍♀	emakumea 5 mota eta bizarra
-🧔🏾‍♂	gizona 5 mota eta bizarra
+🧔🏾♀	emakumea 5 mota eta bizarra
+🧔🏾♂	gizona 5 mota eta bizarra
 🧔🏿	pertsona bizarduna 6 mota
-🧔🏿‍♀	emakumea 6 mota eta bizarra
-🧔🏿‍♂	gizona 6 mota eta bizarra
+🧔🏿♀	emakumea 6 mota eta bizarra
+🧔🏿♂	gizona 6 mota eta bizarra
 🧕	buruan zapi bat daraman emakumea
 🧕🏻	buruan zapi bat daraman emakumea 1–2 mota
 🧕🏼	buruan zapi bat daraman emakumea 3 mota
@@ -3828,155 +3829,155 @@ $textwords
 🧕🏾	buruan zapi bat daraman emakumea 5 mota
 🧕🏿	buruan zapi bat daraman emakumea 6 mota
 🧖	pertsona bat lurrun-gelan
-🧖‍♀	emakume bat lurrun-gelan
-🧖‍♂	gizon bat lurrun-gelan
+🧖♀	emakume bat lurrun-gelan
+🧖♂	gizon bat lurrun-gelan
 🧖🏻	pertsona bat lurrun-gelan 1–2 mota
-🧖🏻‍♀	emakume bat lurrun-gelan 1–2 mota
-🧖🏻‍♂	gizon bat lurrun-gelan 1–2 mota
+🧖🏻♀	emakume bat lurrun-gelan 1–2 mota
+🧖🏻♂	gizon bat lurrun-gelan 1–2 mota
 🧖🏼	pertsona bat lurrun-gelan 3 mota
-🧖🏼‍♀	emakume bat lurrun-gelan 3 mota
-🧖🏼‍♂	gizon bat lurrun-gelan 3 mota
+🧖🏼♀	emakume bat lurrun-gelan 3 mota
+🧖🏼♂	gizon bat lurrun-gelan 3 mota
 🧖🏽	pertsona bat lurrun-gelan bitarteko azal-tonua
-🧖🏽‍♀	emakume bat lurrun-gelan bitarteko azal-tonua
-🧖🏽‍♂	gizon bat lurrun-gelan bitarteko azal-tonua
+🧖🏽♀	emakume bat lurrun-gelan bitarteko azal-tonua
+🧖🏽♂	gizon bat lurrun-gelan bitarteko azal-tonua
 🧖🏾	pertsona bat lurrun-gelan 5 mota
-🧖🏾‍♀	emakume bat lurrun-gelan 5 mota
-🧖🏾‍♂	gizon bat lurrun-gelan 5 mota
+🧖🏾♀	emakume bat lurrun-gelan 5 mota
+🧖🏾♂	gizon bat lurrun-gelan 5 mota
 🧖🏿	pertsona bat lurrun-gelan 6 mota
-🧖🏿‍♀	emakume bat lurrun-gelan 6 mota
-🧖🏿‍♂	gizon bat lurrun-gelan 6 mota
+🧖🏿♀	emakume bat lurrun-gelan 6 mota
+🧖🏿♂	gizon bat lurrun-gelan 6 mota
 🧗	pertsona bat eskalatzen
-🧗‍♀	emakume eskalatzaile
-🧗‍♂	gizon eskalatzaile
+🧗♀	emakume eskalatzaile
+🧗♂	gizon eskalatzaile
 🧗🏻	pertsona bat eskalatzen 1–2 mota
-🧗🏻‍♀	emakume eskalatzaile 1–2 mota
-🧗🏻‍♂	gizon eskalatzaile 1–2 mota
+🧗🏻♀	emakume eskalatzaile 1–2 mota
+🧗🏻♂	gizon eskalatzaile 1–2 mota
 🧗🏼	pertsona bat eskalatzen 3 mota
-🧗🏼‍♀	emakume eskalatzaile 3 mota
-🧗🏼‍♂	gizon eskalatzaile 3 mota
+🧗🏼♀	emakume eskalatzaile 3 mota
+🧗🏼♂	gizon eskalatzaile 3 mota
 🧗🏽	pertsona bat eskalatzen bitarteko azal-tonua
-🧗🏽‍♀	emakume eskalatzaile bitarteko azal-tonua
-🧗🏽‍♂	gizon eskalatzaile bitarteko azal-tonua
+🧗🏽♀	emakume eskalatzaile bitarteko azal-tonua
+🧗🏽♂	gizon eskalatzaile bitarteko azal-tonua
 🧗🏾	pertsona bat eskalatzen 5 mota
-🧗🏾‍♀	emakume eskalatzaile 5 mota
-🧗🏾‍♂	gizon eskalatzaile 5 mota
+🧗🏾♀	emakume eskalatzaile 5 mota
+🧗🏾♂	gizon eskalatzaile 5 mota
 🧗🏿	pertsona bat eskalatzen 6 mota
-🧗🏿‍♀	emakume eskalatzaile 6 mota
-🧗🏿‍♂	gizon eskalatzaile 6 mota
+🧗🏿♀	emakume eskalatzaile 6 mota
+🧗🏿♂	gizon eskalatzaile 6 mota
 🧘	pertsona bat loto-posizioan
-🧘‍♀	emakume bat loto-posizioan
-🧘‍♂	gizon bat loto-posizioan
+🧘♀	emakume bat loto-posizioan
+🧘♂	gizon bat loto-posizioan
 🧘🏻	pertsona bat loto-posizioan 1–2 mota
-🧘🏻‍♀	emakume bat loto-posizioan 1–2 mota
-🧘🏻‍♂	gizon bat loto-posizioan 1–2 mota
+🧘🏻♀	emakume bat loto-posizioan 1–2 mota
+🧘🏻♂	gizon bat loto-posizioan 1–2 mota
 🧘🏼	pertsona bat loto-posizioan 3 mota
-🧘🏼‍♀	emakume bat loto-posizioan 3 mota
-🧘🏼‍♂	gizon bat loto-posizioan 3 mota
+🧘🏼♀	emakume bat loto-posizioan 3 mota
+🧘🏼♂	gizon bat loto-posizioan 3 mota
 🧘🏽	pertsona bat loto-posizioan bitarteko azal-tonua
-🧘🏽‍♀	emakume bat loto-posizioan bitarteko azal-tonua
-🧘🏽‍♂	gizon bat loto-posizioan bitarteko azal-tonua
+🧘🏽♀	emakume bat loto-posizioan bitarteko azal-tonua
+🧘🏽♂	gizon bat loto-posizioan bitarteko azal-tonua
 🧘🏾	pertsona bat loto-posizioan 5 mota
-🧘🏾‍♀	emakume bat loto-posizioan 5 mota
-🧘🏾‍♂	gizon bat loto-posizioan 5 mota
+🧘🏾♀	emakume bat loto-posizioan 5 mota
+🧘🏾♂	gizon bat loto-posizioan 5 mota
 🧘🏿	pertsona bat loto-posizioan 6 mota
-🧘🏿‍♀	emakume bat loto-posizioan 6 mota
-🧘🏿‍♂	gizon bat loto-posizioan 6 mota
+🧘🏿♀	emakume bat loto-posizioan 6 mota
+🧘🏿♂	gizon bat loto-posizioan 6 mota
 🧙	mago
-🧙‍♀	emakume mago
-🧙‍♂	gizon mago
+🧙♀	emakume mago
+🧙♂	gizon mago
 🧙🏻	mago 1–2 mota
-🧙🏻‍♀	emakume mago 1–2 mota
-🧙🏻‍♂	gizon mago 1–2 mota
+🧙🏻♀	emakume mago 1–2 mota
+🧙🏻♂	gizon mago 1–2 mota
 🧙🏼	mago 3 mota
-🧙🏼‍♀	emakume mago 3 mota
-🧙🏼‍♂	gizon mago 3 mota
+🧙🏼♀	emakume mago 3 mota
+🧙🏼♂	gizon mago 3 mota
 🧙🏽	mago bitarteko azal-tonua
-🧙🏽‍♀	emakume mago bitarteko azal-tonua
-🧙🏽‍♂	gizon mago bitarteko azal-tonua
+🧙🏽♀	emakume mago bitarteko azal-tonua
+🧙🏽♂	gizon mago bitarteko azal-tonua
 🧙🏾	mago 5 mota
-🧙🏾‍♀	emakume mago 5 mota
-🧙🏾‍♂	gizon mago 5 mota
+🧙🏾♀	emakume mago 5 mota
+🧙🏾♂	gizon mago 5 mota
 🧙🏿	mago 6 mota
-🧙🏿‍♀	emakume mago 6 mota
-🧙🏿‍♂	gizon mago 6 mota
+🧙🏿♀	emakume mago 6 mota
+🧙🏿♂	gizon mago 6 mota
 🧚	maitagarri
-🧚‍♀	emakume maitagarri
-🧚‍♂	gizon maitagarri
+🧚♀	emakume maitagarri
+🧚♂	gizon maitagarri
 🧚🏻	maitagarri 1–2 mota
-🧚🏻‍♀	emakume maitagarri 1–2 mota
-🧚🏻‍♂	gizon maitagarri 1–2 mota
+🧚🏻♀	emakume maitagarri 1–2 mota
+🧚🏻♂	gizon maitagarri 1–2 mota
 🧚🏼	maitagarri 3 mota
-🧚🏼‍♀	emakume maitagarri 3 mota
-🧚🏼‍♂	gizon maitagarri 3 mota
+🧚🏼♀	emakume maitagarri 3 mota
+🧚🏼♂	gizon maitagarri 3 mota
 🧚🏽	maitagarri bitarteko azal-tonua
-🧚🏽‍♀	emakume maitagarri bitarteko azal-tonua
-🧚🏽‍♂	gizon maitagarri bitarteko azal-tonua
+🧚🏽♀	emakume maitagarri bitarteko azal-tonua
+🧚🏽♂	gizon maitagarri bitarteko azal-tonua
 🧚🏾	maitagarri 5 mota
-🧚🏾‍♀	emakume maitagarri 5 mota
-🧚🏾‍♂	gizon maitagarri 5 mota
+🧚🏾♀	emakume maitagarri 5 mota
+🧚🏾♂	gizon maitagarri 5 mota
 🧚🏿	maitagarri 6 mota
-🧚🏿‍♀	emakume maitagarri 6 mota
-🧚🏿‍♂	gizon maitagarri 6 mota
+🧚🏿♀	emakume maitagarri 6 mota
+🧚🏿♂	gizon maitagarri 6 mota
 🧛	banpiro
-🧛‍♀	emakume banpiro
-🧛‍♂	gizon banpiro
+🧛♀	emakume banpiro
+🧛♂	gizon banpiro
 🧛🏻	banpiro 1–2 mota
-🧛🏻‍♀	emakume banpiro 1–2 mota
-🧛🏻‍♂	gizon banpiro 1–2 mota
+🧛🏻♀	emakume banpiro 1–2 mota
+🧛🏻♂	gizon banpiro 1–2 mota
 🧛🏼	banpiro 3 mota
-🧛🏼‍♀	emakume banpiro 3 mota
-🧛🏼‍♂	gizon banpiro 3 mota
+🧛🏼♀	emakume banpiro 3 mota
+🧛🏼♂	gizon banpiro 3 mota
 🧛🏽	banpiro bitarteko azal-tonua
-🧛🏽‍♀	emakume banpiro bitarteko azal-tonua
-🧛🏽‍♂	gizon banpiro bitarteko azal-tonua
+🧛🏽♀	emakume banpiro bitarteko azal-tonua
+🧛🏽♂	gizon banpiro bitarteko azal-tonua
 🧛🏾	banpiro 5 mota
-🧛🏾‍♀	emakume banpiro 5 mota
-🧛🏾‍♂	gizon banpiro 5 mota
+🧛🏾♀	emakume banpiro 5 mota
+🧛🏾♂	gizon banpiro 5 mota
 🧛🏿	banpiro 6 mota
-🧛🏿‍♀	emakume banpiro 6 mota
-🧛🏿‍♂	gizon banpiro 6 mota
+🧛🏿♀	emakume banpiro 6 mota
+🧛🏿♂	gizon banpiro 6 mota
 🧜	itsas izaki
-🧜‍♀	lamina
-🧜‍♂	gizon-itxurako itsas izaki
+🧜♀	lamina
+🧜♂	gizon-itxurako itsas izaki
 🧜🏻	itsas izaki 1–2 mota
-🧜🏻‍♀	lamina 1–2 mota
-🧜🏻‍♂	gizon-itxurako itsas izaki 1–2 mota
+🧜🏻♀	lamina 1–2 mota
+🧜🏻♂	gizon-itxurako itsas izaki 1–2 mota
 🧜🏼	itsas izaki 3 mota
-🧜🏼‍♀	lamina 3 mota
-🧜🏼‍♂	gizon-itxurako itsas izaki 3 mota
+🧜🏼♀	lamina 3 mota
+🧜🏼♂	gizon-itxurako itsas izaki 3 mota
 🧜🏽	itsas izaki bitarteko azal-tonua
-🧜🏽‍♀	lamina bitarteko azal-tonua
-🧜🏽‍♂	gizon-itxurako itsas izaki bitarteko azal-tonua
+🧜🏽♀	lamina bitarteko azal-tonua
+🧜🏽♂	gizon-itxurako itsas izaki bitarteko azal-tonua
 🧜🏾	itsas izaki 5 mota
-🧜🏾‍♀	lamina 5 mota
-🧜🏾‍♂	gizon-itxurako itsas izaki 5 mota
+🧜🏾♀	lamina 5 mota
+🧜🏾♂	gizon-itxurako itsas izaki 5 mota
 🧜🏿	itsas izaki 6 mota
-🧜🏿‍♀	lamina 6 mota
-🧜🏿‍♂	gizon-itxurako itsas izaki 6 mota
+🧜🏿♀	lamina 6 mota
+🧜🏿♂	gizon-itxurako itsas izaki 6 mota
 🧝	elfo
-🧝‍♀	emakume elfo
-🧝‍♂	gizon elfo
+🧝♀	emakume elfo
+🧝♂	gizon elfo
 🧝🏻	elfo 1–2 mota
-🧝🏻‍♀	emakume elfo 1–2 mota
-🧝🏻‍♂	gizon elfo 1–2 mota
+🧝🏻♀	emakume elfo 1–2 mota
+🧝🏻♂	gizon elfo 1–2 mota
 🧝🏼	elfo 3 mota
-🧝🏼‍♀	emakume elfo 3 mota
-🧝🏼‍♂	gizon elfo 3 mota
+🧝🏼♀	emakume elfo 3 mota
+🧝🏼♂	gizon elfo 3 mota
 🧝🏽	elfo bitarteko azal-tonua
-🧝🏽‍♀	emakume elfo bitarteko azal-tonua
-🧝🏽‍♂	gizon elfo bitarteko azal-tonua
+🧝🏽♀	emakume elfo bitarteko azal-tonua
+🧝🏽♂	gizon elfo bitarteko azal-tonua
 🧝🏾	elfo 5 mota
-🧝🏾‍♀	emakume elfo 5 mota
-🧝🏾‍♂	gizon elfo 5 mota
+🧝🏾♀	emakume elfo 5 mota
+🧝🏾♂	gizon elfo 5 mota
 🧝🏿	elfo 6 mota
-🧝🏿‍♀	emakume elfo 6 mota
-🧝🏿‍♂	gizon elfo 6 mota
+🧝🏿♀	emakume elfo 6 mota
+🧝🏿♂	gizon elfo 6 mota
 🧞	iratxo
-🧞‍♀	emakume iratxo
-🧞‍♂	gizon iratxo
+🧞♀	emakume iratxo
+🧞♂	gizon iratxo
 🧟	zonbi
-🧟‍♀	emakume zonbi
-🧟‍♂	gizon zonbi
+🧟♀	emakume zonbi
+🧟♂	gizon zonbi
 🧠	burmuin
 🧡	bihotz laranja
 🧢	bixera
@@ -4149,30 +4150,30 @@ $textwords
 🫰🏿	erakuslea eta erpurua gurutzatuta 6 mota
 🫱	eskuinera begira dagoen eskua
 🫱🏻	eskuinera begira dagoen eskua 1–2 mota
-🫱🏻‍🫲🏼	esku-ematea 1–2 mota eta 3 mota
-🫱🏻‍🫲🏽	esku-ematea 1–2 mota eta bitarteko azal-tonua
-🫱🏻‍🫲🏾	esku-ematea 1–2 mota eta 5 mota
-🫱🏻‍🫲🏿	esku-ematea 1–2 mota eta 6 mota
+🫱🏻🫲🏼	esku-ematea 1–2 mota eta 3 mota
+🫱🏻🫲🏽	esku-ematea 1–2 mota eta bitarteko azal-tonua
+🫱🏻🫲🏾	esku-ematea 1–2 mota eta 5 mota
+🫱🏻🫲🏿	esku-ematea 1–2 mota eta 6 mota
 🫱🏼	eskuinera begira dagoen eskua 3 mota
-🫱🏼‍🫲🏻	esku-ematea 3 mota eta 1–2 mota
-🫱🏼‍🫲🏽	esku-ematea 3 mota eta bitarteko azal-tonua
-🫱🏼‍🫲🏾	esku-ematea 3 mota eta 5 mota
-🫱🏼‍🫲🏿	esku-ematea 3 mota eta 6 mota
+🫱🏼🫲🏻	esku-ematea 3 mota eta 1–2 mota
+🫱🏼🫲🏽	esku-ematea 3 mota eta bitarteko azal-tonua
+🫱🏼🫲🏾	esku-ematea 3 mota eta 5 mota
+🫱🏼🫲🏿	esku-ematea 3 mota eta 6 mota
 🫱🏽	eskuinera begira dagoen eskua bitarteko azal-tonua
-🫱🏽‍🫲🏻	esku-ematea bitarteko azal-tonua eta 1–2 mota
-🫱🏽‍🫲🏼	esku-ematea bitarteko azal-tonua eta 3 mota
-🫱🏽‍🫲🏾	esku-ematea bitarteko azal-tonua eta 5 mota
-🫱🏽‍🫲🏿	esku-ematea bitarteko azal-tonua eta 6 mota
+🫱🏽🫲🏻	esku-ematea bitarteko azal-tonua eta 1–2 mota
+🫱🏽🫲🏼	esku-ematea bitarteko azal-tonua eta 3 mota
+🫱🏽🫲🏾	esku-ematea bitarteko azal-tonua eta 5 mota
+🫱🏽🫲🏿	esku-ematea bitarteko azal-tonua eta 6 mota
 🫱🏾	eskuinera begira dagoen eskua 5 mota
-🫱🏾‍🫲🏻	esku-ematea 5 mota eta 1–2 mota
-🫱🏾‍🫲🏼	esku-ematea 5 mota eta 3 mota
-🫱🏾‍🫲🏽	esku-ematea 5 mota eta bitarteko azal-tonua
-🫱🏾‍🫲🏿	esku-ematea 5 mota eta 6 mota
+🫱🏾🫲🏻	esku-ematea 5 mota eta 1–2 mota
+🫱🏾🫲🏼	esku-ematea 5 mota eta 3 mota
+🫱🏾🫲🏽	esku-ematea 5 mota eta bitarteko azal-tonua
+🫱🏾🫲🏿	esku-ematea 5 mota eta 6 mota
 🫱🏿	eskuinera begira dagoen eskua 6 mota
-🫱🏿‍🫲🏻	esku-ematea 6 mota eta 1–2 mota
-🫱🏿‍🫲🏼	esku-ematea 6 mota eta 3 mota
-🫱🏿‍🫲🏽	esku-ematea 6 mota eta bitarteko azal-tonua
-🫱🏿‍🫲🏾	esku-ematea 6 mota eta 5 mota
+🫱🏿🫲🏻	esku-ematea 6 mota eta 1–2 mota
+🫱🏿🫲🏼	esku-ematea 6 mota eta 3 mota
+🫱🏿🫲🏽	esku-ematea 6 mota eta bitarteko azal-tonua
+🫱🏿🫲🏾	esku-ematea 6 mota eta 5 mota
 🫲	ezkerrera begira dagoen eskua
 🫲🏻	ezkerrera begira dagoen eskua 1–2 mota
 🫲🏼	ezkerrera begira dagoen eskua 3 mota

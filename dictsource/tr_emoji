@@ -394,8 +394,8 @@ $textwords
 ❗	kırmızı ünlem işareti
 ❣	kalp şeklinde ünlem işareti
 ❤	kırmızı kalp
-❤‍🔥	ateşli kalp
-❤‍🩹	iyileşen kalp
+❤🔥	ateşli kalp
+❤🩹	iyileşen kalp
 ℗	ses kaydı telif hakkı
 ✅	onay işareti düğmesi
 ✊	yumruk kaldırma
@@ -463,24 +463,24 @@ $textwords
 ⛹	top sektiren kişi
 ⛺	çadır
 ⛽	akaryakıt istasyonu
-⛹‍♀	top sektiren kadın
-⛹‍♂	top sektiren erkek
+⛹♀	top sektiren kadın
+⛹♂	top sektiren erkek
 ⛹🏻	top sektiren kişi açık cilt tonu
-⛹🏻‍♀	top sektiren kadın açık cilt tonu
-⛹🏻‍♂	top sektiren erkek açık cilt tonu
+⛹🏻♀	top sektiren kadın açık cilt tonu
+⛹🏻♂	top sektiren erkek açık cilt tonu
 ⛹🏼	top sektiren kişi orta açık cilt tonu
-⛹🏼‍♀	top sektiren kadın orta açık cilt tonu
-⛹🏼‍♂	top sektiren erkek orta açık cilt tonu
+⛹🏼♀	top sektiren kadın orta açık cilt tonu
+⛹🏼♂	top sektiren erkek orta açık cilt tonu
 ⛹🏽	top sektiren kişi orta cilt tonu
-⛹🏽‍♀	top sektiren kadın orta cilt tonu
-⛹🏽‍♂	top sektiren erkek orta cilt tonu
+⛹🏽♀	top sektiren kadın orta cilt tonu
+⛹🏽♂	top sektiren erkek orta cilt tonu
 ⛹🏾	top sektiren kişi orta koyu cilt tonu
-⛹🏾‍♀	top sektiren kadın orta koyu cilt tonu
-⛹🏾‍♂	top sektiren erkek orta koyu cilt tonu
+⛹🏾♀	top sektiren kadın orta koyu cilt tonu
+⛹🏾♂	top sektiren erkek orta koyu cilt tonu
 ⛹🏿	top sektiren kişi koyu cilt tonu
-⛹🏿‍♀	top sektiren kadın koyu cilt tonu
-⛹🏿‍♂	top sektiren erkek koyu cilt tonu
-⛓‍💥	zincirleri kırmak
+⛹🏿♀	top sektiren kadın koyu cilt tonu
+⛹🏿♂	top sektiren erkek koyu cilt tonu
+⛓💥	zincirleri kırmak
 ⭐	yıldız
 ⭕	kalın kırmızı çember
 ∞	sonsuzluk işareti
@@ -844,7 +844,7 @@ $textwords
 🍂	düşen yapraklar
 🍃	rüzgardaki yaprak
 🍄	mantar
-🍄‍🟫	kahverengi mantar
+🍄🟫	kahverengi mantar
 🍅	domates
 🍆	patlıcan
 🍇	üzüm
@@ -852,7 +852,7 @@ $textwords
 🍉	karpuz
 🍊	mandalina
 🍋	limon
-🍋‍🟩	misket limonu
+🍋🟩	misket limonu
 🍌	muz
 🍍	ananas
 🍎	kırmızı elma
@@ -978,59 +978,59 @@ $textwords
 🏂🏾	snowbordçu orta koyu cilt tonu
 🏂🏿	snowbordçu koyu cilt tonu
 🏃	koşan kişi
-🏃‍➡	koşan kişi sağa dönük
-🏃‍♀	koşan kadın
-🏃‍♀‍➡	koşan kadın sağa dönük
-🏃‍♂	koşan erkek
-🏃‍♂‍➡	koşan erkek sağa dönük
+🏃➡	koşan kişi sağa dönük
+🏃♀	koşan kadın
+🏃♀➡	koşan kadın sağa dönük
+🏃♂	koşan erkek
+🏃♂➡	koşan erkek sağa dönük
 🏃🏻	koşan kişi açık cilt tonu
-🏃🏻‍➡	koşan kişi açık cilt tonu sağa dönük
-🏃🏻‍♀	koşan kadın açık cilt tonu
-🏃🏻‍♀‍➡	koşan kadın açık cilt tonu sağa dönük
-🏃🏻‍♂	koşan erkek açık cilt tonu
-🏃🏻‍♂‍➡	koşan erkek açık cilt tonu sağa dönük
+🏃🏻➡	koşan kişi açık cilt tonu sağa dönük
+🏃🏻♀	koşan kadın açık cilt tonu
+🏃🏻♀➡	koşan kadın açık cilt tonu sağa dönük
+🏃🏻♂	koşan erkek açık cilt tonu
+🏃🏻♂➡	koşan erkek açık cilt tonu sağa dönük
 🏃🏼	koşan kişi orta açık cilt tonu
-🏃🏼‍➡	koşan kişi orta açık cilt tonu sağa dönük
-🏃🏼‍♀	koşan kadın orta açık cilt tonu
-🏃🏼‍♀‍➡	koşan kadın orta açık cilt tonu sağa dönük
-🏃🏼‍♂	koşan erkek orta açık cilt tonu
-🏃🏼‍♂‍➡	koşan erkek orta açık cilt tonu sağa dönük
+🏃🏼➡	koşan kişi orta açık cilt tonu sağa dönük
+🏃🏼♀	koşan kadın orta açık cilt tonu
+🏃🏼♀➡	koşan kadın orta açık cilt tonu sağa dönük
+🏃🏼♂	koşan erkek orta açık cilt tonu
+🏃🏼♂➡	koşan erkek orta açık cilt tonu sağa dönük
 🏃🏽	koşan kişi orta cilt tonu
-🏃🏽‍➡	koşan kişi orta cilt tonu sağa dönük
-🏃🏽‍♀	koşan kadın orta cilt tonu
-🏃🏽‍♀‍➡	koşan kadın orta cilt tonu sağa dönük
-🏃🏽‍♂	koşan erkek orta cilt tonu
-🏃🏽‍♂‍➡	koşan erkek orta cilt tonu sağa dönük
+🏃🏽➡	koşan kişi orta cilt tonu sağa dönük
+🏃🏽♀	koşan kadın orta cilt tonu
+🏃🏽♀➡	koşan kadın orta cilt tonu sağa dönük
+🏃🏽♂	koşan erkek orta cilt tonu
+🏃🏽♂➡	koşan erkek orta cilt tonu sağa dönük
 🏃🏾	koşan kişi orta koyu cilt tonu
-🏃🏾‍➡	koşan kişi orta koyu cilt tonu sağa dönük
-🏃🏾‍♀	koşan kadın orta koyu cilt tonu
-🏃🏾‍♀‍➡	koşan kadın orta koyu cilt tonu sağa dönük
-🏃🏾‍♂	koşan erkek orta koyu cilt tonu
-🏃🏾‍♂‍➡	koşan erkek orta koyu cilt tonu sağa dönük
+🏃🏾➡	koşan kişi orta koyu cilt tonu sağa dönük
+🏃🏾♀	koşan kadın orta koyu cilt tonu
+🏃🏾♀➡	koşan kadın orta koyu cilt tonu sağa dönük
+🏃🏾♂	koşan erkek orta koyu cilt tonu
+🏃🏾♂➡	koşan erkek orta koyu cilt tonu sağa dönük
 🏃🏿	koşan kişi koyu cilt tonu
-🏃🏿‍➡	koşan kişi koyu cilt tonu sağa dönük
-🏃🏿‍♀	koşan kadın koyu cilt tonu
-🏃🏿‍♀‍➡	koşan kadın koyu cilt tonu sağa dönük
-🏃🏿‍♂	koşan erkek koyu cilt tonu
-🏃🏿‍♂‍➡	koşan erkek koyu cilt tonu sağa dönük
+🏃🏿➡	koşan kişi koyu cilt tonu sağa dönük
+🏃🏿♀	koşan kadın koyu cilt tonu
+🏃🏿♀➡	koşan kadın koyu cilt tonu sağa dönük
+🏃🏿♂	koşan erkek koyu cilt tonu
+🏃🏿♂➡	koşan erkek koyu cilt tonu sağa dönük
 🏄	sörf yapan kişi
-🏄‍♀	sörf yapan kadın
-🏄‍♂	sörf yapan erkek
+🏄♀	sörf yapan kadın
+🏄♂	sörf yapan erkek
 🏄🏻	sörf yapan kişi açık cilt tonu
-🏄🏻‍♀	sörf yapan kadın açık cilt tonu
-🏄🏻‍♂	sörf yapan erkek açık cilt tonu
+🏄🏻♀	sörf yapan kadın açık cilt tonu
+🏄🏻♂	sörf yapan erkek açık cilt tonu
 🏄🏼	sörf yapan kişi orta açık cilt tonu
-🏄🏼‍♀	sörf yapan kadın orta açık cilt tonu
-🏄🏼‍♂	sörf yapan erkek orta açık cilt tonu
+🏄🏼♀	sörf yapan kadın orta açık cilt tonu
+🏄🏼♂	sörf yapan erkek orta açık cilt tonu
 🏄🏽	sörf yapan kişi orta cilt tonu
-🏄🏽‍♀	sörf yapan kadın orta cilt tonu
-🏄🏽‍♂	sörf yapan erkek orta cilt tonu
+🏄🏽♀	sörf yapan kadın orta cilt tonu
+🏄🏽♂	sörf yapan erkek orta cilt tonu
 🏄🏾	sörf yapan kişi orta koyu cilt tonu
-🏄🏾‍♀	sörf yapan kadın orta koyu cilt tonu
-🏄🏾‍♂	sörf yapan erkek orta koyu cilt tonu
+🏄🏾♀	sörf yapan kadın orta koyu cilt tonu
+🏄🏾♂	sörf yapan erkek orta koyu cilt tonu
 🏄🏿	sörf yapan kişi koyu cilt tonu
-🏄🏿‍♀	sörf yapan kadın koyu cilt tonu
-🏄🏿‍♂	sörf yapan erkek koyu cilt tonu
+🏄🏿♀	sörf yapan kadın koyu cilt tonu
+🏄🏿♂	sörf yapan erkek koyu cilt tonu
 🏅	spor madalyası
 🏆	zafer kupası
 🏇	at yarışı
@@ -1042,59 +1042,59 @@ $textwords
 🏈	amerikan futbolu
 🏉	ragbi
 🏊	yüzen kişi
-🏊‍♀	yüzen kadın
-🏊‍♂	yüzen erkek
+🏊♀	yüzen kadın
+🏊♂	yüzen erkek
 🏊🏻	yüzen kişi açık cilt tonu
-🏊🏻‍♀	yüzen kadın açık cilt tonu
-🏊🏻‍♂	yüzen erkek açık cilt tonu
+🏊🏻♀	yüzen kadın açık cilt tonu
+🏊🏻♂	yüzen erkek açık cilt tonu
 🏊🏼	yüzen kişi orta açık cilt tonu
-🏊🏼‍♀	yüzen kadın orta açık cilt tonu
-🏊🏼‍♂	yüzen erkek orta açık cilt tonu
+🏊🏼♀	yüzen kadın orta açık cilt tonu
+🏊🏼♂	yüzen erkek orta açık cilt tonu
 🏊🏽	yüzen kişi orta cilt tonu
-🏊🏽‍♀	yüzen kadın orta cilt tonu
-🏊🏽‍♂	yüzen erkek orta cilt tonu
+🏊🏽♀	yüzen kadın orta cilt tonu
+🏊🏽♂	yüzen erkek orta cilt tonu
 🏊🏾	yüzen kişi orta koyu cilt tonu
-🏊🏾‍♀	yüzen kadın orta koyu cilt tonu
-🏊🏾‍♂	yüzen erkek orta koyu cilt tonu
+🏊🏾♀	yüzen kadın orta koyu cilt tonu
+🏊🏾♂	yüzen erkek orta koyu cilt tonu
 🏊🏿	yüzen kişi koyu cilt tonu
-🏊🏿‍♀	yüzen kadın koyu cilt tonu
-🏊🏿‍♂	yüzen erkek koyu cilt tonu
+🏊🏿♀	yüzen kadın koyu cilt tonu
+🏊🏿♂	yüzen erkek koyu cilt tonu
 🏋	ağırlık kaldıran kişi
-🏋‍♀	ağırlık kaldıran kadın
-🏋‍♂	ağırlık kaldıran erkek
+🏋♀	ağırlık kaldıran kadın
+🏋♂	ağırlık kaldıran erkek
 🏋🏻	ağırlık kaldıran kişi açık cilt tonu
-🏋🏻‍♀	ağırlık kaldıran kadın açık cilt tonu
-🏋🏻‍♂	ağırlık kaldıran erkek açık cilt tonu
+🏋🏻♀	ağırlık kaldıran kadın açık cilt tonu
+🏋🏻♂	ağırlık kaldıran erkek açık cilt tonu
 🏋🏼	ağırlık kaldıran kişi orta açık cilt tonu
-🏋🏼‍♀	ağırlık kaldıran kadın orta açık cilt tonu
-🏋🏼‍♂	ağırlık kaldıran erkek orta açık cilt tonu
+🏋🏼♀	ağırlık kaldıran kadın orta açık cilt tonu
+🏋🏼♂	ağırlık kaldıran erkek orta açık cilt tonu
 🏋🏽	ağırlık kaldıran kişi orta cilt tonu
-🏋🏽‍♀	ağırlık kaldıran kadın orta cilt tonu
-🏋🏽‍♂	ağırlık kaldıran erkek orta cilt tonu
+🏋🏽♀	ağırlık kaldıran kadın orta cilt tonu
+🏋🏽♂	ağırlık kaldıran erkek orta cilt tonu
 🏋🏾	ağırlık kaldıran kişi orta koyu cilt tonu
-🏋🏾‍♀	ağırlık kaldıran kadın orta koyu cilt tonu
-🏋🏾‍♂	ağırlık kaldıran erkek orta koyu cilt tonu
+🏋🏾♀	ağırlık kaldıran kadın orta koyu cilt tonu
+🏋🏾♂	ağırlık kaldıran erkek orta koyu cilt tonu
 🏋🏿	ağırlık kaldıran kişi koyu cilt tonu
-🏋🏿‍♀	ağırlık kaldıran kadın koyu cilt tonu
-🏋🏿‍♂	ağırlık kaldıran erkek koyu cilt tonu
+🏋🏿♀	ağırlık kaldıran kadın koyu cilt tonu
+🏋🏿♂	ağırlık kaldıran erkek koyu cilt tonu
 🏌	golf oynayan kişi
-🏌‍♀	golf oynayan kadın
-🏌‍♂	golf oynayan erkek
+🏌♀	golf oynayan kadın
+🏌♂	golf oynayan erkek
 🏌🏻	golf oynayan kişi açık cilt tonu
-🏌🏻‍♀	golf oynayan kadın açık cilt tonu
-🏌🏻‍♂	golf oynayan erkek açık cilt tonu
+🏌🏻♀	golf oynayan kadın açık cilt tonu
+🏌🏻♂	golf oynayan erkek açık cilt tonu
 🏌🏼	golf oynayan kişi orta açık cilt tonu
-🏌🏼‍♀	golf oynayan kadın orta açık cilt tonu
-🏌🏼‍♂	golf oynayan erkek orta açık cilt tonu
+🏌🏼♀	golf oynayan kadın orta açık cilt tonu
+🏌🏼♂	golf oynayan erkek orta açık cilt tonu
 🏌🏽	golf oynayan kişi orta cilt tonu
-🏌🏽‍♀	golf oynayan kadın orta cilt tonu
-🏌🏽‍♂	golf oynayan erkek orta cilt tonu
+🏌🏽♀	golf oynayan kadın orta cilt tonu
+🏌🏽♂	golf oynayan erkek orta cilt tonu
 🏌🏾	golf oynayan kişi orta koyu cilt tonu
-🏌🏾‍♀	golf oynayan kadın orta koyu cilt tonu
-🏌🏾‍♂	golf oynayan erkek orta koyu cilt tonu
+🏌🏾♀	golf oynayan kadın orta koyu cilt tonu
+🏌🏾♂	golf oynayan erkek orta koyu cilt tonu
 🏌🏿	golf oynayan kişi koyu cilt tonu
-🏌🏿‍♀	golf oynayan kadın koyu cilt tonu
-🏌🏿‍♂	golf oynayan erkek koyu cilt tonu
+🏌🏿♀	golf oynayan kadın koyu cilt tonu
+🏌🏿♂	golf oynayan erkek koyu cilt tonu
 🏍	motosiklet
 🏎	yarış arabası
 🏏	kriket
@@ -1132,10 +1132,10 @@ $textwords
 🏯	Japon şatosu
 🏰	şato
 🏳	beyaz bayrak
-🏳‍⚧	transgender bayrağı
-🏳‍🌈	gökkuşağı bayrağı
+🏳⚧	transgender bayrağı
+🏳🌈	gökkuşağı bayrağı
 🏴	siyah bayrak
-🏴‍☠	korsan bayrağı
+🏴☠	korsan bayrağı
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	bayrak İngiltere
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	bayrak İskoçya
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	bayrak Galler
@@ -1153,7 +1153,7 @@ $textwords
 🐆	leopar
 🐇	tavşan
 🐈	kedi
-🐈‍⬛	kara kedi
+🐈⬛	kara kedi
 🐉	ejderha
 🐊	timsah
 🐋	balina
@@ -1167,7 +1167,7 @@ $textwords
 🐓	horoz
 🐔	tavuk
 🐕	köpek
-🐕‍🦺	yardımcı köpek
+🐕🦺	yardımcı köpek
 🐖	domuz
 🐗	yaban domuzu
 🐘	fil
@@ -1185,8 +1185,8 @@ $textwords
 🐤	civciv
 🐥	önden civciv
 🐦	kuş
-🐦‍⬛	siyah kuş
-🐦‍🔥	Anka
+🐦⬛	siyah kuş
+🐦🔥	Anka
 🐧	penguen
 🐨	koala
 🐩	kaniş
@@ -1208,14 +1208,14 @@ $textwords
 🐹	hamster
 🐺	kurt
 🐻	ayı
-🐻‍❄	kutup ayısı
+🐻❄	kutup ayısı
 🐼	panda
 🐽	domuz burnu
 🐾	pençe izi
 🐿	sincap
 👀	gözler
 👁	göz
-👁‍🗨	konuşma balonunda göz
+👁🗨	konuşma balonunda göz
 👂	kulak
 👂🏻	kulak açık cilt tonu
 👂🏼	kulak orta açık cilt tonu
@@ -1330,662 +1330,662 @@ $textwords
 👧🏾	kız çocuk orta koyu cilt tonu
 👧🏿	kız çocuk koyu cilt tonu
 👨	erkek
-👨‍✈	erkek pilot
-👨‍❤‍👨	kalpli çift erkek erkek
-👨‍❤‍💋‍👨	öpücük erkek erkek
-👨‍⚕	erkek sağlık çalışanı
-👨‍⚖	erkek hakim
-👨‍🌾	erkek çiftçi
-👨‍🍳	erkek aşçı
-👨‍🍼	bebek emziren erkek
-👨‍🎓	erkek öğrenci
-👨‍🎤	erkek şarkıcı
-👨‍🎨	erkek ressam
-👨‍🏫	erkek öğretmen
-👨‍🏭	erkek fabrika işçisi
+👨✈	erkek pilot
+👨❤👨	kalpli çift erkek erkek
+👨❤💋👨	öpücük erkek erkek
+👨⚕	erkek sağlık çalışanı
+👨⚖	erkek hakim
+👨🌾	erkek çiftçi
+👨🍳	erkek aşçı
+👨🍼	bebek emziren erkek
+👨🎓	erkek öğrenci
+👨🎤	erkek şarkıcı
+👨🎨	erkek ressam
+👨🏫	erkek öğretmen
+👨🏭	erkek fabrika işçisi
 👨🏻	erkek açık cilt tonu
-👨🏻‍✈	erkek pilot açık cilt tonu
-👨🏻‍❤‍👨🏻	kalpli çift erkek erkek açık cilt tonu
-👨🏻‍❤‍👨🏼	kalpli çift erkek erkek açık cilt tonu orta açık cilt tonu
-👨🏻‍❤‍👨🏽	kalpli çift erkek erkek açık cilt tonu orta cilt tonu
-👨🏻‍❤‍👨🏾	kalpli çift erkek erkek açık cilt tonu orta koyu cilt tonu
-👨🏻‍❤‍👨🏿	kalpli çift erkek erkek açık cilt tonu koyu cilt tonu
-👨🏻‍❤‍💋‍👨🏻	öpücük erkek erkek açık cilt tonu
-👨🏻‍❤‍💋‍👨🏼	öpücük erkek erkek açık cilt tonu orta açık cilt tonu
-👨🏻‍❤‍💋‍👨🏽	öpücük erkek erkek açık cilt tonu orta cilt tonu
-👨🏻‍❤‍💋‍👨🏾	öpücük erkek erkek açık cilt tonu orta koyu cilt tonu
-👨🏻‍❤‍💋‍👨🏿	öpücük erkek erkek açık cilt tonu koyu cilt tonu
-👨🏻‍⚕	erkek sağlık çalışanı açık cilt tonu
-👨🏻‍⚖	erkek hakim açık cilt tonu
-👨🏻‍🌾	erkek çiftçi açık cilt tonu
-👨🏻‍🍳	erkek aşçı açık cilt tonu
-👨🏻‍🍼	bebek emziren erkek açık cilt tonu
-👨🏻‍🎓	erkek öğrenci açık cilt tonu
-👨🏻‍🎤	erkek şarkıcı açık cilt tonu
-👨🏻‍🎨	erkek ressam açık cilt tonu
-👨🏻‍🏫	erkek öğretmen açık cilt tonu
-👨🏻‍🏭	erkek fabrika işçisi açık cilt tonu
-👨🏻‍🐰‍👨🏼	tavşan kulaklı erkekler açık cilt tonu orta açık cilt tonu
-👨🏻‍🐰‍👨🏽	tavşan kulaklı erkekler açık cilt tonu orta cilt tonu
-👨🏻‍🐰‍👨🏾	tavşan kulaklı erkekler açık cilt tonu orta koyu cilt tonu
-👨🏻‍🐰‍👨🏿	tavşan kulaklı erkekler açık cilt tonu koyu cilt tonu
-👨🏻‍💻	erkek teknoloji uzmanı açık cilt tonu
-👨🏻‍💼	erkek ofis çalışanı açık cilt tonu
-👨🏻‍🔧	erkek tamirci açık cilt tonu
-👨🏻‍🔬	erkek bilim insanı açık cilt tonu
-👨🏻‍🚀	erkek astronot açık cilt tonu
-👨🏻‍🚒	erkek itfaiyeci açık cilt tonu
-👨🏻‍🤝‍👨🏼	el ele tutuşan erkekler açık cilt tonu orta açık cilt tonu
-👨🏻‍🤝‍👨🏽	el ele tutuşan erkekler açık cilt tonu orta cilt tonu
-👨🏻‍🤝‍👨🏾	el ele tutuşan erkekler açık cilt tonu orta koyu cilt tonu
-👨🏻‍🤝‍👨🏿	el ele tutuşan erkekler açık cilt tonu koyu cilt tonu
-👨🏻‍🦯	görme engelli bastonlu erkek açık cilt tonu
-👨🏻‍🦯‍➡	görme engelli bastonlu erkek açık cilt tonu sağa dönük
-👨🏻‍🦰	erkek açık cilt tonu kızıl saç
-👨🏻‍🦱	erkek açık cilt tonu kıvırcık saç
-👨🏻‍🦲	erkek açık cilt tonu kel
-👨🏻‍🦳	erkek açık cilt tonu beyaz saç
-👨🏻‍🦼	elektrikli tekerlekli sandalyede erkek açık cilt tonu
-👨🏻‍🦼‍➡	elektrikli tekerlekli sandalyede erkek açık cilt tonu sağa dönük
-👨🏻‍🦽	tekerlekli sandalyede erkek açık cilt tonu
-👨🏻‍🦽‍➡	tekerlekli sandalyede erkek açık cilt tonu sağa dönük
-👨🏻‍🫯‍👨🏼	güreş yapan erkek açık cilt tonu orta açık cilt tonu
-👨🏻‍🫯‍👨🏽	güreş yapan erkek açık cilt tonu orta cilt tonu
-👨🏻‍🫯‍👨🏾	güreş yapan erkek açık cilt tonu orta koyu cilt tonu
-👨🏻‍🫯‍👨🏿	güreş yapan erkek açık cilt tonu koyu cilt tonu
+👨🏻✈	erkek pilot açık cilt tonu
+👨🏻❤👨🏻	kalpli çift erkek erkek açık cilt tonu
+👨🏻❤👨🏼	kalpli çift erkek erkek açık cilt tonu orta açık cilt tonu
+👨🏻❤👨🏽	kalpli çift erkek erkek açık cilt tonu orta cilt tonu
+👨🏻❤👨🏾	kalpli çift erkek erkek açık cilt tonu orta koyu cilt tonu
+👨🏻❤👨🏿	kalpli çift erkek erkek açık cilt tonu koyu cilt tonu
+👨🏻❤💋👨🏻	öpücük erkek erkek açık cilt tonu
+👨🏻❤💋👨🏼	öpücük erkek erkek açık cilt tonu orta açık cilt tonu
+👨🏻❤💋👨🏽	öpücük erkek erkek açık cilt tonu orta cilt tonu
+👨🏻❤💋👨🏾	öpücük erkek erkek açık cilt tonu orta koyu cilt tonu
+👨🏻❤💋👨🏿	öpücük erkek erkek açık cilt tonu koyu cilt tonu
+👨🏻⚕	erkek sağlık çalışanı açık cilt tonu
+👨🏻⚖	erkek hakim açık cilt tonu
+👨🏻🌾	erkek çiftçi açık cilt tonu
+👨🏻🍳	erkek aşçı açık cilt tonu
+👨🏻🍼	bebek emziren erkek açık cilt tonu
+👨🏻🎓	erkek öğrenci açık cilt tonu
+👨🏻🎤	erkek şarkıcı açık cilt tonu
+👨🏻🎨	erkek ressam açık cilt tonu
+👨🏻🏫	erkek öğretmen açık cilt tonu
+👨🏻🏭	erkek fabrika işçisi açık cilt tonu
+👨🏻🐰👨🏼	tavşan kulaklı erkekler açık cilt tonu orta açık cilt tonu
+👨🏻🐰👨🏽	tavşan kulaklı erkekler açık cilt tonu orta cilt tonu
+👨🏻🐰👨🏾	tavşan kulaklı erkekler açık cilt tonu orta koyu cilt tonu
+👨🏻🐰👨🏿	tavşan kulaklı erkekler açık cilt tonu koyu cilt tonu
+👨🏻💻	erkek teknoloji uzmanı açık cilt tonu
+👨🏻💼	erkek ofis çalışanı açık cilt tonu
+👨🏻🔧	erkek tamirci açık cilt tonu
+👨🏻🔬	erkek bilim insanı açık cilt tonu
+👨🏻🚀	erkek astronot açık cilt tonu
+👨🏻🚒	erkek itfaiyeci açık cilt tonu
+👨🏻🤝👨🏼	el ele tutuşan erkekler açık cilt tonu orta açık cilt tonu
+👨🏻🤝👨🏽	el ele tutuşan erkekler açık cilt tonu orta cilt tonu
+👨🏻🤝👨🏾	el ele tutuşan erkekler açık cilt tonu orta koyu cilt tonu
+👨🏻🤝👨🏿	el ele tutuşan erkekler açık cilt tonu koyu cilt tonu
+👨🏻🦯	görme engelli bastonlu erkek açık cilt tonu
+👨🏻🦯➡	görme engelli bastonlu erkek açık cilt tonu sağa dönük
+👨🏻🦰	erkek açık cilt tonu kızıl saç
+👨🏻🦱	erkek açık cilt tonu kıvırcık saç
+👨🏻🦲	erkek açık cilt tonu kel
+👨🏻🦳	erkek açık cilt tonu beyaz saç
+👨🏻🦼	elektrikli tekerlekli sandalyede erkek açık cilt tonu
+👨🏻🦼➡	elektrikli tekerlekli sandalyede erkek açık cilt tonu sağa dönük
+👨🏻🦽	tekerlekli sandalyede erkek açık cilt tonu
+👨🏻🦽➡	tekerlekli sandalyede erkek açık cilt tonu sağa dönük
+👨🏻🫯👨🏼	güreş yapan erkek açık cilt tonu orta açık cilt tonu
+👨🏻🫯👨🏽	güreş yapan erkek açık cilt tonu orta cilt tonu
+👨🏻🫯👨🏾	güreş yapan erkek açık cilt tonu orta koyu cilt tonu
+👨🏻🫯👨🏿	güreş yapan erkek açık cilt tonu koyu cilt tonu
 👨🏼	erkek orta açık cilt tonu
-👨🏼‍✈	erkek pilot orta açık cilt tonu
-👨🏼‍❤‍👨🏻	kalpli çift erkek erkek orta açık cilt tonu açık cilt tonu
-👨🏼‍❤‍👨🏼	kalpli çift erkek erkek orta açık cilt tonu
-👨🏼‍❤‍👨🏽	kalpli çift erkek erkek orta açık cilt tonu orta cilt tonu
-👨🏼‍❤‍👨🏾	kalpli çift erkek erkek orta açık cilt tonu orta koyu cilt tonu
-👨🏼‍❤‍👨🏿	kalpli çift erkek erkek orta açık cilt tonu koyu cilt tonu
-👨🏼‍❤‍💋‍👨🏻	öpücük erkek erkek orta açık cilt tonu açık cilt tonu
-👨🏼‍❤‍💋‍👨🏼	öpücük erkek erkek orta açık cilt tonu
-👨🏼‍❤‍💋‍👨🏽	öpücük erkek erkek orta açık cilt tonu orta cilt tonu
-👨🏼‍❤‍💋‍👨🏾	öpücük erkek erkek orta açık cilt tonu orta koyu cilt tonu
-👨🏼‍❤‍💋‍👨🏿	öpücük erkek erkek orta açık cilt tonu koyu cilt tonu
-👨🏼‍⚕	erkek sağlık çalışanı orta açık cilt tonu
-👨🏼‍⚖	erkek hakim orta açık cilt tonu
-👨🏼‍🌾	erkek çiftçi orta açık cilt tonu
-👨🏼‍🍳	erkek aşçı orta açık cilt tonu
-👨🏼‍🍼	bebek emziren erkek orta açık cilt tonu
-👨🏼‍🎓	erkek öğrenci orta açık cilt tonu
-👨🏼‍🎤	erkek şarkıcı orta açık cilt tonu
-👨🏼‍🎨	erkek ressam orta açık cilt tonu
-👨🏼‍🏫	erkek öğretmen orta açık cilt tonu
-👨🏼‍🏭	erkek fabrika işçisi orta açık cilt tonu
-👨🏼‍🐰‍👨🏻	tavşan kulaklı erkekler orta açık cilt tonu açık cilt tonu
-👨🏼‍🐰‍👨🏽	tavşan kulaklı erkekler orta açık cilt tonu orta cilt tonu
-👨🏼‍🐰‍👨🏾	tavşan kulaklı erkekler orta açık cilt tonu orta koyu cilt tonu
-👨🏼‍🐰‍👨🏿	tavşan kulaklı erkekler orta açık cilt tonu koyu cilt tonu
-👨🏼‍💻	erkek teknoloji uzmanı orta açık cilt tonu
-👨🏼‍💼	erkek ofis çalışanı orta açık cilt tonu
-👨🏼‍🔧	erkek tamirci orta açık cilt tonu
-👨🏼‍🔬	erkek bilim insanı orta açık cilt tonu
-👨🏼‍🚀	erkek astronot orta açık cilt tonu
-👨🏼‍🚒	erkek itfaiyeci orta açık cilt tonu
-👨🏼‍🤝‍👨🏻	el ele tutuşan erkekler orta açık cilt tonu açık cilt tonu
-👨🏼‍🤝‍👨🏽	el ele tutuşan erkekler orta açık cilt tonu orta cilt tonu
-👨🏼‍🤝‍👨🏾	el ele tutuşan erkekler orta açık cilt tonu orta koyu cilt tonu
-👨🏼‍🤝‍👨🏿	el ele tutuşan erkekler orta açık cilt tonu koyu cilt tonu
-👨🏼‍🦯	görme engelli bastonlu erkek orta açık cilt tonu
-👨🏼‍🦯‍➡	görme engelli bastonlu erkek orta açık cilt tonu sağa dönük
-👨🏼‍🦰	erkek orta açık cilt tonu kızıl saç
-👨🏼‍🦱	erkek orta açık cilt tonu kıvırcık saç
-👨🏼‍🦲	erkek orta açık cilt tonu kel
-👨🏼‍🦳	erkek orta açık cilt tonu beyaz saç
-👨🏼‍🦼	elektrikli tekerlekli sandalyede erkek orta açık cilt tonu
-👨🏼‍🦼‍➡	elektrikli tekerlekli sandalyede erkek orta açık cilt tonu sağa dönük
-👨🏼‍🦽	tekerlekli sandalyede erkek orta açık cilt tonu
-👨🏼‍🦽‍➡	tekerlekli sandalyede erkek orta açık cilt tonu sağa dönük
-👨🏼‍🫯‍👨🏻	güreş yapan erkek orta açık cilt tonu açık cilt tonu
-👨🏼‍🫯‍👨🏽	güreş yapan erkek orta açık cilt tonu orta cilt tonu
-👨🏼‍🫯‍👨🏾	güreş yapan erkek orta açık cilt tonu orta koyu cilt tonu
-👨🏼‍🫯‍👨🏿	güreş yapan erkek orta açık cilt tonu koyu cilt tonu
+👨🏼✈	erkek pilot orta açık cilt tonu
+👨🏼❤👨🏻	kalpli çift erkek erkek orta açık cilt tonu açık cilt tonu
+👨🏼❤👨🏼	kalpli çift erkek erkek orta açık cilt tonu
+👨🏼❤👨🏽	kalpli çift erkek erkek orta açık cilt tonu orta cilt tonu
+👨🏼❤👨🏾	kalpli çift erkek erkek orta açık cilt tonu orta koyu cilt tonu
+👨🏼❤👨🏿	kalpli çift erkek erkek orta açık cilt tonu koyu cilt tonu
+👨🏼❤💋👨🏻	öpücük erkek erkek orta açık cilt tonu açık cilt tonu
+👨🏼❤💋👨🏼	öpücük erkek erkek orta açık cilt tonu
+👨🏼❤💋👨🏽	öpücük erkek erkek orta açık cilt tonu orta cilt tonu
+👨🏼❤💋👨🏾	öpücük erkek erkek orta açık cilt tonu orta koyu cilt tonu
+👨🏼❤💋👨🏿	öpücük erkek erkek orta açık cilt tonu koyu cilt tonu
+👨🏼⚕	erkek sağlık çalışanı orta açık cilt tonu
+👨🏼⚖	erkek hakim orta açık cilt tonu
+👨🏼🌾	erkek çiftçi orta açık cilt tonu
+👨🏼🍳	erkek aşçı orta açık cilt tonu
+👨🏼🍼	bebek emziren erkek orta açık cilt tonu
+👨🏼🎓	erkek öğrenci orta açık cilt tonu
+👨🏼🎤	erkek şarkıcı orta açık cilt tonu
+👨🏼🎨	erkek ressam orta açık cilt tonu
+👨🏼🏫	erkek öğretmen orta açık cilt tonu
+👨🏼🏭	erkek fabrika işçisi orta açık cilt tonu
+👨🏼🐰👨🏻	tavşan kulaklı erkekler orta açık cilt tonu açık cilt tonu
+👨🏼🐰👨🏽	tavşan kulaklı erkekler orta açık cilt tonu orta cilt tonu
+👨🏼🐰👨🏾	tavşan kulaklı erkekler orta açık cilt tonu orta koyu cilt tonu
+👨🏼🐰👨🏿	tavşan kulaklı erkekler orta açık cilt tonu koyu cilt tonu
+👨🏼💻	erkek teknoloji uzmanı orta açık cilt tonu
+👨🏼💼	erkek ofis çalışanı orta açık cilt tonu
+👨🏼🔧	erkek tamirci orta açık cilt tonu
+👨🏼🔬	erkek bilim insanı orta açık cilt tonu
+👨🏼🚀	erkek astronot orta açık cilt tonu
+👨🏼🚒	erkek itfaiyeci orta açık cilt tonu
+👨🏼🤝👨🏻	el ele tutuşan erkekler orta açık cilt tonu açık cilt tonu
+👨🏼🤝👨🏽	el ele tutuşan erkekler orta açık cilt tonu orta cilt tonu
+👨🏼🤝👨🏾	el ele tutuşan erkekler orta açık cilt tonu orta koyu cilt tonu
+👨🏼🤝👨🏿	el ele tutuşan erkekler orta açık cilt tonu koyu cilt tonu
+👨🏼🦯	görme engelli bastonlu erkek orta açık cilt tonu
+👨🏼🦯➡	görme engelli bastonlu erkek orta açık cilt tonu sağa dönük
+👨🏼🦰	erkek orta açık cilt tonu kızıl saç
+👨🏼🦱	erkek orta açık cilt tonu kıvırcık saç
+👨🏼🦲	erkek orta açık cilt tonu kel
+👨🏼🦳	erkek orta açık cilt tonu beyaz saç
+👨🏼🦼	elektrikli tekerlekli sandalyede erkek orta açık cilt tonu
+👨🏼🦼➡	elektrikli tekerlekli sandalyede erkek orta açık cilt tonu sağa dönük
+👨🏼🦽	tekerlekli sandalyede erkek orta açık cilt tonu
+👨🏼🦽➡	tekerlekli sandalyede erkek orta açık cilt tonu sağa dönük
+👨🏼🫯👨🏻	güreş yapan erkek orta açık cilt tonu açık cilt tonu
+👨🏼🫯👨🏽	güreş yapan erkek orta açık cilt tonu orta cilt tonu
+👨🏼🫯👨🏾	güreş yapan erkek orta açık cilt tonu orta koyu cilt tonu
+👨🏼🫯👨🏿	güreş yapan erkek orta açık cilt tonu koyu cilt tonu
 👨🏽	erkek orta cilt tonu
-👨🏽‍✈	erkek pilot orta cilt tonu
-👨🏽‍❤‍👨🏻	kalpli çift erkek erkek orta cilt tonu açık cilt tonu
-👨🏽‍❤‍👨🏼	kalpli çift erkek erkek orta cilt tonu orta açık cilt tonu
-👨🏽‍❤‍👨🏽	kalpli çift erkek erkek orta cilt tonu
-👨🏽‍❤‍👨🏾	kalpli çift erkek erkek orta cilt tonu orta koyu cilt tonu
-👨🏽‍❤‍👨🏿	kalpli çift erkek erkek orta cilt tonu koyu cilt tonu
-👨🏽‍❤‍💋‍👨🏻	öpücük erkek erkek orta cilt tonu açık cilt tonu
-👨🏽‍❤‍💋‍👨🏼	öpücük erkek erkek orta cilt tonu orta açık cilt tonu
-👨🏽‍❤‍💋‍👨🏽	öpücük erkek erkek orta cilt tonu
-👨🏽‍❤‍💋‍👨🏾	öpücük erkek erkek orta cilt tonu orta koyu cilt tonu
-👨🏽‍❤‍💋‍👨🏿	öpücük erkek erkek orta cilt tonu koyu cilt tonu
-👨🏽‍⚕	erkek sağlık çalışanı orta cilt tonu
-👨🏽‍⚖	erkek hakim orta cilt tonu
-👨🏽‍🌾	erkek çiftçi orta cilt tonu
-👨🏽‍🍳	erkek aşçı orta cilt tonu
-👨🏽‍🍼	bebek emziren erkek orta cilt tonu
-👨🏽‍🎓	erkek öğrenci orta cilt tonu
-👨🏽‍🎤	erkek şarkıcı orta cilt tonu
-👨🏽‍🎨	erkek ressam orta cilt tonu
-👨🏽‍🏫	erkek öğretmen orta cilt tonu
-👨🏽‍🏭	erkek fabrika işçisi orta cilt tonu
-👨🏽‍🐰‍👨🏻	tavşan kulaklı erkekler orta cilt tonu açık cilt tonu
-👨🏽‍🐰‍👨🏼	tavşan kulaklı erkekler orta cilt tonu orta açık cilt tonu
-👨🏽‍🐰‍👨🏾	tavşan kulaklı erkekler orta cilt tonu orta koyu cilt tonu
-👨🏽‍🐰‍👨🏿	tavşan kulaklı erkekler orta cilt tonu koyu cilt tonu
-👨🏽‍💻	erkek teknoloji uzmanı orta cilt tonu
-👨🏽‍💼	erkek ofis çalışanı orta cilt tonu
-👨🏽‍🔧	erkek tamirci orta cilt tonu
-👨🏽‍🔬	erkek bilim insanı orta cilt tonu
-👨🏽‍🚀	erkek astronot orta cilt tonu
-👨🏽‍🚒	erkek itfaiyeci orta cilt tonu
-👨🏽‍🤝‍👨🏻	el ele tutuşan erkekler orta cilt tonu açık cilt tonu
-👨🏽‍🤝‍👨🏼	el ele tutuşan erkekler orta cilt tonu orta açık cilt tonu
-👨🏽‍🤝‍👨🏾	el ele tutuşan erkekler orta cilt tonu orta koyu cilt tonu
-👨🏽‍🤝‍👨🏿	el ele tutuşan erkekler orta cilt tonu koyu cilt tonu
-👨🏽‍🦯	görme engelli bastonlu erkek orta cilt tonu
-👨🏽‍🦯‍➡	görme engelli bastonlu erkek orta cilt tonu sağa dönük
-👨🏽‍🦰	erkek orta cilt tonu kızıl saç
-👨🏽‍🦱	erkek orta cilt tonu kıvırcık saç
-👨🏽‍🦲	erkek orta cilt tonu kel
-👨🏽‍🦳	erkek orta cilt tonu beyaz saç
-👨🏽‍🦼	elektrikli tekerlekli sandalyede erkek orta cilt tonu
-👨🏽‍🦼‍➡	elektrikli tekerlekli sandalyede erkek orta cilt tonu sağa dönük
-👨🏽‍🦽	tekerlekli sandalyede erkek orta cilt tonu
-👨🏽‍🦽‍➡	tekerlekli sandalyede erkek orta cilt tonu sağa dönük
-👨🏽‍🫯‍👨🏻	güreş yapan erkek orta cilt tonu açık cilt tonu
-👨🏽‍🫯‍👨🏼	güreş yapan erkek orta cilt tonu orta açık cilt tonu
-👨🏽‍🫯‍👨🏾	güreş yapan erkek orta cilt tonu orta koyu cilt tonu
-👨🏽‍🫯‍👨🏿	güreş yapan erkek orta cilt tonu koyu cilt tonu
+👨🏽✈	erkek pilot orta cilt tonu
+👨🏽❤👨🏻	kalpli çift erkek erkek orta cilt tonu açık cilt tonu
+👨🏽❤👨🏼	kalpli çift erkek erkek orta cilt tonu orta açık cilt tonu
+👨🏽❤👨🏽	kalpli çift erkek erkek orta cilt tonu
+👨🏽❤👨🏾	kalpli çift erkek erkek orta cilt tonu orta koyu cilt tonu
+👨🏽❤👨🏿	kalpli çift erkek erkek orta cilt tonu koyu cilt tonu
+👨🏽❤💋👨🏻	öpücük erkek erkek orta cilt tonu açık cilt tonu
+👨🏽❤💋👨🏼	öpücük erkek erkek orta cilt tonu orta açık cilt tonu
+👨🏽❤💋👨🏽	öpücük erkek erkek orta cilt tonu
+👨🏽❤💋👨🏾	öpücük erkek erkek orta cilt tonu orta koyu cilt tonu
+👨🏽❤💋👨🏿	öpücük erkek erkek orta cilt tonu koyu cilt tonu
+👨🏽⚕	erkek sağlık çalışanı orta cilt tonu
+👨🏽⚖	erkek hakim orta cilt tonu
+👨🏽🌾	erkek çiftçi orta cilt tonu
+👨🏽🍳	erkek aşçı orta cilt tonu
+👨🏽🍼	bebek emziren erkek orta cilt tonu
+👨🏽🎓	erkek öğrenci orta cilt tonu
+👨🏽🎤	erkek şarkıcı orta cilt tonu
+👨🏽🎨	erkek ressam orta cilt tonu
+👨🏽🏫	erkek öğretmen orta cilt tonu
+👨🏽🏭	erkek fabrika işçisi orta cilt tonu
+👨🏽🐰👨🏻	tavşan kulaklı erkekler orta cilt tonu açık cilt tonu
+👨🏽🐰👨🏼	tavşan kulaklı erkekler orta cilt tonu orta açık cilt tonu
+👨🏽🐰👨🏾	tavşan kulaklı erkekler orta cilt tonu orta koyu cilt tonu
+👨🏽🐰👨🏿	tavşan kulaklı erkekler orta cilt tonu koyu cilt tonu
+👨🏽💻	erkek teknoloji uzmanı orta cilt tonu
+👨🏽💼	erkek ofis çalışanı orta cilt tonu
+👨🏽🔧	erkek tamirci orta cilt tonu
+👨🏽🔬	erkek bilim insanı orta cilt tonu
+👨🏽🚀	erkek astronot orta cilt tonu
+👨🏽🚒	erkek itfaiyeci orta cilt tonu
+👨🏽🤝👨🏻	el ele tutuşan erkekler orta cilt tonu açık cilt tonu
+👨🏽🤝👨🏼	el ele tutuşan erkekler orta cilt tonu orta açık cilt tonu
+👨🏽🤝👨🏾	el ele tutuşan erkekler orta cilt tonu orta koyu cilt tonu
+👨🏽🤝👨🏿	el ele tutuşan erkekler orta cilt tonu koyu cilt tonu
+👨🏽🦯	görme engelli bastonlu erkek orta cilt tonu
+👨🏽🦯➡	görme engelli bastonlu erkek orta cilt tonu sağa dönük
+👨🏽🦰	erkek orta cilt tonu kızıl saç
+👨🏽🦱	erkek orta cilt tonu kıvırcık saç
+👨🏽🦲	erkek orta cilt tonu kel
+👨🏽🦳	erkek orta cilt tonu beyaz saç
+👨🏽🦼	elektrikli tekerlekli sandalyede erkek orta cilt tonu
+👨🏽🦼➡	elektrikli tekerlekli sandalyede erkek orta cilt tonu sağa dönük
+👨🏽🦽	tekerlekli sandalyede erkek orta cilt tonu
+👨🏽🦽➡	tekerlekli sandalyede erkek orta cilt tonu sağa dönük
+👨🏽🫯👨🏻	güreş yapan erkek orta cilt tonu açık cilt tonu
+👨🏽🫯👨🏼	güreş yapan erkek orta cilt tonu orta açık cilt tonu
+👨🏽🫯👨🏾	güreş yapan erkek orta cilt tonu orta koyu cilt tonu
+👨🏽🫯👨🏿	güreş yapan erkek orta cilt tonu koyu cilt tonu
 👨🏾	erkek orta koyu cilt tonu
-👨🏾‍✈	erkek pilot orta koyu cilt tonu
-👨🏾‍❤‍👨🏻	kalpli çift erkek erkek orta koyu cilt tonu açık cilt tonu
-👨🏾‍❤‍👨🏼	kalpli çift erkek erkek orta koyu cilt tonu orta açık cilt tonu
-👨🏾‍❤‍👨🏽	kalpli çift erkek erkek orta koyu cilt tonu orta cilt tonu
-👨🏾‍❤‍👨🏾	kalpli çift erkek erkek orta koyu cilt tonu
-👨🏾‍❤‍👨🏿	kalpli çift erkek erkek orta koyu cilt tonu koyu cilt tonu
-👨🏾‍❤‍💋‍👨🏻	öpücük erkek erkek orta koyu cilt tonu açık cilt tonu
-👨🏾‍❤‍💋‍👨🏼	öpücük erkek erkek orta koyu cilt tonu orta açık cilt tonu
-👨🏾‍❤‍💋‍👨🏽	öpücük erkek erkek orta koyu cilt tonu orta cilt tonu
-👨🏾‍❤‍💋‍👨🏾	öpücük erkek erkek orta koyu cilt tonu
-👨🏾‍❤‍💋‍👨🏿	öpücük erkek erkek orta koyu cilt tonu koyu cilt tonu
-👨🏾‍⚕	erkek sağlık çalışanı orta koyu cilt tonu
-👨🏾‍⚖	erkek hakim orta koyu cilt tonu
-👨🏾‍🌾	erkek çiftçi orta koyu cilt tonu
-👨🏾‍🍳	erkek aşçı orta koyu cilt tonu
-👨🏾‍🍼	bebek emziren erkek orta koyu cilt tonu
-👨🏾‍🎓	erkek öğrenci orta koyu cilt tonu
-👨🏾‍🎤	erkek şarkıcı orta koyu cilt tonu
-👨🏾‍🎨	erkek ressam orta koyu cilt tonu
-👨🏾‍🏫	erkek öğretmen orta koyu cilt tonu
-👨🏾‍🏭	erkek fabrika işçisi orta koyu cilt tonu
-👨🏾‍🐰‍👨🏻	tavşan kulaklı erkekler orta koyu cilt tonu açık cilt tonu
-👨🏾‍🐰‍👨🏼	tavşan kulaklı erkekler orta koyu cilt tonu orta açık cilt tonu
-👨🏾‍🐰‍👨🏽	tavşan kulaklı erkekler orta koyu cilt tonu orta cilt tonu
-👨🏾‍🐰‍👨🏿	tavşan kulaklı erkekler orta koyu cilt tonu koyu cilt tonu
-👨🏾‍💻	erkek teknoloji uzmanı orta koyu cilt tonu
-👨🏾‍💼	erkek ofis çalışanı orta koyu cilt tonu
-👨🏾‍🔧	erkek tamirci orta koyu cilt tonu
-👨🏾‍🔬	erkek bilim insanı orta koyu cilt tonu
-👨🏾‍🚀	erkek astronot orta koyu cilt tonu
-👨🏾‍🚒	erkek itfaiyeci orta koyu cilt tonu
-👨🏾‍🤝‍👨🏻	el ele tutuşan erkekler orta koyu cilt tonu açık cilt tonu
-👨🏾‍🤝‍👨🏼	el ele tutuşan erkekler orta koyu cilt tonu orta açık cilt tonu
-👨🏾‍🤝‍👨🏽	el ele tutuşan erkekler orta koyu cilt tonu orta cilt tonu
-👨🏾‍🤝‍👨🏿	el ele tutuşan erkekler orta koyu cilt tonu koyu cilt tonu
-👨🏾‍🦯	görme engelli bastonlu erkek orta koyu cilt tonu
-👨🏾‍🦯‍➡	görme engelli bastonlu erkek orta koyu cilt tonu sağa dönük
-👨🏾‍🦰	erkek orta koyu cilt tonu kızıl saç
-👨🏾‍🦱	erkek orta koyu cilt tonu kıvırcık saç
-👨🏾‍🦲	erkek orta koyu cilt tonu kel
-👨🏾‍🦳	erkek orta koyu cilt tonu beyaz saç
-👨🏾‍🦼	elektrikli tekerlekli sandalyede erkek orta koyu cilt tonu
-👨🏾‍🦼‍➡	elektrikli tekerlekli sandalyede erkek orta koyu cilt tonu sağa dönük
-👨🏾‍🦽	tekerlekli sandalyede erkek orta koyu cilt tonu
-👨🏾‍🦽‍➡	tekerlekli sandalyede erkek orta koyu cilt tonu sağa dönük
-👨🏾‍🫯‍👨🏻	güreş yapan erkek orta koyu cilt tonu açık cilt tonu
-👨🏾‍🫯‍👨🏼	güreş yapan erkek orta koyu cilt tonu orta açık cilt tonu
-👨🏾‍🫯‍👨🏽	güreş yapan erkek orta koyu cilt tonu orta cilt tonu
-👨🏾‍🫯‍👨🏿	güreş yapan erkek orta koyu cilt tonu koyu cilt tonu
+👨🏾✈	erkek pilot orta koyu cilt tonu
+👨🏾❤👨🏻	kalpli çift erkek erkek orta koyu cilt tonu açık cilt tonu
+👨🏾❤👨🏼	kalpli çift erkek erkek orta koyu cilt tonu orta açık cilt tonu
+👨🏾❤👨🏽	kalpli çift erkek erkek orta koyu cilt tonu orta cilt tonu
+👨🏾❤👨🏾	kalpli çift erkek erkek orta koyu cilt tonu
+👨🏾❤👨🏿	kalpli çift erkek erkek orta koyu cilt tonu koyu cilt tonu
+👨🏾❤💋👨🏻	öpücük erkek erkek orta koyu cilt tonu açık cilt tonu
+👨🏾❤💋👨🏼	öpücük erkek erkek orta koyu cilt tonu orta açık cilt tonu
+👨🏾❤💋👨🏽	öpücük erkek erkek orta koyu cilt tonu orta cilt tonu
+👨🏾❤💋👨🏾	öpücük erkek erkek orta koyu cilt tonu
+👨🏾❤💋👨🏿	öpücük erkek erkek orta koyu cilt tonu koyu cilt tonu
+👨🏾⚕	erkek sağlık çalışanı orta koyu cilt tonu
+👨🏾⚖	erkek hakim orta koyu cilt tonu
+👨🏾🌾	erkek çiftçi orta koyu cilt tonu
+👨🏾🍳	erkek aşçı orta koyu cilt tonu
+👨🏾🍼	bebek emziren erkek orta koyu cilt tonu
+👨🏾🎓	erkek öğrenci orta koyu cilt tonu
+👨🏾🎤	erkek şarkıcı orta koyu cilt tonu
+👨🏾🎨	erkek ressam orta koyu cilt tonu
+👨🏾🏫	erkek öğretmen orta koyu cilt tonu
+👨🏾🏭	erkek fabrika işçisi orta koyu cilt tonu
+👨🏾🐰👨🏻	tavşan kulaklı erkekler orta koyu cilt tonu açık cilt tonu
+👨🏾🐰👨🏼	tavşan kulaklı erkekler orta koyu cilt tonu orta açık cilt tonu
+👨🏾🐰👨🏽	tavşan kulaklı erkekler orta koyu cilt tonu orta cilt tonu
+👨🏾🐰👨🏿	tavşan kulaklı erkekler orta koyu cilt tonu koyu cilt tonu
+👨🏾💻	erkek teknoloji uzmanı orta koyu cilt tonu
+👨🏾💼	erkek ofis çalışanı orta koyu cilt tonu
+👨🏾🔧	erkek tamirci orta koyu cilt tonu
+👨🏾🔬	erkek bilim insanı orta koyu cilt tonu
+👨🏾🚀	erkek astronot orta koyu cilt tonu
+👨🏾🚒	erkek itfaiyeci orta koyu cilt tonu
+👨🏾🤝👨🏻	el ele tutuşan erkekler orta koyu cilt tonu açık cilt tonu
+👨🏾🤝👨🏼	el ele tutuşan erkekler orta koyu cilt tonu orta açık cilt tonu
+👨🏾🤝👨🏽	el ele tutuşan erkekler orta koyu cilt tonu orta cilt tonu
+👨🏾🤝👨🏿	el ele tutuşan erkekler orta koyu cilt tonu koyu cilt tonu
+👨🏾🦯	görme engelli bastonlu erkek orta koyu cilt tonu
+👨🏾🦯➡	görme engelli bastonlu erkek orta koyu cilt tonu sağa dönük
+👨🏾🦰	erkek orta koyu cilt tonu kızıl saç
+👨🏾🦱	erkek orta koyu cilt tonu kıvırcık saç
+👨🏾🦲	erkek orta koyu cilt tonu kel
+👨🏾🦳	erkek orta koyu cilt tonu beyaz saç
+👨🏾🦼	elektrikli tekerlekli sandalyede erkek orta koyu cilt tonu
+👨🏾🦼➡	elektrikli tekerlekli sandalyede erkek orta koyu cilt tonu sağa dönük
+👨🏾🦽	tekerlekli sandalyede erkek orta koyu cilt tonu
+👨🏾🦽➡	tekerlekli sandalyede erkek orta koyu cilt tonu sağa dönük
+👨🏾🫯👨🏻	güreş yapan erkek orta koyu cilt tonu açık cilt tonu
+👨🏾🫯👨🏼	güreş yapan erkek orta koyu cilt tonu orta açık cilt tonu
+👨🏾🫯👨🏽	güreş yapan erkek orta koyu cilt tonu orta cilt tonu
+👨🏾🫯👨🏿	güreş yapan erkek orta koyu cilt tonu koyu cilt tonu
 👨🏿	erkek koyu cilt tonu
-👨🏿‍✈	erkek pilot koyu cilt tonu
-👨🏿‍❤‍👨🏻	kalpli çift erkek erkek koyu cilt tonu açık cilt tonu
-👨🏿‍❤‍👨🏼	kalpli çift erkek erkek koyu cilt tonu orta açık cilt tonu
-👨🏿‍❤‍👨🏽	kalpli çift erkek erkek koyu cilt tonu orta cilt tonu
-👨🏿‍❤‍👨🏾	kalpli çift erkek erkek koyu cilt tonu orta koyu cilt tonu
-👨🏿‍❤‍👨🏿	kalpli çift erkek erkek koyu cilt tonu
-👨🏿‍❤‍💋‍👨🏻	öpücük erkek erkek koyu cilt tonu açık cilt tonu
-👨🏿‍❤‍💋‍👨🏼	öpücük erkek erkek koyu cilt tonu orta açık cilt tonu
-👨🏿‍❤‍💋‍👨🏽	öpücük erkek erkek koyu cilt tonu orta cilt tonu
-👨🏿‍❤‍💋‍👨🏾	öpücük erkek erkek koyu cilt tonu orta koyu cilt tonu
-👨🏿‍❤‍💋‍👨🏿	öpücük erkek erkek koyu cilt tonu
-👨🏿‍⚕	erkek sağlık çalışanı koyu cilt tonu
-👨🏿‍⚖	erkek hakim koyu cilt tonu
-👨🏿‍🌾	erkek çiftçi koyu cilt tonu
-👨🏿‍🍳	erkek aşçı koyu cilt tonu
-👨🏿‍🍼	bebek emziren erkek koyu cilt tonu
-👨🏿‍🎓	erkek öğrenci koyu cilt tonu
-👨🏿‍🎤	erkek şarkıcı koyu cilt tonu
-👨🏿‍🎨	erkek ressam koyu cilt tonu
-👨🏿‍🏫	erkek öğretmen koyu cilt tonu
-👨🏿‍🏭	erkek fabrika işçisi koyu cilt tonu
-👨🏿‍🐰‍👨🏻	tavşan kulaklı erkekler koyu cilt tonu açık cilt tonu
-👨🏿‍🐰‍👨🏼	tavşan kulaklı erkekler koyu cilt tonu orta açık cilt tonu
-👨🏿‍🐰‍👨🏽	tavşan kulaklı erkekler koyu cilt tonu orta cilt tonu
-👨🏿‍🐰‍👨🏾	tavşan kulaklı erkekler koyu cilt tonu orta koyu cilt tonu
-👨🏿‍💻	erkek teknoloji uzmanı koyu cilt tonu
-👨🏿‍💼	erkek ofis çalışanı koyu cilt tonu
-👨🏿‍🔧	erkek tamirci koyu cilt tonu
-👨🏿‍🔬	erkek bilim insanı koyu cilt tonu
-👨🏿‍🚀	erkek astronot koyu cilt tonu
-👨🏿‍🚒	erkek itfaiyeci koyu cilt tonu
-👨🏿‍🤝‍👨🏻	el ele tutuşan erkekler koyu cilt tonu açık cilt tonu
-👨🏿‍🤝‍👨🏼	el ele tutuşan erkekler koyu cilt tonu orta açık cilt tonu
-👨🏿‍🤝‍👨🏽	el ele tutuşan erkekler koyu cilt tonu orta cilt tonu
-👨🏿‍🤝‍👨🏾	el ele tutuşan erkekler koyu cilt tonu orta koyu cilt tonu
-👨🏿‍🦯	görme engelli bastonlu erkek koyu cilt tonu
-👨🏿‍🦯‍➡	görme engelli bastonlu erkek koyu cilt tonu sağa dönük
-👨🏿‍🦰	erkek koyu cilt tonu kızıl saç
-👨🏿‍🦱	erkek koyu cilt tonu kıvırcık saç
-👨🏿‍🦲	erkek koyu cilt tonu kel
-👨🏿‍🦳	erkek koyu cilt tonu beyaz saç
-👨🏿‍🦼	elektrikli tekerlekli sandalyede erkek koyu cilt tonu
-👨🏿‍🦼‍➡	elektrikli tekerlekli sandalyede erkek koyu cilt tonu sağa dönük
-👨🏿‍🦽	tekerlekli sandalyede erkek koyu cilt tonu
-👨🏿‍🦽‍➡	tekerlekli sandalyede erkek koyu cilt tonu sağa dönük
-👨🏿‍🫯‍👨🏻	güreş yapan erkek koyu cilt tonu açık cilt tonu
-👨🏿‍🫯‍👨🏼	güreş yapan erkek koyu cilt tonu orta açık cilt tonu
-👨🏿‍🫯‍👨🏽	güreş yapan erkek koyu cilt tonu orta cilt tonu
-👨🏿‍🫯‍👨🏾	güreş yapan erkek koyu cilt tonu orta koyu cilt tonu
-👨‍👦	aile erkek erkek çocuk
-👨‍👦‍👦	aile erkek erkek çocuk erkek çocuk
-👨‍👧	aile erkek kız çocuk
-👨‍👧‍👦	aile erkek kız çocuk erkek çocuk
-👨‍👧‍👧	aile erkek kız çocuk kız çocuk
-👨‍👨‍👦	aile erkek erkek erkek çocuk
-👨‍👨‍👦‍👦	aile erkek erkek erkek çocuk erkek çocuk
-👨‍👨‍👧	aile erkek erkek kız çocuk
-👨‍👨‍👧‍👦	aile erkek erkek kız çocuk erkek çocuk
-👨‍👨‍👧‍👧	aile erkek erkek kız çocuk kız çocuk
-👨‍👩‍👦	aile erkek kadın erkek çocuk
-👨‍👩‍👦‍👦	aile erkek kadın erkek çocuk erkek çocuk
-👨‍👩‍👧	aile erkek kadın kız çocuk
-👨‍👩‍👧‍👦	aile erkek kadın kız çocuk erkek çocuk
-👨‍👩‍👧‍👧	aile erkek kadın kız çocuk kız çocuk
-👨‍💻	erkek teknoloji uzmanı
-👨‍💼	erkek ofis çalışanı
-👨‍🔧	erkek tamirci
-👨‍🔬	erkek bilim insanı
-👨‍🚀	erkek astronot
-👨‍🚒	erkek itfaiyeci
-👨‍🦯	görme engelli bastonlu erkek
-👨‍🦯‍➡	görme engelli bastonlu erkek sağa dönük
-👨‍🦰	erkek kızıl saç
-👨‍🦱	erkek kıvırcık saç
-👨‍🦲	erkek kel
-👨‍🦳	erkek beyaz saç
-👨‍🦼	elektrikli tekerlekli sandalyede erkek
-👨‍🦼‍➡	elektrikli tekerlekli sandalyede erkek sağa dönük
-👨‍🦽	tekerlekli sandalyede erkek
-👨‍🦽‍➡	tekerlekli sandalyede erkek sağa dönük
+👨🏿✈	erkek pilot koyu cilt tonu
+👨🏿❤👨🏻	kalpli çift erkek erkek koyu cilt tonu açık cilt tonu
+👨🏿❤👨🏼	kalpli çift erkek erkek koyu cilt tonu orta açık cilt tonu
+👨🏿❤👨🏽	kalpli çift erkek erkek koyu cilt tonu orta cilt tonu
+👨🏿❤👨🏾	kalpli çift erkek erkek koyu cilt tonu orta koyu cilt tonu
+👨🏿❤👨🏿	kalpli çift erkek erkek koyu cilt tonu
+👨🏿❤💋👨🏻	öpücük erkek erkek koyu cilt tonu açık cilt tonu
+👨🏿❤💋👨🏼	öpücük erkek erkek koyu cilt tonu orta açık cilt tonu
+👨🏿❤💋👨🏽	öpücük erkek erkek koyu cilt tonu orta cilt tonu
+👨🏿❤💋👨🏾	öpücük erkek erkek koyu cilt tonu orta koyu cilt tonu
+👨🏿❤💋👨🏿	öpücük erkek erkek koyu cilt tonu
+👨🏿⚕	erkek sağlık çalışanı koyu cilt tonu
+👨🏿⚖	erkek hakim koyu cilt tonu
+👨🏿🌾	erkek çiftçi koyu cilt tonu
+👨🏿🍳	erkek aşçı koyu cilt tonu
+👨🏿🍼	bebek emziren erkek koyu cilt tonu
+👨🏿🎓	erkek öğrenci koyu cilt tonu
+👨🏿🎤	erkek şarkıcı koyu cilt tonu
+👨🏿🎨	erkek ressam koyu cilt tonu
+👨🏿🏫	erkek öğretmen koyu cilt tonu
+👨🏿🏭	erkek fabrika işçisi koyu cilt tonu
+👨🏿🐰👨🏻	tavşan kulaklı erkekler koyu cilt tonu açık cilt tonu
+👨🏿🐰👨🏼	tavşan kulaklı erkekler koyu cilt tonu orta açık cilt tonu
+👨🏿🐰👨🏽	tavşan kulaklı erkekler koyu cilt tonu orta cilt tonu
+👨🏿🐰👨🏾	tavşan kulaklı erkekler koyu cilt tonu orta koyu cilt tonu
+👨🏿💻	erkek teknoloji uzmanı koyu cilt tonu
+👨🏿💼	erkek ofis çalışanı koyu cilt tonu
+👨🏿🔧	erkek tamirci koyu cilt tonu
+👨🏿🔬	erkek bilim insanı koyu cilt tonu
+👨🏿🚀	erkek astronot koyu cilt tonu
+👨🏿🚒	erkek itfaiyeci koyu cilt tonu
+👨🏿🤝👨🏻	el ele tutuşan erkekler koyu cilt tonu açık cilt tonu
+👨🏿🤝👨🏼	el ele tutuşan erkekler koyu cilt tonu orta açık cilt tonu
+👨🏿🤝👨🏽	el ele tutuşan erkekler koyu cilt tonu orta cilt tonu
+👨🏿🤝👨🏾	el ele tutuşan erkekler koyu cilt tonu orta koyu cilt tonu
+👨🏿🦯	görme engelli bastonlu erkek koyu cilt tonu
+👨🏿🦯➡	görme engelli bastonlu erkek koyu cilt tonu sağa dönük
+👨🏿🦰	erkek koyu cilt tonu kızıl saç
+👨🏿🦱	erkek koyu cilt tonu kıvırcık saç
+👨🏿🦲	erkek koyu cilt tonu kel
+👨🏿🦳	erkek koyu cilt tonu beyaz saç
+👨🏿🦼	elektrikli tekerlekli sandalyede erkek koyu cilt tonu
+👨🏿🦼➡	elektrikli tekerlekli sandalyede erkek koyu cilt tonu sağa dönük
+👨🏿🦽	tekerlekli sandalyede erkek koyu cilt tonu
+👨🏿🦽➡	tekerlekli sandalyede erkek koyu cilt tonu sağa dönük
+👨🏿🫯👨🏻	güreş yapan erkek koyu cilt tonu açık cilt tonu
+👨🏿🫯👨🏼	güreş yapan erkek koyu cilt tonu orta açık cilt tonu
+👨🏿🫯👨🏽	güreş yapan erkek koyu cilt tonu orta cilt tonu
+👨🏿🫯👨🏾	güreş yapan erkek koyu cilt tonu orta koyu cilt tonu
+👨👦	aile erkek erkek çocuk
+👨👦👦	aile erkek erkek çocuk erkek çocuk
+👨👧	aile erkek kız çocuk
+👨👧👦	aile erkek kız çocuk erkek çocuk
+👨👧👧	aile erkek kız çocuk kız çocuk
+👨👨👦	aile erkek erkek erkek çocuk
+👨👨👦👦	aile erkek erkek erkek çocuk erkek çocuk
+👨👨👧	aile erkek erkek kız çocuk
+👨👨👧👦	aile erkek erkek kız çocuk erkek çocuk
+👨👨👧👧	aile erkek erkek kız çocuk kız çocuk
+👨👩👦	aile erkek kadın erkek çocuk
+👨👩👦👦	aile erkek kadın erkek çocuk erkek çocuk
+👨👩👧	aile erkek kadın kız çocuk
+👨👩👧👦	aile erkek kadın kız çocuk erkek çocuk
+👨👩👧👧	aile erkek kadın kız çocuk kız çocuk
+👨💻	erkek teknoloji uzmanı
+👨💼	erkek ofis çalışanı
+👨🔧	erkek tamirci
+👨🔬	erkek bilim insanı
+👨🚀	erkek astronot
+👨🚒	erkek itfaiyeci
+👨🦯	görme engelli bastonlu erkek
+👨🦯➡	görme engelli bastonlu erkek sağa dönük
+👨🦰	erkek kızıl saç
+👨🦱	erkek kıvırcık saç
+👨🦲	erkek kel
+👨🦳	erkek beyaz saç
+👨🦼	elektrikli tekerlekli sandalyede erkek
+👨🦼➡	elektrikli tekerlekli sandalyede erkek sağa dönük
+👨🦽	tekerlekli sandalyede erkek
+👨🦽➡	tekerlekli sandalyede erkek sağa dönük
 👩	kadın
-👩‍✈	kadın pilot
-👩‍❤‍👨	kalpli çift kadın erkek
-👩‍❤‍👩	kalpli çift kadın kadın
-👩‍❤‍💋‍👨	öpücük kadın erkek
-👩‍❤‍💋‍👩	öpücük kadın kadın
-👩‍⚕	kadın sağlık çalışanı
-👩‍⚖	kadın hakim
-👩‍🌾	kadın çiftçi
-👩‍🍳	kadın aşçı
-👩‍🍼	bebek emziren kadın
-👩‍🎓	kız öğrenci
-👩‍🎤	kadın şarkıcı
-👩‍🎨	kadın ressam
-👩‍🏫	kadın öğretmen
-👩‍🏭	kadın fabrika işçisi
+👩✈	kadın pilot
+👩❤👨	kalpli çift kadın erkek
+👩❤👩	kalpli çift kadın kadın
+👩❤💋👨	öpücük kadın erkek
+👩❤💋👩	öpücük kadın kadın
+👩⚕	kadın sağlık çalışanı
+👩⚖	kadın hakim
+👩🌾	kadın çiftçi
+👩🍳	kadın aşçı
+👩🍼	bebek emziren kadın
+👩🎓	kız öğrenci
+👩🎤	kadın şarkıcı
+👩🎨	kadın ressam
+👩🏫	kadın öğretmen
+👩🏭	kadın fabrika işçisi
 👩🏻	kadın açık cilt tonu
-👩🏻‍✈	kadın pilot açık cilt tonu
-👩🏻‍❤‍👨🏻	kalpli çift kadın erkek açık cilt tonu
-👩🏻‍❤‍👨🏼	kalpli çift kadın erkek açık cilt tonu orta açık cilt tonu
-👩🏻‍❤‍👨🏽	kalpli çift kadın erkek açık cilt tonu orta cilt tonu
-👩🏻‍❤‍👨🏾	kalpli çift kadın erkek açık cilt tonu orta koyu cilt tonu
-👩🏻‍❤‍👨🏿	kalpli çift kadın erkek açık cilt tonu koyu cilt tonu
-👩🏻‍❤‍👩🏻	kalpli çift kadın kadın açık cilt tonu
-👩🏻‍❤‍👩🏼	kalpli çift kadın kadın açık cilt tonu orta açık cilt tonu
-👩🏻‍❤‍👩🏽	kalpli çift kadın kadın açık cilt tonu orta cilt tonu
-👩🏻‍❤‍👩🏾	kalpli çift kadın kadın açık cilt tonu orta koyu cilt tonu
-👩🏻‍❤‍👩🏿	kalpli çift kadın kadın açık cilt tonu koyu cilt tonu
-👩🏻‍❤‍💋‍👨🏻	öpücük kadın erkek açık cilt tonu
-👩🏻‍❤‍💋‍👨🏼	öpücük kadın erkek açık cilt tonu orta açık cilt tonu
-👩🏻‍❤‍💋‍👨🏽	öpücük kadın erkek açık cilt tonu orta cilt tonu
-👩🏻‍❤‍💋‍👨🏾	öpücük kadın erkek açık cilt tonu orta koyu cilt tonu
-👩🏻‍❤‍💋‍👨🏿	öpücük kadın erkek açık cilt tonu koyu cilt tonu
-👩🏻‍❤‍💋‍👩🏻	öpücük kadın kadın açık cilt tonu
-👩🏻‍❤‍💋‍👩🏼	öpücük kadın kadın açık cilt tonu orta açık cilt tonu
-👩🏻‍❤‍💋‍👩🏽	öpücük kadın kadın açık cilt tonu orta cilt tonu
-👩🏻‍❤‍💋‍👩🏾	öpücük kadın kadın açık cilt tonu orta koyu cilt tonu
-👩🏻‍❤‍💋‍👩🏿	öpücük kadın kadın açık cilt tonu koyu cilt tonu
-👩🏻‍⚕	kadın sağlık çalışanı açık cilt tonu
-👩🏻‍⚖	kadın hakim açık cilt tonu
-👩🏻‍🌾	kadın çiftçi açık cilt tonu
-👩🏻‍🍳	kadın aşçı açık cilt tonu
-👩🏻‍🍼	bebek emziren kadın açık cilt tonu
-👩🏻‍🎓	kız öğrenci açık cilt tonu
-👩🏻‍🎤	kadın şarkıcı açık cilt tonu
-👩🏻‍🎨	kadın ressam açık cilt tonu
-👩🏻‍🏫	kadın öğretmen açık cilt tonu
-👩🏻‍🏭	kadın fabrika işçisi açık cilt tonu
-👩🏻‍🐰‍👩🏼	tavşan kulaklı kadınlar açık cilt tonu orta açık cilt tonu
-👩🏻‍🐰‍👩🏽	tavşan kulaklı kadınlar açık cilt tonu orta cilt tonu
-👩🏻‍🐰‍👩🏾	tavşan kulaklı kadınlar açık cilt tonu orta koyu cilt tonu
-👩🏻‍🐰‍👩🏿	tavşan kulaklı kadınlar açık cilt tonu koyu cilt tonu
-👩🏻‍💻	kadın teknoloji uzmanı açık cilt tonu
-👩🏻‍💼	kadın ofis çalışanı açık cilt tonu
-👩🏻‍🔧	kadın tamirci açık cilt tonu
-👩🏻‍🔬	kadın bilim insanı açık cilt tonu
-👩🏻‍🚀	kadın astronot açık cilt tonu
-👩🏻‍🚒	kadın itfaiyeci açık cilt tonu
-👩🏻‍🤝‍👨🏼	el ele tutuşan erkek ve kadın açık cilt tonu orta açık cilt tonu
-👩🏻‍🤝‍👨🏽	el ele tutuşan erkek ve kadın açık cilt tonu orta cilt tonu
-👩🏻‍🤝‍👨🏾	el ele tutuşan erkek ve kadın açık cilt tonu orta koyu cilt tonu
-👩🏻‍🤝‍👨🏿	el ele tutuşan erkek ve kadın açık cilt tonu koyu cilt tonu
-👩🏻‍🤝‍👩🏼	el ele tutuşan kadınlar açık cilt tonu orta açık cilt tonu
-👩🏻‍🤝‍👩🏽	el ele tutuşan kadınlar açık cilt tonu orta cilt tonu
-👩🏻‍🤝‍👩🏾	el ele tutuşan kadınlar açık cilt tonu orta koyu cilt tonu
-👩🏻‍🤝‍👩🏿	el ele tutuşan kadınlar açık cilt tonu koyu cilt tonu
-👩🏻‍🦯	görme engelli bastonlu kadın açık cilt tonu
-👩🏻‍🦯‍➡	görme engelli bastonlu kadın açık cilt tonu sağa dönük
-👩🏻‍🦰	kadın açık cilt tonu kızıl saç
-👩🏻‍🦱	kadın açık cilt tonu kıvırcık saç
-👩🏻‍🦲	kadın açık cilt tonu kel
-👩🏻‍🦳	kadın açık cilt tonu beyaz saç
-👩🏻‍🦼	elektrikli tekerlekli sandalyede kadın açık cilt tonu
-👩🏻‍🦼‍➡	elektrikli tekerlekli sandalyede kadın açık cilt tonu sağa dönük
-👩🏻‍🦽	tekerlekli sandalyede kadın açık cilt tonu
-👩🏻‍🦽‍➡	tekerlekli sandalyede kadın açık cilt tonu sağa dönük
-👩🏻‍🫯‍👩🏼	güreş yapan kadın açık cilt tonu orta açık cilt tonu
-👩🏻‍🫯‍👩🏽	güreş yapan kadın açık cilt tonu orta cilt tonu
-👩🏻‍🫯‍👩🏾	güreş yapan kadın açık cilt tonu orta koyu cilt tonu
-👩🏻‍🫯‍👩🏿	güreş yapan kadın açık cilt tonu koyu cilt tonu
+👩🏻✈	kadın pilot açık cilt tonu
+👩🏻❤👨🏻	kalpli çift kadın erkek açık cilt tonu
+👩🏻❤👨🏼	kalpli çift kadın erkek açık cilt tonu orta açık cilt tonu
+👩🏻❤👨🏽	kalpli çift kadın erkek açık cilt tonu orta cilt tonu
+👩🏻❤👨🏾	kalpli çift kadın erkek açık cilt tonu orta koyu cilt tonu
+👩🏻❤👨🏿	kalpli çift kadın erkek açık cilt tonu koyu cilt tonu
+👩🏻❤👩🏻	kalpli çift kadın kadın açık cilt tonu
+👩🏻❤👩🏼	kalpli çift kadın kadın açık cilt tonu orta açık cilt tonu
+👩🏻❤👩🏽	kalpli çift kadın kadın açık cilt tonu orta cilt tonu
+👩🏻❤👩🏾	kalpli çift kadın kadın açık cilt tonu orta koyu cilt tonu
+👩🏻❤👩🏿	kalpli çift kadın kadın açık cilt tonu koyu cilt tonu
+👩🏻❤💋👨🏻	öpücük kadın erkek açık cilt tonu
+👩🏻❤💋👨🏼	öpücük kadın erkek açık cilt tonu orta açık cilt tonu
+👩🏻❤💋👨🏽	öpücük kadın erkek açık cilt tonu orta cilt tonu
+👩🏻❤💋👨🏾	öpücük kadın erkek açık cilt tonu orta koyu cilt tonu
+👩🏻❤💋👨🏿	öpücük kadın erkek açık cilt tonu koyu cilt tonu
+👩🏻❤💋👩🏻	öpücük kadın kadın açık cilt tonu
+👩🏻❤💋👩🏼	öpücük kadın kadın açık cilt tonu orta açık cilt tonu
+👩🏻❤💋👩🏽	öpücük kadın kadın açık cilt tonu orta cilt tonu
+👩🏻❤💋👩🏾	öpücük kadın kadın açık cilt tonu orta koyu cilt tonu
+👩🏻❤💋👩🏿	öpücük kadın kadın açık cilt tonu koyu cilt tonu
+👩🏻⚕	kadın sağlık çalışanı açık cilt tonu
+👩🏻⚖	kadın hakim açık cilt tonu
+👩🏻🌾	kadın çiftçi açık cilt tonu
+👩🏻🍳	kadın aşçı açık cilt tonu
+👩🏻🍼	bebek emziren kadın açık cilt tonu
+👩🏻🎓	kız öğrenci açık cilt tonu
+👩🏻🎤	kadın şarkıcı açık cilt tonu
+👩🏻🎨	kadın ressam açık cilt tonu
+👩🏻🏫	kadın öğretmen açık cilt tonu
+👩🏻🏭	kadın fabrika işçisi açık cilt tonu
+👩🏻🐰👩🏼	tavşan kulaklı kadınlar açık cilt tonu orta açık cilt tonu
+👩🏻🐰👩🏽	tavşan kulaklı kadınlar açık cilt tonu orta cilt tonu
+👩🏻🐰👩🏾	tavşan kulaklı kadınlar açık cilt tonu orta koyu cilt tonu
+👩🏻🐰👩🏿	tavşan kulaklı kadınlar açık cilt tonu koyu cilt tonu
+👩🏻💻	kadın teknoloji uzmanı açık cilt tonu
+👩🏻💼	kadın ofis çalışanı açık cilt tonu
+👩🏻🔧	kadın tamirci açık cilt tonu
+👩🏻🔬	kadın bilim insanı açık cilt tonu
+👩🏻🚀	kadın astronot açık cilt tonu
+👩🏻🚒	kadın itfaiyeci açık cilt tonu
+👩🏻🤝👨🏼	el ele tutuşan erkek ve kadın açık cilt tonu orta açık cilt tonu
+👩🏻🤝👨🏽	el ele tutuşan erkek ve kadın açık cilt tonu orta cilt tonu
+👩🏻🤝👨🏾	el ele tutuşan erkek ve kadın açık cilt tonu orta koyu cilt tonu
+👩🏻🤝👨🏿	el ele tutuşan erkek ve kadın açık cilt tonu koyu cilt tonu
+👩🏻🤝👩🏼	el ele tutuşan kadınlar açık cilt tonu orta açık cilt tonu
+👩🏻🤝👩🏽	el ele tutuşan kadınlar açık cilt tonu orta cilt tonu
+👩🏻🤝👩🏾	el ele tutuşan kadınlar açık cilt tonu orta koyu cilt tonu
+👩🏻🤝👩🏿	el ele tutuşan kadınlar açık cilt tonu koyu cilt tonu
+👩🏻🦯	görme engelli bastonlu kadın açık cilt tonu
+👩🏻🦯➡	görme engelli bastonlu kadın açık cilt tonu sağa dönük
+👩🏻🦰	kadın açık cilt tonu kızıl saç
+👩🏻🦱	kadın açık cilt tonu kıvırcık saç
+👩🏻🦲	kadın açık cilt tonu kel
+👩🏻🦳	kadın açık cilt tonu beyaz saç
+👩🏻🦼	elektrikli tekerlekli sandalyede kadın açık cilt tonu
+👩🏻🦼➡	elektrikli tekerlekli sandalyede kadın açık cilt tonu sağa dönük
+👩🏻🦽	tekerlekli sandalyede kadın açık cilt tonu
+👩🏻🦽➡	tekerlekli sandalyede kadın açık cilt tonu sağa dönük
+👩🏻🫯👩🏼	güreş yapan kadın açık cilt tonu orta açık cilt tonu
+👩🏻🫯👩🏽	güreş yapan kadın açık cilt tonu orta cilt tonu
+👩🏻🫯👩🏾	güreş yapan kadın açık cilt tonu orta koyu cilt tonu
+👩🏻🫯👩🏿	güreş yapan kadın açık cilt tonu koyu cilt tonu
 👩🏼	kadın orta açık cilt tonu
-👩🏼‍✈	kadın pilot orta açık cilt tonu
-👩🏼‍❤‍👨🏻	kalpli çift kadın erkek orta açık cilt tonu açık cilt tonu
-👩🏼‍❤‍👨🏼	kalpli çift kadın erkek orta açık cilt tonu
-👩🏼‍❤‍👨🏽	kalpli çift kadın erkek orta açık cilt tonu orta cilt tonu
-👩🏼‍❤‍👨🏾	kalpli çift kadın erkek orta açık cilt tonu orta koyu cilt tonu
-👩🏼‍❤‍👨🏿	kalpli çift kadın erkek orta açık cilt tonu koyu cilt tonu
-👩🏼‍❤‍👩🏻	kalpli çift kadın kadın orta açık cilt tonu açık cilt tonu
-👩🏼‍❤‍👩🏼	kalpli çift kadın kadın orta açık cilt tonu
-👩🏼‍❤‍👩🏽	kalpli çift kadın kadın orta açık cilt tonu orta cilt tonu
-👩🏼‍❤‍👩🏾	kalpli çift kadın kadın orta açık cilt tonu orta koyu cilt tonu
-👩🏼‍❤‍👩🏿	kalpli çift kadın kadın orta açık cilt tonu koyu cilt tonu
-👩🏼‍❤‍💋‍👨🏻	öpücük kadın erkek orta açık cilt tonu açık cilt tonu
-👩🏼‍❤‍💋‍👨🏼	öpücük kadın erkek orta açık cilt tonu
-👩🏼‍❤‍💋‍👨🏽	öpücük kadın erkek orta açık cilt tonu orta cilt tonu
-👩🏼‍❤‍💋‍👨🏾	öpücük kadın erkek orta açık cilt tonu orta koyu cilt tonu
-👩🏼‍❤‍💋‍👨🏿	öpücük kadın erkek orta açık cilt tonu koyu cilt tonu
-👩🏼‍❤‍💋‍👩🏻	öpücük kadın kadın orta açık cilt tonu açık cilt tonu
-👩🏼‍❤‍💋‍👩🏼	öpücük kadın kadın orta açık cilt tonu
-👩🏼‍❤‍💋‍👩🏽	öpücük kadın kadın orta açık cilt tonu orta cilt tonu
-👩🏼‍❤‍💋‍👩🏾	öpücük kadın kadın orta açık cilt tonu orta koyu cilt tonu
-👩🏼‍❤‍💋‍👩🏿	öpücük kadın kadın orta açık cilt tonu koyu cilt tonu
-👩🏼‍⚕	kadın sağlık çalışanı orta açık cilt tonu
-👩🏼‍⚖	kadın hakim orta açık cilt tonu
-👩🏼‍🌾	kadın çiftçi orta açık cilt tonu
-👩🏼‍🍳	kadın aşçı orta açık cilt tonu
-👩🏼‍🍼	bebek emziren kadın orta açık cilt tonu
-👩🏼‍🎓	kız öğrenci orta açık cilt tonu
-👩🏼‍🎤	kadın şarkıcı orta açık cilt tonu
-👩🏼‍🎨	kadın ressam orta açık cilt tonu
-👩🏼‍🏫	kadın öğretmen orta açık cilt tonu
-👩🏼‍🏭	kadın fabrika işçisi orta açık cilt tonu
-👩🏼‍🐰‍👩🏻	tavşan kulaklı kadınlar orta açık cilt tonu açık cilt tonu
-👩🏼‍🐰‍👩🏽	tavşan kulaklı kadınlar orta açık cilt tonu orta cilt tonu
-👩🏼‍🐰‍👩🏾	tavşan kulaklı kadınlar orta açık cilt tonu orta koyu cilt tonu
-👩🏼‍🐰‍👩🏿	tavşan kulaklı kadınlar orta açık cilt tonu koyu cilt tonu
-👩🏼‍💻	kadın teknoloji uzmanı orta açık cilt tonu
-👩🏼‍💼	kadın ofis çalışanı orta açık cilt tonu
-👩🏼‍🔧	kadın tamirci orta açık cilt tonu
-👩🏼‍🔬	kadın bilim insanı orta açık cilt tonu
-👩🏼‍🚀	kadın astronot orta açık cilt tonu
-👩🏼‍🚒	kadın itfaiyeci orta açık cilt tonu
-👩🏼‍🤝‍👨🏻	el ele tutuşan erkek ve kadın orta açık cilt tonu açık cilt tonu
-👩🏼‍🤝‍👨🏽	el ele tutuşan erkek ve kadın orta açık cilt tonu orta cilt tonu
-👩🏼‍🤝‍👨🏾	el ele tutuşan erkek ve kadın orta açık cilt tonu orta koyu cilt tonu
-👩🏼‍🤝‍👨🏿	el ele tutuşan erkek ve kadın orta açık cilt tonu koyu cilt tonu
-👩🏼‍🤝‍👩🏻	el ele tutuşan kadınlar orta açık cilt tonu açık cilt tonu
-👩🏼‍🤝‍👩🏽	el ele tutuşan kadınlar orta açık cilt tonu orta cilt tonu
-👩🏼‍🤝‍👩🏾	el ele tutuşan kadınlar orta açık cilt tonu orta koyu cilt tonu
-👩🏼‍🤝‍👩🏿	el ele tutuşan kadınlar orta açık cilt tonu koyu cilt tonu
-👩🏼‍🦯	görme engelli bastonlu kadın orta açık cilt tonu
-👩🏼‍🦯‍➡	görme engelli bastonlu kadın orta açık cilt tonu sağa dönük
-👩🏼‍🦰	kadın orta açık cilt tonu kızıl saç
-👩🏼‍🦱	kadın orta açık cilt tonu kıvırcık saç
-👩🏼‍🦲	kadın orta açık cilt tonu kel
-👩🏼‍🦳	kadın orta açık cilt tonu beyaz saç
-👩🏼‍🦼	elektrikli tekerlekli sandalyede kadın orta açık cilt tonu
-👩🏼‍🦼‍➡	elektrikli tekerlekli sandalyede kadın orta açık cilt tonu sağa dönük
-👩🏼‍🦽	tekerlekli sandalyede kadın orta açık cilt tonu
-👩🏼‍🦽‍➡	tekerlekli sandalyede kadın orta açık cilt tonu sağa dönük
-👩🏼‍🫯‍👩🏻	güreş yapan kadın orta açık cilt tonu açık cilt tonu
-👩🏼‍🫯‍👩🏽	güreş yapan kadın orta açık cilt tonu orta cilt tonu
-👩🏼‍🫯‍👩🏾	güreş yapan kadın orta açık cilt tonu orta koyu cilt tonu
-👩🏼‍🫯‍👩🏿	güreş yapan kadın orta açık cilt tonu koyu cilt tonu
+👩🏼✈	kadın pilot orta açık cilt tonu
+👩🏼❤👨🏻	kalpli çift kadın erkek orta açık cilt tonu açık cilt tonu
+👩🏼❤👨🏼	kalpli çift kadın erkek orta açık cilt tonu
+👩🏼❤👨🏽	kalpli çift kadın erkek orta açık cilt tonu orta cilt tonu
+👩🏼❤👨🏾	kalpli çift kadın erkek orta açık cilt tonu orta koyu cilt tonu
+👩🏼❤👨🏿	kalpli çift kadın erkek orta açık cilt tonu koyu cilt tonu
+👩🏼❤👩🏻	kalpli çift kadın kadın orta açık cilt tonu açık cilt tonu
+👩🏼❤👩🏼	kalpli çift kadın kadın orta açık cilt tonu
+👩🏼❤👩🏽	kalpli çift kadın kadın orta açık cilt tonu orta cilt tonu
+👩🏼❤👩🏾	kalpli çift kadın kadın orta açık cilt tonu orta koyu cilt tonu
+👩🏼❤👩🏿	kalpli çift kadın kadın orta açık cilt tonu koyu cilt tonu
+👩🏼❤💋👨🏻	öpücük kadın erkek orta açık cilt tonu açık cilt tonu
+👩🏼❤💋👨🏼	öpücük kadın erkek orta açık cilt tonu
+👩🏼❤💋👨🏽	öpücük kadın erkek orta açık cilt tonu orta cilt tonu
+👩🏼❤💋👨🏾	öpücük kadın erkek orta açık cilt tonu orta koyu cilt tonu
+👩🏼❤💋👨🏿	öpücük kadın erkek orta açık cilt tonu koyu cilt tonu
+👩🏼❤💋👩🏻	öpücük kadın kadın orta açık cilt tonu açık cilt tonu
+👩🏼❤💋👩🏼	öpücük kadın kadın orta açık cilt tonu
+👩🏼❤💋👩🏽	öpücük kadın kadın orta açık cilt tonu orta cilt tonu
+👩🏼❤💋👩🏾	öpücük kadın kadın orta açık cilt tonu orta koyu cilt tonu
+👩🏼❤💋👩🏿	öpücük kadın kadın orta açık cilt tonu koyu cilt tonu
+👩🏼⚕	kadın sağlık çalışanı orta açık cilt tonu
+👩🏼⚖	kadın hakim orta açık cilt tonu
+👩🏼🌾	kadın çiftçi orta açık cilt tonu
+👩🏼🍳	kadın aşçı orta açık cilt tonu
+👩🏼🍼	bebek emziren kadın orta açık cilt tonu
+👩🏼🎓	kız öğrenci orta açık cilt tonu
+👩🏼🎤	kadın şarkıcı orta açık cilt tonu
+👩🏼🎨	kadın ressam orta açık cilt tonu
+👩🏼🏫	kadın öğretmen orta açık cilt tonu
+👩🏼🏭	kadın fabrika işçisi orta açık cilt tonu
+👩🏼🐰👩🏻	tavşan kulaklı kadınlar orta açık cilt tonu açık cilt tonu
+👩🏼🐰👩🏽	tavşan kulaklı kadınlar orta açık cilt tonu orta cilt tonu
+👩🏼🐰👩🏾	tavşan kulaklı kadınlar orta açık cilt tonu orta koyu cilt tonu
+👩🏼🐰👩🏿	tavşan kulaklı kadınlar orta açık cilt tonu koyu cilt tonu
+👩🏼💻	kadın teknoloji uzmanı orta açık cilt tonu
+👩🏼💼	kadın ofis çalışanı orta açık cilt tonu
+👩🏼🔧	kadın tamirci orta açık cilt tonu
+👩🏼🔬	kadın bilim insanı orta açık cilt tonu
+👩🏼🚀	kadın astronot orta açık cilt tonu
+👩🏼🚒	kadın itfaiyeci orta açık cilt tonu
+👩🏼🤝👨🏻	el ele tutuşan erkek ve kadın orta açık cilt tonu açık cilt tonu
+👩🏼🤝👨🏽	el ele tutuşan erkek ve kadın orta açık cilt tonu orta cilt tonu
+👩🏼🤝👨🏾	el ele tutuşan erkek ve kadın orta açık cilt tonu orta koyu cilt tonu
+👩🏼🤝👨🏿	el ele tutuşan erkek ve kadın orta açık cilt tonu koyu cilt tonu
+👩🏼🤝👩🏻	el ele tutuşan kadınlar orta açık cilt tonu açık cilt tonu
+👩🏼🤝👩🏽	el ele tutuşan kadınlar orta açık cilt tonu orta cilt tonu
+👩🏼🤝👩🏾	el ele tutuşan kadınlar orta açık cilt tonu orta koyu cilt tonu
+👩🏼🤝👩🏿	el ele tutuşan kadınlar orta açık cilt tonu koyu cilt tonu
+👩🏼🦯	görme engelli bastonlu kadın orta açık cilt tonu
+👩🏼🦯➡	görme engelli bastonlu kadın orta açık cilt tonu sağa dönük
+👩🏼🦰	kadın orta açık cilt tonu kızıl saç
+👩🏼🦱	kadın orta açık cilt tonu kıvırcık saç
+👩🏼🦲	kadın orta açık cilt tonu kel
+👩🏼🦳	kadın orta açık cilt tonu beyaz saç
+👩🏼🦼	elektrikli tekerlekli sandalyede kadın orta açık cilt tonu
+👩🏼🦼➡	elektrikli tekerlekli sandalyede kadın orta açık cilt tonu sağa dönük
+👩🏼🦽	tekerlekli sandalyede kadın orta açık cilt tonu
+👩🏼🦽➡	tekerlekli sandalyede kadın orta açık cilt tonu sağa dönük
+👩🏼🫯👩🏻	güreş yapan kadın orta açık cilt tonu açık cilt tonu
+👩🏼🫯👩🏽	güreş yapan kadın orta açık cilt tonu orta cilt tonu
+👩🏼🫯👩🏾	güreş yapan kadın orta açık cilt tonu orta koyu cilt tonu
+👩🏼🫯👩🏿	güreş yapan kadın orta açık cilt tonu koyu cilt tonu
 👩🏽	kadın orta cilt tonu
-👩🏽‍✈	kadın pilot orta cilt tonu
-👩🏽‍❤‍👨🏻	kalpli çift kadın erkek orta cilt tonu açık cilt tonu
-👩🏽‍❤‍👨🏼	kalpli çift kadın erkek orta cilt tonu orta açık cilt tonu
-👩🏽‍❤‍👨🏽	kalpli çift kadın erkek orta cilt tonu
-👩🏽‍❤‍👨🏾	kalpli çift kadın erkek orta cilt tonu orta koyu cilt tonu
-👩🏽‍❤‍👨🏿	kalpli çift kadın erkek orta cilt tonu koyu cilt tonu
-👩🏽‍❤‍👩🏻	kalpli çift kadın kadın orta cilt tonu açık cilt tonu
-👩🏽‍❤‍👩🏼	kalpli çift kadın kadın orta cilt tonu orta açık cilt tonu
-👩🏽‍❤‍👩🏽	kalpli çift kadın kadın orta cilt tonu
-👩🏽‍❤‍👩🏾	kalpli çift kadın kadın orta cilt tonu orta koyu cilt tonu
-👩🏽‍❤‍👩🏿	kalpli çift kadın kadın orta cilt tonu koyu cilt tonu
-👩🏽‍❤‍💋‍👨🏻	öpücük kadın erkek orta cilt tonu açık cilt tonu
-👩🏽‍❤‍💋‍👨🏼	öpücük kadın erkek orta cilt tonu orta açık cilt tonu
-👩🏽‍❤‍💋‍👨🏽	öpücük kadın erkek orta cilt tonu
-👩🏽‍❤‍💋‍👨🏾	öpücük kadın erkek orta cilt tonu orta koyu cilt tonu
-👩🏽‍❤‍💋‍👨🏿	öpücük kadın erkek orta cilt tonu koyu cilt tonu
-👩🏽‍❤‍💋‍👩🏻	öpücük kadın kadın orta cilt tonu açık cilt tonu
-👩🏽‍❤‍💋‍👩🏼	öpücük kadın kadın orta cilt tonu orta açık cilt tonu
-👩🏽‍❤‍💋‍👩🏽	öpücük kadın kadın orta cilt tonu
-👩🏽‍❤‍💋‍👩🏾	öpücük kadın kadın orta cilt tonu orta koyu cilt tonu
-👩🏽‍❤‍💋‍👩🏿	öpücük kadın kadın orta cilt tonu koyu cilt tonu
-👩🏽‍⚕	kadın sağlık çalışanı orta cilt tonu
-👩🏽‍⚖	kadın hakim orta cilt tonu
-👩🏽‍🌾	kadın çiftçi orta cilt tonu
-👩🏽‍🍳	kadın aşçı orta cilt tonu
-👩🏽‍🍼	bebek emziren kadın orta cilt tonu
-👩🏽‍🎓	kız öğrenci orta cilt tonu
-👩🏽‍🎤	kadın şarkıcı orta cilt tonu
-👩🏽‍🎨	kadın ressam orta cilt tonu
-👩🏽‍🏫	kadın öğretmen orta cilt tonu
-👩🏽‍🏭	kadın fabrika işçisi orta cilt tonu
-👩🏽‍🐰‍👩🏻	tavşan kulaklı kadınlar orta cilt tonu açık cilt tonu
-👩🏽‍🐰‍👩🏼	tavşan kulaklı kadınlar orta cilt tonu orta açık cilt tonu
-👩🏽‍🐰‍👩🏾	tavşan kulaklı kadınlar orta cilt tonu orta koyu cilt tonu
-👩🏽‍🐰‍👩🏿	tavşan kulaklı kadınlar orta cilt tonu koyu cilt tonu
-👩🏽‍💻	kadın teknoloji uzmanı orta cilt tonu
-👩🏽‍💼	kadın ofis çalışanı orta cilt tonu
-👩🏽‍🔧	kadın tamirci orta cilt tonu
-👩🏽‍🔬	kadın bilim insanı orta cilt tonu
-👩🏽‍🚀	kadın astronot orta cilt tonu
-👩🏽‍🚒	kadın itfaiyeci orta cilt tonu
-👩🏽‍🤝‍👨🏻	el ele tutuşan erkek ve kadın orta cilt tonu açık cilt tonu
-👩🏽‍🤝‍👨🏼	el ele tutuşan erkek ve kadın orta cilt tonu orta açık cilt tonu
-👩🏽‍🤝‍👨🏾	el ele tutuşan erkek ve kadın orta cilt tonu orta koyu cilt tonu
-👩🏽‍🤝‍👨🏿	el ele tutuşan erkek ve kadın orta cilt tonu koyu cilt tonu
-👩🏽‍🤝‍👩🏻	el ele tutuşan kadınlar orta cilt tonu açık cilt tonu
-👩🏽‍🤝‍👩🏼	el ele tutuşan kadınlar orta cilt tonu orta açık cilt tonu
-👩🏽‍🤝‍👩🏾	el ele tutuşan kadınlar orta cilt tonu orta koyu cilt tonu
-👩🏽‍🤝‍👩🏿	el ele tutuşan kadınlar orta cilt tonu koyu cilt tonu
-👩🏽‍🦯	görme engelli bastonlu kadın orta cilt tonu
-👩🏽‍🦯‍➡	görme engelli bastonlu kadın orta cilt tonu sağa dönük
-👩🏽‍🦰	kadın orta cilt tonu kızıl saç
-👩🏽‍🦱	kadın orta cilt tonu kıvırcık saç
-👩🏽‍🦲	kadın orta cilt tonu kel
-👩🏽‍🦳	kadın orta cilt tonu beyaz saç
-👩🏽‍🦼	elektrikli tekerlekli sandalyede kadın orta cilt tonu
-👩🏽‍🦼‍➡	elektrikli tekerlekli sandalyede kadın orta cilt tonu sağa dönük
-👩🏽‍🦽	tekerlekli sandalyede kadın orta cilt tonu
-👩🏽‍🦽‍➡	tekerlekli sandalyede kadın orta cilt tonu sağa dönük
-👩🏽‍🫯‍👩🏻	güreş yapan kadın orta cilt tonu açık cilt tonu
-👩🏽‍🫯‍👩🏼	güreş yapan kadın orta cilt tonu orta açık cilt tonu
-👩🏽‍🫯‍👩🏾	güreş yapan kadın orta cilt tonu orta koyu cilt tonu
-👩🏽‍🫯‍👩🏿	güreş yapan kadın orta cilt tonu koyu cilt tonu
+👩🏽✈	kadın pilot orta cilt tonu
+👩🏽❤👨🏻	kalpli çift kadın erkek orta cilt tonu açık cilt tonu
+👩🏽❤👨🏼	kalpli çift kadın erkek orta cilt tonu orta açık cilt tonu
+👩🏽❤👨🏽	kalpli çift kadın erkek orta cilt tonu
+👩🏽❤👨🏾	kalpli çift kadın erkek orta cilt tonu orta koyu cilt tonu
+👩🏽❤👨🏿	kalpli çift kadın erkek orta cilt tonu koyu cilt tonu
+👩🏽❤👩🏻	kalpli çift kadın kadın orta cilt tonu açık cilt tonu
+👩🏽❤👩🏼	kalpli çift kadın kadın orta cilt tonu orta açık cilt tonu
+👩🏽❤👩🏽	kalpli çift kadın kadın orta cilt tonu
+👩🏽❤👩🏾	kalpli çift kadın kadın orta cilt tonu orta koyu cilt tonu
+👩🏽❤👩🏿	kalpli çift kadın kadın orta cilt tonu koyu cilt tonu
+👩🏽❤💋👨🏻	öpücük kadın erkek orta cilt tonu açık cilt tonu
+👩🏽❤💋👨🏼	öpücük kadın erkek orta cilt tonu orta açık cilt tonu
+👩🏽❤💋👨🏽	öpücük kadın erkek orta cilt tonu
+👩🏽❤💋👨🏾	öpücük kadın erkek orta cilt tonu orta koyu cilt tonu
+👩🏽❤💋👨🏿	öpücük kadın erkek orta cilt tonu koyu cilt tonu
+👩🏽❤💋👩🏻	öpücük kadın kadın orta cilt tonu açık cilt tonu
+👩🏽❤💋👩🏼	öpücük kadın kadın orta cilt tonu orta açık cilt tonu
+👩🏽❤💋👩🏽	öpücük kadın kadın orta cilt tonu
+👩🏽❤💋👩🏾	öpücük kadın kadın orta cilt tonu orta koyu cilt tonu
+👩🏽❤💋👩🏿	öpücük kadın kadın orta cilt tonu koyu cilt tonu
+👩🏽⚕	kadın sağlık çalışanı orta cilt tonu
+👩🏽⚖	kadın hakim orta cilt tonu
+👩🏽🌾	kadın çiftçi orta cilt tonu
+👩🏽🍳	kadın aşçı orta cilt tonu
+👩🏽🍼	bebek emziren kadın orta cilt tonu
+👩🏽🎓	kız öğrenci orta cilt tonu
+👩🏽🎤	kadın şarkıcı orta cilt tonu
+👩🏽🎨	kadın ressam orta cilt tonu
+👩🏽🏫	kadın öğretmen orta cilt tonu
+👩🏽🏭	kadın fabrika işçisi orta cilt tonu
+👩🏽🐰👩🏻	tavşan kulaklı kadınlar orta cilt tonu açık cilt tonu
+👩🏽🐰👩🏼	tavşan kulaklı kadınlar orta cilt tonu orta açık cilt tonu
+👩🏽🐰👩🏾	tavşan kulaklı kadınlar orta cilt tonu orta koyu cilt tonu
+👩🏽🐰👩🏿	tavşan kulaklı kadınlar orta cilt tonu koyu cilt tonu
+👩🏽💻	kadın teknoloji uzmanı orta cilt tonu
+👩🏽💼	kadın ofis çalışanı orta cilt tonu
+👩🏽🔧	kadın tamirci orta cilt tonu
+👩🏽🔬	kadın bilim insanı orta cilt tonu
+👩🏽🚀	kadın astronot orta cilt tonu
+👩🏽🚒	kadın itfaiyeci orta cilt tonu
+👩🏽🤝👨🏻	el ele tutuşan erkek ve kadın orta cilt tonu açık cilt tonu
+👩🏽🤝👨🏼	el ele tutuşan erkek ve kadın orta cilt tonu orta açık cilt tonu
+👩🏽🤝👨🏾	el ele tutuşan erkek ve kadın orta cilt tonu orta koyu cilt tonu
+👩🏽🤝👨🏿	el ele tutuşan erkek ve kadın orta cilt tonu koyu cilt tonu
+👩🏽🤝👩🏻	el ele tutuşan kadınlar orta cilt tonu açık cilt tonu
+👩🏽🤝👩🏼	el ele tutuşan kadınlar orta cilt tonu orta açık cilt tonu
+👩🏽🤝👩🏾	el ele tutuşan kadınlar orta cilt tonu orta koyu cilt tonu
+👩🏽🤝👩🏿	el ele tutuşan kadınlar orta cilt tonu koyu cilt tonu
+👩🏽🦯	görme engelli bastonlu kadın orta cilt tonu
+👩🏽🦯➡	görme engelli bastonlu kadın orta cilt tonu sağa dönük
+👩🏽🦰	kadın orta cilt tonu kızıl saç
+👩🏽🦱	kadın orta cilt tonu kıvırcık saç
+👩🏽🦲	kadın orta cilt tonu kel
+👩🏽🦳	kadın orta cilt tonu beyaz saç
+👩🏽🦼	elektrikli tekerlekli sandalyede kadın orta cilt tonu
+👩🏽🦼➡	elektrikli tekerlekli sandalyede kadın orta cilt tonu sağa dönük
+👩🏽🦽	tekerlekli sandalyede kadın orta cilt tonu
+👩🏽🦽➡	tekerlekli sandalyede kadın orta cilt tonu sağa dönük
+👩🏽🫯👩🏻	güreş yapan kadın orta cilt tonu açık cilt tonu
+👩🏽🫯👩🏼	güreş yapan kadın orta cilt tonu orta açık cilt tonu
+👩🏽🫯👩🏾	güreş yapan kadın orta cilt tonu orta koyu cilt tonu
+👩🏽🫯👩🏿	güreş yapan kadın orta cilt tonu koyu cilt tonu
 👩🏾	kadın orta koyu cilt tonu
-👩🏾‍✈	kadın pilot orta koyu cilt tonu
-👩🏾‍❤‍👨🏻	kalpli çift kadın erkek orta koyu cilt tonu açık cilt tonu
-👩🏾‍❤‍👨🏼	kalpli çift kadın erkek orta koyu cilt tonu orta açık cilt tonu
-👩🏾‍❤‍👨🏽	kalpli çift kadın erkek orta koyu cilt tonu orta cilt tonu
-👩🏾‍❤‍👨🏾	kalpli çift kadın erkek orta koyu cilt tonu
-👩🏾‍❤‍👨🏿	kalpli çift kadın erkek orta koyu cilt tonu koyu cilt tonu
-👩🏾‍❤‍👩🏻	kalpli çift kadın kadın orta koyu cilt tonu açık cilt tonu
-👩🏾‍❤‍👩🏼	kalpli çift kadın kadın orta koyu cilt tonu orta açık cilt tonu
-👩🏾‍❤‍👩🏽	kalpli çift kadın kadın orta koyu cilt tonu orta cilt tonu
-👩🏾‍❤‍👩🏾	kalpli çift kadın kadın orta koyu cilt tonu
-👩🏾‍❤‍👩🏿	kalpli çift kadın kadın orta koyu cilt tonu koyu cilt tonu
-👩🏾‍❤‍💋‍👨🏻	öpücük kadın erkek orta koyu cilt tonu açık cilt tonu
-👩🏾‍❤‍💋‍👨🏼	öpücük kadın erkek orta koyu cilt tonu orta açık cilt tonu
-👩🏾‍❤‍💋‍👨🏽	öpücük kadın erkek orta koyu cilt tonu orta cilt tonu
-👩🏾‍❤‍💋‍👨🏾	öpücük kadın erkek orta koyu cilt tonu
-👩🏾‍❤‍💋‍👨🏿	öpücük kadın erkek orta koyu cilt tonu koyu cilt tonu
-👩🏾‍❤‍💋‍👩🏻	öpücük kadın kadın orta koyu cilt tonu açık cilt tonu
-👩🏾‍❤‍💋‍👩🏼	öpücük kadın kadın orta koyu cilt tonu orta açık cilt tonu
-👩🏾‍❤‍💋‍👩🏽	öpücük kadın kadın orta koyu cilt tonu orta cilt tonu
-👩🏾‍❤‍💋‍👩🏾	öpücük kadın kadın orta koyu cilt tonu
-👩🏾‍❤‍💋‍👩🏿	öpücük kadın kadın orta koyu cilt tonu koyu cilt tonu
-👩🏾‍⚕	kadın sağlık çalışanı orta koyu cilt tonu
-👩🏾‍⚖	kadın hakim orta koyu cilt tonu
-👩🏾‍🌾	kadın çiftçi orta koyu cilt tonu
-👩🏾‍🍳	kadın aşçı orta koyu cilt tonu
-👩🏾‍🍼	bebek emziren kadın orta koyu cilt tonu
-👩🏾‍🎓	kız öğrenci orta koyu cilt tonu
-👩🏾‍🎤	kadın şarkıcı orta koyu cilt tonu
-👩🏾‍🎨	kadın ressam orta koyu cilt tonu
-👩🏾‍🏫	kadın öğretmen orta koyu cilt tonu
-👩🏾‍🏭	kadın fabrika işçisi orta koyu cilt tonu
-👩🏾‍🐰‍👩🏻	tavşan kulaklı kadınlar orta koyu cilt tonu açık cilt tonu
-👩🏾‍🐰‍👩🏼	tavşan kulaklı kadınlar orta koyu cilt tonu orta açık cilt tonu
-👩🏾‍🐰‍👩🏽	tavşan kulaklı kadınlar orta koyu cilt tonu orta cilt tonu
-👩🏾‍🐰‍👩🏿	tavşan kulaklı kadınlar orta koyu cilt tonu koyu cilt tonu
-👩🏾‍💻	kadın teknoloji uzmanı orta koyu cilt tonu
-👩🏾‍💼	kadın ofis çalışanı orta koyu cilt tonu
-👩🏾‍🔧	kadın tamirci orta koyu cilt tonu
-👩🏾‍🔬	kadın bilim insanı orta koyu cilt tonu
-👩🏾‍🚀	kadın astronot orta koyu cilt tonu
-👩🏾‍🚒	kadın itfaiyeci orta koyu cilt tonu
-👩🏾‍🤝‍👨🏻	el ele tutuşan erkek ve kadın orta koyu cilt tonu açık cilt tonu
-👩🏾‍🤝‍👨🏼	el ele tutuşan erkek ve kadın orta koyu cilt tonu orta açık cilt tonu
-👩🏾‍🤝‍👨🏽	el ele tutuşan erkek ve kadın orta koyu cilt tonu orta cilt tonu
-👩🏾‍🤝‍👨🏿	el ele tutuşan erkek ve kadın orta koyu cilt tonu koyu cilt tonu
-👩🏾‍🤝‍👩🏻	el ele tutuşan kadınlar orta koyu cilt tonu açık cilt tonu
-👩🏾‍🤝‍👩🏼	el ele tutuşan kadınlar orta koyu cilt tonu orta açık cilt tonu
-👩🏾‍🤝‍👩🏽	el ele tutuşan kadınlar orta koyu cilt tonu orta cilt tonu
-👩🏾‍🤝‍👩🏿	el ele tutuşan kadınlar orta koyu cilt tonu koyu cilt tonu
-👩🏾‍🦯	görme engelli bastonlu kadın orta koyu cilt tonu
-👩🏾‍🦯‍➡	görme engelli bastonlu kadın orta koyu cilt tonu sağa dönük
-👩🏾‍🦰	kadın orta koyu cilt tonu kızıl saç
-👩🏾‍🦱	kadın orta koyu cilt tonu kıvırcık saç
-👩🏾‍🦲	kadın orta koyu cilt tonu kel
-👩🏾‍🦳	kadın orta koyu cilt tonu beyaz saç
-👩🏾‍🦼	elektrikli tekerlekli sandalyede kadın orta koyu cilt tonu
-👩🏾‍🦼‍➡	elektrikli tekerlekli sandalyede kadın orta koyu cilt tonu sağa dönük
-👩🏾‍🦽	tekerlekli sandalyede kadın orta koyu cilt tonu
-👩🏾‍🦽‍➡	tekerlekli sandalyede kadın orta koyu cilt tonu sağa dönük
-👩🏾‍🫯‍👩🏻	güreş yapan kadın orta koyu cilt tonu açık cilt tonu
-👩🏾‍🫯‍👩🏼	güreş yapan kadın orta koyu cilt tonu orta açık cilt tonu
-👩🏾‍🫯‍👩🏽	güreş yapan kadın orta koyu cilt tonu orta cilt tonu
-👩🏾‍🫯‍👩🏿	güreş yapan kadın orta koyu cilt tonu koyu cilt tonu
+👩🏾✈	kadın pilot orta koyu cilt tonu
+👩🏾❤👨🏻	kalpli çift kadın erkek orta koyu cilt tonu açık cilt tonu
+👩🏾❤👨🏼	kalpli çift kadın erkek orta koyu cilt tonu orta açık cilt tonu
+👩🏾❤👨🏽	kalpli çift kadın erkek orta koyu cilt tonu orta cilt tonu
+👩🏾❤👨🏾	kalpli çift kadın erkek orta koyu cilt tonu
+👩🏾❤👨🏿	kalpli çift kadın erkek orta koyu cilt tonu koyu cilt tonu
+👩🏾❤👩🏻	kalpli çift kadın kadın orta koyu cilt tonu açık cilt tonu
+👩🏾❤👩🏼	kalpli çift kadın kadın orta koyu cilt tonu orta açık cilt tonu
+👩🏾❤👩🏽	kalpli çift kadın kadın orta koyu cilt tonu orta cilt tonu
+👩🏾❤👩🏾	kalpli çift kadın kadın orta koyu cilt tonu
+👩🏾❤👩🏿	kalpli çift kadın kadın orta koyu cilt tonu koyu cilt tonu
+👩🏾❤💋👨🏻	öpücük kadın erkek orta koyu cilt tonu açık cilt tonu
+👩🏾❤💋👨🏼	öpücük kadın erkek orta koyu cilt tonu orta açık cilt tonu
+👩🏾❤💋👨🏽	öpücük kadın erkek orta koyu cilt tonu orta cilt tonu
+👩🏾❤💋👨🏾	öpücük kadın erkek orta koyu cilt tonu
+👩🏾❤💋👨🏿	öpücük kadın erkek orta koyu cilt tonu koyu cilt tonu
+👩🏾❤💋👩🏻	öpücük kadın kadın orta koyu cilt tonu açık cilt tonu
+👩🏾❤💋👩🏼	öpücük kadın kadın orta koyu cilt tonu orta açık cilt tonu
+👩🏾❤💋👩🏽	öpücük kadın kadın orta koyu cilt tonu orta cilt tonu
+👩🏾❤💋👩🏾	öpücük kadın kadın orta koyu cilt tonu
+👩🏾❤💋👩🏿	öpücük kadın kadın orta koyu cilt tonu koyu cilt tonu
+👩🏾⚕	kadın sağlık çalışanı orta koyu cilt tonu
+👩🏾⚖	kadın hakim orta koyu cilt tonu
+👩🏾🌾	kadın çiftçi orta koyu cilt tonu
+👩🏾🍳	kadın aşçı orta koyu cilt tonu
+👩🏾🍼	bebek emziren kadın orta koyu cilt tonu
+👩🏾🎓	kız öğrenci orta koyu cilt tonu
+👩🏾🎤	kadın şarkıcı orta koyu cilt tonu
+👩🏾🎨	kadın ressam orta koyu cilt tonu
+👩🏾🏫	kadın öğretmen orta koyu cilt tonu
+👩🏾🏭	kadın fabrika işçisi orta koyu cilt tonu
+👩🏾🐰👩🏻	tavşan kulaklı kadınlar orta koyu cilt tonu açık cilt tonu
+👩🏾🐰👩🏼	tavşan kulaklı kadınlar orta koyu cilt tonu orta açık cilt tonu
+👩🏾🐰👩🏽	tavşan kulaklı kadınlar orta koyu cilt tonu orta cilt tonu
+👩🏾🐰👩🏿	tavşan kulaklı kadınlar orta koyu cilt tonu koyu cilt tonu
+👩🏾💻	kadın teknoloji uzmanı orta koyu cilt tonu
+👩🏾💼	kadın ofis çalışanı orta koyu cilt tonu
+👩🏾🔧	kadın tamirci orta koyu cilt tonu
+👩🏾🔬	kadın bilim insanı orta koyu cilt tonu
+👩🏾🚀	kadın astronot orta koyu cilt tonu
+👩🏾🚒	kadın itfaiyeci orta koyu cilt tonu
+👩🏾🤝👨🏻	el ele tutuşan erkek ve kadın orta koyu cilt tonu açık cilt tonu
+👩🏾🤝👨🏼	el ele tutuşan erkek ve kadın orta koyu cilt tonu orta açık cilt tonu
+👩🏾🤝👨🏽	el ele tutuşan erkek ve kadın orta koyu cilt tonu orta cilt tonu
+👩🏾🤝👨🏿	el ele tutuşan erkek ve kadın orta koyu cilt tonu koyu cilt tonu
+👩🏾🤝👩🏻	el ele tutuşan kadınlar orta koyu cilt tonu açık cilt tonu
+👩🏾🤝👩🏼	el ele tutuşan kadınlar orta koyu cilt tonu orta açık cilt tonu
+👩🏾🤝👩🏽	el ele tutuşan kadınlar orta koyu cilt tonu orta cilt tonu
+👩🏾🤝👩🏿	el ele tutuşan kadınlar orta koyu cilt tonu koyu cilt tonu
+👩🏾🦯	görme engelli bastonlu kadın orta koyu cilt tonu
+👩🏾🦯➡	görme engelli bastonlu kadın orta koyu cilt tonu sağa dönük
+👩🏾🦰	kadın orta koyu cilt tonu kızıl saç
+👩🏾🦱	kadın orta koyu cilt tonu kıvırcık saç
+👩🏾🦲	kadın orta koyu cilt tonu kel
+👩🏾🦳	kadın orta koyu cilt tonu beyaz saç
+👩🏾🦼	elektrikli tekerlekli sandalyede kadın orta koyu cilt tonu
+👩🏾🦼➡	elektrikli tekerlekli sandalyede kadın orta koyu cilt tonu sağa dönük
+👩🏾🦽	tekerlekli sandalyede kadın orta koyu cilt tonu
+👩🏾🦽➡	tekerlekli sandalyede kadın orta koyu cilt tonu sağa dönük
+👩🏾🫯👩🏻	güreş yapan kadın orta koyu cilt tonu açık cilt tonu
+👩🏾🫯👩🏼	güreş yapan kadın orta koyu cilt tonu orta açık cilt tonu
+👩🏾🫯👩🏽	güreş yapan kadın orta koyu cilt tonu orta cilt tonu
+👩🏾🫯👩🏿	güreş yapan kadın orta koyu cilt tonu koyu cilt tonu
 👩🏿	kadın koyu cilt tonu
-👩🏿‍✈	kadın pilot koyu cilt tonu
-👩🏿‍❤‍👨🏻	kalpli çift kadın erkek koyu cilt tonu açık cilt tonu
-👩🏿‍❤‍👨🏼	kalpli çift kadın erkek koyu cilt tonu orta açık cilt tonu
-👩🏿‍❤‍👨🏽	kalpli çift kadın erkek koyu cilt tonu orta cilt tonu
-👩🏿‍❤‍👨🏾	kalpli çift kadın erkek koyu cilt tonu orta koyu cilt tonu
-👩🏿‍❤‍👨🏿	kalpli çift kadın erkek koyu cilt tonu
-👩🏿‍❤‍👩🏻	kalpli çift kadın kadın koyu cilt tonu açık cilt tonu
-👩🏿‍❤‍👩🏼	kalpli çift kadın kadın koyu cilt tonu orta açık cilt tonu
-👩🏿‍❤‍👩🏽	kalpli çift kadın kadın koyu cilt tonu orta cilt tonu
-👩🏿‍❤‍👩🏾	kalpli çift kadın kadın koyu cilt tonu orta koyu cilt tonu
-👩🏿‍❤‍👩🏿	kalpli çift kadın kadın koyu cilt tonu
-👩🏿‍❤‍💋‍👨🏻	öpücük kadın erkek koyu cilt tonu açık cilt tonu
-👩🏿‍❤‍💋‍👨🏼	öpücük kadın erkek koyu cilt tonu orta açık cilt tonu
-👩🏿‍❤‍💋‍👨🏽	öpücük kadın erkek koyu cilt tonu orta cilt tonu
-👩🏿‍❤‍💋‍👨🏾	öpücük kadın erkek koyu cilt tonu orta koyu cilt tonu
-👩🏿‍❤‍💋‍👨🏿	öpücük kadın erkek koyu cilt tonu
-👩🏿‍❤‍💋‍👩🏻	öpücük kadın kadın koyu cilt tonu açık cilt tonu
-👩🏿‍❤‍💋‍👩🏼	öpücük kadın kadın koyu cilt tonu orta açık cilt tonu
-👩🏿‍❤‍💋‍👩🏽	öpücük kadın kadın koyu cilt tonu orta cilt tonu
-👩🏿‍❤‍💋‍👩🏾	öpücük kadın kadın koyu cilt tonu orta koyu cilt tonu
-👩🏿‍❤‍💋‍👩🏿	öpücük kadın kadın koyu cilt tonu
-👩🏿‍⚕	kadın sağlık çalışanı koyu cilt tonu
-👩🏿‍⚖	kadın hakim koyu cilt tonu
-👩🏿‍🌾	kadın çiftçi koyu cilt tonu
-👩🏿‍🍳	kadın aşçı koyu cilt tonu
-👩🏿‍🍼	bebek emziren kadın koyu cilt tonu
-👩🏿‍🎓	kız öğrenci koyu cilt tonu
-👩🏿‍🎤	kadın şarkıcı koyu cilt tonu
-👩🏿‍🎨	kadın ressam koyu cilt tonu
-👩🏿‍🏫	kadın öğretmen koyu cilt tonu
-👩🏿‍🏭	kadın fabrika işçisi koyu cilt tonu
-👩🏿‍🐰‍👩🏻	tavşan kulaklı kadınlar koyu cilt tonu açık cilt tonu
-👩🏿‍🐰‍👩🏼	tavşan kulaklı kadınlar koyu cilt tonu orta açık cilt tonu
-👩🏿‍🐰‍👩🏽	tavşan kulaklı kadınlar koyu cilt tonu orta cilt tonu
-👩🏿‍🐰‍👩🏾	tavşan kulaklı kadınlar koyu cilt tonu orta koyu cilt tonu
-👩🏿‍💻	kadın teknoloji uzmanı koyu cilt tonu
-👩🏿‍💼	kadın ofis çalışanı koyu cilt tonu
-👩🏿‍🔧	kadın tamirci koyu cilt tonu
-👩🏿‍🔬	kadın bilim insanı koyu cilt tonu
-👩🏿‍🚀	kadın astronot koyu cilt tonu
-👩🏿‍🚒	kadın itfaiyeci koyu cilt tonu
-👩🏿‍🤝‍👨🏻	el ele tutuşan erkek ve kadın koyu cilt tonu açık cilt tonu
-👩🏿‍🤝‍👨🏼	el ele tutuşan erkek ve kadın koyu cilt tonu orta açık cilt tonu
-👩🏿‍🤝‍👨🏽	el ele tutuşan erkek ve kadın koyu cilt tonu orta cilt tonu
-👩🏿‍🤝‍👨🏾	el ele tutuşan erkek ve kadın koyu cilt tonu orta koyu cilt tonu
-👩🏿‍🤝‍👩🏻	el ele tutuşan kadınlar koyu cilt tonu açık cilt tonu
-👩🏿‍🤝‍👩🏼	el ele tutuşan kadınlar koyu cilt tonu orta açık cilt tonu
-👩🏿‍🤝‍👩🏽	el ele tutuşan kadınlar koyu cilt tonu orta cilt tonu
-👩🏿‍🤝‍👩🏾	el ele tutuşan kadınlar koyu cilt tonu orta koyu cilt tonu
-👩🏿‍🦯	görme engelli bastonlu kadın koyu cilt tonu
-👩🏿‍🦯‍➡	görme engelli bastonlu kadın koyu cilt tonu sağa dönük
-👩🏿‍🦰	kadın koyu cilt tonu kızıl saç
-👩🏿‍🦱	kadın koyu cilt tonu kıvırcık saç
-👩🏿‍🦲	kadın koyu cilt tonu kel
-👩🏿‍🦳	kadın koyu cilt tonu beyaz saç
-👩🏿‍🦼	elektrikli tekerlekli sandalyede kadın koyu cilt tonu
-👩🏿‍🦼‍➡	elektrikli tekerlekli sandalyede kadın koyu cilt tonu sağa dönük
-👩🏿‍🦽	tekerlekli sandalyede kadın koyu cilt tonu
-👩🏿‍🦽‍➡	tekerlekli sandalyede kadın koyu cilt tonu sağa dönük
-👩🏿‍🫯‍👩🏻	güreş yapan kadın koyu cilt tonu açık cilt tonu
-👩🏿‍🫯‍👩🏼	güreş yapan kadın koyu cilt tonu orta açık cilt tonu
-👩🏿‍🫯‍👩🏽	güreş yapan kadın koyu cilt tonu orta cilt tonu
-👩🏿‍🫯‍👩🏾	güreş yapan kadın koyu cilt tonu orta koyu cilt tonu
-👩‍👦	aile kadın erkek çocuk
-👩‍👦‍👦	aile kadın erkek çocuk erkek çocuk
-👩‍👧	aile kadın kız çocuk
-👩‍👧‍👦	aile kadın kız çocuk erkek çocuk
-👩‍👧‍👧	aile kadın kız çocuk kız çocuk
-👩‍👩‍👦	aile kadın kadın erkek çocuk
-👩‍👩‍👦‍👦	aile kadın kadın erkek çocuk erkek çocuk
-👩‍👩‍👧	aile kadın kadın kız çocuk
-👩‍👩‍👧‍👦	aile kadın kadın kız çocuk erkek çocuk
-👩‍👩‍👧‍👧	aile kadın kadın kız çocuk kız çocuk
-👩‍💻	kadın teknoloji uzmanı
-👩‍💼	kadın ofis çalışanı
-👩‍🔧	kadın tamirci
-👩‍🔬	kadın bilim insanı
-👩‍🚀	kadın astronot
-👩‍🚒	kadın itfaiyeci
-👩‍🦯	görme engelli bastonlu kadın
-👩‍🦯‍➡	görme engelli bastonlu kadın sağa dönük
-👩‍🦰	kadın kızıl saç
-👩‍🦱	kadın kıvırcık saç
-👩‍🦲	kadın kel
-👩‍🦳	kadın beyaz saç
-👩‍🦼	elektrikli tekerlekli sandalyede kadın
-👩‍🦼‍➡	elektrikli tekerlekli sandalyede kadın sağa dönük
-👩‍🦽	tekerlekli sandalyede kadın
-👩‍🦽‍➡	tekerlekli sandalyede kadın sağa dönük
+👩🏿✈	kadın pilot koyu cilt tonu
+👩🏿❤👨🏻	kalpli çift kadın erkek koyu cilt tonu açık cilt tonu
+👩🏿❤👨🏼	kalpli çift kadın erkek koyu cilt tonu orta açık cilt tonu
+👩🏿❤👨🏽	kalpli çift kadın erkek koyu cilt tonu orta cilt tonu
+👩🏿❤👨🏾	kalpli çift kadın erkek koyu cilt tonu orta koyu cilt tonu
+👩🏿❤👨🏿	kalpli çift kadın erkek koyu cilt tonu
+👩🏿❤👩🏻	kalpli çift kadın kadın koyu cilt tonu açık cilt tonu
+👩🏿❤👩🏼	kalpli çift kadın kadın koyu cilt tonu orta açık cilt tonu
+👩🏿❤👩🏽	kalpli çift kadın kadın koyu cilt tonu orta cilt tonu
+👩🏿❤👩🏾	kalpli çift kadın kadın koyu cilt tonu orta koyu cilt tonu
+👩🏿❤👩🏿	kalpli çift kadın kadın koyu cilt tonu
+👩🏿❤💋👨🏻	öpücük kadın erkek koyu cilt tonu açık cilt tonu
+👩🏿❤💋👨🏼	öpücük kadın erkek koyu cilt tonu orta açık cilt tonu
+👩🏿❤💋👨🏽	öpücük kadın erkek koyu cilt tonu orta cilt tonu
+👩🏿❤💋👨🏾	öpücük kadın erkek koyu cilt tonu orta koyu cilt tonu
+👩🏿❤💋👨🏿	öpücük kadın erkek koyu cilt tonu
+👩🏿❤💋👩🏻	öpücük kadın kadın koyu cilt tonu açık cilt tonu
+👩🏿❤💋👩🏼	öpücük kadın kadın koyu cilt tonu orta açık cilt tonu
+👩🏿❤💋👩🏽	öpücük kadın kadın koyu cilt tonu orta cilt tonu
+👩🏿❤💋👩🏾	öpücük kadın kadın koyu cilt tonu orta koyu cilt tonu
+👩🏿❤💋👩🏿	öpücük kadın kadın koyu cilt tonu
+👩🏿⚕	kadın sağlık çalışanı koyu cilt tonu
+👩🏿⚖	kadın hakim koyu cilt tonu
+👩🏿🌾	kadın çiftçi koyu cilt tonu
+👩🏿🍳	kadın aşçı koyu cilt tonu
+👩🏿🍼	bebek emziren kadın koyu cilt tonu
+👩🏿🎓	kız öğrenci koyu cilt tonu
+👩🏿🎤	kadın şarkıcı koyu cilt tonu
+👩🏿🎨	kadın ressam koyu cilt tonu
+👩🏿🏫	kadın öğretmen koyu cilt tonu
+👩🏿🏭	kadın fabrika işçisi koyu cilt tonu
+👩🏿🐰👩🏻	tavşan kulaklı kadınlar koyu cilt tonu açık cilt tonu
+👩🏿🐰👩🏼	tavşan kulaklı kadınlar koyu cilt tonu orta açık cilt tonu
+👩🏿🐰👩🏽	tavşan kulaklı kadınlar koyu cilt tonu orta cilt tonu
+👩🏿🐰👩🏾	tavşan kulaklı kadınlar koyu cilt tonu orta koyu cilt tonu
+👩🏿💻	kadın teknoloji uzmanı koyu cilt tonu
+👩🏿💼	kadın ofis çalışanı koyu cilt tonu
+👩🏿🔧	kadın tamirci koyu cilt tonu
+👩🏿🔬	kadın bilim insanı koyu cilt tonu
+👩🏿🚀	kadın astronot koyu cilt tonu
+👩🏿🚒	kadın itfaiyeci koyu cilt tonu
+👩🏿🤝👨🏻	el ele tutuşan erkek ve kadın koyu cilt tonu açık cilt tonu
+👩🏿🤝👨🏼	el ele tutuşan erkek ve kadın koyu cilt tonu orta açık cilt tonu
+👩🏿🤝👨🏽	el ele tutuşan erkek ve kadın koyu cilt tonu orta cilt tonu
+👩🏿🤝👨🏾	el ele tutuşan erkek ve kadın koyu cilt tonu orta koyu cilt tonu
+👩🏿🤝👩🏻	el ele tutuşan kadınlar koyu cilt tonu açık cilt tonu
+👩🏿🤝👩🏼	el ele tutuşan kadınlar koyu cilt tonu orta açık cilt tonu
+👩🏿🤝👩🏽	el ele tutuşan kadınlar koyu cilt tonu orta cilt tonu
+👩🏿🤝👩🏾	el ele tutuşan kadınlar koyu cilt tonu orta koyu cilt tonu
+👩🏿🦯	görme engelli bastonlu kadın koyu cilt tonu
+👩🏿🦯➡	görme engelli bastonlu kadın koyu cilt tonu sağa dönük
+👩🏿🦰	kadın koyu cilt tonu kızıl saç
+👩🏿🦱	kadın koyu cilt tonu kıvırcık saç
+👩🏿🦲	kadın koyu cilt tonu kel
+👩🏿🦳	kadın koyu cilt tonu beyaz saç
+👩🏿🦼	elektrikli tekerlekli sandalyede kadın koyu cilt tonu
+👩🏿🦼➡	elektrikli tekerlekli sandalyede kadın koyu cilt tonu sağa dönük
+👩🏿🦽	tekerlekli sandalyede kadın koyu cilt tonu
+👩🏿🦽➡	tekerlekli sandalyede kadın koyu cilt tonu sağa dönük
+👩🏿🫯👩🏻	güreş yapan kadın koyu cilt tonu açık cilt tonu
+👩🏿🫯👩🏼	güreş yapan kadın koyu cilt tonu orta açık cilt tonu
+👩🏿🫯👩🏽	güreş yapan kadın koyu cilt tonu orta cilt tonu
+👩🏿🫯👩🏾	güreş yapan kadın koyu cilt tonu orta koyu cilt tonu
+👩👦	aile kadın erkek çocuk
+👩👦👦	aile kadın erkek çocuk erkek çocuk
+👩👧	aile kadın kız çocuk
+👩👧👦	aile kadın kız çocuk erkek çocuk
+👩👧👧	aile kadın kız çocuk kız çocuk
+👩👩👦	aile kadın kadın erkek çocuk
+👩👩👦👦	aile kadın kadın erkek çocuk erkek çocuk
+👩👩👧	aile kadın kadın kız çocuk
+👩👩👧👦	aile kadın kadın kız çocuk erkek çocuk
+👩👩👧👧	aile kadın kadın kız çocuk kız çocuk
+👩💻	kadın teknoloji uzmanı
+👩💼	kadın ofis çalışanı
+👩🔧	kadın tamirci
+👩🔬	kadın bilim insanı
+👩🚀	kadın astronot
+👩🚒	kadın itfaiyeci
+👩🦯	görme engelli bastonlu kadın
+👩🦯➡	görme engelli bastonlu kadın sağa dönük
+👩🦰	kadın kızıl saç
+👩🦱	kadın kıvırcık saç
+👩🦲	kadın kel
+👩🦳	kadın beyaz saç
+👩🦼	elektrikli tekerlekli sandalyede kadın
+👩🦼➡	elektrikli tekerlekli sandalyede kadın sağa dönük
+👩🦽	tekerlekli sandalyede kadın
+👩🦽➡	tekerlekli sandalyede kadın sağa dönük
 👪	aile
 👫	el ele tutuşan erkek ve kadın
 👫🏻	el ele tutuşan erkek ve kadın açık cilt tonu
@@ -2006,77 +2006,77 @@ $textwords
 👭🏾	el ele tutuşan kadınlar orta koyu cilt tonu
 👭🏿	el ele tutuşan kadınlar koyu cilt tonu
 👮	polis memuru
-👮‍♀	kadın polis memuru
-👮‍♂	erkek polis memuru
+👮♀	kadın polis memuru
+👮♂	erkek polis memuru
 👮🏻	polis memuru açık cilt tonu
-👮🏻‍♀	kadın polis memuru açık cilt tonu
-👮🏻‍♂	erkek polis memuru açık cilt tonu
+👮🏻♀	kadın polis memuru açık cilt tonu
+👮🏻♂	erkek polis memuru açık cilt tonu
 👮🏼	polis memuru orta açık cilt tonu
-👮🏼‍♀	kadın polis memuru orta açık cilt tonu
-👮🏼‍♂	erkek polis memuru orta açık cilt tonu
+👮🏼♀	kadın polis memuru orta açık cilt tonu
+👮🏼♂	erkek polis memuru orta açık cilt tonu
 👮🏽	polis memuru orta cilt tonu
-👮🏽‍♀	kadın polis memuru orta cilt tonu
-👮🏽‍♂	erkek polis memuru orta cilt tonu
+👮🏽♀	kadın polis memuru orta cilt tonu
+👮🏽♂	erkek polis memuru orta cilt tonu
 👮🏾	polis memuru orta koyu cilt tonu
-👮🏾‍♀	kadın polis memuru orta koyu cilt tonu
-👮🏾‍♂	erkek polis memuru orta koyu cilt tonu
+👮🏾♀	kadın polis memuru orta koyu cilt tonu
+👮🏾♂	erkek polis memuru orta koyu cilt tonu
 👮🏿	polis memuru koyu cilt tonu
-👮🏿‍♀	kadın polis memuru koyu cilt tonu
-👮🏿‍♂	erkek polis memuru koyu cilt tonu
+👮🏿♀	kadın polis memuru koyu cilt tonu
+👮🏿♂	erkek polis memuru koyu cilt tonu
 👯	tavşan kulaklı kişiler
-👯‍♀	tavşan kulaklı kadınlar
-👯‍♂	tavşan kulaklı erkekler
+👯♀	tavşan kulaklı kadınlar
+👯♂	tavşan kulaklı erkekler
 👯🏻	tavşan kulaklı kişiler açık cilt tonu
-👯🏻‍♀	tavşan kulaklı kadınlar açık cilt tonu
-👯🏻‍♂	tavşan kulaklı erkekler açık cilt tonu
+👯🏻♀	tavşan kulaklı kadınlar açık cilt tonu
+👯🏻♂	tavşan kulaklı erkekler açık cilt tonu
 👯🏼	tavşan kulaklı kişiler orta açık cilt tonu
-👯🏼‍♀	tavşan kulaklı kadınlar orta açık cilt tonu
-👯🏼‍♂	tavşan kulaklı erkekler orta açık cilt tonu
+👯🏼♀	tavşan kulaklı kadınlar orta açık cilt tonu
+👯🏼♂	tavşan kulaklı erkekler orta açık cilt tonu
 👯🏽	tavşan kulaklı kişiler orta cilt tonu
-👯🏽‍♀	tavşan kulaklı kadınlar orta cilt tonu
-👯🏽‍♂	tavşan kulaklı erkekler orta cilt tonu
+👯🏽♀	tavşan kulaklı kadınlar orta cilt tonu
+👯🏽♂	tavşan kulaklı erkekler orta cilt tonu
 👯🏾	tavşan kulaklı kişiler orta koyu cilt tonu
-👯🏾‍♀	tavşan kulaklı kadınlar orta koyu cilt tonu
-👯🏾‍♂	tavşan kulaklı erkekler orta koyu cilt tonu
+👯🏾♀	tavşan kulaklı kadınlar orta koyu cilt tonu
+👯🏾♂	tavşan kulaklı erkekler orta koyu cilt tonu
 👯🏿	tavşan kulaklı kişiler koyu cilt tonu
-👯🏿‍♀	tavşan kulaklı kadınlar koyu cilt tonu
-👯🏿‍♂	tavşan kulaklı erkekler koyu cilt tonu
+👯🏿♀	tavşan kulaklı kadınlar koyu cilt tonu
+👯🏿♂	tavşan kulaklı erkekler koyu cilt tonu
 👰	duvaklı gelin
-👰‍♀	duvaklı kadın
-👰‍♂	duvaklı erkek
+👰♀	duvaklı kadın
+👰♂	duvaklı erkek
 👰🏻	duvaklı gelin açık cilt tonu
-👰🏻‍♀	duvaklı kadın açık cilt tonu
-👰🏻‍♂	duvaklı erkek açık cilt tonu
+👰🏻♀	duvaklı kadın açık cilt tonu
+👰🏻♂	duvaklı erkek açık cilt tonu
 👰🏼	duvaklı gelin orta açık cilt tonu
-👰🏼‍♀	duvaklı kadın orta açık cilt tonu
-👰🏼‍♂	duvaklı erkek orta açık cilt tonu
+👰🏼♀	duvaklı kadın orta açık cilt tonu
+👰🏼♂	duvaklı erkek orta açık cilt tonu
 👰🏽	duvaklı gelin orta cilt tonu
-👰🏽‍♀	duvaklı kadın orta cilt tonu
-👰🏽‍♂	duvaklı erkek orta cilt tonu
+👰🏽♀	duvaklı kadın orta cilt tonu
+👰🏽♂	duvaklı erkek orta cilt tonu
 👰🏾	duvaklı gelin orta koyu cilt tonu
-👰🏾‍♀	duvaklı kadın orta koyu cilt tonu
-👰🏾‍♂	duvaklı erkek orta koyu cilt tonu
+👰🏾♀	duvaklı kadın orta koyu cilt tonu
+👰🏾♂	duvaklı erkek orta koyu cilt tonu
 👰🏿	duvaklı gelin koyu cilt tonu
-👰🏿‍♀	duvaklı kadın koyu cilt tonu
-👰🏿‍♂	duvaklı erkek koyu cilt tonu
+👰🏿♀	duvaklı kadın koyu cilt tonu
+👰🏿♂	duvaklı erkek koyu cilt tonu
 👱	sarışın kişi
-👱‍♀	sarışın kadın
-👱‍♂	sarışın erkek
+👱♀	sarışın kadın
+👱♂	sarışın erkek
 👱🏻	sarışın kişi açık cilt tonu
-👱🏻‍♀	sarışın kadın açık cilt tonu
-👱🏻‍♂	sarışın erkek açık cilt tonu
+👱🏻♀	sarışın kadın açık cilt tonu
+👱🏻♂	sarışın erkek açık cilt tonu
 👱🏼	sarışın kişi orta açık cilt tonu
-👱🏼‍♀	sarışın kadın orta açık cilt tonu
-👱🏼‍♂	sarışın erkek orta açık cilt tonu
+👱🏼♀	sarışın kadın orta açık cilt tonu
+👱🏼♂	sarışın erkek orta açık cilt tonu
 👱🏽	sarışın kişi orta cilt tonu
-👱🏽‍♀	sarışın kadın orta cilt tonu
-👱🏽‍♂	sarışın erkek orta cilt tonu
+👱🏽♀	sarışın kadın orta cilt tonu
+👱🏽♂	sarışın erkek orta cilt tonu
 👱🏾	sarışın kişi orta koyu cilt tonu
-👱🏾‍♀	sarışın kadın orta koyu cilt tonu
-👱🏾‍♂	sarışın erkek orta koyu cilt tonu
+👱🏾♀	sarışın kadın orta koyu cilt tonu
+👱🏾♂	sarışın erkek orta koyu cilt tonu
 👱🏿	sarışın kişi koyu cilt tonu
-👱🏿‍♀	sarışın kadın koyu cilt tonu
-👱🏿‍♂	sarışın erkek koyu cilt tonu
+👱🏿♀	sarışın kadın koyu cilt tonu
+👱🏿♂	sarışın erkek koyu cilt tonu
 👲	çin şapkalı erkek
 👲🏻	çin şapkalı erkek açık cilt tonu
 👲🏼	çin şapkalı erkek orta açık cilt tonu
@@ -2084,23 +2084,23 @@ $textwords
 👲🏾	çin şapkalı erkek orta koyu cilt tonu
 👲🏿	çin şapkalı erkek koyu cilt tonu
 👳	sarıklı kişi
-👳‍♀	sarıklı kadın
-👳‍♂	sarıklı erkek
+👳♀	sarıklı kadın
+👳♂	sarıklı erkek
 👳🏻	sarıklı kişi açık cilt tonu
-👳🏻‍♀	sarıklı kadın açık cilt tonu
-👳🏻‍♂	sarıklı erkek açık cilt tonu
+👳🏻♀	sarıklı kadın açık cilt tonu
+👳🏻♂	sarıklı erkek açık cilt tonu
 👳🏼	sarıklı kişi orta açık cilt tonu
-👳🏼‍♀	sarıklı kadın orta açık cilt tonu
-👳🏼‍♂	sarıklı erkek orta açık cilt tonu
+👳🏼♀	sarıklı kadın orta açık cilt tonu
+👳🏼♂	sarıklı erkek orta açık cilt tonu
 👳🏽	sarıklı kişi orta cilt tonu
-👳🏽‍♀	sarıklı kadın orta cilt tonu
-👳🏽‍♂	sarıklı erkek orta cilt tonu
+👳🏽♀	sarıklı kadın orta cilt tonu
+👳🏽♂	sarıklı erkek orta cilt tonu
 👳🏾	sarıklı kişi orta koyu cilt tonu
-👳🏾‍♀	sarıklı kadın orta koyu cilt tonu
-👳🏾‍♂	sarıklı erkek orta koyu cilt tonu
+👳🏾♀	sarıklı kadın orta koyu cilt tonu
+👳🏾♂	sarıklı erkek orta koyu cilt tonu
 👳🏿	sarıklı kişi koyu cilt tonu
-👳🏿‍♀	sarıklı kadın koyu cilt tonu
-👳🏿‍♂	sarıklı erkek koyu cilt tonu
+👳🏿♀	sarıklı kadın koyu cilt tonu
+👳🏿♂	sarıklı erkek koyu cilt tonu
 👴	yaşlı erkek
 👴🏻	yaşlı erkek açık cilt tonu
 👴🏼	yaşlı erkek orta açık cilt tonu
@@ -2120,23 +2120,23 @@ $textwords
 👶🏾	bebek orta koyu cilt tonu
 👶🏿	bebek koyu cilt tonu
 👷	inşaat işçisi
-👷‍♀	kadın inşaat işçisi
-👷‍♂	erkek inşaat işçisi
+👷♀	kadın inşaat işçisi
+👷♂	erkek inşaat işçisi
 👷🏻	inşaat işçisi açık cilt tonu
-👷🏻‍♀	kadın inşaat işçisi açık cilt tonu
-👷🏻‍♂	erkek inşaat işçisi açık cilt tonu
+👷🏻♀	kadın inşaat işçisi açık cilt tonu
+👷🏻♂	erkek inşaat işçisi açık cilt tonu
 👷🏼	inşaat işçisi orta açık cilt tonu
-👷🏼‍♀	kadın inşaat işçisi orta açık cilt tonu
-👷🏼‍♂	erkek inşaat işçisi orta açık cilt tonu
+👷🏼♀	kadın inşaat işçisi orta açık cilt tonu
+👷🏼♂	erkek inşaat işçisi orta açık cilt tonu
 👷🏽	inşaat işçisi orta cilt tonu
-👷🏽‍♀	kadın inşaat işçisi orta cilt tonu
-👷🏽‍♂	erkek inşaat işçisi orta cilt tonu
+👷🏽♀	kadın inşaat işçisi orta cilt tonu
+👷🏽♂	erkek inşaat işçisi orta cilt tonu
 👷🏾	inşaat işçisi orta koyu cilt tonu
-👷🏾‍♀	kadın inşaat işçisi orta koyu cilt tonu
-👷🏾‍♂	erkek inşaat işçisi orta koyu cilt tonu
+👷🏾♀	kadın inşaat işçisi orta koyu cilt tonu
+👷🏾♂	erkek inşaat işçisi orta koyu cilt tonu
 👷🏿	inşaat işçisi koyu cilt tonu
-👷🏿‍♀	kadın inşaat işçisi koyu cilt tonu
-👷🏿‍♂	erkek inşaat işçisi koyu cilt tonu
+👷🏿♀	kadın inşaat işçisi koyu cilt tonu
+👷🏿♂	erkek inşaat işçisi koyu cilt tonu
 👸	prenses
 👸🏻	prenses açık cilt tonu
 👸🏼	prenses orta açık cilt tonu
@@ -2157,41 +2157,41 @@ $textwords
 👿	boynuzlu kızgın yüz
 💀	kafatası
 💁	elini yana yatırma
-💁‍♀	elini yana yatıran kadın
-💁‍♂	elini yana yatıran erkek
+💁♀	elini yana yatıran kadın
+💁♂	elini yana yatıran erkek
 💁🏻	elini yana yatırma açık cilt tonu
-💁🏻‍♀	elini yana yatıran kadın açık cilt tonu
-💁🏻‍♂	elini yana yatıran erkek açık cilt tonu
+💁🏻♀	elini yana yatıran kadın açık cilt tonu
+💁🏻♂	elini yana yatıran erkek açık cilt tonu
 💁🏼	elini yana yatırma orta açık cilt tonu
-💁🏼‍♀	elini yana yatıran kadın orta açık cilt tonu
-💁🏼‍♂	elini yana yatıran erkek orta açık cilt tonu
+💁🏼♀	elini yana yatıran kadın orta açık cilt tonu
+💁🏼♂	elini yana yatıran erkek orta açık cilt tonu
 💁🏽	elini yana yatırma orta cilt tonu
-💁🏽‍♀	elini yana yatıran kadın orta cilt tonu
-💁🏽‍♂	elini yana yatıran erkek orta cilt tonu
+💁🏽♀	elini yana yatıran kadın orta cilt tonu
+💁🏽♂	elini yana yatıran erkek orta cilt tonu
 💁🏾	elini yana yatırma orta koyu cilt tonu
-💁🏾‍♀	elini yana yatıran kadın orta koyu cilt tonu
-💁🏾‍♂	elini yana yatıran erkek orta koyu cilt tonu
+💁🏾♀	elini yana yatıran kadın orta koyu cilt tonu
+💁🏾♂	elini yana yatıran erkek orta koyu cilt tonu
 💁🏿	elini yana yatırma koyu cilt tonu
-💁🏿‍♀	elini yana yatıran kadın koyu cilt tonu
-💁🏿‍♂	elini yana yatıran erkek koyu cilt tonu
+💁🏿♀	elini yana yatıran kadın koyu cilt tonu
+💁🏿♂	elini yana yatıran erkek koyu cilt tonu
 💂	muhafız
-💂‍♀	kadın muhafız
-💂‍♂	erkek muhafız
+💂♀	kadın muhafız
+💂♂	erkek muhafız
 💂🏻	muhafız açık cilt tonu
-💂🏻‍♀	kadın muhafız açık cilt tonu
-💂🏻‍♂	erkek muhafız açık cilt tonu
+💂🏻♀	kadın muhafız açık cilt tonu
+💂🏻♂	erkek muhafız açık cilt tonu
 💂🏼	muhafız orta açık cilt tonu
-💂🏼‍♀	kadın muhafız orta açık cilt tonu
-💂🏼‍♂	erkek muhafız orta açık cilt tonu
+💂🏼♀	kadın muhafız orta açık cilt tonu
+💂🏼♂	erkek muhafız orta açık cilt tonu
 💂🏽	muhafız orta cilt tonu
-💂🏽‍♀	kadın muhafız orta cilt tonu
-💂🏽‍♂	erkek muhafız orta cilt tonu
+💂🏽♀	kadın muhafız orta cilt tonu
+💂🏽♂	erkek muhafız orta cilt tonu
 💂🏾	muhafız orta koyu cilt tonu
-💂🏾‍♀	kadın muhafız orta koyu cilt tonu
-💂🏾‍♂	erkek muhafız orta koyu cilt tonu
+💂🏾♀	kadın muhafız orta koyu cilt tonu
+💂🏾♂	erkek muhafız orta koyu cilt tonu
 💂🏿	muhafız koyu cilt tonu
-💂🏿‍♀	kadın muhafız koyu cilt tonu
-💂🏿‍♂	erkek muhafız koyu cilt tonu
+💂🏿♀	kadın muhafız koyu cilt tonu
+💂🏿♂	erkek muhafız koyu cilt tonu
 💃	dans eden kadın
 💃🏻	dans eden kadın açık cilt tonu
 💃🏼	dans eden kadın orta açık cilt tonu
@@ -2206,41 +2206,41 @@ $textwords
 💅🏾	oje sürme orta koyu cilt tonu
 💅🏿	oje sürme koyu cilt tonu
 💆	yüz masajı
-💆‍♀	yüz masajı yaptıran kadın
-💆‍♂	yüz masajı yaptıran erkek
+💆♀	yüz masajı yaptıran kadın
+💆♂	yüz masajı yaptıran erkek
 💆🏻	yüz masajı açık cilt tonu
-💆🏻‍♀	yüz masajı yaptıran kadın açık cilt tonu
-💆🏻‍♂	yüz masajı yaptıran erkek açık cilt tonu
+💆🏻♀	yüz masajı yaptıran kadın açık cilt tonu
+💆🏻♂	yüz masajı yaptıran erkek açık cilt tonu
 💆🏼	yüz masajı orta açık cilt tonu
-💆🏼‍♀	yüz masajı yaptıran kadın orta açık cilt tonu
-💆🏼‍♂	yüz masajı yaptıran erkek orta açık cilt tonu
+💆🏼♀	yüz masajı yaptıran kadın orta açık cilt tonu
+💆🏼♂	yüz masajı yaptıran erkek orta açık cilt tonu
 💆🏽	yüz masajı orta cilt tonu
-💆🏽‍♀	yüz masajı yaptıran kadın orta cilt tonu
-💆🏽‍♂	yüz masajı yaptıran erkek orta cilt tonu
+💆🏽♀	yüz masajı yaptıran kadın orta cilt tonu
+💆🏽♂	yüz masajı yaptıran erkek orta cilt tonu
 💆🏾	yüz masajı orta koyu cilt tonu
-💆🏾‍♀	yüz masajı yaptıran kadın orta koyu cilt tonu
-💆🏾‍♂	yüz masajı yaptıran erkek orta koyu cilt tonu
+💆🏾♀	yüz masajı yaptıran kadın orta koyu cilt tonu
+💆🏾♂	yüz masajı yaptıran erkek orta koyu cilt tonu
 💆🏿	yüz masajı koyu cilt tonu
-💆🏿‍♀	yüz masajı yaptıran kadın koyu cilt tonu
-💆🏿‍♂	yüz masajı yaptıran erkek koyu cilt tonu
+💆🏿♀	yüz masajı yaptıran kadın koyu cilt tonu
+💆🏿♂	yüz masajı yaptıran erkek koyu cilt tonu
 💇	saç kesimi
-💇‍♀	saç kestiren kadın
-💇‍♂	saç kestiren erkek
+💇♀	saç kestiren kadın
+💇♂	saç kestiren erkek
 💇🏻	saç kesimi açık cilt tonu
-💇🏻‍♀	saç kestiren kadın açık cilt tonu
-💇🏻‍♂	saç kestiren erkek açık cilt tonu
+💇🏻♀	saç kestiren kadın açık cilt tonu
+💇🏻♂	saç kestiren erkek açık cilt tonu
 💇🏼	saç kesimi orta açık cilt tonu
-💇🏼‍♀	saç kestiren kadın orta açık cilt tonu
-💇🏼‍♂	saç kestiren erkek orta açık cilt tonu
+💇🏼♀	saç kestiren kadın orta açık cilt tonu
+💇🏼♂	saç kestiren erkek orta açık cilt tonu
 💇🏽	saç kesimi orta cilt tonu
-💇🏽‍♀	saç kestiren kadın orta cilt tonu
-💇🏽‍♂	saç kestiren erkek orta cilt tonu
+💇🏽♀	saç kestiren kadın orta cilt tonu
+💇🏽♂	saç kestiren erkek orta cilt tonu
 💇🏾	saç kesimi orta koyu cilt tonu
-💇🏾‍♀	saç kestiren kadın orta koyu cilt tonu
-💇🏾‍♂	saç kestiren erkek orta koyu cilt tonu
+💇🏾♀	saç kestiren kadın orta koyu cilt tonu
+💇🏾♂	saç kestiren erkek orta koyu cilt tonu
 💇🏿	saç kesimi koyu cilt tonu
-💇🏿‍♀	saç kestiren kadın koyu cilt tonu
-💇🏿‍♂	saç kestiren erkek koyu cilt tonu
+💇🏿♀	saç kestiren kadın koyu cilt tonu
+💇🏿♂	saç kestiren erkek koyu cilt tonu
 💈	berber dükkanı
 💉	şırınga
 💊	hap
@@ -2477,23 +2477,23 @@ $textwords
 🕴🏾	havalanan takım elbiseli adam orta koyu cilt tonu
 🕴🏿	havalanan takım elbiseli adam koyu cilt tonu
 🕵	dedektif
-🕵‍♀	kadın dedektif
-🕵‍♂	erkek dedektif
+🕵♀	kadın dedektif
+🕵♂	erkek dedektif
 🕵🏻	dedektif açık cilt tonu
-🕵🏻‍♀	kadın dedektif açık cilt tonu
-🕵🏻‍♂	erkek dedektif açık cilt tonu
+🕵🏻♀	kadın dedektif açık cilt tonu
+🕵🏻♂	erkek dedektif açık cilt tonu
 🕵🏼	dedektif orta açık cilt tonu
-🕵🏼‍♀	kadın dedektif orta açık cilt tonu
-🕵🏼‍♂	erkek dedektif orta açık cilt tonu
+🕵🏼♀	kadın dedektif orta açık cilt tonu
+🕵🏼♂	erkek dedektif orta açık cilt tonu
 🕵🏽	dedektif orta cilt tonu
-🕵🏽‍♀	kadın dedektif orta cilt tonu
-🕵🏽‍♂	erkek dedektif orta cilt tonu
+🕵🏽♀	kadın dedektif orta cilt tonu
+🕵🏽♂	erkek dedektif orta cilt tonu
 🕵🏾	dedektif orta koyu cilt tonu
-🕵🏾‍♀	kadın dedektif orta koyu cilt tonu
-🕵🏾‍♂	erkek dedektif orta koyu cilt tonu
+🕵🏾♀	kadın dedektif orta koyu cilt tonu
+🕵🏾♂	erkek dedektif orta koyu cilt tonu
 🕵🏿	dedektif koyu cilt tonu
-🕵🏿‍♀	kadın dedektif koyu cilt tonu
-🕵🏿‍♂	erkek dedektif koyu cilt tonu
+🕵🏿♀	kadın dedektif koyu cilt tonu
+🕵🏿♂	erkek dedektif koyu cilt tonu
 🕶	güneş gözlüğü
 🕷	örümcek
 🕸	örümcek ağı
@@ -2600,7 +2600,7 @@ $textwords
 😬	dişlerini gösteren yüz
 😭	avaz avaz ağlayan yüz
 😮	ağzı açık yüz
-😮‍💨	nefes veren yüz
+😮💨	nefes veren yüz
 😯	şaşkın yüz
 😰	terli ve endişeli yüz
 😱	korkuyla çığlık atan yüz
@@ -2608,9 +2608,9 @@ $textwords
 😳	kızarmış ve şaşkın yüz
 😴	uyuyan yüz
 😵	sersemlemiş yüz
-😵‍💫	sarmal gözlü yüz
+😵💫	sarmal gözlü yüz
 😶	ağzı olmayan yüz
-😶‍🌫	bulutlardaki yüz
+😶🌫	bulutlardaki yüz
 😷	maskeli yüz
 😸	gülen gözlerle sırıtan kedi
 😹	sevinç gözyaşları döken kedi
@@ -2623,85 +2623,85 @@ $textwords
 🙀	korkuyla bağıran kedi
 🙁	biraz asık surat
 🙂	hafifçe gülümseyen yüz
-🙂‍↔	yatay olarak sallanan yüz
-🙂‍↕	dikey olarak sallanan yüz
+🙂↔	yatay olarak sallanan yüz
+🙂↕	dikey olarak sallanan yüz
 🙃	ters yüz
 🙄	gözlerini deviren yüz
 🙅	hayır hareketi
-🙅‍♀	hayır hareketi yapan kadın
-🙅‍♂	hayır hareketi yapan erkek
+🙅♀	hayır hareketi yapan kadın
+🙅♂	hayır hareketi yapan erkek
 🙅🏻	hayır hareketi açık cilt tonu
-🙅🏻‍♀	hayır hareketi yapan kadın açık cilt tonu
-🙅🏻‍♂	hayır hareketi yapan erkek açık cilt tonu
+🙅🏻♀	hayır hareketi yapan kadın açık cilt tonu
+🙅🏻♂	hayır hareketi yapan erkek açık cilt tonu
 🙅🏼	hayır hareketi orta açık cilt tonu
-🙅🏼‍♀	hayır hareketi yapan kadın orta açık cilt tonu
-🙅🏼‍♂	hayır hareketi yapan erkek orta açık cilt tonu
+🙅🏼♀	hayır hareketi yapan kadın orta açık cilt tonu
+🙅🏼♂	hayır hareketi yapan erkek orta açık cilt tonu
 🙅🏽	hayır hareketi orta cilt tonu
-🙅🏽‍♀	hayır hareketi yapan kadın orta cilt tonu
-🙅🏽‍♂	hayır hareketi yapan erkek orta cilt tonu
+🙅🏽♀	hayır hareketi yapan kadın orta cilt tonu
+🙅🏽♂	hayır hareketi yapan erkek orta cilt tonu
 🙅🏾	hayır hareketi orta koyu cilt tonu
-🙅🏾‍♀	hayır hareketi yapan kadın orta koyu cilt tonu
-🙅🏾‍♂	hayır hareketi yapan erkek orta koyu cilt tonu
+🙅🏾♀	hayır hareketi yapan kadın orta koyu cilt tonu
+🙅🏾♂	hayır hareketi yapan erkek orta koyu cilt tonu
 🙅🏿	hayır hareketi koyu cilt tonu
-🙅🏿‍♀	hayır hareketi yapan kadın koyu cilt tonu
-🙅🏿‍♂	hayır hareketi yapan erkek koyu cilt tonu
+🙅🏿♀	hayır hareketi yapan kadın koyu cilt tonu
+🙅🏿♂	hayır hareketi yapan erkek koyu cilt tonu
 🙆	tamam hareketi
-🙆‍♀	tamam hareketi yapan kadın
-🙆‍♂	tamam hareketi yapan erkek
+🙆♀	tamam hareketi yapan kadın
+🙆♂	tamam hareketi yapan erkek
 🙆🏻	tamam hareketi açık cilt tonu
-🙆🏻‍♀	tamam hareketi yapan kadın açık cilt tonu
-🙆🏻‍♂	tamam hareketi yapan erkek açık cilt tonu
+🙆🏻♀	tamam hareketi yapan kadın açık cilt tonu
+🙆🏻♂	tamam hareketi yapan erkek açık cilt tonu
 🙆🏼	tamam hareketi orta açık cilt tonu
-🙆🏼‍♀	tamam hareketi yapan kadın orta açık cilt tonu
-🙆🏼‍♂	tamam hareketi yapan erkek orta açık cilt tonu
+🙆🏼♀	tamam hareketi yapan kadın orta açık cilt tonu
+🙆🏼♂	tamam hareketi yapan erkek orta açık cilt tonu
 🙆🏽	tamam hareketi orta cilt tonu
-🙆🏽‍♀	tamam hareketi yapan kadın orta cilt tonu
-🙆🏽‍♂	tamam hareketi yapan erkek orta cilt tonu
+🙆🏽♀	tamam hareketi yapan kadın orta cilt tonu
+🙆🏽♂	tamam hareketi yapan erkek orta cilt tonu
 🙆🏾	tamam hareketi orta koyu cilt tonu
-🙆🏾‍♀	tamam hareketi yapan kadın orta koyu cilt tonu
-🙆🏾‍♂	tamam hareketi yapan erkek orta koyu cilt tonu
+🙆🏾♀	tamam hareketi yapan kadın orta koyu cilt tonu
+🙆🏾♂	tamam hareketi yapan erkek orta koyu cilt tonu
 🙆🏿	tamam hareketi koyu cilt tonu
-🙆🏿‍♀	tamam hareketi yapan kadın koyu cilt tonu
-🙆🏿‍♂	tamam hareketi yapan erkek koyu cilt tonu
+🙆🏿♀	tamam hareketi yapan kadın koyu cilt tonu
+🙆🏿♂	tamam hareketi yapan erkek koyu cilt tonu
 🙇	başını öne eğme
-🙇‍♀	başını öne eğen kadın
-🙇‍♂	başını öne eğen erkek
+🙇♀	başını öne eğen kadın
+🙇♂	başını öne eğen erkek
 🙇🏻	başını öne eğme açık cilt tonu
-🙇🏻‍♀	başını öne eğen kadın açık cilt tonu
-🙇🏻‍♂	başını öne eğen erkek açık cilt tonu
+🙇🏻♀	başını öne eğen kadın açık cilt tonu
+🙇🏻♂	başını öne eğen erkek açık cilt tonu
 🙇🏼	başını öne eğme orta açık cilt tonu
-🙇🏼‍♀	başını öne eğen kadın orta açık cilt tonu
-🙇🏼‍♂	başını öne eğen erkek orta açık cilt tonu
+🙇🏼♀	başını öne eğen kadın orta açık cilt tonu
+🙇🏼♂	başını öne eğen erkek orta açık cilt tonu
 🙇🏽	başını öne eğme orta cilt tonu
-🙇🏽‍♀	başını öne eğen kadın orta cilt tonu
-🙇🏽‍♂	başını öne eğen erkek orta cilt tonu
+🙇🏽♀	başını öne eğen kadın orta cilt tonu
+🙇🏽♂	başını öne eğen erkek orta cilt tonu
 🙇🏾	başını öne eğme orta koyu cilt tonu
-🙇🏾‍♀	başını öne eğen kadın orta koyu cilt tonu
-🙇🏾‍♂	başını öne eğen erkek orta koyu cilt tonu
+🙇🏾♀	başını öne eğen kadın orta koyu cilt tonu
+🙇🏾♂	başını öne eğen erkek orta koyu cilt tonu
 🙇🏿	başını öne eğme koyu cilt tonu
-🙇🏿‍♀	başını öne eğen kadın koyu cilt tonu
-🙇🏿‍♂	başını öne eğen erkek koyu cilt tonu
+🙇🏿♀	başını öne eğen kadın koyu cilt tonu
+🙇🏿♂	başını öne eğen erkek koyu cilt tonu
 🙈	görmedim
 🙉	duymadım
 🙊	bilmiyorum
 🙋	elini kaldırma
-🙋‍♀	elini kaldıran kadın
-🙋‍♂	elini kaldıran erkek
+🙋♀	elini kaldıran kadın
+🙋♂	elini kaldıran erkek
 🙋🏻	elini kaldırma açık cilt tonu
-🙋🏻‍♀	elini kaldıran kadın açık cilt tonu
-🙋🏻‍♂	elini kaldıran erkek açık cilt tonu
+🙋🏻♀	elini kaldıran kadın açık cilt tonu
+🙋🏻♂	elini kaldıran erkek açık cilt tonu
 🙋🏼	elini kaldırma orta açık cilt tonu
-🙋🏼‍♀	elini kaldıran kadın orta açık cilt tonu
-🙋🏼‍♂	elini kaldıran erkek orta açık cilt tonu
+🙋🏼♀	elini kaldıran kadın orta açık cilt tonu
+🙋🏼♂	elini kaldıran erkek orta açık cilt tonu
 🙋🏽	elini kaldırma orta cilt tonu
-🙋🏽‍♀	elini kaldıran kadın orta cilt tonu
-🙋🏽‍♂	elini kaldıran erkek orta cilt tonu
+🙋🏽♀	elini kaldıran kadın orta cilt tonu
+🙋🏽♂	elini kaldıran erkek orta cilt tonu
 🙋🏾	elini kaldırma orta koyu cilt tonu
-🙋🏾‍♀	elini kaldıran kadın orta koyu cilt tonu
-🙋🏾‍♂	elini kaldıran erkek orta koyu cilt tonu
+🙋🏾♀	elini kaldıran kadın orta koyu cilt tonu
+🙋🏾♂	elini kaldıran erkek orta koyu cilt tonu
 🙋🏿	elini kaldırma koyu cilt tonu
-🙋🏿‍♀	elini kaldıran kadın koyu cilt tonu
-🙋🏿‍♂	elini kaldıran erkek koyu cilt tonu
+🙋🏿♀	elini kaldıran kadın koyu cilt tonu
+🙋🏿♂	elini kaldıran erkek koyu cilt tonu
 🙌	eller havaya
 🙌🏻	eller havaya açık cilt tonu
 🙌🏼	eller havaya orta açık cilt tonu
@@ -2709,41 +2709,41 @@ $textwords
 🙌🏾	eller havaya orta koyu cilt tonu
 🙌🏿	eller havaya koyu cilt tonu
 🙍	somurtma
-🙍‍♀	somurtan kadın
-🙍‍♂	somurtan erkek
+🙍♀	somurtan kadın
+🙍♂	somurtan erkek
 🙍🏻	somurtma açık cilt tonu
-🙍🏻‍♀	somurtan kadın açık cilt tonu
-🙍🏻‍♂	somurtan erkek açık cilt tonu
+🙍🏻♀	somurtan kadın açık cilt tonu
+🙍🏻♂	somurtan erkek açık cilt tonu
 🙍🏼	somurtma orta açık cilt tonu
-🙍🏼‍♀	somurtan kadın orta açık cilt tonu
-🙍🏼‍♂	somurtan erkek orta açık cilt tonu
+🙍🏼♀	somurtan kadın orta açık cilt tonu
+🙍🏼♂	somurtan erkek orta açık cilt tonu
 🙍🏽	somurtma orta cilt tonu
-🙍🏽‍♀	somurtan kadın orta cilt tonu
-🙍🏽‍♂	somurtan erkek orta cilt tonu
+🙍🏽♀	somurtan kadın orta cilt tonu
+🙍🏽♂	somurtan erkek orta cilt tonu
 🙍🏾	somurtma orta koyu cilt tonu
-🙍🏾‍♀	somurtan kadın orta koyu cilt tonu
-🙍🏾‍♂	somurtan erkek orta koyu cilt tonu
+🙍🏾♀	somurtan kadın orta koyu cilt tonu
+🙍🏾♂	somurtan erkek orta koyu cilt tonu
 🙍🏿	somurtma koyu cilt tonu
-🙍🏿‍♀	somurtan kadın koyu cilt tonu
-🙍🏿‍♂	somurtan erkek koyu cilt tonu
+🙍🏿♀	somurtan kadın koyu cilt tonu
+🙍🏿♂	somurtan erkek koyu cilt tonu
 🙎	darılma
-🙎‍♀	darılan kadın
-🙎‍♂	darılan erkek
+🙎♀	darılan kadın
+🙎♂	darılan erkek
 🙎🏻	darılma açık cilt tonu
-🙎🏻‍♀	darılan kadın açık cilt tonu
-🙎🏻‍♂	darılan erkek açık cilt tonu
+🙎🏻♀	darılan kadın açık cilt tonu
+🙎🏻♂	darılan erkek açık cilt tonu
 🙎🏼	darılma orta açık cilt tonu
-🙎🏼‍♀	darılan kadın orta açık cilt tonu
-🙎🏼‍♂	darılan erkek orta açık cilt tonu
+🙎🏼♀	darılan kadın orta açık cilt tonu
+🙎🏼♂	darılan erkek orta açık cilt tonu
 🙎🏽	darılma orta cilt tonu
-🙎🏽‍♀	darılan kadın orta cilt tonu
-🙎🏽‍♂	darılan erkek orta cilt tonu
+🙎🏽♀	darılan kadın orta cilt tonu
+🙎🏽♂	darılan erkek orta cilt tonu
 🙎🏾	darılma orta koyu cilt tonu
-🙎🏾‍♀	darılan kadın orta koyu cilt tonu
-🙎🏾‍♂	darılan erkek orta koyu cilt tonu
+🙎🏾♀	darılan kadın orta koyu cilt tonu
+🙎🏾♂	darılan erkek orta koyu cilt tonu
 🙎🏿	darılma koyu cilt tonu
-🙎🏿‍♀	darılan kadın koyu cilt tonu
-🙎🏿‍♂	darılan erkek koyu cilt tonu
+🙎🏿♀	darılan kadın koyu cilt tonu
+🙎🏿♂	darılan erkek koyu cilt tonu
 🙏	birleşen eller
 🙏🏻	birleşen eller açık cilt tonu
 🙏🏼	birleşen eller orta açık cilt tonu
@@ -2786,23 +2786,23 @@ $textwords
 🚡	teleferik
 🚢	gemi
 🚣	sandalda kürek çeken kişi
-🚣‍♀	sandalda kürek çeken kadın
-🚣‍♂	sandalda kürek çeken erkek
+🚣♀	sandalda kürek çeken kadın
+🚣♂	sandalda kürek çeken erkek
 🚣🏻	sandalda kürek çeken kişi açık cilt tonu
-🚣🏻‍♀	sandalda kürek çeken kadın açık cilt tonu
-🚣🏻‍♂	sandalda kürek çeken erkek açık cilt tonu
+🚣🏻♀	sandalda kürek çeken kadın açık cilt tonu
+🚣🏻♂	sandalda kürek çeken erkek açık cilt tonu
 🚣🏼	sandalda kürek çeken kişi orta açık cilt tonu
-🚣🏼‍♀	sandalda kürek çeken kadın orta açık cilt tonu
-🚣🏼‍♂	sandalda kürek çeken erkek orta açık cilt tonu
+🚣🏼♀	sandalda kürek çeken kadın orta açık cilt tonu
+🚣🏼♂	sandalda kürek çeken erkek orta açık cilt tonu
 🚣🏽	sandalda kürek çeken kişi orta cilt tonu
-🚣🏽‍♀	sandalda kürek çeken kadın orta cilt tonu
-🚣🏽‍♂	sandalda kürek çeken erkek orta cilt tonu
+🚣🏽♀	sandalda kürek çeken kadın orta cilt tonu
+🚣🏽♂	sandalda kürek çeken erkek orta cilt tonu
 🚣🏾	sandalda kürek çeken kişi orta koyu cilt tonu
-🚣🏾‍♀	sandalda kürek çeken kadın orta koyu cilt tonu
-🚣🏾‍♂	sandalda kürek çeken erkek orta koyu cilt tonu
+🚣🏾♀	sandalda kürek çeken kadın orta koyu cilt tonu
+🚣🏾♂	sandalda kürek çeken erkek orta koyu cilt tonu
 🚣🏿	sandalda kürek çeken kişi koyu cilt tonu
-🚣🏿‍♀	sandalda kürek çeken kadın koyu cilt tonu
-🚣🏿‍♂	sandalda kürek çeken erkek koyu cilt tonu
+🚣🏿♀	sandalda kürek çeken kadın koyu cilt tonu
+🚣🏿♂	sandalda kürek çeken erkek koyu cilt tonu
 🚤	sürat teknesi
 🚥	yatay trafik ışıkları
 🚦	dikey trafik ışıkları
@@ -2820,77 +2820,77 @@ $textwords
 🚲	bisiklet
 🚳	bisiklet yasak
 🚴	bisiklet süren kişi
-🚴‍♀	bisiklet süren kadın
-🚴‍♂	bisiklet süren erkek
+🚴♀	bisiklet süren kadın
+🚴♂	bisiklet süren erkek
 🚴🏻	bisiklet süren kişi açık cilt tonu
-🚴🏻‍♀	bisiklet süren kadın açık cilt tonu
-🚴🏻‍♂	bisiklet süren erkek açık cilt tonu
+🚴🏻♀	bisiklet süren kadın açık cilt tonu
+🚴🏻♂	bisiklet süren erkek açık cilt tonu
 🚴🏼	bisiklet süren kişi orta açık cilt tonu
-🚴🏼‍♀	bisiklet süren kadın orta açık cilt tonu
-🚴🏼‍♂	bisiklet süren erkek orta açık cilt tonu
+🚴🏼♀	bisiklet süren kadın orta açık cilt tonu
+🚴🏼♂	bisiklet süren erkek orta açık cilt tonu
 🚴🏽	bisiklet süren kişi orta cilt tonu
-🚴🏽‍♀	bisiklet süren kadın orta cilt tonu
-🚴🏽‍♂	bisiklet süren erkek orta cilt tonu
+🚴🏽♀	bisiklet süren kadın orta cilt tonu
+🚴🏽♂	bisiklet süren erkek orta cilt tonu
 🚴🏾	bisiklet süren kişi orta koyu cilt tonu
-🚴🏾‍♀	bisiklet süren kadın orta koyu cilt tonu
-🚴🏾‍♂	bisiklet süren erkek orta koyu cilt tonu
+🚴🏾♀	bisiklet süren kadın orta koyu cilt tonu
+🚴🏾♂	bisiklet süren erkek orta koyu cilt tonu
 🚴🏿	bisiklet süren kişi koyu cilt tonu
-🚴🏿‍♀	bisiklet süren kadın koyu cilt tonu
-🚴🏿‍♂	bisiklet süren erkek koyu cilt tonu
+🚴🏿♀	bisiklet süren kadın koyu cilt tonu
+🚴🏿♂	bisiklet süren erkek koyu cilt tonu
 🚵	dağ bisikletçisi
-🚵‍♀	dağ bisikleti süren kadın
-🚵‍♂	dağ bisikleti süren erkek
+🚵♀	dağ bisikleti süren kadın
+🚵♂	dağ bisikleti süren erkek
 🚵🏻	dağ bisikletçisi açık cilt tonu
-🚵🏻‍♀	dağ bisikleti süren kadın açık cilt tonu
-🚵🏻‍♂	dağ bisikleti süren erkek açık cilt tonu
+🚵🏻♀	dağ bisikleti süren kadın açık cilt tonu
+🚵🏻♂	dağ bisikleti süren erkek açık cilt tonu
 🚵🏼	dağ bisikletçisi orta açık cilt tonu
-🚵🏼‍♀	dağ bisikleti süren kadın orta açık cilt tonu
-🚵🏼‍♂	dağ bisikleti süren erkek orta açık cilt tonu
+🚵🏼♀	dağ bisikleti süren kadın orta açık cilt tonu
+🚵🏼♂	dağ bisikleti süren erkek orta açık cilt tonu
 🚵🏽	dağ bisikletçisi orta cilt tonu
-🚵🏽‍♀	dağ bisikleti süren kadın orta cilt tonu
-🚵🏽‍♂	dağ bisikleti süren erkek orta cilt tonu
+🚵🏽♀	dağ bisikleti süren kadın orta cilt tonu
+🚵🏽♂	dağ bisikleti süren erkek orta cilt tonu
 🚵🏾	dağ bisikletçisi orta koyu cilt tonu
-🚵🏾‍♀	dağ bisikleti süren kadın orta koyu cilt tonu
-🚵🏾‍♂	dağ bisikleti süren erkek orta koyu cilt tonu
+🚵🏾♀	dağ bisikleti süren kadın orta koyu cilt tonu
+🚵🏾♂	dağ bisikleti süren erkek orta koyu cilt tonu
 🚵🏿	dağ bisikletçisi koyu cilt tonu
-🚵🏿‍♀	dağ bisikleti süren kadın koyu cilt tonu
-🚵🏿‍♂	dağ bisikleti süren erkek koyu cilt tonu
+🚵🏿♀	dağ bisikleti süren kadın koyu cilt tonu
+🚵🏿♂	dağ bisikleti süren erkek koyu cilt tonu
 🚶	yürüyen kişi
-🚶‍➡	yürüyen kişi sağa dönük
-🚶‍♀	yürüyen kadın
-🚶‍♀‍➡	yürüyen kadın sağa dönük
-🚶‍♂	yürüyen erkek
-🚶‍♂‍➡	yürüyen erkek sağa dönük
+🚶➡	yürüyen kişi sağa dönük
+🚶♀	yürüyen kadın
+🚶♀➡	yürüyen kadın sağa dönük
+🚶♂	yürüyen erkek
+🚶♂➡	yürüyen erkek sağa dönük
 🚶🏻	yürüyen kişi açık cilt tonu
-🚶🏻‍➡	yürüyen kişi açık cilt tonu sağa dönük
-🚶🏻‍♀	yürüyen kadın açık cilt tonu
-🚶🏻‍♀‍➡	yürüyen kadın açık cilt tonu sağa dönük
-🚶🏻‍♂	yürüyen erkek açık cilt tonu
-🚶🏻‍♂‍➡	yürüyen erkek açık cilt tonu sağa dönük
+🚶🏻➡	yürüyen kişi açık cilt tonu sağa dönük
+🚶🏻♀	yürüyen kadın açık cilt tonu
+🚶🏻♀➡	yürüyen kadın açık cilt tonu sağa dönük
+🚶🏻♂	yürüyen erkek açık cilt tonu
+🚶🏻♂➡	yürüyen erkek açık cilt tonu sağa dönük
 🚶🏼	yürüyen kişi orta açık cilt tonu
-🚶🏼‍➡	yürüyen kişi orta açık cilt tonu sağa dönük
-🚶🏼‍♀	yürüyen kadın orta açık cilt tonu
-🚶🏼‍♀‍➡	yürüyen kadın orta açık cilt tonu sağa dönük
-🚶🏼‍♂	yürüyen erkek orta açık cilt tonu
-🚶🏼‍♂‍➡	yürüyen erkek orta açık cilt tonu sağa dönük
+🚶🏼➡	yürüyen kişi orta açık cilt tonu sağa dönük
+🚶🏼♀	yürüyen kadın orta açık cilt tonu
+🚶🏼♀➡	yürüyen kadın orta açık cilt tonu sağa dönük
+🚶🏼♂	yürüyen erkek orta açık cilt tonu
+🚶🏼♂➡	yürüyen erkek orta açık cilt tonu sağa dönük
 🚶🏽	yürüyen kişi orta cilt tonu
-🚶🏽‍➡	yürüyen kişi orta cilt tonu sağa dönük
-🚶🏽‍♀	yürüyen kadın orta cilt tonu
-🚶🏽‍♀‍➡	yürüyen kadın orta cilt tonu sağa dönük
-🚶🏽‍♂	yürüyen erkek orta cilt tonu
-🚶🏽‍♂‍➡	yürüyen erkek orta cilt tonu sağa dönük
+🚶🏽➡	yürüyen kişi orta cilt tonu sağa dönük
+🚶🏽♀	yürüyen kadın orta cilt tonu
+🚶🏽♀➡	yürüyen kadın orta cilt tonu sağa dönük
+🚶🏽♂	yürüyen erkek orta cilt tonu
+🚶🏽♂➡	yürüyen erkek orta cilt tonu sağa dönük
 🚶🏾	yürüyen kişi orta koyu cilt tonu
-🚶🏾‍➡	yürüyen kişi orta koyu cilt tonu sağa dönük
-🚶🏾‍♀	yürüyen kadın orta koyu cilt tonu
-🚶🏾‍♀‍➡	yürüyen kadın orta koyu cilt tonu sağa dönük
-🚶🏾‍♂	yürüyen erkek orta koyu cilt tonu
-🚶🏾‍♂‍➡	yürüyen erkek orta koyu cilt tonu sağa dönük
+🚶🏾➡	yürüyen kişi orta koyu cilt tonu sağa dönük
+🚶🏾♀	yürüyen kadın orta koyu cilt tonu
+🚶🏾♀➡	yürüyen kadın orta koyu cilt tonu sağa dönük
+🚶🏾♂	yürüyen erkek orta koyu cilt tonu
+🚶🏾♂➡	yürüyen erkek orta koyu cilt tonu sağa dönük
 🚶🏿	yürüyen kişi koyu cilt tonu
-🚶🏿‍➡	yürüyen kişi koyu cilt tonu sağa dönük
-🚶🏿‍♀	yürüyen kadın koyu cilt tonu
-🚶🏿‍♀‍➡	yürüyen kadın koyu cilt tonu sağa dönük
-🚶🏿‍♂	yürüyen erkek koyu cilt tonu
-🚶🏿‍♂‍➡	yürüyen erkek koyu cilt tonu sağa dönük
+🚶🏿➡	yürüyen kişi koyu cilt tonu sağa dönük
+🚶🏿♀	yürüyen kadın koyu cilt tonu
+🚶🏿♀➡	yürüyen kadın koyu cilt tonu sağa dönük
+🚶🏿♂	yürüyen erkek koyu cilt tonu
+🚶🏿♂➡	yürüyen erkek koyu cilt tonu sağa dönük
 🚷	yayalara yasak
 🚸	karşıya geçen çocuklar
 🚹	erkekler tuvaleti
@@ -3043,23 +3043,23 @@ $textwords
 🤤	salya akıtan yüz
 🤥	yalan söyleyen yüz
 🤦	yüzünü eliyle kapama
-🤦‍♀	eliyle yüzünü kapatan kadın
-🤦‍♂	eliyle yüzünü kapatan erkek
+🤦♀	eliyle yüzünü kapatan kadın
+🤦♂	eliyle yüzünü kapatan erkek
 🤦🏻	yüzünü eliyle kapama açık cilt tonu
-🤦🏻‍♀	eliyle yüzünü kapatan kadın açık cilt tonu
-🤦🏻‍♂	eliyle yüzünü kapatan erkek açık cilt tonu
+🤦🏻♀	eliyle yüzünü kapatan kadın açık cilt tonu
+🤦🏻♂	eliyle yüzünü kapatan erkek açık cilt tonu
 🤦🏼	yüzünü eliyle kapama orta açık cilt tonu
-🤦🏼‍♀	eliyle yüzünü kapatan kadın orta açık cilt tonu
-🤦🏼‍♂	eliyle yüzünü kapatan erkek orta açık cilt tonu
+🤦🏼♀	eliyle yüzünü kapatan kadın orta açık cilt tonu
+🤦🏼♂	eliyle yüzünü kapatan erkek orta açık cilt tonu
 🤦🏽	yüzünü eliyle kapama orta cilt tonu
-🤦🏽‍♀	eliyle yüzünü kapatan kadın orta cilt tonu
-🤦🏽‍♂	eliyle yüzünü kapatan erkek orta cilt tonu
+🤦🏽♀	eliyle yüzünü kapatan kadın orta cilt tonu
+🤦🏽♂	eliyle yüzünü kapatan erkek orta cilt tonu
 🤦🏾	yüzünü eliyle kapama orta koyu cilt tonu
-🤦🏾‍♀	eliyle yüzünü kapatan kadın orta koyu cilt tonu
-🤦🏾‍♂	eliyle yüzünü kapatan erkek orta koyu cilt tonu
+🤦🏾♀	eliyle yüzünü kapatan kadın orta koyu cilt tonu
+🤦🏾♂	eliyle yüzünü kapatan erkek orta koyu cilt tonu
 🤦🏿	yüzünü eliyle kapama koyu cilt tonu
-🤦🏿‍♀	eliyle yüzünü kapatan kadın koyu cilt tonu
-🤦🏿‍♂	eliyle yüzünü kapatan erkek koyu cilt tonu
+🤦🏿♀	eliyle yüzünü kapatan kadın koyu cilt tonu
+🤦🏿♂	eliyle yüzünü kapatan erkek koyu cilt tonu
 🤧	hapşıran yüz
 🤨	tek kaşı çatık yüz
 🤩	yıldız çarpmış
@@ -3100,23 +3100,23 @@ $textwords
 🤴🏾	prens orta koyu cilt tonu
 🤴🏿	prens koyu cilt tonu
 🤵	smokinli kişi
-🤵‍♀	smokinli kadın
-🤵‍♂	smokinli erkek
+🤵♀	smokinli kadın
+🤵♂	smokinli erkek
 🤵🏻	smokinli kişi açık cilt tonu
-🤵🏻‍♀	smokinli kadın açık cilt tonu
-🤵🏻‍♂	smokinli erkek açık cilt tonu
+🤵🏻♀	smokinli kadın açık cilt tonu
+🤵🏻♂	smokinli erkek açık cilt tonu
 🤵🏼	smokinli kişi orta açık cilt tonu
-🤵🏼‍♀	smokinli kadın orta açık cilt tonu
-🤵🏼‍♂	smokinli erkek orta açık cilt tonu
+🤵🏼♀	smokinli kadın orta açık cilt tonu
+🤵🏼♂	smokinli erkek orta açık cilt tonu
 🤵🏽	smokinli kişi orta cilt tonu
-🤵🏽‍♀	smokinli kadın orta cilt tonu
-🤵🏽‍♂	smokinli erkek orta cilt tonu
+🤵🏽♀	smokinli kadın orta cilt tonu
+🤵🏽♂	smokinli erkek orta cilt tonu
 🤵🏾	smokinli kişi orta koyu cilt tonu
-🤵🏾‍♀	smokinli kadın orta koyu cilt tonu
-🤵🏾‍♂	smokinli erkek orta koyu cilt tonu
+🤵🏾♀	smokinli kadın orta koyu cilt tonu
+🤵🏾♂	smokinli erkek orta koyu cilt tonu
 🤵🏿	smokinli kişi koyu cilt tonu
-🤵🏿‍♀	smokinli kadın koyu cilt tonu
-🤵🏿‍♂	smokinli erkek koyu cilt tonu
+🤵🏿♀	smokinli kadın koyu cilt tonu
+🤵🏿♂	smokinli erkek koyu cilt tonu
 🤶	Noel Anne
 🤶🏻	Noel Anne açık cilt tonu
 🤶🏼	Noel Anne orta açık cilt tonu
@@ -3124,114 +3124,114 @@ $textwords
 🤶🏾	Noel Anne orta koyu cilt tonu
 🤶🏿	Noel Anne koyu cilt tonu
 🤷	omuz silkme
-🤷‍♀	omuz silken kadın
-🤷‍♂	omuz silken erkek
+🤷♀	omuz silken kadın
+🤷♂	omuz silken erkek
 🤷🏻	omuz silkme açık cilt tonu
-🤷🏻‍♀	omuz silken kadın açık cilt tonu
-🤷🏻‍♂	omuz silken erkek açık cilt tonu
+🤷🏻♀	omuz silken kadın açık cilt tonu
+🤷🏻♂	omuz silken erkek açık cilt tonu
 🤷🏼	omuz silkme orta açık cilt tonu
-🤷🏼‍♀	omuz silken kadın orta açık cilt tonu
-🤷🏼‍♂	omuz silken erkek orta açık cilt tonu
+🤷🏼♀	omuz silken kadın orta açık cilt tonu
+🤷🏼♂	omuz silken erkek orta açık cilt tonu
 🤷🏽	omuz silkme orta cilt tonu
-🤷🏽‍♀	omuz silken kadın orta cilt tonu
-🤷🏽‍♂	omuz silken erkek orta cilt tonu
+🤷🏽♀	omuz silken kadın orta cilt tonu
+🤷🏽♂	omuz silken erkek orta cilt tonu
 🤷🏾	omuz silkme orta koyu cilt tonu
-🤷🏾‍♀	omuz silken kadın orta koyu cilt tonu
-🤷🏾‍♂	omuz silken erkek orta koyu cilt tonu
+🤷🏾♀	omuz silken kadın orta koyu cilt tonu
+🤷🏾♂	omuz silken erkek orta koyu cilt tonu
 🤷🏿	omuz silkme koyu cilt tonu
-🤷🏿‍♀	omuz silken kadın koyu cilt tonu
-🤷🏿‍♂	omuz silken erkek koyu cilt tonu
+🤷🏿♀	omuz silken kadın koyu cilt tonu
+🤷🏿♂	omuz silken erkek koyu cilt tonu
 🤸	perende atan kişi
-🤸‍♀	perende atan kadın
-🤸‍♂	perende atan erkek
+🤸♀	perende atan kadın
+🤸♂	perende atan erkek
 🤸🏻	perende atan kişi açık cilt tonu
-🤸🏻‍♀	perende atan kadın açık cilt tonu
-🤸🏻‍♂	perende atan erkek açık cilt tonu
+🤸🏻♀	perende atan kadın açık cilt tonu
+🤸🏻♂	perende atan erkek açık cilt tonu
 🤸🏼	perende atan kişi orta açık cilt tonu
-🤸🏼‍♀	perende atan kadın orta açık cilt tonu
-🤸🏼‍♂	perende atan erkek orta açık cilt tonu
+🤸🏼♀	perende atan kadın orta açık cilt tonu
+🤸🏼♂	perende atan erkek orta açık cilt tonu
 🤸🏽	perende atan kişi orta cilt tonu
-🤸🏽‍♀	perende atan kadın orta cilt tonu
-🤸🏽‍♂	perende atan erkek orta cilt tonu
+🤸🏽♀	perende atan kadın orta cilt tonu
+🤸🏽♂	perende atan erkek orta cilt tonu
 🤸🏾	perende atan kişi orta koyu cilt tonu
-🤸🏾‍♀	perende atan kadın orta koyu cilt tonu
-🤸🏾‍♂	perende atan erkek orta koyu cilt tonu
+🤸🏾♀	perende atan kadın orta koyu cilt tonu
+🤸🏾♂	perende atan erkek orta koyu cilt tonu
 🤸🏿	perende atan kişi koyu cilt tonu
-🤸🏿‍♀	perende atan kadın koyu cilt tonu
-🤸🏿‍♂	perende atan erkek koyu cilt tonu
+🤸🏿♀	perende atan kadın koyu cilt tonu
+🤸🏿♂	perende atan erkek koyu cilt tonu
 🤹	jonglör
-🤹‍♀	jonglör kadın
-🤹‍♂	jonglör erkek
+🤹♀	jonglör kadın
+🤹♂	jonglör erkek
 🤹🏻	jonglör açık cilt tonu
-🤹🏻‍♀	jonglör kadın açık cilt tonu
-🤹🏻‍♂	jonglör erkek açık cilt tonu
+🤹🏻♀	jonglör kadın açık cilt tonu
+🤹🏻♂	jonglör erkek açık cilt tonu
 🤹🏼	jonglör orta açık cilt tonu
-🤹🏼‍♀	jonglör kadın orta açık cilt tonu
-🤹🏼‍♂	jonglör erkek orta açık cilt tonu
+🤹🏼♀	jonglör kadın orta açık cilt tonu
+🤹🏼♂	jonglör erkek orta açık cilt tonu
 🤹🏽	jonglör orta cilt tonu
-🤹🏽‍♀	jonglör kadın orta cilt tonu
-🤹🏽‍♂	jonglör erkek orta cilt tonu
+🤹🏽♀	jonglör kadın orta cilt tonu
+🤹🏽♂	jonglör erkek orta cilt tonu
 🤹🏾	jonglör orta koyu cilt tonu
-🤹🏾‍♀	jonglör kadın orta koyu cilt tonu
-🤹🏾‍♂	jonglör erkek orta koyu cilt tonu
+🤹🏾♀	jonglör kadın orta koyu cilt tonu
+🤹🏾♂	jonglör erkek orta koyu cilt tonu
 🤹🏿	jonglör koyu cilt tonu
-🤹🏿‍♀	jonglör kadın koyu cilt tonu
-🤹🏿‍♂	jonglör erkek koyu cilt tonu
+🤹🏿♀	jonglör kadın koyu cilt tonu
+🤹🏿♂	jonglör erkek koyu cilt tonu
 🤺	eskrimci
 🤼	güreşen kişiler
-🤼‍♀	güreş yapan kadın
-🤼‍♂	güreş yapan erkek
+🤼♀	güreş yapan kadın
+🤼♂	güreş yapan erkek
 🤼🏻	güreşen kişiler açık cilt tonu
-🤼🏻‍♀	güreş yapan kadın açık cilt tonu
-🤼🏻‍♂	güreş yapan erkek açık cilt tonu
+🤼🏻♀	güreş yapan kadın açık cilt tonu
+🤼🏻♂	güreş yapan erkek açık cilt tonu
 🤼🏼	güreşen kişiler orta açık cilt tonu
-🤼🏼‍♀	güreş yapan kadın orta açık cilt tonu
-🤼🏼‍♂	güreş yapan erkek orta açık cilt tonu
+🤼🏼♀	güreş yapan kadın orta açık cilt tonu
+🤼🏼♂	güreş yapan erkek orta açık cilt tonu
 🤼🏽	güreşen kişiler orta cilt tonu
-🤼🏽‍♀	güreş yapan kadın orta cilt tonu
-🤼🏽‍♂	güreş yapan erkek orta cilt tonu
+🤼🏽♀	güreş yapan kadın orta cilt tonu
+🤼🏽♂	güreş yapan erkek orta cilt tonu
 🤼🏾	güreşen kişiler orta koyu cilt tonu
-🤼🏾‍♀	güreş yapan kadın orta koyu cilt tonu
-🤼🏾‍♂	güreş yapan erkek orta koyu cilt tonu
+🤼🏾♀	güreş yapan kadın orta koyu cilt tonu
+🤼🏾♂	güreş yapan erkek orta koyu cilt tonu
 🤼🏿	güreşen kişiler koyu cilt tonu
-🤼🏿‍♀	güreş yapan kadın koyu cilt tonu
-🤼🏿‍♂	güreş yapan erkek koyu cilt tonu
+🤼🏿♀	güreş yapan kadın koyu cilt tonu
+🤼🏿♂	güreş yapan erkek koyu cilt tonu
 🤽	su topu
-🤽‍♀	su topu oynayan kadın
-🤽‍♂	su topu oynayan erkek
+🤽♀	su topu oynayan kadın
+🤽♂	su topu oynayan erkek
 🤽🏻	su topu açık cilt tonu
-🤽🏻‍♀	su topu oynayan kadın açık cilt tonu
-🤽🏻‍♂	su topu oynayan erkek açık cilt tonu
+🤽🏻♀	su topu oynayan kadın açık cilt tonu
+🤽🏻♂	su topu oynayan erkek açık cilt tonu
 🤽🏼	su topu orta açık cilt tonu
-🤽🏼‍♀	su topu oynayan kadın orta açık cilt tonu
-🤽🏼‍♂	su topu oynayan erkek orta açık cilt tonu
+🤽🏼♀	su topu oynayan kadın orta açık cilt tonu
+🤽🏼♂	su topu oynayan erkek orta açık cilt tonu
 🤽🏽	su topu orta cilt tonu
-🤽🏽‍♀	su topu oynayan kadın orta cilt tonu
-🤽🏽‍♂	su topu oynayan erkek orta cilt tonu
+🤽🏽♀	su topu oynayan kadın orta cilt tonu
+🤽🏽♂	su topu oynayan erkek orta cilt tonu
 🤽🏾	su topu orta koyu cilt tonu
-🤽🏾‍♀	su topu oynayan kadın orta koyu cilt tonu
-🤽🏾‍♂	su topu oynayan erkek orta koyu cilt tonu
+🤽🏾♀	su topu oynayan kadın orta koyu cilt tonu
+🤽🏾♂	su topu oynayan erkek orta koyu cilt tonu
 🤽🏿	su topu koyu cilt tonu
-🤽🏿‍♀	su topu oynayan kadın koyu cilt tonu
-🤽🏿‍♂	su topu oynayan erkek koyu cilt tonu
+🤽🏿♀	su topu oynayan kadın koyu cilt tonu
+🤽🏿♂	su topu oynayan erkek koyu cilt tonu
 🤾	hentbol
-🤾‍♀	hentbol oynayan kadın
-🤾‍♂	hentbol oynayan erkek
+🤾♀	hentbol oynayan kadın
+🤾♂	hentbol oynayan erkek
 🤾🏻	hentbol açık cilt tonu
-🤾🏻‍♀	hentbol oynayan kadın açık cilt tonu
-🤾🏻‍♂	hentbol oynayan erkek açık cilt tonu
+🤾🏻♀	hentbol oynayan kadın açık cilt tonu
+🤾🏻♂	hentbol oynayan erkek açık cilt tonu
 🤾🏼	hentbol orta açık cilt tonu
-🤾🏼‍♀	hentbol oynayan kadın orta açık cilt tonu
-🤾🏼‍♂	hentbol oynayan erkek orta açık cilt tonu
+🤾🏼♀	hentbol oynayan kadın orta açık cilt tonu
+🤾🏼♂	hentbol oynayan erkek orta açık cilt tonu
 🤾🏽	hentbol orta cilt tonu
-🤾🏽‍♀	hentbol oynayan kadın orta cilt tonu
-🤾🏽‍♂	hentbol oynayan erkek orta cilt tonu
+🤾🏽♀	hentbol oynayan kadın orta cilt tonu
+🤾🏽♂	hentbol oynayan erkek orta cilt tonu
 🤾🏾	hentbol orta koyu cilt tonu
-🤾🏾‍♀	hentbol oynayan kadın orta koyu cilt tonu
-🤾🏾‍♂	hentbol oynayan erkek orta koyu cilt tonu
+🤾🏾♀	hentbol oynayan kadın orta koyu cilt tonu
+🤾🏾♂	hentbol oynayan erkek orta koyu cilt tonu
 🤾🏿	hentbol koyu cilt tonu
-🤾🏿‍♀	hentbol oynayan kadın koyu cilt tonu
-🤾🏿‍♂	hentbol oynayan erkek koyu cilt tonu
+🤾🏿♀	hentbol oynayan kadın koyu cilt tonu
+🤾🏿♂	hentbol oynayan erkek koyu cilt tonu
 🤿	dalgıç maskesi
 🥀	solmuş çiçek
 🥁	davul
@@ -3368,41 +3368,41 @@ $textwords
 🦶🏿	ayak koyu cilt tonu
 🦷	diş
 🦸	süper kahraman
-🦸‍♀	kadın süper kahraman
-🦸‍♂	erkek süper kahraman
+🦸♀	kadın süper kahraman
+🦸♂	erkek süper kahraman
 🦸🏻	süper kahraman açık cilt tonu
-🦸🏻‍♀	kadın süper kahraman açık cilt tonu
-🦸🏻‍♂	erkek süper kahraman açık cilt tonu
+🦸🏻♀	kadın süper kahraman açık cilt tonu
+🦸🏻♂	erkek süper kahraman açık cilt tonu
 🦸🏼	süper kahraman orta açık cilt tonu
-🦸🏼‍♀	kadın süper kahraman orta açık cilt tonu
-🦸🏼‍♂	erkek süper kahraman orta açık cilt tonu
+🦸🏼♀	kadın süper kahraman orta açık cilt tonu
+🦸🏼♂	erkek süper kahraman orta açık cilt tonu
 🦸🏽	süper kahraman orta cilt tonu
-🦸🏽‍♀	kadın süper kahraman orta cilt tonu
-🦸🏽‍♂	erkek süper kahraman orta cilt tonu
+🦸🏽♀	kadın süper kahraman orta cilt tonu
+🦸🏽♂	erkek süper kahraman orta cilt tonu
 🦸🏾	süper kahraman orta koyu cilt tonu
-🦸🏾‍♀	kadın süper kahraman orta koyu cilt tonu
-🦸🏾‍♂	erkek süper kahraman orta koyu cilt tonu
+🦸🏾♀	kadın süper kahraman orta koyu cilt tonu
+🦸🏾♂	erkek süper kahraman orta koyu cilt tonu
 🦸🏿	süper kahraman koyu cilt tonu
-🦸🏿‍♀	kadın süper kahraman koyu cilt tonu
-🦸🏿‍♂	erkek süper kahraman koyu cilt tonu
+🦸🏿♀	kadın süper kahraman koyu cilt tonu
+🦸🏿♂	erkek süper kahraman koyu cilt tonu
 🦹	süper kötü
-🦹‍♀	kadın süper kötü
-🦹‍♂	erkek süper kötü
+🦹♀	kadın süper kötü
+🦹♂	erkek süper kötü
 🦹🏻	süper kötü açık cilt tonu
-🦹🏻‍♀	kadın süper kötü açık cilt tonu
-🦹🏻‍♂	erkek süper kötü açık cilt tonu
+🦹🏻♀	kadın süper kötü açık cilt tonu
+🦹🏻♂	erkek süper kötü açık cilt tonu
 🦹🏼	süper kötü orta açık cilt tonu
-🦹🏼‍♀	kadın süper kötü orta açık cilt tonu
-🦹🏼‍♂	erkek süper kötü orta açık cilt tonu
+🦹🏼♀	kadın süper kötü orta açık cilt tonu
+🦹🏼♂	erkek süper kötü orta açık cilt tonu
 🦹🏽	süper kötü orta cilt tonu
-🦹🏽‍♀	kadın süper kötü orta cilt tonu
-🦹🏽‍♂	erkek süper kötü orta cilt tonu
+🦹🏽♀	kadın süper kötü orta cilt tonu
+🦹🏽♂	erkek süper kötü orta cilt tonu
 🦹🏾	süper kötü orta koyu cilt tonu
-🦹🏾‍♀	kadın süper kötü orta koyu cilt tonu
-🦹🏾‍♂	erkek süper kötü orta koyu cilt tonu
+🦹🏾♀	kadın süper kötü orta koyu cilt tonu
+🦹🏾♂	erkek süper kötü orta koyu cilt tonu
 🦹🏿	süper kötü koyu cilt tonu
-🦹🏿‍♀	kadın süper kötü koyu cilt tonu
-🦹🏿‍♂	erkek süper kötü koyu cilt tonu
+🦹🏿♀	kadın süper kötü koyu cilt tonu
+🦹🏿♂	erkek süper kötü koyu cilt tonu
 🦺	güvenlik yeleği
 🦻	işitme cihazı olan kulak
 🦻🏻	işitme cihazı olan kulak açık cilt tonu
@@ -3428,368 +3428,368 @@ $textwords
 🧋	bubble tea
 🧌	trol
 🧍	ayakta duran kişi
-🧍‍♀	ayakta duran kadın
-🧍‍♂	ayakta duran erkek
+🧍♀	ayakta duran kadın
+🧍♂	ayakta duran erkek
 🧍🏻	ayakta duran kişi açık cilt tonu
-🧍🏻‍♀	ayakta duran kadın açık cilt tonu
-🧍🏻‍♂	ayakta duran erkek açık cilt tonu
+🧍🏻♀	ayakta duran kadın açık cilt tonu
+🧍🏻♂	ayakta duran erkek açık cilt tonu
 🧍🏼	ayakta duran kişi orta açık cilt tonu
-🧍🏼‍♀	ayakta duran kadın orta açık cilt tonu
-🧍🏼‍♂	ayakta duran erkek orta açık cilt tonu
+🧍🏼♀	ayakta duran kadın orta açık cilt tonu
+🧍🏼♂	ayakta duran erkek orta açık cilt tonu
 🧍🏽	ayakta duran kişi orta cilt tonu
-🧍🏽‍♀	ayakta duran kadın orta cilt tonu
-🧍🏽‍♂	ayakta duran erkek orta cilt tonu
+🧍🏽♀	ayakta duran kadın orta cilt tonu
+🧍🏽♂	ayakta duran erkek orta cilt tonu
 🧍🏾	ayakta duran kişi orta koyu cilt tonu
-🧍🏾‍♀	ayakta duran kadın orta koyu cilt tonu
-🧍🏾‍♂	ayakta duran erkek orta koyu cilt tonu
+🧍🏾♀	ayakta duran kadın orta koyu cilt tonu
+🧍🏾♂	ayakta duran erkek orta koyu cilt tonu
 🧍🏿	ayakta duran kişi koyu cilt tonu
-🧍🏿‍♀	ayakta duran kadın koyu cilt tonu
-🧍🏿‍♂	ayakta duran erkek koyu cilt tonu
+🧍🏿♀	ayakta duran kadın koyu cilt tonu
+🧍🏿♂	ayakta duran erkek koyu cilt tonu
 🧎	diz çöken kişi
-🧎‍➡	diz çöken kişi sağa dönük
-🧎‍♀	diz çöken kadın
-🧎‍♀‍➡	diz çöken kadın sağa dönük
-🧎‍♂	diz çöken erkek
-🧎‍♂‍➡	diz çöken erkek sağa dönük
+🧎➡	diz çöken kişi sağa dönük
+🧎♀	diz çöken kadın
+🧎♀➡	diz çöken kadın sağa dönük
+🧎♂	diz çöken erkek
+🧎♂➡	diz çöken erkek sağa dönük
 🧎🏻	diz çöken kişi açık cilt tonu
-🧎🏻‍➡	diz çöken kişi açık cilt tonu sağa dönük
-🧎🏻‍♀	diz çöken kadın açık cilt tonu
-🧎🏻‍♀‍➡	diz çöken kadın açık cilt tonu sağa dönük
-🧎🏻‍♂	diz çöken erkek açık cilt tonu
-🧎🏻‍♂‍➡	diz çöken erkek açık cilt tonu sağa dönük
+🧎🏻➡	diz çöken kişi açık cilt tonu sağa dönük
+🧎🏻♀	diz çöken kadın açık cilt tonu
+🧎🏻♀➡	diz çöken kadın açık cilt tonu sağa dönük
+🧎🏻♂	diz çöken erkek açık cilt tonu
+🧎🏻♂➡	diz çöken erkek açık cilt tonu sağa dönük
 🧎🏼	diz çöken kişi orta açık cilt tonu
-🧎🏼‍➡	diz çöken kişi orta açık cilt tonu sağa dönük
-🧎🏼‍♀	diz çöken kadın orta açık cilt tonu
-🧎🏼‍♀‍➡	diz çöken kadın orta açık cilt tonu sağa dönük
-🧎🏼‍♂	diz çöken erkek orta açık cilt tonu
-🧎🏼‍♂‍➡	diz çöken erkek orta açık cilt tonu sağa dönük
+🧎🏼➡	diz çöken kişi orta açık cilt tonu sağa dönük
+🧎🏼♀	diz çöken kadın orta açık cilt tonu
+🧎🏼♀➡	diz çöken kadın orta açık cilt tonu sağa dönük
+🧎🏼♂	diz çöken erkek orta açık cilt tonu
+🧎🏼♂➡	diz çöken erkek orta açık cilt tonu sağa dönük
 🧎🏽	diz çöken kişi orta cilt tonu
-🧎🏽‍➡	diz çöken kişi orta cilt tonu sağa dönük
-🧎🏽‍♀	diz çöken kadın orta cilt tonu
-🧎🏽‍♀‍➡	diz çöken kadın orta cilt tonu sağa dönük
-🧎🏽‍♂	diz çöken erkek orta cilt tonu
-🧎🏽‍♂‍➡	diz çöken erkek orta cilt tonu sağa dönük
+🧎🏽➡	diz çöken kişi orta cilt tonu sağa dönük
+🧎🏽♀	diz çöken kadın orta cilt tonu
+🧎🏽♀➡	diz çöken kadın orta cilt tonu sağa dönük
+🧎🏽♂	diz çöken erkek orta cilt tonu
+🧎🏽♂➡	diz çöken erkek orta cilt tonu sağa dönük
 🧎🏾	diz çöken kişi orta koyu cilt tonu
-🧎🏾‍➡	diz çöken kişi orta koyu cilt tonu sağa dönük
-🧎🏾‍♀	diz çöken kadın orta koyu cilt tonu
-🧎🏾‍♀‍➡	diz çöken kadın orta koyu cilt tonu sağa dönük
-🧎🏾‍♂	diz çöken erkek orta koyu cilt tonu
-🧎🏾‍♂‍➡	diz çöken erkek orta koyu cilt tonu sağa dönük
+🧎🏾➡	diz çöken kişi orta koyu cilt tonu sağa dönük
+🧎🏾♀	diz çöken kadın orta koyu cilt tonu
+🧎🏾♀➡	diz çöken kadın orta koyu cilt tonu sağa dönük
+🧎🏾♂	diz çöken erkek orta koyu cilt tonu
+🧎🏾♂➡	diz çöken erkek orta koyu cilt tonu sağa dönük
 🧎🏿	diz çöken kişi koyu cilt tonu
-🧎🏿‍➡	diz çöken kişi koyu cilt tonu sağa dönük
-🧎🏿‍♀	diz çöken kadın koyu cilt tonu
-🧎🏿‍♀‍➡	diz çöken kadın koyu cilt tonu sağa dönük
-🧎🏿‍♂	diz çöken erkek koyu cilt tonu
-🧎🏿‍♂‍➡	diz çöken erkek koyu cilt tonu sağa dönük
+🧎🏿➡	diz çöken kişi koyu cilt tonu sağa dönük
+🧎🏿♀	diz çöken kadın koyu cilt tonu
+🧎🏿♀➡	diz çöken kadın koyu cilt tonu sağa dönük
+🧎🏿♂	diz çöken erkek koyu cilt tonu
+🧎🏿♂➡	diz çöken erkek koyu cilt tonu sağa dönük
 🧏	işitme engelli kişi
-🧏‍♀	işitme engelli kadın
-🧏‍♂	işitme engelli erkek
+🧏♀	işitme engelli kadın
+🧏♂	işitme engelli erkek
 🧏🏻	işitme engelli kişi açık cilt tonu
-🧏🏻‍♀	işitme engelli kadın açık cilt tonu
-🧏🏻‍♂	işitme engelli erkek açık cilt tonu
+🧏🏻♀	işitme engelli kadın açık cilt tonu
+🧏🏻♂	işitme engelli erkek açık cilt tonu
 🧏🏼	işitme engelli kişi orta açık cilt tonu
-🧏🏼‍♀	işitme engelli kadın orta açık cilt tonu
-🧏🏼‍♂	işitme engelli erkek orta açık cilt tonu
+🧏🏼♀	işitme engelli kadın orta açık cilt tonu
+🧏🏼♂	işitme engelli erkek orta açık cilt tonu
 🧏🏽	işitme engelli kişi orta cilt tonu
-🧏🏽‍♀	işitme engelli kadın orta cilt tonu
-🧏🏽‍♂	işitme engelli erkek orta cilt tonu
+🧏🏽♀	işitme engelli kadın orta cilt tonu
+🧏🏽♂	işitme engelli erkek orta cilt tonu
 🧏🏾	işitme engelli kişi orta koyu cilt tonu
-🧏🏾‍♀	işitme engelli kadın orta koyu cilt tonu
-🧏🏾‍♂	işitme engelli erkek orta koyu cilt tonu
+🧏🏾♀	işitme engelli kadın orta koyu cilt tonu
+🧏🏾♂	işitme engelli erkek orta koyu cilt tonu
 🧏🏿	işitme engelli kişi koyu cilt tonu
-🧏🏿‍♀	işitme engelli kadın koyu cilt tonu
-🧏🏿‍♂	işitme engelli erkek koyu cilt tonu
+🧏🏿♀	işitme engelli kadın koyu cilt tonu
+🧏🏿♂	işitme engelli erkek koyu cilt tonu
 🧐	tek cam gözlüklü yüz
 🧑	yetişkin
-🧑‍✈	pilot
-🧑‍⚕	sağlık çalışanı
-🧑‍⚖	hakim
-🧑‍🌾	çiftçi
-🧑‍🍳	aşçı
-🧑‍🍼	bebek emziren kişi
-🧑‍🎄	cinsiyet belirtmeyen noel karakteri
-🧑‍🎓	öğrenci
-🧑‍🎤	şarkıcı
-🧑‍🎨	ressam
-🧑‍🏫	öğretmen
-🧑‍🏭	fabrika işçisi
+🧑✈	pilot
+🧑⚕	sağlık çalışanı
+🧑⚖	hakim
+🧑🌾	çiftçi
+🧑🍳	aşçı
+🧑🍼	bebek emziren kişi
+🧑🎄	cinsiyet belirtmeyen noel karakteri
+🧑🎓	öğrenci
+🧑🎤	şarkıcı
+🧑🎨	ressam
+🧑🏫	öğretmen
+🧑🏭	fabrika işçisi
 🧑🏻	yetişkin açık cilt tonu
-🧑🏻‍✈	pilot açık cilt tonu
-🧑🏻‍❤‍💋‍🧑🏼	öpücük yetişkin yetişkin açık cilt tonu orta açık cilt tonu
-🧑🏻‍❤‍💋‍🧑🏽	öpücük yetişkin yetişkin açık cilt tonu orta cilt tonu
-🧑🏻‍❤‍💋‍🧑🏾	öpücük yetişkin yetişkin açık cilt tonu orta koyu cilt tonu
-🧑🏻‍❤‍💋‍🧑🏿	öpücük yetişkin yetişkin açık cilt tonu koyu cilt tonu
-🧑🏻‍❤‍🧑🏼	kalpli çift yetişkin yetişkin açık cilt tonu orta açık cilt tonu
-🧑🏻‍❤‍🧑🏽	kalpli çift yetişkin yetişkin açık cilt tonu orta cilt tonu
-🧑🏻‍❤‍🧑🏾	kalpli çift yetişkin yetişkin açık cilt tonu orta koyu cilt tonu
-🧑🏻‍❤‍🧑🏿	kalpli çift yetişkin yetişkin açık cilt tonu koyu cilt tonu
-🧑🏻‍⚕	sağlık çalışanı açık cilt tonu
-🧑🏻‍⚖	hakim açık cilt tonu
-🧑🏻‍🌾	çiftçi açık cilt tonu
-🧑🏻‍🍳	aşçı açık cilt tonu
-🧑🏻‍🍼	bebek emziren kişi açık cilt tonu
-🧑🏻‍🎄	cinsiyet belirtmeyen noel karakteri açık cilt tonu
-🧑🏻‍🎓	öğrenci açık cilt tonu
-🧑🏻‍🎤	şarkıcı açık cilt tonu
-🧑🏻‍🎨	ressam açık cilt tonu
-🧑🏻‍🏫	öğretmen açık cilt tonu
-🧑🏻‍🏭	fabrika işçisi açık cilt tonu
-🧑🏻‍🐰‍🧑🏼	tavşan kulaklı kişiler açık cilt tonu orta açık cilt tonu
-🧑🏻‍🐰‍🧑🏽	tavşan kulaklı kişiler açık cilt tonu orta cilt tonu
-🧑🏻‍🐰‍🧑🏾	tavşan kulaklı kişiler açık cilt tonu orta koyu cilt tonu
-🧑🏻‍🐰‍🧑🏿	tavşan kulaklı kişiler açık cilt tonu koyu cilt tonu
-🧑🏻‍💻	teknoloji uzmanı açık cilt tonu
-🧑🏻‍💼	ofis çalışanı açık cilt tonu
-🧑🏻‍🔧	tamirci açık cilt tonu
-🧑🏻‍🔬	bilim insanı açık cilt tonu
-🧑🏻‍🚀	astronot açık cilt tonu
-🧑🏻‍🚒	itfaiyeci açık cilt tonu
-🧑🏻‍🤝‍🧑🏻	el ele tutuşan insanlar açık cilt tonu
-🧑🏻‍🤝‍🧑🏼	el ele tutuşan insanlar açık cilt tonu orta açık cilt tonu
-🧑🏻‍🤝‍🧑🏽	el ele tutuşan insanlar açık cilt tonu orta cilt tonu
-🧑🏻‍🤝‍🧑🏾	el ele tutuşan insanlar açık cilt tonu orta koyu cilt tonu
-🧑🏻‍🤝‍🧑🏿	el ele tutuşan insanlar açık cilt tonu koyu cilt tonu
-🧑🏻‍🦯	görme engelli bastonlu kişi açık cilt tonu
-🧑🏻‍🦯‍➡	görme engelli bastonlu kişi açık cilt tonu sağa dönük
-🧑🏻‍🦰	yetişkin açık cilt tonu kızıl saç
-🧑🏻‍🦱	yetişkin açık cilt tonu kıvırcık saç
-🧑🏻‍🦲	yetişkin açık cilt tonu kel
-🧑🏻‍🦳	yetişkin açık cilt tonu beyaz saç
-🧑🏻‍🦼	elektrikli tekerlekli sandalyede kişi açık cilt tonu
-🧑🏻‍🦼‍➡	elektrikli tekerlekli sandalyede kişi açık cilt tonu sağa dönük
-🧑🏻‍🦽	tekerlekli sandalyede kişi açık cilt tonu
-🧑🏻‍🦽‍➡	tekerlekli sandalyede kişi açık cilt tonu sağa dönük
-🧑🏻‍🩰	bale dansçısı açık cilt tonu
-🧑🏻‍🫯‍🧑🏼	güreşen kişiler açık cilt tonu orta açık cilt tonu
-🧑🏻‍🫯‍🧑🏽	güreşen kişiler açık cilt tonu orta cilt tonu
-🧑🏻‍🫯‍🧑🏾	güreşen kişiler açık cilt tonu orta koyu cilt tonu
-🧑🏻‍🫯‍🧑🏿	güreşen kişiler açık cilt tonu koyu cilt tonu
+🧑🏻✈	pilot açık cilt tonu
+🧑🏻❤💋🧑🏼	öpücük yetişkin yetişkin açık cilt tonu orta açık cilt tonu
+🧑🏻❤💋🧑🏽	öpücük yetişkin yetişkin açık cilt tonu orta cilt tonu
+🧑🏻❤💋🧑🏾	öpücük yetişkin yetişkin açık cilt tonu orta koyu cilt tonu
+🧑🏻❤💋🧑🏿	öpücük yetişkin yetişkin açık cilt tonu koyu cilt tonu
+🧑🏻❤🧑🏼	kalpli çift yetişkin yetişkin açık cilt tonu orta açık cilt tonu
+🧑🏻❤🧑🏽	kalpli çift yetişkin yetişkin açık cilt tonu orta cilt tonu
+🧑🏻❤🧑🏾	kalpli çift yetişkin yetişkin açık cilt tonu orta koyu cilt tonu
+🧑🏻❤🧑🏿	kalpli çift yetişkin yetişkin açık cilt tonu koyu cilt tonu
+🧑🏻⚕	sağlık çalışanı açık cilt tonu
+🧑🏻⚖	hakim açık cilt tonu
+🧑🏻🌾	çiftçi açık cilt tonu
+🧑🏻🍳	aşçı açık cilt tonu
+🧑🏻🍼	bebek emziren kişi açık cilt tonu
+🧑🏻🎄	cinsiyet belirtmeyen noel karakteri açık cilt tonu
+🧑🏻🎓	öğrenci açık cilt tonu
+🧑🏻🎤	şarkıcı açık cilt tonu
+🧑🏻🎨	ressam açık cilt tonu
+🧑🏻🏫	öğretmen açık cilt tonu
+🧑🏻🏭	fabrika işçisi açık cilt tonu
+🧑🏻🐰🧑🏼	tavşan kulaklı kişiler açık cilt tonu orta açık cilt tonu
+🧑🏻🐰🧑🏽	tavşan kulaklı kişiler açık cilt tonu orta cilt tonu
+🧑🏻🐰🧑🏾	tavşan kulaklı kişiler açık cilt tonu orta koyu cilt tonu
+🧑🏻🐰🧑🏿	tavşan kulaklı kişiler açık cilt tonu koyu cilt tonu
+🧑🏻💻	teknoloji uzmanı açık cilt tonu
+🧑🏻💼	ofis çalışanı açık cilt tonu
+🧑🏻🔧	tamirci açık cilt tonu
+🧑🏻🔬	bilim insanı açık cilt tonu
+🧑🏻🚀	astronot açık cilt tonu
+🧑🏻🚒	itfaiyeci açık cilt tonu
+🧑🏻🤝🧑🏻	el ele tutuşan insanlar açık cilt tonu
+🧑🏻🤝🧑🏼	el ele tutuşan insanlar açık cilt tonu orta açık cilt tonu
+🧑🏻🤝🧑🏽	el ele tutuşan insanlar açık cilt tonu orta cilt tonu
+🧑🏻🤝🧑🏾	el ele tutuşan insanlar açık cilt tonu orta koyu cilt tonu
+🧑🏻🤝🧑🏿	el ele tutuşan insanlar açık cilt tonu koyu cilt tonu
+🧑🏻🦯	görme engelli bastonlu kişi açık cilt tonu
+🧑🏻🦯➡	görme engelli bastonlu kişi açık cilt tonu sağa dönük
+🧑🏻🦰	yetişkin açık cilt tonu kızıl saç
+🧑🏻🦱	yetişkin açık cilt tonu kıvırcık saç
+🧑🏻🦲	yetişkin açık cilt tonu kel
+🧑🏻🦳	yetişkin açık cilt tonu beyaz saç
+🧑🏻🦼	elektrikli tekerlekli sandalyede kişi açık cilt tonu
+🧑🏻🦼➡	elektrikli tekerlekli sandalyede kişi açık cilt tonu sağa dönük
+🧑🏻🦽	tekerlekli sandalyede kişi açık cilt tonu
+🧑🏻🦽➡	tekerlekli sandalyede kişi açık cilt tonu sağa dönük
+🧑🏻🩰	bale dansçısı açık cilt tonu
+🧑🏻🫯🧑🏼	güreşen kişiler açık cilt tonu orta açık cilt tonu
+🧑🏻🫯🧑🏽	güreşen kişiler açık cilt tonu orta cilt tonu
+🧑🏻🫯🧑🏾	güreşen kişiler açık cilt tonu orta koyu cilt tonu
+🧑🏻🫯🧑🏿	güreşen kişiler açık cilt tonu koyu cilt tonu
 🧑🏼	yetişkin orta açık cilt tonu
-🧑🏼‍✈	pilot orta açık cilt tonu
-🧑🏼‍❤‍💋‍🧑🏻	öpücük yetişkin yetişkin orta açık cilt tonu açık cilt tonu
-🧑🏼‍❤‍💋‍🧑🏽	öpücük yetişkin yetişkin orta açık cilt tonu orta cilt tonu
-🧑🏼‍❤‍💋‍🧑🏾	öpücük yetişkin yetişkin orta açık cilt tonu orta koyu cilt tonu
-🧑🏼‍❤‍💋‍🧑🏿	öpücük yetişkin yetişkin orta açık cilt tonu koyu cilt tonu
-🧑🏼‍❤‍🧑🏻	kalpli çift yetişkin yetişkin orta açık cilt tonu açık cilt tonu
-🧑🏼‍❤‍🧑🏽	kalpli çift yetişkin yetişkin orta açık cilt tonu orta cilt tonu
-🧑🏼‍❤‍🧑🏾	kalpli çift yetişkin yetişkin orta açık cilt tonu orta koyu cilt tonu
-🧑🏼‍❤‍🧑🏿	kalpli çift yetişkin yetişkin orta açık cilt tonu koyu cilt tonu
-🧑🏼‍⚕	sağlık çalışanı orta açık cilt tonu
-🧑🏼‍⚖	hakim orta açık cilt tonu
-🧑🏼‍🌾	çiftçi orta açık cilt tonu
-🧑🏼‍🍳	aşçı orta açık cilt tonu
-🧑🏼‍🍼	bebek emziren kişi orta açık cilt tonu
-🧑🏼‍🎄	cinsiyet belirtmeyen noel karakteri orta açık cilt tonu
-🧑🏼‍🎓	öğrenci orta açık cilt tonu
-🧑🏼‍🎤	şarkıcı orta açık cilt tonu
-🧑🏼‍🎨	ressam orta açık cilt tonu
-🧑🏼‍🏫	öğretmen orta açık cilt tonu
-🧑🏼‍🏭	fabrika işçisi orta açık cilt tonu
-🧑🏼‍🐰‍🧑🏻	tavşan kulaklı kişiler orta açık cilt tonu açık cilt tonu
-🧑🏼‍🐰‍🧑🏽	tavşan kulaklı kişiler orta açık cilt tonu orta cilt tonu
-🧑🏼‍🐰‍🧑🏾	tavşan kulaklı kişiler orta açık cilt tonu orta koyu cilt tonu
-🧑🏼‍🐰‍🧑🏿	tavşan kulaklı kişiler orta açık cilt tonu koyu cilt tonu
-🧑🏼‍💻	teknoloji uzmanı orta açık cilt tonu
-🧑🏼‍💼	ofis çalışanı orta açık cilt tonu
-🧑🏼‍🔧	tamirci orta açık cilt tonu
-🧑🏼‍🔬	bilim insanı orta açık cilt tonu
-🧑🏼‍🚀	astronot orta açık cilt tonu
-🧑🏼‍🚒	itfaiyeci orta açık cilt tonu
-🧑🏼‍🤝‍🧑🏻	el ele tutuşan insanlar orta açık cilt tonu açık cilt tonu
-🧑🏼‍🤝‍🧑🏼	el ele tutuşan insanlar orta açık cilt tonu
-🧑🏼‍🤝‍🧑🏽	el ele tutuşan insanlar orta açık cilt tonu orta cilt tonu
-🧑🏼‍🤝‍🧑🏾	el ele tutuşan insanlar orta açık cilt tonu orta koyu cilt tonu
-🧑🏼‍🤝‍🧑🏿	el ele tutuşan insanlar orta açık cilt tonu koyu cilt tonu
-🧑🏼‍🦯	görme engelli bastonlu kişi orta açık cilt tonu
-🧑🏼‍🦯‍➡	görme engelli bastonlu kişi orta açık cilt tonu sağa dönük
-🧑🏼‍🦰	yetişkin orta açık cilt tonu kızıl saç
-🧑🏼‍🦱	yetişkin orta açık cilt tonu kıvırcık saç
-🧑🏼‍🦲	yetişkin orta açık cilt tonu kel
-🧑🏼‍🦳	yetişkin orta açık cilt tonu beyaz saç
-🧑🏼‍🦼	elektrikli tekerlekli sandalyede kişi orta açık cilt tonu
-🧑🏼‍🦼‍➡	elektrikli tekerlekli sandalyede kişi orta açık cilt tonu sağa dönük
-🧑🏼‍🦽	tekerlekli sandalyede kişi orta açık cilt tonu
-🧑🏼‍🦽‍➡	tekerlekli sandalyede kişi orta açık cilt tonu sağa dönük
-🧑🏼‍🩰	bale dansçısı orta açık cilt tonu
-🧑🏼‍🫯‍🧑🏻	güreşen kişiler orta açık cilt tonu açık cilt tonu
-🧑🏼‍🫯‍🧑🏽	güreşen kişiler orta açık cilt tonu orta cilt tonu
-🧑🏼‍🫯‍🧑🏾	güreşen kişiler orta açık cilt tonu orta koyu cilt tonu
-🧑🏼‍🫯‍🧑🏿	güreşen kişiler orta açık cilt tonu koyu cilt tonu
+🧑🏼✈	pilot orta açık cilt tonu
+🧑🏼❤💋🧑🏻	öpücük yetişkin yetişkin orta açık cilt tonu açık cilt tonu
+🧑🏼❤💋🧑🏽	öpücük yetişkin yetişkin orta açık cilt tonu orta cilt tonu
+🧑🏼❤💋🧑🏾	öpücük yetişkin yetişkin orta açık cilt tonu orta koyu cilt tonu
+🧑🏼❤💋🧑🏿	öpücük yetişkin yetişkin orta açık cilt tonu koyu cilt tonu
+🧑🏼❤🧑🏻	kalpli çift yetişkin yetişkin orta açık cilt tonu açık cilt tonu
+🧑🏼❤🧑🏽	kalpli çift yetişkin yetişkin orta açık cilt tonu orta cilt tonu
+🧑🏼❤🧑🏾	kalpli çift yetişkin yetişkin orta açık cilt tonu orta koyu cilt tonu
+🧑🏼❤🧑🏿	kalpli çift yetişkin yetişkin orta açık cilt tonu koyu cilt tonu
+🧑🏼⚕	sağlık çalışanı orta açık cilt tonu
+🧑🏼⚖	hakim orta açık cilt tonu
+🧑🏼🌾	çiftçi orta açık cilt tonu
+🧑🏼🍳	aşçı orta açık cilt tonu
+🧑🏼🍼	bebek emziren kişi orta açık cilt tonu
+🧑🏼🎄	cinsiyet belirtmeyen noel karakteri orta açık cilt tonu
+🧑🏼🎓	öğrenci orta açık cilt tonu
+🧑🏼🎤	şarkıcı orta açık cilt tonu
+🧑🏼🎨	ressam orta açık cilt tonu
+🧑🏼🏫	öğretmen orta açık cilt tonu
+🧑🏼🏭	fabrika işçisi orta açık cilt tonu
+🧑🏼🐰🧑🏻	tavşan kulaklı kişiler orta açık cilt tonu açık cilt tonu
+🧑🏼🐰🧑🏽	tavşan kulaklı kişiler orta açık cilt tonu orta cilt tonu
+🧑🏼🐰🧑🏾	tavşan kulaklı kişiler orta açık cilt tonu orta koyu cilt tonu
+🧑🏼🐰🧑🏿	tavşan kulaklı kişiler orta açık cilt tonu koyu cilt tonu
+🧑🏼💻	teknoloji uzmanı orta açık cilt tonu
+🧑🏼💼	ofis çalışanı orta açık cilt tonu
+🧑🏼🔧	tamirci orta açık cilt tonu
+🧑🏼🔬	bilim insanı orta açık cilt tonu
+🧑🏼🚀	astronot orta açık cilt tonu
+🧑🏼🚒	itfaiyeci orta açık cilt tonu
+🧑🏼🤝🧑🏻	el ele tutuşan insanlar orta açık cilt tonu açık cilt tonu
+🧑🏼🤝🧑🏼	el ele tutuşan insanlar orta açık cilt tonu
+🧑🏼🤝🧑🏽	el ele tutuşan insanlar orta açık cilt tonu orta cilt tonu
+🧑🏼🤝🧑🏾	el ele tutuşan insanlar orta açık cilt tonu orta koyu cilt tonu
+🧑🏼🤝🧑🏿	el ele tutuşan insanlar orta açık cilt tonu koyu cilt tonu
+🧑🏼🦯	görme engelli bastonlu kişi orta açık cilt tonu
+🧑🏼🦯➡	görme engelli bastonlu kişi orta açık cilt tonu sağa dönük
+🧑🏼🦰	yetişkin orta açık cilt tonu kızıl saç
+🧑🏼🦱	yetişkin orta açık cilt tonu kıvırcık saç
+🧑🏼🦲	yetişkin orta açık cilt tonu kel
+🧑🏼🦳	yetişkin orta açık cilt tonu beyaz saç
+🧑🏼🦼	elektrikli tekerlekli sandalyede kişi orta açık cilt tonu
+🧑🏼🦼➡	elektrikli tekerlekli sandalyede kişi orta açık cilt tonu sağa dönük
+🧑🏼🦽	tekerlekli sandalyede kişi orta açık cilt tonu
+🧑🏼🦽➡	tekerlekli sandalyede kişi orta açık cilt tonu sağa dönük
+🧑🏼🩰	bale dansçısı orta açık cilt tonu
+🧑🏼🫯🧑🏻	güreşen kişiler orta açık cilt tonu açık cilt tonu
+🧑🏼🫯🧑🏽	güreşen kişiler orta açık cilt tonu orta cilt tonu
+🧑🏼🫯🧑🏾	güreşen kişiler orta açık cilt tonu orta koyu cilt tonu
+🧑🏼🫯🧑🏿	güreşen kişiler orta açık cilt tonu koyu cilt tonu
 🧑🏽	yetişkin orta cilt tonu
-🧑🏽‍✈	pilot orta cilt tonu
-🧑🏽‍❤‍💋‍🧑🏻	öpücük yetişkin yetişkin orta cilt tonu açık cilt tonu
-🧑🏽‍❤‍💋‍🧑🏼	öpücük yetişkin yetişkin orta cilt tonu orta açık cilt tonu
-🧑🏽‍❤‍💋‍🧑🏾	öpücük yetişkin yetişkin orta cilt tonu orta koyu cilt tonu
-🧑🏽‍❤‍💋‍🧑🏿	öpücük yetişkin yetişkin orta cilt tonu koyu cilt tonu
-🧑🏽‍❤‍🧑🏻	kalpli çift yetişkin yetişkin orta cilt tonu açık cilt tonu
-🧑🏽‍❤‍🧑🏼	kalpli çift yetişkin yetişkin orta cilt tonu orta açık cilt tonu
-🧑🏽‍❤‍🧑🏾	kalpli çift yetişkin yetişkin orta cilt tonu orta koyu cilt tonu
-🧑🏽‍❤‍🧑🏿	kalpli çift yetişkin yetişkin orta cilt tonu koyu cilt tonu
-🧑🏽‍⚕	sağlık çalışanı orta cilt tonu
-🧑🏽‍⚖	hakim orta cilt tonu
-🧑🏽‍🌾	çiftçi orta cilt tonu
-🧑🏽‍🍳	aşçı orta cilt tonu
-🧑🏽‍🍼	bebek emziren kişi orta cilt tonu
-🧑🏽‍🎄	cinsiyet belirtmeyen noel karakteri orta cilt tonu
-🧑🏽‍🎓	öğrenci orta cilt tonu
-🧑🏽‍🎤	şarkıcı orta cilt tonu
-🧑🏽‍🎨	ressam orta cilt tonu
-🧑🏽‍🏫	öğretmen orta cilt tonu
-🧑🏽‍🏭	fabrika işçisi orta cilt tonu
-🧑🏽‍🐰‍🧑🏻	tavşan kulaklı kişiler orta cilt tonu açık cilt tonu
-🧑🏽‍🐰‍🧑🏼	tavşan kulaklı kişiler orta cilt tonu orta açık cilt tonu
-🧑🏽‍🐰‍🧑🏾	tavşan kulaklı kişiler orta cilt tonu orta koyu cilt tonu
-🧑🏽‍🐰‍🧑🏿	tavşan kulaklı kişiler orta cilt tonu koyu cilt tonu
-🧑🏽‍💻	teknoloji uzmanı orta cilt tonu
-🧑🏽‍💼	ofis çalışanı orta cilt tonu
-🧑🏽‍🔧	tamirci orta cilt tonu
-🧑🏽‍🔬	bilim insanı orta cilt tonu
-🧑🏽‍🚀	astronot orta cilt tonu
-🧑🏽‍🚒	itfaiyeci orta cilt tonu
-🧑🏽‍🤝‍🧑🏻	el ele tutuşan insanlar orta cilt tonu açık cilt tonu
-🧑🏽‍🤝‍🧑🏼	el ele tutuşan insanlar orta cilt tonu orta açık cilt tonu
-🧑🏽‍🤝‍🧑🏽	el ele tutuşan insanlar orta cilt tonu
-🧑🏽‍🤝‍🧑🏾	el ele tutuşan insanlar orta cilt tonu orta koyu cilt tonu
-🧑🏽‍🤝‍🧑🏿	el ele tutuşan insanlar orta cilt tonu koyu cilt tonu
-🧑🏽‍🦯	görme engelli bastonlu kişi orta cilt tonu
-🧑🏽‍🦯‍➡	görme engelli bastonlu kişi orta cilt tonu sağa dönük
-🧑🏽‍🦰	yetişkin orta cilt tonu kızıl saç
-🧑🏽‍🦱	yetişkin orta cilt tonu kıvırcık saç
-🧑🏽‍🦲	yetişkin orta cilt tonu kel
-🧑🏽‍🦳	yetişkin orta cilt tonu beyaz saç
-🧑🏽‍🦼	elektrikli tekerlekli sandalyede kişi orta cilt tonu
-🧑🏽‍🦼‍➡	elektrikli tekerlekli sandalyede kişi orta cilt tonu sağa dönük
-🧑🏽‍🦽	tekerlekli sandalyede kişi orta cilt tonu
-🧑🏽‍🦽‍➡	tekerlekli sandalyede kişi orta cilt tonu sağa dönük
-🧑🏽‍🩰	bale dansçısı orta cilt tonu
-🧑🏽‍🫯‍🧑🏻	güreşen kişiler orta cilt tonu açık cilt tonu
-🧑🏽‍🫯‍🧑🏼	güreşen kişiler orta cilt tonu orta açık cilt tonu
-🧑🏽‍🫯‍🧑🏾	güreşen kişiler orta cilt tonu orta koyu cilt tonu
-🧑🏽‍🫯‍🧑🏿	güreşen kişiler orta cilt tonu koyu cilt tonu
+🧑🏽✈	pilot orta cilt tonu
+🧑🏽❤💋🧑🏻	öpücük yetişkin yetişkin orta cilt tonu açık cilt tonu
+🧑🏽❤💋🧑🏼	öpücük yetişkin yetişkin orta cilt tonu orta açık cilt tonu
+🧑🏽❤💋🧑🏾	öpücük yetişkin yetişkin orta cilt tonu orta koyu cilt tonu
+🧑🏽❤💋🧑🏿	öpücük yetişkin yetişkin orta cilt tonu koyu cilt tonu
+🧑🏽❤🧑🏻	kalpli çift yetişkin yetişkin orta cilt tonu açık cilt tonu
+🧑🏽❤🧑🏼	kalpli çift yetişkin yetişkin orta cilt tonu orta açık cilt tonu
+🧑🏽❤🧑🏾	kalpli çift yetişkin yetişkin orta cilt tonu orta koyu cilt tonu
+🧑🏽❤🧑🏿	kalpli çift yetişkin yetişkin orta cilt tonu koyu cilt tonu
+🧑🏽⚕	sağlık çalışanı orta cilt tonu
+🧑🏽⚖	hakim orta cilt tonu
+🧑🏽🌾	çiftçi orta cilt tonu
+🧑🏽🍳	aşçı orta cilt tonu
+🧑🏽🍼	bebek emziren kişi orta cilt tonu
+🧑🏽🎄	cinsiyet belirtmeyen noel karakteri orta cilt tonu
+🧑🏽🎓	öğrenci orta cilt tonu
+🧑🏽🎤	şarkıcı orta cilt tonu
+🧑🏽🎨	ressam orta cilt tonu
+🧑🏽🏫	öğretmen orta cilt tonu
+🧑🏽🏭	fabrika işçisi orta cilt tonu
+🧑🏽🐰🧑🏻	tavşan kulaklı kişiler orta cilt tonu açık cilt tonu
+🧑🏽🐰🧑🏼	tavşan kulaklı kişiler orta cilt tonu orta açık cilt tonu
+🧑🏽🐰🧑🏾	tavşan kulaklı kişiler orta cilt tonu orta koyu cilt tonu
+🧑🏽🐰🧑🏿	tavşan kulaklı kişiler orta cilt tonu koyu cilt tonu
+🧑🏽💻	teknoloji uzmanı orta cilt tonu
+🧑🏽💼	ofis çalışanı orta cilt tonu
+🧑🏽🔧	tamirci orta cilt tonu
+🧑🏽🔬	bilim insanı orta cilt tonu
+🧑🏽🚀	astronot orta cilt tonu
+🧑🏽🚒	itfaiyeci orta cilt tonu
+🧑🏽🤝🧑🏻	el ele tutuşan insanlar orta cilt tonu açık cilt tonu
+🧑🏽🤝🧑🏼	el ele tutuşan insanlar orta cilt tonu orta açık cilt tonu
+🧑🏽🤝🧑🏽	el ele tutuşan insanlar orta cilt tonu
+🧑🏽🤝🧑🏾	el ele tutuşan insanlar orta cilt tonu orta koyu cilt tonu
+🧑🏽🤝🧑🏿	el ele tutuşan insanlar orta cilt tonu koyu cilt tonu
+🧑🏽🦯	görme engelli bastonlu kişi orta cilt tonu
+🧑🏽🦯➡	görme engelli bastonlu kişi orta cilt tonu sağa dönük
+🧑🏽🦰	yetişkin orta cilt tonu kızıl saç
+🧑🏽🦱	yetişkin orta cilt tonu kıvırcık saç
+🧑🏽🦲	yetişkin orta cilt tonu kel
+🧑🏽🦳	yetişkin orta cilt tonu beyaz saç
+🧑🏽🦼	elektrikli tekerlekli sandalyede kişi orta cilt tonu
+🧑🏽🦼➡	elektrikli tekerlekli sandalyede kişi orta cilt tonu sağa dönük
+🧑🏽🦽	tekerlekli sandalyede kişi orta cilt tonu
+🧑🏽🦽➡	tekerlekli sandalyede kişi orta cilt tonu sağa dönük
+🧑🏽🩰	bale dansçısı orta cilt tonu
+🧑🏽🫯🧑🏻	güreşen kişiler orta cilt tonu açık cilt tonu
+🧑🏽🫯🧑🏼	güreşen kişiler orta cilt tonu orta açık cilt tonu
+🧑🏽🫯🧑🏾	güreşen kişiler orta cilt tonu orta koyu cilt tonu
+🧑🏽🫯🧑🏿	güreşen kişiler orta cilt tonu koyu cilt tonu
 🧑🏾	yetişkin orta koyu cilt tonu
-🧑🏾‍✈	pilot orta koyu cilt tonu
-🧑🏾‍❤‍💋‍🧑🏻	öpücük yetişkin yetişkin orta koyu cilt tonu açık cilt tonu
-🧑🏾‍❤‍💋‍🧑🏼	öpücük yetişkin yetişkin orta koyu cilt tonu orta açık cilt tonu
-🧑🏾‍❤‍💋‍🧑🏽	öpücük yetişkin yetişkin orta koyu cilt tonu orta cilt tonu
-🧑🏾‍❤‍💋‍🧑🏿	öpücük yetişkin yetişkin orta koyu cilt tonu koyu cilt tonu
-🧑🏾‍❤‍🧑🏻	kalpli çift yetişkin yetişkin orta koyu cilt tonu açık cilt tonu
-🧑🏾‍❤‍🧑🏼	kalpli çift yetişkin yetişkin orta koyu cilt tonu orta açık cilt tonu
-🧑🏾‍❤‍🧑🏽	kalpli çift yetişkin yetişkin orta koyu cilt tonu orta cilt tonu
-🧑🏾‍❤‍🧑🏿	kalpli çift yetişkin yetişkin orta koyu cilt tonu koyu cilt tonu
-🧑🏾‍⚕	sağlık çalışanı orta koyu cilt tonu
-🧑🏾‍⚖	hakim orta koyu cilt tonu
-🧑🏾‍🌾	çiftçi orta koyu cilt tonu
-🧑🏾‍🍳	aşçı orta koyu cilt tonu
-🧑🏾‍🍼	bebek emziren kişi orta koyu cilt tonu
-🧑🏾‍🎄	cinsiyet belirtmeyen noel karakteri orta koyu cilt tonu
-🧑🏾‍🎓	öğrenci orta koyu cilt tonu
-🧑🏾‍🎤	şarkıcı orta koyu cilt tonu
-🧑🏾‍🎨	ressam orta koyu cilt tonu
-🧑🏾‍🏫	öğretmen orta koyu cilt tonu
-🧑🏾‍🏭	fabrika işçisi orta koyu cilt tonu
-🧑🏾‍🐰‍🧑🏻	tavşan kulaklı kişiler orta koyu cilt tonu açık cilt tonu
-🧑🏾‍🐰‍🧑🏼	tavşan kulaklı kişiler orta koyu cilt tonu orta açık cilt tonu
-🧑🏾‍🐰‍🧑🏽	tavşan kulaklı kişiler orta koyu cilt tonu orta cilt tonu
-🧑🏾‍🐰‍🧑🏿	tavşan kulaklı kişiler orta koyu cilt tonu koyu cilt tonu
-🧑🏾‍💻	teknoloji uzmanı orta koyu cilt tonu
-🧑🏾‍💼	ofis çalışanı orta koyu cilt tonu
-🧑🏾‍🔧	tamirci orta koyu cilt tonu
-🧑🏾‍🔬	bilim insanı orta koyu cilt tonu
-🧑🏾‍🚀	astronot orta koyu cilt tonu
-🧑🏾‍🚒	itfaiyeci orta koyu cilt tonu
-🧑🏾‍🤝‍🧑🏻	el ele tutuşan insanlar orta koyu cilt tonu açık cilt tonu
-🧑🏾‍🤝‍🧑🏼	el ele tutuşan insanlar orta koyu cilt tonu orta açık cilt tonu
-🧑🏾‍🤝‍🧑🏽	el ele tutuşan insanlar orta koyu cilt tonu orta cilt tonu
-🧑🏾‍🤝‍🧑🏾	el ele tutuşan insanlar orta koyu cilt tonu
-🧑🏾‍🤝‍🧑🏿	el ele tutuşan insanlar orta koyu cilt tonu koyu cilt tonu
-🧑🏾‍🦯	görme engelli bastonlu kişi orta koyu cilt tonu
-🧑🏾‍🦯‍➡	görme engelli bastonlu kişi orta koyu cilt tonu sağa dönük
-🧑🏾‍🦰	yetişkin orta koyu cilt tonu kızıl saç
-🧑🏾‍🦱	yetişkin orta koyu cilt tonu kıvırcık saç
-🧑🏾‍🦲	yetişkin orta koyu cilt tonu kel
-🧑🏾‍🦳	yetişkin orta koyu cilt tonu beyaz saç
-🧑🏾‍🦼	elektrikli tekerlekli sandalyede kişi orta koyu cilt tonu
-🧑🏾‍🦼‍➡	elektrikli tekerlekli sandalyede kişi orta koyu cilt tonu sağa dönük
-🧑🏾‍🦽	tekerlekli sandalyede kişi orta koyu cilt tonu
-🧑🏾‍🦽‍➡	tekerlekli sandalyede kişi orta koyu cilt tonu sağa dönük
-🧑🏾‍🩰	bale dansçısı orta koyu cilt tonu
-🧑🏾‍🫯‍🧑🏻	güreşen kişiler orta koyu cilt tonu açık cilt tonu
-🧑🏾‍🫯‍🧑🏼	güreşen kişiler orta koyu cilt tonu orta açık cilt tonu
-🧑🏾‍🫯‍🧑🏽	güreşen kişiler orta koyu cilt tonu orta cilt tonu
-🧑🏾‍🫯‍🧑🏿	güreşen kişiler orta koyu cilt tonu koyu cilt tonu
+🧑🏾✈	pilot orta koyu cilt tonu
+🧑🏾❤💋🧑🏻	öpücük yetişkin yetişkin orta koyu cilt tonu açık cilt tonu
+🧑🏾❤💋🧑🏼	öpücük yetişkin yetişkin orta koyu cilt tonu orta açık cilt tonu
+🧑🏾❤💋🧑🏽	öpücük yetişkin yetişkin orta koyu cilt tonu orta cilt tonu
+🧑🏾❤💋🧑🏿	öpücük yetişkin yetişkin orta koyu cilt tonu koyu cilt tonu
+🧑🏾❤🧑🏻	kalpli çift yetişkin yetişkin orta koyu cilt tonu açık cilt tonu
+🧑🏾❤🧑🏼	kalpli çift yetişkin yetişkin orta koyu cilt tonu orta açık cilt tonu
+🧑🏾❤🧑🏽	kalpli çift yetişkin yetişkin orta koyu cilt tonu orta cilt tonu
+🧑🏾❤🧑🏿	kalpli çift yetişkin yetişkin orta koyu cilt tonu koyu cilt tonu
+🧑🏾⚕	sağlık çalışanı orta koyu cilt tonu
+🧑🏾⚖	hakim orta koyu cilt tonu
+🧑🏾🌾	çiftçi orta koyu cilt tonu
+🧑🏾🍳	aşçı orta koyu cilt tonu
+🧑🏾🍼	bebek emziren kişi orta koyu cilt tonu
+🧑🏾🎄	cinsiyet belirtmeyen noel karakteri orta koyu cilt tonu
+🧑🏾🎓	öğrenci orta koyu cilt tonu
+🧑🏾🎤	şarkıcı orta koyu cilt tonu
+🧑🏾🎨	ressam orta koyu cilt tonu
+🧑🏾🏫	öğretmen orta koyu cilt tonu
+🧑🏾🏭	fabrika işçisi orta koyu cilt tonu
+🧑🏾🐰🧑🏻	tavşan kulaklı kişiler orta koyu cilt tonu açık cilt tonu
+🧑🏾🐰🧑🏼	tavşan kulaklı kişiler orta koyu cilt tonu orta açık cilt tonu
+🧑🏾🐰🧑🏽	tavşan kulaklı kişiler orta koyu cilt tonu orta cilt tonu
+🧑🏾🐰🧑🏿	tavşan kulaklı kişiler orta koyu cilt tonu koyu cilt tonu
+🧑🏾💻	teknoloji uzmanı orta koyu cilt tonu
+🧑🏾💼	ofis çalışanı orta koyu cilt tonu
+🧑🏾🔧	tamirci orta koyu cilt tonu
+🧑🏾🔬	bilim insanı orta koyu cilt tonu
+🧑🏾🚀	astronot orta koyu cilt tonu
+🧑🏾🚒	itfaiyeci orta koyu cilt tonu
+🧑🏾🤝🧑🏻	el ele tutuşan insanlar orta koyu cilt tonu açık cilt tonu
+🧑🏾🤝🧑🏼	el ele tutuşan insanlar orta koyu cilt tonu orta açık cilt tonu
+🧑🏾🤝🧑🏽	el ele tutuşan insanlar orta koyu cilt tonu orta cilt tonu
+🧑🏾🤝🧑🏾	el ele tutuşan insanlar orta koyu cilt tonu
+🧑🏾🤝🧑🏿	el ele tutuşan insanlar orta koyu cilt tonu koyu cilt tonu
+🧑🏾🦯	görme engelli bastonlu kişi orta koyu cilt tonu
+🧑🏾🦯➡	görme engelli bastonlu kişi orta koyu cilt tonu sağa dönük
+🧑🏾🦰	yetişkin orta koyu cilt tonu kızıl saç
+🧑🏾🦱	yetişkin orta koyu cilt tonu kıvırcık saç
+🧑🏾🦲	yetişkin orta koyu cilt tonu kel
+🧑🏾🦳	yetişkin orta koyu cilt tonu beyaz saç
+🧑🏾🦼	elektrikli tekerlekli sandalyede kişi orta koyu cilt tonu
+🧑🏾🦼➡	elektrikli tekerlekli sandalyede kişi orta koyu cilt tonu sağa dönük
+🧑🏾🦽	tekerlekli sandalyede kişi orta koyu cilt tonu
+🧑🏾🦽➡	tekerlekli sandalyede kişi orta koyu cilt tonu sağa dönük
+🧑🏾🩰	bale dansçısı orta koyu cilt tonu
+🧑🏾🫯🧑🏻	güreşen kişiler orta koyu cilt tonu açık cilt tonu
+🧑🏾🫯🧑🏼	güreşen kişiler orta koyu cilt tonu orta açık cilt tonu
+🧑🏾🫯🧑🏽	güreşen kişiler orta koyu cilt tonu orta cilt tonu
+🧑🏾🫯🧑🏿	güreşen kişiler orta koyu cilt tonu koyu cilt tonu
 🧑🏿	yetişkin koyu cilt tonu
-🧑🏿‍✈	pilot koyu cilt tonu
-🧑🏿‍❤‍💋‍🧑🏻	öpücük yetişkin yetişkin koyu cilt tonu açık cilt tonu
-🧑🏿‍❤‍💋‍🧑🏼	öpücük yetişkin yetişkin koyu cilt tonu orta açık cilt tonu
-🧑🏿‍❤‍💋‍🧑🏽	öpücük yetişkin yetişkin koyu cilt tonu orta cilt tonu
-🧑🏿‍❤‍💋‍🧑🏾	öpücük yetişkin yetişkin koyu cilt tonu orta koyu cilt tonu
-🧑🏿‍❤‍🧑🏻	kalpli çift yetişkin yetişkin koyu cilt tonu açık cilt tonu
-🧑🏿‍❤‍🧑🏼	kalpli çift yetişkin yetişkin koyu cilt tonu orta açık cilt tonu
-🧑🏿‍❤‍🧑🏽	kalpli çift yetişkin yetişkin koyu cilt tonu orta cilt tonu
-🧑🏿‍❤‍🧑🏾	kalpli çift yetişkin yetişkin koyu cilt tonu orta koyu cilt tonu
-🧑🏿‍⚕	sağlık çalışanı koyu cilt tonu
-🧑🏿‍⚖	hakim koyu cilt tonu
-🧑🏿‍🌾	çiftçi koyu cilt tonu
-🧑🏿‍🍳	aşçı koyu cilt tonu
-🧑🏿‍🍼	bebek emziren kişi koyu cilt tonu
-🧑🏿‍🎄	cinsiyet belirtmeyen noel karakteri koyu cilt tonu
-🧑🏿‍🎓	öğrenci koyu cilt tonu
-🧑🏿‍🎤	şarkıcı koyu cilt tonu
-🧑🏿‍🎨	ressam koyu cilt tonu
-🧑🏿‍🏫	öğretmen koyu cilt tonu
-🧑🏿‍🏭	fabrika işçisi koyu cilt tonu
-🧑🏿‍🐰‍🧑🏻	tavşan kulaklı kişiler koyu cilt tonu açık cilt tonu
-🧑🏿‍🐰‍🧑🏼	tavşan kulaklı kişiler koyu cilt tonu orta açık cilt tonu
-🧑🏿‍🐰‍🧑🏽	tavşan kulaklı kişiler koyu cilt tonu orta cilt tonu
-🧑🏿‍🐰‍🧑🏾	tavşan kulaklı kişiler koyu cilt tonu orta koyu cilt tonu
-🧑🏿‍💻	teknoloji uzmanı koyu cilt tonu
-🧑🏿‍💼	ofis çalışanı koyu cilt tonu
-🧑🏿‍🔧	tamirci koyu cilt tonu
-🧑🏿‍🔬	bilim insanı koyu cilt tonu
-🧑🏿‍🚀	astronot koyu cilt tonu
-🧑🏿‍🚒	itfaiyeci koyu cilt tonu
-🧑🏿‍🤝‍🧑🏻	el ele tutuşan insanlar koyu cilt tonu açık cilt tonu
-🧑🏿‍🤝‍🧑🏼	el ele tutuşan insanlar koyu cilt tonu orta açık cilt tonu
-🧑🏿‍🤝‍🧑🏽	el ele tutuşan insanlar koyu cilt tonu orta cilt tonu
-🧑🏿‍🤝‍🧑🏾	el ele tutuşan insanlar koyu cilt tonu orta koyu cilt tonu
-🧑🏿‍🤝‍🧑🏿	el ele tutuşan insanlar koyu cilt tonu
-🧑🏿‍🦯	görme engelli bastonlu kişi koyu cilt tonu
-🧑🏿‍🦯‍➡	görme engelli bastonlu kişi koyu cilt tonu sağa dönük
-🧑🏿‍🦰	yetişkin koyu cilt tonu kızıl saç
-🧑🏿‍🦱	yetişkin koyu cilt tonu kıvırcık saç
-🧑🏿‍🦲	yetişkin koyu cilt tonu kel
-🧑🏿‍🦳	yetişkin koyu cilt tonu beyaz saç
-🧑🏿‍🦼	elektrikli tekerlekli sandalyede kişi koyu cilt tonu
-🧑🏿‍🦼‍➡	elektrikli tekerlekli sandalyede kişi koyu cilt tonu sağa dönük
-🧑🏿‍🦽	tekerlekli sandalyede kişi koyu cilt tonu
-🧑🏿‍🦽‍➡	tekerlekli sandalyede kişi koyu cilt tonu sağa dönük
-🧑🏿‍🩰	bale dansçısı koyu cilt tonu
-🧑🏿‍🫯‍🧑🏻	güreşen kişiler koyu cilt tonu açık cilt tonu
-🧑🏿‍🫯‍🧑🏼	güreşen kişiler koyu cilt tonu orta açık cilt tonu
-🧑🏿‍🫯‍🧑🏽	güreşen kişiler koyu cilt tonu orta cilt tonu
-🧑🏿‍🫯‍🧑🏾	güreşen kişiler koyu cilt tonu orta koyu cilt tonu
-🧑‍💻	teknoloji uzmanı
-🧑‍💼	ofis çalışanı
-🧑‍🔧	tamirci
-🧑‍🔬	bilim insanı
-🧑‍🚀	astronot
-🧑‍🚒	itfaiyeci
-🧑‍🤝‍🧑	el ele tutuşan insanlar
-🧑‍🦯	görme engelli bastonlu kişi
-🧑‍🦯‍➡	görme engelli bastonlu kişi sağa dönük
-🧑‍🦰	yetişkin kızıl saç
-🧑‍🦱	yetişkin kıvırcık saç
-🧑‍🦲	yetişkin kel
-🧑‍🦳	yetişkin beyaz saç
-🧑‍🦼	elektrikli tekerlekli sandalyede kişi
-🧑‍🦼‍➡	elektrikli tekerlekli sandalyede kişi sağa dönük
-🧑‍🦽	tekerlekli sandalyede kişi
-🧑‍🦽‍➡	tekerlekli sandalyede kişi sağa dönük
-🧑‍🧑‍🧒	aile yetişkin yetişkin çocuk
-🧑‍🧑‍🧒‍🧒	aile yetişkin yetişkin çocuk çocuk
-🧑‍🧒	aile yetişkin çocuk
-🧑‍🧒‍🧒	aile yetişkin çocuk çocuk
-🧑‍🩰	bale dansçısı
+🧑🏿✈	pilot koyu cilt tonu
+🧑🏿❤💋🧑🏻	öpücük yetişkin yetişkin koyu cilt tonu açık cilt tonu
+🧑🏿❤💋🧑🏼	öpücük yetişkin yetişkin koyu cilt tonu orta açık cilt tonu
+🧑🏿❤💋🧑🏽	öpücük yetişkin yetişkin koyu cilt tonu orta cilt tonu
+🧑🏿❤💋🧑🏾	öpücük yetişkin yetişkin koyu cilt tonu orta koyu cilt tonu
+🧑🏿❤🧑🏻	kalpli çift yetişkin yetişkin koyu cilt tonu açık cilt tonu
+🧑🏿❤🧑🏼	kalpli çift yetişkin yetişkin koyu cilt tonu orta açık cilt tonu
+🧑🏿❤🧑🏽	kalpli çift yetişkin yetişkin koyu cilt tonu orta cilt tonu
+🧑🏿❤🧑🏾	kalpli çift yetişkin yetişkin koyu cilt tonu orta koyu cilt tonu
+🧑🏿⚕	sağlık çalışanı koyu cilt tonu
+🧑🏿⚖	hakim koyu cilt tonu
+🧑🏿🌾	çiftçi koyu cilt tonu
+🧑🏿🍳	aşçı koyu cilt tonu
+🧑🏿🍼	bebek emziren kişi koyu cilt tonu
+🧑🏿🎄	cinsiyet belirtmeyen noel karakteri koyu cilt tonu
+🧑🏿🎓	öğrenci koyu cilt tonu
+🧑🏿🎤	şarkıcı koyu cilt tonu
+🧑🏿🎨	ressam koyu cilt tonu
+🧑🏿🏫	öğretmen koyu cilt tonu
+🧑🏿🏭	fabrika işçisi koyu cilt tonu
+🧑🏿🐰🧑🏻	tavşan kulaklı kişiler koyu cilt tonu açık cilt tonu
+🧑🏿🐰🧑🏼	tavşan kulaklı kişiler koyu cilt tonu orta açık cilt tonu
+🧑🏿🐰🧑🏽	tavşan kulaklı kişiler koyu cilt tonu orta cilt tonu
+🧑🏿🐰🧑🏾	tavşan kulaklı kişiler koyu cilt tonu orta koyu cilt tonu
+🧑🏿💻	teknoloji uzmanı koyu cilt tonu
+🧑🏿💼	ofis çalışanı koyu cilt tonu
+🧑🏿🔧	tamirci koyu cilt tonu
+🧑🏿🔬	bilim insanı koyu cilt tonu
+🧑🏿🚀	astronot koyu cilt tonu
+🧑🏿🚒	itfaiyeci koyu cilt tonu
+🧑🏿🤝🧑🏻	el ele tutuşan insanlar koyu cilt tonu açık cilt tonu
+🧑🏿🤝🧑🏼	el ele tutuşan insanlar koyu cilt tonu orta açık cilt tonu
+🧑🏿🤝🧑🏽	el ele tutuşan insanlar koyu cilt tonu orta cilt tonu
+🧑🏿🤝🧑🏾	el ele tutuşan insanlar koyu cilt tonu orta koyu cilt tonu
+🧑🏿🤝🧑🏿	el ele tutuşan insanlar koyu cilt tonu
+🧑🏿🦯	görme engelli bastonlu kişi koyu cilt tonu
+🧑🏿🦯➡	görme engelli bastonlu kişi koyu cilt tonu sağa dönük
+🧑🏿🦰	yetişkin koyu cilt tonu kızıl saç
+🧑🏿🦱	yetişkin koyu cilt tonu kıvırcık saç
+🧑🏿🦲	yetişkin koyu cilt tonu kel
+🧑🏿🦳	yetişkin koyu cilt tonu beyaz saç
+🧑🏿🦼	elektrikli tekerlekli sandalyede kişi koyu cilt tonu
+🧑🏿🦼➡	elektrikli tekerlekli sandalyede kişi koyu cilt tonu sağa dönük
+🧑🏿🦽	tekerlekli sandalyede kişi koyu cilt tonu
+🧑🏿🦽➡	tekerlekli sandalyede kişi koyu cilt tonu sağa dönük
+🧑🏿🩰	bale dansçısı koyu cilt tonu
+🧑🏿🫯🧑🏻	güreşen kişiler koyu cilt tonu açık cilt tonu
+🧑🏿🫯🧑🏼	güreşen kişiler koyu cilt tonu orta açık cilt tonu
+🧑🏿🫯🧑🏽	güreşen kişiler koyu cilt tonu orta cilt tonu
+🧑🏿🫯🧑🏾	güreşen kişiler koyu cilt tonu orta koyu cilt tonu
+🧑💻	teknoloji uzmanı
+🧑💼	ofis çalışanı
+🧑🔧	tamirci
+🧑🔬	bilim insanı
+🧑🚀	astronot
+🧑🚒	itfaiyeci
+🧑🤝🧑	el ele tutuşan insanlar
+🧑🦯	görme engelli bastonlu kişi
+🧑🦯➡	görme engelli bastonlu kişi sağa dönük
+🧑🦰	yetişkin kızıl saç
+🧑🦱	yetişkin kıvırcık saç
+🧑🦲	yetişkin kel
+🧑🦳	yetişkin beyaz saç
+🧑🦼	elektrikli tekerlekli sandalyede kişi
+🧑🦼➡	elektrikli tekerlekli sandalyede kişi sağa dönük
+🧑🦽	tekerlekli sandalyede kişi
+🧑🦽➡	tekerlekli sandalyede kişi sağa dönük
+🧑🧑🧒	aile yetişkin yetişkin çocuk
+🧑🧑🧒🧒	aile yetişkin yetişkin çocuk çocuk
+🧑🧒	aile yetişkin çocuk
+🧑🧒🧒	aile yetişkin çocuk çocuk
+🧑🩰	bale dansçısı
 🧒	çocuk
 🧒🏻	çocuk açık cilt tonu
 🧒🏼	çocuk orta açık cilt tonu
@@ -3803,23 +3803,23 @@ $textwords
 🧓🏾	yaşlı yetişkin orta koyu cilt tonu
 🧓🏿	yaşlı yetişkin koyu cilt tonu
 🧔	sakallı kişi
-🧔‍♀	kadın sakal
-🧔‍♂	erkek sakal
+🧔♀	kadın sakal
+🧔♂	erkek sakal
 🧔🏻	sakallı kişi açık cilt tonu
-🧔🏻‍♀	kadın açık cilt tonu sakal
-🧔🏻‍♂	erkek açık cilt tonu sakal
+🧔🏻♀	kadın açık cilt tonu sakal
+🧔🏻♂	erkek açık cilt tonu sakal
 🧔🏼	sakallı kişi orta açık cilt tonu
-🧔🏼‍♀	kadın orta açık cilt tonu sakal
-🧔🏼‍♂	erkek orta açık cilt tonu sakal
+🧔🏼♀	kadın orta açık cilt tonu sakal
+🧔🏼♂	erkek orta açık cilt tonu sakal
 🧔🏽	sakallı kişi orta cilt tonu
-🧔🏽‍♀	kadın orta cilt tonu sakal
-🧔🏽‍♂	erkek orta cilt tonu sakal
+🧔🏽♀	kadın orta cilt tonu sakal
+🧔🏽♂	erkek orta cilt tonu sakal
 🧔🏾	sakallı kişi orta koyu cilt tonu
-🧔🏾‍♀	kadın orta koyu cilt tonu sakal
-🧔🏾‍♂	erkek orta koyu cilt tonu sakal
+🧔🏾♀	kadın orta koyu cilt tonu sakal
+🧔🏾♂	erkek orta koyu cilt tonu sakal
 🧔🏿	sakallı kişi koyu cilt tonu
-🧔🏿‍♀	kadın koyu cilt tonu sakal
-🧔🏿‍♂	erkek koyu cilt tonu sakal
+🧔🏿♀	kadın koyu cilt tonu sakal
+🧔🏿♂	erkek koyu cilt tonu sakal
 🧕	başörtülü kadın
 🧕🏻	başörtülü kadın açık cilt tonu
 🧕🏼	başörtülü kadın orta açık cilt tonu
@@ -3827,155 +3827,155 @@ $textwords
 🧕🏾	başörtülü kadın orta koyu cilt tonu
 🧕🏿	başörtülü kadın koyu cilt tonu
 🧖	buhar odasındaki kişi
-🧖‍♀	buhar odasındaki kadın
-🧖‍♂	buhar odasındaki erkek
+🧖♀	buhar odasındaki kadın
+🧖♂	buhar odasındaki erkek
 🧖🏻	buhar odasındaki kişi açık cilt tonu
-🧖🏻‍♀	buhar odasındaki kadın açık cilt tonu
-🧖🏻‍♂	buhar odasındaki erkek açık cilt tonu
+🧖🏻♀	buhar odasındaki kadın açık cilt tonu
+🧖🏻♂	buhar odasındaki erkek açık cilt tonu
 🧖🏼	buhar odasındaki kişi orta açık cilt tonu
-🧖🏼‍♀	buhar odasındaki kadın orta açık cilt tonu
-🧖🏼‍♂	buhar odasındaki erkek orta açık cilt tonu
+🧖🏼♀	buhar odasındaki kadın orta açık cilt tonu
+🧖🏼♂	buhar odasındaki erkek orta açık cilt tonu
 🧖🏽	buhar odasındaki kişi orta cilt tonu
-🧖🏽‍♀	buhar odasındaki kadın orta cilt tonu
-🧖🏽‍♂	buhar odasındaki erkek orta cilt tonu
+🧖🏽♀	buhar odasındaki kadın orta cilt tonu
+🧖🏽♂	buhar odasındaki erkek orta cilt tonu
 🧖🏾	buhar odasındaki kişi orta koyu cilt tonu
-🧖🏾‍♀	buhar odasındaki kadın orta koyu cilt tonu
-🧖🏾‍♂	buhar odasındaki erkek orta koyu cilt tonu
+🧖🏾♀	buhar odasındaki kadın orta koyu cilt tonu
+🧖🏾♂	buhar odasındaki erkek orta koyu cilt tonu
 🧖🏿	buhar odasındaki kişi koyu cilt tonu
-🧖🏿‍♀	buhar odasındaki kadın koyu cilt tonu
-🧖🏿‍♂	buhar odasındaki erkek koyu cilt tonu
+🧖🏿♀	buhar odasındaki kadın koyu cilt tonu
+🧖🏿♂	buhar odasındaki erkek koyu cilt tonu
 🧗	dağcı kişi
-🧗‍♀	dağcı kadın
-🧗‍♂	dağcı erkek
+🧗♀	dağcı kadın
+🧗♂	dağcı erkek
 🧗🏻	dağcı kişi açık cilt tonu
-🧗🏻‍♀	dağcı kadın açık cilt tonu
-🧗🏻‍♂	dağcı erkek açık cilt tonu
+🧗🏻♀	dağcı kadın açık cilt tonu
+🧗🏻♂	dağcı erkek açık cilt tonu
 🧗🏼	dağcı kişi orta açık cilt tonu
-🧗🏼‍♀	dağcı kadın orta açık cilt tonu
-🧗🏼‍♂	dağcı erkek orta açık cilt tonu
+🧗🏼♀	dağcı kadın orta açık cilt tonu
+🧗🏼♂	dağcı erkek orta açık cilt tonu
 🧗🏽	dağcı kişi orta cilt tonu
-🧗🏽‍♀	dağcı kadın orta cilt tonu
-🧗🏽‍♂	dağcı erkek orta cilt tonu
+🧗🏽♀	dağcı kadın orta cilt tonu
+🧗🏽♂	dağcı erkek orta cilt tonu
 🧗🏾	dağcı kişi orta koyu cilt tonu
-🧗🏾‍♀	dağcı kadın orta koyu cilt tonu
-🧗🏾‍♂	dağcı erkek orta koyu cilt tonu
+🧗🏾♀	dağcı kadın orta koyu cilt tonu
+🧗🏾♂	dağcı erkek orta koyu cilt tonu
 🧗🏿	dağcı kişi koyu cilt tonu
-🧗🏿‍♀	dağcı kadın koyu cilt tonu
-🧗🏿‍♂	dağcı erkek koyu cilt tonu
+🧗🏿♀	dağcı kadın koyu cilt tonu
+🧗🏿♂	dağcı erkek koyu cilt tonu
 🧘	lotus pozisyonundaki kişi
-🧘‍♀	lotus pozisyonundaki kadın
-🧘‍♂	lotus pozisyonundaki erkek
+🧘♀	lotus pozisyonundaki kadın
+🧘♂	lotus pozisyonundaki erkek
 🧘🏻	lotus pozisyonundaki kişi açık cilt tonu
-🧘🏻‍♀	lotus pozisyonundaki kadın açık cilt tonu
-🧘🏻‍♂	lotus pozisyonundaki erkek açık cilt tonu
+🧘🏻♀	lotus pozisyonundaki kadın açık cilt tonu
+🧘🏻♂	lotus pozisyonundaki erkek açık cilt tonu
 🧘🏼	lotus pozisyonundaki kişi orta açık cilt tonu
-🧘🏼‍♀	lotus pozisyonundaki kadın orta açık cilt tonu
-🧘🏼‍♂	lotus pozisyonundaki erkek orta açık cilt tonu
+🧘🏼♀	lotus pozisyonundaki kadın orta açık cilt tonu
+🧘🏼♂	lotus pozisyonundaki erkek orta açık cilt tonu
 🧘🏽	lotus pozisyonundaki kişi orta cilt tonu
-🧘🏽‍♀	lotus pozisyonundaki kadın orta cilt tonu
-🧘🏽‍♂	lotus pozisyonundaki erkek orta cilt tonu
+🧘🏽♀	lotus pozisyonundaki kadın orta cilt tonu
+🧘🏽♂	lotus pozisyonundaki erkek orta cilt tonu
 🧘🏾	lotus pozisyonundaki kişi orta koyu cilt tonu
-🧘🏾‍♀	lotus pozisyonundaki kadın orta koyu cilt tonu
-🧘🏾‍♂	lotus pozisyonundaki erkek orta koyu cilt tonu
+🧘🏾♀	lotus pozisyonundaki kadın orta koyu cilt tonu
+🧘🏾♂	lotus pozisyonundaki erkek orta koyu cilt tonu
 🧘🏿	lotus pozisyonundaki kişi koyu cilt tonu
-🧘🏿‍♀	lotus pozisyonundaki kadın koyu cilt tonu
-🧘🏿‍♂	lotus pozisyonundaki erkek koyu cilt tonu
+🧘🏿♀	lotus pozisyonundaki kadın koyu cilt tonu
+🧘🏿♂	lotus pozisyonundaki erkek koyu cilt tonu
 🧙	büyücü
-🧙‍♀	kadın büyücü
-🧙‍♂	erkek büyücü
+🧙♀	kadın büyücü
+🧙♂	erkek büyücü
 🧙🏻	büyücü açık cilt tonu
-🧙🏻‍♀	kadın büyücü açık cilt tonu
-🧙🏻‍♂	erkek büyücü açık cilt tonu
+🧙🏻♀	kadın büyücü açık cilt tonu
+🧙🏻♂	erkek büyücü açık cilt tonu
 🧙🏼	büyücü orta açık cilt tonu
-🧙🏼‍♀	kadın büyücü orta açık cilt tonu
-🧙🏼‍♂	erkek büyücü orta açık cilt tonu
+🧙🏼♀	kadın büyücü orta açık cilt tonu
+🧙🏼♂	erkek büyücü orta açık cilt tonu
 🧙🏽	büyücü orta cilt tonu
-🧙🏽‍♀	kadın büyücü orta cilt tonu
-🧙🏽‍♂	erkek büyücü orta cilt tonu
+🧙🏽♀	kadın büyücü orta cilt tonu
+🧙🏽♂	erkek büyücü orta cilt tonu
 🧙🏾	büyücü orta koyu cilt tonu
-🧙🏾‍♀	kadın büyücü orta koyu cilt tonu
-🧙🏾‍♂	erkek büyücü orta koyu cilt tonu
+🧙🏾♀	kadın büyücü orta koyu cilt tonu
+🧙🏾♂	erkek büyücü orta koyu cilt tonu
 🧙🏿	büyücü koyu cilt tonu
-🧙🏿‍♀	kadın büyücü koyu cilt tonu
-🧙🏿‍♂	erkek büyücü koyu cilt tonu
+🧙🏿♀	kadın büyücü koyu cilt tonu
+🧙🏿♂	erkek büyücü koyu cilt tonu
 🧚	peri
-🧚‍♀	kadın peri
-🧚‍♂	erkek peri
+🧚♀	kadın peri
+🧚♂	erkek peri
 🧚🏻	peri açık cilt tonu
-🧚🏻‍♀	kadın peri açık cilt tonu
-🧚🏻‍♂	erkek peri açık cilt tonu
+🧚🏻♀	kadın peri açık cilt tonu
+🧚🏻♂	erkek peri açık cilt tonu
 🧚🏼	peri orta açık cilt tonu
-🧚🏼‍♀	kadın peri orta açık cilt tonu
-🧚🏼‍♂	erkek peri orta açık cilt tonu
+🧚🏼♀	kadın peri orta açık cilt tonu
+🧚🏼♂	erkek peri orta açık cilt tonu
 🧚🏽	peri orta cilt tonu
-🧚🏽‍♀	kadın peri orta cilt tonu
-🧚🏽‍♂	erkek peri orta cilt tonu
+🧚🏽♀	kadın peri orta cilt tonu
+🧚🏽♂	erkek peri orta cilt tonu
 🧚🏾	peri orta koyu cilt tonu
-🧚🏾‍♀	kadın peri orta koyu cilt tonu
-🧚🏾‍♂	erkek peri orta koyu cilt tonu
+🧚🏾♀	kadın peri orta koyu cilt tonu
+🧚🏾♂	erkek peri orta koyu cilt tonu
 🧚🏿	peri koyu cilt tonu
-🧚🏿‍♀	kadın peri koyu cilt tonu
-🧚🏿‍♂	erkek peri koyu cilt tonu
+🧚🏿♀	kadın peri koyu cilt tonu
+🧚🏿♂	erkek peri koyu cilt tonu
 🧛	vampir
-🧛‍♀	kadın vampir
-🧛‍♂	erkek vampir
+🧛♀	kadın vampir
+🧛♂	erkek vampir
 🧛🏻	vampir açık cilt tonu
-🧛🏻‍♀	kadın vampir açık cilt tonu
-🧛🏻‍♂	erkek vampir açık cilt tonu
+🧛🏻♀	kadın vampir açık cilt tonu
+🧛🏻♂	erkek vampir açık cilt tonu
 🧛🏼	vampir orta açık cilt tonu
-🧛🏼‍♀	kadın vampir orta açık cilt tonu
-🧛🏼‍♂	erkek vampir orta açık cilt tonu
+🧛🏼♀	kadın vampir orta açık cilt tonu
+🧛🏼♂	erkek vampir orta açık cilt tonu
 🧛🏽	vampir orta cilt tonu
-🧛🏽‍♀	kadın vampir orta cilt tonu
-🧛🏽‍♂	erkek vampir orta cilt tonu
+🧛🏽♀	kadın vampir orta cilt tonu
+🧛🏽♂	erkek vampir orta cilt tonu
 🧛🏾	vampir orta koyu cilt tonu
-🧛🏾‍♀	kadın vampir orta koyu cilt tonu
-🧛🏾‍♂	erkek vampir orta koyu cilt tonu
+🧛🏾♀	kadın vampir orta koyu cilt tonu
+🧛🏾♂	erkek vampir orta koyu cilt tonu
 🧛🏿	vampir koyu cilt tonu
-🧛🏿‍♀	kadın vampir koyu cilt tonu
-🧛🏿‍♂	erkek vampir koyu cilt tonu
+🧛🏿♀	kadın vampir koyu cilt tonu
+🧛🏿♂	erkek vampir koyu cilt tonu
 🧜	balık insan
-🧜‍♀	denizkızı
-🧜‍♂	balık adam
+🧜♀	denizkızı
+🧜♂	balık adam
 🧜🏻	balık insan açık cilt tonu
-🧜🏻‍♀	denizkızı açık cilt tonu
-🧜🏻‍♂	balık adam açık cilt tonu
+🧜🏻♀	denizkızı açık cilt tonu
+🧜🏻♂	balık adam açık cilt tonu
 🧜🏼	balık insan orta açık cilt tonu
-🧜🏼‍♀	denizkızı orta açık cilt tonu
-🧜🏼‍♂	balık adam orta açık cilt tonu
+🧜🏼♀	denizkızı orta açık cilt tonu
+🧜🏼♂	balık adam orta açık cilt tonu
 🧜🏽	balık insan orta cilt tonu
-🧜🏽‍♀	denizkızı orta cilt tonu
-🧜🏽‍♂	balık adam orta cilt tonu
+🧜🏽♀	denizkızı orta cilt tonu
+🧜🏽♂	balık adam orta cilt tonu
 🧜🏾	balık insan orta koyu cilt tonu
-🧜🏾‍♀	denizkızı orta koyu cilt tonu
-🧜🏾‍♂	balık adam orta koyu cilt tonu
+🧜🏾♀	denizkızı orta koyu cilt tonu
+🧜🏾♂	balık adam orta koyu cilt tonu
 🧜🏿	balık insan koyu cilt tonu
-🧜🏿‍♀	denizkızı koyu cilt tonu
-🧜🏿‍♂	balık adam koyu cilt tonu
+🧜🏿♀	denizkızı koyu cilt tonu
+🧜🏿♂	balık adam koyu cilt tonu
 🧝	elf
-🧝‍♀	kadın elf
-🧝‍♂	erkek elf
+🧝♀	kadın elf
+🧝♂	erkek elf
 🧝🏻	elf açık cilt tonu
-🧝🏻‍♀	kadın elf açık cilt tonu
-🧝🏻‍♂	erkek elf açık cilt tonu
+🧝🏻♀	kadın elf açık cilt tonu
+🧝🏻♂	erkek elf açık cilt tonu
 🧝🏼	elf orta açık cilt tonu
-🧝🏼‍♀	kadın elf orta açık cilt tonu
-🧝🏼‍♂	erkek elf orta açık cilt tonu
+🧝🏼♀	kadın elf orta açık cilt tonu
+🧝🏼♂	erkek elf orta açık cilt tonu
 🧝🏽	elf orta cilt tonu
-🧝🏽‍♀	kadın elf orta cilt tonu
-🧝🏽‍♂	erkek elf orta cilt tonu
+🧝🏽♀	kadın elf orta cilt tonu
+🧝🏽♂	erkek elf orta cilt tonu
 🧝🏾	elf orta koyu cilt tonu
-🧝🏾‍♀	kadın elf orta koyu cilt tonu
-🧝🏾‍♂	erkek elf orta koyu cilt tonu
+🧝🏾♀	kadın elf orta koyu cilt tonu
+🧝🏾♂	erkek elf orta koyu cilt tonu
 🧝🏿	elf koyu cilt tonu
-🧝🏿‍♀	kadın elf koyu cilt tonu
-🧝🏿‍♂	erkek elf koyu cilt tonu
+🧝🏿♀	kadın elf koyu cilt tonu
+🧝🏿♂	erkek elf koyu cilt tonu
 🧞	cin
-🧞‍♀	kadın cin
-🧞‍♂	erkek cin
+🧞♀	kadın cin
+🧞♂	erkek cin
 🧟	zombi
-🧟‍♀	kadın zombi
-🧟‍♂	erkek zombi
+🧟♀	kadın zombi
+🧟♂	erkek zombi
 🧠	beyin
 🧡	turuncu kalp
 🧢	siperli şapka
@@ -4148,30 +4148,30 @@ $textwords
 🫰🏿	işaret parmağı ve baş parmak birbirine geçmiş el koyu cilt tonu
 🫱	sağa bakan el
 🫱🏻	sağa bakan el açık cilt tonu
-🫱🏻‍🫲🏼	el sıkışma açık cilt tonu orta açık cilt tonu
-🫱🏻‍🫲🏽	el sıkışma açık cilt tonu orta cilt tonu
-🫱🏻‍🫲🏾	el sıkışma açık cilt tonu orta koyu cilt tonu
-🫱🏻‍🫲🏿	el sıkışma açık cilt tonu koyu cilt tonu
+🫱🏻🫲🏼	el sıkışma açık cilt tonu orta açık cilt tonu
+🫱🏻🫲🏽	el sıkışma açık cilt tonu orta cilt tonu
+🫱🏻🫲🏾	el sıkışma açık cilt tonu orta koyu cilt tonu
+🫱🏻🫲🏿	el sıkışma açık cilt tonu koyu cilt tonu
 🫱🏼	sağa bakan el orta açık cilt tonu
-🫱🏼‍🫲🏻	el sıkışma orta açık cilt tonu açık cilt tonu
-🫱🏼‍🫲🏽	el sıkışma orta açık cilt tonu orta cilt tonu
-🫱🏼‍🫲🏾	el sıkışma orta açık cilt tonu orta koyu cilt tonu
-🫱🏼‍🫲🏿	el sıkışma orta açık cilt tonu koyu cilt tonu
+🫱🏼🫲🏻	el sıkışma orta açık cilt tonu açık cilt tonu
+🫱🏼🫲🏽	el sıkışma orta açık cilt tonu orta cilt tonu
+🫱🏼🫲🏾	el sıkışma orta açık cilt tonu orta koyu cilt tonu
+🫱🏼🫲🏿	el sıkışma orta açık cilt tonu koyu cilt tonu
 🫱🏽	sağa bakan el orta cilt tonu
-🫱🏽‍🫲🏻	el sıkışma orta cilt tonu açık cilt tonu
-🫱🏽‍🫲🏼	el sıkışma orta cilt tonu orta açık cilt tonu
-🫱🏽‍🫲🏾	el sıkışma orta cilt tonu orta koyu cilt tonu
-🫱🏽‍🫲🏿	el sıkışma orta cilt tonu koyu cilt tonu
+🫱🏽🫲🏻	el sıkışma orta cilt tonu açık cilt tonu
+🫱🏽🫲🏼	el sıkışma orta cilt tonu orta açık cilt tonu
+🫱🏽🫲🏾	el sıkışma orta cilt tonu orta koyu cilt tonu
+🫱🏽🫲🏿	el sıkışma orta cilt tonu koyu cilt tonu
 🫱🏾	sağa bakan el orta koyu cilt tonu
-🫱🏾‍🫲🏻	el sıkışma orta koyu cilt tonu açık cilt tonu
-🫱🏾‍🫲🏼	el sıkışma orta koyu cilt tonu orta açık cilt tonu
-🫱🏾‍🫲🏽	el sıkışma orta koyu cilt tonu orta cilt tonu
-🫱🏾‍🫲🏿	el sıkışma orta koyu cilt tonu koyu cilt tonu
+🫱🏾🫲🏻	el sıkışma orta koyu cilt tonu açık cilt tonu
+🫱🏾🫲🏼	el sıkışma orta koyu cilt tonu orta açık cilt tonu
+🫱🏾🫲🏽	el sıkışma orta koyu cilt tonu orta cilt tonu
+🫱🏾🫲🏿	el sıkışma orta koyu cilt tonu koyu cilt tonu
 🫱🏿	sağa bakan el koyu cilt tonu
-🫱🏿‍🫲🏻	el sıkışma koyu cilt tonu açık cilt tonu
-🫱🏿‍🫲🏼	el sıkışma koyu cilt tonu orta açık cilt tonu
-🫱🏿‍🫲🏽	el sıkışma koyu cilt tonu orta cilt tonu
-🫱🏿‍🫲🏾	el sıkışma koyu cilt tonu orta koyu cilt tonu
+🫱🏿🫲🏻	el sıkışma koyu cilt tonu açık cilt tonu
+🫱🏿🫲🏼	el sıkışma koyu cilt tonu orta açık cilt tonu
+🫱🏿🫲🏽	el sıkışma koyu cilt tonu orta cilt tonu
+🫱🏿🫲🏾	el sıkışma koyu cilt tonu orta koyu cilt tonu
 🫲	sola bakan el
 🫲🏻	sola bakan el açık cilt tonu
 🫲🏼	sola bakan el orta açık cilt tonu

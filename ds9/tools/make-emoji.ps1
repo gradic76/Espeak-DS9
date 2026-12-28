@@ -60,7 +60,7 @@ function List-Keys([string] $dict) {
     return ,$keys
 }
 
-function Clean-Key([string] $k) { return ($k -replace '[︎️‍]', '') }   # the engine ignores variation selectors and ZWJ
+function Clean-Key([string] $k) { $ignore = "[" + [char]0xFE0E + [char]0xFE0F + [char]0x200D + "]"; return ($k -replace $ignore, '') }   # the engine ignores variation selectors and ZWJ (ASCII only: PowerShell 5.1 reads this file as ANSI)
 
 function Keep-Key([string] $k, $listKeys) {
     if ($k -eq '') { return $false }

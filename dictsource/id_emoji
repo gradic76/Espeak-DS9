@@ -16,6 +16,7 @@ $textwords
 ₩	won
 ₰	penny jerman
 ₮	Tugrik Mongolia
+€	euro
 ฿	Baht Thailand
 ៛	Riel Kamboja
 ؋	Afgani Afganistan
@@ -394,8 +395,8 @@ $textwords
 ❗	tanda seru merah
 ❣	tanda seru berbentuk hati
 ❤	hati merah
-❤‍🔥	hati berapi-api
-❤‍🩹	mengobati hati terluka
+❤🔥	hati berapi-api
+❤🩹	mengobati hati terluka
 ℗	hak cipta rekaman suara
 ✅	tanda centang putih tebal
 ✊	tangan terkepal ke atas
@@ -463,24 +464,24 @@ $textwords
 ⛹	orang memantulkan bola
 ⛺	tenda
 ⛽	pompa bahan bakar
-⛹‍♀	wanita memantulkan bola
-⛹‍♂	pria memantulkan bola
+⛹♀	wanita memantulkan bola
+⛹♂	pria memantulkan bola
 ⛹🏻	orang memantulkan bola warna kulit cerah
-⛹🏻‍♀	wanita memantulkan bola warna kulit cerah
-⛹🏻‍♂	pria memantulkan bola warna kulit cerah
+⛹🏻♀	wanita memantulkan bola warna kulit cerah
+⛹🏻♂	pria memantulkan bola warna kulit cerah
 ⛹🏼	orang memantulkan bola warna kulit cerah-sedang
-⛹🏼‍♀	wanita memantulkan bola warna kulit cerah-sedang
-⛹🏼‍♂	pria memantulkan bola warna kulit cerah-sedang
+⛹🏼♀	wanita memantulkan bola warna kulit cerah-sedang
+⛹🏼♂	pria memantulkan bola warna kulit cerah-sedang
 ⛹🏽	orang memantulkan bola warna kulit sedang
-⛹🏽‍♀	wanita memantulkan bola warna kulit sedang
-⛹🏽‍♂	pria memantulkan bola warna kulit sedang
+⛹🏽♀	wanita memantulkan bola warna kulit sedang
+⛹🏽♂	pria memantulkan bola warna kulit sedang
 ⛹🏾	orang memantulkan bola warna kulit gelap-sedang
-⛹🏾‍♀	wanita memantulkan bola warna kulit gelap-sedang
-⛹🏾‍♂	pria memantulkan bola warna kulit gelap-sedang
+⛹🏾♀	wanita memantulkan bola warna kulit gelap-sedang
+⛹🏾♂	pria memantulkan bola warna kulit gelap-sedang
 ⛹🏿	orang memantulkan bola warna kulit gelap
-⛹🏿‍♀	wanita memantulkan bola warna kulit gelap
-⛹🏿‍♂	pria memantulkan bola warna kulit gelap
-⛓‍💥	rantai putus
+⛹🏿♀	wanita memantulkan bola warna kulit gelap
+⛹🏿♂	pria memantulkan bola warna kulit gelap
+⛓💥	rantai putus
 ⭐	bintang medium putih
 ⭕	lingkaran besar tebal
 ∞	tanda tak terhingga
@@ -844,7 +845,7 @@ $textwords
 🍂	daun berguguran
 🍃	daun tertiup angin
 🍄	jamur
-🍄‍🟫	jamur cokelat
+🍄🟫	jamur cokelat
 🍅	tomat
 🍆	terung
 🍇	anggur
@@ -852,7 +853,7 @@ $textwords
 🍉	semangka
 🍊	buah jeruk
 🍋	lemon
-🍋‍🟩	jeruk limau
+🍋🟩	jeruk limau
 🍌	pisang
 🍍	nanas
 🍎	apel merah
@@ -978,59 +979,59 @@ $textwords
 🏂🏾	peselancar salju warna kulit gelap-sedang
 🏂🏿	peselancar salju warna kulit gelap
 🏃	orang berlari
-🏃‍➡	orang berlari menghadap kanan
-🏃‍♀	wanita berlari
-🏃‍♀‍➡	wanita berlari menghadap kanan
-🏃‍♂	pria berlari
-🏃‍♂‍➡	pria berlari menghadap kanan
+🏃➡	orang berlari menghadap kanan
+🏃♀	wanita berlari
+🏃♀➡	wanita berlari menghadap kanan
+🏃♂	pria berlari
+🏃♂➡	pria berlari menghadap kanan
 🏃🏻	orang berlari warna kulit cerah
-🏃🏻‍➡	orang berlari warna kulit cerah menghadap kanan
-🏃🏻‍♀	wanita berlari warna kulit cerah
-🏃🏻‍♀‍➡	wanita berlari warna kulit cerah menghadap kanan
-🏃🏻‍♂	pria berlari warna kulit cerah
-🏃🏻‍♂‍➡	pria berlari warna kulit cerah menghadap kanan
+🏃🏻➡	orang berlari warna kulit cerah menghadap kanan
+🏃🏻♀	wanita berlari warna kulit cerah
+🏃🏻♀➡	wanita berlari warna kulit cerah menghadap kanan
+🏃🏻♂	pria berlari warna kulit cerah
+🏃🏻♂➡	pria berlari warna kulit cerah menghadap kanan
 🏃🏼	orang berlari warna kulit cerah-sedang
-🏃🏼‍➡	orang berlari warna kulit cerah-sedang menghadap kanan
-🏃🏼‍♀	wanita berlari warna kulit cerah-sedang
-🏃🏼‍♀‍➡	wanita berlari warna kulit cerah-sedang menghadap kanan
-🏃🏼‍♂	pria berlari warna kulit cerah-sedang
-🏃🏼‍♂‍➡	pria berlari warna kulit cerah-sedang menghadap kanan
+🏃🏼➡	orang berlari warna kulit cerah-sedang menghadap kanan
+🏃🏼♀	wanita berlari warna kulit cerah-sedang
+🏃🏼♀➡	wanita berlari warna kulit cerah-sedang menghadap kanan
+🏃🏼♂	pria berlari warna kulit cerah-sedang
+🏃🏼♂➡	pria berlari warna kulit cerah-sedang menghadap kanan
 🏃🏽	orang berlari warna kulit sedang
-🏃🏽‍➡	orang berlari warna kulit sedang menghadap kanan
-🏃🏽‍♀	wanita berlari warna kulit sedang
-🏃🏽‍♀‍➡	wanita berlari warna kulit sedang menghadap kanan
-🏃🏽‍♂	pria berlari warna kulit sedang
-🏃🏽‍♂‍➡	pria berlari warna kulit sedang menghadap kanan
+🏃🏽➡	orang berlari warna kulit sedang menghadap kanan
+🏃🏽♀	wanita berlari warna kulit sedang
+🏃🏽♀➡	wanita berlari warna kulit sedang menghadap kanan
+🏃🏽♂	pria berlari warna kulit sedang
+🏃🏽♂➡	pria berlari warna kulit sedang menghadap kanan
 🏃🏾	orang berlari warna kulit gelap-sedang
-🏃🏾‍➡	orang berlari warna kulit gelap-sedang menghadap kanan
-🏃🏾‍♀	wanita berlari warna kulit gelap-sedang
-🏃🏾‍♀‍➡	wanita berlari warna kulit gelap-sedang menghadap kanan
-🏃🏾‍♂	pria berlari warna kulit gelap-sedang
-🏃🏾‍♂‍➡	pria berlari warna kulit gelap-sedang menghadap kanan
+🏃🏾➡	orang berlari warna kulit gelap-sedang menghadap kanan
+🏃🏾♀	wanita berlari warna kulit gelap-sedang
+🏃🏾♀➡	wanita berlari warna kulit gelap-sedang menghadap kanan
+🏃🏾♂	pria berlari warna kulit gelap-sedang
+🏃🏾♂➡	pria berlari warna kulit gelap-sedang menghadap kanan
 🏃🏿	orang berlari warna kulit gelap
-🏃🏿‍➡	orang berlari warna kulit gelap menghadap kanan
-🏃🏿‍♀	wanita berlari warna kulit gelap
-🏃🏿‍♀‍➡	wanita berlari warna kulit gelap menghadap kanan
-🏃🏿‍♂	pria berlari warna kulit gelap
-🏃🏿‍♂‍➡	pria berlari warna kulit gelap menghadap kanan
+🏃🏿➡	orang berlari warna kulit gelap menghadap kanan
+🏃🏿♀	wanita berlari warna kulit gelap
+🏃🏿♀➡	wanita berlari warna kulit gelap menghadap kanan
+🏃🏿♂	pria berlari warna kulit gelap
+🏃🏿♂➡	pria berlari warna kulit gelap menghadap kanan
 🏄	orang berselancar
-🏄‍♀	wanita berselancar
-🏄‍♂	pria berselancar
+🏄♀	wanita berselancar
+🏄♂	pria berselancar
 🏄🏻	orang berselancar warna kulit cerah
-🏄🏻‍♀	wanita berselancar warna kulit cerah
-🏄🏻‍♂	pria berselancar warna kulit cerah
+🏄🏻♀	wanita berselancar warna kulit cerah
+🏄🏻♂	pria berselancar warna kulit cerah
 🏄🏼	orang berselancar warna kulit cerah-sedang
-🏄🏼‍♀	wanita berselancar warna kulit cerah-sedang
-🏄🏼‍♂	pria berselancar warna kulit cerah-sedang
+🏄🏼♀	wanita berselancar warna kulit cerah-sedang
+🏄🏼♂	pria berselancar warna kulit cerah-sedang
 🏄🏽	orang berselancar warna kulit sedang
-🏄🏽‍♀	wanita berselancar warna kulit sedang
-🏄🏽‍♂	pria berselancar warna kulit sedang
+🏄🏽♀	wanita berselancar warna kulit sedang
+🏄🏽♂	pria berselancar warna kulit sedang
 🏄🏾	orang berselancar warna kulit gelap-sedang
-🏄🏾‍♀	wanita berselancar warna kulit gelap-sedang
-🏄🏾‍♂	pria berselancar warna kulit gelap-sedang
+🏄🏾♀	wanita berselancar warna kulit gelap-sedang
+🏄🏾♂	pria berselancar warna kulit gelap-sedang
 🏄🏿	orang berselancar warna kulit gelap
-🏄🏿‍♀	wanita berselancar warna kulit gelap
-🏄🏿‍♂	pria berselancar warna kulit gelap
+🏄🏿♀	wanita berselancar warna kulit gelap
+🏄🏿♂	pria berselancar warna kulit gelap
 🏅	medali olahraga
 🏆	piala
 🏇	balap kuda
@@ -1042,59 +1043,59 @@ $textwords
 🏈	American football
 🏉	sepak bola rugbi
 🏊	orang berenang
-🏊‍♀	wanita berenang
-🏊‍♂	pria berenang
+🏊♀	wanita berenang
+🏊♂	pria berenang
 🏊🏻	orang berenang warna kulit cerah
-🏊🏻‍♀	wanita berenang warna kulit cerah
-🏊🏻‍♂	pria berenang warna kulit cerah
+🏊🏻♀	wanita berenang warna kulit cerah
+🏊🏻♂	pria berenang warna kulit cerah
 🏊🏼	orang berenang warna kulit cerah-sedang
-🏊🏼‍♀	wanita berenang warna kulit cerah-sedang
-🏊🏼‍♂	pria berenang warna kulit cerah-sedang
+🏊🏼♀	wanita berenang warna kulit cerah-sedang
+🏊🏼♂	pria berenang warna kulit cerah-sedang
 🏊🏽	orang berenang warna kulit sedang
-🏊🏽‍♀	wanita berenang warna kulit sedang
-🏊🏽‍♂	pria berenang warna kulit sedang
+🏊🏽♀	wanita berenang warna kulit sedang
+🏊🏽♂	pria berenang warna kulit sedang
 🏊🏾	orang berenang warna kulit gelap-sedang
-🏊🏾‍♀	wanita berenang warna kulit gelap-sedang
-🏊🏾‍♂	pria berenang warna kulit gelap-sedang
+🏊🏾♀	wanita berenang warna kulit gelap-sedang
+🏊🏾♂	pria berenang warna kulit gelap-sedang
 🏊🏿	orang berenang warna kulit gelap
-🏊🏿‍♀	wanita berenang warna kulit gelap
-🏊🏿‍♂	pria berenang warna kulit gelap
+🏊🏿♀	wanita berenang warna kulit gelap
+🏊🏿♂	pria berenang warna kulit gelap
 🏋	orang mengangkat beban
-🏋‍♀	wanita mengangkat beban
-🏋‍♂	pria mengangkat beban
+🏋♀	wanita mengangkat beban
+🏋♂	pria mengangkat beban
 🏋🏻	orang mengangkat beban warna kulit cerah
-🏋🏻‍♀	wanita mengangkat beban warna kulit cerah
-🏋🏻‍♂	pria mengangkat beban warna kulit cerah
+🏋🏻♀	wanita mengangkat beban warna kulit cerah
+🏋🏻♂	pria mengangkat beban warna kulit cerah
 🏋🏼	orang mengangkat beban warna kulit cerah-sedang
-🏋🏼‍♀	wanita mengangkat beban warna kulit cerah-sedang
-🏋🏼‍♂	pria mengangkat beban warna kulit cerah-sedang
+🏋🏼♀	wanita mengangkat beban warna kulit cerah-sedang
+🏋🏼♂	pria mengangkat beban warna kulit cerah-sedang
 🏋🏽	orang mengangkat beban warna kulit sedang
-🏋🏽‍♀	wanita mengangkat beban warna kulit sedang
-🏋🏽‍♂	pria mengangkat beban warna kulit sedang
+🏋🏽♀	wanita mengangkat beban warna kulit sedang
+🏋🏽♂	pria mengangkat beban warna kulit sedang
 🏋🏾	orang mengangkat beban warna kulit gelap-sedang
-🏋🏾‍♀	wanita mengangkat beban warna kulit gelap-sedang
-🏋🏾‍♂	pria mengangkat beban warna kulit gelap-sedang
+🏋🏾♀	wanita mengangkat beban warna kulit gelap-sedang
+🏋🏾♂	pria mengangkat beban warna kulit gelap-sedang
 🏋🏿	orang mengangkat beban warna kulit gelap
-🏋🏿‍♀	wanita mengangkat beban warna kulit gelap
-🏋🏿‍♂	pria mengangkat beban warna kulit gelap
+🏋🏿♀	wanita mengangkat beban warna kulit gelap
+🏋🏿♂	pria mengangkat beban warna kulit gelap
 🏌	orang bermain golf
-🏌‍♀	wanita bermain golf
-🏌‍♂	pria bermain golf
+🏌♀	wanita bermain golf
+🏌♂	pria bermain golf
 🏌🏻	orang bermain golf warna kulit cerah
-🏌🏻‍♀	wanita bermain golf warna kulit cerah
-🏌🏻‍♂	pria bermain golf warna kulit cerah
+🏌🏻♀	wanita bermain golf warna kulit cerah
+🏌🏻♂	pria bermain golf warna kulit cerah
 🏌🏼	orang bermain golf warna kulit cerah-sedang
-🏌🏼‍♀	wanita bermain golf warna kulit cerah-sedang
-🏌🏼‍♂	pria bermain golf warna kulit cerah-sedang
+🏌🏼♀	wanita bermain golf warna kulit cerah-sedang
+🏌🏼♂	pria bermain golf warna kulit cerah-sedang
 🏌🏽	orang bermain golf warna kulit sedang
-🏌🏽‍♀	wanita bermain golf warna kulit sedang
-🏌🏽‍♂	pria bermain golf warna kulit sedang
+🏌🏽♀	wanita bermain golf warna kulit sedang
+🏌🏽♂	pria bermain golf warna kulit sedang
 🏌🏾	orang bermain golf warna kulit gelap-sedang
-🏌🏾‍♀	wanita bermain golf warna kulit gelap-sedang
-🏌🏾‍♂	pria bermain golf warna kulit gelap-sedang
+🏌🏾♀	wanita bermain golf warna kulit gelap-sedang
+🏌🏾♂	pria bermain golf warna kulit gelap-sedang
 🏌🏿	orang bermain golf warna kulit gelap
-🏌🏿‍♀	wanita bermain golf warna kulit gelap
-🏌🏿‍♂	pria bermain golf warna kulit gelap
+🏌🏿♀	wanita bermain golf warna kulit gelap
+🏌🏿♂	pria bermain golf warna kulit gelap
 🏍	sepeda motor
 🏎	mobil balap
 🏏	kriket
@@ -1132,10 +1133,10 @@ $textwords
 🏯	kastel Jepang
 🏰	kastel
 🏳	bendera putih
-🏳‍⚧	bendera transgender
-🏳‍🌈	bendera pelangi
+🏳⚧	bendera transgender
+🏳🌈	bendera pelangi
 🏴	bendera hitam
-🏴‍☠	bendera bajak laut
+🏴☠	bendera bajak laut
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	bendera Inggris
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	bendera Skotlandia
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	bendera Wales
@@ -1153,7 +1154,7 @@ $textwords
 🐆	macan tutul
 🐇	kelinci
 🐈	kucing
-🐈‍⬛	kucing hitam
+🐈⬛	kucing hitam
 🐉	naga
 🐊	buaya
 🐋	ikan paus
@@ -1167,7 +1168,7 @@ $textwords
 🐓	ayam jago
 🐔	ayam
 🐕	anjing
-🐕‍🦺	anjing pembimbing
+🐕🦺	anjing pembimbing
 🐖	babi
 🐗	babi hutan
 🐘	gajah
@@ -1185,8 +1186,8 @@ $textwords
 🐤	itik bayi
 🐥	itik bayi menghadap ke depan
 🐦	burung
-🐦‍⬛	burung hitam
-🐦‍🔥	phoenix
+🐦⬛	burung hitam
+🐦🔥	phoenix
 🐧	pinguin
 🐨	koala
 🐩	pudel
@@ -1208,14 +1209,14 @@ $textwords
 🐹	hamster
 🐺	serigala
 🐻	beruang
-🐻‍❄	beruang kutub
+🐻❄	beruang kutub
 🐼	panda
 🐽	hidung babi
 🐾	jejak kaki hewan
 🐿	tupai
 👀	dua mata
 👁	satu mata
-👁‍🗨	mata di dalam gelembung ucapan
+👁🗨	mata di dalam gelembung ucapan
 👂	telinga
 👂🏻	telinga warna kulit cerah
 👂🏼	telinga warna kulit cerah-sedang
@@ -1330,662 +1331,662 @@ $textwords
 👧🏾	anak perempuan warna kulit gelap-sedang
 👧🏿	anak perempuan warna kulit gelap
 👨	pria
-👨‍✈	pilot pria
-👨‍❤‍👨	pasangan dengan hati pria pria
-👨‍❤‍💋‍👨	berciuman pria pria
-👨‍⚕	pekerja kesehatan pria
-👨‍⚖	hakim pria
-👨‍🌾	petani pria
-👨‍🍳	koki pria
-👨‍🍼	pria menyusui bayi
-👨‍🎓	sarjana pria
-👨‍🎤	penyanyi pria
-👨‍🎨	seniman pria
-👨‍🏫	pengajar pria
-👨‍🏭	pekerja pabrik pria
+👨✈	pilot pria
+👨❤👨	pasangan dengan hati pria pria
+👨❤💋👨	berciuman pria pria
+👨⚕	pekerja kesehatan pria
+👨⚖	hakim pria
+👨🌾	petani pria
+👨🍳	koki pria
+👨🍼	pria menyusui bayi
+👨🎓	sarjana pria
+👨🎤	penyanyi pria
+👨🎨	seniman pria
+👨🏫	pengajar pria
+👨🏭	pekerja pabrik pria
 👨🏻	pria warna kulit cerah
-👨🏻‍✈	pilot pria warna kulit cerah
-👨🏻‍❤‍👨🏻	pasangan dengan hati pria pria warna kulit cerah
-👨🏻‍❤‍👨🏼	pasangan dengan hati pria pria warna kulit cerah warna kulit cerah-sedang
-👨🏻‍❤‍👨🏽	pasangan dengan hati pria pria warna kulit cerah warna kulit sedang
-👨🏻‍❤‍👨🏾	pasangan dengan hati pria pria warna kulit cerah warna kulit gelap-sedang
-👨🏻‍❤‍👨🏿	pasangan dengan hati pria pria warna kulit cerah warna kulit gelap
-👨🏻‍❤‍💋‍👨🏻	berciuman pria pria warna kulit cerah
-👨🏻‍❤‍💋‍👨🏼	berciuman pria pria warna kulit cerah warna kulit cerah-sedang
-👨🏻‍❤‍💋‍👨🏽	berciuman pria pria warna kulit cerah warna kulit sedang
-👨🏻‍❤‍💋‍👨🏾	berciuman pria pria warna kulit cerah warna kulit gelap-sedang
-👨🏻‍❤‍💋‍👨🏿	berciuman pria pria warna kulit cerah warna kulit gelap
-👨🏻‍⚕	pekerja kesehatan pria warna kulit cerah
-👨🏻‍⚖	hakim pria warna kulit cerah
-👨🏻‍🌾	petani pria warna kulit cerah
-👨🏻‍🍳	koki pria warna kulit cerah
-👨🏻‍🍼	pria menyusui bayi warna kulit cerah
-👨🏻‍🎓	sarjana pria warna kulit cerah
-👨🏻‍🎤	penyanyi pria warna kulit cerah
-👨🏻‍🎨	seniman pria warna kulit cerah
-👨🏻‍🏫	pengajar pria warna kulit cerah
-👨🏻‍🏭	pekerja pabrik pria warna kulit cerah
-👨🏻‍🐰‍👨🏼	pria dengan telinga kelinci warna kulit cerah warna kulit cerah-sedang
-👨🏻‍🐰‍👨🏽	pria dengan telinga kelinci warna kulit cerah warna kulit sedang
-👨🏻‍🐰‍👨🏾	pria dengan telinga kelinci warna kulit cerah warna kulit gelap-sedang
-👨🏻‍🐰‍👨🏿	pria dengan telinga kelinci warna kulit cerah warna kulit gelap
-👨🏻‍💻	ahli teknologi pria warna kulit cerah
-👨🏻‍💼	pekerja kantor pria warna kulit cerah
-👨🏻‍🔧	montir pria warna kulit cerah
-👨🏻‍🔬	ilmuwan pria warna kulit cerah
-👨🏻‍🚀	antariksawan pria warna kulit cerah
-👨🏻‍🚒	pemadam kebakaran pria warna kulit cerah
-👨🏻‍🤝‍👨🏼	dua pria bergandengan warna kulit cerah warna kulit cerah-sedang
-👨🏻‍🤝‍👨🏽	dua pria bergandengan warna kulit cerah warna kulit sedang
-👨🏻‍🤝‍👨🏾	dua pria bergandengan warna kulit cerah warna kulit gelap-sedang
-👨🏻‍🤝‍👨🏿	dua pria bergandengan warna kulit cerah warna kulit gelap
-👨🏻‍🦯	pria dengan tongkat warna kulit cerah
-👨🏻‍🦯‍➡	pria dengan tongkat warna kulit cerah menghadap kanan
-👨🏻‍🦰	pria warna kulit cerah rambut merah
-👨🏻‍🦱	pria warna kulit cerah rambut keriting
-👨🏻‍🦲	pria warna kulit cerah gundul
-👨🏻‍🦳	pria warna kulit cerah rambut putih
-👨🏻‍🦼	pria dengan kursi roda bermotor warna kulit cerah
-👨🏻‍🦼‍➡	pria dengan kursi roda bermotor warna kulit cerah menghadap kanan
-👨🏻‍🦽	pria dengan kursi roda manual warna kulit cerah
-👨🏻‍🦽‍➡	pria dengan kursi roda manual warna kulit cerah menghadap kanan
-👨🏻‍🫯‍👨🏼	pria bergulat warna kulit cerah warna kulit cerah-sedang
-👨🏻‍🫯‍👨🏽	pria bergulat warna kulit cerah warna kulit sedang
-👨🏻‍🫯‍👨🏾	pria bergulat warna kulit cerah warna kulit gelap-sedang
-👨🏻‍🫯‍👨🏿	pria bergulat warna kulit cerah warna kulit gelap
+👨🏻✈	pilot pria warna kulit cerah
+👨🏻❤👨🏻	pasangan dengan hati pria pria warna kulit cerah
+👨🏻❤👨🏼	pasangan dengan hati pria pria warna kulit cerah warna kulit cerah-sedang
+👨🏻❤👨🏽	pasangan dengan hati pria pria warna kulit cerah warna kulit sedang
+👨🏻❤👨🏾	pasangan dengan hati pria pria warna kulit cerah warna kulit gelap-sedang
+👨🏻❤👨🏿	pasangan dengan hati pria pria warna kulit cerah warna kulit gelap
+👨🏻❤💋👨🏻	berciuman pria pria warna kulit cerah
+👨🏻❤💋👨🏼	berciuman pria pria warna kulit cerah warna kulit cerah-sedang
+👨🏻❤💋👨🏽	berciuman pria pria warna kulit cerah warna kulit sedang
+👨🏻❤💋👨🏾	berciuman pria pria warna kulit cerah warna kulit gelap-sedang
+👨🏻❤💋👨🏿	berciuman pria pria warna kulit cerah warna kulit gelap
+👨🏻⚕	pekerja kesehatan pria warna kulit cerah
+👨🏻⚖	hakim pria warna kulit cerah
+👨🏻🌾	petani pria warna kulit cerah
+👨🏻🍳	koki pria warna kulit cerah
+👨🏻🍼	pria menyusui bayi warna kulit cerah
+👨🏻🎓	sarjana pria warna kulit cerah
+👨🏻🎤	penyanyi pria warna kulit cerah
+👨🏻🎨	seniman pria warna kulit cerah
+👨🏻🏫	pengajar pria warna kulit cerah
+👨🏻🏭	pekerja pabrik pria warna kulit cerah
+👨🏻🐰👨🏼	pria dengan telinga kelinci warna kulit cerah warna kulit cerah-sedang
+👨🏻🐰👨🏽	pria dengan telinga kelinci warna kulit cerah warna kulit sedang
+👨🏻🐰👨🏾	pria dengan telinga kelinci warna kulit cerah warna kulit gelap-sedang
+👨🏻🐰👨🏿	pria dengan telinga kelinci warna kulit cerah warna kulit gelap
+👨🏻💻	ahli teknologi pria warna kulit cerah
+👨🏻💼	pekerja kantor pria warna kulit cerah
+👨🏻🔧	montir pria warna kulit cerah
+👨🏻🔬	ilmuwan pria warna kulit cerah
+👨🏻🚀	antariksawan pria warna kulit cerah
+👨🏻🚒	pemadam kebakaran pria warna kulit cerah
+👨🏻🤝👨🏼	dua pria bergandengan warna kulit cerah warna kulit cerah-sedang
+👨🏻🤝👨🏽	dua pria bergandengan warna kulit cerah warna kulit sedang
+👨🏻🤝👨🏾	dua pria bergandengan warna kulit cerah warna kulit gelap-sedang
+👨🏻🤝👨🏿	dua pria bergandengan warna kulit cerah warna kulit gelap
+👨🏻🦯	pria dengan tongkat warna kulit cerah
+👨🏻🦯➡	pria dengan tongkat warna kulit cerah menghadap kanan
+👨🏻🦰	pria warna kulit cerah rambut merah
+👨🏻🦱	pria warna kulit cerah rambut keriting
+👨🏻🦲	pria warna kulit cerah gundul
+👨🏻🦳	pria warna kulit cerah rambut putih
+👨🏻🦼	pria dengan kursi roda bermotor warna kulit cerah
+👨🏻🦼➡	pria dengan kursi roda bermotor warna kulit cerah menghadap kanan
+👨🏻🦽	pria dengan kursi roda manual warna kulit cerah
+👨🏻🦽➡	pria dengan kursi roda manual warna kulit cerah menghadap kanan
+👨🏻🫯👨🏼	pria bergulat warna kulit cerah warna kulit cerah-sedang
+👨🏻🫯👨🏽	pria bergulat warna kulit cerah warna kulit sedang
+👨🏻🫯👨🏾	pria bergulat warna kulit cerah warna kulit gelap-sedang
+👨🏻🫯👨🏿	pria bergulat warna kulit cerah warna kulit gelap
 👨🏼	pria warna kulit cerah-sedang
-👨🏼‍✈	pilot pria warna kulit cerah-sedang
-👨🏼‍❤‍👨🏻	pasangan dengan hati pria pria warna kulit cerah-sedang warna kulit cerah
-👨🏼‍❤‍👨🏼	pasangan dengan hati pria pria warna kulit cerah-sedang
-👨🏼‍❤‍👨🏽	pasangan dengan hati pria pria warna kulit cerah-sedang warna kulit sedang
-👨🏼‍❤‍👨🏾	pasangan dengan hati pria pria warna kulit cerah-sedang warna kulit gelap-sedang
-👨🏼‍❤‍👨🏿	pasangan dengan hati pria pria warna kulit cerah-sedang warna kulit gelap
-👨🏼‍❤‍💋‍👨🏻	berciuman pria pria warna kulit cerah-sedang warna kulit cerah
-👨🏼‍❤‍💋‍👨🏼	berciuman pria pria warna kulit cerah-sedang
-👨🏼‍❤‍💋‍👨🏽	berciuman pria pria warna kulit cerah-sedang warna kulit sedang
-👨🏼‍❤‍💋‍👨🏾	berciuman pria pria warna kulit cerah-sedang warna kulit gelap-sedang
-👨🏼‍❤‍💋‍👨🏿	berciuman pria pria warna kulit cerah-sedang warna kulit gelap
-👨🏼‍⚕	pekerja kesehatan pria warna kulit cerah-sedang
-👨🏼‍⚖	hakim pria warna kulit cerah-sedang
-👨🏼‍🌾	petani pria warna kulit cerah-sedang
-👨🏼‍🍳	koki pria warna kulit cerah-sedang
-👨🏼‍🍼	pria menyusui bayi warna kulit cerah-sedang
-👨🏼‍🎓	sarjana pria warna kulit cerah-sedang
-👨🏼‍🎤	penyanyi pria warna kulit cerah-sedang
-👨🏼‍🎨	seniman pria warna kulit cerah-sedang
-👨🏼‍🏫	pengajar pria warna kulit cerah-sedang
-👨🏼‍🏭	pekerja pabrik pria warna kulit cerah-sedang
-👨🏼‍🐰‍👨🏻	pria dengan telinga kelinci warna kulit cerah-sedang warna kulit cerah
-👨🏼‍🐰‍👨🏽	pria dengan telinga kelinci warna kulit cerah-sedang warna kulit sedang
-👨🏼‍🐰‍👨🏾	pria dengan telinga kelinci warna kulit cerah-sedang warna kulit gelap-sedang
-👨🏼‍🐰‍👨🏿	pria dengan telinga kelinci warna kulit cerah-sedang warna kulit gelap
-👨🏼‍💻	ahli teknologi pria warna kulit cerah-sedang
-👨🏼‍💼	pekerja kantor pria warna kulit cerah-sedang
-👨🏼‍🔧	montir pria warna kulit cerah-sedang
-👨🏼‍🔬	ilmuwan pria warna kulit cerah-sedang
-👨🏼‍🚀	antariksawan pria warna kulit cerah-sedang
-👨🏼‍🚒	pemadam kebakaran pria warna kulit cerah-sedang
-👨🏼‍🤝‍👨🏻	dua pria bergandengan warna kulit cerah-sedang warna kulit cerah
-👨🏼‍🤝‍👨🏽	dua pria bergandengan warna kulit cerah-sedang warna kulit sedang
-👨🏼‍🤝‍👨🏾	dua pria bergandengan warna kulit cerah-sedang warna kulit gelap-sedang
-👨🏼‍🤝‍👨🏿	dua pria bergandengan warna kulit cerah-sedang warna kulit gelap
-👨🏼‍🦯	pria dengan tongkat warna kulit cerah-sedang
-👨🏼‍🦯‍➡	pria dengan tongkat warna kulit cerah-sedang menghadap kanan
-👨🏼‍🦰	pria warna kulit cerah-sedang rambut merah
-👨🏼‍🦱	pria warna kulit cerah-sedang rambut keriting
-👨🏼‍🦲	pria warna kulit cerah-sedang gundul
-👨🏼‍🦳	pria warna kulit cerah-sedang rambut putih
-👨🏼‍🦼	pria dengan kursi roda bermotor warna kulit cerah-sedang
-👨🏼‍🦼‍➡	pria dengan kursi roda bermotor warna kulit cerah-sedang menghadap kanan
-👨🏼‍🦽	pria dengan kursi roda manual warna kulit cerah-sedang
-👨🏼‍🦽‍➡	pria dengan kursi roda manual warna kulit cerah-sedang menghadap kanan
-👨🏼‍🫯‍👨🏻	pria bergulat warna kulit cerah-sedang warna kulit cerah
-👨🏼‍🫯‍👨🏽	pria bergulat warna kulit cerah-sedang warna kulit sedang
-👨🏼‍🫯‍👨🏾	pria bergulat warna kulit cerah-sedang warna kulit gelap-sedang
-👨🏼‍🫯‍👨🏿	pria bergulat warna kulit cerah-sedang warna kulit gelap
+👨🏼✈	pilot pria warna kulit cerah-sedang
+👨🏼❤👨🏻	pasangan dengan hati pria pria warna kulit cerah-sedang warna kulit cerah
+👨🏼❤👨🏼	pasangan dengan hati pria pria warna kulit cerah-sedang
+👨🏼❤👨🏽	pasangan dengan hati pria pria warna kulit cerah-sedang warna kulit sedang
+👨🏼❤👨🏾	pasangan dengan hati pria pria warna kulit cerah-sedang warna kulit gelap-sedang
+👨🏼❤👨🏿	pasangan dengan hati pria pria warna kulit cerah-sedang warna kulit gelap
+👨🏼❤💋👨🏻	berciuman pria pria warna kulit cerah-sedang warna kulit cerah
+👨🏼❤💋👨🏼	berciuman pria pria warna kulit cerah-sedang
+👨🏼❤💋👨🏽	berciuman pria pria warna kulit cerah-sedang warna kulit sedang
+👨🏼❤💋👨🏾	berciuman pria pria warna kulit cerah-sedang warna kulit gelap-sedang
+👨🏼❤💋👨🏿	berciuman pria pria warna kulit cerah-sedang warna kulit gelap
+👨🏼⚕	pekerja kesehatan pria warna kulit cerah-sedang
+👨🏼⚖	hakim pria warna kulit cerah-sedang
+👨🏼🌾	petani pria warna kulit cerah-sedang
+👨🏼🍳	koki pria warna kulit cerah-sedang
+👨🏼🍼	pria menyusui bayi warna kulit cerah-sedang
+👨🏼🎓	sarjana pria warna kulit cerah-sedang
+👨🏼🎤	penyanyi pria warna kulit cerah-sedang
+👨🏼🎨	seniman pria warna kulit cerah-sedang
+👨🏼🏫	pengajar pria warna kulit cerah-sedang
+👨🏼🏭	pekerja pabrik pria warna kulit cerah-sedang
+👨🏼🐰👨🏻	pria dengan telinga kelinci warna kulit cerah-sedang warna kulit cerah
+👨🏼🐰👨🏽	pria dengan telinga kelinci warna kulit cerah-sedang warna kulit sedang
+👨🏼🐰👨🏾	pria dengan telinga kelinci warna kulit cerah-sedang warna kulit gelap-sedang
+👨🏼🐰👨🏿	pria dengan telinga kelinci warna kulit cerah-sedang warna kulit gelap
+👨🏼💻	ahli teknologi pria warna kulit cerah-sedang
+👨🏼💼	pekerja kantor pria warna kulit cerah-sedang
+👨🏼🔧	montir pria warna kulit cerah-sedang
+👨🏼🔬	ilmuwan pria warna kulit cerah-sedang
+👨🏼🚀	antariksawan pria warna kulit cerah-sedang
+👨🏼🚒	pemadam kebakaran pria warna kulit cerah-sedang
+👨🏼🤝👨🏻	dua pria bergandengan warna kulit cerah-sedang warna kulit cerah
+👨🏼🤝👨🏽	dua pria bergandengan warna kulit cerah-sedang warna kulit sedang
+👨🏼🤝👨🏾	dua pria bergandengan warna kulit cerah-sedang warna kulit gelap-sedang
+👨🏼🤝👨🏿	dua pria bergandengan warna kulit cerah-sedang warna kulit gelap
+👨🏼🦯	pria dengan tongkat warna kulit cerah-sedang
+👨🏼🦯➡	pria dengan tongkat warna kulit cerah-sedang menghadap kanan
+👨🏼🦰	pria warna kulit cerah-sedang rambut merah
+👨🏼🦱	pria warna kulit cerah-sedang rambut keriting
+👨🏼🦲	pria warna kulit cerah-sedang gundul
+👨🏼🦳	pria warna kulit cerah-sedang rambut putih
+👨🏼🦼	pria dengan kursi roda bermotor warna kulit cerah-sedang
+👨🏼🦼➡	pria dengan kursi roda bermotor warna kulit cerah-sedang menghadap kanan
+👨🏼🦽	pria dengan kursi roda manual warna kulit cerah-sedang
+👨🏼🦽➡	pria dengan kursi roda manual warna kulit cerah-sedang menghadap kanan
+👨🏼🫯👨🏻	pria bergulat warna kulit cerah-sedang warna kulit cerah
+👨🏼🫯👨🏽	pria bergulat warna kulit cerah-sedang warna kulit sedang
+👨🏼🫯👨🏾	pria bergulat warna kulit cerah-sedang warna kulit gelap-sedang
+👨🏼🫯👨🏿	pria bergulat warna kulit cerah-sedang warna kulit gelap
 👨🏽	pria warna kulit sedang
-👨🏽‍✈	pilot pria warna kulit sedang
-👨🏽‍❤‍👨🏻	pasangan dengan hati pria pria warna kulit sedang warna kulit cerah
-👨🏽‍❤‍👨🏼	pasangan dengan hati pria pria warna kulit sedang warna kulit cerah-sedang
-👨🏽‍❤‍👨🏽	pasangan dengan hati pria pria warna kulit sedang
-👨🏽‍❤‍👨🏾	pasangan dengan hati pria pria warna kulit sedang warna kulit gelap-sedang
-👨🏽‍❤‍👨🏿	pasangan dengan hati pria pria warna kulit sedang warna kulit gelap
-👨🏽‍❤‍💋‍👨🏻	berciuman pria pria warna kulit sedang warna kulit cerah
-👨🏽‍❤‍💋‍👨🏼	berciuman pria pria warna kulit sedang warna kulit cerah-sedang
-👨🏽‍❤‍💋‍👨🏽	berciuman pria pria warna kulit sedang
-👨🏽‍❤‍💋‍👨🏾	berciuman pria pria warna kulit sedang warna kulit gelap-sedang
-👨🏽‍❤‍💋‍👨🏿	berciuman pria pria warna kulit sedang warna kulit gelap
-👨🏽‍⚕	pekerja kesehatan pria warna kulit sedang
-👨🏽‍⚖	hakim pria warna kulit sedang
-👨🏽‍🌾	petani pria warna kulit sedang
-👨🏽‍🍳	koki pria warna kulit sedang
-👨🏽‍🍼	pria menyusui bayi warna kulit sedang
-👨🏽‍🎓	sarjana pria warna kulit sedang
-👨🏽‍🎤	penyanyi pria warna kulit sedang
-👨🏽‍🎨	seniman pria warna kulit sedang
-👨🏽‍🏫	pengajar pria warna kulit sedang
-👨🏽‍🏭	pekerja pabrik pria warna kulit sedang
-👨🏽‍🐰‍👨🏻	pria dengan telinga kelinci warna kulit sedang warna kulit cerah
-👨🏽‍🐰‍👨🏼	pria dengan telinga kelinci warna kulit sedang warna kulit cerah-sedang
-👨🏽‍🐰‍👨🏾	pria dengan telinga kelinci warna kulit sedang warna kulit gelap-sedang
-👨🏽‍🐰‍👨🏿	pria dengan telinga kelinci warna kulit sedang warna kulit gelap
-👨🏽‍💻	ahli teknologi pria warna kulit sedang
-👨🏽‍💼	pekerja kantor pria warna kulit sedang
-👨🏽‍🔧	montir pria warna kulit sedang
-👨🏽‍🔬	ilmuwan pria warna kulit sedang
-👨🏽‍🚀	antariksawan pria warna kulit sedang
-👨🏽‍🚒	pemadam kebakaran pria warna kulit sedang
-👨🏽‍🤝‍👨🏻	dua pria bergandengan warna kulit sedang warna kulit cerah
-👨🏽‍🤝‍👨🏼	dua pria bergandengan warna kulit sedang warna kulit cerah-sedang
-👨🏽‍🤝‍👨🏾	dua pria bergandengan warna kulit sedang warna kulit gelap-sedang
-👨🏽‍🤝‍👨🏿	dua pria bergandengan warna kulit sedang warna kulit gelap
-👨🏽‍🦯	pria dengan tongkat warna kulit sedang
-👨🏽‍🦯‍➡	pria dengan tongkat warna kulit sedang menghadap kanan
-👨🏽‍🦰	pria warna kulit sedang rambut merah
-👨🏽‍🦱	pria warna kulit sedang rambut keriting
-👨🏽‍🦲	pria warna kulit sedang gundul
-👨🏽‍🦳	pria warna kulit sedang rambut putih
-👨🏽‍🦼	pria dengan kursi roda bermotor warna kulit sedang
-👨🏽‍🦼‍➡	pria dengan kursi roda bermotor warna kulit sedang menghadap kanan
-👨🏽‍🦽	pria dengan kursi roda manual warna kulit sedang
-👨🏽‍🦽‍➡	pria dengan kursi roda manual warna kulit sedang menghadap kanan
-👨🏽‍🫯‍👨🏻	pria bergulat warna kulit sedang warna kulit cerah
-👨🏽‍🫯‍👨🏼	pria bergulat warna kulit sedang warna kulit cerah-sedang
-👨🏽‍🫯‍👨🏾	pria bergulat warna kulit sedang warna kulit gelap-sedang
-👨🏽‍🫯‍👨🏿	pria bergulat warna kulit sedang warna kulit gelap
+👨🏽✈	pilot pria warna kulit sedang
+👨🏽❤👨🏻	pasangan dengan hati pria pria warna kulit sedang warna kulit cerah
+👨🏽❤👨🏼	pasangan dengan hati pria pria warna kulit sedang warna kulit cerah-sedang
+👨🏽❤👨🏽	pasangan dengan hati pria pria warna kulit sedang
+👨🏽❤👨🏾	pasangan dengan hati pria pria warna kulit sedang warna kulit gelap-sedang
+👨🏽❤👨🏿	pasangan dengan hati pria pria warna kulit sedang warna kulit gelap
+👨🏽❤💋👨🏻	berciuman pria pria warna kulit sedang warna kulit cerah
+👨🏽❤💋👨🏼	berciuman pria pria warna kulit sedang warna kulit cerah-sedang
+👨🏽❤💋👨🏽	berciuman pria pria warna kulit sedang
+👨🏽❤💋👨🏾	berciuman pria pria warna kulit sedang warna kulit gelap-sedang
+👨🏽❤💋👨🏿	berciuman pria pria warna kulit sedang warna kulit gelap
+👨🏽⚕	pekerja kesehatan pria warna kulit sedang
+👨🏽⚖	hakim pria warna kulit sedang
+👨🏽🌾	petani pria warna kulit sedang
+👨🏽🍳	koki pria warna kulit sedang
+👨🏽🍼	pria menyusui bayi warna kulit sedang
+👨🏽🎓	sarjana pria warna kulit sedang
+👨🏽🎤	penyanyi pria warna kulit sedang
+👨🏽🎨	seniman pria warna kulit sedang
+👨🏽🏫	pengajar pria warna kulit sedang
+👨🏽🏭	pekerja pabrik pria warna kulit sedang
+👨🏽🐰👨🏻	pria dengan telinga kelinci warna kulit sedang warna kulit cerah
+👨🏽🐰👨🏼	pria dengan telinga kelinci warna kulit sedang warna kulit cerah-sedang
+👨🏽🐰👨🏾	pria dengan telinga kelinci warna kulit sedang warna kulit gelap-sedang
+👨🏽🐰👨🏿	pria dengan telinga kelinci warna kulit sedang warna kulit gelap
+👨🏽💻	ahli teknologi pria warna kulit sedang
+👨🏽💼	pekerja kantor pria warna kulit sedang
+👨🏽🔧	montir pria warna kulit sedang
+👨🏽🔬	ilmuwan pria warna kulit sedang
+👨🏽🚀	antariksawan pria warna kulit sedang
+👨🏽🚒	pemadam kebakaran pria warna kulit sedang
+👨🏽🤝👨🏻	dua pria bergandengan warna kulit sedang warna kulit cerah
+👨🏽🤝👨🏼	dua pria bergandengan warna kulit sedang warna kulit cerah-sedang
+👨🏽🤝👨🏾	dua pria bergandengan warna kulit sedang warna kulit gelap-sedang
+👨🏽🤝👨🏿	dua pria bergandengan warna kulit sedang warna kulit gelap
+👨🏽🦯	pria dengan tongkat warna kulit sedang
+👨🏽🦯➡	pria dengan tongkat warna kulit sedang menghadap kanan
+👨🏽🦰	pria warna kulit sedang rambut merah
+👨🏽🦱	pria warna kulit sedang rambut keriting
+👨🏽🦲	pria warna kulit sedang gundul
+👨🏽🦳	pria warna kulit sedang rambut putih
+👨🏽🦼	pria dengan kursi roda bermotor warna kulit sedang
+👨🏽🦼➡	pria dengan kursi roda bermotor warna kulit sedang menghadap kanan
+👨🏽🦽	pria dengan kursi roda manual warna kulit sedang
+👨🏽🦽➡	pria dengan kursi roda manual warna kulit sedang menghadap kanan
+👨🏽🫯👨🏻	pria bergulat warna kulit sedang warna kulit cerah
+👨🏽🫯👨🏼	pria bergulat warna kulit sedang warna kulit cerah-sedang
+👨🏽🫯👨🏾	pria bergulat warna kulit sedang warna kulit gelap-sedang
+👨🏽🫯👨🏿	pria bergulat warna kulit sedang warna kulit gelap
 👨🏾	pria warna kulit gelap-sedang
-👨🏾‍✈	pilot pria warna kulit gelap-sedang
-👨🏾‍❤‍👨🏻	pasangan dengan hati pria pria warna kulit gelap-sedang warna kulit cerah
-👨🏾‍❤‍👨🏼	pasangan dengan hati pria pria warna kulit gelap-sedang warna kulit cerah-sedang
-👨🏾‍❤‍👨🏽	pasangan dengan hati pria pria warna kulit gelap-sedang warna kulit sedang
-👨🏾‍❤‍👨🏾	pasangan dengan hati pria pria warna kulit gelap-sedang
-👨🏾‍❤‍👨🏿	pasangan dengan hati pria pria warna kulit gelap-sedang warna kulit gelap
-👨🏾‍❤‍💋‍👨🏻	berciuman pria pria warna kulit gelap-sedang warna kulit cerah
-👨🏾‍❤‍💋‍👨🏼	berciuman pria pria warna kulit gelap-sedang warna kulit cerah-sedang
-👨🏾‍❤‍💋‍👨🏽	berciuman pria pria warna kulit gelap-sedang warna kulit sedang
-👨🏾‍❤‍💋‍👨🏾	berciuman pria pria warna kulit gelap-sedang
-👨🏾‍❤‍💋‍👨🏿	berciuman pria pria warna kulit gelap-sedang warna kulit gelap
-👨🏾‍⚕	pekerja kesehatan pria warna kulit gelap-sedang
-👨🏾‍⚖	hakim pria warna kulit gelap-sedang
-👨🏾‍🌾	petani pria warna kulit gelap-sedang
-👨🏾‍🍳	koki pria warna kulit gelap-sedang
-👨🏾‍🍼	pria menyusui bayi warna kulit gelap-sedang
-👨🏾‍🎓	sarjana pria warna kulit gelap-sedang
-👨🏾‍🎤	penyanyi pria warna kulit gelap-sedang
-👨🏾‍🎨	seniman pria warna kulit gelap-sedang
-👨🏾‍🏫	pengajar pria warna kulit gelap-sedang
-👨🏾‍🏭	pekerja pabrik pria warna kulit gelap-sedang
-👨🏾‍🐰‍👨🏻	pria dengan telinga kelinci warna kulit gelap-sedang warna kulit cerah
-👨🏾‍🐰‍👨🏼	pria dengan telinga kelinci warna kulit gelap-sedang warna kulit cerah-sedang
-👨🏾‍🐰‍👨🏽	pria dengan telinga kelinci warna kulit gelap-sedang warna kulit sedang
-👨🏾‍🐰‍👨🏿	pria dengan telinga kelinci warna kulit gelap-sedang warna kulit gelap
-👨🏾‍💻	ahli teknologi pria warna kulit gelap-sedang
-👨🏾‍💼	pekerja kantor pria warna kulit gelap-sedang
-👨🏾‍🔧	montir pria warna kulit gelap-sedang
-👨🏾‍🔬	ilmuwan pria warna kulit gelap-sedang
-👨🏾‍🚀	antariksawan pria warna kulit gelap-sedang
-👨🏾‍🚒	pemadam kebakaran pria warna kulit gelap-sedang
-👨🏾‍🤝‍👨🏻	dua pria bergandengan warna kulit gelap-sedang warna kulit cerah
-👨🏾‍🤝‍👨🏼	dua pria bergandengan warna kulit gelap-sedang warna kulit cerah-sedang
-👨🏾‍🤝‍👨🏽	dua pria bergandengan warna kulit gelap-sedang warna kulit sedang
-👨🏾‍🤝‍👨🏿	dua pria bergandengan warna kulit gelap-sedang warna kulit gelap
-👨🏾‍🦯	pria dengan tongkat warna kulit gelap-sedang
-👨🏾‍🦯‍➡	pria dengan tongkat warna kulit gelap-sedang menghadap kanan
-👨🏾‍🦰	pria warna kulit gelap-sedang rambut merah
-👨🏾‍🦱	pria warna kulit gelap-sedang rambut keriting
-👨🏾‍🦲	pria warna kulit gelap-sedang gundul
-👨🏾‍🦳	pria warna kulit gelap-sedang rambut putih
-👨🏾‍🦼	pria dengan kursi roda bermotor warna kulit gelap-sedang
-👨🏾‍🦼‍➡	pria dengan kursi roda bermotor warna kulit gelap-sedang menghadap kanan
-👨🏾‍🦽	pria dengan kursi roda manual warna kulit gelap-sedang
-👨🏾‍🦽‍➡	pria dengan kursi roda manual warna kulit gelap-sedang menghadap kanan
-👨🏾‍🫯‍👨🏻	pria bergulat warna kulit gelap-sedang warna kulit cerah
-👨🏾‍🫯‍👨🏼	pria bergulat warna kulit gelap-sedang warna kulit cerah-sedang
-👨🏾‍🫯‍👨🏽	pria bergulat warna kulit gelap-sedang warna kulit sedang
-👨🏾‍🫯‍👨🏿	pria bergulat warna kulit gelap-sedang warna kulit gelap
+👨🏾✈	pilot pria warna kulit gelap-sedang
+👨🏾❤👨🏻	pasangan dengan hati pria pria warna kulit gelap-sedang warna kulit cerah
+👨🏾❤👨🏼	pasangan dengan hati pria pria warna kulit gelap-sedang warna kulit cerah-sedang
+👨🏾❤👨🏽	pasangan dengan hati pria pria warna kulit gelap-sedang warna kulit sedang
+👨🏾❤👨🏾	pasangan dengan hati pria pria warna kulit gelap-sedang
+👨🏾❤👨🏿	pasangan dengan hati pria pria warna kulit gelap-sedang warna kulit gelap
+👨🏾❤💋👨🏻	berciuman pria pria warna kulit gelap-sedang warna kulit cerah
+👨🏾❤💋👨🏼	berciuman pria pria warna kulit gelap-sedang warna kulit cerah-sedang
+👨🏾❤💋👨🏽	berciuman pria pria warna kulit gelap-sedang warna kulit sedang
+👨🏾❤💋👨🏾	berciuman pria pria warna kulit gelap-sedang
+👨🏾❤💋👨🏿	berciuman pria pria warna kulit gelap-sedang warna kulit gelap
+👨🏾⚕	pekerja kesehatan pria warna kulit gelap-sedang
+👨🏾⚖	hakim pria warna kulit gelap-sedang
+👨🏾🌾	petani pria warna kulit gelap-sedang
+👨🏾🍳	koki pria warna kulit gelap-sedang
+👨🏾🍼	pria menyusui bayi warna kulit gelap-sedang
+👨🏾🎓	sarjana pria warna kulit gelap-sedang
+👨🏾🎤	penyanyi pria warna kulit gelap-sedang
+👨🏾🎨	seniman pria warna kulit gelap-sedang
+👨🏾🏫	pengajar pria warna kulit gelap-sedang
+👨🏾🏭	pekerja pabrik pria warna kulit gelap-sedang
+👨🏾🐰👨🏻	pria dengan telinga kelinci warna kulit gelap-sedang warna kulit cerah
+👨🏾🐰👨🏼	pria dengan telinga kelinci warna kulit gelap-sedang warna kulit cerah-sedang
+👨🏾🐰👨🏽	pria dengan telinga kelinci warna kulit gelap-sedang warna kulit sedang
+👨🏾🐰👨🏿	pria dengan telinga kelinci warna kulit gelap-sedang warna kulit gelap
+👨🏾💻	ahli teknologi pria warna kulit gelap-sedang
+👨🏾💼	pekerja kantor pria warna kulit gelap-sedang
+👨🏾🔧	montir pria warna kulit gelap-sedang
+👨🏾🔬	ilmuwan pria warna kulit gelap-sedang
+👨🏾🚀	antariksawan pria warna kulit gelap-sedang
+👨🏾🚒	pemadam kebakaran pria warna kulit gelap-sedang
+👨🏾🤝👨🏻	dua pria bergandengan warna kulit gelap-sedang warna kulit cerah
+👨🏾🤝👨🏼	dua pria bergandengan warna kulit gelap-sedang warna kulit cerah-sedang
+👨🏾🤝👨🏽	dua pria bergandengan warna kulit gelap-sedang warna kulit sedang
+👨🏾🤝👨🏿	dua pria bergandengan warna kulit gelap-sedang warna kulit gelap
+👨🏾🦯	pria dengan tongkat warna kulit gelap-sedang
+👨🏾🦯➡	pria dengan tongkat warna kulit gelap-sedang menghadap kanan
+👨🏾🦰	pria warna kulit gelap-sedang rambut merah
+👨🏾🦱	pria warna kulit gelap-sedang rambut keriting
+👨🏾🦲	pria warna kulit gelap-sedang gundul
+👨🏾🦳	pria warna kulit gelap-sedang rambut putih
+👨🏾🦼	pria dengan kursi roda bermotor warna kulit gelap-sedang
+👨🏾🦼➡	pria dengan kursi roda bermotor warna kulit gelap-sedang menghadap kanan
+👨🏾🦽	pria dengan kursi roda manual warna kulit gelap-sedang
+👨🏾🦽➡	pria dengan kursi roda manual warna kulit gelap-sedang menghadap kanan
+👨🏾🫯👨🏻	pria bergulat warna kulit gelap-sedang warna kulit cerah
+👨🏾🫯👨🏼	pria bergulat warna kulit gelap-sedang warna kulit cerah-sedang
+👨🏾🫯👨🏽	pria bergulat warna kulit gelap-sedang warna kulit sedang
+👨🏾🫯👨🏿	pria bergulat warna kulit gelap-sedang warna kulit gelap
 👨🏿	pria warna kulit gelap
-👨🏿‍✈	pilot pria warna kulit gelap
-👨🏿‍❤‍👨🏻	pasangan dengan hati pria pria warna kulit gelap warna kulit cerah
-👨🏿‍❤‍👨🏼	pasangan dengan hati pria pria warna kulit gelap warna kulit cerah-sedang
-👨🏿‍❤‍👨🏽	pasangan dengan hati pria pria warna kulit gelap warna kulit sedang
-👨🏿‍❤‍👨🏾	pasangan dengan hati pria pria warna kulit gelap warna kulit gelap-sedang
-👨🏿‍❤‍👨🏿	pasangan dengan hati pria pria warna kulit gelap
-👨🏿‍❤‍💋‍👨🏻	berciuman pria pria warna kulit gelap warna kulit cerah
-👨🏿‍❤‍💋‍👨🏼	berciuman pria pria warna kulit gelap warna kulit cerah-sedang
-👨🏿‍❤‍💋‍👨🏽	berciuman pria pria warna kulit gelap warna kulit sedang
-👨🏿‍❤‍💋‍👨🏾	berciuman pria pria warna kulit gelap warna kulit gelap-sedang
-👨🏿‍❤‍💋‍👨🏿	berciuman pria pria warna kulit gelap
-👨🏿‍⚕	pekerja kesehatan pria warna kulit gelap
-👨🏿‍⚖	hakim pria warna kulit gelap
-👨🏿‍🌾	petani pria warna kulit gelap
-👨🏿‍🍳	koki pria warna kulit gelap
-👨🏿‍🍼	pria menyusui bayi warna kulit gelap
-👨🏿‍🎓	sarjana pria warna kulit gelap
-👨🏿‍🎤	penyanyi pria warna kulit gelap
-👨🏿‍🎨	seniman pria warna kulit gelap
-👨🏿‍🏫	pengajar pria warna kulit gelap
-👨🏿‍🏭	pekerja pabrik pria warna kulit gelap
-👨🏿‍🐰‍👨🏻	pria dengan telinga kelinci warna kulit gelap warna kulit cerah
-👨🏿‍🐰‍👨🏼	pria dengan telinga kelinci warna kulit gelap warna kulit cerah-sedang
-👨🏿‍🐰‍👨🏽	pria dengan telinga kelinci warna kulit gelap warna kulit sedang
-👨🏿‍🐰‍👨🏾	pria dengan telinga kelinci warna kulit gelap warna kulit gelap-sedang
-👨🏿‍💻	ahli teknologi pria warna kulit gelap
-👨🏿‍💼	pekerja kantor pria warna kulit gelap
-👨🏿‍🔧	montir pria warna kulit gelap
-👨🏿‍🔬	ilmuwan pria warna kulit gelap
-👨🏿‍🚀	antariksawan pria warna kulit gelap
-👨🏿‍🚒	pemadam kebakaran pria warna kulit gelap
-👨🏿‍🤝‍👨🏻	dua pria bergandengan warna kulit gelap warna kulit cerah
-👨🏿‍🤝‍👨🏼	dua pria bergandengan warna kulit gelap warna kulit cerah-sedang
-👨🏿‍🤝‍👨🏽	dua pria bergandengan warna kulit gelap warna kulit sedang
-👨🏿‍🤝‍👨🏾	dua pria bergandengan warna kulit gelap warna kulit gelap-sedang
-👨🏿‍🦯	pria dengan tongkat warna kulit gelap
-👨🏿‍🦯‍➡	pria dengan tongkat warna kulit gelap menghadap kanan
-👨🏿‍🦰	pria warna kulit gelap rambut merah
-👨🏿‍🦱	pria warna kulit gelap rambut keriting
-👨🏿‍🦲	pria warna kulit gelap gundul
-👨🏿‍🦳	pria warna kulit gelap rambut putih
-👨🏿‍🦼	pria dengan kursi roda bermotor warna kulit gelap
-👨🏿‍🦼‍➡	pria dengan kursi roda bermotor warna kulit gelap menghadap kanan
-👨🏿‍🦽	pria dengan kursi roda manual warna kulit gelap
-👨🏿‍🦽‍➡	pria dengan kursi roda manual warna kulit gelap menghadap kanan
-👨🏿‍🫯‍👨🏻	pria bergulat warna kulit gelap warna kulit cerah
-👨🏿‍🫯‍👨🏼	pria bergulat warna kulit gelap warna kulit cerah-sedang
-👨🏿‍🫯‍👨🏽	pria bergulat warna kulit gelap warna kulit sedang
-👨🏿‍🫯‍👨🏾	pria bergulat warna kulit gelap warna kulit gelap-sedang
-👨‍👦	keluarga pria anak laki-laki
-👨‍👦‍👦	keluarga pria anak laki-laki anak laki-laki
-👨‍👧	keluarga pria anak perempuan
-👨‍👧‍👦	keluarga pria anak perempuan anak laki-laki
-👨‍👧‍👧	keluarga pria anak perempuan anak perempuan
-👨‍👨‍👦	keluarga pria pria anak laki-laki
-👨‍👨‍👦‍👦	keluarga pria pria anak laki-laki anak laki-laki
-👨‍👨‍👧	keluarga pria pria anak perempuan
-👨‍👨‍👧‍👦	keluarga pria pria anak perempuan anak laki-laki
-👨‍👨‍👧‍👧	keluarga pria pria anak perempuan anak perempuan
-👨‍👩‍👦	keluarga pria wanita anak laki-laki
-👨‍👩‍👦‍👦	keluarga pria wanita anak laki-laki anak laki-laki
-👨‍👩‍👧	keluarga pria wanita anak perempuan
-👨‍👩‍👧‍👦	keluarga pria wanita anak perempuan anak laki-laki
-👨‍👩‍👧‍👧	keluarga pria wanita anak perempuan anak perempuan
-👨‍💻	ahli teknologi pria
-👨‍💼	pekerja kantor pria
-👨‍🔧	montir pria
-👨‍🔬	ilmuwan pria
-👨‍🚀	antariksawan pria
-👨‍🚒	pemadam kebakaran pria
-👨‍🦯	pria dengan tongkat
-👨‍🦯‍➡	pria dengan tongkat menghadap kanan
-👨‍🦰	pria rambut merah
-👨‍🦱	pria rambut keriting
-👨‍🦲	pria gundul
-👨‍🦳	pria rambut putih
-👨‍🦼	pria dengan kursi roda bermotor
-👨‍🦼‍➡	pria dengan kursi roda bermotor menghadap kanan
-👨‍🦽	pria dengan kursi roda manual
-👨‍🦽‍➡	pria dengan kursi roda manual menghadap kanan
+👨🏿✈	pilot pria warna kulit gelap
+👨🏿❤👨🏻	pasangan dengan hati pria pria warna kulit gelap warna kulit cerah
+👨🏿❤👨🏼	pasangan dengan hati pria pria warna kulit gelap warna kulit cerah-sedang
+👨🏿❤👨🏽	pasangan dengan hati pria pria warna kulit gelap warna kulit sedang
+👨🏿❤👨🏾	pasangan dengan hati pria pria warna kulit gelap warna kulit gelap-sedang
+👨🏿❤👨🏿	pasangan dengan hati pria pria warna kulit gelap
+👨🏿❤💋👨🏻	berciuman pria pria warna kulit gelap warna kulit cerah
+👨🏿❤💋👨🏼	berciuman pria pria warna kulit gelap warna kulit cerah-sedang
+👨🏿❤💋👨🏽	berciuman pria pria warna kulit gelap warna kulit sedang
+👨🏿❤💋👨🏾	berciuman pria pria warna kulit gelap warna kulit gelap-sedang
+👨🏿❤💋👨🏿	berciuman pria pria warna kulit gelap
+👨🏿⚕	pekerja kesehatan pria warna kulit gelap
+👨🏿⚖	hakim pria warna kulit gelap
+👨🏿🌾	petani pria warna kulit gelap
+👨🏿🍳	koki pria warna kulit gelap
+👨🏿🍼	pria menyusui bayi warna kulit gelap
+👨🏿🎓	sarjana pria warna kulit gelap
+👨🏿🎤	penyanyi pria warna kulit gelap
+👨🏿🎨	seniman pria warna kulit gelap
+👨🏿🏫	pengajar pria warna kulit gelap
+👨🏿🏭	pekerja pabrik pria warna kulit gelap
+👨🏿🐰👨🏻	pria dengan telinga kelinci warna kulit gelap warna kulit cerah
+👨🏿🐰👨🏼	pria dengan telinga kelinci warna kulit gelap warna kulit cerah-sedang
+👨🏿🐰👨🏽	pria dengan telinga kelinci warna kulit gelap warna kulit sedang
+👨🏿🐰👨🏾	pria dengan telinga kelinci warna kulit gelap warna kulit gelap-sedang
+👨🏿💻	ahli teknologi pria warna kulit gelap
+👨🏿💼	pekerja kantor pria warna kulit gelap
+👨🏿🔧	montir pria warna kulit gelap
+👨🏿🔬	ilmuwan pria warna kulit gelap
+👨🏿🚀	antariksawan pria warna kulit gelap
+👨🏿🚒	pemadam kebakaran pria warna kulit gelap
+👨🏿🤝👨🏻	dua pria bergandengan warna kulit gelap warna kulit cerah
+👨🏿🤝👨🏼	dua pria bergandengan warna kulit gelap warna kulit cerah-sedang
+👨🏿🤝👨🏽	dua pria bergandengan warna kulit gelap warna kulit sedang
+👨🏿🤝👨🏾	dua pria bergandengan warna kulit gelap warna kulit gelap-sedang
+👨🏿🦯	pria dengan tongkat warna kulit gelap
+👨🏿🦯➡	pria dengan tongkat warna kulit gelap menghadap kanan
+👨🏿🦰	pria warna kulit gelap rambut merah
+👨🏿🦱	pria warna kulit gelap rambut keriting
+👨🏿🦲	pria warna kulit gelap gundul
+👨🏿🦳	pria warna kulit gelap rambut putih
+👨🏿🦼	pria dengan kursi roda bermotor warna kulit gelap
+👨🏿🦼➡	pria dengan kursi roda bermotor warna kulit gelap menghadap kanan
+👨🏿🦽	pria dengan kursi roda manual warna kulit gelap
+👨🏿🦽➡	pria dengan kursi roda manual warna kulit gelap menghadap kanan
+👨🏿🫯👨🏻	pria bergulat warna kulit gelap warna kulit cerah
+👨🏿🫯👨🏼	pria bergulat warna kulit gelap warna kulit cerah-sedang
+👨🏿🫯👨🏽	pria bergulat warna kulit gelap warna kulit sedang
+👨🏿🫯👨🏾	pria bergulat warna kulit gelap warna kulit gelap-sedang
+👨👦	keluarga pria anak laki-laki
+👨👦👦	keluarga pria anak laki-laki anak laki-laki
+👨👧	keluarga pria anak perempuan
+👨👧👦	keluarga pria anak perempuan anak laki-laki
+👨👧👧	keluarga pria anak perempuan anak perempuan
+👨👨👦	keluarga pria pria anak laki-laki
+👨👨👦👦	keluarga pria pria anak laki-laki anak laki-laki
+👨👨👧	keluarga pria pria anak perempuan
+👨👨👧👦	keluarga pria pria anak perempuan anak laki-laki
+👨👨👧👧	keluarga pria pria anak perempuan anak perempuan
+👨👩👦	keluarga pria wanita anak laki-laki
+👨👩👦👦	keluarga pria wanita anak laki-laki anak laki-laki
+👨👩👧	keluarga pria wanita anak perempuan
+👨👩👧👦	keluarga pria wanita anak perempuan anak laki-laki
+👨👩👧👧	keluarga pria wanita anak perempuan anak perempuan
+👨💻	ahli teknologi pria
+👨💼	pekerja kantor pria
+👨🔧	montir pria
+👨🔬	ilmuwan pria
+👨🚀	antariksawan pria
+👨🚒	pemadam kebakaran pria
+👨🦯	pria dengan tongkat
+👨🦯➡	pria dengan tongkat menghadap kanan
+👨🦰	pria rambut merah
+👨🦱	pria rambut keriting
+👨🦲	pria gundul
+👨🦳	pria rambut putih
+👨🦼	pria dengan kursi roda bermotor
+👨🦼➡	pria dengan kursi roda bermotor menghadap kanan
+👨🦽	pria dengan kursi roda manual
+👨🦽➡	pria dengan kursi roda manual menghadap kanan
 👩	wanita
-👩‍✈	pilot wanita
-👩‍❤‍👨	pasangan dengan hati wanita pria
-👩‍❤‍👩	pasangan dengan hati wanita wanita
-👩‍❤‍💋‍👨	berciuman wanita pria
-👩‍❤‍💋‍👩	berciuman wanita wanita
-👩‍⚕	pekerja kesehatan wanita
-👩‍⚖	hakim wanita
-👩‍🌾	petani wanita
-👩‍🍳	koki wanita
-👩‍🍼	wanita menyusui bayi
-👩‍🎓	sarjana wanita
-👩‍🎤	penyanyi wanita
-👩‍🎨	seniman wanita
-👩‍🏫	pengajar wanita
-👩‍🏭	pekerja pabrik wanita
+👩✈	pilot wanita
+👩❤👨	pasangan dengan hati wanita pria
+👩❤👩	pasangan dengan hati wanita wanita
+👩❤💋👨	berciuman wanita pria
+👩❤💋👩	berciuman wanita wanita
+👩⚕	pekerja kesehatan wanita
+👩⚖	hakim wanita
+👩🌾	petani wanita
+👩🍳	koki wanita
+👩🍼	wanita menyusui bayi
+👩🎓	sarjana wanita
+👩🎤	penyanyi wanita
+👩🎨	seniman wanita
+👩🏫	pengajar wanita
+👩🏭	pekerja pabrik wanita
 👩🏻	wanita warna kulit cerah
-👩🏻‍✈	pilot wanita warna kulit cerah
-👩🏻‍❤‍👨🏻	pasangan dengan hati wanita pria warna kulit cerah
-👩🏻‍❤‍👨🏼	pasangan dengan hati wanita pria warna kulit cerah warna kulit cerah-sedang
-👩🏻‍❤‍👨🏽	pasangan dengan hati wanita pria warna kulit cerah warna kulit sedang
-👩🏻‍❤‍👨🏾	pasangan dengan hati wanita pria warna kulit cerah warna kulit gelap-sedang
-👩🏻‍❤‍👨🏿	pasangan dengan hati wanita pria warna kulit cerah warna kulit gelap
-👩🏻‍❤‍👩🏻	pasangan dengan hati wanita wanita warna kulit cerah
-👩🏻‍❤‍👩🏼	pasangan dengan hati wanita wanita warna kulit cerah warna kulit cerah-sedang
-👩🏻‍❤‍👩🏽	pasangan dengan hati wanita wanita warna kulit cerah warna kulit sedang
-👩🏻‍❤‍👩🏾	pasangan dengan hati wanita wanita warna kulit cerah warna kulit gelap-sedang
-👩🏻‍❤‍👩🏿	pasangan dengan hati wanita wanita warna kulit cerah warna kulit gelap
-👩🏻‍❤‍💋‍👨🏻	berciuman wanita pria warna kulit cerah
-👩🏻‍❤‍💋‍👨🏼	berciuman wanita pria warna kulit cerah warna kulit cerah-sedang
-👩🏻‍❤‍💋‍👨🏽	berciuman wanita pria warna kulit cerah warna kulit sedang
-👩🏻‍❤‍💋‍👨🏾	berciuman wanita pria warna kulit cerah warna kulit gelap-sedang
-👩🏻‍❤‍💋‍👨🏿	berciuman wanita pria warna kulit cerah warna kulit gelap
-👩🏻‍❤‍💋‍👩🏻	berciuman wanita wanita warna kulit cerah
-👩🏻‍❤‍💋‍👩🏼	berciuman wanita wanita warna kulit cerah warna kulit cerah-sedang
-👩🏻‍❤‍💋‍👩🏽	berciuman wanita wanita warna kulit cerah warna kulit sedang
-👩🏻‍❤‍💋‍👩🏾	berciuman wanita wanita warna kulit cerah warna kulit gelap-sedang
-👩🏻‍❤‍💋‍👩🏿	berciuman wanita wanita warna kulit cerah warna kulit gelap
-👩🏻‍⚕	pekerja kesehatan wanita warna kulit cerah
-👩🏻‍⚖	hakim wanita warna kulit cerah
-👩🏻‍🌾	petani wanita warna kulit cerah
-👩🏻‍🍳	koki wanita warna kulit cerah
-👩🏻‍🍼	wanita menyusui bayi warna kulit cerah
-👩🏻‍🎓	sarjana wanita warna kulit cerah
-👩🏻‍🎤	penyanyi wanita warna kulit cerah
-👩🏻‍🎨	seniman wanita warna kulit cerah
-👩🏻‍🏫	pengajar wanita warna kulit cerah
-👩🏻‍🏭	pekerja pabrik wanita warna kulit cerah
-👩🏻‍🐰‍👩🏼	wanita dengan telinga kelinci warna kulit cerah warna kulit cerah-sedang
-👩🏻‍🐰‍👩🏽	wanita dengan telinga kelinci warna kulit cerah warna kulit sedang
-👩🏻‍🐰‍👩🏾	wanita dengan telinga kelinci warna kulit cerah warna kulit gelap-sedang
-👩🏻‍🐰‍👩🏿	wanita dengan telinga kelinci warna kulit cerah warna kulit gelap
-👩🏻‍💻	ahli teknologi wanita warna kulit cerah
-👩🏻‍💼	pekerja kantor wanita warna kulit cerah
-👩🏻‍🔧	montir wanita warna kulit cerah
-👩🏻‍🔬	ilmuwan wanita warna kulit cerah
-👩🏻‍🚀	antariksawan wanita warna kulit cerah
-👩🏻‍🚒	pemadam kebakaran wanita warna kulit cerah
-👩🏻‍🤝‍👨🏼	pria dan wanita bergandengan warna kulit cerah warna kulit cerah-sedang
-👩🏻‍🤝‍👨🏽	pria dan wanita bergandengan warna kulit cerah warna kulit sedang
-👩🏻‍🤝‍👨🏾	pria dan wanita bergandengan warna kulit cerah warna kulit gelap-sedang
-👩🏻‍🤝‍👨🏿	pria dan wanita bergandengan warna kulit cerah warna kulit gelap
-👩🏻‍🤝‍👩🏼	dua wanita bergandengan warna kulit cerah warna kulit cerah-sedang
-👩🏻‍🤝‍👩🏽	dua wanita bergandengan warna kulit cerah warna kulit sedang
-👩🏻‍🤝‍👩🏾	dua wanita bergandengan warna kulit cerah warna kulit gelap-sedang
-👩🏻‍🤝‍👩🏿	dua wanita bergandengan warna kulit cerah warna kulit gelap
-👩🏻‍🦯	wanita dengan tongkat warna kulit cerah
-👩🏻‍🦯‍➡	wanita dengan tongkat warna kulit cerah menghadap kanan
-👩🏻‍🦰	wanita warna kulit cerah rambut merah
-👩🏻‍🦱	wanita warna kulit cerah rambut keriting
-👩🏻‍🦲	wanita warna kulit cerah gundul
-👩🏻‍🦳	wanita warna kulit cerah rambut putih
-👩🏻‍🦼	wanita dengan kursi roda bermotor warna kulit cerah
-👩🏻‍🦼‍➡	wanita dengan kursi roda bermotor warna kulit cerah menghadap kanan
-👩🏻‍🦽	wanita dengan kursi roda manual warna kulit cerah
-👩🏻‍🦽‍➡	wanita dengan kursi roda manual warna kulit cerah menghadap kanan
-👩🏻‍🫯‍👩🏼	wanita bergulat warna kulit cerah warna kulit cerah-sedang
-👩🏻‍🫯‍👩🏽	wanita bergulat warna kulit cerah warna kulit sedang
-👩🏻‍🫯‍👩🏾	wanita bergulat warna kulit cerah warna kulit gelap-sedang
-👩🏻‍🫯‍👩🏿	wanita bergulat warna kulit cerah warna kulit gelap
+👩🏻✈	pilot wanita warna kulit cerah
+👩🏻❤👨🏻	pasangan dengan hati wanita pria warna kulit cerah
+👩🏻❤👨🏼	pasangan dengan hati wanita pria warna kulit cerah warna kulit cerah-sedang
+👩🏻❤👨🏽	pasangan dengan hati wanita pria warna kulit cerah warna kulit sedang
+👩🏻❤👨🏾	pasangan dengan hati wanita pria warna kulit cerah warna kulit gelap-sedang
+👩🏻❤👨🏿	pasangan dengan hati wanita pria warna kulit cerah warna kulit gelap
+👩🏻❤👩🏻	pasangan dengan hati wanita wanita warna kulit cerah
+👩🏻❤👩🏼	pasangan dengan hati wanita wanita warna kulit cerah warna kulit cerah-sedang
+👩🏻❤👩🏽	pasangan dengan hati wanita wanita warna kulit cerah warna kulit sedang
+👩🏻❤👩🏾	pasangan dengan hati wanita wanita warna kulit cerah warna kulit gelap-sedang
+👩🏻❤👩🏿	pasangan dengan hati wanita wanita warna kulit cerah warna kulit gelap
+👩🏻❤💋👨🏻	berciuman wanita pria warna kulit cerah
+👩🏻❤💋👨🏼	berciuman wanita pria warna kulit cerah warna kulit cerah-sedang
+👩🏻❤💋👨🏽	berciuman wanita pria warna kulit cerah warna kulit sedang
+👩🏻❤💋👨🏾	berciuman wanita pria warna kulit cerah warna kulit gelap-sedang
+👩🏻❤💋👨🏿	berciuman wanita pria warna kulit cerah warna kulit gelap
+👩🏻❤💋👩🏻	berciuman wanita wanita warna kulit cerah
+👩🏻❤💋👩🏼	berciuman wanita wanita warna kulit cerah warna kulit cerah-sedang
+👩🏻❤💋👩🏽	berciuman wanita wanita warna kulit cerah warna kulit sedang
+👩🏻❤💋👩🏾	berciuman wanita wanita warna kulit cerah warna kulit gelap-sedang
+👩🏻❤💋👩🏿	berciuman wanita wanita warna kulit cerah warna kulit gelap
+👩🏻⚕	pekerja kesehatan wanita warna kulit cerah
+👩🏻⚖	hakim wanita warna kulit cerah
+👩🏻🌾	petani wanita warna kulit cerah
+👩🏻🍳	koki wanita warna kulit cerah
+👩🏻🍼	wanita menyusui bayi warna kulit cerah
+👩🏻🎓	sarjana wanita warna kulit cerah
+👩🏻🎤	penyanyi wanita warna kulit cerah
+👩🏻🎨	seniman wanita warna kulit cerah
+👩🏻🏫	pengajar wanita warna kulit cerah
+👩🏻🏭	pekerja pabrik wanita warna kulit cerah
+👩🏻🐰👩🏼	wanita dengan telinga kelinci warna kulit cerah warna kulit cerah-sedang
+👩🏻🐰👩🏽	wanita dengan telinga kelinci warna kulit cerah warna kulit sedang
+👩🏻🐰👩🏾	wanita dengan telinga kelinci warna kulit cerah warna kulit gelap-sedang
+👩🏻🐰👩🏿	wanita dengan telinga kelinci warna kulit cerah warna kulit gelap
+👩🏻💻	ahli teknologi wanita warna kulit cerah
+👩🏻💼	pekerja kantor wanita warna kulit cerah
+👩🏻🔧	montir wanita warna kulit cerah
+👩🏻🔬	ilmuwan wanita warna kulit cerah
+👩🏻🚀	antariksawan wanita warna kulit cerah
+👩🏻🚒	pemadam kebakaran wanita warna kulit cerah
+👩🏻🤝👨🏼	pria dan wanita bergandengan warna kulit cerah warna kulit cerah-sedang
+👩🏻🤝👨🏽	pria dan wanita bergandengan warna kulit cerah warna kulit sedang
+👩🏻🤝👨🏾	pria dan wanita bergandengan warna kulit cerah warna kulit gelap-sedang
+👩🏻🤝👨🏿	pria dan wanita bergandengan warna kulit cerah warna kulit gelap
+👩🏻🤝👩🏼	dua wanita bergandengan warna kulit cerah warna kulit cerah-sedang
+👩🏻🤝👩🏽	dua wanita bergandengan warna kulit cerah warna kulit sedang
+👩🏻🤝👩🏾	dua wanita bergandengan warna kulit cerah warna kulit gelap-sedang
+👩🏻🤝👩🏿	dua wanita bergandengan warna kulit cerah warna kulit gelap
+👩🏻🦯	wanita dengan tongkat warna kulit cerah
+👩🏻🦯➡	wanita dengan tongkat warna kulit cerah menghadap kanan
+👩🏻🦰	wanita warna kulit cerah rambut merah
+👩🏻🦱	wanita warna kulit cerah rambut keriting
+👩🏻🦲	wanita warna kulit cerah gundul
+👩🏻🦳	wanita warna kulit cerah rambut putih
+👩🏻🦼	wanita dengan kursi roda bermotor warna kulit cerah
+👩🏻🦼➡	wanita dengan kursi roda bermotor warna kulit cerah menghadap kanan
+👩🏻🦽	wanita dengan kursi roda manual warna kulit cerah
+👩🏻🦽➡	wanita dengan kursi roda manual warna kulit cerah menghadap kanan
+👩🏻🫯👩🏼	wanita bergulat warna kulit cerah warna kulit cerah-sedang
+👩🏻🫯👩🏽	wanita bergulat warna kulit cerah warna kulit sedang
+👩🏻🫯👩🏾	wanita bergulat warna kulit cerah warna kulit gelap-sedang
+👩🏻🫯👩🏿	wanita bergulat warna kulit cerah warna kulit gelap
 👩🏼	wanita warna kulit cerah-sedang
-👩🏼‍✈	pilot wanita warna kulit cerah-sedang
-👩🏼‍❤‍👨🏻	pasangan dengan hati wanita pria warna kulit cerah-sedang warna kulit cerah
-👩🏼‍❤‍👨🏼	pasangan dengan hati wanita pria warna kulit cerah-sedang
-👩🏼‍❤‍👨🏽	pasangan dengan hati wanita pria warna kulit cerah-sedang warna kulit sedang
-👩🏼‍❤‍👨🏾	pasangan dengan hati wanita pria warna kulit cerah-sedang warna kulit gelap-sedang
-👩🏼‍❤‍👨🏿	pasangan dengan hati wanita pria warna kulit cerah-sedang warna kulit gelap
-👩🏼‍❤‍👩🏻	pasangan dengan hati wanita wanita warna kulit cerah-sedang warna kulit cerah
-👩🏼‍❤‍👩🏼	pasangan dengan hati wanita wanita warna kulit cerah-sedang
-👩🏼‍❤‍👩🏽	pasangan dengan hati wanita wanita warna kulit cerah-sedang warna kulit sedang
-👩🏼‍❤‍👩🏾	pasangan dengan hati wanita wanita warna kulit cerah-sedang warna kulit gelap-sedang
-👩🏼‍❤‍👩🏿	pasangan dengan hati wanita wanita warna kulit cerah-sedang warna kulit gelap
-👩🏼‍❤‍💋‍👨🏻	berciuman wanita pria warna kulit cerah-sedang warna kulit cerah
-👩🏼‍❤‍💋‍👨🏼	berciuman wanita pria warna kulit cerah-sedang
-👩🏼‍❤‍💋‍👨🏽	berciuman wanita pria warna kulit cerah-sedang warna kulit sedang
-👩🏼‍❤‍💋‍👨🏾	berciuman wanita pria warna kulit cerah-sedang warna kulit gelap-sedang
-👩🏼‍❤‍💋‍👨🏿	berciuman wanita pria warna kulit cerah-sedang warna kulit gelap
-👩🏼‍❤‍💋‍👩🏻	berciuman wanita wanita warna kulit cerah-sedang warna kulit cerah
-👩🏼‍❤‍💋‍👩🏼	berciuman wanita wanita warna kulit cerah-sedang
-👩🏼‍❤‍💋‍👩🏽	berciuman wanita wanita warna kulit cerah-sedang warna kulit sedang
-👩🏼‍❤‍💋‍👩🏾	berciuman wanita wanita warna kulit cerah-sedang warna kulit gelap-sedang
-👩🏼‍❤‍💋‍👩🏿	berciuman wanita wanita warna kulit cerah-sedang warna kulit gelap
-👩🏼‍⚕	pekerja kesehatan wanita warna kulit cerah-sedang
-👩🏼‍⚖	hakim wanita warna kulit cerah-sedang
-👩🏼‍🌾	petani wanita warna kulit cerah-sedang
-👩🏼‍🍳	koki wanita warna kulit cerah-sedang
-👩🏼‍🍼	wanita menyusui bayi warna kulit cerah-sedang
-👩🏼‍🎓	sarjana wanita warna kulit cerah-sedang
-👩🏼‍🎤	penyanyi wanita warna kulit cerah-sedang
-👩🏼‍🎨	seniman wanita warna kulit cerah-sedang
-👩🏼‍🏫	pengajar wanita warna kulit cerah-sedang
-👩🏼‍🏭	pekerja pabrik wanita warna kulit cerah-sedang
-👩🏼‍🐰‍👩🏻	wanita dengan telinga kelinci warna kulit cerah-sedang warna kulit cerah
-👩🏼‍🐰‍👩🏽	wanita dengan telinga kelinci warna kulit cerah-sedang warna kulit sedang
-👩🏼‍🐰‍👩🏾	wanita dengan telinga kelinci warna kulit cerah-sedang warna kulit gelap-sedang
-👩🏼‍🐰‍👩🏿	wanita dengan telinga kelinci warna kulit cerah-sedang warna kulit gelap
-👩🏼‍💻	ahli teknologi wanita warna kulit cerah-sedang
-👩🏼‍💼	pekerja kantor wanita warna kulit cerah-sedang
-👩🏼‍🔧	montir wanita warna kulit cerah-sedang
-👩🏼‍🔬	ilmuwan wanita warna kulit cerah-sedang
-👩🏼‍🚀	antariksawan wanita warna kulit cerah-sedang
-👩🏼‍🚒	pemadam kebakaran wanita warna kulit cerah-sedang
-👩🏼‍🤝‍👨🏻	pria dan wanita bergandengan warna kulit cerah-sedang warna kulit cerah
-👩🏼‍🤝‍👨🏽	pria dan wanita bergandengan warna kulit cerah-sedang warna kulit sedang
-👩🏼‍🤝‍👨🏾	pria dan wanita bergandengan warna kulit cerah-sedang warna kulit gelap-sedang
-👩🏼‍🤝‍👨🏿	pria dan wanita bergandengan warna kulit cerah-sedang warna kulit gelap
-👩🏼‍🤝‍👩🏻	dua wanita bergandengan warna kulit cerah-sedang warna kulit cerah
-👩🏼‍🤝‍👩🏽	dua wanita bergandengan warna kulit cerah-sedang warna kulit sedang
-👩🏼‍🤝‍👩🏾	dua wanita bergandengan warna kulit cerah-sedang warna kulit gelap-sedang
-👩🏼‍🤝‍👩🏿	dua wanita bergandengan warna kulit cerah-sedang warna kulit gelap
-👩🏼‍🦯	wanita dengan tongkat warna kulit cerah-sedang
-👩🏼‍🦯‍➡	wanita dengan tongkat warna kulit cerah-sedang menghadap kanan
-👩🏼‍🦰	wanita warna kulit cerah-sedang rambut merah
-👩🏼‍🦱	wanita warna kulit cerah-sedang rambut keriting
-👩🏼‍🦲	wanita warna kulit cerah-sedang gundul
-👩🏼‍🦳	wanita warna kulit cerah-sedang rambut putih
-👩🏼‍🦼	wanita dengan kursi roda bermotor warna kulit cerah-sedang
-👩🏼‍🦼‍➡	wanita dengan kursi roda bermotor warna kulit cerah-sedang menghadap kanan
-👩🏼‍🦽	wanita dengan kursi roda manual warna kulit cerah-sedang
-👩🏼‍🦽‍➡	wanita dengan kursi roda manual warna kulit cerah-sedang menghadap kanan
-👩🏼‍🫯‍👩🏻	wanita bergulat warna kulit cerah-sedang warna kulit cerah
-👩🏼‍🫯‍👩🏽	wanita bergulat warna kulit cerah-sedang warna kulit sedang
-👩🏼‍🫯‍👩🏾	wanita bergulat warna kulit cerah-sedang warna kulit gelap-sedang
-👩🏼‍🫯‍👩🏿	wanita bergulat warna kulit cerah-sedang warna kulit gelap
+👩🏼✈	pilot wanita warna kulit cerah-sedang
+👩🏼❤👨🏻	pasangan dengan hati wanita pria warna kulit cerah-sedang warna kulit cerah
+👩🏼❤👨🏼	pasangan dengan hati wanita pria warna kulit cerah-sedang
+👩🏼❤👨🏽	pasangan dengan hati wanita pria warna kulit cerah-sedang warna kulit sedang
+👩🏼❤👨🏾	pasangan dengan hati wanita pria warna kulit cerah-sedang warna kulit gelap-sedang
+👩🏼❤👨🏿	pasangan dengan hati wanita pria warna kulit cerah-sedang warna kulit gelap
+👩🏼❤👩🏻	pasangan dengan hati wanita wanita warna kulit cerah-sedang warna kulit cerah
+👩🏼❤👩🏼	pasangan dengan hati wanita wanita warna kulit cerah-sedang
+👩🏼❤👩🏽	pasangan dengan hati wanita wanita warna kulit cerah-sedang warna kulit sedang
+👩🏼❤👩🏾	pasangan dengan hati wanita wanita warna kulit cerah-sedang warna kulit gelap-sedang
+👩🏼❤👩🏿	pasangan dengan hati wanita wanita warna kulit cerah-sedang warna kulit gelap
+👩🏼❤💋👨🏻	berciuman wanita pria warna kulit cerah-sedang warna kulit cerah
+👩🏼❤💋👨🏼	berciuman wanita pria warna kulit cerah-sedang
+👩🏼❤💋👨🏽	berciuman wanita pria warna kulit cerah-sedang warna kulit sedang
+👩🏼❤💋👨🏾	berciuman wanita pria warna kulit cerah-sedang warna kulit gelap-sedang
+👩🏼❤💋👨🏿	berciuman wanita pria warna kulit cerah-sedang warna kulit gelap
+👩🏼❤💋👩🏻	berciuman wanita wanita warna kulit cerah-sedang warna kulit cerah
+👩🏼❤💋👩🏼	berciuman wanita wanita warna kulit cerah-sedang
+👩🏼❤💋👩🏽	berciuman wanita wanita warna kulit cerah-sedang warna kulit sedang
+👩🏼❤💋👩🏾	berciuman wanita wanita warna kulit cerah-sedang warna kulit gelap-sedang
+👩🏼❤💋👩🏿	berciuman wanita wanita warna kulit cerah-sedang warna kulit gelap
+👩🏼⚕	pekerja kesehatan wanita warna kulit cerah-sedang
+👩🏼⚖	hakim wanita warna kulit cerah-sedang
+👩🏼🌾	petani wanita warna kulit cerah-sedang
+👩🏼🍳	koki wanita warna kulit cerah-sedang
+👩🏼🍼	wanita menyusui bayi warna kulit cerah-sedang
+👩🏼🎓	sarjana wanita warna kulit cerah-sedang
+👩🏼🎤	penyanyi wanita warna kulit cerah-sedang
+👩🏼🎨	seniman wanita warna kulit cerah-sedang
+👩🏼🏫	pengajar wanita warna kulit cerah-sedang
+👩🏼🏭	pekerja pabrik wanita warna kulit cerah-sedang
+👩🏼🐰👩🏻	wanita dengan telinga kelinci warna kulit cerah-sedang warna kulit cerah
+👩🏼🐰👩🏽	wanita dengan telinga kelinci warna kulit cerah-sedang warna kulit sedang
+👩🏼🐰👩🏾	wanita dengan telinga kelinci warna kulit cerah-sedang warna kulit gelap-sedang
+👩🏼🐰👩🏿	wanita dengan telinga kelinci warna kulit cerah-sedang warna kulit gelap
+👩🏼💻	ahli teknologi wanita warna kulit cerah-sedang
+👩🏼💼	pekerja kantor wanita warna kulit cerah-sedang
+👩🏼🔧	montir wanita warna kulit cerah-sedang
+👩🏼🔬	ilmuwan wanita warna kulit cerah-sedang
+👩🏼🚀	antariksawan wanita warna kulit cerah-sedang
+👩🏼🚒	pemadam kebakaran wanita warna kulit cerah-sedang
+👩🏼🤝👨🏻	pria dan wanita bergandengan warna kulit cerah-sedang warna kulit cerah
+👩🏼🤝👨🏽	pria dan wanita bergandengan warna kulit cerah-sedang warna kulit sedang
+👩🏼🤝👨🏾	pria dan wanita bergandengan warna kulit cerah-sedang warna kulit gelap-sedang
+👩🏼🤝👨🏿	pria dan wanita bergandengan warna kulit cerah-sedang warna kulit gelap
+👩🏼🤝👩🏻	dua wanita bergandengan warna kulit cerah-sedang warna kulit cerah
+👩🏼🤝👩🏽	dua wanita bergandengan warna kulit cerah-sedang warna kulit sedang
+👩🏼🤝👩🏾	dua wanita bergandengan warna kulit cerah-sedang warna kulit gelap-sedang
+👩🏼🤝👩🏿	dua wanita bergandengan warna kulit cerah-sedang warna kulit gelap
+👩🏼🦯	wanita dengan tongkat warna kulit cerah-sedang
+👩🏼🦯➡	wanita dengan tongkat warna kulit cerah-sedang menghadap kanan
+👩🏼🦰	wanita warna kulit cerah-sedang rambut merah
+👩🏼🦱	wanita warna kulit cerah-sedang rambut keriting
+👩🏼🦲	wanita warna kulit cerah-sedang gundul
+👩🏼🦳	wanita warna kulit cerah-sedang rambut putih
+👩🏼🦼	wanita dengan kursi roda bermotor warna kulit cerah-sedang
+👩🏼🦼➡	wanita dengan kursi roda bermotor warna kulit cerah-sedang menghadap kanan
+👩🏼🦽	wanita dengan kursi roda manual warna kulit cerah-sedang
+👩🏼🦽➡	wanita dengan kursi roda manual warna kulit cerah-sedang menghadap kanan
+👩🏼🫯👩🏻	wanita bergulat warna kulit cerah-sedang warna kulit cerah
+👩🏼🫯👩🏽	wanita bergulat warna kulit cerah-sedang warna kulit sedang
+👩🏼🫯👩🏾	wanita bergulat warna kulit cerah-sedang warna kulit gelap-sedang
+👩🏼🫯👩🏿	wanita bergulat warna kulit cerah-sedang warna kulit gelap
 👩🏽	wanita warna kulit sedang
-👩🏽‍✈	pilot wanita warna kulit sedang
-👩🏽‍❤‍👨🏻	pasangan dengan hati wanita pria warna kulit sedang warna kulit cerah
-👩🏽‍❤‍👨🏼	pasangan dengan hati wanita pria warna kulit sedang warna kulit cerah-sedang
-👩🏽‍❤‍👨🏽	pasangan dengan hati wanita pria warna kulit sedang
-👩🏽‍❤‍👨🏾	pasangan dengan hati wanita pria warna kulit sedang warna kulit gelap-sedang
-👩🏽‍❤‍👨🏿	pasangan dengan hati wanita pria warna kulit sedang warna kulit gelap
-👩🏽‍❤‍👩🏻	pasangan dengan hati wanita wanita warna kulit sedang warna kulit cerah
-👩🏽‍❤‍👩🏼	pasangan dengan hati wanita wanita warna kulit sedang warna kulit cerah-sedang
-👩🏽‍❤‍👩🏽	pasangan dengan hati wanita wanita warna kulit sedang
-👩🏽‍❤‍👩🏾	pasangan dengan hati wanita wanita warna kulit sedang warna kulit gelap-sedang
-👩🏽‍❤‍👩🏿	pasangan dengan hati wanita wanita warna kulit sedang warna kulit gelap
-👩🏽‍❤‍💋‍👨🏻	berciuman wanita pria warna kulit sedang warna kulit cerah
-👩🏽‍❤‍💋‍👨🏼	berciuman wanita pria warna kulit sedang warna kulit cerah-sedang
-👩🏽‍❤‍💋‍👨🏽	berciuman wanita pria warna kulit sedang
-👩🏽‍❤‍💋‍👨🏾	berciuman wanita pria warna kulit sedang warna kulit gelap-sedang
-👩🏽‍❤‍💋‍👨🏿	berciuman wanita pria warna kulit sedang warna kulit gelap
-👩🏽‍❤‍💋‍👩🏻	berciuman wanita wanita warna kulit sedang warna kulit cerah
-👩🏽‍❤‍💋‍👩🏼	berciuman wanita wanita warna kulit sedang warna kulit cerah-sedang
-👩🏽‍❤‍💋‍👩🏽	berciuman wanita wanita warna kulit sedang
-👩🏽‍❤‍💋‍👩🏾	berciuman wanita wanita warna kulit sedang warna kulit gelap-sedang
-👩🏽‍❤‍💋‍👩🏿	berciuman wanita wanita warna kulit sedang warna kulit gelap
-👩🏽‍⚕	pekerja kesehatan wanita warna kulit sedang
-👩🏽‍⚖	hakim wanita warna kulit sedang
-👩🏽‍🌾	petani wanita warna kulit sedang
-👩🏽‍🍳	koki wanita warna kulit sedang
-👩🏽‍🍼	wanita menyusui bayi warna kulit sedang
-👩🏽‍🎓	sarjana wanita warna kulit sedang
-👩🏽‍🎤	penyanyi wanita warna kulit sedang
-👩🏽‍🎨	seniman wanita warna kulit sedang
-👩🏽‍🏫	pengajar wanita warna kulit sedang
-👩🏽‍🏭	pekerja pabrik wanita warna kulit sedang
-👩🏽‍🐰‍👩🏻	wanita dengan telinga kelinci warna kulit sedang warna kulit cerah
-👩🏽‍🐰‍👩🏼	wanita dengan telinga kelinci warna kulit sedang warna kulit cerah-sedang
-👩🏽‍🐰‍👩🏾	wanita dengan telinga kelinci warna kulit sedang warna kulit gelap-sedang
-👩🏽‍🐰‍👩🏿	wanita dengan telinga kelinci warna kulit sedang warna kulit gelap
-👩🏽‍💻	ahli teknologi wanita warna kulit sedang
-👩🏽‍💼	pekerja kantor wanita warna kulit sedang
-👩🏽‍🔧	montir wanita warna kulit sedang
-👩🏽‍🔬	ilmuwan wanita warna kulit sedang
-👩🏽‍🚀	antariksawan wanita warna kulit sedang
-👩🏽‍🚒	pemadam kebakaran wanita warna kulit sedang
-👩🏽‍🤝‍👨🏻	pria dan wanita bergandengan warna kulit sedang warna kulit cerah
-👩🏽‍🤝‍👨🏼	pria dan wanita bergandengan warna kulit sedang warna kulit cerah-sedang
-👩🏽‍🤝‍👨🏾	pria dan wanita bergandengan warna kulit sedang warna kulit gelap-sedang
-👩🏽‍🤝‍👨🏿	pria dan wanita bergandengan warna kulit sedang warna kulit gelap
-👩🏽‍🤝‍👩🏻	dua wanita bergandengan warna kulit sedang warna kulit cerah
-👩🏽‍🤝‍👩🏼	dua wanita bergandengan warna kulit sedang warna kulit cerah-sedang
-👩🏽‍🤝‍👩🏾	dua wanita bergandengan warna kulit sedang warna kulit gelap-sedang
-👩🏽‍🤝‍👩🏿	dua wanita bergandengan warna kulit sedang warna kulit gelap
-👩🏽‍🦯	wanita dengan tongkat warna kulit sedang
-👩🏽‍🦯‍➡	wanita dengan tongkat warna kulit sedang menghadap kanan
-👩🏽‍🦰	wanita warna kulit sedang rambut merah
-👩🏽‍🦱	wanita warna kulit sedang rambut keriting
-👩🏽‍🦲	wanita warna kulit sedang gundul
-👩🏽‍🦳	wanita warna kulit sedang rambut putih
-👩🏽‍🦼	wanita dengan kursi roda bermotor warna kulit sedang
-👩🏽‍🦼‍➡	wanita dengan kursi roda bermotor warna kulit sedang menghadap kanan
-👩🏽‍🦽	wanita dengan kursi roda manual warna kulit sedang
-👩🏽‍🦽‍➡	wanita dengan kursi roda manual warna kulit sedang menghadap kanan
-👩🏽‍🫯‍👩🏻	wanita bergulat warna kulit sedang warna kulit cerah
-👩🏽‍🫯‍👩🏼	wanita bergulat warna kulit sedang warna kulit cerah-sedang
-👩🏽‍🫯‍👩🏾	wanita bergulat warna kulit sedang warna kulit gelap-sedang
-👩🏽‍🫯‍👩🏿	wanita bergulat warna kulit sedang warna kulit gelap
+👩🏽✈	pilot wanita warna kulit sedang
+👩🏽❤👨🏻	pasangan dengan hati wanita pria warna kulit sedang warna kulit cerah
+👩🏽❤👨🏼	pasangan dengan hati wanita pria warna kulit sedang warna kulit cerah-sedang
+👩🏽❤👨🏽	pasangan dengan hati wanita pria warna kulit sedang
+👩🏽❤👨🏾	pasangan dengan hati wanita pria warna kulit sedang warna kulit gelap-sedang
+👩🏽❤👨🏿	pasangan dengan hati wanita pria warna kulit sedang warna kulit gelap
+👩🏽❤👩🏻	pasangan dengan hati wanita wanita warna kulit sedang warna kulit cerah
+👩🏽❤👩🏼	pasangan dengan hati wanita wanita warna kulit sedang warna kulit cerah-sedang
+👩🏽❤👩🏽	pasangan dengan hati wanita wanita warna kulit sedang
+👩🏽❤👩🏾	pasangan dengan hati wanita wanita warna kulit sedang warna kulit gelap-sedang
+👩🏽❤👩🏿	pasangan dengan hati wanita wanita warna kulit sedang warna kulit gelap
+👩🏽❤💋👨🏻	berciuman wanita pria warna kulit sedang warna kulit cerah
+👩🏽❤💋👨🏼	berciuman wanita pria warna kulit sedang warna kulit cerah-sedang
+👩🏽❤💋👨🏽	berciuman wanita pria warna kulit sedang
+👩🏽❤💋👨🏾	berciuman wanita pria warna kulit sedang warna kulit gelap-sedang
+👩🏽❤💋👨🏿	berciuman wanita pria warna kulit sedang warna kulit gelap
+👩🏽❤💋👩🏻	berciuman wanita wanita warna kulit sedang warna kulit cerah
+👩🏽❤💋👩🏼	berciuman wanita wanita warna kulit sedang warna kulit cerah-sedang
+👩🏽❤💋👩🏽	berciuman wanita wanita warna kulit sedang
+👩🏽❤💋👩🏾	berciuman wanita wanita warna kulit sedang warna kulit gelap-sedang
+👩🏽❤💋👩🏿	berciuman wanita wanita warna kulit sedang warna kulit gelap
+👩🏽⚕	pekerja kesehatan wanita warna kulit sedang
+👩🏽⚖	hakim wanita warna kulit sedang
+👩🏽🌾	petani wanita warna kulit sedang
+👩🏽🍳	koki wanita warna kulit sedang
+👩🏽🍼	wanita menyusui bayi warna kulit sedang
+👩🏽🎓	sarjana wanita warna kulit sedang
+👩🏽🎤	penyanyi wanita warna kulit sedang
+👩🏽🎨	seniman wanita warna kulit sedang
+👩🏽🏫	pengajar wanita warna kulit sedang
+👩🏽🏭	pekerja pabrik wanita warna kulit sedang
+👩🏽🐰👩🏻	wanita dengan telinga kelinci warna kulit sedang warna kulit cerah
+👩🏽🐰👩🏼	wanita dengan telinga kelinci warna kulit sedang warna kulit cerah-sedang
+👩🏽🐰👩🏾	wanita dengan telinga kelinci warna kulit sedang warna kulit gelap-sedang
+👩🏽🐰👩🏿	wanita dengan telinga kelinci warna kulit sedang warna kulit gelap
+👩🏽💻	ahli teknologi wanita warna kulit sedang
+👩🏽💼	pekerja kantor wanita warna kulit sedang
+👩🏽🔧	montir wanita warna kulit sedang
+👩🏽🔬	ilmuwan wanita warna kulit sedang
+👩🏽🚀	antariksawan wanita warna kulit sedang
+👩🏽🚒	pemadam kebakaran wanita warna kulit sedang
+👩🏽🤝👨🏻	pria dan wanita bergandengan warna kulit sedang warna kulit cerah
+👩🏽🤝👨🏼	pria dan wanita bergandengan warna kulit sedang warna kulit cerah-sedang
+👩🏽🤝👨🏾	pria dan wanita bergandengan warna kulit sedang warna kulit gelap-sedang
+👩🏽🤝👨🏿	pria dan wanita bergandengan warna kulit sedang warna kulit gelap
+👩🏽🤝👩🏻	dua wanita bergandengan warna kulit sedang warna kulit cerah
+👩🏽🤝👩🏼	dua wanita bergandengan warna kulit sedang warna kulit cerah-sedang
+👩🏽🤝👩🏾	dua wanita bergandengan warna kulit sedang warna kulit gelap-sedang
+👩🏽🤝👩🏿	dua wanita bergandengan warna kulit sedang warna kulit gelap
+👩🏽🦯	wanita dengan tongkat warna kulit sedang
+👩🏽🦯➡	wanita dengan tongkat warna kulit sedang menghadap kanan
+👩🏽🦰	wanita warna kulit sedang rambut merah
+👩🏽🦱	wanita warna kulit sedang rambut keriting
+👩🏽🦲	wanita warna kulit sedang gundul
+👩🏽🦳	wanita warna kulit sedang rambut putih
+👩🏽🦼	wanita dengan kursi roda bermotor warna kulit sedang
+👩🏽🦼➡	wanita dengan kursi roda bermotor warna kulit sedang menghadap kanan
+👩🏽🦽	wanita dengan kursi roda manual warna kulit sedang
+👩🏽🦽➡	wanita dengan kursi roda manual warna kulit sedang menghadap kanan
+👩🏽🫯👩🏻	wanita bergulat warna kulit sedang warna kulit cerah
+👩🏽🫯👩🏼	wanita bergulat warna kulit sedang warna kulit cerah-sedang
+👩🏽🫯👩🏾	wanita bergulat warna kulit sedang warna kulit gelap-sedang
+👩🏽🫯👩🏿	wanita bergulat warna kulit sedang warna kulit gelap
 👩🏾	wanita warna kulit gelap-sedang
-👩🏾‍✈	pilot wanita warna kulit gelap-sedang
-👩🏾‍❤‍👨🏻	pasangan dengan hati wanita pria warna kulit gelap-sedang warna kulit cerah
-👩🏾‍❤‍👨🏼	pasangan dengan hati wanita pria warna kulit gelap-sedang warna kulit cerah-sedang
-👩🏾‍❤‍👨🏽	pasangan dengan hati wanita pria warna kulit gelap-sedang warna kulit sedang
-👩🏾‍❤‍👨🏾	pasangan dengan hati wanita pria warna kulit gelap-sedang
-👩🏾‍❤‍👨🏿	pasangan dengan hati wanita pria warna kulit gelap-sedang warna kulit gelap
-👩🏾‍❤‍👩🏻	pasangan dengan hati wanita wanita warna kulit gelap-sedang warna kulit cerah
-👩🏾‍❤‍👩🏼	pasangan dengan hati wanita wanita warna kulit gelap-sedang warna kulit cerah-sedang
-👩🏾‍❤‍👩🏽	pasangan dengan hati wanita wanita warna kulit gelap-sedang warna kulit sedang
-👩🏾‍❤‍👩🏾	pasangan dengan hati wanita wanita warna kulit gelap-sedang
-👩🏾‍❤‍👩🏿	pasangan dengan hati wanita wanita warna kulit gelap-sedang warna kulit gelap
-👩🏾‍❤‍💋‍👨🏻	berciuman wanita pria warna kulit gelap-sedang warna kulit cerah
-👩🏾‍❤‍💋‍👨🏼	berciuman wanita pria warna kulit gelap-sedang warna kulit cerah-sedang
-👩🏾‍❤‍💋‍👨🏽	berciuman wanita pria warna kulit gelap-sedang warna kulit sedang
-👩🏾‍❤‍💋‍👨🏾	berciuman wanita pria warna kulit gelap-sedang
-👩🏾‍❤‍💋‍👨🏿	berciuman wanita pria warna kulit gelap-sedang warna kulit gelap
-👩🏾‍❤‍💋‍👩🏻	berciuman wanita wanita warna kulit gelap-sedang warna kulit cerah
-👩🏾‍❤‍💋‍👩🏼	berciuman wanita wanita warna kulit gelap-sedang warna kulit cerah-sedang
-👩🏾‍❤‍💋‍👩🏽	berciuman wanita wanita warna kulit gelap-sedang warna kulit sedang
-👩🏾‍❤‍💋‍👩🏾	berciuman wanita wanita warna kulit gelap-sedang
-👩🏾‍❤‍💋‍👩🏿	berciuman wanita wanita warna kulit gelap-sedang warna kulit gelap
-👩🏾‍⚕	pekerja kesehatan wanita warna kulit gelap-sedang
-👩🏾‍⚖	hakim wanita warna kulit gelap-sedang
-👩🏾‍🌾	petani wanita warna kulit gelap-sedang
-👩🏾‍🍳	koki wanita warna kulit gelap-sedang
-👩🏾‍🍼	wanita menyusui bayi warna kulit gelap-sedang
-👩🏾‍🎓	sarjana wanita warna kulit gelap-sedang
-👩🏾‍🎤	penyanyi wanita warna kulit gelap-sedang
-👩🏾‍🎨	seniman wanita warna kulit gelap-sedang
-👩🏾‍🏫	pengajar wanita warna kulit gelap-sedang
-👩🏾‍🏭	pekerja pabrik wanita warna kulit gelap-sedang
-👩🏾‍🐰‍👩🏻	wanita dengan telinga kelinci warna kulit gelap-sedang warna kulit cerah
-👩🏾‍🐰‍👩🏼	wanita dengan telinga kelinci warna kulit gelap-sedang warna kulit cerah-sedang
-👩🏾‍🐰‍👩🏽	wanita dengan telinga kelinci warna kulit gelap-sedang warna kulit sedang
-👩🏾‍🐰‍👩🏿	wanita dengan telinga kelinci warna kulit gelap-sedang warna kulit gelap
-👩🏾‍💻	ahli teknologi wanita warna kulit gelap-sedang
-👩🏾‍💼	pekerja kantor wanita warna kulit gelap-sedang
-👩🏾‍🔧	montir wanita warna kulit gelap-sedang
-👩🏾‍🔬	ilmuwan wanita warna kulit gelap-sedang
-👩🏾‍🚀	antariksawan wanita warna kulit gelap-sedang
-👩🏾‍🚒	pemadam kebakaran wanita warna kulit gelap-sedang
-👩🏾‍🤝‍👨🏻	pria dan wanita bergandengan warna kulit gelap-sedang warna kulit cerah
-👩🏾‍🤝‍👨🏼	pria dan wanita bergandengan warna kulit gelap-sedang warna kulit cerah-sedang
-👩🏾‍🤝‍👨🏽	pria dan wanita bergandengan warna kulit gelap-sedang warna kulit sedang
-👩🏾‍🤝‍👨🏿	pria dan wanita bergandengan warna kulit gelap-sedang warna kulit gelap
-👩🏾‍🤝‍👩🏻	dua wanita bergandengan warna kulit gelap-sedang warna kulit cerah
-👩🏾‍🤝‍👩🏼	dua wanita bergandengan warna kulit gelap-sedang warna kulit cerah-sedang
-👩🏾‍🤝‍👩🏽	dua wanita bergandengan warna kulit gelap-sedang warna kulit sedang
-👩🏾‍🤝‍👩🏿	dua wanita bergandengan warna kulit gelap-sedang warna kulit gelap
-👩🏾‍🦯	wanita dengan tongkat warna kulit gelap-sedang
-👩🏾‍🦯‍➡	wanita dengan tongkat warna kulit gelap-sedang menghadap kanan
-👩🏾‍🦰	wanita warna kulit gelap-sedang rambut merah
-👩🏾‍🦱	wanita warna kulit gelap-sedang rambut keriting
-👩🏾‍🦲	wanita warna kulit gelap-sedang gundul
-👩🏾‍🦳	wanita warna kulit gelap-sedang rambut putih
-👩🏾‍🦼	wanita dengan kursi roda bermotor warna kulit gelap-sedang
-👩🏾‍🦼‍➡	wanita dengan kursi roda bermotor warna kulit gelap-sedang menghadap kanan
-👩🏾‍🦽	wanita dengan kursi roda manual warna kulit gelap-sedang
-👩🏾‍🦽‍➡	wanita dengan kursi roda manual warna kulit gelap-sedang menghadap kanan
-👩🏾‍🫯‍👩🏻	wanita bergulat warna kulit gelap-sedang warna kulit cerah
-👩🏾‍🫯‍👩🏼	wanita bergulat warna kulit gelap-sedang warna kulit cerah-sedang
-👩🏾‍🫯‍👩🏽	wanita bergulat warna kulit gelap-sedang warna kulit sedang
-👩🏾‍🫯‍👩🏿	wanita bergulat warna kulit gelap-sedang warna kulit gelap
+👩🏾✈	pilot wanita warna kulit gelap-sedang
+👩🏾❤👨🏻	pasangan dengan hati wanita pria warna kulit gelap-sedang warna kulit cerah
+👩🏾❤👨🏼	pasangan dengan hati wanita pria warna kulit gelap-sedang warna kulit cerah-sedang
+👩🏾❤👨🏽	pasangan dengan hati wanita pria warna kulit gelap-sedang warna kulit sedang
+👩🏾❤👨🏾	pasangan dengan hati wanita pria warna kulit gelap-sedang
+👩🏾❤👨🏿	pasangan dengan hati wanita pria warna kulit gelap-sedang warna kulit gelap
+👩🏾❤👩🏻	pasangan dengan hati wanita wanita warna kulit gelap-sedang warna kulit cerah
+👩🏾❤👩🏼	pasangan dengan hati wanita wanita warna kulit gelap-sedang warna kulit cerah-sedang
+👩🏾❤👩🏽	pasangan dengan hati wanita wanita warna kulit gelap-sedang warna kulit sedang
+👩🏾❤👩🏾	pasangan dengan hati wanita wanita warna kulit gelap-sedang
+👩🏾❤👩🏿	pasangan dengan hati wanita wanita warna kulit gelap-sedang warna kulit gelap
+👩🏾❤💋👨🏻	berciuman wanita pria warna kulit gelap-sedang warna kulit cerah
+👩🏾❤💋👨🏼	berciuman wanita pria warna kulit gelap-sedang warna kulit cerah-sedang
+👩🏾❤💋👨🏽	berciuman wanita pria warna kulit gelap-sedang warna kulit sedang
+👩🏾❤💋👨🏾	berciuman wanita pria warna kulit gelap-sedang
+👩🏾❤💋👨🏿	berciuman wanita pria warna kulit gelap-sedang warna kulit gelap
+👩🏾❤💋👩🏻	berciuman wanita wanita warna kulit gelap-sedang warna kulit cerah
+👩🏾❤💋👩🏼	berciuman wanita wanita warna kulit gelap-sedang warna kulit cerah-sedang
+👩🏾❤💋👩🏽	berciuman wanita wanita warna kulit gelap-sedang warna kulit sedang
+👩🏾❤💋👩🏾	berciuman wanita wanita warna kulit gelap-sedang
+👩🏾❤💋👩🏿	berciuman wanita wanita warna kulit gelap-sedang warna kulit gelap
+👩🏾⚕	pekerja kesehatan wanita warna kulit gelap-sedang
+👩🏾⚖	hakim wanita warna kulit gelap-sedang
+👩🏾🌾	petani wanita warna kulit gelap-sedang
+👩🏾🍳	koki wanita warna kulit gelap-sedang
+👩🏾🍼	wanita menyusui bayi warna kulit gelap-sedang
+👩🏾🎓	sarjana wanita warna kulit gelap-sedang
+👩🏾🎤	penyanyi wanita warna kulit gelap-sedang
+👩🏾🎨	seniman wanita warna kulit gelap-sedang
+👩🏾🏫	pengajar wanita warna kulit gelap-sedang
+👩🏾🏭	pekerja pabrik wanita warna kulit gelap-sedang
+👩🏾🐰👩🏻	wanita dengan telinga kelinci warna kulit gelap-sedang warna kulit cerah
+👩🏾🐰👩🏼	wanita dengan telinga kelinci warna kulit gelap-sedang warna kulit cerah-sedang
+👩🏾🐰👩🏽	wanita dengan telinga kelinci warna kulit gelap-sedang warna kulit sedang
+👩🏾🐰👩🏿	wanita dengan telinga kelinci warna kulit gelap-sedang warna kulit gelap
+👩🏾💻	ahli teknologi wanita warna kulit gelap-sedang
+👩🏾💼	pekerja kantor wanita warna kulit gelap-sedang
+👩🏾🔧	montir wanita warna kulit gelap-sedang
+👩🏾🔬	ilmuwan wanita warna kulit gelap-sedang
+👩🏾🚀	antariksawan wanita warna kulit gelap-sedang
+👩🏾🚒	pemadam kebakaran wanita warna kulit gelap-sedang
+👩🏾🤝👨🏻	pria dan wanita bergandengan warna kulit gelap-sedang warna kulit cerah
+👩🏾🤝👨🏼	pria dan wanita bergandengan warna kulit gelap-sedang warna kulit cerah-sedang
+👩🏾🤝👨🏽	pria dan wanita bergandengan warna kulit gelap-sedang warna kulit sedang
+👩🏾🤝👨🏿	pria dan wanita bergandengan warna kulit gelap-sedang warna kulit gelap
+👩🏾🤝👩🏻	dua wanita bergandengan warna kulit gelap-sedang warna kulit cerah
+👩🏾🤝👩🏼	dua wanita bergandengan warna kulit gelap-sedang warna kulit cerah-sedang
+👩🏾🤝👩🏽	dua wanita bergandengan warna kulit gelap-sedang warna kulit sedang
+👩🏾🤝👩🏿	dua wanita bergandengan warna kulit gelap-sedang warna kulit gelap
+👩🏾🦯	wanita dengan tongkat warna kulit gelap-sedang
+👩🏾🦯➡	wanita dengan tongkat warna kulit gelap-sedang menghadap kanan
+👩🏾🦰	wanita warna kulit gelap-sedang rambut merah
+👩🏾🦱	wanita warna kulit gelap-sedang rambut keriting
+👩🏾🦲	wanita warna kulit gelap-sedang gundul
+👩🏾🦳	wanita warna kulit gelap-sedang rambut putih
+👩🏾🦼	wanita dengan kursi roda bermotor warna kulit gelap-sedang
+👩🏾🦼➡	wanita dengan kursi roda bermotor warna kulit gelap-sedang menghadap kanan
+👩🏾🦽	wanita dengan kursi roda manual warna kulit gelap-sedang
+👩🏾🦽➡	wanita dengan kursi roda manual warna kulit gelap-sedang menghadap kanan
+👩🏾🫯👩🏻	wanita bergulat warna kulit gelap-sedang warna kulit cerah
+👩🏾🫯👩🏼	wanita bergulat warna kulit gelap-sedang warna kulit cerah-sedang
+👩🏾🫯👩🏽	wanita bergulat warna kulit gelap-sedang warna kulit sedang
+👩🏾🫯👩🏿	wanita bergulat warna kulit gelap-sedang warna kulit gelap
 👩🏿	wanita warna kulit gelap
-👩🏿‍✈	pilot wanita warna kulit gelap
-👩🏿‍❤‍👨🏻	pasangan dengan hati wanita pria warna kulit gelap warna kulit cerah
-👩🏿‍❤‍👨🏼	pasangan dengan hati wanita pria warna kulit gelap warna kulit cerah-sedang
-👩🏿‍❤‍👨🏽	pasangan dengan hati wanita pria warna kulit gelap warna kulit sedang
-👩🏿‍❤‍👨🏾	pasangan dengan hati wanita pria warna kulit gelap warna kulit gelap-sedang
-👩🏿‍❤‍👨🏿	pasangan dengan hati wanita pria warna kulit gelap
-👩🏿‍❤‍👩🏻	pasangan dengan hati wanita wanita warna kulit gelap warna kulit cerah
-👩🏿‍❤‍👩🏼	pasangan dengan hati wanita wanita warna kulit gelap warna kulit cerah-sedang
-👩🏿‍❤‍👩🏽	pasangan dengan hati wanita wanita warna kulit gelap warna kulit sedang
-👩🏿‍❤‍👩🏾	pasangan dengan hati wanita wanita warna kulit gelap warna kulit gelap-sedang
-👩🏿‍❤‍👩🏿	pasangan dengan hati wanita wanita warna kulit gelap
-👩🏿‍❤‍💋‍👨🏻	berciuman wanita pria warna kulit gelap warna kulit cerah
-👩🏿‍❤‍💋‍👨🏼	berciuman wanita pria warna kulit gelap warna kulit cerah-sedang
-👩🏿‍❤‍💋‍👨🏽	berciuman wanita pria warna kulit gelap warna kulit sedang
-👩🏿‍❤‍💋‍👨🏾	berciuman wanita pria warna kulit gelap warna kulit gelap-sedang
-👩🏿‍❤‍💋‍👨🏿	berciuman wanita pria warna kulit gelap
-👩🏿‍❤‍💋‍👩🏻	berciuman wanita wanita warna kulit gelap warna kulit cerah
-👩🏿‍❤‍💋‍👩🏼	berciuman wanita wanita warna kulit gelap warna kulit cerah-sedang
-👩🏿‍❤‍💋‍👩🏽	berciuman wanita wanita warna kulit gelap warna kulit sedang
-👩🏿‍❤‍💋‍👩🏾	berciuman wanita wanita warna kulit gelap warna kulit gelap-sedang
-👩🏿‍❤‍💋‍👩🏿	berciuman wanita wanita warna kulit gelap
-👩🏿‍⚕	pekerja kesehatan wanita warna kulit gelap
-👩🏿‍⚖	hakim wanita warna kulit gelap
-👩🏿‍🌾	petani wanita warna kulit gelap
-👩🏿‍🍳	koki wanita warna kulit gelap
-👩🏿‍🍼	wanita menyusui bayi warna kulit gelap
-👩🏿‍🎓	sarjana wanita warna kulit gelap
-👩🏿‍🎤	penyanyi wanita warna kulit gelap
-👩🏿‍🎨	seniman wanita warna kulit gelap
-👩🏿‍🏫	pengajar wanita warna kulit gelap
-👩🏿‍🏭	pekerja pabrik wanita warna kulit gelap
-👩🏿‍🐰‍👩🏻	wanita dengan telinga kelinci warna kulit gelap warna kulit cerah
-👩🏿‍🐰‍👩🏼	wanita dengan telinga kelinci warna kulit gelap warna kulit cerah-sedang
-👩🏿‍🐰‍👩🏽	wanita dengan telinga kelinci warna kulit gelap warna kulit sedang
-👩🏿‍🐰‍👩🏾	wanita dengan telinga kelinci warna kulit gelap warna kulit gelap-sedang
-👩🏿‍💻	ahli teknologi wanita warna kulit gelap
-👩🏿‍💼	pekerja kantor wanita warna kulit gelap
-👩🏿‍🔧	montir wanita warna kulit gelap
-👩🏿‍🔬	ilmuwan wanita warna kulit gelap
-👩🏿‍🚀	antariksawan wanita warna kulit gelap
-👩🏿‍🚒	pemadam kebakaran wanita warna kulit gelap
-👩🏿‍🤝‍👨🏻	pria dan wanita bergandengan warna kulit gelap warna kulit cerah
-👩🏿‍🤝‍👨🏼	pria dan wanita bergandengan warna kulit gelap warna kulit cerah-sedang
-👩🏿‍🤝‍👨🏽	pria dan wanita bergandengan warna kulit gelap warna kulit sedang
-👩🏿‍🤝‍👨🏾	pria dan wanita bergandengan warna kulit gelap warna kulit gelap-sedang
-👩🏿‍🤝‍👩🏻	dua wanita bergandengan warna kulit gelap warna kulit cerah
-👩🏿‍🤝‍👩🏼	dua wanita bergandengan warna kulit gelap warna kulit cerah-sedang
-👩🏿‍🤝‍👩🏽	dua wanita bergandengan warna kulit gelap warna kulit sedang
-👩🏿‍🤝‍👩🏾	dua wanita bergandengan warna kulit gelap warna kulit gelap-sedang
-👩🏿‍🦯	wanita dengan tongkat warna kulit gelap
-👩🏿‍🦯‍➡	wanita dengan tongkat warna kulit gelap menghadap kanan
-👩🏿‍🦰	wanita warna kulit gelap rambut merah
-👩🏿‍🦱	wanita warna kulit gelap rambut keriting
-👩🏿‍🦲	wanita warna kulit gelap gundul
-👩🏿‍🦳	wanita warna kulit gelap rambut putih
-👩🏿‍🦼	wanita dengan kursi roda bermotor warna kulit gelap
-👩🏿‍🦼‍➡	wanita dengan kursi roda bermotor warna kulit gelap menghadap kanan
-👩🏿‍🦽	wanita dengan kursi roda manual warna kulit gelap
-👩🏿‍🦽‍➡	wanita dengan kursi roda manual warna kulit gelap menghadap kanan
-👩🏿‍🫯‍👩🏻	wanita bergulat warna kulit gelap warna kulit cerah
-👩🏿‍🫯‍👩🏼	wanita bergulat warna kulit gelap warna kulit cerah-sedang
-👩🏿‍🫯‍👩🏽	wanita bergulat warna kulit gelap warna kulit sedang
-👩🏿‍🫯‍👩🏾	wanita bergulat warna kulit gelap warna kulit gelap-sedang
-👩‍👦	keluarga wanita anak laki-laki
-👩‍👦‍👦	keluarga wanita anak laki-laki anak laki-laki
-👩‍👧	keluarga wanita anak perempuan
-👩‍👧‍👦	keluarga wanita anak perempuan anak laki-laki
-👩‍👧‍👧	keluarga wanita anak perempuan anak perempuan
-👩‍👩‍👦	keluarga wanita wanita anak laki-laki
-👩‍👩‍👦‍👦	keluarga wanita wanita anak laki-laki anak laki-laki
-👩‍👩‍👧	keluarga wanita wanita anak perempuan
-👩‍👩‍👧‍👦	keluarga wanita wanita anak perempuan anak laki-laki
-👩‍👩‍👧‍👧	keluarga wanita wanita anak perempuan anak perempuan
-👩‍💻	ahli teknologi wanita
-👩‍💼	pekerja kantor wanita
-👩‍🔧	montir wanita
-👩‍🔬	ilmuwan wanita
-👩‍🚀	antariksawan wanita
-👩‍🚒	pemadam kebakaran wanita
-👩‍🦯	wanita dengan tongkat
-👩‍🦯‍➡	wanita dengan tongkat menghadap kanan
-👩‍🦰	wanita rambut merah
-👩‍🦱	wanita rambut keriting
-👩‍🦲	wanita gundul
-👩‍🦳	wanita rambut putih
-👩‍🦼	wanita dengan kursi roda bermotor
-👩‍🦼‍➡	wanita dengan kursi roda bermotor menghadap kanan
-👩‍🦽	wanita dengan kursi roda manual
-👩‍🦽‍➡	wanita dengan kursi roda manual menghadap kanan
+👩🏿✈	pilot wanita warna kulit gelap
+👩🏿❤👨🏻	pasangan dengan hati wanita pria warna kulit gelap warna kulit cerah
+👩🏿❤👨🏼	pasangan dengan hati wanita pria warna kulit gelap warna kulit cerah-sedang
+👩🏿❤👨🏽	pasangan dengan hati wanita pria warna kulit gelap warna kulit sedang
+👩🏿❤👨🏾	pasangan dengan hati wanita pria warna kulit gelap warna kulit gelap-sedang
+👩🏿❤👨🏿	pasangan dengan hati wanita pria warna kulit gelap
+👩🏿❤👩🏻	pasangan dengan hati wanita wanita warna kulit gelap warna kulit cerah
+👩🏿❤👩🏼	pasangan dengan hati wanita wanita warna kulit gelap warna kulit cerah-sedang
+👩🏿❤👩🏽	pasangan dengan hati wanita wanita warna kulit gelap warna kulit sedang
+👩🏿❤👩🏾	pasangan dengan hati wanita wanita warna kulit gelap warna kulit gelap-sedang
+👩🏿❤👩🏿	pasangan dengan hati wanita wanita warna kulit gelap
+👩🏿❤💋👨🏻	berciuman wanita pria warna kulit gelap warna kulit cerah
+👩🏿❤💋👨🏼	berciuman wanita pria warna kulit gelap warna kulit cerah-sedang
+👩🏿❤💋👨🏽	berciuman wanita pria warna kulit gelap warna kulit sedang
+👩🏿❤💋👨🏾	berciuman wanita pria warna kulit gelap warna kulit gelap-sedang
+👩🏿❤💋👨🏿	berciuman wanita pria warna kulit gelap
+👩🏿❤💋👩🏻	berciuman wanita wanita warna kulit gelap warna kulit cerah
+👩🏿❤💋👩🏼	berciuman wanita wanita warna kulit gelap warna kulit cerah-sedang
+👩🏿❤💋👩🏽	berciuman wanita wanita warna kulit gelap warna kulit sedang
+👩🏿❤💋👩🏾	berciuman wanita wanita warna kulit gelap warna kulit gelap-sedang
+👩🏿❤💋👩🏿	berciuman wanita wanita warna kulit gelap
+👩🏿⚕	pekerja kesehatan wanita warna kulit gelap
+👩🏿⚖	hakim wanita warna kulit gelap
+👩🏿🌾	petani wanita warna kulit gelap
+👩🏿🍳	koki wanita warna kulit gelap
+👩🏿🍼	wanita menyusui bayi warna kulit gelap
+👩🏿🎓	sarjana wanita warna kulit gelap
+👩🏿🎤	penyanyi wanita warna kulit gelap
+👩🏿🎨	seniman wanita warna kulit gelap
+👩🏿🏫	pengajar wanita warna kulit gelap
+👩🏿🏭	pekerja pabrik wanita warna kulit gelap
+👩🏿🐰👩🏻	wanita dengan telinga kelinci warna kulit gelap warna kulit cerah
+👩🏿🐰👩🏼	wanita dengan telinga kelinci warna kulit gelap warna kulit cerah-sedang
+👩🏿🐰👩🏽	wanita dengan telinga kelinci warna kulit gelap warna kulit sedang
+👩🏿🐰👩🏾	wanita dengan telinga kelinci warna kulit gelap warna kulit gelap-sedang
+👩🏿💻	ahli teknologi wanita warna kulit gelap
+👩🏿💼	pekerja kantor wanita warna kulit gelap
+👩🏿🔧	montir wanita warna kulit gelap
+👩🏿🔬	ilmuwan wanita warna kulit gelap
+👩🏿🚀	antariksawan wanita warna kulit gelap
+👩🏿🚒	pemadam kebakaran wanita warna kulit gelap
+👩🏿🤝👨🏻	pria dan wanita bergandengan warna kulit gelap warna kulit cerah
+👩🏿🤝👨🏼	pria dan wanita bergandengan warna kulit gelap warna kulit cerah-sedang
+👩🏿🤝👨🏽	pria dan wanita bergandengan warna kulit gelap warna kulit sedang
+👩🏿🤝👨🏾	pria dan wanita bergandengan warna kulit gelap warna kulit gelap-sedang
+👩🏿🤝👩🏻	dua wanita bergandengan warna kulit gelap warna kulit cerah
+👩🏿🤝👩🏼	dua wanita bergandengan warna kulit gelap warna kulit cerah-sedang
+👩🏿🤝👩🏽	dua wanita bergandengan warna kulit gelap warna kulit sedang
+👩🏿🤝👩🏾	dua wanita bergandengan warna kulit gelap warna kulit gelap-sedang
+👩🏿🦯	wanita dengan tongkat warna kulit gelap
+👩🏿🦯➡	wanita dengan tongkat warna kulit gelap menghadap kanan
+👩🏿🦰	wanita warna kulit gelap rambut merah
+👩🏿🦱	wanita warna kulit gelap rambut keriting
+👩🏿🦲	wanita warna kulit gelap gundul
+👩🏿🦳	wanita warna kulit gelap rambut putih
+👩🏿🦼	wanita dengan kursi roda bermotor warna kulit gelap
+👩🏿🦼➡	wanita dengan kursi roda bermotor warna kulit gelap menghadap kanan
+👩🏿🦽	wanita dengan kursi roda manual warna kulit gelap
+👩🏿🦽➡	wanita dengan kursi roda manual warna kulit gelap menghadap kanan
+👩🏿🫯👩🏻	wanita bergulat warna kulit gelap warna kulit cerah
+👩🏿🫯👩🏼	wanita bergulat warna kulit gelap warna kulit cerah-sedang
+👩🏿🫯👩🏽	wanita bergulat warna kulit gelap warna kulit sedang
+👩🏿🫯👩🏾	wanita bergulat warna kulit gelap warna kulit gelap-sedang
+👩👦	keluarga wanita anak laki-laki
+👩👦👦	keluarga wanita anak laki-laki anak laki-laki
+👩👧	keluarga wanita anak perempuan
+👩👧👦	keluarga wanita anak perempuan anak laki-laki
+👩👧👧	keluarga wanita anak perempuan anak perempuan
+👩👩👦	keluarga wanita wanita anak laki-laki
+👩👩👦👦	keluarga wanita wanita anak laki-laki anak laki-laki
+👩👩👧	keluarga wanita wanita anak perempuan
+👩👩👧👦	keluarga wanita wanita anak perempuan anak laki-laki
+👩👩👧👧	keluarga wanita wanita anak perempuan anak perempuan
+👩💻	ahli teknologi wanita
+👩💼	pekerja kantor wanita
+👩🔧	montir wanita
+👩🔬	ilmuwan wanita
+👩🚀	antariksawan wanita
+👩🚒	pemadam kebakaran wanita
+👩🦯	wanita dengan tongkat
+👩🦯➡	wanita dengan tongkat menghadap kanan
+👩🦰	wanita rambut merah
+👩🦱	wanita rambut keriting
+👩🦲	wanita gundul
+👩🦳	wanita rambut putih
+👩🦼	wanita dengan kursi roda bermotor
+👩🦼➡	wanita dengan kursi roda bermotor menghadap kanan
+👩🦽	wanita dengan kursi roda manual
+👩🦽➡	wanita dengan kursi roda manual menghadap kanan
 👪	keluarga
 👫	pria dan wanita bergandengan
 👫🏻	pria dan wanita bergandengan warna kulit cerah
@@ -2006,77 +2007,77 @@ $textwords
 👭🏾	dua wanita bergandengan warna kulit gelap-sedang
 👭🏿	dua wanita bergandengan warna kulit gelap
 👮	polisi
-👮‍♀	polisi wanita
-👮‍♂	polisi pria
+👮♀	polisi wanita
+👮♂	polisi pria
 👮🏻	polisi warna kulit cerah
-👮🏻‍♀	polisi wanita warna kulit cerah
-👮🏻‍♂	polisi pria warna kulit cerah
+👮🏻♀	polisi wanita warna kulit cerah
+👮🏻♂	polisi pria warna kulit cerah
 👮🏼	polisi warna kulit cerah-sedang
-👮🏼‍♀	polisi wanita warna kulit cerah-sedang
-👮🏼‍♂	polisi pria warna kulit cerah-sedang
+👮🏼♀	polisi wanita warna kulit cerah-sedang
+👮🏼♂	polisi pria warna kulit cerah-sedang
 👮🏽	polisi warna kulit sedang
-👮🏽‍♀	polisi wanita warna kulit sedang
-👮🏽‍♂	polisi pria warna kulit sedang
+👮🏽♀	polisi wanita warna kulit sedang
+👮🏽♂	polisi pria warna kulit sedang
 👮🏾	polisi warna kulit gelap-sedang
-👮🏾‍♀	polisi wanita warna kulit gelap-sedang
-👮🏾‍♂	polisi pria warna kulit gelap-sedang
+👮🏾♀	polisi wanita warna kulit gelap-sedang
+👮🏾♂	polisi pria warna kulit gelap-sedang
 👮🏿	polisi warna kulit gelap
-👮🏿‍♀	polisi wanita warna kulit gelap
-👮🏿‍♂	polisi pria warna kulit gelap
+👮🏿♀	polisi wanita warna kulit gelap
+👮🏿♂	polisi pria warna kulit gelap
 👯	orang dengan telinga kelinci
-👯‍♀	wanita dengan telinga kelinci
-👯‍♂	pria dengan telinga kelinci
+👯♀	wanita dengan telinga kelinci
+👯♂	pria dengan telinga kelinci
 👯🏻	orang dengan telinga kelinci warna kulit cerah
-👯🏻‍♀	wanita dengan telinga kelinci warna kulit cerah
-👯🏻‍♂	pria dengan telinga kelinci warna kulit cerah
+👯🏻♀	wanita dengan telinga kelinci warna kulit cerah
+👯🏻♂	pria dengan telinga kelinci warna kulit cerah
 👯🏼	orang dengan telinga kelinci warna kulit cerah-sedang
-👯🏼‍♀	wanita dengan telinga kelinci warna kulit cerah-sedang
-👯🏼‍♂	pria dengan telinga kelinci warna kulit cerah-sedang
+👯🏼♀	wanita dengan telinga kelinci warna kulit cerah-sedang
+👯🏼♂	pria dengan telinga kelinci warna kulit cerah-sedang
 👯🏽	orang dengan telinga kelinci warna kulit sedang
-👯🏽‍♀	wanita dengan telinga kelinci warna kulit sedang
-👯🏽‍♂	pria dengan telinga kelinci warna kulit sedang
+👯🏽♀	wanita dengan telinga kelinci warna kulit sedang
+👯🏽♂	pria dengan telinga kelinci warna kulit sedang
 👯🏾	orang dengan telinga kelinci warna kulit gelap-sedang
-👯🏾‍♀	wanita dengan telinga kelinci warna kulit gelap-sedang
-👯🏾‍♂	pria dengan telinga kelinci warna kulit gelap-sedang
+👯🏾♀	wanita dengan telinga kelinci warna kulit gelap-sedang
+👯🏾♂	pria dengan telinga kelinci warna kulit gelap-sedang
 👯🏿	orang dengan telinga kelinci warna kulit gelap
-👯🏿‍♀	wanita dengan telinga kelinci warna kulit gelap
-👯🏿‍♂	pria dengan telinga kelinci warna kulit gelap
+👯🏿♀	wanita dengan telinga kelinci warna kulit gelap
+👯🏿♂	pria dengan telinga kelinci warna kulit gelap
 👰	orang berpenutup kepala
-👰‍♀	wanita berpenutup kepala
-👰‍♂	pria berpenutup kepala
+👰♀	wanita berpenutup kepala
+👰♂	pria berpenutup kepala
 👰🏻	orang berpenutup kepala warna kulit cerah
-👰🏻‍♀	wanita berpenutup kepala warna kulit cerah
-👰🏻‍♂	pria berpenutup kepala warna kulit cerah
+👰🏻♀	wanita berpenutup kepala warna kulit cerah
+👰🏻♂	pria berpenutup kepala warna kulit cerah
 👰🏼	orang berpenutup kepala warna kulit cerah-sedang
-👰🏼‍♀	wanita berpenutup kepala warna kulit cerah-sedang
-👰🏼‍♂	pria berpenutup kepala warna kulit cerah-sedang
+👰🏼♀	wanita berpenutup kepala warna kulit cerah-sedang
+👰🏼♂	pria berpenutup kepala warna kulit cerah-sedang
 👰🏽	orang berpenutup kepala warna kulit sedang
-👰🏽‍♀	wanita berpenutup kepala warna kulit sedang
-👰🏽‍♂	pria berpenutup kepala warna kulit sedang
+👰🏽♀	wanita berpenutup kepala warna kulit sedang
+👰🏽♂	pria berpenutup kepala warna kulit sedang
 👰🏾	orang berpenutup kepala warna kulit gelap-sedang
-👰🏾‍♀	wanita berpenutup kepala warna kulit gelap-sedang
-👰🏾‍♂	pria berpenutup kepala warna kulit gelap-sedang
+👰🏾♀	wanita berpenutup kepala warna kulit gelap-sedang
+👰🏾♂	pria berpenutup kepala warna kulit gelap-sedang
 👰🏿	orang berpenutup kepala warna kulit gelap
-👰🏿‍♀	wanita berpenutup kepala warna kulit gelap
-👰🏿‍♂	pria berpenutup kepala warna kulit gelap
+👰🏿♀	wanita berpenutup kepala warna kulit gelap
+👰🏿♂	pria berpenutup kepala warna kulit gelap
 👱	orang rambut pirang
-👱‍♀	wanita berambut pirang
-👱‍♂	pria berambut pirang
+👱♀	wanita berambut pirang
+👱♂	pria berambut pirang
 👱🏻	orang warna kulit cerah rambut pirang
-👱🏻‍♀	wanita berambut pirang warna kulit cerah
-👱🏻‍♂	pria berambut pirang warna kulit cerah
+👱🏻♀	wanita berambut pirang warna kulit cerah
+👱🏻♂	pria berambut pirang warna kulit cerah
 👱🏼	orang warna kulit cerah-sedang rambut pirang
-👱🏼‍♀	wanita berambut pirang warna kulit cerah-sedang
-👱🏼‍♂	pria berambut pirang warna kulit cerah-sedang
+👱🏼♀	wanita berambut pirang warna kulit cerah-sedang
+👱🏼♂	pria berambut pirang warna kulit cerah-sedang
 👱🏽	orang warna kulit sedang rambut pirang
-👱🏽‍♀	wanita berambut pirang warna kulit sedang
-👱🏽‍♂	pria berambut pirang warna kulit sedang
+👱🏽♀	wanita berambut pirang warna kulit sedang
+👱🏽♂	pria berambut pirang warna kulit sedang
 👱🏾	orang warna kulit gelap-sedang rambut pirang
-👱🏾‍♀	wanita berambut pirang warna kulit gelap-sedang
-👱🏾‍♂	pria berambut pirang warna kulit gelap-sedang
+👱🏾♀	wanita berambut pirang warna kulit gelap-sedang
+👱🏾♂	pria berambut pirang warna kulit gelap-sedang
 👱🏿	orang warna kulit gelap rambut pirang
-👱🏿‍♀	wanita berambut pirang warna kulit gelap
-👱🏿‍♂	pria berambut pirang warna kulit gelap
+👱🏿♀	wanita berambut pirang warna kulit gelap
+👱🏿♂	pria berambut pirang warna kulit gelap
 👲	orang dengan topi Tionghoa
 👲🏻	orang dengan topi Tionghoa warna kulit cerah
 👲🏼	orang dengan topi Tionghoa warna kulit cerah-sedang
@@ -2084,23 +2085,23 @@ $textwords
 👲🏾	orang dengan topi Tionghoa warna kulit gelap-sedang
 👲🏿	orang dengan topi Tionghoa warna kulit gelap
 👳	orang mengenakan serban
-👳‍♀	wanita mengenakan serban
-👳‍♂	pria mengenakan serban
+👳♀	wanita mengenakan serban
+👳♂	pria mengenakan serban
 👳🏻	orang mengenakan serban warna kulit cerah
-👳🏻‍♀	wanita mengenakan serban warna kulit cerah
-👳🏻‍♂	pria mengenakan serban warna kulit cerah
+👳🏻♀	wanita mengenakan serban warna kulit cerah
+👳🏻♂	pria mengenakan serban warna kulit cerah
 👳🏼	orang mengenakan serban warna kulit cerah-sedang
-👳🏼‍♀	wanita mengenakan serban warna kulit cerah-sedang
-👳🏼‍♂	pria mengenakan serban warna kulit cerah-sedang
+👳🏼♀	wanita mengenakan serban warna kulit cerah-sedang
+👳🏼♂	pria mengenakan serban warna kulit cerah-sedang
 👳🏽	orang mengenakan serban warna kulit sedang
-👳🏽‍♀	wanita mengenakan serban warna kulit sedang
-👳🏽‍♂	pria mengenakan serban warna kulit sedang
+👳🏽♀	wanita mengenakan serban warna kulit sedang
+👳🏽♂	pria mengenakan serban warna kulit sedang
 👳🏾	orang mengenakan serban warna kulit gelap-sedang
-👳🏾‍♀	wanita mengenakan serban warna kulit gelap-sedang
-👳🏾‍♂	pria mengenakan serban warna kulit gelap-sedang
+👳🏾♀	wanita mengenakan serban warna kulit gelap-sedang
+👳🏾♂	pria mengenakan serban warna kulit gelap-sedang
 👳🏿	orang mengenakan serban warna kulit gelap
-👳🏿‍♀	wanita mengenakan serban warna kulit gelap
-👳🏿‍♂	pria mengenakan serban warna kulit gelap
+👳🏿♀	wanita mengenakan serban warna kulit gelap
+👳🏿♂	pria mengenakan serban warna kulit gelap
 👴	pria tua
 👴🏻	pria tua warna kulit cerah
 👴🏼	pria tua warna kulit cerah-sedang
@@ -2120,23 +2121,23 @@ $textwords
 👶🏾	bayi warna kulit gelap-sedang
 👶🏿	bayi warna kulit gelap
 👷	pekerja konstruksi
-👷‍♀	pekerja konstruksi wanita
-👷‍♂	pekerja konstruksi pria
+👷♀	pekerja konstruksi wanita
+👷♂	pekerja konstruksi pria
 👷🏻	pekerja konstruksi warna kulit cerah
-👷🏻‍♀	pekerja konstruksi wanita warna kulit cerah
-👷🏻‍♂	pekerja konstruksi pria warna kulit cerah
+👷🏻♀	pekerja konstruksi wanita warna kulit cerah
+👷🏻♂	pekerja konstruksi pria warna kulit cerah
 👷🏼	pekerja konstruksi warna kulit cerah-sedang
-👷🏼‍♀	pekerja konstruksi wanita warna kulit cerah-sedang
-👷🏼‍♂	pekerja konstruksi pria warna kulit cerah-sedang
+👷🏼♀	pekerja konstruksi wanita warna kulit cerah-sedang
+👷🏼♂	pekerja konstruksi pria warna kulit cerah-sedang
 👷🏽	pekerja konstruksi warna kulit sedang
-👷🏽‍♀	pekerja konstruksi wanita warna kulit sedang
-👷🏽‍♂	pekerja konstruksi pria warna kulit sedang
+👷🏽♀	pekerja konstruksi wanita warna kulit sedang
+👷🏽♂	pekerja konstruksi pria warna kulit sedang
 👷🏾	pekerja konstruksi warna kulit gelap-sedang
-👷🏾‍♀	pekerja konstruksi wanita warna kulit gelap-sedang
-👷🏾‍♂	pekerja konstruksi pria warna kulit gelap-sedang
+👷🏾♀	pekerja konstruksi wanita warna kulit gelap-sedang
+👷🏾♂	pekerja konstruksi pria warna kulit gelap-sedang
 👷🏿	pekerja konstruksi warna kulit gelap
-👷🏿‍♀	pekerja konstruksi wanita warna kulit gelap
-👷🏿‍♂	pekerja konstruksi pria warna kulit gelap
+👷🏿♀	pekerja konstruksi wanita warna kulit gelap
+👷🏿♂	pekerja konstruksi pria warna kulit gelap
 👸	putri
 👸🏻	putri warna kulit cerah
 👸🏼	putri warna kulit cerah-sedang
@@ -2157,41 +2158,41 @@ $textwords
 👿	wajah marah dengan tanduk
 💀	tengkorak
 💁	orang menengadahkan tangan
-💁‍♀	wanita menengadahkan tangan
-💁‍♂	pria menengadahkan tangan
+💁♀	wanita menengadahkan tangan
+💁♂	pria menengadahkan tangan
 💁🏻	orang menengadahkan tangan warna kulit cerah
-💁🏻‍♀	wanita menengadahkan tangan warna kulit cerah
-💁🏻‍♂	pria menengadahkan tangan warna kulit cerah
+💁🏻♀	wanita menengadahkan tangan warna kulit cerah
+💁🏻♂	pria menengadahkan tangan warna kulit cerah
 💁🏼	orang menengadahkan tangan warna kulit cerah-sedang
-💁🏼‍♀	wanita menengadahkan tangan warna kulit cerah-sedang
-💁🏼‍♂	pria menengadahkan tangan warna kulit cerah-sedang
+💁🏼♀	wanita menengadahkan tangan warna kulit cerah-sedang
+💁🏼♂	pria menengadahkan tangan warna kulit cerah-sedang
 💁🏽	orang menengadahkan tangan warna kulit sedang
-💁🏽‍♀	wanita menengadahkan tangan warna kulit sedang
-💁🏽‍♂	pria menengadahkan tangan warna kulit sedang
+💁🏽♀	wanita menengadahkan tangan warna kulit sedang
+💁🏽♂	pria menengadahkan tangan warna kulit sedang
 💁🏾	orang menengadahkan tangan warna kulit gelap-sedang
-💁🏾‍♀	wanita menengadahkan tangan warna kulit gelap-sedang
-💁🏾‍♂	pria menengadahkan tangan warna kulit gelap-sedang
+💁🏾♀	wanita menengadahkan tangan warna kulit gelap-sedang
+💁🏾♂	pria menengadahkan tangan warna kulit gelap-sedang
 💁🏿	orang menengadahkan tangan warna kulit gelap
-💁🏿‍♀	wanita menengadahkan tangan warna kulit gelap
-💁🏿‍♂	pria menengadahkan tangan warna kulit gelap
+💁🏿♀	wanita menengadahkan tangan warna kulit gelap
+💁🏿♂	pria menengadahkan tangan warna kulit gelap
 💂	penjaga
-💂‍♀	penjaga wanita
-💂‍♂	penjaga pria
+💂♀	penjaga wanita
+💂♂	penjaga pria
 💂🏻	penjaga warna kulit cerah
-💂🏻‍♀	penjaga wanita warna kulit cerah
-💂🏻‍♂	penjaga pria warna kulit cerah
+💂🏻♀	penjaga wanita warna kulit cerah
+💂🏻♂	penjaga pria warna kulit cerah
 💂🏼	penjaga warna kulit cerah-sedang
-💂🏼‍♀	penjaga wanita warna kulit cerah-sedang
-💂🏼‍♂	penjaga pria warna kulit cerah-sedang
+💂🏼♀	penjaga wanita warna kulit cerah-sedang
+💂🏼♂	penjaga pria warna kulit cerah-sedang
 💂🏽	penjaga warna kulit sedang
-💂🏽‍♀	penjaga wanita warna kulit sedang
-💂🏽‍♂	penjaga pria warna kulit sedang
+💂🏽♀	penjaga wanita warna kulit sedang
+💂🏽♂	penjaga pria warna kulit sedang
 💂🏾	penjaga warna kulit gelap-sedang
-💂🏾‍♀	penjaga wanita warna kulit gelap-sedang
-💂🏾‍♂	penjaga pria warna kulit gelap-sedang
+💂🏾♀	penjaga wanita warna kulit gelap-sedang
+💂🏾♂	penjaga pria warna kulit gelap-sedang
 💂🏿	penjaga warna kulit gelap
-💂🏿‍♀	penjaga wanita warna kulit gelap
-💂🏿‍♂	penjaga pria warna kulit gelap
+💂🏿♀	penjaga wanita warna kulit gelap
+💂🏿♂	penjaga pria warna kulit gelap
 💃	wanita menari
 💃🏻	wanita menari warna kulit cerah
 💃🏼	wanita menari warna kulit cerah-sedang
@@ -2206,41 +2207,41 @@ $textwords
 💅🏾	poles kuku warna kulit gelap-sedang
 💅🏿	poles kuku warna kulit gelap
 💆	pria dipijat
-💆‍♀	wanita dipijat
-💆‍♂	pria dipijat kepalanya
+💆♀	wanita dipijat
+💆♂	pria dipijat kepalanya
 💆🏻	pria dipijat warna kulit cerah
-💆🏻‍♀	wanita dipijat warna kulit cerah
-💆🏻‍♂	pria dipijat kepalanya warna kulit cerah
+💆🏻♀	wanita dipijat warna kulit cerah
+💆🏻♂	pria dipijat kepalanya warna kulit cerah
 💆🏼	pria dipijat warna kulit cerah-sedang
-💆🏼‍♀	wanita dipijat warna kulit cerah-sedang
-💆🏼‍♂	pria dipijat kepalanya warna kulit cerah-sedang
+💆🏼♀	wanita dipijat warna kulit cerah-sedang
+💆🏼♂	pria dipijat kepalanya warna kulit cerah-sedang
 💆🏽	pria dipijat warna kulit sedang
-💆🏽‍♀	wanita dipijat warna kulit sedang
-💆🏽‍♂	pria dipijat kepalanya warna kulit sedang
+💆🏽♀	wanita dipijat warna kulit sedang
+💆🏽♂	pria dipijat kepalanya warna kulit sedang
 💆🏾	pria dipijat warna kulit gelap-sedang
-💆🏾‍♀	wanita dipijat warna kulit gelap-sedang
-💆🏾‍♂	pria dipijat kepalanya warna kulit gelap-sedang
+💆🏾♀	wanita dipijat warna kulit gelap-sedang
+💆🏾♂	pria dipijat kepalanya warna kulit gelap-sedang
 💆🏿	pria dipijat warna kulit gelap
-💆🏿‍♀	wanita dipijat warna kulit gelap
-💆🏿‍♂	pria dipijat kepalanya warna kulit gelap
+💆🏿♀	wanita dipijat warna kulit gelap
+💆🏿♂	pria dipijat kepalanya warna kulit gelap
 💇	orang potong rambut
-💇‍♀	wanita potong rambut
-💇‍♂	pria potong rambut
+💇♀	wanita potong rambut
+💇♂	pria potong rambut
 💇🏻	orang potong rambut warna kulit cerah
-💇🏻‍♀	wanita potong rambut warna kulit cerah
-💇🏻‍♂	pria potong rambut warna kulit cerah
+💇🏻♀	wanita potong rambut warna kulit cerah
+💇🏻♂	pria potong rambut warna kulit cerah
 💇🏼	orang potong rambut warna kulit cerah-sedang
-💇🏼‍♀	wanita potong rambut warna kulit cerah-sedang
-💇🏼‍♂	pria potong rambut warna kulit cerah-sedang
+💇🏼♀	wanita potong rambut warna kulit cerah-sedang
+💇🏼♂	pria potong rambut warna kulit cerah-sedang
 💇🏽	orang potong rambut warna kulit sedang
-💇🏽‍♀	wanita potong rambut warna kulit sedang
-💇🏽‍♂	pria potong rambut warna kulit sedang
+💇🏽♀	wanita potong rambut warna kulit sedang
+💇🏽♂	pria potong rambut warna kulit sedang
 💇🏾	orang potong rambut warna kulit gelap-sedang
-💇🏾‍♀	wanita potong rambut warna kulit gelap-sedang
-💇🏾‍♂	pria potong rambut warna kulit gelap-sedang
+💇🏾♀	wanita potong rambut warna kulit gelap-sedang
+💇🏾♂	pria potong rambut warna kulit gelap-sedang
 💇🏿	orang potong rambut warna kulit gelap
-💇🏿‍♀	wanita potong rambut warna kulit gelap
-💇🏿‍♂	pria potong rambut warna kulit gelap
+💇🏿♀	wanita potong rambut warna kulit gelap
+💇🏿♂	pria potong rambut warna kulit gelap
 💈	tanda salon
 💉	suntikan
 💊	pil
@@ -2476,23 +2477,23 @@ $textwords
 🕴🏾	pria melayang mengenakan jas warna kulit gelap-sedang
 🕴🏿	pria melayang mengenakan jas warna kulit gelap
 🕵	detektif
-🕵‍♀	detektif wanita
-🕵‍♂	detektif pria
+🕵♀	detektif wanita
+🕵♂	detektif pria
 🕵🏻	detektif warna kulit cerah
-🕵🏻‍♀	detektif wanita warna kulit cerah
-🕵🏻‍♂	detektif pria warna kulit cerah
+🕵🏻♀	detektif wanita warna kulit cerah
+🕵🏻♂	detektif pria warna kulit cerah
 🕵🏼	detektif warna kulit cerah-sedang
-🕵🏼‍♀	detektif wanita warna kulit cerah-sedang
-🕵🏼‍♂	detektif pria warna kulit cerah-sedang
+🕵🏼♀	detektif wanita warna kulit cerah-sedang
+🕵🏼♂	detektif pria warna kulit cerah-sedang
 🕵🏽	detektif warna kulit sedang
-🕵🏽‍♀	detektif wanita warna kulit sedang
-🕵🏽‍♂	detektif pria warna kulit sedang
+🕵🏽♀	detektif wanita warna kulit sedang
+🕵🏽♂	detektif pria warna kulit sedang
 🕵🏾	detektif warna kulit gelap-sedang
-🕵🏾‍♀	detektif wanita warna kulit gelap-sedang
-🕵🏾‍♂	detektif pria warna kulit gelap-sedang
+🕵🏾♀	detektif wanita warna kulit gelap-sedang
+🕵🏾♂	detektif pria warna kulit gelap-sedang
 🕵🏿	detektif warna kulit gelap
-🕵🏿‍♀	detektif wanita warna kulit gelap
-🕵🏿‍♂	detektif pria warna kulit gelap
+🕵🏿♀	detektif wanita warna kulit gelap
+🕵🏿♂	detektif pria warna kulit gelap
 🕶	kacamata hitam
 🕷	laba-laba
 🕸	jaring laba-laba
@@ -2599,7 +2600,7 @@ $textwords
 😬	wajah menyeringai
 😭	wajah menangis keras
 😮	wajah dengan mulut terbuka
-😮‍💨	wajah mengembuskan napas
+😮💨	wajah mengembuskan napas
 😯	wajah hening
 😰	wajah ketakutan berkeringat
 😱	wajah sangat ketakutan
@@ -2607,9 +2608,9 @@ $textwords
 😳	wajah tersipu
 😴	wajah tidur
 😵	wajah pusing
-😵‍💫	wajah dengan mata berputar
+😵💫	wajah dengan mata berputar
 😶	wajah tanpa mulut
-😶‍🌫	wajah di awan
+😶🌫	wajah di awan
 😷	wajah bermasker
 😸	wajah kucing gembira dengan mata bahagia
 😹	wajah kucing gembira berurai air mata
@@ -2622,85 +2623,85 @@ $textwords
 🙀	wajah kucing ketakutan
 🙁	wajah agak cemberut
 🙂	wajah agak tersenyum
-🙂‍↔	kepala bergeleng
-🙂‍↕	kepala mengangguk
+🙂↔	kepala bergeleng
+🙂↕	kepala mengangguk
 🙃	wajah terbalik
 🙄	wajah dengan mata ke atas
 🙅	orang mengisyaratkan TIDAK
-🙅‍♀	wanita mengisyaratkan TIDAK
-🙅‍♂	pria mengisyaratkan TIDAK
+🙅♀	wanita mengisyaratkan TIDAK
+🙅♂	pria mengisyaratkan TIDAK
 🙅🏻	orang mengisyaratkan TIDAK warna kulit cerah
-🙅🏻‍♀	wanita mengisyaratkan TIDAK warna kulit cerah
-🙅🏻‍♂	pria mengisyaratkan TIDAK warna kulit cerah
+🙅🏻♀	wanita mengisyaratkan TIDAK warna kulit cerah
+🙅🏻♂	pria mengisyaratkan TIDAK warna kulit cerah
 🙅🏼	orang mengisyaratkan TIDAK warna kulit cerah-sedang
-🙅🏼‍♀	wanita mengisyaratkan TIDAK warna kulit cerah-sedang
-🙅🏼‍♂	pria mengisyaratkan TIDAK warna kulit cerah-sedang
+🙅🏼♀	wanita mengisyaratkan TIDAK warna kulit cerah-sedang
+🙅🏼♂	pria mengisyaratkan TIDAK warna kulit cerah-sedang
 🙅🏽	orang mengisyaratkan TIDAK warna kulit sedang
-🙅🏽‍♀	wanita mengisyaratkan TIDAK warna kulit sedang
-🙅🏽‍♂	pria mengisyaratkan TIDAK warna kulit sedang
+🙅🏽♀	wanita mengisyaratkan TIDAK warna kulit sedang
+🙅🏽♂	pria mengisyaratkan TIDAK warna kulit sedang
 🙅🏾	orang mengisyaratkan TIDAK warna kulit gelap-sedang
-🙅🏾‍♀	wanita mengisyaratkan TIDAK warna kulit gelap-sedang
-🙅🏾‍♂	pria mengisyaratkan TIDAK warna kulit gelap-sedang
+🙅🏾♀	wanita mengisyaratkan TIDAK warna kulit gelap-sedang
+🙅🏾♂	pria mengisyaratkan TIDAK warna kulit gelap-sedang
 🙅🏿	orang mengisyaratkan TIDAK warna kulit gelap
-🙅🏿‍♀	wanita mengisyaratkan TIDAK warna kulit gelap
-🙅🏿‍♂	pria mengisyaratkan TIDAK warna kulit gelap
+🙅🏿♀	wanita mengisyaratkan TIDAK warna kulit gelap
+🙅🏿♂	pria mengisyaratkan TIDAK warna kulit gelap
 🙆	orang mengisyaratkan OKE
-🙆‍♀	wanita mengisyaratkan OKE
-🙆‍♂	pria mengisyaratkan OKE
+🙆♀	wanita mengisyaratkan OKE
+🙆♂	pria mengisyaratkan OKE
 🙆🏻	orang mengisyaratkan OKE warna kulit cerah
-🙆🏻‍♀	wanita mengisyaratkan OKE warna kulit cerah
-🙆🏻‍♂	pria mengisyaratkan OKE warna kulit cerah
+🙆🏻♀	wanita mengisyaratkan OKE warna kulit cerah
+🙆🏻♂	pria mengisyaratkan OKE warna kulit cerah
 🙆🏼	orang mengisyaratkan OKE warna kulit cerah-sedang
-🙆🏼‍♀	wanita mengisyaratkan OKE warna kulit cerah-sedang
-🙆🏼‍♂	pria mengisyaratkan OKE warna kulit cerah-sedang
+🙆🏼♀	wanita mengisyaratkan OKE warna kulit cerah-sedang
+🙆🏼♂	pria mengisyaratkan OKE warna kulit cerah-sedang
 🙆🏽	orang mengisyaratkan OKE warna kulit sedang
-🙆🏽‍♀	wanita mengisyaratkan OKE warna kulit sedang
-🙆🏽‍♂	pria mengisyaratkan OKE warna kulit sedang
+🙆🏽♀	wanita mengisyaratkan OKE warna kulit sedang
+🙆🏽♂	pria mengisyaratkan OKE warna kulit sedang
 🙆🏾	orang mengisyaratkan OKE warna kulit gelap-sedang
-🙆🏾‍♀	wanita mengisyaratkan OKE warna kulit gelap-sedang
-🙆🏾‍♂	pria mengisyaratkan OKE warna kulit gelap-sedang
+🙆🏾♀	wanita mengisyaratkan OKE warna kulit gelap-sedang
+🙆🏾♂	pria mengisyaratkan OKE warna kulit gelap-sedang
 🙆🏿	orang mengisyaratkan OKE warna kulit gelap
-🙆🏿‍♀	wanita mengisyaratkan OKE warna kulit gelap
-🙆🏿‍♂	pria mengisyaratkan OKE warna kulit gelap
+🙆🏿♀	wanita mengisyaratkan OKE warna kulit gelap
+🙆🏿♂	pria mengisyaratkan OKE warna kulit gelap
 🙇	orang membungkuk
-🙇‍♀	wanita membungkuk
-🙇‍♂	pria membungkuk
+🙇♀	wanita membungkuk
+🙇♂	pria membungkuk
 🙇🏻	orang membungkuk warna kulit cerah
-🙇🏻‍♀	wanita membungkuk warna kulit cerah
-🙇🏻‍♂	pria membungkuk warna kulit cerah
+🙇🏻♀	wanita membungkuk warna kulit cerah
+🙇🏻♂	pria membungkuk warna kulit cerah
 🙇🏼	orang membungkuk warna kulit cerah-sedang
-🙇🏼‍♀	wanita membungkuk warna kulit cerah-sedang
-🙇🏼‍♂	pria membungkuk warna kulit cerah-sedang
+🙇🏼♀	wanita membungkuk warna kulit cerah-sedang
+🙇🏼♂	pria membungkuk warna kulit cerah-sedang
 🙇🏽	orang membungkuk warna kulit sedang
-🙇🏽‍♀	wanita membungkuk warna kulit sedang
-🙇🏽‍♂	pria membungkuk warna kulit sedang
+🙇🏽♀	wanita membungkuk warna kulit sedang
+🙇🏽♂	pria membungkuk warna kulit sedang
 🙇🏾	orang membungkuk warna kulit gelap-sedang
-🙇🏾‍♀	wanita membungkuk warna kulit gelap-sedang
-🙇🏾‍♂	pria membungkuk warna kulit gelap-sedang
+🙇🏾♀	wanita membungkuk warna kulit gelap-sedang
+🙇🏾♂	pria membungkuk warna kulit gelap-sedang
 🙇🏿	orang membungkuk warna kulit gelap
-🙇🏿‍♀	wanita membungkuk warna kulit gelap
-🙇🏿‍♂	pria membungkuk warna kulit gelap
+🙇🏿♀	wanita membungkuk warna kulit gelap
+🙇🏿♂	pria membungkuk warna kulit gelap
 🙈	tidak melihat
 🙉	tidak mendengar
 🙊	tidak bicara
 🙋	orang mengangkat tangan
-🙋‍♀	wanita mengangkat tangan
-🙋‍♂	pria mengangkat tangan
+🙋♀	wanita mengangkat tangan
+🙋♂	pria mengangkat tangan
 🙋🏻	orang mengangkat tangan warna kulit cerah
-🙋🏻‍♀	wanita mengangkat tangan warna kulit cerah
-🙋🏻‍♂	pria mengangkat tangan warna kulit cerah
+🙋🏻♀	wanita mengangkat tangan warna kulit cerah
+🙋🏻♂	pria mengangkat tangan warna kulit cerah
 🙋🏼	orang mengangkat tangan warna kulit cerah-sedang
-🙋🏼‍♀	wanita mengangkat tangan warna kulit cerah-sedang
-🙋🏼‍♂	pria mengangkat tangan warna kulit cerah-sedang
+🙋🏼♀	wanita mengangkat tangan warna kulit cerah-sedang
+🙋🏼♂	pria mengangkat tangan warna kulit cerah-sedang
 🙋🏽	orang mengangkat tangan warna kulit sedang
-🙋🏽‍♀	wanita mengangkat tangan warna kulit sedang
-🙋🏽‍♂	pria mengangkat tangan warna kulit sedang
+🙋🏽♀	wanita mengangkat tangan warna kulit sedang
+🙋🏽♂	pria mengangkat tangan warna kulit sedang
 🙋🏾	orang mengangkat tangan warna kulit gelap-sedang
-🙋🏾‍♀	wanita mengangkat tangan warna kulit gelap-sedang
-🙋🏾‍♂	pria mengangkat tangan warna kulit gelap-sedang
+🙋🏾♀	wanita mengangkat tangan warna kulit gelap-sedang
+🙋🏾♂	pria mengangkat tangan warna kulit gelap-sedang
 🙋🏿	orang mengangkat tangan warna kulit gelap
-🙋🏿‍♀	wanita mengangkat tangan warna kulit gelap
-🙋🏿‍♂	pria mengangkat tangan warna kulit gelap
+🙋🏿♀	wanita mengangkat tangan warna kulit gelap
+🙋🏿♂	pria mengangkat tangan warna kulit gelap
 🙌	mengangkat tangan
 🙌🏻	mengangkat tangan warna kulit cerah
 🙌🏼	mengangkat tangan warna kulit cerah-sedang
@@ -2708,41 +2709,41 @@ $textwords
 🙌🏾	mengangkat tangan warna kulit gelap-sedang
 🙌🏿	mengangkat tangan warna kulit gelap
 🙍	orang marah
-🙍‍♀	wanita muka tidak senang
-🙍‍♂	pria muka tidak senang
+🙍♀	wanita muka tidak senang
+🙍♂	pria muka tidak senang
 🙍🏻	orang marah warna kulit cerah
-🙍🏻‍♀	wanita muka tidak senang warna kulit cerah
-🙍🏻‍♂	pria muka tidak senang warna kulit cerah
+🙍🏻♀	wanita muka tidak senang warna kulit cerah
+🙍🏻♂	pria muka tidak senang warna kulit cerah
 🙍🏼	orang marah warna kulit cerah-sedang
-🙍🏼‍♀	wanita muka tidak senang warna kulit cerah-sedang
-🙍🏼‍♂	pria muka tidak senang warna kulit cerah-sedang
+🙍🏼♀	wanita muka tidak senang warna kulit cerah-sedang
+🙍🏼♂	pria muka tidak senang warna kulit cerah-sedang
 🙍🏽	orang marah warna kulit sedang
-🙍🏽‍♀	wanita muka tidak senang warna kulit sedang
-🙍🏽‍♂	pria muka tidak senang warna kulit sedang
+🙍🏽♀	wanita muka tidak senang warna kulit sedang
+🙍🏽♂	pria muka tidak senang warna kulit sedang
 🙍🏾	orang marah warna kulit gelap-sedang
-🙍🏾‍♀	wanita muka tidak senang warna kulit gelap-sedang
-🙍🏾‍♂	pria muka tidak senang warna kulit gelap-sedang
+🙍🏾♀	wanita muka tidak senang warna kulit gelap-sedang
+🙍🏾♂	pria muka tidak senang warna kulit gelap-sedang
 🙍🏿	orang marah warna kulit gelap
-🙍🏿‍♀	wanita muka tidak senang warna kulit gelap
-🙍🏿‍♂	pria muka tidak senang warna kulit gelap
+🙍🏿♀	wanita muka tidak senang warna kulit gelap
+🙍🏿♂	pria muka tidak senang warna kulit gelap
 🙎	orang tidak senang
-🙎‍♀	wanita tidak senang
-🙎‍♂	pria tidak senang
+🙎♀	wanita tidak senang
+🙎♂	pria tidak senang
 🙎🏻	orang tidak senang warna kulit cerah
-🙎🏻‍♀	wanita tidak senang warna kulit cerah
-🙎🏻‍♂	pria tidak senang warna kulit cerah
+🙎🏻♀	wanita tidak senang warna kulit cerah
+🙎🏻♂	pria tidak senang warna kulit cerah
 🙎🏼	orang tidak senang warna kulit cerah-sedang
-🙎🏼‍♀	wanita tidak senang warna kulit cerah-sedang
-🙎🏼‍♂	pria tidak senang warna kulit cerah-sedang
+🙎🏼♀	wanita tidak senang warna kulit cerah-sedang
+🙎🏼♂	pria tidak senang warna kulit cerah-sedang
 🙎🏽	orang tidak senang warna kulit sedang
-🙎🏽‍♀	wanita tidak senang warna kulit sedang
-🙎🏽‍♂	pria tidak senang warna kulit sedang
+🙎🏽♀	wanita tidak senang warna kulit sedang
+🙎🏽♂	pria tidak senang warna kulit sedang
 🙎🏾	orang tidak senang warna kulit gelap-sedang
-🙎🏾‍♀	wanita tidak senang warna kulit gelap-sedang
-🙎🏾‍♂	pria tidak senang warna kulit gelap-sedang
+🙎🏾♀	wanita tidak senang warna kulit gelap-sedang
+🙎🏾♂	pria tidak senang warna kulit gelap-sedang
 🙎🏿	orang tidak senang warna kulit gelap
-🙎🏿‍♀	wanita tidak senang warna kulit gelap
-🙎🏿‍♂	pria tidak senang warna kulit gelap
+🙎🏿♀	wanita tidak senang warna kulit gelap
+🙎🏿♂	pria tidak senang warna kulit gelap
 🙏	melipat tangan
 🙏🏻	melipat tangan warna kulit cerah
 🙏🏼	melipat tangan warna kulit cerah-sedang
@@ -2785,23 +2786,23 @@ $textwords
 🚡	trem gantung
 🚢	kapal
 🚣	orang mendayung perahu
-🚣‍♀	wanita mendayung perahu
-🚣‍♂	pria mendayung perahu
+🚣♀	wanita mendayung perahu
+🚣♂	pria mendayung perahu
 🚣🏻	orang mendayung perahu warna kulit cerah
-🚣🏻‍♀	wanita mendayung perahu warna kulit cerah
-🚣🏻‍♂	pria mendayung perahu warna kulit cerah
+🚣🏻♀	wanita mendayung perahu warna kulit cerah
+🚣🏻♂	pria mendayung perahu warna kulit cerah
 🚣🏼	orang mendayung perahu warna kulit cerah-sedang
-🚣🏼‍♀	wanita mendayung perahu warna kulit cerah-sedang
-🚣🏼‍♂	pria mendayung perahu warna kulit cerah-sedang
+🚣🏼♀	wanita mendayung perahu warna kulit cerah-sedang
+🚣🏼♂	pria mendayung perahu warna kulit cerah-sedang
 🚣🏽	orang mendayung perahu warna kulit sedang
-🚣🏽‍♀	wanita mendayung perahu warna kulit sedang
-🚣🏽‍♂	pria mendayung perahu warna kulit sedang
+🚣🏽♀	wanita mendayung perahu warna kulit sedang
+🚣🏽♂	pria mendayung perahu warna kulit sedang
 🚣🏾	orang mendayung perahu warna kulit gelap-sedang
-🚣🏾‍♀	wanita mendayung perahu warna kulit gelap-sedang
-🚣🏾‍♂	pria mendayung perahu warna kulit gelap-sedang
+🚣🏾♀	wanita mendayung perahu warna kulit gelap-sedang
+🚣🏾♂	pria mendayung perahu warna kulit gelap-sedang
 🚣🏿	orang mendayung perahu warna kulit gelap
-🚣🏿‍♀	wanita mendayung perahu warna kulit gelap
-🚣🏿‍♂	pria mendayung perahu warna kulit gelap
+🚣🏿♀	wanita mendayung perahu warna kulit gelap
+🚣🏿♂	pria mendayung perahu warna kulit gelap
 🚤	perahu cepat
 🚥	lampu lalu lintas horizontal
 🚦	lampu lalu lintas vertikal
@@ -2819,77 +2820,77 @@ $textwords
 🚲	sepeda
 🚳	dilarang bersepeda
 🚴	orang bersepeda
-🚴‍♀	wanita bersepeda
-🚴‍♂	pria bersepeda
+🚴♀	wanita bersepeda
+🚴♂	pria bersepeda
 🚴🏻	orang bersepeda warna kulit cerah
-🚴🏻‍♀	wanita bersepeda warna kulit cerah
-🚴🏻‍♂	pria bersepeda warna kulit cerah
+🚴🏻♀	wanita bersepeda warna kulit cerah
+🚴🏻♂	pria bersepeda warna kulit cerah
 🚴🏼	orang bersepeda warna kulit cerah-sedang
-🚴🏼‍♀	wanita bersepeda warna kulit cerah-sedang
-🚴🏼‍♂	pria bersepeda warna kulit cerah-sedang
+🚴🏼♀	wanita bersepeda warna kulit cerah-sedang
+🚴🏼♂	pria bersepeda warna kulit cerah-sedang
 🚴🏽	orang bersepeda warna kulit sedang
-🚴🏽‍♀	wanita bersepeda warna kulit sedang
-🚴🏽‍♂	pria bersepeda warna kulit sedang
+🚴🏽♀	wanita bersepeda warna kulit sedang
+🚴🏽♂	pria bersepeda warna kulit sedang
 🚴🏾	orang bersepeda warna kulit gelap-sedang
-🚴🏾‍♀	wanita bersepeda warna kulit gelap-sedang
-🚴🏾‍♂	pria bersepeda warna kulit gelap-sedang
+🚴🏾♀	wanita bersepeda warna kulit gelap-sedang
+🚴🏾♂	pria bersepeda warna kulit gelap-sedang
 🚴🏿	orang bersepeda warna kulit gelap
-🚴🏿‍♀	wanita bersepeda warna kulit gelap
-🚴🏿‍♂	pria bersepeda warna kulit gelap
+🚴🏿♀	wanita bersepeda warna kulit gelap
+🚴🏿♂	pria bersepeda warna kulit gelap
 🚵	orang bersepeda gunung
-🚵‍♀	wanita bersepeda gunung
-🚵‍♂	pria bersepeda gunung
+🚵♀	wanita bersepeda gunung
+🚵♂	pria bersepeda gunung
 🚵🏻	orang bersepeda gunung warna kulit cerah
-🚵🏻‍♀	wanita bersepeda gunung warna kulit cerah
-🚵🏻‍♂	pria bersepeda gunung warna kulit cerah
+🚵🏻♀	wanita bersepeda gunung warna kulit cerah
+🚵🏻♂	pria bersepeda gunung warna kulit cerah
 🚵🏼	orang bersepeda gunung warna kulit cerah-sedang
-🚵🏼‍♀	wanita bersepeda gunung warna kulit cerah-sedang
-🚵🏼‍♂	pria bersepeda gunung warna kulit cerah-sedang
+🚵🏼♀	wanita bersepeda gunung warna kulit cerah-sedang
+🚵🏼♂	pria bersepeda gunung warna kulit cerah-sedang
 🚵🏽	orang bersepeda gunung warna kulit sedang
-🚵🏽‍♀	wanita bersepeda gunung warna kulit sedang
-🚵🏽‍♂	pria bersepeda gunung warna kulit sedang
+🚵🏽♀	wanita bersepeda gunung warna kulit sedang
+🚵🏽♂	pria bersepeda gunung warna kulit sedang
 🚵🏾	orang bersepeda gunung warna kulit gelap-sedang
-🚵🏾‍♀	wanita bersepeda gunung warna kulit gelap-sedang
-🚵🏾‍♂	pria bersepeda gunung warna kulit gelap-sedang
+🚵🏾♀	wanita bersepeda gunung warna kulit gelap-sedang
+🚵🏾♂	pria bersepeda gunung warna kulit gelap-sedang
 🚵🏿	orang bersepeda gunung warna kulit gelap
-🚵🏿‍♀	wanita bersepeda gunung warna kulit gelap
-🚵🏿‍♂	pria bersepeda gunung warna kulit gelap
+🚵🏿♀	wanita bersepeda gunung warna kulit gelap
+🚵🏿♂	pria bersepeda gunung warna kulit gelap
 🚶	orang berjalan kaki
-🚶‍➡	orang berjalan kaki menghadap kanan
-🚶‍♀	wanita berjalan kaki
-🚶‍♀‍➡	wanita berjalan kaki menghadap kanan
-🚶‍♂	pria berjalan kaki
-🚶‍♂‍➡	pria berjalan kaki menghadap kanan
+🚶➡	orang berjalan kaki menghadap kanan
+🚶♀	wanita berjalan kaki
+🚶♀➡	wanita berjalan kaki menghadap kanan
+🚶♂	pria berjalan kaki
+🚶♂➡	pria berjalan kaki menghadap kanan
 🚶🏻	orang berjalan kaki warna kulit cerah
-🚶🏻‍➡	orang berjalan kaki warna kulit cerah menghadap kanan
-🚶🏻‍♀	wanita berjalan kaki warna kulit cerah
-🚶🏻‍♀‍➡	wanita berjalan kaki warna kulit cerah menghadap kanan
-🚶🏻‍♂	pria berjalan kaki warna kulit cerah
-🚶🏻‍♂‍➡	pria berjalan kaki warna kulit cerah menghadap kanan
+🚶🏻➡	orang berjalan kaki warna kulit cerah menghadap kanan
+🚶🏻♀	wanita berjalan kaki warna kulit cerah
+🚶🏻♀➡	wanita berjalan kaki warna kulit cerah menghadap kanan
+🚶🏻♂	pria berjalan kaki warna kulit cerah
+🚶🏻♂➡	pria berjalan kaki warna kulit cerah menghadap kanan
 🚶🏼	orang berjalan kaki warna kulit cerah-sedang
-🚶🏼‍➡	orang berjalan kaki warna kulit cerah-sedang menghadap kanan
-🚶🏼‍♀	wanita berjalan kaki warna kulit cerah-sedang
-🚶🏼‍♀‍➡	wanita berjalan kaki warna kulit cerah-sedang menghadap kanan
-🚶🏼‍♂	pria berjalan kaki warna kulit cerah-sedang
-🚶🏼‍♂‍➡	pria berjalan kaki warna kulit cerah-sedang menghadap kanan
+🚶🏼➡	orang berjalan kaki warna kulit cerah-sedang menghadap kanan
+🚶🏼♀	wanita berjalan kaki warna kulit cerah-sedang
+🚶🏼♀➡	wanita berjalan kaki warna kulit cerah-sedang menghadap kanan
+🚶🏼♂	pria berjalan kaki warna kulit cerah-sedang
+🚶🏼♂➡	pria berjalan kaki warna kulit cerah-sedang menghadap kanan
 🚶🏽	orang berjalan kaki warna kulit sedang
-🚶🏽‍➡	orang berjalan kaki warna kulit sedang menghadap kanan
-🚶🏽‍♀	wanita berjalan kaki warna kulit sedang
-🚶🏽‍♀‍➡	wanita berjalan kaki warna kulit sedang menghadap kanan
-🚶🏽‍♂	pria berjalan kaki warna kulit sedang
-🚶🏽‍♂‍➡	pria berjalan kaki warna kulit sedang menghadap kanan
+🚶🏽➡	orang berjalan kaki warna kulit sedang menghadap kanan
+🚶🏽♀	wanita berjalan kaki warna kulit sedang
+🚶🏽♀➡	wanita berjalan kaki warna kulit sedang menghadap kanan
+🚶🏽♂	pria berjalan kaki warna kulit sedang
+🚶🏽♂➡	pria berjalan kaki warna kulit sedang menghadap kanan
 🚶🏾	orang berjalan kaki warna kulit gelap-sedang
-🚶🏾‍➡	orang berjalan kaki warna kulit gelap-sedang menghadap kanan
-🚶🏾‍♀	wanita berjalan kaki warna kulit gelap-sedang
-🚶🏾‍♀‍➡	wanita berjalan kaki warna kulit gelap-sedang menghadap kanan
-🚶🏾‍♂	pria berjalan kaki warna kulit gelap-sedang
-🚶🏾‍♂‍➡	pria berjalan kaki warna kulit gelap-sedang menghadap kanan
+🚶🏾➡	orang berjalan kaki warna kulit gelap-sedang menghadap kanan
+🚶🏾♀	wanita berjalan kaki warna kulit gelap-sedang
+🚶🏾♀➡	wanita berjalan kaki warna kulit gelap-sedang menghadap kanan
+🚶🏾♂	pria berjalan kaki warna kulit gelap-sedang
+🚶🏾♂➡	pria berjalan kaki warna kulit gelap-sedang menghadap kanan
 🚶🏿	orang berjalan kaki warna kulit gelap
-🚶🏿‍➡	orang berjalan kaki warna kulit gelap menghadap kanan
-🚶🏿‍♀	wanita berjalan kaki warna kulit gelap
-🚶🏿‍♀‍➡	wanita berjalan kaki warna kulit gelap menghadap kanan
-🚶🏿‍♂	pria berjalan kaki warna kulit gelap
-🚶🏿‍♂‍➡	pria berjalan kaki warna kulit gelap menghadap kanan
+🚶🏿➡	orang berjalan kaki warna kulit gelap menghadap kanan
+🚶🏿♀	wanita berjalan kaki warna kulit gelap
+🚶🏿♀➡	wanita berjalan kaki warna kulit gelap menghadap kanan
+🚶🏿♂	pria berjalan kaki warna kulit gelap
+🚶🏿♂➡	pria berjalan kaki warna kulit gelap menghadap kanan
 🚷	pejalan kaki dilarang masuk
 🚸	anak-anak menyeberang
 🚹	toilet pria
@@ -3042,23 +3043,23 @@ $textwords
 🤤	ngiler
 🤥	bohong
 🤦	orang tepuk jidat
-🤦‍♀	wanita tepuk jidat
-🤦‍♂	pria tepuk jidat
+🤦♀	wanita tepuk jidat
+🤦♂	pria tepuk jidat
 🤦🏻	orang tepuk jidat warna kulit cerah
-🤦🏻‍♀	wanita tepuk jidat warna kulit cerah
-🤦🏻‍♂	pria tepuk jidat warna kulit cerah
+🤦🏻♀	wanita tepuk jidat warna kulit cerah
+🤦🏻♂	pria tepuk jidat warna kulit cerah
 🤦🏼	orang tepuk jidat warna kulit cerah-sedang
-🤦🏼‍♀	wanita tepuk jidat warna kulit cerah-sedang
-🤦🏼‍♂	pria tepuk jidat warna kulit cerah-sedang
+🤦🏼♀	wanita tepuk jidat warna kulit cerah-sedang
+🤦🏼♂	pria tepuk jidat warna kulit cerah-sedang
 🤦🏽	orang tepuk jidat warna kulit sedang
-🤦🏽‍♀	wanita tepuk jidat warna kulit sedang
-🤦🏽‍♂	pria tepuk jidat warna kulit sedang
+🤦🏽♀	wanita tepuk jidat warna kulit sedang
+🤦🏽♂	pria tepuk jidat warna kulit sedang
 🤦🏾	orang tepuk jidat warna kulit gelap-sedang
-🤦🏾‍♀	wanita tepuk jidat warna kulit gelap-sedang
-🤦🏾‍♂	pria tepuk jidat warna kulit gelap-sedang
+🤦🏾♀	wanita tepuk jidat warna kulit gelap-sedang
+🤦🏾♂	pria tepuk jidat warna kulit gelap-sedang
 🤦🏿	orang tepuk jidat warna kulit gelap
-🤦🏿‍♀	wanita tepuk jidat warna kulit gelap
-🤦🏿‍♂	pria tepuk jidat warna kulit gelap
+🤦🏿♀	wanita tepuk jidat warna kulit gelap
+🤦🏿♂	pria tepuk jidat warna kulit gelap
 🤧	bersin
 🤨	wajah dengan alis terangkat
 🤩	wajah dengan mata berbentuk bintang
@@ -3099,23 +3100,23 @@ $textwords
 🤴🏾	pangeran warna kulit gelap-sedang
 🤴🏿	pangeran warna kulit gelap
 🤵	orang bertuksedo
-🤵‍♀	wanita bertuksedo
-🤵‍♂	pria dewasa bertuksedo
+🤵♀	wanita bertuksedo
+🤵♂	pria dewasa bertuksedo
 🤵🏻	orang bertuksedo warna kulit cerah
-🤵🏻‍♀	wanita bertuksedo warna kulit cerah
-🤵🏻‍♂	pria dewasa bertuksedo warna kulit cerah
+🤵🏻♀	wanita bertuksedo warna kulit cerah
+🤵🏻♂	pria dewasa bertuksedo warna kulit cerah
 🤵🏼	orang bertuksedo warna kulit cerah-sedang
-🤵🏼‍♀	wanita bertuksedo warna kulit cerah-sedang
-🤵🏼‍♂	pria dewasa bertuksedo warna kulit cerah-sedang
+🤵🏼♀	wanita bertuksedo warna kulit cerah-sedang
+🤵🏼♂	pria dewasa bertuksedo warna kulit cerah-sedang
 🤵🏽	orang bertuksedo warna kulit sedang
-🤵🏽‍♀	wanita bertuksedo warna kulit sedang
-🤵🏽‍♂	pria dewasa bertuksedo warna kulit sedang
+🤵🏽♀	wanita bertuksedo warna kulit sedang
+🤵🏽♂	pria dewasa bertuksedo warna kulit sedang
 🤵🏾	orang bertuksedo warna kulit gelap-sedang
-🤵🏾‍♀	wanita bertuksedo warna kulit gelap-sedang
-🤵🏾‍♂	pria dewasa bertuksedo warna kulit gelap-sedang
+🤵🏾♀	wanita bertuksedo warna kulit gelap-sedang
+🤵🏾♂	pria dewasa bertuksedo warna kulit gelap-sedang
 🤵🏿	orang bertuksedo warna kulit gelap
-🤵🏿‍♀	wanita bertuksedo warna kulit gelap
-🤵🏿‍♂	pria dewasa bertuksedo warna kulit gelap
+🤵🏿♀	wanita bertuksedo warna kulit gelap
+🤵🏿♂	pria dewasa bertuksedo warna kulit gelap
 🤶	Nyonya Sinterklas
 🤶🏻	Nyonya Sinterklas warna kulit cerah
 🤶🏼	Nyonya Sinterklas warna kulit cerah-sedang
@@ -3123,114 +3124,114 @@ $textwords
 🤶🏾	Nyonya Sinterklas warna kulit gelap-sedang
 🤶🏿	Nyonya Sinterklas warna kulit gelap
 🤷	orang mengangkat bahu
-🤷‍♀	wanita mengangkat bahu
-🤷‍♂	pria mengangkat bahu
+🤷♀	wanita mengangkat bahu
+🤷♂	pria mengangkat bahu
 🤷🏻	orang mengangkat bahu warna kulit cerah
-🤷🏻‍♀	wanita mengangkat bahu warna kulit cerah
-🤷🏻‍♂	pria mengangkat bahu warna kulit cerah
+🤷🏻♀	wanita mengangkat bahu warna kulit cerah
+🤷🏻♂	pria mengangkat bahu warna kulit cerah
 🤷🏼	orang mengangkat bahu warna kulit cerah-sedang
-🤷🏼‍♀	wanita mengangkat bahu warna kulit cerah-sedang
-🤷🏼‍♂	pria mengangkat bahu warna kulit cerah-sedang
+🤷🏼♀	wanita mengangkat bahu warna kulit cerah-sedang
+🤷🏼♂	pria mengangkat bahu warna kulit cerah-sedang
 🤷🏽	orang mengangkat bahu warna kulit sedang
-🤷🏽‍♀	wanita mengangkat bahu warna kulit sedang
-🤷🏽‍♂	pria mengangkat bahu warna kulit sedang
+🤷🏽♀	wanita mengangkat bahu warna kulit sedang
+🤷🏽♂	pria mengangkat bahu warna kulit sedang
 🤷🏾	orang mengangkat bahu warna kulit gelap-sedang
-🤷🏾‍♀	wanita mengangkat bahu warna kulit gelap-sedang
-🤷🏾‍♂	pria mengangkat bahu warna kulit gelap-sedang
+🤷🏾♀	wanita mengangkat bahu warna kulit gelap-sedang
+🤷🏾♂	pria mengangkat bahu warna kulit gelap-sedang
 🤷🏿	orang mengangkat bahu warna kulit gelap
-🤷🏿‍♀	wanita mengangkat bahu warna kulit gelap
-🤷🏿‍♂	pria mengangkat bahu warna kulit gelap
+🤷🏿♀	wanita mengangkat bahu warna kulit gelap
+🤷🏿♂	pria mengangkat bahu warna kulit gelap
 🤸	orang melakukan gerakan meroda
-🤸‍♀	wanita melakukan gerakan meroda
-🤸‍♂	pria melakukan gerakan meroda
+🤸♀	wanita melakukan gerakan meroda
+🤸♂	pria melakukan gerakan meroda
 🤸🏻	orang melakukan gerakan meroda warna kulit cerah
-🤸🏻‍♀	wanita melakukan gerakan meroda warna kulit cerah
-🤸🏻‍♂	pria melakukan gerakan meroda warna kulit cerah
+🤸🏻♀	wanita melakukan gerakan meroda warna kulit cerah
+🤸🏻♂	pria melakukan gerakan meroda warna kulit cerah
 🤸🏼	orang melakukan gerakan meroda warna kulit cerah-sedang
-🤸🏼‍♀	wanita melakukan gerakan meroda warna kulit cerah-sedang
-🤸🏼‍♂	pria melakukan gerakan meroda warna kulit cerah-sedang
+🤸🏼♀	wanita melakukan gerakan meroda warna kulit cerah-sedang
+🤸🏼♂	pria melakukan gerakan meroda warna kulit cerah-sedang
 🤸🏽	orang melakukan gerakan meroda warna kulit sedang
-🤸🏽‍♀	wanita melakukan gerakan meroda warna kulit sedang
-🤸🏽‍♂	pria melakukan gerakan meroda warna kulit sedang
+🤸🏽♀	wanita melakukan gerakan meroda warna kulit sedang
+🤸🏽♂	pria melakukan gerakan meroda warna kulit sedang
 🤸🏾	orang melakukan gerakan meroda warna kulit gelap-sedang
-🤸🏾‍♀	wanita melakukan gerakan meroda warna kulit gelap-sedang
-🤸🏾‍♂	pria melakukan gerakan meroda warna kulit gelap-sedang
+🤸🏾♀	wanita melakukan gerakan meroda warna kulit gelap-sedang
+🤸🏾♂	pria melakukan gerakan meroda warna kulit gelap-sedang
 🤸🏿	orang melakukan gerakan meroda warna kulit gelap
-🤸🏿‍♀	wanita melakukan gerakan meroda warna kulit gelap
-🤸🏿‍♂	pria melakukan gerakan meroda warna kulit gelap
+🤸🏿♀	wanita melakukan gerakan meroda warna kulit gelap
+🤸🏿♂	pria melakukan gerakan meroda warna kulit gelap
 🤹	orang melempar
-🤹‍♀	wanita melempar
-🤹‍♂	pria melempar
+🤹♀	wanita melempar
+🤹♂	pria melempar
 🤹🏻	orang melempar warna kulit cerah
-🤹🏻‍♀	wanita melempar warna kulit cerah
-🤹🏻‍♂	pria melempar warna kulit cerah
+🤹🏻♀	wanita melempar warna kulit cerah
+🤹🏻♂	pria melempar warna kulit cerah
 🤹🏼	orang melempar warna kulit cerah-sedang
-🤹🏼‍♀	wanita melempar warna kulit cerah-sedang
-🤹🏼‍♂	pria melempar warna kulit cerah-sedang
+🤹🏼♀	wanita melempar warna kulit cerah-sedang
+🤹🏼♂	pria melempar warna kulit cerah-sedang
 🤹🏽	orang melempar warna kulit sedang
-🤹🏽‍♀	wanita melempar warna kulit sedang
-🤹🏽‍♂	pria melempar warna kulit sedang
+🤹🏽♀	wanita melempar warna kulit sedang
+🤹🏽♂	pria melempar warna kulit sedang
 🤹🏾	orang melempar warna kulit gelap-sedang
-🤹🏾‍♀	wanita melempar warna kulit gelap-sedang
-🤹🏾‍♂	pria melempar warna kulit gelap-sedang
+🤹🏾♀	wanita melempar warna kulit gelap-sedang
+🤹🏾♂	pria melempar warna kulit gelap-sedang
 🤹🏿	orang melempar warna kulit gelap
-🤹🏿‍♀	wanita melempar warna kulit gelap
-🤹🏿‍♂	pria melempar warna kulit gelap
+🤹🏿♀	wanita melempar warna kulit gelap
+🤹🏿♂	pria melempar warna kulit gelap
 🤺	orang berolahraga anggar
 🤼	orang bergulat
-🤼‍♀	wanita bergulat
-🤼‍♂	pria bergulat
+🤼♀	wanita bergulat
+🤼♂	pria bergulat
 🤼🏻	orang bergulat warna kulit cerah
-🤼🏻‍♀	wanita bergulat warna kulit cerah
-🤼🏻‍♂	pria bergulat warna kulit cerah
+🤼🏻♀	wanita bergulat warna kulit cerah
+🤼🏻♂	pria bergulat warna kulit cerah
 🤼🏼	orang bergulat warna kulit cerah-sedang
-🤼🏼‍♀	wanita bergulat warna kulit cerah-sedang
-🤼🏼‍♂	pria bergulat warna kulit cerah-sedang
+🤼🏼♀	wanita bergulat warna kulit cerah-sedang
+🤼🏼♂	pria bergulat warna kulit cerah-sedang
 🤼🏽	orang bergulat warna kulit sedang
-🤼🏽‍♀	wanita bergulat warna kulit sedang
-🤼🏽‍♂	pria bergulat warna kulit sedang
+🤼🏽♀	wanita bergulat warna kulit sedang
+🤼🏽♂	pria bergulat warna kulit sedang
 🤼🏾	orang bergulat warna kulit gelap-sedang
-🤼🏾‍♀	wanita bergulat warna kulit gelap-sedang
-🤼🏾‍♂	pria bergulat warna kulit gelap-sedang
+🤼🏾♀	wanita bergulat warna kulit gelap-sedang
+🤼🏾♂	pria bergulat warna kulit gelap-sedang
 🤼🏿	orang bergulat warna kulit gelap
-🤼🏿‍♀	wanita bergulat warna kulit gelap
-🤼🏿‍♂	pria bergulat warna kulit gelap
+🤼🏿♀	wanita bergulat warna kulit gelap
+🤼🏿♂	pria bergulat warna kulit gelap
 🤽	orang bermain polo air
-🤽‍♀	wanita bermain polo air
-🤽‍♂	pria bermain polo air
+🤽♀	wanita bermain polo air
+🤽♂	pria bermain polo air
 🤽🏻	orang bermain polo air warna kulit cerah
-🤽🏻‍♀	wanita bermain polo air warna kulit cerah
-🤽🏻‍♂	pria bermain polo air warna kulit cerah
+🤽🏻♀	wanita bermain polo air warna kulit cerah
+🤽🏻♂	pria bermain polo air warna kulit cerah
 🤽🏼	orang bermain polo air warna kulit cerah-sedang
-🤽🏼‍♀	wanita bermain polo air warna kulit cerah-sedang
-🤽🏼‍♂	pria bermain polo air warna kulit cerah-sedang
+🤽🏼♀	wanita bermain polo air warna kulit cerah-sedang
+🤽🏼♂	pria bermain polo air warna kulit cerah-sedang
 🤽🏽	orang bermain polo air warna kulit sedang
-🤽🏽‍♀	wanita bermain polo air warna kulit sedang
-🤽🏽‍♂	pria bermain polo air warna kulit sedang
+🤽🏽♀	wanita bermain polo air warna kulit sedang
+🤽🏽♂	pria bermain polo air warna kulit sedang
 🤽🏾	orang bermain polo air warna kulit gelap-sedang
-🤽🏾‍♀	wanita bermain polo air warna kulit gelap-sedang
-🤽🏾‍♂	pria bermain polo air warna kulit gelap-sedang
+🤽🏾♀	wanita bermain polo air warna kulit gelap-sedang
+🤽🏾♂	pria bermain polo air warna kulit gelap-sedang
 🤽🏿	orang bermain polo air warna kulit gelap
-🤽🏿‍♀	wanita bermain polo air warna kulit gelap
-🤽🏿‍♂	pria bermain polo air warna kulit gelap
+🤽🏿♀	wanita bermain polo air warna kulit gelap
+🤽🏿♂	pria bermain polo air warna kulit gelap
 🤾	orang bermain bola tangan
-🤾‍♀	wanita bermain bola tangan
-🤾‍♂	pria bermain bola tangan
+🤾♀	wanita bermain bola tangan
+🤾♂	pria bermain bola tangan
 🤾🏻	orang bermain bola tangan warna kulit cerah
-🤾🏻‍♀	wanita bermain bola tangan warna kulit cerah
-🤾🏻‍♂	pria bermain bola tangan warna kulit cerah
+🤾🏻♀	wanita bermain bola tangan warna kulit cerah
+🤾🏻♂	pria bermain bola tangan warna kulit cerah
 🤾🏼	orang bermain bola tangan warna kulit cerah-sedang
-🤾🏼‍♀	wanita bermain bola tangan warna kulit cerah-sedang
-🤾🏼‍♂	pria bermain bola tangan warna kulit cerah-sedang
+🤾🏼♀	wanita bermain bola tangan warna kulit cerah-sedang
+🤾🏼♂	pria bermain bola tangan warna kulit cerah-sedang
 🤾🏽	orang bermain bola tangan warna kulit sedang
-🤾🏽‍♀	wanita bermain bola tangan warna kulit sedang
-🤾🏽‍♂	pria bermain bola tangan warna kulit sedang
+🤾🏽♀	wanita bermain bola tangan warna kulit sedang
+🤾🏽♂	pria bermain bola tangan warna kulit sedang
 🤾🏾	orang bermain bola tangan warna kulit gelap-sedang
-🤾🏾‍♀	wanita bermain bola tangan warna kulit gelap-sedang
-🤾🏾‍♂	pria bermain bola tangan warna kulit gelap-sedang
+🤾🏾♀	wanita bermain bola tangan warna kulit gelap-sedang
+🤾🏾♂	pria bermain bola tangan warna kulit gelap-sedang
 🤾🏿	orang bermain bola tangan warna kulit gelap
-🤾🏿‍♀	wanita bermain bola tangan warna kulit gelap
-🤾🏿‍♂	pria bermain bola tangan warna kulit gelap
+🤾🏿♀	wanita bermain bola tangan warna kulit gelap
+🤾🏿♂	pria bermain bola tangan warna kulit gelap
 🤿	kacamata selam
 🥀	bunga layu
 🥁	drum
@@ -3367,41 +3368,41 @@ $textwords
 🦶🏿	telapak kaki warna kulit gelap
 🦷	gigi
 🦸	pahlawan super
-🦸‍♀	pahlawan super wanita
-🦸‍♂	pahlawan super pria
+🦸♀	pahlawan super wanita
+🦸♂	pahlawan super pria
 🦸🏻	pahlawan super warna kulit cerah
-🦸🏻‍♀	pahlawan super wanita warna kulit cerah
-🦸🏻‍♂	pahlawan super pria warna kulit cerah
+🦸🏻♀	pahlawan super wanita warna kulit cerah
+🦸🏻♂	pahlawan super pria warna kulit cerah
 🦸🏼	pahlawan super warna kulit cerah-sedang
-🦸🏼‍♀	pahlawan super wanita warna kulit cerah-sedang
-🦸🏼‍♂	pahlawan super pria warna kulit cerah-sedang
+🦸🏼♀	pahlawan super wanita warna kulit cerah-sedang
+🦸🏼♂	pahlawan super pria warna kulit cerah-sedang
 🦸🏽	pahlawan super warna kulit sedang
-🦸🏽‍♀	pahlawan super wanita warna kulit sedang
-🦸🏽‍♂	pahlawan super pria warna kulit sedang
+🦸🏽♀	pahlawan super wanita warna kulit sedang
+🦸🏽♂	pahlawan super pria warna kulit sedang
 🦸🏾	pahlawan super warna kulit gelap-sedang
-🦸🏾‍♀	pahlawan super wanita warna kulit gelap-sedang
-🦸🏾‍♂	pahlawan super pria warna kulit gelap-sedang
+🦸🏾♀	pahlawan super wanita warna kulit gelap-sedang
+🦸🏾♂	pahlawan super pria warna kulit gelap-sedang
 🦸🏿	pahlawan super warna kulit gelap
-🦸🏿‍♀	pahlawan super wanita warna kulit gelap
-🦸🏿‍♂	pahlawan super pria warna kulit gelap
+🦸🏿♀	pahlawan super wanita warna kulit gelap
+🦸🏿♂	pahlawan super pria warna kulit gelap
 🦹	penjahat super
-🦹‍♀	penjahat super wanita
-🦹‍♂	penjahat super pria
+🦹♀	penjahat super wanita
+🦹♂	penjahat super pria
 🦹🏻	penjahat super warna kulit cerah
-🦹🏻‍♀	penjahat super wanita warna kulit cerah
-🦹🏻‍♂	penjahat super pria warna kulit cerah
+🦹🏻♀	penjahat super wanita warna kulit cerah
+🦹🏻♂	penjahat super pria warna kulit cerah
 🦹🏼	penjahat super warna kulit cerah-sedang
-🦹🏼‍♀	penjahat super wanita warna kulit cerah-sedang
-🦹🏼‍♂	penjahat super pria warna kulit cerah-sedang
+🦹🏼♀	penjahat super wanita warna kulit cerah-sedang
+🦹🏼♂	penjahat super pria warna kulit cerah-sedang
 🦹🏽	penjahat super warna kulit sedang
-🦹🏽‍♀	penjahat super wanita warna kulit sedang
-🦹🏽‍♂	penjahat super pria warna kulit sedang
+🦹🏽♀	penjahat super wanita warna kulit sedang
+🦹🏽♂	penjahat super pria warna kulit sedang
 🦹🏾	penjahat super warna kulit gelap-sedang
-🦹🏾‍♀	penjahat super wanita warna kulit gelap-sedang
-🦹🏾‍♂	penjahat super pria warna kulit gelap-sedang
+🦹🏾♀	penjahat super wanita warna kulit gelap-sedang
+🦹🏾♂	penjahat super pria warna kulit gelap-sedang
 🦹🏿	penjahat super warna kulit gelap
-🦹🏿‍♀	penjahat super wanita warna kulit gelap
-🦹🏿‍♂	penjahat super pria warna kulit gelap
+🦹🏿♀	penjahat super wanita warna kulit gelap
+🦹🏿♂	penjahat super pria warna kulit gelap
 🦺	rompi pengaman
 🦻	telinga dengan alat bantu dengar
 🦻🏻	telinga dengan alat bantu dengar warna kulit cerah
@@ -3427,368 +3428,368 @@ $textwords
 🧋	teh bubble
 🧌	raksasa
 🧍	orang berdiri
-🧍‍♀	wanita berdiri
-🧍‍♂	pria berdiri
+🧍♀	wanita berdiri
+🧍♂	pria berdiri
 🧍🏻	orang berdiri warna kulit cerah
-🧍🏻‍♀	wanita berdiri warna kulit cerah
-🧍🏻‍♂	pria berdiri warna kulit cerah
+🧍🏻♀	wanita berdiri warna kulit cerah
+🧍🏻♂	pria berdiri warna kulit cerah
 🧍🏼	orang berdiri warna kulit cerah-sedang
-🧍🏼‍♀	wanita berdiri warna kulit cerah-sedang
-🧍🏼‍♂	pria berdiri warna kulit cerah-sedang
+🧍🏼♀	wanita berdiri warna kulit cerah-sedang
+🧍🏼♂	pria berdiri warna kulit cerah-sedang
 🧍🏽	orang berdiri warna kulit sedang
-🧍🏽‍♀	wanita berdiri warna kulit sedang
-🧍🏽‍♂	pria berdiri warna kulit sedang
+🧍🏽♀	wanita berdiri warna kulit sedang
+🧍🏽♂	pria berdiri warna kulit sedang
 🧍🏾	orang berdiri warna kulit gelap-sedang
-🧍🏾‍♀	wanita berdiri warna kulit gelap-sedang
-🧍🏾‍♂	pria berdiri warna kulit gelap-sedang
+🧍🏾♀	wanita berdiri warna kulit gelap-sedang
+🧍🏾♂	pria berdiri warna kulit gelap-sedang
 🧍🏿	orang berdiri warna kulit gelap
-🧍🏿‍♀	wanita berdiri warna kulit gelap
-🧍🏿‍♂	pria berdiri warna kulit gelap
+🧍🏿♀	wanita berdiri warna kulit gelap
+🧍🏿♂	pria berdiri warna kulit gelap
 🧎	orang berlutut
-🧎‍➡	orang berlutut menghadap kanan
-🧎‍♀	wanita berlutut
-🧎‍♀‍➡	wanita berlutut menghadap kanan
-🧎‍♂	pria berlutut
-🧎‍♂‍➡	pria berlutut menghadap kanan
+🧎➡	orang berlutut menghadap kanan
+🧎♀	wanita berlutut
+🧎♀➡	wanita berlutut menghadap kanan
+🧎♂	pria berlutut
+🧎♂➡	pria berlutut menghadap kanan
 🧎🏻	orang berlutut warna kulit cerah
-🧎🏻‍➡	orang berlutut warna kulit cerah menghadap kanan
-🧎🏻‍♀	wanita berlutut warna kulit cerah
-🧎🏻‍♀‍➡	wanita berlutut warna kulit cerah menghadap kanan
-🧎🏻‍♂	pria berlutut warna kulit cerah
-🧎🏻‍♂‍➡	pria berlutut warna kulit cerah menghadap kanan
+🧎🏻➡	orang berlutut warna kulit cerah menghadap kanan
+🧎🏻♀	wanita berlutut warna kulit cerah
+🧎🏻♀➡	wanita berlutut warna kulit cerah menghadap kanan
+🧎🏻♂	pria berlutut warna kulit cerah
+🧎🏻♂➡	pria berlutut warna kulit cerah menghadap kanan
 🧎🏼	orang berlutut warna kulit cerah-sedang
-🧎🏼‍➡	orang berlutut warna kulit cerah-sedang menghadap kanan
-🧎🏼‍♀	wanita berlutut warna kulit cerah-sedang
-🧎🏼‍♀‍➡	wanita berlutut warna kulit cerah-sedang menghadap kanan
-🧎🏼‍♂	pria berlutut warna kulit cerah-sedang
-🧎🏼‍♂‍➡	pria berlutut warna kulit cerah-sedang menghadap kanan
+🧎🏼➡	orang berlutut warna kulit cerah-sedang menghadap kanan
+🧎🏼♀	wanita berlutut warna kulit cerah-sedang
+🧎🏼♀➡	wanita berlutut warna kulit cerah-sedang menghadap kanan
+🧎🏼♂	pria berlutut warna kulit cerah-sedang
+🧎🏼♂➡	pria berlutut warna kulit cerah-sedang menghadap kanan
 🧎🏽	orang berlutut warna kulit sedang
-🧎🏽‍➡	orang berlutut warna kulit sedang menghadap kanan
-🧎🏽‍♀	wanita berlutut warna kulit sedang
-🧎🏽‍♀‍➡	wanita berlutut warna kulit sedang menghadap kanan
-🧎🏽‍♂	pria berlutut warna kulit sedang
-🧎🏽‍♂‍➡	pria berlutut warna kulit sedang menghadap kanan
+🧎🏽➡	orang berlutut warna kulit sedang menghadap kanan
+🧎🏽♀	wanita berlutut warna kulit sedang
+🧎🏽♀➡	wanita berlutut warna kulit sedang menghadap kanan
+🧎🏽♂	pria berlutut warna kulit sedang
+🧎🏽♂➡	pria berlutut warna kulit sedang menghadap kanan
 🧎🏾	orang berlutut warna kulit gelap-sedang
-🧎🏾‍➡	orang berlutut warna kulit gelap-sedang menghadap kanan
-🧎🏾‍♀	wanita berlutut warna kulit gelap-sedang
-🧎🏾‍♀‍➡	wanita berlutut warna kulit gelap-sedang menghadap kanan
-🧎🏾‍♂	pria berlutut warna kulit gelap-sedang
-🧎🏾‍♂‍➡	pria berlutut warna kulit gelap-sedang menghadap kanan
+🧎🏾➡	orang berlutut warna kulit gelap-sedang menghadap kanan
+🧎🏾♀	wanita berlutut warna kulit gelap-sedang
+🧎🏾♀➡	wanita berlutut warna kulit gelap-sedang menghadap kanan
+🧎🏾♂	pria berlutut warna kulit gelap-sedang
+🧎🏾♂➡	pria berlutut warna kulit gelap-sedang menghadap kanan
 🧎🏿	orang berlutut warna kulit gelap
-🧎🏿‍➡	orang berlutut warna kulit gelap menghadap kanan
-🧎🏿‍♀	wanita berlutut warna kulit gelap
-🧎🏿‍♀‍➡	wanita berlutut warna kulit gelap menghadap kanan
-🧎🏿‍♂	pria berlutut warna kulit gelap
-🧎🏿‍♂‍➡	pria berlutut warna kulit gelap menghadap kanan
+🧎🏿➡	orang berlutut warna kulit gelap menghadap kanan
+🧎🏿♀	wanita berlutut warna kulit gelap
+🧎🏿♀➡	wanita berlutut warna kulit gelap menghadap kanan
+🧎🏿♂	pria berlutut warna kulit gelap
+🧎🏿♂➡	pria berlutut warna kulit gelap menghadap kanan
 🧏	orang tuli
-🧏‍♀	wanita tuli
-🧏‍♂	pria tuli
+🧏♀	wanita tuli
+🧏♂	pria tuli
 🧏🏻	orang tuli warna kulit cerah
-🧏🏻‍♀	wanita tuli warna kulit cerah
-🧏🏻‍♂	pria tuli warna kulit cerah
+🧏🏻♀	wanita tuli warna kulit cerah
+🧏🏻♂	pria tuli warna kulit cerah
 🧏🏼	orang tuli warna kulit cerah-sedang
-🧏🏼‍♀	wanita tuli warna kulit cerah-sedang
-🧏🏼‍♂	pria tuli warna kulit cerah-sedang
+🧏🏼♀	wanita tuli warna kulit cerah-sedang
+🧏🏼♂	pria tuli warna kulit cerah-sedang
 🧏🏽	orang tuli warna kulit sedang
-🧏🏽‍♀	wanita tuli warna kulit sedang
-🧏🏽‍♂	pria tuli warna kulit sedang
+🧏🏽♀	wanita tuli warna kulit sedang
+🧏🏽♂	pria tuli warna kulit sedang
 🧏🏾	orang tuli warna kulit gelap-sedang
-🧏🏾‍♀	wanita tuli warna kulit gelap-sedang
-🧏🏾‍♂	pria tuli warna kulit gelap-sedang
+🧏🏾♀	wanita tuli warna kulit gelap-sedang
+🧏🏾♂	pria tuli warna kulit gelap-sedang
 🧏🏿	orang tuli warna kulit gelap
-🧏🏿‍♀	wanita tuli warna kulit gelap
-🧏🏿‍♂	pria tuli warna kulit gelap
+🧏🏿♀	wanita tuli warna kulit gelap
+🧏🏿♂	pria tuli warna kulit gelap
 🧐	wajah dengan monokel
 🧑	dewasa
-🧑‍✈	pilot
-🧑‍⚕	petugas kesehatan
-🧑‍⚖	hakim
-🧑‍🌾	petani
-🧑‍🍳	koki
-🧑‍🍼	orang menyusui bayi
-🧑‍🎄	manusia sinterklas
-🧑‍🎓	murid
-🧑‍🎤	penyanyi
-🧑‍🎨	seniman
-🧑‍🏫	guru
-🧑‍🏭	pekerja pabrik
+🧑✈	pilot
+🧑⚕	petugas kesehatan
+🧑⚖	hakim
+🧑🌾	petani
+🧑🍳	koki
+🧑🍼	orang menyusui bayi
+🧑🎄	manusia sinterklas
+🧑🎓	murid
+🧑🎤	penyanyi
+🧑🎨	seniman
+🧑🏫	guru
+🧑🏭	pekerja pabrik
 🧑🏻	dewasa warna kulit cerah
-🧑🏻‍✈	pilot warna kulit cerah
-🧑🏻‍❤‍💋‍🧑🏼	berciuman dewasa dewasa warna kulit cerah warna kulit cerah-sedang
-🧑🏻‍❤‍💋‍🧑🏽	berciuman dewasa dewasa warna kulit cerah warna kulit sedang
-🧑🏻‍❤‍💋‍🧑🏾	berciuman dewasa dewasa warna kulit cerah warna kulit gelap-sedang
-🧑🏻‍❤‍💋‍🧑🏿	berciuman dewasa dewasa warna kulit cerah warna kulit gelap
-🧑🏻‍❤‍🧑🏼	pasangan dengan hati dewasa dewasa warna kulit cerah warna kulit cerah-sedang
-🧑🏻‍❤‍🧑🏽	pasangan dengan hati dewasa dewasa warna kulit cerah warna kulit sedang
-🧑🏻‍❤‍🧑🏾	pasangan dengan hati dewasa dewasa warna kulit cerah warna kulit gelap-sedang
-🧑🏻‍❤‍🧑🏿	pasangan dengan hati dewasa dewasa warna kulit cerah warna kulit gelap
-🧑🏻‍⚕	petugas kesehatan warna kulit cerah
-🧑🏻‍⚖	hakim warna kulit cerah
-🧑🏻‍🌾	petani warna kulit cerah
-🧑🏻‍🍳	koki warna kulit cerah
-🧑🏻‍🍼	orang menyusui bayi warna kulit cerah
-🧑🏻‍🎄	manusia sinterklas warna kulit cerah
-🧑🏻‍🎓	murid warna kulit cerah
-🧑🏻‍🎤	penyanyi warna kulit cerah
-🧑🏻‍🎨	seniman warna kulit cerah
-🧑🏻‍🏫	guru warna kulit cerah
-🧑🏻‍🏭	pekerja pabrik warna kulit cerah
-🧑🏻‍🐰‍🧑🏼	orang dengan telinga kelinci warna kulit cerah warna kulit cerah-sedang
-🧑🏻‍🐰‍🧑🏽	orang dengan telinga kelinci warna kulit cerah warna kulit sedang
-🧑🏻‍🐰‍🧑🏾	orang dengan telinga kelinci warna kulit cerah warna kulit gelap-sedang
-🧑🏻‍🐰‍🧑🏿	orang dengan telinga kelinci warna kulit cerah warna kulit gelap
-🧑🏻‍💻	ahli teknologi warna kulit cerah
-🧑🏻‍💼	pekerja kantoran warna kulit cerah
-🧑🏻‍🔧	mekanik warna kulit cerah
-🧑🏻‍🔬	ilmuwan warna kulit cerah
-🧑🏻‍🚀	astronaut warna kulit cerah
-🧑🏻‍🚒	pemadam kebakaran warna kulit cerah
-🧑🏻‍🤝‍🧑🏻	orang bergandengan warna kulit cerah
-🧑🏻‍🤝‍🧑🏼	orang bergandengan warna kulit cerah warna kulit cerah-sedang
-🧑🏻‍🤝‍🧑🏽	orang bergandengan warna kulit cerah warna kulit sedang
-🧑🏻‍🤝‍🧑🏾	orang bergandengan warna kulit cerah warna kulit gelap-sedang
-🧑🏻‍🤝‍🧑🏿	orang bergandengan warna kulit cerah warna kulit gelap
-🧑🏻‍🦯	orang dengan tongkat warna kulit cerah
-🧑🏻‍🦯‍➡	orang dengan tongkat warna kulit cerah menghadap kanan
-🧑🏻‍🦰	dewasa warna kulit cerah rambut merah
-🧑🏻‍🦱	dewasa warna kulit cerah rambut keriting
-🧑🏻‍🦲	dewasa warna kulit cerah gundul
-🧑🏻‍🦳	dewasa warna kulit cerah rambut putih
-🧑🏻‍🦼	orang dengan kursi roda bermotor warna kulit cerah
-🧑🏻‍🦼‍➡	orang dengan kursi roda bermotor warna kulit cerah menghadap kanan
-🧑🏻‍🦽	orang dengan kursi roda manual warna kulit cerah
-🧑🏻‍🦽‍➡	orang dengan kursi roda manual warna kulit cerah menghadap kanan
-🧑🏻‍🩰	penari balet warna kulit cerah
-🧑🏻‍🫯‍🧑🏼	orang bergulat warna kulit cerah warna kulit cerah-sedang
-🧑🏻‍🫯‍🧑🏽	orang bergulat warna kulit cerah warna kulit sedang
-🧑🏻‍🫯‍🧑🏾	orang bergulat warna kulit cerah warna kulit gelap-sedang
-🧑🏻‍🫯‍🧑🏿	orang bergulat warna kulit cerah warna kulit gelap
+🧑🏻✈	pilot warna kulit cerah
+🧑🏻❤💋🧑🏼	berciuman dewasa dewasa warna kulit cerah warna kulit cerah-sedang
+🧑🏻❤💋🧑🏽	berciuman dewasa dewasa warna kulit cerah warna kulit sedang
+🧑🏻❤💋🧑🏾	berciuman dewasa dewasa warna kulit cerah warna kulit gelap-sedang
+🧑🏻❤💋🧑🏿	berciuman dewasa dewasa warna kulit cerah warna kulit gelap
+🧑🏻❤🧑🏼	pasangan dengan hati dewasa dewasa warna kulit cerah warna kulit cerah-sedang
+🧑🏻❤🧑🏽	pasangan dengan hati dewasa dewasa warna kulit cerah warna kulit sedang
+🧑🏻❤🧑🏾	pasangan dengan hati dewasa dewasa warna kulit cerah warna kulit gelap-sedang
+🧑🏻❤🧑🏿	pasangan dengan hati dewasa dewasa warna kulit cerah warna kulit gelap
+🧑🏻⚕	petugas kesehatan warna kulit cerah
+🧑🏻⚖	hakim warna kulit cerah
+🧑🏻🌾	petani warna kulit cerah
+🧑🏻🍳	koki warna kulit cerah
+🧑🏻🍼	orang menyusui bayi warna kulit cerah
+🧑🏻🎄	manusia sinterklas warna kulit cerah
+🧑🏻🎓	murid warna kulit cerah
+🧑🏻🎤	penyanyi warna kulit cerah
+🧑🏻🎨	seniman warna kulit cerah
+🧑🏻🏫	guru warna kulit cerah
+🧑🏻🏭	pekerja pabrik warna kulit cerah
+🧑🏻🐰🧑🏼	orang dengan telinga kelinci warna kulit cerah warna kulit cerah-sedang
+🧑🏻🐰🧑🏽	orang dengan telinga kelinci warna kulit cerah warna kulit sedang
+🧑🏻🐰🧑🏾	orang dengan telinga kelinci warna kulit cerah warna kulit gelap-sedang
+🧑🏻🐰🧑🏿	orang dengan telinga kelinci warna kulit cerah warna kulit gelap
+🧑🏻💻	ahli teknologi warna kulit cerah
+🧑🏻💼	pekerja kantoran warna kulit cerah
+🧑🏻🔧	mekanik warna kulit cerah
+🧑🏻🔬	ilmuwan warna kulit cerah
+🧑🏻🚀	astronaut warna kulit cerah
+🧑🏻🚒	pemadam kebakaran warna kulit cerah
+🧑🏻🤝🧑🏻	orang bergandengan warna kulit cerah
+🧑🏻🤝🧑🏼	orang bergandengan warna kulit cerah warna kulit cerah-sedang
+🧑🏻🤝🧑🏽	orang bergandengan warna kulit cerah warna kulit sedang
+🧑🏻🤝🧑🏾	orang bergandengan warna kulit cerah warna kulit gelap-sedang
+🧑🏻🤝🧑🏿	orang bergandengan warna kulit cerah warna kulit gelap
+🧑🏻🦯	orang dengan tongkat warna kulit cerah
+🧑🏻🦯➡	orang dengan tongkat warna kulit cerah menghadap kanan
+🧑🏻🦰	dewasa warna kulit cerah rambut merah
+🧑🏻🦱	dewasa warna kulit cerah rambut keriting
+🧑🏻🦲	dewasa warna kulit cerah gundul
+🧑🏻🦳	dewasa warna kulit cerah rambut putih
+🧑🏻🦼	orang dengan kursi roda bermotor warna kulit cerah
+🧑🏻🦼➡	orang dengan kursi roda bermotor warna kulit cerah menghadap kanan
+🧑🏻🦽	orang dengan kursi roda manual warna kulit cerah
+🧑🏻🦽➡	orang dengan kursi roda manual warna kulit cerah menghadap kanan
+🧑🏻🩰	penari balet warna kulit cerah
+🧑🏻🫯🧑🏼	orang bergulat warna kulit cerah warna kulit cerah-sedang
+🧑🏻🫯🧑🏽	orang bergulat warna kulit cerah warna kulit sedang
+🧑🏻🫯🧑🏾	orang bergulat warna kulit cerah warna kulit gelap-sedang
+🧑🏻🫯🧑🏿	orang bergulat warna kulit cerah warna kulit gelap
 🧑🏼	dewasa warna kulit cerah-sedang
-🧑🏼‍✈	pilot warna kulit cerah-sedang
-🧑🏼‍❤‍💋‍🧑🏻	berciuman dewasa dewasa warna kulit cerah-sedang warna kulit cerah
-🧑🏼‍❤‍💋‍🧑🏽	berciuman dewasa dewasa warna kulit cerah-sedang warna kulit sedang
-🧑🏼‍❤‍💋‍🧑🏾	berciuman dewasa dewasa warna kulit cerah-sedang warna kulit gelap-sedang
-🧑🏼‍❤‍💋‍🧑🏿	berciuman dewasa dewasa warna kulit cerah-sedang warna kulit gelap
-🧑🏼‍❤‍🧑🏻	pasangan dengan hati dewasa dewasa warna kulit cerah-sedang warna kulit cerah
-🧑🏼‍❤‍🧑🏽	pasangan dengan hati dewasa dewasa warna kulit cerah-sedang warna kulit sedang
-🧑🏼‍❤‍🧑🏾	pasangan dengan hati dewasa dewasa warna kulit cerah-sedang warna kulit gelap-sedang
-🧑🏼‍❤‍🧑🏿	pasangan dengan hati dewasa dewasa warna kulit cerah-sedang warna kulit gelap
-🧑🏼‍⚕	petugas kesehatan warna kulit cerah-sedang
-🧑🏼‍⚖	hakim warna kulit cerah-sedang
-🧑🏼‍🌾	petani warna kulit cerah-sedang
-🧑🏼‍🍳	koki warna kulit cerah-sedang
-🧑🏼‍🍼	orang menyusui bayi warna kulit cerah-sedang
-🧑🏼‍🎄	manusia sinterklas warna kulit cerah-sedang
-🧑🏼‍🎓	murid warna kulit cerah-sedang
-🧑🏼‍🎤	penyanyi warna kulit cerah-sedang
-🧑🏼‍🎨	seniman warna kulit cerah-sedang
-🧑🏼‍🏫	guru warna kulit cerah-sedang
-🧑🏼‍🏭	pekerja pabrik warna kulit cerah-sedang
-🧑🏼‍🐰‍🧑🏻	orang dengan telinga kelinci warna kulit cerah-sedang warna kulit cerah
-🧑🏼‍🐰‍🧑🏽	orang dengan telinga kelinci warna kulit cerah-sedang warna kulit sedang
-🧑🏼‍🐰‍🧑🏾	orang dengan telinga kelinci warna kulit cerah-sedang warna kulit gelap-sedang
-🧑🏼‍🐰‍🧑🏿	orang dengan telinga kelinci warna kulit cerah-sedang warna kulit gelap
-🧑🏼‍💻	ahli teknologi warna kulit cerah-sedang
-🧑🏼‍💼	pekerja kantoran warna kulit cerah-sedang
-🧑🏼‍🔧	mekanik warna kulit cerah-sedang
-🧑🏼‍🔬	ilmuwan warna kulit cerah-sedang
-🧑🏼‍🚀	astronaut warna kulit cerah-sedang
-🧑🏼‍🚒	pemadam kebakaran warna kulit cerah-sedang
-🧑🏼‍🤝‍🧑🏻	orang bergandengan warna kulit cerah-sedang warna kulit cerah
-🧑🏼‍🤝‍🧑🏼	orang bergandengan warna kulit cerah-sedang
-🧑🏼‍🤝‍🧑🏽	orang bergandengan warna kulit cerah-sedang warna kulit sedang
-🧑🏼‍🤝‍🧑🏾	orang bergandengan warna kulit cerah-sedang warna kulit gelap-sedang
-🧑🏼‍🤝‍🧑🏿	orang bergandengan warna kulit cerah-sedang warna kulit gelap
-🧑🏼‍🦯	orang dengan tongkat warna kulit cerah-sedang
-🧑🏼‍🦯‍➡	orang dengan tongkat warna kulit cerah-sedang menghadap kanan
-🧑🏼‍🦰	dewasa warna kulit cerah-sedang rambut merah
-🧑🏼‍🦱	dewasa warna kulit cerah-sedang rambut keriting
-🧑🏼‍🦲	dewasa warna kulit cerah-sedang gundul
-🧑🏼‍🦳	dewasa warna kulit cerah-sedang rambut putih
-🧑🏼‍🦼	orang dengan kursi roda bermotor warna kulit cerah-sedang
-🧑🏼‍🦼‍➡	orang dengan kursi roda bermotor warna kulit cerah-sedang menghadap kanan
-🧑🏼‍🦽	orang dengan kursi roda manual warna kulit cerah-sedang
-🧑🏼‍🦽‍➡	orang dengan kursi roda manual warna kulit cerah-sedang menghadap kanan
-🧑🏼‍🩰	penari balet warna kulit cerah-sedang
-🧑🏼‍🫯‍🧑🏻	orang bergulat warna kulit cerah-sedang warna kulit cerah
-🧑🏼‍🫯‍🧑🏽	orang bergulat warna kulit cerah-sedang warna kulit sedang
-🧑🏼‍🫯‍🧑🏾	orang bergulat warna kulit cerah-sedang warna kulit gelap-sedang
-🧑🏼‍🫯‍🧑🏿	orang bergulat warna kulit cerah-sedang warna kulit gelap
+🧑🏼✈	pilot warna kulit cerah-sedang
+🧑🏼❤💋🧑🏻	berciuman dewasa dewasa warna kulit cerah-sedang warna kulit cerah
+🧑🏼❤💋🧑🏽	berciuman dewasa dewasa warna kulit cerah-sedang warna kulit sedang
+🧑🏼❤💋🧑🏾	berciuman dewasa dewasa warna kulit cerah-sedang warna kulit gelap-sedang
+🧑🏼❤💋🧑🏿	berciuman dewasa dewasa warna kulit cerah-sedang warna kulit gelap
+🧑🏼❤🧑🏻	pasangan dengan hati dewasa dewasa warna kulit cerah-sedang warna kulit cerah
+🧑🏼❤🧑🏽	pasangan dengan hati dewasa dewasa warna kulit cerah-sedang warna kulit sedang
+🧑🏼❤🧑🏾	pasangan dengan hati dewasa dewasa warna kulit cerah-sedang warna kulit gelap-sedang
+🧑🏼❤🧑🏿	pasangan dengan hati dewasa dewasa warna kulit cerah-sedang warna kulit gelap
+🧑🏼⚕	petugas kesehatan warna kulit cerah-sedang
+🧑🏼⚖	hakim warna kulit cerah-sedang
+🧑🏼🌾	petani warna kulit cerah-sedang
+🧑🏼🍳	koki warna kulit cerah-sedang
+🧑🏼🍼	orang menyusui bayi warna kulit cerah-sedang
+🧑🏼🎄	manusia sinterklas warna kulit cerah-sedang
+🧑🏼🎓	murid warna kulit cerah-sedang
+🧑🏼🎤	penyanyi warna kulit cerah-sedang
+🧑🏼🎨	seniman warna kulit cerah-sedang
+🧑🏼🏫	guru warna kulit cerah-sedang
+🧑🏼🏭	pekerja pabrik warna kulit cerah-sedang
+🧑🏼🐰🧑🏻	orang dengan telinga kelinci warna kulit cerah-sedang warna kulit cerah
+🧑🏼🐰🧑🏽	orang dengan telinga kelinci warna kulit cerah-sedang warna kulit sedang
+🧑🏼🐰🧑🏾	orang dengan telinga kelinci warna kulit cerah-sedang warna kulit gelap-sedang
+🧑🏼🐰🧑🏿	orang dengan telinga kelinci warna kulit cerah-sedang warna kulit gelap
+🧑🏼💻	ahli teknologi warna kulit cerah-sedang
+🧑🏼💼	pekerja kantoran warna kulit cerah-sedang
+🧑🏼🔧	mekanik warna kulit cerah-sedang
+🧑🏼🔬	ilmuwan warna kulit cerah-sedang
+🧑🏼🚀	astronaut warna kulit cerah-sedang
+🧑🏼🚒	pemadam kebakaran warna kulit cerah-sedang
+🧑🏼🤝🧑🏻	orang bergandengan warna kulit cerah-sedang warna kulit cerah
+🧑🏼🤝🧑🏼	orang bergandengan warna kulit cerah-sedang
+🧑🏼🤝🧑🏽	orang bergandengan warna kulit cerah-sedang warna kulit sedang
+🧑🏼🤝🧑🏾	orang bergandengan warna kulit cerah-sedang warna kulit gelap-sedang
+🧑🏼🤝🧑🏿	orang bergandengan warna kulit cerah-sedang warna kulit gelap
+🧑🏼🦯	orang dengan tongkat warna kulit cerah-sedang
+🧑🏼🦯➡	orang dengan tongkat warna kulit cerah-sedang menghadap kanan
+🧑🏼🦰	dewasa warna kulit cerah-sedang rambut merah
+🧑🏼🦱	dewasa warna kulit cerah-sedang rambut keriting
+🧑🏼🦲	dewasa warna kulit cerah-sedang gundul
+🧑🏼🦳	dewasa warna kulit cerah-sedang rambut putih
+🧑🏼🦼	orang dengan kursi roda bermotor warna kulit cerah-sedang
+🧑🏼🦼➡	orang dengan kursi roda bermotor warna kulit cerah-sedang menghadap kanan
+🧑🏼🦽	orang dengan kursi roda manual warna kulit cerah-sedang
+🧑🏼🦽➡	orang dengan kursi roda manual warna kulit cerah-sedang menghadap kanan
+🧑🏼🩰	penari balet warna kulit cerah-sedang
+🧑🏼🫯🧑🏻	orang bergulat warna kulit cerah-sedang warna kulit cerah
+🧑🏼🫯🧑🏽	orang bergulat warna kulit cerah-sedang warna kulit sedang
+🧑🏼🫯🧑🏾	orang bergulat warna kulit cerah-sedang warna kulit gelap-sedang
+🧑🏼🫯🧑🏿	orang bergulat warna kulit cerah-sedang warna kulit gelap
 🧑🏽	dewasa warna kulit sedang
-🧑🏽‍✈	pilot warna kulit sedang
-🧑🏽‍❤‍💋‍🧑🏻	berciuman dewasa dewasa warna kulit sedang warna kulit cerah
-🧑🏽‍❤‍💋‍🧑🏼	berciuman dewasa dewasa warna kulit sedang warna kulit cerah-sedang
-🧑🏽‍❤‍💋‍🧑🏾	berciuman dewasa dewasa warna kulit sedang warna kulit gelap-sedang
-🧑🏽‍❤‍💋‍🧑🏿	berciuman dewasa dewasa warna kulit sedang warna kulit gelap
-🧑🏽‍❤‍🧑🏻	pasangan dengan hati dewasa dewasa warna kulit sedang warna kulit cerah
-🧑🏽‍❤‍🧑🏼	pasangan dengan hati dewasa dewasa warna kulit sedang warna kulit cerah-sedang
-🧑🏽‍❤‍🧑🏾	pasangan dengan hati dewasa dewasa warna kulit sedang warna kulit gelap-sedang
-🧑🏽‍❤‍🧑🏿	pasangan dengan hati dewasa dewasa warna kulit sedang warna kulit gelap
-🧑🏽‍⚕	petugas kesehatan warna kulit sedang
-🧑🏽‍⚖	hakim warna kulit sedang
-🧑🏽‍🌾	petani warna kulit sedang
-🧑🏽‍🍳	koki warna kulit sedang
-🧑🏽‍🍼	orang menyusui bayi warna kulit sedang
-🧑🏽‍🎄	manusia sinterklas warna kulit sedang
-🧑🏽‍🎓	murid warna kulit sedang
-🧑🏽‍🎤	penyanyi warna kulit sedang
-🧑🏽‍🎨	seniman warna kulit sedang
-🧑🏽‍🏫	guru warna kulit sedang
-🧑🏽‍🏭	pekerja pabrik warna kulit sedang
-🧑🏽‍🐰‍🧑🏻	orang dengan telinga kelinci warna kulit sedang warna kulit cerah
-🧑🏽‍🐰‍🧑🏼	orang dengan telinga kelinci warna kulit sedang warna kulit cerah-sedang
-🧑🏽‍🐰‍🧑🏾	orang dengan telinga kelinci warna kulit sedang warna kulit gelap-sedang
-🧑🏽‍🐰‍🧑🏿	orang dengan telinga kelinci warna kulit sedang warna kulit gelap
-🧑🏽‍💻	ahli teknologi warna kulit sedang
-🧑🏽‍💼	pekerja kantoran warna kulit sedang
-🧑🏽‍🔧	mekanik warna kulit sedang
-🧑🏽‍🔬	ilmuwan warna kulit sedang
-🧑🏽‍🚀	astronaut warna kulit sedang
-🧑🏽‍🚒	pemadam kebakaran warna kulit sedang
-🧑🏽‍🤝‍🧑🏻	orang bergandengan warna kulit sedang warna kulit cerah
-🧑🏽‍🤝‍🧑🏼	orang bergandengan warna kulit sedang warna kulit cerah-sedang
-🧑🏽‍🤝‍🧑🏽	orang bergandengan warna kulit sedang
-🧑🏽‍🤝‍🧑🏾	orang bergandengan warna kulit sedang warna kulit gelap-sedang
-🧑🏽‍🤝‍🧑🏿	orang bergandengan warna kulit sedang warna kulit gelap
-🧑🏽‍🦯	orang dengan tongkat warna kulit sedang
-🧑🏽‍🦯‍➡	orang dengan tongkat warna kulit sedang menghadap kanan
-🧑🏽‍🦰	dewasa warna kulit sedang rambut merah
-🧑🏽‍🦱	dewasa warna kulit sedang rambut keriting
-🧑🏽‍🦲	dewasa warna kulit sedang gundul
-🧑🏽‍🦳	dewasa warna kulit sedang rambut putih
-🧑🏽‍🦼	orang dengan kursi roda bermotor warna kulit sedang
-🧑🏽‍🦼‍➡	orang dengan kursi roda bermotor warna kulit sedang menghadap kanan
-🧑🏽‍🦽	orang dengan kursi roda manual warna kulit sedang
-🧑🏽‍🦽‍➡	orang dengan kursi roda manual warna kulit sedang menghadap kanan
-🧑🏽‍🩰	penari balet warna kulit sedang
-🧑🏽‍🫯‍🧑🏻	orang bergulat warna kulit sedang warna kulit cerah
-🧑🏽‍🫯‍🧑🏼	orang bergulat warna kulit sedang warna kulit cerah-sedang
-🧑🏽‍🫯‍🧑🏾	orang bergulat warna kulit sedang warna kulit gelap-sedang
-🧑🏽‍🫯‍🧑🏿	orang bergulat warna kulit sedang warna kulit gelap
+🧑🏽✈	pilot warna kulit sedang
+🧑🏽❤💋🧑🏻	berciuman dewasa dewasa warna kulit sedang warna kulit cerah
+🧑🏽❤💋🧑🏼	berciuman dewasa dewasa warna kulit sedang warna kulit cerah-sedang
+🧑🏽❤💋🧑🏾	berciuman dewasa dewasa warna kulit sedang warna kulit gelap-sedang
+🧑🏽❤💋🧑🏿	berciuman dewasa dewasa warna kulit sedang warna kulit gelap
+🧑🏽❤🧑🏻	pasangan dengan hati dewasa dewasa warna kulit sedang warna kulit cerah
+🧑🏽❤🧑🏼	pasangan dengan hati dewasa dewasa warna kulit sedang warna kulit cerah-sedang
+🧑🏽❤🧑🏾	pasangan dengan hati dewasa dewasa warna kulit sedang warna kulit gelap-sedang
+🧑🏽❤🧑🏿	pasangan dengan hati dewasa dewasa warna kulit sedang warna kulit gelap
+🧑🏽⚕	petugas kesehatan warna kulit sedang
+🧑🏽⚖	hakim warna kulit sedang
+🧑🏽🌾	petani warna kulit sedang
+🧑🏽🍳	koki warna kulit sedang
+🧑🏽🍼	orang menyusui bayi warna kulit sedang
+🧑🏽🎄	manusia sinterklas warna kulit sedang
+🧑🏽🎓	murid warna kulit sedang
+🧑🏽🎤	penyanyi warna kulit sedang
+🧑🏽🎨	seniman warna kulit sedang
+🧑🏽🏫	guru warna kulit sedang
+🧑🏽🏭	pekerja pabrik warna kulit sedang
+🧑🏽🐰🧑🏻	orang dengan telinga kelinci warna kulit sedang warna kulit cerah
+🧑🏽🐰🧑🏼	orang dengan telinga kelinci warna kulit sedang warna kulit cerah-sedang
+🧑🏽🐰🧑🏾	orang dengan telinga kelinci warna kulit sedang warna kulit gelap-sedang
+🧑🏽🐰🧑🏿	orang dengan telinga kelinci warna kulit sedang warna kulit gelap
+🧑🏽💻	ahli teknologi warna kulit sedang
+🧑🏽💼	pekerja kantoran warna kulit sedang
+🧑🏽🔧	mekanik warna kulit sedang
+🧑🏽🔬	ilmuwan warna kulit sedang
+🧑🏽🚀	astronaut warna kulit sedang
+🧑🏽🚒	pemadam kebakaran warna kulit sedang
+🧑🏽🤝🧑🏻	orang bergandengan warna kulit sedang warna kulit cerah
+🧑🏽🤝🧑🏼	orang bergandengan warna kulit sedang warna kulit cerah-sedang
+🧑🏽🤝🧑🏽	orang bergandengan warna kulit sedang
+🧑🏽🤝🧑🏾	orang bergandengan warna kulit sedang warna kulit gelap-sedang
+🧑🏽🤝🧑🏿	orang bergandengan warna kulit sedang warna kulit gelap
+🧑🏽🦯	orang dengan tongkat warna kulit sedang
+🧑🏽🦯➡	orang dengan tongkat warna kulit sedang menghadap kanan
+🧑🏽🦰	dewasa warna kulit sedang rambut merah
+🧑🏽🦱	dewasa warna kulit sedang rambut keriting
+🧑🏽🦲	dewasa warna kulit sedang gundul
+🧑🏽🦳	dewasa warna kulit sedang rambut putih
+🧑🏽🦼	orang dengan kursi roda bermotor warna kulit sedang
+🧑🏽🦼➡	orang dengan kursi roda bermotor warna kulit sedang menghadap kanan
+🧑🏽🦽	orang dengan kursi roda manual warna kulit sedang
+🧑🏽🦽➡	orang dengan kursi roda manual warna kulit sedang menghadap kanan
+🧑🏽🩰	penari balet warna kulit sedang
+🧑🏽🫯🧑🏻	orang bergulat warna kulit sedang warna kulit cerah
+🧑🏽🫯🧑🏼	orang bergulat warna kulit sedang warna kulit cerah-sedang
+🧑🏽🫯🧑🏾	orang bergulat warna kulit sedang warna kulit gelap-sedang
+🧑🏽🫯🧑🏿	orang bergulat warna kulit sedang warna kulit gelap
 🧑🏾	dewasa warna kulit gelap-sedang
-🧑🏾‍✈	pilot warna kulit gelap-sedang
-🧑🏾‍❤‍💋‍🧑🏻	berciuman dewasa dewasa warna kulit gelap-sedang warna kulit cerah
-🧑🏾‍❤‍💋‍🧑🏼	berciuman dewasa dewasa warna kulit gelap-sedang warna kulit cerah-sedang
-🧑🏾‍❤‍💋‍🧑🏽	berciuman dewasa dewasa warna kulit gelap-sedang warna kulit sedang
-🧑🏾‍❤‍💋‍🧑🏿	berciuman dewasa dewasa warna kulit gelap-sedang warna kulit gelap
-🧑🏾‍❤‍🧑🏻	pasangan dengan hati dewasa dewasa warna kulit gelap-sedang warna kulit cerah
-🧑🏾‍❤‍🧑🏼	pasangan dengan hati dewasa dewasa warna kulit gelap-sedang warna kulit cerah-sedang
-🧑🏾‍❤‍🧑🏽	pasangan dengan hati dewasa dewasa warna kulit gelap-sedang warna kulit sedang
-🧑🏾‍❤‍🧑🏿	pasangan dengan hati dewasa dewasa warna kulit gelap-sedang warna kulit gelap
-🧑🏾‍⚕	petugas kesehatan warna kulit gelap-sedang
-🧑🏾‍⚖	hakim warna kulit gelap-sedang
-🧑🏾‍🌾	petani warna kulit gelap-sedang
-🧑🏾‍🍳	koki warna kulit gelap-sedang
-🧑🏾‍🍼	orang menyusui bayi warna kulit gelap-sedang
-🧑🏾‍🎄	manusia sinterklas warna kulit gelap-sedang
-🧑🏾‍🎓	murid warna kulit gelap-sedang
-🧑🏾‍🎤	penyanyi warna kulit gelap-sedang
-🧑🏾‍🎨	seniman warna kulit gelap-sedang
-🧑🏾‍🏫	guru warna kulit gelap-sedang
-🧑🏾‍🏭	pekerja pabrik warna kulit gelap-sedang
-🧑🏾‍🐰‍🧑🏻	orang dengan telinga kelinci warna kulit gelap-sedang warna kulit cerah
-🧑🏾‍🐰‍🧑🏼	orang dengan telinga kelinci warna kulit gelap-sedang warna kulit cerah-sedang
-🧑🏾‍🐰‍🧑🏽	orang dengan telinga kelinci warna kulit gelap-sedang warna kulit sedang
-🧑🏾‍🐰‍🧑🏿	orang dengan telinga kelinci warna kulit gelap-sedang warna kulit gelap
-🧑🏾‍💻	ahli teknologi warna kulit gelap-sedang
-🧑🏾‍💼	pekerja kantoran warna kulit gelap-sedang
-🧑🏾‍🔧	mekanik warna kulit gelap-sedang
-🧑🏾‍🔬	ilmuwan warna kulit gelap-sedang
-🧑🏾‍🚀	astronaut warna kulit gelap-sedang
-🧑🏾‍🚒	pemadam kebakaran warna kulit gelap-sedang
-🧑🏾‍🤝‍🧑🏻	orang bergandengan warna kulit gelap-sedang warna kulit cerah
-🧑🏾‍🤝‍🧑🏼	orang bergandengan warna kulit gelap-sedang warna kulit cerah-sedang
-🧑🏾‍🤝‍🧑🏽	orang bergandengan warna kulit gelap-sedang warna kulit sedang
-🧑🏾‍🤝‍🧑🏾	orang bergandengan warna kulit gelap-sedang
-🧑🏾‍🤝‍🧑🏿	orang bergandengan warna kulit gelap-sedang warna kulit gelap
-🧑🏾‍🦯	orang dengan tongkat warna kulit gelap-sedang
-🧑🏾‍🦯‍➡	orang dengan tongkat warna kulit gelap-sedang menghadap kanan
-🧑🏾‍🦰	dewasa warna kulit gelap-sedang rambut merah
-🧑🏾‍🦱	dewasa warna kulit gelap-sedang rambut keriting
-🧑🏾‍🦲	dewasa warna kulit gelap-sedang gundul
-🧑🏾‍🦳	dewasa warna kulit gelap-sedang rambut putih
-🧑🏾‍🦼	orang dengan kursi roda bermotor warna kulit gelap-sedang
-🧑🏾‍🦼‍➡	orang dengan kursi roda bermotor warna kulit gelap-sedang menghadap kanan
-🧑🏾‍🦽	orang dengan kursi roda manual warna kulit gelap-sedang
-🧑🏾‍🦽‍➡	orang dengan kursi roda manual warna kulit gelap-sedang menghadap kanan
-🧑🏾‍🩰	penari balet warna kulit gelap-sedang
-🧑🏾‍🫯‍🧑🏻	orang bergulat warna kulit gelap-sedang warna kulit cerah
-🧑🏾‍🫯‍🧑🏼	orang bergulat warna kulit gelap-sedang warna kulit cerah-sedang
-🧑🏾‍🫯‍🧑🏽	orang bergulat warna kulit gelap-sedang warna kulit sedang
-🧑🏾‍🫯‍🧑🏿	orang bergulat warna kulit gelap-sedang warna kulit gelap
+🧑🏾✈	pilot warna kulit gelap-sedang
+🧑🏾❤💋🧑🏻	berciuman dewasa dewasa warna kulit gelap-sedang warna kulit cerah
+🧑🏾❤💋🧑🏼	berciuman dewasa dewasa warna kulit gelap-sedang warna kulit cerah-sedang
+🧑🏾❤💋🧑🏽	berciuman dewasa dewasa warna kulit gelap-sedang warna kulit sedang
+🧑🏾❤💋🧑🏿	berciuman dewasa dewasa warna kulit gelap-sedang warna kulit gelap
+🧑🏾❤🧑🏻	pasangan dengan hati dewasa dewasa warna kulit gelap-sedang warna kulit cerah
+🧑🏾❤🧑🏼	pasangan dengan hati dewasa dewasa warna kulit gelap-sedang warna kulit cerah-sedang
+🧑🏾❤🧑🏽	pasangan dengan hati dewasa dewasa warna kulit gelap-sedang warna kulit sedang
+🧑🏾❤🧑🏿	pasangan dengan hati dewasa dewasa warna kulit gelap-sedang warna kulit gelap
+🧑🏾⚕	petugas kesehatan warna kulit gelap-sedang
+🧑🏾⚖	hakim warna kulit gelap-sedang
+🧑🏾🌾	petani warna kulit gelap-sedang
+🧑🏾🍳	koki warna kulit gelap-sedang
+🧑🏾🍼	orang menyusui bayi warna kulit gelap-sedang
+🧑🏾🎄	manusia sinterklas warna kulit gelap-sedang
+🧑🏾🎓	murid warna kulit gelap-sedang
+🧑🏾🎤	penyanyi warna kulit gelap-sedang
+🧑🏾🎨	seniman warna kulit gelap-sedang
+🧑🏾🏫	guru warna kulit gelap-sedang
+🧑🏾🏭	pekerja pabrik warna kulit gelap-sedang
+🧑🏾🐰🧑🏻	orang dengan telinga kelinci warna kulit gelap-sedang warna kulit cerah
+🧑🏾🐰🧑🏼	orang dengan telinga kelinci warna kulit gelap-sedang warna kulit cerah-sedang
+🧑🏾🐰🧑🏽	orang dengan telinga kelinci warna kulit gelap-sedang warna kulit sedang
+🧑🏾🐰🧑🏿	orang dengan telinga kelinci warna kulit gelap-sedang warna kulit gelap
+🧑🏾💻	ahli teknologi warna kulit gelap-sedang
+🧑🏾💼	pekerja kantoran warna kulit gelap-sedang
+🧑🏾🔧	mekanik warna kulit gelap-sedang
+🧑🏾🔬	ilmuwan warna kulit gelap-sedang
+🧑🏾🚀	astronaut warna kulit gelap-sedang
+🧑🏾🚒	pemadam kebakaran warna kulit gelap-sedang
+🧑🏾🤝🧑🏻	orang bergandengan warna kulit gelap-sedang warna kulit cerah
+🧑🏾🤝🧑🏼	orang bergandengan warna kulit gelap-sedang warna kulit cerah-sedang
+🧑🏾🤝🧑🏽	orang bergandengan warna kulit gelap-sedang warna kulit sedang
+🧑🏾🤝🧑🏾	orang bergandengan warna kulit gelap-sedang
+🧑🏾🤝🧑🏿	orang bergandengan warna kulit gelap-sedang warna kulit gelap
+🧑🏾🦯	orang dengan tongkat warna kulit gelap-sedang
+🧑🏾🦯➡	orang dengan tongkat warna kulit gelap-sedang menghadap kanan
+🧑🏾🦰	dewasa warna kulit gelap-sedang rambut merah
+🧑🏾🦱	dewasa warna kulit gelap-sedang rambut keriting
+🧑🏾🦲	dewasa warna kulit gelap-sedang gundul
+🧑🏾🦳	dewasa warna kulit gelap-sedang rambut putih
+🧑🏾🦼	orang dengan kursi roda bermotor warna kulit gelap-sedang
+🧑🏾🦼➡	orang dengan kursi roda bermotor warna kulit gelap-sedang menghadap kanan
+🧑🏾🦽	orang dengan kursi roda manual warna kulit gelap-sedang
+🧑🏾🦽➡	orang dengan kursi roda manual warna kulit gelap-sedang menghadap kanan
+🧑🏾🩰	penari balet warna kulit gelap-sedang
+🧑🏾🫯🧑🏻	orang bergulat warna kulit gelap-sedang warna kulit cerah
+🧑🏾🫯🧑🏼	orang bergulat warna kulit gelap-sedang warna kulit cerah-sedang
+🧑🏾🫯🧑🏽	orang bergulat warna kulit gelap-sedang warna kulit sedang
+🧑🏾🫯🧑🏿	orang bergulat warna kulit gelap-sedang warna kulit gelap
 🧑🏿	dewasa warna kulit gelap
-🧑🏿‍✈	pilot warna kulit gelap
-🧑🏿‍❤‍💋‍🧑🏻	berciuman dewasa dewasa warna kulit gelap warna kulit cerah
-🧑🏿‍❤‍💋‍🧑🏼	berciuman dewasa dewasa warna kulit gelap warna kulit cerah-sedang
-🧑🏿‍❤‍💋‍🧑🏽	berciuman dewasa dewasa warna kulit gelap warna kulit sedang
-🧑🏿‍❤‍💋‍🧑🏾	berciuman dewasa dewasa warna kulit gelap warna kulit gelap-sedang
-🧑🏿‍❤‍🧑🏻	pasangan dengan hati dewasa dewasa warna kulit gelap warna kulit cerah
-🧑🏿‍❤‍🧑🏼	pasangan dengan hati dewasa dewasa warna kulit gelap warna kulit cerah-sedang
-🧑🏿‍❤‍🧑🏽	pasangan dengan hati dewasa dewasa warna kulit gelap warna kulit sedang
-🧑🏿‍❤‍🧑🏾	pasangan dengan hati dewasa dewasa warna kulit gelap warna kulit gelap-sedang
-🧑🏿‍⚕	petugas kesehatan warna kulit gelap
-🧑🏿‍⚖	hakim warna kulit gelap
-🧑🏿‍🌾	petani warna kulit gelap
-🧑🏿‍🍳	koki warna kulit gelap
-🧑🏿‍🍼	orang menyusui bayi warna kulit gelap
-🧑🏿‍🎄	manusia sinterklas warna kulit gelap
-🧑🏿‍🎓	murid warna kulit gelap
-🧑🏿‍🎤	penyanyi warna kulit gelap
-🧑🏿‍🎨	seniman warna kulit gelap
-🧑🏿‍🏫	guru warna kulit gelap
-🧑🏿‍🏭	pekerja pabrik warna kulit gelap
-🧑🏿‍🐰‍🧑🏻	orang dengan telinga kelinci warna kulit gelap warna kulit cerah
-🧑🏿‍🐰‍🧑🏼	orang dengan telinga kelinci warna kulit gelap warna kulit cerah-sedang
-🧑🏿‍🐰‍🧑🏽	orang dengan telinga kelinci warna kulit gelap warna kulit sedang
-🧑🏿‍🐰‍🧑🏾	orang dengan telinga kelinci warna kulit gelap warna kulit gelap-sedang
-🧑🏿‍💻	ahli teknologi warna kulit gelap
-🧑🏿‍💼	pekerja kantoran warna kulit gelap
-🧑🏿‍🔧	mekanik warna kulit gelap
-🧑🏿‍🔬	ilmuwan warna kulit gelap
-🧑🏿‍🚀	astronaut warna kulit gelap
-🧑🏿‍🚒	pemadam kebakaran warna kulit gelap
-🧑🏿‍🤝‍🧑🏻	orang bergandengan warna kulit gelap warna kulit cerah
-🧑🏿‍🤝‍🧑🏼	orang bergandengan warna kulit gelap warna kulit cerah-sedang
-🧑🏿‍🤝‍🧑🏽	orang bergandengan warna kulit gelap warna kulit sedang
-🧑🏿‍🤝‍🧑🏾	orang bergandengan warna kulit gelap warna kulit gelap-sedang
-🧑🏿‍🤝‍🧑🏿	orang bergandengan warna kulit gelap
-🧑🏿‍🦯	orang dengan tongkat warna kulit gelap
-🧑🏿‍🦯‍➡	orang dengan tongkat warna kulit gelap menghadap kanan
-🧑🏿‍🦰	dewasa warna kulit gelap rambut merah
-🧑🏿‍🦱	dewasa warna kulit gelap rambut keriting
-🧑🏿‍🦲	dewasa warna kulit gelap gundul
-🧑🏿‍🦳	dewasa warna kulit gelap rambut putih
-🧑🏿‍🦼	orang dengan kursi roda bermotor warna kulit gelap
-🧑🏿‍🦼‍➡	orang dengan kursi roda bermotor warna kulit gelap menghadap kanan
-🧑🏿‍🦽	orang dengan kursi roda manual warna kulit gelap
-🧑🏿‍🦽‍➡	orang dengan kursi roda manual warna kulit gelap menghadap kanan
-🧑🏿‍🩰	penari balet warna kulit gelap
-🧑🏿‍🫯‍🧑🏻	orang bergulat warna kulit gelap warna kulit cerah
-🧑🏿‍🫯‍🧑🏼	orang bergulat warna kulit gelap warna kulit cerah-sedang
-🧑🏿‍🫯‍🧑🏽	orang bergulat warna kulit gelap warna kulit sedang
-🧑🏿‍🫯‍🧑🏾	orang bergulat warna kulit gelap warna kulit gelap-sedang
-🧑‍💻	ahli teknologi
-🧑‍💼	pekerja kantoran
-🧑‍🔧	mekanik
-🧑‍🔬	ilmuwan
-🧑‍🚀	astronaut
-🧑‍🚒	pemadam kebakaran
-🧑‍🤝‍🧑	orang bergandengan
-🧑‍🦯	orang dengan tongkat
-🧑‍🦯‍➡	orang dengan tongkat menghadap kanan
-🧑‍🦰	dewasa rambut merah
-🧑‍🦱	dewasa rambut keriting
-🧑‍🦲	dewasa gundul
-🧑‍🦳	dewasa rambut putih
-🧑‍🦼	orang dengan kursi roda bermotor
-🧑‍🦼‍➡	orang dengan kursi roda bermotor menghadap kanan
-🧑‍🦽	orang dengan kursi roda manual
-🧑‍🦽‍➡	orang dengan kursi roda manual menghadap kanan
-🧑‍🧑‍🧒	keluarga orang dewasa orang dewasa anak
-🧑‍🧑‍🧒‍🧒	keluarga orang dewasa orang dewasa anak anak
-🧑‍🧒	keluarga orang dewasa anak
-🧑‍🧒‍🧒	keluarga orang dewasa anak anak
-🧑‍🩰	penari balet
+🧑🏿✈	pilot warna kulit gelap
+🧑🏿❤💋🧑🏻	berciuman dewasa dewasa warna kulit gelap warna kulit cerah
+🧑🏿❤💋🧑🏼	berciuman dewasa dewasa warna kulit gelap warna kulit cerah-sedang
+🧑🏿❤💋🧑🏽	berciuman dewasa dewasa warna kulit gelap warna kulit sedang
+🧑🏿❤💋🧑🏾	berciuman dewasa dewasa warna kulit gelap warna kulit gelap-sedang
+🧑🏿❤🧑🏻	pasangan dengan hati dewasa dewasa warna kulit gelap warna kulit cerah
+🧑🏿❤🧑🏼	pasangan dengan hati dewasa dewasa warna kulit gelap warna kulit cerah-sedang
+🧑🏿❤🧑🏽	pasangan dengan hati dewasa dewasa warna kulit gelap warna kulit sedang
+🧑🏿❤🧑🏾	pasangan dengan hati dewasa dewasa warna kulit gelap warna kulit gelap-sedang
+🧑🏿⚕	petugas kesehatan warna kulit gelap
+🧑🏿⚖	hakim warna kulit gelap
+🧑🏿🌾	petani warna kulit gelap
+🧑🏿🍳	koki warna kulit gelap
+🧑🏿🍼	orang menyusui bayi warna kulit gelap
+🧑🏿🎄	manusia sinterklas warna kulit gelap
+🧑🏿🎓	murid warna kulit gelap
+🧑🏿🎤	penyanyi warna kulit gelap
+🧑🏿🎨	seniman warna kulit gelap
+🧑🏿🏫	guru warna kulit gelap
+🧑🏿🏭	pekerja pabrik warna kulit gelap
+🧑🏿🐰🧑🏻	orang dengan telinga kelinci warna kulit gelap warna kulit cerah
+🧑🏿🐰🧑🏼	orang dengan telinga kelinci warna kulit gelap warna kulit cerah-sedang
+🧑🏿🐰🧑🏽	orang dengan telinga kelinci warna kulit gelap warna kulit sedang
+🧑🏿🐰🧑🏾	orang dengan telinga kelinci warna kulit gelap warna kulit gelap-sedang
+🧑🏿💻	ahli teknologi warna kulit gelap
+🧑🏿💼	pekerja kantoran warna kulit gelap
+🧑🏿🔧	mekanik warna kulit gelap
+🧑🏿🔬	ilmuwan warna kulit gelap
+🧑🏿🚀	astronaut warna kulit gelap
+🧑🏿🚒	pemadam kebakaran warna kulit gelap
+🧑🏿🤝🧑🏻	orang bergandengan warna kulit gelap warna kulit cerah
+🧑🏿🤝🧑🏼	orang bergandengan warna kulit gelap warna kulit cerah-sedang
+🧑🏿🤝🧑🏽	orang bergandengan warna kulit gelap warna kulit sedang
+🧑🏿🤝🧑🏾	orang bergandengan warna kulit gelap warna kulit gelap-sedang
+🧑🏿🤝🧑🏿	orang bergandengan warna kulit gelap
+🧑🏿🦯	orang dengan tongkat warna kulit gelap
+🧑🏿🦯➡	orang dengan tongkat warna kulit gelap menghadap kanan
+🧑🏿🦰	dewasa warna kulit gelap rambut merah
+🧑🏿🦱	dewasa warna kulit gelap rambut keriting
+🧑🏿🦲	dewasa warna kulit gelap gundul
+🧑🏿🦳	dewasa warna kulit gelap rambut putih
+🧑🏿🦼	orang dengan kursi roda bermotor warna kulit gelap
+🧑🏿🦼➡	orang dengan kursi roda bermotor warna kulit gelap menghadap kanan
+🧑🏿🦽	orang dengan kursi roda manual warna kulit gelap
+🧑🏿🦽➡	orang dengan kursi roda manual warna kulit gelap menghadap kanan
+🧑🏿🩰	penari balet warna kulit gelap
+🧑🏿🫯🧑🏻	orang bergulat warna kulit gelap warna kulit cerah
+🧑🏿🫯🧑🏼	orang bergulat warna kulit gelap warna kulit cerah-sedang
+🧑🏿🫯🧑🏽	orang bergulat warna kulit gelap warna kulit sedang
+🧑🏿🫯🧑🏾	orang bergulat warna kulit gelap warna kulit gelap-sedang
+🧑💻	ahli teknologi
+🧑💼	pekerja kantoran
+🧑🔧	mekanik
+🧑🔬	ilmuwan
+🧑🚀	astronaut
+🧑🚒	pemadam kebakaran
+🧑🤝🧑	orang bergandengan
+🧑🦯	orang dengan tongkat
+🧑🦯➡	orang dengan tongkat menghadap kanan
+🧑🦰	dewasa rambut merah
+🧑🦱	dewasa rambut keriting
+🧑🦲	dewasa gundul
+🧑🦳	dewasa rambut putih
+🧑🦼	orang dengan kursi roda bermotor
+🧑🦼➡	orang dengan kursi roda bermotor menghadap kanan
+🧑🦽	orang dengan kursi roda manual
+🧑🦽➡	orang dengan kursi roda manual menghadap kanan
+🧑🧑🧒	keluarga orang dewasa orang dewasa anak
+🧑🧑🧒🧒	keluarga orang dewasa orang dewasa anak anak
+🧑🧒	keluarga orang dewasa anak
+🧑🧒🧒	keluarga orang dewasa anak anak
+🧑🩰	penari balet
 🧒	anak
 🧒🏻	anak warna kulit cerah
 🧒🏼	anak warna kulit cerah-sedang
@@ -3802,23 +3803,23 @@ $textwords
 🧓🏾	lanjut usia warna kulit gelap-sedang
 🧓🏿	lanjut usia warna kulit gelap
 🧔	orang janggut
-🧔‍♀	wanita janggut
-🧔‍♂	pria janggut
+🧔♀	wanita janggut
+🧔♂	pria janggut
 🧔🏻	orang warna kulit cerah janggut
-🧔🏻‍♀	wanita warna kulit cerah janggut
-🧔🏻‍♂	pria warna kulit cerah janggut
+🧔🏻♀	wanita warna kulit cerah janggut
+🧔🏻♂	pria warna kulit cerah janggut
 🧔🏼	orang warna kulit cerah-sedang janggut
-🧔🏼‍♀	wanita warna kulit cerah-sedang janggut
-🧔🏼‍♂	pria warna kulit cerah-sedang janggut
+🧔🏼♀	wanita warna kulit cerah-sedang janggut
+🧔🏼♂	pria warna kulit cerah-sedang janggut
 🧔🏽	orang warna kulit sedang janggut
-🧔🏽‍♀	wanita warna kulit sedang janggut
-🧔🏽‍♂	pria warna kulit sedang janggut
+🧔🏽♀	wanita warna kulit sedang janggut
+🧔🏽♂	pria warna kulit sedang janggut
 🧔🏾	orang warna kulit gelap-sedang janggut
-🧔🏾‍♀	wanita warna kulit gelap-sedang janggut
-🧔🏾‍♂	pria warna kulit gelap-sedang janggut
+🧔🏾♀	wanita warna kulit gelap-sedang janggut
+🧔🏾♂	pria warna kulit gelap-sedang janggut
 🧔🏿	orang warna kulit gelap janggut
-🧔🏿‍♀	wanita warna kulit gelap janggut
-🧔🏿‍♂	pria warna kulit gelap janggut
+🧔🏿♀	wanita warna kulit gelap janggut
+🧔🏿♂	pria warna kulit gelap janggut
 🧕	wanita dengan kerudung
 🧕🏻	wanita dengan kerudung warna kulit cerah
 🧕🏼	wanita dengan kerudung warna kulit cerah-sedang
@@ -3826,155 +3827,155 @@ $textwords
 🧕🏾	wanita dengan kerudung warna kulit gelap-sedang
 🧕🏿	wanita dengan kerudung warna kulit gelap
 🧖	orang di ruangan beruap
-🧖‍♀	wanita di ruangan beruap
-🧖‍♂	pria di ruangan beruap
+🧖♀	wanita di ruangan beruap
+🧖♂	pria di ruangan beruap
 🧖🏻	orang di ruangan beruap warna kulit cerah
-🧖🏻‍♀	wanita di ruangan beruap warna kulit cerah
-🧖🏻‍♂	pria di ruangan beruap warna kulit cerah
+🧖🏻♀	wanita di ruangan beruap warna kulit cerah
+🧖🏻♂	pria di ruangan beruap warna kulit cerah
 🧖🏼	orang di ruangan beruap warna kulit cerah-sedang
-🧖🏼‍♀	wanita di ruangan beruap warna kulit cerah-sedang
-🧖🏼‍♂	pria di ruangan beruap warna kulit cerah-sedang
+🧖🏼♀	wanita di ruangan beruap warna kulit cerah-sedang
+🧖🏼♂	pria di ruangan beruap warna kulit cerah-sedang
 🧖🏽	orang di ruangan beruap warna kulit sedang
-🧖🏽‍♀	wanita di ruangan beruap warna kulit sedang
-🧖🏽‍♂	pria di ruangan beruap warna kulit sedang
+🧖🏽♀	wanita di ruangan beruap warna kulit sedang
+🧖🏽♂	pria di ruangan beruap warna kulit sedang
 🧖🏾	orang di ruangan beruap warna kulit gelap-sedang
-🧖🏾‍♀	wanita di ruangan beruap warna kulit gelap-sedang
-🧖🏾‍♂	pria di ruangan beruap warna kulit gelap-sedang
+🧖🏾♀	wanita di ruangan beruap warna kulit gelap-sedang
+🧖🏾♂	pria di ruangan beruap warna kulit gelap-sedang
 🧖🏿	orang di ruangan beruap warna kulit gelap
-🧖🏿‍♀	wanita di ruangan beruap warna kulit gelap
-🧖🏿‍♂	pria di ruangan beruap warna kulit gelap
+🧖🏿♀	wanita di ruangan beruap warna kulit gelap
+🧖🏿♂	pria di ruangan beruap warna kulit gelap
 🧗	orang memanjat
-🧗‍♀	wanita memanjat
-🧗‍♂	pria memanjat
+🧗♀	wanita memanjat
+🧗♂	pria memanjat
 🧗🏻	orang memanjat warna kulit cerah
-🧗🏻‍♀	wanita memanjat warna kulit cerah
-🧗🏻‍♂	pria memanjat warna kulit cerah
+🧗🏻♀	wanita memanjat warna kulit cerah
+🧗🏻♂	pria memanjat warna kulit cerah
 🧗🏼	orang memanjat warna kulit cerah-sedang
-🧗🏼‍♀	wanita memanjat warna kulit cerah-sedang
-🧗🏼‍♂	pria memanjat warna kulit cerah-sedang
+🧗🏼♀	wanita memanjat warna kulit cerah-sedang
+🧗🏼♂	pria memanjat warna kulit cerah-sedang
 🧗🏽	orang memanjat warna kulit sedang
-🧗🏽‍♀	wanita memanjat warna kulit sedang
-🧗🏽‍♂	pria memanjat warna kulit sedang
+🧗🏽♀	wanita memanjat warna kulit sedang
+🧗🏽♂	pria memanjat warna kulit sedang
 🧗🏾	orang memanjat warna kulit gelap-sedang
-🧗🏾‍♀	wanita memanjat warna kulit gelap-sedang
-🧗🏾‍♂	pria memanjat warna kulit gelap-sedang
+🧗🏾♀	wanita memanjat warna kulit gelap-sedang
+🧗🏾♂	pria memanjat warna kulit gelap-sedang
 🧗🏿	orang memanjat warna kulit gelap
-🧗🏿‍♀	wanita memanjat warna kulit gelap
-🧗🏿‍♂	pria memanjat warna kulit gelap
+🧗🏿♀	wanita memanjat warna kulit gelap
+🧗🏿♂	pria memanjat warna kulit gelap
 🧘	orang dalam posisi teratai
-🧘‍♀	wanita dalam posisi teratai
-🧘‍♂	pria dalam posisi teratai
+🧘♀	wanita dalam posisi teratai
+🧘♂	pria dalam posisi teratai
 🧘🏻	orang dalam posisi teratai warna kulit cerah
-🧘🏻‍♀	wanita dalam posisi teratai warna kulit cerah
-🧘🏻‍♂	pria dalam posisi teratai warna kulit cerah
+🧘🏻♀	wanita dalam posisi teratai warna kulit cerah
+🧘🏻♂	pria dalam posisi teratai warna kulit cerah
 🧘🏼	orang dalam posisi teratai warna kulit cerah-sedang
-🧘🏼‍♀	wanita dalam posisi teratai warna kulit cerah-sedang
-🧘🏼‍♂	pria dalam posisi teratai warna kulit cerah-sedang
+🧘🏼♀	wanita dalam posisi teratai warna kulit cerah-sedang
+🧘🏼♂	pria dalam posisi teratai warna kulit cerah-sedang
 🧘🏽	orang dalam posisi teratai warna kulit sedang
-🧘🏽‍♀	wanita dalam posisi teratai warna kulit sedang
-🧘🏽‍♂	pria dalam posisi teratai warna kulit sedang
+🧘🏽♀	wanita dalam posisi teratai warna kulit sedang
+🧘🏽♂	pria dalam posisi teratai warna kulit sedang
 🧘🏾	orang dalam posisi teratai warna kulit gelap-sedang
-🧘🏾‍♀	wanita dalam posisi teratai warna kulit gelap-sedang
-🧘🏾‍♂	pria dalam posisi teratai warna kulit gelap-sedang
+🧘🏾♀	wanita dalam posisi teratai warna kulit gelap-sedang
+🧘🏾♂	pria dalam posisi teratai warna kulit gelap-sedang
 🧘🏿	orang dalam posisi teratai warna kulit gelap
-🧘🏿‍♀	wanita dalam posisi teratai warna kulit gelap
-🧘🏿‍♂	pria dalam posisi teratai warna kulit gelap
+🧘🏿♀	wanita dalam posisi teratai warna kulit gelap
+🧘🏿♂	pria dalam posisi teratai warna kulit gelap
 🧙	magi
-🧙‍♀	magi wanita
-🧙‍♂	magi pria
+🧙♀	magi wanita
+🧙♂	magi pria
 🧙🏻	magi warna kulit cerah
-🧙🏻‍♀	magi wanita warna kulit cerah
-🧙🏻‍♂	magi pria warna kulit cerah
+🧙🏻♀	magi wanita warna kulit cerah
+🧙🏻♂	magi pria warna kulit cerah
 🧙🏼	magi warna kulit cerah-sedang
-🧙🏼‍♀	magi wanita warna kulit cerah-sedang
-🧙🏼‍♂	magi pria warna kulit cerah-sedang
+🧙🏼♀	magi wanita warna kulit cerah-sedang
+🧙🏼♂	magi pria warna kulit cerah-sedang
 🧙🏽	magi warna kulit sedang
-🧙🏽‍♀	magi wanita warna kulit sedang
-🧙🏽‍♂	magi pria warna kulit sedang
+🧙🏽♀	magi wanita warna kulit sedang
+🧙🏽♂	magi pria warna kulit sedang
 🧙🏾	magi warna kulit gelap-sedang
-🧙🏾‍♀	magi wanita warna kulit gelap-sedang
-🧙🏾‍♂	magi pria warna kulit gelap-sedang
+🧙🏾♀	magi wanita warna kulit gelap-sedang
+🧙🏾♂	magi pria warna kulit gelap-sedang
 🧙🏿	magi warna kulit gelap
-🧙🏿‍♀	magi wanita warna kulit gelap
-🧙🏿‍♂	magi pria warna kulit gelap
+🧙🏿♀	magi wanita warna kulit gelap
+🧙🏿♂	magi pria warna kulit gelap
 🧚	peri
-🧚‍♀	peri wanita
-🧚‍♂	peri pria
+🧚♀	peri wanita
+🧚♂	peri pria
 🧚🏻	peri warna kulit cerah
-🧚🏻‍♀	peri wanita warna kulit cerah
-🧚🏻‍♂	peri pria warna kulit cerah
+🧚🏻♀	peri wanita warna kulit cerah
+🧚🏻♂	peri pria warna kulit cerah
 🧚🏼	peri warna kulit cerah-sedang
-🧚🏼‍♀	peri wanita warna kulit cerah-sedang
-🧚🏼‍♂	peri pria warna kulit cerah-sedang
+🧚🏼♀	peri wanita warna kulit cerah-sedang
+🧚🏼♂	peri pria warna kulit cerah-sedang
 🧚🏽	peri warna kulit sedang
-🧚🏽‍♀	peri wanita warna kulit sedang
-🧚🏽‍♂	peri pria warna kulit sedang
+🧚🏽♀	peri wanita warna kulit sedang
+🧚🏽♂	peri pria warna kulit sedang
 🧚🏾	peri warna kulit gelap-sedang
-🧚🏾‍♀	peri wanita warna kulit gelap-sedang
-🧚🏾‍♂	peri pria warna kulit gelap-sedang
+🧚🏾♀	peri wanita warna kulit gelap-sedang
+🧚🏾♂	peri pria warna kulit gelap-sedang
 🧚🏿	peri warna kulit gelap
-🧚🏿‍♀	peri wanita warna kulit gelap
-🧚🏿‍♂	peri pria warna kulit gelap
+🧚🏿♀	peri wanita warna kulit gelap
+🧚🏿♂	peri pria warna kulit gelap
 🧛	vampir
-🧛‍♀	vampir wanita
-🧛‍♂	vampir pria
+🧛♀	vampir wanita
+🧛♂	vampir pria
 🧛🏻	vampir warna kulit cerah
-🧛🏻‍♀	vampir wanita warna kulit cerah
-🧛🏻‍♂	vampir pria warna kulit cerah
+🧛🏻♀	vampir wanita warna kulit cerah
+🧛🏻♂	vampir pria warna kulit cerah
 🧛🏼	vampir warna kulit cerah-sedang
-🧛🏼‍♀	vampir wanita warna kulit cerah-sedang
-🧛🏼‍♂	vampir pria warna kulit cerah-sedang
+🧛🏼♀	vampir wanita warna kulit cerah-sedang
+🧛🏼♂	vampir pria warna kulit cerah-sedang
 🧛🏽	vampir warna kulit sedang
-🧛🏽‍♀	vampir wanita warna kulit sedang
-🧛🏽‍♂	vampir pria warna kulit sedang
+🧛🏽♀	vampir wanita warna kulit sedang
+🧛🏽♂	vampir pria warna kulit sedang
 🧛🏾	vampir warna kulit gelap-sedang
-🧛🏾‍♀	vampir wanita warna kulit gelap-sedang
-🧛🏾‍♂	vampir pria warna kulit gelap-sedang
+🧛🏾♀	vampir wanita warna kulit gelap-sedang
+🧛🏾♂	vampir pria warna kulit gelap-sedang
 🧛🏿	vampir warna kulit gelap
-🧛🏿‍♀	vampir wanita warna kulit gelap
-🧛🏿‍♂	vampir pria warna kulit gelap
+🧛🏿♀	vampir wanita warna kulit gelap
+🧛🏿♂	vampir pria warna kulit gelap
 🧜	orang duyung
-🧜‍♀	putri duyung
-🧜‍♂	pria duyung
+🧜♀	putri duyung
+🧜♂	pria duyung
 🧜🏻	orang duyung warna kulit cerah
-🧜🏻‍♀	putri duyung warna kulit cerah
-🧜🏻‍♂	pria duyung warna kulit cerah
+🧜🏻♀	putri duyung warna kulit cerah
+🧜🏻♂	pria duyung warna kulit cerah
 🧜🏼	orang duyung warna kulit cerah-sedang
-🧜🏼‍♀	putri duyung warna kulit cerah-sedang
-🧜🏼‍♂	pria duyung warna kulit cerah-sedang
+🧜🏼♀	putri duyung warna kulit cerah-sedang
+🧜🏼♂	pria duyung warna kulit cerah-sedang
 🧜🏽	orang duyung warna kulit sedang
-🧜🏽‍♀	putri duyung warna kulit sedang
-🧜🏽‍♂	pria duyung warna kulit sedang
+🧜🏽♀	putri duyung warna kulit sedang
+🧜🏽♂	pria duyung warna kulit sedang
 🧜🏾	orang duyung warna kulit gelap-sedang
-🧜🏾‍♀	putri duyung warna kulit gelap-sedang
-🧜🏾‍♂	pria duyung warna kulit gelap-sedang
+🧜🏾♀	putri duyung warna kulit gelap-sedang
+🧜🏾♂	pria duyung warna kulit gelap-sedang
 🧜🏿	orang duyung warna kulit gelap
-🧜🏿‍♀	putri duyung warna kulit gelap
-🧜🏿‍♂	pria duyung warna kulit gelap
+🧜🏿♀	putri duyung warna kulit gelap
+🧜🏿♂	pria duyung warna kulit gelap
 🧝	kurcaci
-🧝‍♀	kurcaci wanita
-🧝‍♂	kurcaci pria
+🧝♀	kurcaci wanita
+🧝♂	kurcaci pria
 🧝🏻	kurcaci warna kulit cerah
-🧝🏻‍♀	kurcaci wanita warna kulit cerah
-🧝🏻‍♂	kurcaci pria warna kulit cerah
+🧝🏻♀	kurcaci wanita warna kulit cerah
+🧝🏻♂	kurcaci pria warna kulit cerah
 🧝🏼	kurcaci warna kulit cerah-sedang
-🧝🏼‍♀	kurcaci wanita warna kulit cerah-sedang
-🧝🏼‍♂	kurcaci pria warna kulit cerah-sedang
+🧝🏼♀	kurcaci wanita warna kulit cerah-sedang
+🧝🏼♂	kurcaci pria warna kulit cerah-sedang
 🧝🏽	kurcaci warna kulit sedang
-🧝🏽‍♀	kurcaci wanita warna kulit sedang
-🧝🏽‍♂	kurcaci pria warna kulit sedang
+🧝🏽♀	kurcaci wanita warna kulit sedang
+🧝🏽♂	kurcaci pria warna kulit sedang
 🧝🏾	kurcaci warna kulit gelap-sedang
-🧝🏾‍♀	kurcaci wanita warna kulit gelap-sedang
-🧝🏾‍♂	kurcaci pria warna kulit gelap-sedang
+🧝🏾♀	kurcaci wanita warna kulit gelap-sedang
+🧝🏾♂	kurcaci pria warna kulit gelap-sedang
 🧝🏿	kurcaci warna kulit gelap
-🧝🏿‍♀	kurcaci wanita warna kulit gelap
-🧝🏿‍♂	kurcaci pria warna kulit gelap
+🧝🏿♀	kurcaci wanita warna kulit gelap
+🧝🏿♂	kurcaci pria warna kulit gelap
 🧞	jin
-🧞‍♀	jin wanita
-🧞‍♂	jin pria
+🧞♀	jin wanita
+🧞♂	jin pria
 🧟	zombi
-🧟‍♀	zombi wanita
-🧟‍♂	zombi pria
+🧟♀	zombi wanita
+🧟♂	zombi pria
 🧠	otak
 🧡	hati oranye
 🧢	topi berlidah
@@ -4147,30 +4148,30 @@ $textwords
 🫰🏿	tangan dengan jari telunjuk dan ibu jari menyilang warna kulit gelap
 🫱	tangan menghadap kanan
 🫱🏻	tangan menghadap kanan warna kulit cerah
-🫱🏻‍🫲🏼	jabat tangan warna kulit cerah warna kulit cerah-sedang
-🫱🏻‍🫲🏽	jabat tangan warna kulit cerah warna kulit sedang
-🫱🏻‍🫲🏾	jabat tangan warna kulit cerah warna kulit gelap-sedang
-🫱🏻‍🫲🏿	jabat tangan warna kulit cerah warna kulit gelap
+🫱🏻🫲🏼	jabat tangan warna kulit cerah warna kulit cerah-sedang
+🫱🏻🫲🏽	jabat tangan warna kulit cerah warna kulit sedang
+🫱🏻🫲🏾	jabat tangan warna kulit cerah warna kulit gelap-sedang
+🫱🏻🫲🏿	jabat tangan warna kulit cerah warna kulit gelap
 🫱🏼	tangan menghadap kanan warna kulit cerah-sedang
-🫱🏼‍🫲🏻	jabat tangan warna kulit cerah-sedang warna kulit cerah
-🫱🏼‍🫲🏽	jabat tangan warna kulit cerah-sedang warna kulit sedang
-🫱🏼‍🫲🏾	jabat tangan warna kulit cerah-sedang warna kulit gelap-sedang
-🫱🏼‍🫲🏿	jabat tangan warna kulit cerah-sedang warna kulit gelap
+🫱🏼🫲🏻	jabat tangan warna kulit cerah-sedang warna kulit cerah
+🫱🏼🫲🏽	jabat tangan warna kulit cerah-sedang warna kulit sedang
+🫱🏼🫲🏾	jabat tangan warna kulit cerah-sedang warna kulit gelap-sedang
+🫱🏼🫲🏿	jabat tangan warna kulit cerah-sedang warna kulit gelap
 🫱🏽	tangan menghadap kanan warna kulit sedang
-🫱🏽‍🫲🏻	jabat tangan warna kulit sedang warna kulit cerah
-🫱🏽‍🫲🏼	jabat tangan warna kulit sedang warna kulit cerah-sedang
-🫱🏽‍🫲🏾	jabat tangan warna kulit sedang warna kulit gelap-sedang
-🫱🏽‍🫲🏿	jabat tangan warna kulit sedang warna kulit gelap
+🫱🏽🫲🏻	jabat tangan warna kulit sedang warna kulit cerah
+🫱🏽🫲🏼	jabat tangan warna kulit sedang warna kulit cerah-sedang
+🫱🏽🫲🏾	jabat tangan warna kulit sedang warna kulit gelap-sedang
+🫱🏽🫲🏿	jabat tangan warna kulit sedang warna kulit gelap
 🫱🏾	tangan menghadap kanan warna kulit gelap-sedang
-🫱🏾‍🫲🏻	jabat tangan warna kulit gelap-sedang warna kulit cerah
-🫱🏾‍🫲🏼	jabat tangan warna kulit gelap-sedang warna kulit cerah-sedang
-🫱🏾‍🫲🏽	jabat tangan warna kulit gelap-sedang warna kulit sedang
-🫱🏾‍🫲🏿	jabat tangan warna kulit gelap-sedang warna kulit gelap
+🫱🏾🫲🏻	jabat tangan warna kulit gelap-sedang warna kulit cerah
+🫱🏾🫲🏼	jabat tangan warna kulit gelap-sedang warna kulit cerah-sedang
+🫱🏾🫲🏽	jabat tangan warna kulit gelap-sedang warna kulit sedang
+🫱🏾🫲🏿	jabat tangan warna kulit gelap-sedang warna kulit gelap
 🫱🏿	tangan menghadap kanan warna kulit gelap
-🫱🏿‍🫲🏻	jabat tangan warna kulit gelap warna kulit cerah
-🫱🏿‍🫲🏼	jabat tangan warna kulit gelap warna kulit cerah-sedang
-🫱🏿‍🫲🏽	jabat tangan warna kulit gelap warna kulit sedang
-🫱🏿‍🫲🏾	jabat tangan warna kulit gelap warna kulit gelap-sedang
+🫱🏿🫲🏻	jabat tangan warna kulit gelap warna kulit cerah
+🫱🏿🫲🏼	jabat tangan warna kulit gelap warna kulit cerah-sedang
+🫱🏿🫲🏽	jabat tangan warna kulit gelap warna kulit sedang
+🫱🏿🫲🏾	jabat tangan warna kulit gelap warna kulit gelap-sedang
 🫲	tangan menghadap kiri
 🫲🏻	tangan menghadap kiri warna kulit cerah
 🫲🏼	tangan menghadap kiri warna kulit cerah-sedang

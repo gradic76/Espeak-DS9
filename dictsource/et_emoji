@@ -394,8 +394,8 @@ $textwords
 ❗	punane hüüumärk
 ❣	südamega hüüumärk
 ❤	punane süda
-❤‍🔥	leegitsev süda
-❤‍🩹	tervenev süda
+❤🔥	leegitsev süda
+❤🩹	tervenev süda
 ℗	helisalvestise autoriõigus
 ✅	märkenupp
 ✊	ülestõstetud rusikas
@@ -463,24 +463,24 @@ $textwords
 ⛹	inimene palliga
 ⛺	telk
 ⛽	tankur
-⛹‍♀	naine palliga
-⛹‍♂	mees palliga
+⛹♀	naine palliga
+⛹♂	mees palliga
 ⛹🏻	inimene palliga hele nahatoon
-⛹🏻‍♀	naine palliga hele nahatoon
-⛹🏻‍♂	mees palliga hele nahatoon
+⛹🏻♀	naine palliga hele nahatoon
+⛹🏻♂	mees palliga hele nahatoon
 ⛹🏼	inimene palliga keskmiselt hele nahatoon
-⛹🏼‍♀	naine palliga keskmiselt hele nahatoon
-⛹🏼‍♂	mees palliga keskmiselt hele nahatoon
+⛹🏼♀	naine palliga keskmiselt hele nahatoon
+⛹🏼♂	mees palliga keskmiselt hele nahatoon
 ⛹🏽	inimene palliga keskmine nahatoon
-⛹🏽‍♀	naine palliga keskmine nahatoon
-⛹🏽‍♂	mees palliga keskmine nahatoon
+⛹🏽♀	naine palliga keskmine nahatoon
+⛹🏽♂	mees palliga keskmine nahatoon
 ⛹🏾	inimene palliga keskmiselt tume nahatoon
-⛹🏾‍♀	naine palliga keskmiselt tume nahatoon
-⛹🏾‍♂	mees palliga keskmiselt tume nahatoon
+⛹🏾♀	naine palliga keskmiselt tume nahatoon
+⛹🏾♂	mees palliga keskmiselt tume nahatoon
 ⛹🏿	inimene palliga tume nahatoon
-⛹🏿‍♀	naine palliga tume nahatoon
-⛹🏿‍♂	mees palliga tume nahatoon
-⛓‍💥	katkine kett
+⛹🏿♀	naine palliga tume nahatoon
+⛹🏿♂	mees palliga tume nahatoon
+⛓💥	katkine kett
 ⭐	täht
 ⭕	seest tühi punane ringjoon
 ∞	lõpmatuse märk
@@ -844,7 +844,7 @@ $textwords
 🍂	langenud leht
 🍃	tuules lendlev leht
 🍄	seen
-🍄‍🟫	šampinjon
+🍄🟫	šampinjon
 🍅	tomat
 🍆	baklažaan
 🍇	viinamarjad
@@ -852,7 +852,7 @@ $textwords
 🍉	arbuus
 🍊	mandariin
 🍋	sidrun
-🍋‍🟩	laim
+🍋🟩	laim
 🍌	banaan
 🍍	ananass
 🍎	punane õun
@@ -978,59 +978,59 @@ $textwords
 🏂🏾	lumelaudur keskmiselt tume nahatoon
 🏂🏿	lumelaudur tume nahatoon
 🏃	jooksja
-🏃‍➡	jooksja suunaga paremale
-🏃‍♀	jooksev naine
-🏃‍♀‍➡	jooksev naine suunaga paremale
-🏃‍♂	jooksev mees
-🏃‍♂‍➡	jooksev mees suunaga paremale
+🏃➡	jooksja suunaga paremale
+🏃♀	jooksev naine
+🏃♀➡	jooksev naine suunaga paremale
+🏃♂	jooksev mees
+🏃♂➡	jooksev mees suunaga paremale
 🏃🏻	jooksja hele nahatoon
-🏃🏻‍➡	jooksja hele nahatoon suunaga paremale
-🏃🏻‍♀	jooksev naine hele nahatoon
-🏃🏻‍♀‍➡	jooksev naine hele nahatoon suunaga paremale
-🏃🏻‍♂	jooksev mees hele nahatoon
-🏃🏻‍♂‍➡	jooksev mees hele nahatoon suunaga paremale
+🏃🏻➡	jooksja hele nahatoon suunaga paremale
+🏃🏻♀	jooksev naine hele nahatoon
+🏃🏻♀➡	jooksev naine hele nahatoon suunaga paremale
+🏃🏻♂	jooksev mees hele nahatoon
+🏃🏻♂➡	jooksev mees hele nahatoon suunaga paremale
 🏃🏼	jooksja keskmiselt hele nahatoon
-🏃🏼‍➡	jooksja keskmiselt hele nahatoon suunaga paremale
-🏃🏼‍♀	jooksev naine keskmiselt hele nahatoon
-🏃🏼‍♀‍➡	jooksev naine keskmiselt hele nahatoon suunaga paremale
-🏃🏼‍♂	jooksev mees keskmiselt hele nahatoon
-🏃🏼‍♂‍➡	jooksev mees keskmiselt hele nahatoon suunaga paremale
+🏃🏼➡	jooksja keskmiselt hele nahatoon suunaga paremale
+🏃🏼♀	jooksev naine keskmiselt hele nahatoon
+🏃🏼♀➡	jooksev naine keskmiselt hele nahatoon suunaga paremale
+🏃🏼♂	jooksev mees keskmiselt hele nahatoon
+🏃🏼♂➡	jooksev mees keskmiselt hele nahatoon suunaga paremale
 🏃🏽	jooksja keskmine nahatoon
-🏃🏽‍➡	jooksja keskmine nahatoon suunaga paremale
-🏃🏽‍♀	jooksev naine keskmine nahatoon
-🏃🏽‍♀‍➡	jooksev naine keskmine nahatoon suunaga paremale
-🏃🏽‍♂	jooksev mees keskmine nahatoon
-🏃🏽‍♂‍➡	jooksev mees keskmine nahatoon suunaga paremale
+🏃🏽➡	jooksja keskmine nahatoon suunaga paremale
+🏃🏽♀	jooksev naine keskmine nahatoon
+🏃🏽♀➡	jooksev naine keskmine nahatoon suunaga paremale
+🏃🏽♂	jooksev mees keskmine nahatoon
+🏃🏽♂➡	jooksev mees keskmine nahatoon suunaga paremale
 🏃🏾	jooksja keskmiselt tume nahatoon
-🏃🏾‍➡	jooksja keskmiselt tume nahatoon suunaga paremale
-🏃🏾‍♀	jooksev naine keskmiselt tume nahatoon
-🏃🏾‍♀‍➡	jooksev naine keskmiselt tume nahatoon suunaga paremale
-🏃🏾‍♂	jooksev mees keskmiselt tume nahatoon
-🏃🏾‍♂‍➡	jooksev mees keskmiselt tume nahatoon suunaga paremale
+🏃🏾➡	jooksja keskmiselt tume nahatoon suunaga paremale
+🏃🏾♀	jooksev naine keskmiselt tume nahatoon
+🏃🏾♀➡	jooksev naine keskmiselt tume nahatoon suunaga paremale
+🏃🏾♂	jooksev mees keskmiselt tume nahatoon
+🏃🏾♂➡	jooksev mees keskmiselt tume nahatoon suunaga paremale
 🏃🏿	jooksja tume nahatoon
-🏃🏿‍➡	jooksja tume nahatoon suunaga paremale
-🏃🏿‍♀	jooksev naine tume nahatoon
-🏃🏿‍♀‍➡	jooksev naine tume nahatoon suunaga paremale
-🏃🏿‍♂	jooksev mees tume nahatoon
-🏃🏿‍♂‍➡	jooksev mees tume nahatoon suunaga paremale
+🏃🏿➡	jooksja tume nahatoon suunaga paremale
+🏃🏿♀	jooksev naine tume nahatoon
+🏃🏿♀➡	jooksev naine tume nahatoon suunaga paremale
+🏃🏿♂	jooksev mees tume nahatoon
+🏃🏿♂➡	jooksev mees tume nahatoon suunaga paremale
 🏄	surfar
-🏄‍♀	naissurfar
-🏄‍♂	meessurfar
+🏄♀	naissurfar
+🏄♂	meessurfar
 🏄🏻	surfar hele nahatoon
-🏄🏻‍♀	naissurfar hele nahatoon
-🏄🏻‍♂	meessurfar hele nahatoon
+🏄🏻♀	naissurfar hele nahatoon
+🏄🏻♂	meessurfar hele nahatoon
 🏄🏼	surfar keskmiselt hele nahatoon
-🏄🏼‍♀	naissurfar keskmiselt hele nahatoon
-🏄🏼‍♂	meessurfar keskmiselt hele nahatoon
+🏄🏼♀	naissurfar keskmiselt hele nahatoon
+🏄🏼♂	meessurfar keskmiselt hele nahatoon
 🏄🏽	surfar keskmine nahatoon
-🏄🏽‍♀	naissurfar keskmine nahatoon
-🏄🏽‍♂	meessurfar keskmine nahatoon
+🏄🏽♀	naissurfar keskmine nahatoon
+🏄🏽♂	meessurfar keskmine nahatoon
 🏄🏾	surfar keskmiselt tume nahatoon
-🏄🏾‍♀	naissurfar keskmiselt tume nahatoon
-🏄🏾‍♂	meessurfar keskmiselt tume nahatoon
+🏄🏾♀	naissurfar keskmiselt tume nahatoon
+🏄🏾♂	meessurfar keskmiselt tume nahatoon
 🏄🏿	surfar tume nahatoon
-🏄🏿‍♀	naissurfar tume nahatoon
-🏄🏿‍♂	meessurfar tume nahatoon
+🏄🏿♀	naissurfar tume nahatoon
+🏄🏿♂	meessurfar tume nahatoon
 🏅	medal
 🏆	karikas
 🏇	hobuste võiduajamine
@@ -1042,59 +1042,59 @@ $textwords
 🏈	Ameerika jalgpall
 🏉	ragbipall
 🏊	ujuja
-🏊‍♀	naisujuja
-🏊‍♂	meesujuja
+🏊♀	naisujuja
+🏊♂	meesujuja
 🏊🏻	ujuja hele nahatoon
-🏊🏻‍♀	naisujuja hele nahatoon
-🏊🏻‍♂	meesujuja hele nahatoon
+🏊🏻♀	naisujuja hele nahatoon
+🏊🏻♂	meesujuja hele nahatoon
 🏊🏼	ujuja keskmiselt hele nahatoon
-🏊🏼‍♀	naisujuja keskmiselt hele nahatoon
-🏊🏼‍♂	meesujuja keskmiselt hele nahatoon
+🏊🏼♀	naisujuja keskmiselt hele nahatoon
+🏊🏼♂	meesujuja keskmiselt hele nahatoon
 🏊🏽	ujuja keskmine nahatoon
-🏊🏽‍♀	naisujuja keskmine nahatoon
-🏊🏽‍♂	meesujuja keskmine nahatoon
+🏊🏽♀	naisujuja keskmine nahatoon
+🏊🏽♂	meesujuja keskmine nahatoon
 🏊🏾	ujuja keskmiselt tume nahatoon
-🏊🏾‍♀	naisujuja keskmiselt tume nahatoon
-🏊🏾‍♂	meesujuja keskmiselt tume nahatoon
+🏊🏾♀	naisujuja keskmiselt tume nahatoon
+🏊🏾♂	meesujuja keskmiselt tume nahatoon
 🏊🏿	ujuja tume nahatoon
-🏊🏿‍♀	naisujuja tume nahatoon
-🏊🏿‍♂	meesujuja tume nahatoon
+🏊🏿♀	naisujuja tume nahatoon
+🏊🏿♂	meesujuja tume nahatoon
 🏋	jõutõstja
-🏋‍♀	naisjõutõstja
-🏋‍♂	meesjõutõstja
+🏋♀	naisjõutõstja
+🏋♂	meesjõutõstja
 🏋🏻	jõutõstja hele nahatoon
-🏋🏻‍♀	naisjõutõstja hele nahatoon
-🏋🏻‍♂	meesjõutõstja hele nahatoon
+🏋🏻♀	naisjõutõstja hele nahatoon
+🏋🏻♂	meesjõutõstja hele nahatoon
 🏋🏼	jõutõstja keskmiselt hele nahatoon
-🏋🏼‍♀	naisjõutõstja keskmiselt hele nahatoon
-🏋🏼‍♂	meesjõutõstja keskmiselt hele nahatoon
+🏋🏼♀	naisjõutõstja keskmiselt hele nahatoon
+🏋🏼♂	meesjõutõstja keskmiselt hele nahatoon
 🏋🏽	jõutõstja keskmine nahatoon
-🏋🏽‍♀	naisjõutõstja keskmine nahatoon
-🏋🏽‍♂	meesjõutõstja keskmine nahatoon
+🏋🏽♀	naisjõutõstja keskmine nahatoon
+🏋🏽♂	meesjõutõstja keskmine nahatoon
 🏋🏾	jõutõstja keskmiselt tume nahatoon
-🏋🏾‍♀	naisjõutõstja keskmiselt tume nahatoon
-🏋🏾‍♂	meesjõutõstja keskmiselt tume nahatoon
+🏋🏾♀	naisjõutõstja keskmiselt tume nahatoon
+🏋🏾♂	meesjõutõstja keskmiselt tume nahatoon
 🏋🏿	jõutõstja tume nahatoon
-🏋🏿‍♀	naisjõutõstja tume nahatoon
-🏋🏿‍♂	meesjõutõstja tume nahatoon
+🏋🏿♀	naisjõutõstja tume nahatoon
+🏋🏿♂	meesjõutõstja tume nahatoon
 🏌	golfimängija
-🏌‍♀	golfi mängiv naine
-🏌‍♂	golfi mängiv mees
+🏌♀	golfi mängiv naine
+🏌♂	golfi mängiv mees
 🏌🏻	golfimängija hele nahatoon
-🏌🏻‍♀	golfi mängiv naine hele nahatoon
-🏌🏻‍♂	golfi mängiv mees hele nahatoon
+🏌🏻♀	golfi mängiv naine hele nahatoon
+🏌🏻♂	golfi mängiv mees hele nahatoon
 🏌🏼	golfimängija keskmiselt hele nahatoon
-🏌🏼‍♀	golfi mängiv naine keskmiselt hele nahatoon
-🏌🏼‍♂	golfi mängiv mees keskmiselt hele nahatoon
+🏌🏼♀	golfi mängiv naine keskmiselt hele nahatoon
+🏌🏼♂	golfi mängiv mees keskmiselt hele nahatoon
 🏌🏽	golfimängija keskmine nahatoon
-🏌🏽‍♀	golfi mängiv naine keskmine nahatoon
-🏌🏽‍♂	golfi mängiv mees keskmine nahatoon
+🏌🏽♀	golfi mängiv naine keskmine nahatoon
+🏌🏽♂	golfi mängiv mees keskmine nahatoon
 🏌🏾	golfimängija keskmiselt tume nahatoon
-🏌🏾‍♀	golfi mängiv naine keskmiselt tume nahatoon
-🏌🏾‍♂	golfi mängiv mees keskmiselt tume nahatoon
+🏌🏾♀	golfi mängiv naine keskmiselt tume nahatoon
+🏌🏾♂	golfi mängiv mees keskmiselt tume nahatoon
 🏌🏿	golfimängija tume nahatoon
-🏌🏿‍♀	golfi mängiv naine tume nahatoon
-🏌🏿‍♂	golfi mängiv mees tume nahatoon
+🏌🏿♀	golfi mängiv naine tume nahatoon
+🏌🏿♂	golfi mängiv mees tume nahatoon
 🏍	mootorratas
 🏎	võidusõiduauto
 🏏	kriket
@@ -1132,10 +1132,10 @@ $textwords
 🏯	Jaapani loss
 🏰	loss
 🏳	valge lipp
-🏳‍⚧	transsoolisuse lipp
-🏳‍🌈	vikerkaarelipp
+🏳⚧	transsoolisuse lipp
+🏳🌈	vikerkaarelipp
 🏴	must lipp
-🏴‍☠	piraadilipp
+🏴☠	piraadilipp
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	lipp Inglismaa
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	lipp Šotimaa
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	lipp Wales
@@ -1153,7 +1153,7 @@ $textwords
 🐆	leopard
 🐇	jänes
 🐈	kass
-🐈‍⬛	must kass
+🐈⬛	must kass
 🐉	draakon
 🐊	krokodill
 🐋	vaal
@@ -1167,7 +1167,7 @@ $textwords
 🐓	kukk
 🐔	kana
 🐕	koer
-🐕‍🦺	teenistuskoer
+🐕🦺	teenistuskoer
 🐖	siga
 🐗	metssiga
 🐘	elevant
@@ -1185,8 +1185,8 @@ $textwords
 🐤	väike tibu
 🐥	väike tibu eestvaates
 🐦	lind
-🐦‍⬛	must lind
-🐦‍🔥	fööniks
+🐦⬛	must lind
+🐦🔥	fööniks
 🐧	pingviin
 🐨	koaala
 🐩	puudel
@@ -1208,14 +1208,14 @@ $textwords
 🐹	hamster
 🐺	hunt
 🐻	karu
-🐻‍❄	jääkaru
+🐻❄	jääkaru
 🐼	panda
 🐽	sea kärss
 🐾	käpajäljed
 🐿	vöötorav
 👀	silmad
 👁	silm
-👁‍🗨	silm jutumullis
+👁🗨	silm jutumullis
 👂	kõrv
 👂🏻	kõrv hele nahatoon
 👂🏼	kõrv keskmiselt hele nahatoon
@@ -1330,662 +1330,662 @@ $textwords
 👧🏾	tüdruk keskmiselt tume nahatoon
 👧🏿	tüdruk tume nahatoon
 👨	mees
-👨‍✈	meespiloot
-👨‍❤‍👨	paarike südamega mees mees
-👨‍❤‍💋‍👨	musi mees mees
-👨‍⚕	meesarst
-👨‍⚖	meeskohtunik
-👨‍🌾	meesfarmer
-👨‍🍳	meeskokk
-👨‍🍼	beebit toitev mees
-👨‍🎓	meesõpilane
-👨‍🎤	meeslaulja
-👨‍🎨	meeskunstnik
-👨‍🏫	meesõpetaja
-👨‍🏭	meessoost tehasetööline
+👨✈	meespiloot
+👨❤👨	paarike südamega mees mees
+👨❤💋👨	musi mees mees
+👨⚕	meesarst
+👨⚖	meeskohtunik
+👨🌾	meesfarmer
+👨🍳	meeskokk
+👨🍼	beebit toitev mees
+👨🎓	meesõpilane
+👨🎤	meeslaulja
+👨🎨	meeskunstnik
+👨🏫	meesõpetaja
+👨🏭	meessoost tehasetööline
 👨🏻	mees hele nahatoon
-👨🏻‍✈	meespiloot hele nahatoon
-👨🏻‍❤‍👨🏻	paarike südamega mees mees hele nahatoon
-👨🏻‍❤‍👨🏼	paarike südamega mees mees hele nahatoon keskmiselt hele nahatoon
-👨🏻‍❤‍👨🏽	paarike südamega mees mees hele nahatoon keskmine nahatoon
-👨🏻‍❤‍👨🏾	paarike südamega mees mees hele nahatoon keskmiselt tume nahatoon
-👨🏻‍❤‍👨🏿	paarike südamega mees mees hele nahatoon tume nahatoon
-👨🏻‍❤‍💋‍👨🏻	musi mees mees hele nahatoon
-👨🏻‍❤‍💋‍👨🏼	musi mees mees hele nahatoon keskmiselt hele nahatoon
-👨🏻‍❤‍💋‍👨🏽	musi mees mees hele nahatoon keskmine nahatoon
-👨🏻‍❤‍💋‍👨🏾	musi mees mees hele nahatoon keskmiselt tume nahatoon
-👨🏻‍❤‍💋‍👨🏿	musi mees mees hele nahatoon tume nahatoon
-👨🏻‍⚕	meesarst hele nahatoon
-👨🏻‍⚖	meeskohtunik hele nahatoon
-👨🏻‍🌾	meesfarmer hele nahatoon
-👨🏻‍🍳	meeskokk hele nahatoon
-👨🏻‍🍼	beebit toitev mees hele nahatoon
-👨🏻‍🎓	meesõpilane hele nahatoon
-👨🏻‍🎤	meeslaulja hele nahatoon
-👨🏻‍🎨	meeskunstnik hele nahatoon
-👨🏻‍🏫	meesõpetaja hele nahatoon
-👨🏻‍🏭	meessoost tehasetööline hele nahatoon
-👨🏻‍🐰‍👨🏼	pidutsevad jänesekõrvadega mehed hele nahatoon keskmiselt hele nahatoon
-👨🏻‍🐰‍👨🏽	pidutsevad jänesekõrvadega mehed hele nahatoon keskmine nahatoon
-👨🏻‍🐰‍👨🏾	pidutsevad jänesekõrvadega mehed hele nahatoon keskmiselt tume nahatoon
-👨🏻‍🐰‍👨🏿	pidutsevad jänesekõrvadega mehed hele nahatoon tume nahatoon
-👨🏻‍💻	meesprogrammeerija hele nahatoon
-👨🏻‍💼	meeskontoritöötaja hele nahatoon
-👨🏻‍🔧	meesmehaanik hele nahatoon
-👨🏻‍🔬	meesteadlane hele nahatoon
-👨🏻‍🚀	meesastronaut hele nahatoon
-👨🏻‍🚒	meestuletõrjuja hele nahatoon
-👨🏻‍🤝‍👨🏼	käest kinni hoidvad mehed hele nahatoon keskmiselt hele nahatoon
-👨🏻‍🤝‍👨🏽	käest kinni hoidvad mehed hele nahatoon keskmine nahatoon
-👨🏻‍🤝‍👨🏾	käest kinni hoidvad mehed hele nahatoon keskmiselt tume nahatoon
-👨🏻‍🤝‍👨🏿	käest kinni hoidvad mehed hele nahatoon tume nahatoon
-👨🏻‍🦯	valge kepiga mees hele nahatoon
-👨🏻‍🦯‍➡	valge kepiga mees hele nahatoon suunaga paremale
-👨🏻‍🦰	mees hele nahatoon punased juuksed
-👨🏻‍🦱	mees hele nahatoon lokkis juuksed
-👨🏻‍🦲	mees hele nahatoon kiilaspea
-👨🏻‍🦳	mees hele nahatoon heledad juuksed
-👨🏻‍🦼	elektriratastoolis olev mees hele nahatoon
-👨🏻‍🦼‍➡	elektriratastoolis olev mees hele nahatoon suunaga paremale
-👨🏻‍🦽	manuaalratastoolis olev mees hele nahatoon
-👨🏻‍🦽‍➡	manuaalratastoolis olev mees hele nahatoon suunaga paremale
-👨🏻‍🫯‍👨🏼	maadlevad mehed hele nahatoon keskmiselt hele nahatoon
-👨🏻‍🫯‍👨🏽	maadlevad mehed hele nahatoon keskmine nahatoon
-👨🏻‍🫯‍👨🏾	maadlevad mehed hele nahatoon keskmiselt tume nahatoon
-👨🏻‍🫯‍👨🏿	maadlevad mehed hele nahatoon tume nahatoon
+👨🏻✈	meespiloot hele nahatoon
+👨🏻❤👨🏻	paarike südamega mees mees hele nahatoon
+👨🏻❤👨🏼	paarike südamega mees mees hele nahatoon keskmiselt hele nahatoon
+👨🏻❤👨🏽	paarike südamega mees mees hele nahatoon keskmine nahatoon
+👨🏻❤👨🏾	paarike südamega mees mees hele nahatoon keskmiselt tume nahatoon
+👨🏻❤👨🏿	paarike südamega mees mees hele nahatoon tume nahatoon
+👨🏻❤💋👨🏻	musi mees mees hele nahatoon
+👨🏻❤💋👨🏼	musi mees mees hele nahatoon keskmiselt hele nahatoon
+👨🏻❤💋👨🏽	musi mees mees hele nahatoon keskmine nahatoon
+👨🏻❤💋👨🏾	musi mees mees hele nahatoon keskmiselt tume nahatoon
+👨🏻❤💋👨🏿	musi mees mees hele nahatoon tume nahatoon
+👨🏻⚕	meesarst hele nahatoon
+👨🏻⚖	meeskohtunik hele nahatoon
+👨🏻🌾	meesfarmer hele nahatoon
+👨🏻🍳	meeskokk hele nahatoon
+👨🏻🍼	beebit toitev mees hele nahatoon
+👨🏻🎓	meesõpilane hele nahatoon
+👨🏻🎤	meeslaulja hele nahatoon
+👨🏻🎨	meeskunstnik hele nahatoon
+👨🏻🏫	meesõpetaja hele nahatoon
+👨🏻🏭	meessoost tehasetööline hele nahatoon
+👨🏻🐰👨🏼	pidutsevad jänesekõrvadega mehed hele nahatoon keskmiselt hele nahatoon
+👨🏻🐰👨🏽	pidutsevad jänesekõrvadega mehed hele nahatoon keskmine nahatoon
+👨🏻🐰👨🏾	pidutsevad jänesekõrvadega mehed hele nahatoon keskmiselt tume nahatoon
+👨🏻🐰👨🏿	pidutsevad jänesekõrvadega mehed hele nahatoon tume nahatoon
+👨🏻💻	meesprogrammeerija hele nahatoon
+👨🏻💼	meeskontoritöötaja hele nahatoon
+👨🏻🔧	meesmehaanik hele nahatoon
+👨🏻🔬	meesteadlane hele nahatoon
+👨🏻🚀	meesastronaut hele nahatoon
+👨🏻🚒	meestuletõrjuja hele nahatoon
+👨🏻🤝👨🏼	käest kinni hoidvad mehed hele nahatoon keskmiselt hele nahatoon
+👨🏻🤝👨🏽	käest kinni hoidvad mehed hele nahatoon keskmine nahatoon
+👨🏻🤝👨🏾	käest kinni hoidvad mehed hele nahatoon keskmiselt tume nahatoon
+👨🏻🤝👨🏿	käest kinni hoidvad mehed hele nahatoon tume nahatoon
+👨🏻🦯	valge kepiga mees hele nahatoon
+👨🏻🦯➡	valge kepiga mees hele nahatoon suunaga paremale
+👨🏻🦰	mees hele nahatoon punased juuksed
+👨🏻🦱	mees hele nahatoon lokkis juuksed
+👨🏻🦲	mees hele nahatoon kiilaspea
+👨🏻🦳	mees hele nahatoon heledad juuksed
+👨🏻🦼	elektriratastoolis olev mees hele nahatoon
+👨🏻🦼➡	elektriratastoolis olev mees hele nahatoon suunaga paremale
+👨🏻🦽	manuaalratastoolis olev mees hele nahatoon
+👨🏻🦽➡	manuaalratastoolis olev mees hele nahatoon suunaga paremale
+👨🏻🫯👨🏼	maadlevad mehed hele nahatoon keskmiselt hele nahatoon
+👨🏻🫯👨🏽	maadlevad mehed hele nahatoon keskmine nahatoon
+👨🏻🫯👨🏾	maadlevad mehed hele nahatoon keskmiselt tume nahatoon
+👨🏻🫯👨🏿	maadlevad mehed hele nahatoon tume nahatoon
 👨🏼	mees keskmiselt hele nahatoon
-👨🏼‍✈	meespiloot keskmiselt hele nahatoon
-👨🏼‍❤‍👨🏻	paarike südamega mees mees keskmiselt hele nahatoon hele nahatoon
-👨🏼‍❤‍👨🏼	paarike südamega mees mees keskmiselt hele nahatoon
-👨🏼‍❤‍👨🏽	paarike südamega mees mees keskmiselt hele nahatoon keskmine nahatoon
-👨🏼‍❤‍👨🏾	paarike südamega mees mees keskmiselt hele nahatoon keskmiselt tume nahatoon
-👨🏼‍❤‍👨🏿	paarike südamega mees mees keskmiselt hele nahatoon tume nahatoon
-👨🏼‍❤‍💋‍👨🏻	musi mees mees keskmiselt hele nahatoon hele nahatoon
-👨🏼‍❤‍💋‍👨🏼	musi mees mees keskmiselt hele nahatoon
-👨🏼‍❤‍💋‍👨🏽	musi mees mees keskmiselt hele nahatoon keskmine nahatoon
-👨🏼‍❤‍💋‍👨🏾	musi mees mees keskmiselt hele nahatoon keskmiselt tume nahatoon
-👨🏼‍❤‍💋‍👨🏿	musi mees mees keskmiselt hele nahatoon tume nahatoon
-👨🏼‍⚕	meesarst keskmiselt hele nahatoon
-👨🏼‍⚖	meeskohtunik keskmiselt hele nahatoon
-👨🏼‍🌾	meesfarmer keskmiselt hele nahatoon
-👨🏼‍🍳	meeskokk keskmiselt hele nahatoon
-👨🏼‍🍼	beebit toitev mees keskmiselt hele nahatoon
-👨🏼‍🎓	meesõpilane keskmiselt hele nahatoon
-👨🏼‍🎤	meeslaulja keskmiselt hele nahatoon
-👨🏼‍🎨	meeskunstnik keskmiselt hele nahatoon
-👨🏼‍🏫	meesõpetaja keskmiselt hele nahatoon
-👨🏼‍🏭	meessoost tehasetööline keskmiselt hele nahatoon
-👨🏼‍🐰‍👨🏻	pidutsevad jänesekõrvadega mehed keskmiselt hele nahatoon hele nahatoon
-👨🏼‍🐰‍👨🏽	pidutsevad jänesekõrvadega mehed keskmiselt hele nahatoon keskmine nahatoon
-👨🏼‍🐰‍👨🏾	pidutsevad jänesekõrvadega mehed keskmiselt hele nahatoon keskmiselt tume nahatoon
-👨🏼‍🐰‍👨🏿	pidutsevad jänesekõrvadega mehed keskmiselt hele nahatoon tume nahatoon
-👨🏼‍💻	meesprogrammeerija keskmiselt hele nahatoon
-👨🏼‍💼	meeskontoritöötaja keskmiselt hele nahatoon
-👨🏼‍🔧	meesmehaanik keskmiselt hele nahatoon
-👨🏼‍🔬	meesteadlane keskmiselt hele nahatoon
-👨🏼‍🚀	meesastronaut keskmiselt hele nahatoon
-👨🏼‍🚒	meestuletõrjuja keskmiselt hele nahatoon
-👨🏼‍🤝‍👨🏻	käest kinni hoidvad mehed keskmiselt hele nahatoon hele nahatoon
-👨🏼‍🤝‍👨🏽	käest kinni hoidvad mehed keskmiselt hele nahatoon keskmine nahatoon
-👨🏼‍🤝‍👨🏾	käest kinni hoidvad mehed keskmiselt hele nahatoon keskmiselt tume nahatoon
-👨🏼‍🤝‍👨🏿	käest kinni hoidvad mehed keskmiselt hele nahatoon tume nahatoon
-👨🏼‍🦯	valge kepiga mees keskmiselt hele nahatoon
-👨🏼‍🦯‍➡	valge kepiga mees keskmiselt hele nahatoon suunaga paremale
-👨🏼‍🦰	mees keskmiselt hele nahatoon punased juuksed
-👨🏼‍🦱	mees keskmiselt hele nahatoon lokkis juuksed
-👨🏼‍🦲	mees keskmiselt hele nahatoon kiilaspea
-👨🏼‍🦳	mees keskmiselt hele nahatoon heledad juuksed
-👨🏼‍🦼	elektriratastoolis olev mees keskmiselt hele nahatoon
-👨🏼‍🦼‍➡	elektriratastoolis olev mees keskmiselt hele nahatoon suunaga paremale
-👨🏼‍🦽	manuaalratastoolis olev mees keskmiselt hele nahatoon
-👨🏼‍🦽‍➡	manuaalratastoolis olev mees keskmiselt hele nahatoon suunaga paremale
-👨🏼‍🫯‍👨🏻	maadlevad mehed keskmiselt hele nahatoon hele nahatoon
-👨🏼‍🫯‍👨🏽	maadlevad mehed keskmiselt hele nahatoon keskmine nahatoon
-👨🏼‍🫯‍👨🏾	maadlevad mehed keskmiselt hele nahatoon keskmiselt tume nahatoon
-👨🏼‍🫯‍👨🏿	maadlevad mehed keskmiselt hele nahatoon tume nahatoon
+👨🏼✈	meespiloot keskmiselt hele nahatoon
+👨🏼❤👨🏻	paarike südamega mees mees keskmiselt hele nahatoon hele nahatoon
+👨🏼❤👨🏼	paarike südamega mees mees keskmiselt hele nahatoon
+👨🏼❤👨🏽	paarike südamega mees mees keskmiselt hele nahatoon keskmine nahatoon
+👨🏼❤👨🏾	paarike südamega mees mees keskmiselt hele nahatoon keskmiselt tume nahatoon
+👨🏼❤👨🏿	paarike südamega mees mees keskmiselt hele nahatoon tume nahatoon
+👨🏼❤💋👨🏻	musi mees mees keskmiselt hele nahatoon hele nahatoon
+👨🏼❤💋👨🏼	musi mees mees keskmiselt hele nahatoon
+👨🏼❤💋👨🏽	musi mees mees keskmiselt hele nahatoon keskmine nahatoon
+👨🏼❤💋👨🏾	musi mees mees keskmiselt hele nahatoon keskmiselt tume nahatoon
+👨🏼❤💋👨🏿	musi mees mees keskmiselt hele nahatoon tume nahatoon
+👨🏼⚕	meesarst keskmiselt hele nahatoon
+👨🏼⚖	meeskohtunik keskmiselt hele nahatoon
+👨🏼🌾	meesfarmer keskmiselt hele nahatoon
+👨🏼🍳	meeskokk keskmiselt hele nahatoon
+👨🏼🍼	beebit toitev mees keskmiselt hele nahatoon
+👨🏼🎓	meesõpilane keskmiselt hele nahatoon
+👨🏼🎤	meeslaulja keskmiselt hele nahatoon
+👨🏼🎨	meeskunstnik keskmiselt hele nahatoon
+👨🏼🏫	meesõpetaja keskmiselt hele nahatoon
+👨🏼🏭	meessoost tehasetööline keskmiselt hele nahatoon
+👨🏼🐰👨🏻	pidutsevad jänesekõrvadega mehed keskmiselt hele nahatoon hele nahatoon
+👨🏼🐰👨🏽	pidutsevad jänesekõrvadega mehed keskmiselt hele nahatoon keskmine nahatoon
+👨🏼🐰👨🏾	pidutsevad jänesekõrvadega mehed keskmiselt hele nahatoon keskmiselt tume nahatoon
+👨🏼🐰👨🏿	pidutsevad jänesekõrvadega mehed keskmiselt hele nahatoon tume nahatoon
+👨🏼💻	meesprogrammeerija keskmiselt hele nahatoon
+👨🏼💼	meeskontoritöötaja keskmiselt hele nahatoon
+👨🏼🔧	meesmehaanik keskmiselt hele nahatoon
+👨🏼🔬	meesteadlane keskmiselt hele nahatoon
+👨🏼🚀	meesastronaut keskmiselt hele nahatoon
+👨🏼🚒	meestuletõrjuja keskmiselt hele nahatoon
+👨🏼🤝👨🏻	käest kinni hoidvad mehed keskmiselt hele nahatoon hele nahatoon
+👨🏼🤝👨🏽	käest kinni hoidvad mehed keskmiselt hele nahatoon keskmine nahatoon
+👨🏼🤝👨🏾	käest kinni hoidvad mehed keskmiselt hele nahatoon keskmiselt tume nahatoon
+👨🏼🤝👨🏿	käest kinni hoidvad mehed keskmiselt hele nahatoon tume nahatoon
+👨🏼🦯	valge kepiga mees keskmiselt hele nahatoon
+👨🏼🦯➡	valge kepiga mees keskmiselt hele nahatoon suunaga paremale
+👨🏼🦰	mees keskmiselt hele nahatoon punased juuksed
+👨🏼🦱	mees keskmiselt hele nahatoon lokkis juuksed
+👨🏼🦲	mees keskmiselt hele nahatoon kiilaspea
+👨🏼🦳	mees keskmiselt hele nahatoon heledad juuksed
+👨🏼🦼	elektriratastoolis olev mees keskmiselt hele nahatoon
+👨🏼🦼➡	elektriratastoolis olev mees keskmiselt hele nahatoon suunaga paremale
+👨🏼🦽	manuaalratastoolis olev mees keskmiselt hele nahatoon
+👨🏼🦽➡	manuaalratastoolis olev mees keskmiselt hele nahatoon suunaga paremale
+👨🏼🫯👨🏻	maadlevad mehed keskmiselt hele nahatoon hele nahatoon
+👨🏼🫯👨🏽	maadlevad mehed keskmiselt hele nahatoon keskmine nahatoon
+👨🏼🫯👨🏾	maadlevad mehed keskmiselt hele nahatoon keskmiselt tume nahatoon
+👨🏼🫯👨🏿	maadlevad mehed keskmiselt hele nahatoon tume nahatoon
 👨🏽	mees keskmine nahatoon
-👨🏽‍✈	meespiloot keskmine nahatoon
-👨🏽‍❤‍👨🏻	paarike südamega mees mees keskmine nahatoon hele nahatoon
-👨🏽‍❤‍👨🏼	paarike südamega mees mees keskmine nahatoon keskmiselt hele nahatoon
-👨🏽‍❤‍👨🏽	paarike südamega mees mees keskmine nahatoon
-👨🏽‍❤‍👨🏾	paarike südamega mees mees keskmine nahatoon keskmiselt tume nahatoon
-👨🏽‍❤‍👨🏿	paarike südamega mees mees keskmine nahatoon tume nahatoon
-👨🏽‍❤‍💋‍👨🏻	musi mees mees keskmine nahatoon hele nahatoon
-👨🏽‍❤‍💋‍👨🏼	musi mees mees keskmine nahatoon keskmiselt hele nahatoon
-👨🏽‍❤‍💋‍👨🏽	musi mees mees keskmine nahatoon
-👨🏽‍❤‍💋‍👨🏾	musi mees mees keskmine nahatoon keskmiselt tume nahatoon
-👨🏽‍❤‍💋‍👨🏿	musi mees mees keskmine nahatoon tume nahatoon
-👨🏽‍⚕	meesarst keskmine nahatoon
-👨🏽‍⚖	meeskohtunik keskmine nahatoon
-👨🏽‍🌾	meesfarmer keskmine nahatoon
-👨🏽‍🍳	meeskokk keskmine nahatoon
-👨🏽‍🍼	beebit toitev mees keskmine nahatoon
-👨🏽‍🎓	meesõpilane keskmine nahatoon
-👨🏽‍🎤	meeslaulja keskmine nahatoon
-👨🏽‍🎨	meeskunstnik keskmine nahatoon
-👨🏽‍🏫	meesõpetaja keskmine nahatoon
-👨🏽‍🏭	meessoost tehasetööline keskmine nahatoon
-👨🏽‍🐰‍👨🏻	pidutsevad jänesekõrvadega mehed keskmine nahatoon hele nahatoon
-👨🏽‍🐰‍👨🏼	pidutsevad jänesekõrvadega mehed keskmine nahatoon keskmiselt hele nahatoon
-👨🏽‍🐰‍👨🏾	pidutsevad jänesekõrvadega mehed keskmine nahatoon keskmiselt tume nahatoon
-👨🏽‍🐰‍👨🏿	pidutsevad jänesekõrvadega mehed keskmine nahatoon tume nahatoon
-👨🏽‍💻	meesprogrammeerija keskmine nahatoon
-👨🏽‍💼	meeskontoritöötaja keskmine nahatoon
-👨🏽‍🔧	meesmehaanik keskmine nahatoon
-👨🏽‍🔬	meesteadlane keskmine nahatoon
-👨🏽‍🚀	meesastronaut keskmine nahatoon
-👨🏽‍🚒	meestuletõrjuja keskmine nahatoon
-👨🏽‍🤝‍👨🏻	käest kinni hoidvad mehed keskmine nahatoon hele nahatoon
-👨🏽‍🤝‍👨🏼	käest kinni hoidvad mehed keskmine nahatoon keskmiselt hele nahatoon
-👨🏽‍🤝‍👨🏾	käest kinni hoidvad mehed keskmine nahatoon keskmiselt tume nahatoon
-👨🏽‍🤝‍👨🏿	käest kinni hoidvad mehed keskmine nahatoon tume nahatoon
-👨🏽‍🦯	valge kepiga mees keskmine nahatoon
-👨🏽‍🦯‍➡	valge kepiga mees keskmine nahatoon suunaga paremale
-👨🏽‍🦰	mees keskmine nahatoon punased juuksed
-👨🏽‍🦱	mees keskmine nahatoon lokkis juuksed
-👨🏽‍🦲	mees keskmine nahatoon kiilaspea
-👨🏽‍🦳	mees keskmine nahatoon heledad juuksed
-👨🏽‍🦼	elektriratastoolis olev mees keskmine nahatoon
-👨🏽‍🦼‍➡	elektriratastoolis olev mees keskmine nahatoon suunaga paremale
-👨🏽‍🦽	manuaalratastoolis olev mees keskmine nahatoon
-👨🏽‍🦽‍➡	manuaalratastoolis olev mees keskmine nahatoon suunaga paremale
-👨🏽‍🫯‍👨🏻	maadlevad mehed keskmine nahatoon hele nahatoon
-👨🏽‍🫯‍👨🏼	maadlevad mehed keskmine nahatoon keskmiselt hele nahatoon
-👨🏽‍🫯‍👨🏾	maadlevad mehed keskmine nahatoon keskmiselt tume nahatoon
-👨🏽‍🫯‍👨🏿	maadlevad mehed keskmine nahatoon tume nahatoon
+👨🏽✈	meespiloot keskmine nahatoon
+👨🏽❤👨🏻	paarike südamega mees mees keskmine nahatoon hele nahatoon
+👨🏽❤👨🏼	paarike südamega mees mees keskmine nahatoon keskmiselt hele nahatoon
+👨🏽❤👨🏽	paarike südamega mees mees keskmine nahatoon
+👨🏽❤👨🏾	paarike südamega mees mees keskmine nahatoon keskmiselt tume nahatoon
+👨🏽❤👨🏿	paarike südamega mees mees keskmine nahatoon tume nahatoon
+👨🏽❤💋👨🏻	musi mees mees keskmine nahatoon hele nahatoon
+👨🏽❤💋👨🏼	musi mees mees keskmine nahatoon keskmiselt hele nahatoon
+👨🏽❤💋👨🏽	musi mees mees keskmine nahatoon
+👨🏽❤💋👨🏾	musi mees mees keskmine nahatoon keskmiselt tume nahatoon
+👨🏽❤💋👨🏿	musi mees mees keskmine nahatoon tume nahatoon
+👨🏽⚕	meesarst keskmine nahatoon
+👨🏽⚖	meeskohtunik keskmine nahatoon
+👨🏽🌾	meesfarmer keskmine nahatoon
+👨🏽🍳	meeskokk keskmine nahatoon
+👨🏽🍼	beebit toitev mees keskmine nahatoon
+👨🏽🎓	meesõpilane keskmine nahatoon
+👨🏽🎤	meeslaulja keskmine nahatoon
+👨🏽🎨	meeskunstnik keskmine nahatoon
+👨🏽🏫	meesõpetaja keskmine nahatoon
+👨🏽🏭	meessoost tehasetööline keskmine nahatoon
+👨🏽🐰👨🏻	pidutsevad jänesekõrvadega mehed keskmine nahatoon hele nahatoon
+👨🏽🐰👨🏼	pidutsevad jänesekõrvadega mehed keskmine nahatoon keskmiselt hele nahatoon
+👨🏽🐰👨🏾	pidutsevad jänesekõrvadega mehed keskmine nahatoon keskmiselt tume nahatoon
+👨🏽🐰👨🏿	pidutsevad jänesekõrvadega mehed keskmine nahatoon tume nahatoon
+👨🏽💻	meesprogrammeerija keskmine nahatoon
+👨🏽💼	meeskontoritöötaja keskmine nahatoon
+👨🏽🔧	meesmehaanik keskmine nahatoon
+👨🏽🔬	meesteadlane keskmine nahatoon
+👨🏽🚀	meesastronaut keskmine nahatoon
+👨🏽🚒	meestuletõrjuja keskmine nahatoon
+👨🏽🤝👨🏻	käest kinni hoidvad mehed keskmine nahatoon hele nahatoon
+👨🏽🤝👨🏼	käest kinni hoidvad mehed keskmine nahatoon keskmiselt hele nahatoon
+👨🏽🤝👨🏾	käest kinni hoidvad mehed keskmine nahatoon keskmiselt tume nahatoon
+👨🏽🤝👨🏿	käest kinni hoidvad mehed keskmine nahatoon tume nahatoon
+👨🏽🦯	valge kepiga mees keskmine nahatoon
+👨🏽🦯➡	valge kepiga mees keskmine nahatoon suunaga paremale
+👨🏽🦰	mees keskmine nahatoon punased juuksed
+👨🏽🦱	mees keskmine nahatoon lokkis juuksed
+👨🏽🦲	mees keskmine nahatoon kiilaspea
+👨🏽🦳	mees keskmine nahatoon heledad juuksed
+👨🏽🦼	elektriratastoolis olev mees keskmine nahatoon
+👨🏽🦼➡	elektriratastoolis olev mees keskmine nahatoon suunaga paremale
+👨🏽🦽	manuaalratastoolis olev mees keskmine nahatoon
+👨🏽🦽➡	manuaalratastoolis olev mees keskmine nahatoon suunaga paremale
+👨🏽🫯👨🏻	maadlevad mehed keskmine nahatoon hele nahatoon
+👨🏽🫯👨🏼	maadlevad mehed keskmine nahatoon keskmiselt hele nahatoon
+👨🏽🫯👨🏾	maadlevad mehed keskmine nahatoon keskmiselt tume nahatoon
+👨🏽🫯👨🏿	maadlevad mehed keskmine nahatoon tume nahatoon
 👨🏾	mees keskmiselt tume nahatoon
-👨🏾‍✈	meespiloot keskmiselt tume nahatoon
-👨🏾‍❤‍👨🏻	paarike südamega mees mees keskmiselt tume nahatoon hele nahatoon
-👨🏾‍❤‍👨🏼	paarike südamega mees mees keskmiselt tume nahatoon keskmiselt hele nahatoon
-👨🏾‍❤‍👨🏽	paarike südamega mees mees keskmiselt tume nahatoon keskmine nahatoon
-👨🏾‍❤‍👨🏾	paarike südamega mees mees keskmiselt tume nahatoon
-👨🏾‍❤‍👨🏿	paarike südamega mees mees keskmiselt tume nahatoon tume nahatoon
-👨🏾‍❤‍💋‍👨🏻	musi mees mees keskmiselt tume nahatoon hele nahatoon
-👨🏾‍❤‍💋‍👨🏼	musi mees mees keskmiselt tume nahatoon keskmiselt hele nahatoon
-👨🏾‍❤‍💋‍👨🏽	musi mees mees keskmiselt tume nahatoon keskmine nahatoon
-👨🏾‍❤‍💋‍👨🏾	musi mees mees keskmiselt tume nahatoon
-👨🏾‍❤‍💋‍👨🏿	musi mees mees keskmiselt tume nahatoon tume nahatoon
-👨🏾‍⚕	meesarst keskmiselt tume nahatoon
-👨🏾‍⚖	meeskohtunik keskmiselt tume nahatoon
-👨🏾‍🌾	meesfarmer keskmiselt tume nahatoon
-👨🏾‍🍳	meeskokk keskmiselt tume nahatoon
-👨🏾‍🍼	beebit toitev mees keskmiselt tume nahatoon
-👨🏾‍🎓	meesõpilane keskmiselt tume nahatoon
-👨🏾‍🎤	meeslaulja keskmiselt tume nahatoon
-👨🏾‍🎨	meeskunstnik keskmiselt tume nahatoon
-👨🏾‍🏫	meesõpetaja keskmiselt tume nahatoon
-👨🏾‍🏭	meessoost tehasetööline keskmiselt tume nahatoon
-👨🏾‍🐰‍👨🏻	pidutsevad jänesekõrvadega mehed keskmiselt tume nahatoon hele nahatoon
-👨🏾‍🐰‍👨🏼	pidutsevad jänesekõrvadega mehed keskmiselt tume nahatoon keskmiselt hele nahatoon
-👨🏾‍🐰‍👨🏽	pidutsevad jänesekõrvadega mehed keskmiselt tume nahatoon keskmine nahatoon
-👨🏾‍🐰‍👨🏿	pidutsevad jänesekõrvadega mehed keskmiselt tume nahatoon tume nahatoon
-👨🏾‍💻	meesprogrammeerija keskmiselt tume nahatoon
-👨🏾‍💼	meeskontoritöötaja keskmiselt tume nahatoon
-👨🏾‍🔧	meesmehaanik keskmiselt tume nahatoon
-👨🏾‍🔬	meesteadlane keskmiselt tume nahatoon
-👨🏾‍🚀	meesastronaut keskmiselt tume nahatoon
-👨🏾‍🚒	meestuletõrjuja keskmiselt tume nahatoon
-👨🏾‍🤝‍👨🏻	käest kinni hoidvad mehed keskmiselt tume nahatoon hele nahatoon
-👨🏾‍🤝‍👨🏼	käest kinni hoidvad mehed keskmiselt tume nahatoon keskmiselt hele nahatoon
-👨🏾‍🤝‍👨🏽	käest kinni hoidvad mehed keskmiselt tume nahatoon keskmine nahatoon
-👨🏾‍🤝‍👨🏿	käest kinni hoidvad mehed keskmiselt tume nahatoon tume nahatoon
-👨🏾‍🦯	valge kepiga mees keskmiselt tume nahatoon
-👨🏾‍🦯‍➡	valge kepiga mees keskmiselt tume nahatoon suunaga paremale
-👨🏾‍🦰	mees keskmiselt tume nahatoon punased juuksed
-👨🏾‍🦱	mees keskmiselt tume nahatoon lokkis juuksed
-👨🏾‍🦲	mees keskmiselt tume nahatoon kiilaspea
-👨🏾‍🦳	mees keskmiselt tume nahatoon heledad juuksed
-👨🏾‍🦼	elektriratastoolis olev mees keskmiselt tume nahatoon
-👨🏾‍🦼‍➡	elektriratastoolis olev mees keskmiselt tume nahatoon suunaga paremale
-👨🏾‍🦽	manuaalratastoolis olev mees keskmiselt tume nahatoon
-👨🏾‍🦽‍➡	manuaalratastoolis olev mees keskmiselt tume nahatoon suunaga paremale
-👨🏾‍🫯‍👨🏻	maadlevad mehed keskmiselt tume nahatoon hele nahatoon
-👨🏾‍🫯‍👨🏼	maadlevad mehed keskmiselt tume nahatoon keskmiselt hele nahatoon
-👨🏾‍🫯‍👨🏽	maadlevad mehed keskmiselt tume nahatoon keskmine nahatoon
-👨🏾‍🫯‍👨🏿	maadlevad mehed keskmiselt tume nahatoon tume nahatoon
+👨🏾✈	meespiloot keskmiselt tume nahatoon
+👨🏾❤👨🏻	paarike südamega mees mees keskmiselt tume nahatoon hele nahatoon
+👨🏾❤👨🏼	paarike südamega mees mees keskmiselt tume nahatoon keskmiselt hele nahatoon
+👨🏾❤👨🏽	paarike südamega mees mees keskmiselt tume nahatoon keskmine nahatoon
+👨🏾❤👨🏾	paarike südamega mees mees keskmiselt tume nahatoon
+👨🏾❤👨🏿	paarike südamega mees mees keskmiselt tume nahatoon tume nahatoon
+👨🏾❤💋👨🏻	musi mees mees keskmiselt tume nahatoon hele nahatoon
+👨🏾❤💋👨🏼	musi mees mees keskmiselt tume nahatoon keskmiselt hele nahatoon
+👨🏾❤💋👨🏽	musi mees mees keskmiselt tume nahatoon keskmine nahatoon
+👨🏾❤💋👨🏾	musi mees mees keskmiselt tume nahatoon
+👨🏾❤💋👨🏿	musi mees mees keskmiselt tume nahatoon tume nahatoon
+👨🏾⚕	meesarst keskmiselt tume nahatoon
+👨🏾⚖	meeskohtunik keskmiselt tume nahatoon
+👨🏾🌾	meesfarmer keskmiselt tume nahatoon
+👨🏾🍳	meeskokk keskmiselt tume nahatoon
+👨🏾🍼	beebit toitev mees keskmiselt tume nahatoon
+👨🏾🎓	meesõpilane keskmiselt tume nahatoon
+👨🏾🎤	meeslaulja keskmiselt tume nahatoon
+👨🏾🎨	meeskunstnik keskmiselt tume nahatoon
+👨🏾🏫	meesõpetaja keskmiselt tume nahatoon
+👨🏾🏭	meessoost tehasetööline keskmiselt tume nahatoon
+👨🏾🐰👨🏻	pidutsevad jänesekõrvadega mehed keskmiselt tume nahatoon hele nahatoon
+👨🏾🐰👨🏼	pidutsevad jänesekõrvadega mehed keskmiselt tume nahatoon keskmiselt hele nahatoon
+👨🏾🐰👨🏽	pidutsevad jänesekõrvadega mehed keskmiselt tume nahatoon keskmine nahatoon
+👨🏾🐰👨🏿	pidutsevad jänesekõrvadega mehed keskmiselt tume nahatoon tume nahatoon
+👨🏾💻	meesprogrammeerija keskmiselt tume nahatoon
+👨🏾💼	meeskontoritöötaja keskmiselt tume nahatoon
+👨🏾🔧	meesmehaanik keskmiselt tume nahatoon
+👨🏾🔬	meesteadlane keskmiselt tume nahatoon
+👨🏾🚀	meesastronaut keskmiselt tume nahatoon
+👨🏾🚒	meestuletõrjuja keskmiselt tume nahatoon
+👨🏾🤝👨🏻	käest kinni hoidvad mehed keskmiselt tume nahatoon hele nahatoon
+👨🏾🤝👨🏼	käest kinni hoidvad mehed keskmiselt tume nahatoon keskmiselt hele nahatoon
+👨🏾🤝👨🏽	käest kinni hoidvad mehed keskmiselt tume nahatoon keskmine nahatoon
+👨🏾🤝👨🏿	käest kinni hoidvad mehed keskmiselt tume nahatoon tume nahatoon
+👨🏾🦯	valge kepiga mees keskmiselt tume nahatoon
+👨🏾🦯➡	valge kepiga mees keskmiselt tume nahatoon suunaga paremale
+👨🏾🦰	mees keskmiselt tume nahatoon punased juuksed
+👨🏾🦱	mees keskmiselt tume nahatoon lokkis juuksed
+👨🏾🦲	mees keskmiselt tume nahatoon kiilaspea
+👨🏾🦳	mees keskmiselt tume nahatoon heledad juuksed
+👨🏾🦼	elektriratastoolis olev mees keskmiselt tume nahatoon
+👨🏾🦼➡	elektriratastoolis olev mees keskmiselt tume nahatoon suunaga paremale
+👨🏾🦽	manuaalratastoolis olev mees keskmiselt tume nahatoon
+👨🏾🦽➡	manuaalratastoolis olev mees keskmiselt tume nahatoon suunaga paremale
+👨🏾🫯👨🏻	maadlevad mehed keskmiselt tume nahatoon hele nahatoon
+👨🏾🫯👨🏼	maadlevad mehed keskmiselt tume nahatoon keskmiselt hele nahatoon
+👨🏾🫯👨🏽	maadlevad mehed keskmiselt tume nahatoon keskmine nahatoon
+👨🏾🫯👨🏿	maadlevad mehed keskmiselt tume nahatoon tume nahatoon
 👨🏿	mees tume nahatoon
-👨🏿‍✈	meespiloot tume nahatoon
-👨🏿‍❤‍👨🏻	paarike südamega mees mees tume nahatoon hele nahatoon
-👨🏿‍❤‍👨🏼	paarike südamega mees mees tume nahatoon keskmiselt hele nahatoon
-👨🏿‍❤‍👨🏽	paarike südamega mees mees tume nahatoon keskmine nahatoon
-👨🏿‍❤‍👨🏾	paarike südamega mees mees tume nahatoon keskmiselt tume nahatoon
-👨🏿‍❤‍👨🏿	paarike südamega mees mees tume nahatoon
-👨🏿‍❤‍💋‍👨🏻	musi mees mees tume nahatoon hele nahatoon
-👨🏿‍❤‍💋‍👨🏼	musi mees mees tume nahatoon keskmiselt hele nahatoon
-👨🏿‍❤‍💋‍👨🏽	musi mees mees tume nahatoon keskmine nahatoon
-👨🏿‍❤‍💋‍👨🏾	musi mees mees tume nahatoon keskmiselt tume nahatoon
-👨🏿‍❤‍💋‍👨🏿	musi mees mees tume nahatoon
-👨🏿‍⚕	meesarst tume nahatoon
-👨🏿‍⚖	meeskohtunik tume nahatoon
-👨🏿‍🌾	meesfarmer tume nahatoon
-👨🏿‍🍳	meeskokk tume nahatoon
-👨🏿‍🍼	beebit toitev mees tume nahatoon
-👨🏿‍🎓	meesõpilane tume nahatoon
-👨🏿‍🎤	meeslaulja tume nahatoon
-👨🏿‍🎨	meeskunstnik tume nahatoon
-👨🏿‍🏫	meesõpetaja tume nahatoon
-👨🏿‍🏭	meessoost tehasetööline tume nahatoon
-👨🏿‍🐰‍👨🏻	pidutsevad jänesekõrvadega mehed tume nahatoon hele nahatoon
-👨🏿‍🐰‍👨🏼	pidutsevad jänesekõrvadega mehed tume nahatoon keskmiselt hele nahatoon
-👨🏿‍🐰‍👨🏽	pidutsevad jänesekõrvadega mehed tume nahatoon keskmine nahatoon
-👨🏿‍🐰‍👨🏾	pidutsevad jänesekõrvadega mehed tume nahatoon keskmiselt tume nahatoon
-👨🏿‍💻	meesprogrammeerija tume nahatoon
-👨🏿‍💼	meeskontoritöötaja tume nahatoon
-👨🏿‍🔧	meesmehaanik tume nahatoon
-👨🏿‍🔬	meesteadlane tume nahatoon
-👨🏿‍🚀	meesastronaut tume nahatoon
-👨🏿‍🚒	meestuletõrjuja tume nahatoon
-👨🏿‍🤝‍👨🏻	käest kinni hoidvad mehed tume nahatoon hele nahatoon
-👨🏿‍🤝‍👨🏼	käest kinni hoidvad mehed tume nahatoon keskmiselt hele nahatoon
-👨🏿‍🤝‍👨🏽	käest kinni hoidvad mehed tume nahatoon keskmine nahatoon
-👨🏿‍🤝‍👨🏾	käest kinni hoidvad mehed tume nahatoon keskmiselt tume nahatoon
-👨🏿‍🦯	valge kepiga mees tume nahatoon
-👨🏿‍🦯‍➡	valge kepiga mees tume nahatoon suunaga paremale
-👨🏿‍🦰	mees tume nahatoon punased juuksed
-👨🏿‍🦱	mees tume nahatoon lokkis juuksed
-👨🏿‍🦲	mees tume nahatoon kiilaspea
-👨🏿‍🦳	mees tume nahatoon heledad juuksed
-👨🏿‍🦼	elektriratastoolis olev mees tume nahatoon
-👨🏿‍🦼‍➡	elektriratastoolis olev mees tume nahatoon suunaga paremale
-👨🏿‍🦽	manuaalratastoolis olev mees tume nahatoon
-👨🏿‍🦽‍➡	manuaalratastoolis olev mees tume nahatoon suunaga paremale
-👨🏿‍🫯‍👨🏻	maadlevad mehed tume nahatoon hele nahatoon
-👨🏿‍🫯‍👨🏼	maadlevad mehed tume nahatoon keskmiselt hele nahatoon
-👨🏿‍🫯‍👨🏽	maadlevad mehed tume nahatoon keskmine nahatoon
-👨🏿‍🫯‍👨🏾	maadlevad mehed tume nahatoon keskmiselt tume nahatoon
-👨‍👦	perekond mees poiss
-👨‍👦‍👦	perekond mees poiss poiss
-👨‍👧	perekond mees tüdruk
-👨‍👧‍👦	perekond mees tüdruk poiss
-👨‍👧‍👧	perekond mees tüdruk tüdruk
-👨‍👨‍👦	perekond mees mees poiss
-👨‍👨‍👦‍👦	perekond mees mees poiss poiss
-👨‍👨‍👧	perekond mees mees tüdruk
-👨‍👨‍👧‍👦	perekond mees mees tüdruk poiss
-👨‍👨‍👧‍👧	perekond mees mees tüdruk tüdruk
-👨‍👩‍👦	perekond mees naine poiss
-👨‍👩‍👦‍👦	perekond mees naine poiss poiss
-👨‍👩‍👧	perekond mees naine tüdruk
-👨‍👩‍👧‍👦	perekond mees naine tüdruk poiss
-👨‍👩‍👧‍👧	perekond mees naine tüdruk tüdruk
-👨‍💻	meesprogrammeerija
-👨‍💼	meeskontoritöötaja
-👨‍🔧	meesmehaanik
-👨‍🔬	meesteadlane
-👨‍🚀	meesastronaut
-👨‍🚒	meestuletõrjuja
-👨‍🦯	valge kepiga mees
-👨‍🦯‍➡	valge kepiga mees suunaga paremale
-👨‍🦰	mees punased juuksed
-👨‍🦱	mees lokkis juuksed
-👨‍🦲	mees kiilaspea
-👨‍🦳	mees heledad juuksed
-👨‍🦼	elektriratastoolis olev mees
-👨‍🦼‍➡	elektriratastoolis olev mees suunaga paremale
-👨‍🦽	manuaalratastoolis olev mees
-👨‍🦽‍➡	manuaalratastoolis olev mees suunaga paremale
+👨🏿✈	meespiloot tume nahatoon
+👨🏿❤👨🏻	paarike südamega mees mees tume nahatoon hele nahatoon
+👨🏿❤👨🏼	paarike südamega mees mees tume nahatoon keskmiselt hele nahatoon
+👨🏿❤👨🏽	paarike südamega mees mees tume nahatoon keskmine nahatoon
+👨🏿❤👨🏾	paarike südamega mees mees tume nahatoon keskmiselt tume nahatoon
+👨🏿❤👨🏿	paarike südamega mees mees tume nahatoon
+👨🏿❤💋👨🏻	musi mees mees tume nahatoon hele nahatoon
+👨🏿❤💋👨🏼	musi mees mees tume nahatoon keskmiselt hele nahatoon
+👨🏿❤💋👨🏽	musi mees mees tume nahatoon keskmine nahatoon
+👨🏿❤💋👨🏾	musi mees mees tume nahatoon keskmiselt tume nahatoon
+👨🏿❤💋👨🏿	musi mees mees tume nahatoon
+👨🏿⚕	meesarst tume nahatoon
+👨🏿⚖	meeskohtunik tume nahatoon
+👨🏿🌾	meesfarmer tume nahatoon
+👨🏿🍳	meeskokk tume nahatoon
+👨🏿🍼	beebit toitev mees tume nahatoon
+👨🏿🎓	meesõpilane tume nahatoon
+👨🏿🎤	meeslaulja tume nahatoon
+👨🏿🎨	meeskunstnik tume nahatoon
+👨🏿🏫	meesõpetaja tume nahatoon
+👨🏿🏭	meessoost tehasetööline tume nahatoon
+👨🏿🐰👨🏻	pidutsevad jänesekõrvadega mehed tume nahatoon hele nahatoon
+👨🏿🐰👨🏼	pidutsevad jänesekõrvadega mehed tume nahatoon keskmiselt hele nahatoon
+👨🏿🐰👨🏽	pidutsevad jänesekõrvadega mehed tume nahatoon keskmine nahatoon
+👨🏿🐰👨🏾	pidutsevad jänesekõrvadega mehed tume nahatoon keskmiselt tume nahatoon
+👨🏿💻	meesprogrammeerija tume nahatoon
+👨🏿💼	meeskontoritöötaja tume nahatoon
+👨🏿🔧	meesmehaanik tume nahatoon
+👨🏿🔬	meesteadlane tume nahatoon
+👨🏿🚀	meesastronaut tume nahatoon
+👨🏿🚒	meestuletõrjuja tume nahatoon
+👨🏿🤝👨🏻	käest kinni hoidvad mehed tume nahatoon hele nahatoon
+👨🏿🤝👨🏼	käest kinni hoidvad mehed tume nahatoon keskmiselt hele nahatoon
+👨🏿🤝👨🏽	käest kinni hoidvad mehed tume nahatoon keskmine nahatoon
+👨🏿🤝👨🏾	käest kinni hoidvad mehed tume nahatoon keskmiselt tume nahatoon
+👨🏿🦯	valge kepiga mees tume nahatoon
+👨🏿🦯➡	valge kepiga mees tume nahatoon suunaga paremale
+👨🏿🦰	mees tume nahatoon punased juuksed
+👨🏿🦱	mees tume nahatoon lokkis juuksed
+👨🏿🦲	mees tume nahatoon kiilaspea
+👨🏿🦳	mees tume nahatoon heledad juuksed
+👨🏿🦼	elektriratastoolis olev mees tume nahatoon
+👨🏿🦼➡	elektriratastoolis olev mees tume nahatoon suunaga paremale
+👨🏿🦽	manuaalratastoolis olev mees tume nahatoon
+👨🏿🦽➡	manuaalratastoolis olev mees tume nahatoon suunaga paremale
+👨🏿🫯👨🏻	maadlevad mehed tume nahatoon hele nahatoon
+👨🏿🫯👨🏼	maadlevad mehed tume nahatoon keskmiselt hele nahatoon
+👨🏿🫯👨🏽	maadlevad mehed tume nahatoon keskmine nahatoon
+👨🏿🫯👨🏾	maadlevad mehed tume nahatoon keskmiselt tume nahatoon
+👨👦	perekond mees poiss
+👨👦👦	perekond mees poiss poiss
+👨👧	perekond mees tüdruk
+👨👧👦	perekond mees tüdruk poiss
+👨👧👧	perekond mees tüdruk tüdruk
+👨👨👦	perekond mees mees poiss
+👨👨👦👦	perekond mees mees poiss poiss
+👨👨👧	perekond mees mees tüdruk
+👨👨👧👦	perekond mees mees tüdruk poiss
+👨👨👧👧	perekond mees mees tüdruk tüdruk
+👨👩👦	perekond mees naine poiss
+👨👩👦👦	perekond mees naine poiss poiss
+👨👩👧	perekond mees naine tüdruk
+👨👩👧👦	perekond mees naine tüdruk poiss
+👨👩👧👧	perekond mees naine tüdruk tüdruk
+👨💻	meesprogrammeerija
+👨💼	meeskontoritöötaja
+👨🔧	meesmehaanik
+👨🔬	meesteadlane
+👨🚀	meesastronaut
+👨🚒	meestuletõrjuja
+👨🦯	valge kepiga mees
+👨🦯➡	valge kepiga mees suunaga paremale
+👨🦰	mees punased juuksed
+👨🦱	mees lokkis juuksed
+👨🦲	mees kiilaspea
+👨🦳	mees heledad juuksed
+👨🦼	elektriratastoolis olev mees
+👨🦼➡	elektriratastoolis olev mees suunaga paremale
+👨🦽	manuaalratastoolis olev mees
+👨🦽➡	manuaalratastoolis olev mees suunaga paremale
 👩	naine
-👩‍✈	naispiloot
-👩‍❤‍👨	paarike südamega naine mees
-👩‍❤‍👩	paarike südamega naine naine
-👩‍❤‍💋‍👨	musi naine mees
-👩‍❤‍💋‍👩	musi naine naine
-👩‍⚕	naisarst
-👩‍⚖	naiskohtunik
-👩‍🌾	naisfarmer
-👩‍🍳	naiskokk
-👩‍🍼	beebit toitev naine
-👩‍🎓	naisõpilane
-👩‍🎤	naislaulja
-👩‍🎨	naiskunstnik
-👩‍🏫	naisõpetaja
-👩‍🏭	naissoost tehasetööline
+👩✈	naispiloot
+👩❤👨	paarike südamega naine mees
+👩❤👩	paarike südamega naine naine
+👩❤💋👨	musi naine mees
+👩❤💋👩	musi naine naine
+👩⚕	naisarst
+👩⚖	naiskohtunik
+👩🌾	naisfarmer
+👩🍳	naiskokk
+👩🍼	beebit toitev naine
+👩🎓	naisõpilane
+👩🎤	naislaulja
+👩🎨	naiskunstnik
+👩🏫	naisõpetaja
+👩🏭	naissoost tehasetööline
 👩🏻	naine hele nahatoon
-👩🏻‍✈	naispiloot hele nahatoon
-👩🏻‍❤‍👨🏻	paarike südamega naine mees hele nahatoon
-👩🏻‍❤‍👨🏼	paarike südamega naine mees hele nahatoon keskmiselt hele nahatoon
-👩🏻‍❤‍👨🏽	paarike südamega naine mees hele nahatoon keskmine nahatoon
-👩🏻‍❤‍👨🏾	paarike südamega naine mees hele nahatoon keskmiselt tume nahatoon
-👩🏻‍❤‍👨🏿	paarike südamega naine mees hele nahatoon tume nahatoon
-👩🏻‍❤‍👩🏻	paarike südamega naine naine hele nahatoon
-👩🏻‍❤‍👩🏼	paarike südamega naine naine hele nahatoon keskmiselt hele nahatoon
-👩🏻‍❤‍👩🏽	paarike südamega naine naine hele nahatoon keskmine nahatoon
-👩🏻‍❤‍👩🏾	paarike südamega naine naine hele nahatoon keskmiselt tume nahatoon
-👩🏻‍❤‍👩🏿	paarike südamega naine naine hele nahatoon tume nahatoon
-👩🏻‍❤‍💋‍👨🏻	musi naine mees hele nahatoon
-👩🏻‍❤‍💋‍👨🏼	musi naine mees hele nahatoon keskmiselt hele nahatoon
-👩🏻‍❤‍💋‍👨🏽	musi naine mees hele nahatoon keskmine nahatoon
-👩🏻‍❤‍💋‍👨🏾	musi naine mees hele nahatoon keskmiselt tume nahatoon
-👩🏻‍❤‍💋‍👨🏿	musi naine mees hele nahatoon tume nahatoon
-👩🏻‍❤‍💋‍👩🏻	musi naine naine hele nahatoon
-👩🏻‍❤‍💋‍👩🏼	musi naine naine hele nahatoon keskmiselt hele nahatoon
-👩🏻‍❤‍💋‍👩🏽	musi naine naine hele nahatoon keskmine nahatoon
-👩🏻‍❤‍💋‍👩🏾	musi naine naine hele nahatoon keskmiselt tume nahatoon
-👩🏻‍❤‍💋‍👩🏿	musi naine naine hele nahatoon tume nahatoon
-👩🏻‍⚕	naisarst hele nahatoon
-👩🏻‍⚖	naiskohtunik hele nahatoon
-👩🏻‍🌾	naisfarmer hele nahatoon
-👩🏻‍🍳	naiskokk hele nahatoon
-👩🏻‍🍼	beebit toitev naine hele nahatoon
-👩🏻‍🎓	naisõpilane hele nahatoon
-👩🏻‍🎤	naislaulja hele nahatoon
-👩🏻‍🎨	naiskunstnik hele nahatoon
-👩🏻‍🏫	naisõpetaja hele nahatoon
-👩🏻‍🏭	naissoost tehasetööline hele nahatoon
-👩🏻‍🐰‍👩🏼	pidutsevad jänesekõrvadega naised hele nahatoon keskmiselt hele nahatoon
-👩🏻‍🐰‍👩🏽	pidutsevad jänesekõrvadega naised hele nahatoon keskmine nahatoon
-👩🏻‍🐰‍👩🏾	pidutsevad jänesekõrvadega naised hele nahatoon keskmiselt tume nahatoon
-👩🏻‍🐰‍👩🏿	pidutsevad jänesekõrvadega naised hele nahatoon tume nahatoon
-👩🏻‍💻	naisprogrammeerija hele nahatoon
-👩🏻‍💼	naiskontoritöötaja hele nahatoon
-👩🏻‍🔧	naismehaanik hele nahatoon
-👩🏻‍🔬	naisteadlane hele nahatoon
-👩🏻‍🚀	naisastronaut hele nahatoon
-👩🏻‍🚒	naistuletõrjuja hele nahatoon
-👩🏻‍🤝‍👨🏼	mees ja naine hoiavad käest kinni hele nahatoon keskmiselt hele nahatoon
-👩🏻‍🤝‍👨🏽	mees ja naine hoiavad käest kinni hele nahatoon keskmine nahatoon
-👩🏻‍🤝‍👨🏾	mees ja naine hoiavad käest kinni hele nahatoon keskmiselt tume nahatoon
-👩🏻‍🤝‍👨🏿	mees ja naine hoiavad käest kinni hele nahatoon tume nahatoon
-👩🏻‍🤝‍👩🏼	käest kinni hoidvad naised hele nahatoon keskmiselt hele nahatoon
-👩🏻‍🤝‍👩🏽	käest kinni hoidvad naised hele nahatoon keskmine nahatoon
-👩🏻‍🤝‍👩🏾	käest kinni hoidvad naised hele nahatoon keskmiselt tume nahatoon
-👩🏻‍🤝‍👩🏿	käest kinni hoidvad naised hele nahatoon tume nahatoon
-👩🏻‍🦯	valge kepiga naine hele nahatoon
-👩🏻‍🦯‍➡	valge kepiga naine hele nahatoon suunaga paremale
-👩🏻‍🦰	naine hele nahatoon punased juuksed
-👩🏻‍🦱	naine hele nahatoon lokkis juuksed
-👩🏻‍🦲	naine hele nahatoon kiilaspea
-👩🏻‍🦳	naine hele nahatoon heledad juuksed
-👩🏻‍🦼	elektriratastoolis olev naine hele nahatoon
-👩🏻‍🦼‍➡	elektriratastoolis olev naine hele nahatoon suunaga paremale
-👩🏻‍🦽	manuaalratastoolis olev naine hele nahatoon
-👩🏻‍🦽‍➡	manuaalratastoolis olev naine hele nahatoon suunaga paremale
-👩🏻‍🫯‍👩🏼	maadlevad naised hele nahatoon keskmiselt hele nahatoon
-👩🏻‍🫯‍👩🏽	maadlevad naised hele nahatoon keskmine nahatoon
-👩🏻‍🫯‍👩🏾	maadlevad naised hele nahatoon keskmiselt tume nahatoon
-👩🏻‍🫯‍👩🏿	maadlevad naised hele nahatoon tume nahatoon
+👩🏻✈	naispiloot hele nahatoon
+👩🏻❤👨🏻	paarike südamega naine mees hele nahatoon
+👩🏻❤👨🏼	paarike südamega naine mees hele nahatoon keskmiselt hele nahatoon
+👩🏻❤👨🏽	paarike südamega naine mees hele nahatoon keskmine nahatoon
+👩🏻❤👨🏾	paarike südamega naine mees hele nahatoon keskmiselt tume nahatoon
+👩🏻❤👨🏿	paarike südamega naine mees hele nahatoon tume nahatoon
+👩🏻❤👩🏻	paarike südamega naine naine hele nahatoon
+👩🏻❤👩🏼	paarike südamega naine naine hele nahatoon keskmiselt hele nahatoon
+👩🏻❤👩🏽	paarike südamega naine naine hele nahatoon keskmine nahatoon
+👩🏻❤👩🏾	paarike südamega naine naine hele nahatoon keskmiselt tume nahatoon
+👩🏻❤👩🏿	paarike südamega naine naine hele nahatoon tume nahatoon
+👩🏻❤💋👨🏻	musi naine mees hele nahatoon
+👩🏻❤💋👨🏼	musi naine mees hele nahatoon keskmiselt hele nahatoon
+👩🏻❤💋👨🏽	musi naine mees hele nahatoon keskmine nahatoon
+👩🏻❤💋👨🏾	musi naine mees hele nahatoon keskmiselt tume nahatoon
+👩🏻❤💋👨🏿	musi naine mees hele nahatoon tume nahatoon
+👩🏻❤💋👩🏻	musi naine naine hele nahatoon
+👩🏻❤💋👩🏼	musi naine naine hele nahatoon keskmiselt hele nahatoon
+👩🏻❤💋👩🏽	musi naine naine hele nahatoon keskmine nahatoon
+👩🏻❤💋👩🏾	musi naine naine hele nahatoon keskmiselt tume nahatoon
+👩🏻❤💋👩🏿	musi naine naine hele nahatoon tume nahatoon
+👩🏻⚕	naisarst hele nahatoon
+👩🏻⚖	naiskohtunik hele nahatoon
+👩🏻🌾	naisfarmer hele nahatoon
+👩🏻🍳	naiskokk hele nahatoon
+👩🏻🍼	beebit toitev naine hele nahatoon
+👩🏻🎓	naisõpilane hele nahatoon
+👩🏻🎤	naislaulja hele nahatoon
+👩🏻🎨	naiskunstnik hele nahatoon
+👩🏻🏫	naisõpetaja hele nahatoon
+👩🏻🏭	naissoost tehasetööline hele nahatoon
+👩🏻🐰👩🏼	pidutsevad jänesekõrvadega naised hele nahatoon keskmiselt hele nahatoon
+👩🏻🐰👩🏽	pidutsevad jänesekõrvadega naised hele nahatoon keskmine nahatoon
+👩🏻🐰👩🏾	pidutsevad jänesekõrvadega naised hele nahatoon keskmiselt tume nahatoon
+👩🏻🐰👩🏿	pidutsevad jänesekõrvadega naised hele nahatoon tume nahatoon
+👩🏻💻	naisprogrammeerija hele nahatoon
+👩🏻💼	naiskontoritöötaja hele nahatoon
+👩🏻🔧	naismehaanik hele nahatoon
+👩🏻🔬	naisteadlane hele nahatoon
+👩🏻🚀	naisastronaut hele nahatoon
+👩🏻🚒	naistuletõrjuja hele nahatoon
+👩🏻🤝👨🏼	mees ja naine hoiavad käest kinni hele nahatoon keskmiselt hele nahatoon
+👩🏻🤝👨🏽	mees ja naine hoiavad käest kinni hele nahatoon keskmine nahatoon
+👩🏻🤝👨🏾	mees ja naine hoiavad käest kinni hele nahatoon keskmiselt tume nahatoon
+👩🏻🤝👨🏿	mees ja naine hoiavad käest kinni hele nahatoon tume nahatoon
+👩🏻🤝👩🏼	käest kinni hoidvad naised hele nahatoon keskmiselt hele nahatoon
+👩🏻🤝👩🏽	käest kinni hoidvad naised hele nahatoon keskmine nahatoon
+👩🏻🤝👩🏾	käest kinni hoidvad naised hele nahatoon keskmiselt tume nahatoon
+👩🏻🤝👩🏿	käest kinni hoidvad naised hele nahatoon tume nahatoon
+👩🏻🦯	valge kepiga naine hele nahatoon
+👩🏻🦯➡	valge kepiga naine hele nahatoon suunaga paremale
+👩🏻🦰	naine hele nahatoon punased juuksed
+👩🏻🦱	naine hele nahatoon lokkis juuksed
+👩🏻🦲	naine hele nahatoon kiilaspea
+👩🏻🦳	naine hele nahatoon heledad juuksed
+👩🏻🦼	elektriratastoolis olev naine hele nahatoon
+👩🏻🦼➡	elektriratastoolis olev naine hele nahatoon suunaga paremale
+👩🏻🦽	manuaalratastoolis olev naine hele nahatoon
+👩🏻🦽➡	manuaalratastoolis olev naine hele nahatoon suunaga paremale
+👩🏻🫯👩🏼	maadlevad naised hele nahatoon keskmiselt hele nahatoon
+👩🏻🫯👩🏽	maadlevad naised hele nahatoon keskmine nahatoon
+👩🏻🫯👩🏾	maadlevad naised hele nahatoon keskmiselt tume nahatoon
+👩🏻🫯👩🏿	maadlevad naised hele nahatoon tume nahatoon
 👩🏼	naine keskmiselt hele nahatoon
-👩🏼‍✈	naispiloot keskmiselt hele nahatoon
-👩🏼‍❤‍👨🏻	paarike südamega naine mees keskmiselt hele nahatoon hele nahatoon
-👩🏼‍❤‍👨🏼	paarike südamega naine mees keskmiselt hele nahatoon
-👩🏼‍❤‍👨🏽	paarike südamega naine mees keskmiselt hele nahatoon keskmine nahatoon
-👩🏼‍❤‍👨🏾	paarike südamega naine mees keskmiselt hele nahatoon keskmiselt tume nahatoon
-👩🏼‍❤‍👨🏿	paarike südamega naine mees keskmiselt hele nahatoon tume nahatoon
-👩🏼‍❤‍👩🏻	paarike südamega naine naine keskmiselt hele nahatoon hele nahatoon
-👩🏼‍❤‍👩🏼	paarike südamega naine naine keskmiselt hele nahatoon
-👩🏼‍❤‍👩🏽	paarike südamega naine naine keskmiselt hele nahatoon keskmine nahatoon
-👩🏼‍❤‍👩🏾	paarike südamega naine naine keskmiselt hele nahatoon keskmiselt tume nahatoon
-👩🏼‍❤‍👩🏿	paarike südamega naine naine keskmiselt hele nahatoon tume nahatoon
-👩🏼‍❤‍💋‍👨🏻	musi naine mees keskmiselt hele nahatoon hele nahatoon
-👩🏼‍❤‍💋‍👨🏼	musi naine mees keskmiselt hele nahatoon
-👩🏼‍❤‍💋‍👨🏽	musi naine mees keskmiselt hele nahatoon keskmine nahatoon
-👩🏼‍❤‍💋‍👨🏾	musi naine mees keskmiselt hele nahatoon keskmiselt tume nahatoon
-👩🏼‍❤‍💋‍👨🏿	musi naine mees keskmiselt hele nahatoon tume nahatoon
-👩🏼‍❤‍💋‍👩🏻	musi naine naine keskmiselt hele nahatoon hele nahatoon
-👩🏼‍❤‍💋‍👩🏼	musi naine naine keskmiselt hele nahatoon
-👩🏼‍❤‍💋‍👩🏽	musi naine naine keskmiselt hele nahatoon keskmine nahatoon
-👩🏼‍❤‍💋‍👩🏾	musi naine naine keskmiselt hele nahatoon keskmiselt tume nahatoon
-👩🏼‍❤‍💋‍👩🏿	musi naine naine keskmiselt hele nahatoon tume nahatoon
-👩🏼‍⚕	naisarst keskmiselt hele nahatoon
-👩🏼‍⚖	naiskohtunik keskmiselt hele nahatoon
-👩🏼‍🌾	naisfarmer keskmiselt hele nahatoon
-👩🏼‍🍳	naiskokk keskmiselt hele nahatoon
-👩🏼‍🍼	beebit toitev naine keskmiselt hele nahatoon
-👩🏼‍🎓	naisõpilane keskmiselt hele nahatoon
-👩🏼‍🎤	naislaulja keskmiselt hele nahatoon
-👩🏼‍🎨	naiskunstnik keskmiselt hele nahatoon
-👩🏼‍🏫	naisõpetaja keskmiselt hele nahatoon
-👩🏼‍🏭	naissoost tehasetööline keskmiselt hele nahatoon
-👩🏼‍🐰‍👩🏻	pidutsevad jänesekõrvadega naised keskmiselt hele nahatoon hele nahatoon
-👩🏼‍🐰‍👩🏽	pidutsevad jänesekõrvadega naised keskmiselt hele nahatoon keskmine nahatoon
-👩🏼‍🐰‍👩🏾	pidutsevad jänesekõrvadega naised keskmiselt hele nahatoon keskmiselt tume nahatoon
-👩🏼‍🐰‍👩🏿	pidutsevad jänesekõrvadega naised keskmiselt hele nahatoon tume nahatoon
-👩🏼‍💻	naisprogrammeerija keskmiselt hele nahatoon
-👩🏼‍💼	naiskontoritöötaja keskmiselt hele nahatoon
-👩🏼‍🔧	naismehaanik keskmiselt hele nahatoon
-👩🏼‍🔬	naisteadlane keskmiselt hele nahatoon
-👩🏼‍🚀	naisastronaut keskmiselt hele nahatoon
-👩🏼‍🚒	naistuletõrjuja keskmiselt hele nahatoon
-👩🏼‍🤝‍👨🏻	mees ja naine hoiavad käest kinni keskmiselt hele nahatoon hele nahatoon
-👩🏼‍🤝‍👨🏽	mees ja naine hoiavad käest kinni keskmiselt hele nahatoon keskmine nahatoon
-👩🏼‍🤝‍👨🏾	mees ja naine hoiavad käest kinni keskmiselt hele nahatoon keskmiselt tume nahatoon
-👩🏼‍🤝‍👨🏿	mees ja naine hoiavad käest kinni keskmiselt hele nahatoon tume nahatoon
-👩🏼‍🤝‍👩🏻	käest kinni hoidvad naised keskmiselt hele nahatoon hele nahatoon
-👩🏼‍🤝‍👩🏽	käest kinni hoidvad naised keskmiselt hele nahatoon keskmine nahatoon
-👩🏼‍🤝‍👩🏾	käest kinni hoidvad naised keskmiselt hele nahatoon keskmiselt tume nahatoon
-👩🏼‍🤝‍👩🏿	käest kinni hoidvad naised keskmiselt hele nahatoon tume nahatoon
-👩🏼‍🦯	valge kepiga naine keskmiselt hele nahatoon
-👩🏼‍🦯‍➡	valge kepiga naine keskmiselt hele nahatoon suunaga paremale
-👩🏼‍🦰	naine keskmiselt hele nahatoon punased juuksed
-👩🏼‍🦱	naine keskmiselt hele nahatoon lokkis juuksed
-👩🏼‍🦲	naine keskmiselt hele nahatoon kiilaspea
-👩🏼‍🦳	naine keskmiselt hele nahatoon heledad juuksed
-👩🏼‍🦼	elektriratastoolis olev naine keskmiselt hele nahatoon
-👩🏼‍🦼‍➡	elektriratastoolis olev naine keskmiselt hele nahatoon suunaga paremale
-👩🏼‍🦽	manuaalratastoolis olev naine keskmiselt hele nahatoon
-👩🏼‍🦽‍➡	manuaalratastoolis olev naine keskmiselt hele nahatoon suunaga paremale
-👩🏼‍🫯‍👩🏻	maadlevad naised keskmiselt hele nahatoon hele nahatoon
-👩🏼‍🫯‍👩🏽	maadlevad naised keskmiselt hele nahatoon keskmine nahatoon
-👩🏼‍🫯‍👩🏾	maadlevad naised keskmiselt hele nahatoon keskmiselt tume nahatoon
-👩🏼‍🫯‍👩🏿	maadlevad naised keskmiselt hele nahatoon tume nahatoon
+👩🏼✈	naispiloot keskmiselt hele nahatoon
+👩🏼❤👨🏻	paarike südamega naine mees keskmiselt hele nahatoon hele nahatoon
+👩🏼❤👨🏼	paarike südamega naine mees keskmiselt hele nahatoon
+👩🏼❤👨🏽	paarike südamega naine mees keskmiselt hele nahatoon keskmine nahatoon
+👩🏼❤👨🏾	paarike südamega naine mees keskmiselt hele nahatoon keskmiselt tume nahatoon
+👩🏼❤👨🏿	paarike südamega naine mees keskmiselt hele nahatoon tume nahatoon
+👩🏼❤👩🏻	paarike südamega naine naine keskmiselt hele nahatoon hele nahatoon
+👩🏼❤👩🏼	paarike südamega naine naine keskmiselt hele nahatoon
+👩🏼❤👩🏽	paarike südamega naine naine keskmiselt hele nahatoon keskmine nahatoon
+👩🏼❤👩🏾	paarike südamega naine naine keskmiselt hele nahatoon keskmiselt tume nahatoon
+👩🏼❤👩🏿	paarike südamega naine naine keskmiselt hele nahatoon tume nahatoon
+👩🏼❤💋👨🏻	musi naine mees keskmiselt hele nahatoon hele nahatoon
+👩🏼❤💋👨🏼	musi naine mees keskmiselt hele nahatoon
+👩🏼❤💋👨🏽	musi naine mees keskmiselt hele nahatoon keskmine nahatoon
+👩🏼❤💋👨🏾	musi naine mees keskmiselt hele nahatoon keskmiselt tume nahatoon
+👩🏼❤💋👨🏿	musi naine mees keskmiselt hele nahatoon tume nahatoon
+👩🏼❤💋👩🏻	musi naine naine keskmiselt hele nahatoon hele nahatoon
+👩🏼❤💋👩🏼	musi naine naine keskmiselt hele nahatoon
+👩🏼❤💋👩🏽	musi naine naine keskmiselt hele nahatoon keskmine nahatoon
+👩🏼❤💋👩🏾	musi naine naine keskmiselt hele nahatoon keskmiselt tume nahatoon
+👩🏼❤💋👩🏿	musi naine naine keskmiselt hele nahatoon tume nahatoon
+👩🏼⚕	naisarst keskmiselt hele nahatoon
+👩🏼⚖	naiskohtunik keskmiselt hele nahatoon
+👩🏼🌾	naisfarmer keskmiselt hele nahatoon
+👩🏼🍳	naiskokk keskmiselt hele nahatoon
+👩🏼🍼	beebit toitev naine keskmiselt hele nahatoon
+👩🏼🎓	naisõpilane keskmiselt hele nahatoon
+👩🏼🎤	naislaulja keskmiselt hele nahatoon
+👩🏼🎨	naiskunstnik keskmiselt hele nahatoon
+👩🏼🏫	naisõpetaja keskmiselt hele nahatoon
+👩🏼🏭	naissoost tehasetööline keskmiselt hele nahatoon
+👩🏼🐰👩🏻	pidutsevad jänesekõrvadega naised keskmiselt hele nahatoon hele nahatoon
+👩🏼🐰👩🏽	pidutsevad jänesekõrvadega naised keskmiselt hele nahatoon keskmine nahatoon
+👩🏼🐰👩🏾	pidutsevad jänesekõrvadega naised keskmiselt hele nahatoon keskmiselt tume nahatoon
+👩🏼🐰👩🏿	pidutsevad jänesekõrvadega naised keskmiselt hele nahatoon tume nahatoon
+👩🏼💻	naisprogrammeerija keskmiselt hele nahatoon
+👩🏼💼	naiskontoritöötaja keskmiselt hele nahatoon
+👩🏼🔧	naismehaanik keskmiselt hele nahatoon
+👩🏼🔬	naisteadlane keskmiselt hele nahatoon
+👩🏼🚀	naisastronaut keskmiselt hele nahatoon
+👩🏼🚒	naistuletõrjuja keskmiselt hele nahatoon
+👩🏼🤝👨🏻	mees ja naine hoiavad käest kinni keskmiselt hele nahatoon hele nahatoon
+👩🏼🤝👨🏽	mees ja naine hoiavad käest kinni keskmiselt hele nahatoon keskmine nahatoon
+👩🏼🤝👨🏾	mees ja naine hoiavad käest kinni keskmiselt hele nahatoon keskmiselt tume nahatoon
+👩🏼🤝👨🏿	mees ja naine hoiavad käest kinni keskmiselt hele nahatoon tume nahatoon
+👩🏼🤝👩🏻	käest kinni hoidvad naised keskmiselt hele nahatoon hele nahatoon
+👩🏼🤝👩🏽	käest kinni hoidvad naised keskmiselt hele nahatoon keskmine nahatoon
+👩🏼🤝👩🏾	käest kinni hoidvad naised keskmiselt hele nahatoon keskmiselt tume nahatoon
+👩🏼🤝👩🏿	käest kinni hoidvad naised keskmiselt hele nahatoon tume nahatoon
+👩🏼🦯	valge kepiga naine keskmiselt hele nahatoon
+👩🏼🦯➡	valge kepiga naine keskmiselt hele nahatoon suunaga paremale
+👩🏼🦰	naine keskmiselt hele nahatoon punased juuksed
+👩🏼🦱	naine keskmiselt hele nahatoon lokkis juuksed
+👩🏼🦲	naine keskmiselt hele nahatoon kiilaspea
+👩🏼🦳	naine keskmiselt hele nahatoon heledad juuksed
+👩🏼🦼	elektriratastoolis olev naine keskmiselt hele nahatoon
+👩🏼🦼➡	elektriratastoolis olev naine keskmiselt hele nahatoon suunaga paremale
+👩🏼🦽	manuaalratastoolis olev naine keskmiselt hele nahatoon
+👩🏼🦽➡	manuaalratastoolis olev naine keskmiselt hele nahatoon suunaga paremale
+👩🏼🫯👩🏻	maadlevad naised keskmiselt hele nahatoon hele nahatoon
+👩🏼🫯👩🏽	maadlevad naised keskmiselt hele nahatoon keskmine nahatoon
+👩🏼🫯👩🏾	maadlevad naised keskmiselt hele nahatoon keskmiselt tume nahatoon
+👩🏼🫯👩🏿	maadlevad naised keskmiselt hele nahatoon tume nahatoon
 👩🏽	naine keskmine nahatoon
-👩🏽‍✈	naispiloot keskmine nahatoon
-👩🏽‍❤‍👨🏻	paarike südamega naine mees keskmine nahatoon hele nahatoon
-👩🏽‍❤‍👨🏼	paarike südamega naine mees keskmine nahatoon keskmiselt hele nahatoon
-👩🏽‍❤‍👨🏽	paarike südamega naine mees keskmine nahatoon
-👩🏽‍❤‍👨🏾	paarike südamega naine mees keskmine nahatoon keskmiselt tume nahatoon
-👩🏽‍❤‍👨🏿	paarike südamega naine mees keskmine nahatoon tume nahatoon
-👩🏽‍❤‍👩🏻	paarike südamega naine naine keskmine nahatoon hele nahatoon
-👩🏽‍❤‍👩🏼	paarike südamega naine naine keskmine nahatoon keskmiselt hele nahatoon
-👩🏽‍❤‍👩🏽	paarike südamega naine naine keskmine nahatoon
-👩🏽‍❤‍👩🏾	paarike südamega naine naine keskmine nahatoon keskmiselt tume nahatoon
-👩🏽‍❤‍👩🏿	paarike südamega naine naine keskmine nahatoon tume nahatoon
-👩🏽‍❤‍💋‍👨🏻	musi naine mees keskmine nahatoon hele nahatoon
-👩🏽‍❤‍💋‍👨🏼	musi naine mees keskmine nahatoon keskmiselt hele nahatoon
-👩🏽‍❤‍💋‍👨🏽	musi naine mees keskmine nahatoon
-👩🏽‍❤‍💋‍👨🏾	musi naine mees keskmine nahatoon keskmiselt tume nahatoon
-👩🏽‍❤‍💋‍👨🏿	musi naine mees keskmine nahatoon tume nahatoon
-👩🏽‍❤‍💋‍👩🏻	musi naine naine keskmine nahatoon hele nahatoon
-👩🏽‍❤‍💋‍👩🏼	musi naine naine keskmine nahatoon keskmiselt hele nahatoon
-👩🏽‍❤‍💋‍👩🏽	musi naine naine keskmine nahatoon
-👩🏽‍❤‍💋‍👩🏾	musi naine naine keskmine nahatoon keskmiselt tume nahatoon
-👩🏽‍❤‍💋‍👩🏿	musi naine naine keskmine nahatoon tume nahatoon
-👩🏽‍⚕	naisarst keskmine nahatoon
-👩🏽‍⚖	naiskohtunik keskmine nahatoon
-👩🏽‍🌾	naisfarmer keskmine nahatoon
-👩🏽‍🍳	naiskokk keskmine nahatoon
-👩🏽‍🍼	beebit toitev naine keskmine nahatoon
-👩🏽‍🎓	naisõpilane keskmine nahatoon
-👩🏽‍🎤	naislaulja keskmine nahatoon
-👩🏽‍🎨	naiskunstnik keskmine nahatoon
-👩🏽‍🏫	naisõpetaja keskmine nahatoon
-👩🏽‍🏭	naissoost tehasetööline keskmine nahatoon
-👩🏽‍🐰‍👩🏻	pidutsevad jänesekõrvadega naised keskmine nahatoon hele nahatoon
-👩🏽‍🐰‍👩🏼	pidutsevad jänesekõrvadega naised keskmine nahatoon keskmiselt hele nahatoon
-👩🏽‍🐰‍👩🏾	pidutsevad jänesekõrvadega naised keskmine nahatoon keskmiselt tume nahatoon
-👩🏽‍🐰‍👩🏿	pidutsevad jänesekõrvadega naised keskmine nahatoon tume nahatoon
-👩🏽‍💻	naisprogrammeerija keskmine nahatoon
-👩🏽‍💼	naiskontoritöötaja keskmine nahatoon
-👩🏽‍🔧	naismehaanik keskmine nahatoon
-👩🏽‍🔬	naisteadlane keskmine nahatoon
-👩🏽‍🚀	naisastronaut keskmine nahatoon
-👩🏽‍🚒	naistuletõrjuja keskmine nahatoon
-👩🏽‍🤝‍👨🏻	mees ja naine hoiavad käest kinni keskmine nahatoon hele nahatoon
-👩🏽‍🤝‍👨🏼	mees ja naine hoiavad käest kinni keskmine nahatoon keskmiselt hele nahatoon
-👩🏽‍🤝‍👨🏾	mees ja naine hoiavad käest kinni keskmine nahatoon keskmiselt tume nahatoon
-👩🏽‍🤝‍👨🏿	mees ja naine hoiavad käest kinni keskmine nahatoon tume nahatoon
-👩🏽‍🤝‍👩🏻	käest kinni hoidvad naised keskmine nahatoon hele nahatoon
-👩🏽‍🤝‍👩🏼	käest kinni hoidvad naised keskmine nahatoon keskmiselt hele nahatoon
-👩🏽‍🤝‍👩🏾	käest kinni hoidvad naised keskmine nahatoon keskmiselt tume nahatoon
-👩🏽‍🤝‍👩🏿	käest kinni hoidvad naised keskmine nahatoon tume nahatoon
-👩🏽‍🦯	valge kepiga naine keskmine nahatoon
-👩🏽‍🦯‍➡	valge kepiga naine keskmine nahatoon suunaga paremale
-👩🏽‍🦰	naine keskmine nahatoon punased juuksed
-👩🏽‍🦱	naine keskmine nahatoon lokkis juuksed
-👩🏽‍🦲	naine keskmine nahatoon kiilaspea
-👩🏽‍🦳	naine keskmine nahatoon heledad juuksed
-👩🏽‍🦼	elektriratastoolis olev naine keskmine nahatoon
-👩🏽‍🦼‍➡	elektriratastoolis olev naine keskmine nahatoon suunaga paremale
-👩🏽‍🦽	manuaalratastoolis olev naine keskmine nahatoon
-👩🏽‍🦽‍➡	manuaalratastoolis olev naine keskmine nahatoon suunaga paremale
-👩🏽‍🫯‍👩🏻	maadlevad naised keskmine nahatoon hele nahatoon
-👩🏽‍🫯‍👩🏼	maadlevad naised keskmine nahatoon keskmiselt hele nahatoon
-👩🏽‍🫯‍👩🏾	maadlevad naised keskmine nahatoon keskmiselt tume nahatoon
-👩🏽‍🫯‍👩🏿	maadlevad naised keskmine nahatoon tume nahatoon
+👩🏽✈	naispiloot keskmine nahatoon
+👩🏽❤👨🏻	paarike südamega naine mees keskmine nahatoon hele nahatoon
+👩🏽❤👨🏼	paarike südamega naine mees keskmine nahatoon keskmiselt hele nahatoon
+👩🏽❤👨🏽	paarike südamega naine mees keskmine nahatoon
+👩🏽❤👨🏾	paarike südamega naine mees keskmine nahatoon keskmiselt tume nahatoon
+👩🏽❤👨🏿	paarike südamega naine mees keskmine nahatoon tume nahatoon
+👩🏽❤👩🏻	paarike südamega naine naine keskmine nahatoon hele nahatoon
+👩🏽❤👩🏼	paarike südamega naine naine keskmine nahatoon keskmiselt hele nahatoon
+👩🏽❤👩🏽	paarike südamega naine naine keskmine nahatoon
+👩🏽❤👩🏾	paarike südamega naine naine keskmine nahatoon keskmiselt tume nahatoon
+👩🏽❤👩🏿	paarike südamega naine naine keskmine nahatoon tume nahatoon
+👩🏽❤💋👨🏻	musi naine mees keskmine nahatoon hele nahatoon
+👩🏽❤💋👨🏼	musi naine mees keskmine nahatoon keskmiselt hele nahatoon
+👩🏽❤💋👨🏽	musi naine mees keskmine nahatoon
+👩🏽❤💋👨🏾	musi naine mees keskmine nahatoon keskmiselt tume nahatoon
+👩🏽❤💋👨🏿	musi naine mees keskmine nahatoon tume nahatoon
+👩🏽❤💋👩🏻	musi naine naine keskmine nahatoon hele nahatoon
+👩🏽❤💋👩🏼	musi naine naine keskmine nahatoon keskmiselt hele nahatoon
+👩🏽❤💋👩🏽	musi naine naine keskmine nahatoon
+👩🏽❤💋👩🏾	musi naine naine keskmine nahatoon keskmiselt tume nahatoon
+👩🏽❤💋👩🏿	musi naine naine keskmine nahatoon tume nahatoon
+👩🏽⚕	naisarst keskmine nahatoon
+👩🏽⚖	naiskohtunik keskmine nahatoon
+👩🏽🌾	naisfarmer keskmine nahatoon
+👩🏽🍳	naiskokk keskmine nahatoon
+👩🏽🍼	beebit toitev naine keskmine nahatoon
+👩🏽🎓	naisõpilane keskmine nahatoon
+👩🏽🎤	naislaulja keskmine nahatoon
+👩🏽🎨	naiskunstnik keskmine nahatoon
+👩🏽🏫	naisõpetaja keskmine nahatoon
+👩🏽🏭	naissoost tehasetööline keskmine nahatoon
+👩🏽🐰👩🏻	pidutsevad jänesekõrvadega naised keskmine nahatoon hele nahatoon
+👩🏽🐰👩🏼	pidutsevad jänesekõrvadega naised keskmine nahatoon keskmiselt hele nahatoon
+👩🏽🐰👩🏾	pidutsevad jänesekõrvadega naised keskmine nahatoon keskmiselt tume nahatoon
+👩🏽🐰👩🏿	pidutsevad jänesekõrvadega naised keskmine nahatoon tume nahatoon
+👩🏽💻	naisprogrammeerija keskmine nahatoon
+👩🏽💼	naiskontoritöötaja keskmine nahatoon
+👩🏽🔧	naismehaanik keskmine nahatoon
+👩🏽🔬	naisteadlane keskmine nahatoon
+👩🏽🚀	naisastronaut keskmine nahatoon
+👩🏽🚒	naistuletõrjuja keskmine nahatoon
+👩🏽🤝👨🏻	mees ja naine hoiavad käest kinni keskmine nahatoon hele nahatoon
+👩🏽🤝👨🏼	mees ja naine hoiavad käest kinni keskmine nahatoon keskmiselt hele nahatoon
+👩🏽🤝👨🏾	mees ja naine hoiavad käest kinni keskmine nahatoon keskmiselt tume nahatoon
+👩🏽🤝👨🏿	mees ja naine hoiavad käest kinni keskmine nahatoon tume nahatoon
+👩🏽🤝👩🏻	käest kinni hoidvad naised keskmine nahatoon hele nahatoon
+👩🏽🤝👩🏼	käest kinni hoidvad naised keskmine nahatoon keskmiselt hele nahatoon
+👩🏽🤝👩🏾	käest kinni hoidvad naised keskmine nahatoon keskmiselt tume nahatoon
+👩🏽🤝👩🏿	käest kinni hoidvad naised keskmine nahatoon tume nahatoon
+👩🏽🦯	valge kepiga naine keskmine nahatoon
+👩🏽🦯➡	valge kepiga naine keskmine nahatoon suunaga paremale
+👩🏽🦰	naine keskmine nahatoon punased juuksed
+👩🏽🦱	naine keskmine nahatoon lokkis juuksed
+👩🏽🦲	naine keskmine nahatoon kiilaspea
+👩🏽🦳	naine keskmine nahatoon heledad juuksed
+👩🏽🦼	elektriratastoolis olev naine keskmine nahatoon
+👩🏽🦼➡	elektriratastoolis olev naine keskmine nahatoon suunaga paremale
+👩🏽🦽	manuaalratastoolis olev naine keskmine nahatoon
+👩🏽🦽➡	manuaalratastoolis olev naine keskmine nahatoon suunaga paremale
+👩🏽🫯👩🏻	maadlevad naised keskmine nahatoon hele nahatoon
+👩🏽🫯👩🏼	maadlevad naised keskmine nahatoon keskmiselt hele nahatoon
+👩🏽🫯👩🏾	maadlevad naised keskmine nahatoon keskmiselt tume nahatoon
+👩🏽🫯👩🏿	maadlevad naised keskmine nahatoon tume nahatoon
 👩🏾	naine keskmiselt tume nahatoon
-👩🏾‍✈	naispiloot keskmiselt tume nahatoon
-👩🏾‍❤‍👨🏻	paarike südamega naine mees keskmiselt tume nahatoon hele nahatoon
-👩🏾‍❤‍👨🏼	paarike südamega naine mees keskmiselt tume nahatoon keskmiselt hele nahatoon
-👩🏾‍❤‍👨🏽	paarike südamega naine mees keskmiselt tume nahatoon keskmine nahatoon
-👩🏾‍❤‍👨🏾	paarike südamega naine mees keskmiselt tume nahatoon
-👩🏾‍❤‍👨🏿	paarike südamega naine mees keskmiselt tume nahatoon tume nahatoon
-👩🏾‍❤‍👩🏻	paarike südamega naine naine keskmiselt tume nahatoon hele nahatoon
-👩🏾‍❤‍👩🏼	paarike südamega naine naine keskmiselt tume nahatoon keskmiselt hele nahatoon
-👩🏾‍❤‍👩🏽	paarike südamega naine naine keskmiselt tume nahatoon keskmine nahatoon
-👩🏾‍❤‍👩🏾	paarike südamega naine naine keskmiselt tume nahatoon
-👩🏾‍❤‍👩🏿	paarike südamega naine naine keskmiselt tume nahatoon tume nahatoon
-👩🏾‍❤‍💋‍👨🏻	musi naine mees keskmiselt tume nahatoon hele nahatoon
-👩🏾‍❤‍💋‍👨🏼	musi naine mees keskmiselt tume nahatoon keskmiselt hele nahatoon
-👩🏾‍❤‍💋‍👨🏽	musi naine mees keskmiselt tume nahatoon keskmine nahatoon
-👩🏾‍❤‍💋‍👨🏾	musi naine mees keskmiselt tume nahatoon
-👩🏾‍❤‍💋‍👨🏿	musi naine mees keskmiselt tume nahatoon tume nahatoon
-👩🏾‍❤‍💋‍👩🏻	musi naine naine keskmiselt tume nahatoon hele nahatoon
-👩🏾‍❤‍💋‍👩🏼	musi naine naine keskmiselt tume nahatoon keskmiselt hele nahatoon
-👩🏾‍❤‍💋‍👩🏽	musi naine naine keskmiselt tume nahatoon keskmine nahatoon
-👩🏾‍❤‍💋‍👩🏾	musi naine naine keskmiselt tume nahatoon
-👩🏾‍❤‍💋‍👩🏿	musi naine naine keskmiselt tume nahatoon tume nahatoon
-👩🏾‍⚕	naisarst keskmiselt tume nahatoon
-👩🏾‍⚖	naiskohtunik keskmiselt tume nahatoon
-👩🏾‍🌾	naisfarmer keskmiselt tume nahatoon
-👩🏾‍🍳	naiskokk keskmiselt tume nahatoon
-👩🏾‍🍼	beebit toitev naine keskmiselt tume nahatoon
-👩🏾‍🎓	naisõpilane keskmiselt tume nahatoon
-👩🏾‍🎤	naislaulja keskmiselt tume nahatoon
-👩🏾‍🎨	naiskunstnik keskmiselt tume nahatoon
-👩🏾‍🏫	naisõpetaja keskmiselt tume nahatoon
-👩🏾‍🏭	naissoost tehasetööline keskmiselt tume nahatoon
-👩🏾‍🐰‍👩🏻	pidutsevad jänesekõrvadega naised keskmiselt tume nahatoon hele nahatoon
-👩🏾‍🐰‍👩🏼	pidutsevad jänesekõrvadega naised keskmiselt tume nahatoon keskmiselt hele nahatoon
-👩🏾‍🐰‍👩🏽	pidutsevad jänesekõrvadega naised keskmiselt tume nahatoon keskmine nahatoon
-👩🏾‍🐰‍👩🏿	pidutsevad jänesekõrvadega naised keskmiselt tume nahatoon tume nahatoon
-👩🏾‍💻	naisprogrammeerija keskmiselt tume nahatoon
-👩🏾‍💼	naiskontoritöötaja keskmiselt tume nahatoon
-👩🏾‍🔧	naismehaanik keskmiselt tume nahatoon
-👩🏾‍🔬	naisteadlane keskmiselt tume nahatoon
-👩🏾‍🚀	naisastronaut keskmiselt tume nahatoon
-👩🏾‍🚒	naistuletõrjuja keskmiselt tume nahatoon
-👩🏾‍🤝‍👨🏻	mees ja naine hoiavad käest kinni keskmiselt tume nahatoon hele nahatoon
-👩🏾‍🤝‍👨🏼	mees ja naine hoiavad käest kinni keskmiselt tume nahatoon keskmiselt hele nahatoon
-👩🏾‍🤝‍👨🏽	mees ja naine hoiavad käest kinni keskmiselt tume nahatoon keskmine nahatoon
-👩🏾‍🤝‍👨🏿	mees ja naine hoiavad käest kinni keskmiselt tume nahatoon tume nahatoon
-👩🏾‍🤝‍👩🏻	käest kinni hoidvad naised keskmiselt tume nahatoon hele nahatoon
-👩🏾‍🤝‍👩🏼	käest kinni hoidvad naised keskmiselt tume nahatoon keskmiselt hele nahatoon
-👩🏾‍🤝‍👩🏽	käest kinni hoidvad naised keskmiselt tume nahatoon keskmine nahatoon
-👩🏾‍🤝‍👩🏿	käest kinni hoidvad naised keskmiselt tume nahatoon tume nahatoon
-👩🏾‍🦯	valge kepiga naine keskmiselt tume nahatoon
-👩🏾‍🦯‍➡	valge kepiga naine keskmiselt tume nahatoon suunaga paremale
-👩🏾‍🦰	naine keskmiselt tume nahatoon punased juuksed
-👩🏾‍🦱	naine keskmiselt tume nahatoon lokkis juuksed
-👩🏾‍🦲	naine keskmiselt tume nahatoon kiilaspea
-👩🏾‍🦳	naine keskmiselt tume nahatoon heledad juuksed
-👩🏾‍🦼	elektriratastoolis olev naine keskmiselt tume nahatoon
-👩🏾‍🦼‍➡	elektriratastoolis olev naine keskmiselt tume nahatoon suunaga paremale
-👩🏾‍🦽	manuaalratastoolis olev naine keskmiselt tume nahatoon
-👩🏾‍🦽‍➡	manuaalratastoolis olev naine keskmiselt tume nahatoon suunaga paremale
-👩🏾‍🫯‍👩🏻	maadlevad naised keskmiselt tume nahatoon hele nahatoon
-👩🏾‍🫯‍👩🏼	maadlevad naised keskmiselt tume nahatoon keskmiselt hele nahatoon
-👩🏾‍🫯‍👩🏽	maadlevad naised keskmiselt tume nahatoon keskmine nahatoon
-👩🏾‍🫯‍👩🏿	maadlevad naised keskmiselt tume nahatoon tume nahatoon
+👩🏾✈	naispiloot keskmiselt tume nahatoon
+👩🏾❤👨🏻	paarike südamega naine mees keskmiselt tume nahatoon hele nahatoon
+👩🏾❤👨🏼	paarike südamega naine mees keskmiselt tume nahatoon keskmiselt hele nahatoon
+👩🏾❤👨🏽	paarike südamega naine mees keskmiselt tume nahatoon keskmine nahatoon
+👩🏾❤👨🏾	paarike südamega naine mees keskmiselt tume nahatoon
+👩🏾❤👨🏿	paarike südamega naine mees keskmiselt tume nahatoon tume nahatoon
+👩🏾❤👩🏻	paarike südamega naine naine keskmiselt tume nahatoon hele nahatoon
+👩🏾❤👩🏼	paarike südamega naine naine keskmiselt tume nahatoon keskmiselt hele nahatoon
+👩🏾❤👩🏽	paarike südamega naine naine keskmiselt tume nahatoon keskmine nahatoon
+👩🏾❤👩🏾	paarike südamega naine naine keskmiselt tume nahatoon
+👩🏾❤👩🏿	paarike südamega naine naine keskmiselt tume nahatoon tume nahatoon
+👩🏾❤💋👨🏻	musi naine mees keskmiselt tume nahatoon hele nahatoon
+👩🏾❤💋👨🏼	musi naine mees keskmiselt tume nahatoon keskmiselt hele nahatoon
+👩🏾❤💋👨🏽	musi naine mees keskmiselt tume nahatoon keskmine nahatoon
+👩🏾❤💋👨🏾	musi naine mees keskmiselt tume nahatoon
+👩🏾❤💋👨🏿	musi naine mees keskmiselt tume nahatoon tume nahatoon
+👩🏾❤💋👩🏻	musi naine naine keskmiselt tume nahatoon hele nahatoon
+👩🏾❤💋👩🏼	musi naine naine keskmiselt tume nahatoon keskmiselt hele nahatoon
+👩🏾❤💋👩🏽	musi naine naine keskmiselt tume nahatoon keskmine nahatoon
+👩🏾❤💋👩🏾	musi naine naine keskmiselt tume nahatoon
+👩🏾❤💋👩🏿	musi naine naine keskmiselt tume nahatoon tume nahatoon
+👩🏾⚕	naisarst keskmiselt tume nahatoon
+👩🏾⚖	naiskohtunik keskmiselt tume nahatoon
+👩🏾🌾	naisfarmer keskmiselt tume nahatoon
+👩🏾🍳	naiskokk keskmiselt tume nahatoon
+👩🏾🍼	beebit toitev naine keskmiselt tume nahatoon
+👩🏾🎓	naisõpilane keskmiselt tume nahatoon
+👩🏾🎤	naislaulja keskmiselt tume nahatoon
+👩🏾🎨	naiskunstnik keskmiselt tume nahatoon
+👩🏾🏫	naisõpetaja keskmiselt tume nahatoon
+👩🏾🏭	naissoost tehasetööline keskmiselt tume nahatoon
+👩🏾🐰👩🏻	pidutsevad jänesekõrvadega naised keskmiselt tume nahatoon hele nahatoon
+👩🏾🐰👩🏼	pidutsevad jänesekõrvadega naised keskmiselt tume nahatoon keskmiselt hele nahatoon
+👩🏾🐰👩🏽	pidutsevad jänesekõrvadega naised keskmiselt tume nahatoon keskmine nahatoon
+👩🏾🐰👩🏿	pidutsevad jänesekõrvadega naised keskmiselt tume nahatoon tume nahatoon
+👩🏾💻	naisprogrammeerija keskmiselt tume nahatoon
+👩🏾💼	naiskontoritöötaja keskmiselt tume nahatoon
+👩🏾🔧	naismehaanik keskmiselt tume nahatoon
+👩🏾🔬	naisteadlane keskmiselt tume nahatoon
+👩🏾🚀	naisastronaut keskmiselt tume nahatoon
+👩🏾🚒	naistuletõrjuja keskmiselt tume nahatoon
+👩🏾🤝👨🏻	mees ja naine hoiavad käest kinni keskmiselt tume nahatoon hele nahatoon
+👩🏾🤝👨🏼	mees ja naine hoiavad käest kinni keskmiselt tume nahatoon keskmiselt hele nahatoon
+👩🏾🤝👨🏽	mees ja naine hoiavad käest kinni keskmiselt tume nahatoon keskmine nahatoon
+👩🏾🤝👨🏿	mees ja naine hoiavad käest kinni keskmiselt tume nahatoon tume nahatoon
+👩🏾🤝👩🏻	käest kinni hoidvad naised keskmiselt tume nahatoon hele nahatoon
+👩🏾🤝👩🏼	käest kinni hoidvad naised keskmiselt tume nahatoon keskmiselt hele nahatoon
+👩🏾🤝👩🏽	käest kinni hoidvad naised keskmiselt tume nahatoon keskmine nahatoon
+👩🏾🤝👩🏿	käest kinni hoidvad naised keskmiselt tume nahatoon tume nahatoon
+👩🏾🦯	valge kepiga naine keskmiselt tume nahatoon
+👩🏾🦯➡	valge kepiga naine keskmiselt tume nahatoon suunaga paremale
+👩🏾🦰	naine keskmiselt tume nahatoon punased juuksed
+👩🏾🦱	naine keskmiselt tume nahatoon lokkis juuksed
+👩🏾🦲	naine keskmiselt tume nahatoon kiilaspea
+👩🏾🦳	naine keskmiselt tume nahatoon heledad juuksed
+👩🏾🦼	elektriratastoolis olev naine keskmiselt tume nahatoon
+👩🏾🦼➡	elektriratastoolis olev naine keskmiselt tume nahatoon suunaga paremale
+👩🏾🦽	manuaalratastoolis olev naine keskmiselt tume nahatoon
+👩🏾🦽➡	manuaalratastoolis olev naine keskmiselt tume nahatoon suunaga paremale
+👩🏾🫯👩🏻	maadlevad naised keskmiselt tume nahatoon hele nahatoon
+👩🏾🫯👩🏼	maadlevad naised keskmiselt tume nahatoon keskmiselt hele nahatoon
+👩🏾🫯👩🏽	maadlevad naised keskmiselt tume nahatoon keskmine nahatoon
+👩🏾🫯👩🏿	maadlevad naised keskmiselt tume nahatoon tume nahatoon
 👩🏿	naine tume nahatoon
-👩🏿‍✈	naispiloot tume nahatoon
-👩🏿‍❤‍👨🏻	paarike südamega naine mees tume nahatoon hele nahatoon
-👩🏿‍❤‍👨🏼	paarike südamega naine mees tume nahatoon keskmiselt hele nahatoon
-👩🏿‍❤‍👨🏽	paarike südamega naine mees tume nahatoon keskmine nahatoon
-👩🏿‍❤‍👨🏾	paarike südamega naine mees tume nahatoon keskmiselt tume nahatoon
-👩🏿‍❤‍👨🏿	paarike südamega naine mees tume nahatoon
-👩🏿‍❤‍👩🏻	paarike südamega naine naine tume nahatoon hele nahatoon
-👩🏿‍❤‍👩🏼	paarike südamega naine naine tume nahatoon keskmiselt hele nahatoon
-👩🏿‍❤‍👩🏽	paarike südamega naine naine tume nahatoon keskmine nahatoon
-👩🏿‍❤‍👩🏾	paarike südamega naine naine tume nahatoon keskmiselt tume nahatoon
-👩🏿‍❤‍👩🏿	paarike südamega naine naine tume nahatoon
-👩🏿‍❤‍💋‍👨🏻	musi naine mees tume nahatoon hele nahatoon
-👩🏿‍❤‍💋‍👨🏼	musi naine mees tume nahatoon keskmiselt hele nahatoon
-👩🏿‍❤‍💋‍👨🏽	musi naine mees tume nahatoon keskmine nahatoon
-👩🏿‍❤‍💋‍👨🏾	musi naine mees tume nahatoon keskmiselt tume nahatoon
-👩🏿‍❤‍💋‍👨🏿	musi naine mees tume nahatoon
-👩🏿‍❤‍💋‍👩🏻	musi naine naine tume nahatoon hele nahatoon
-👩🏿‍❤‍💋‍👩🏼	musi naine naine tume nahatoon keskmiselt hele nahatoon
-👩🏿‍❤‍💋‍👩🏽	musi naine naine tume nahatoon keskmine nahatoon
-👩🏿‍❤‍💋‍👩🏾	musi naine naine tume nahatoon keskmiselt tume nahatoon
-👩🏿‍❤‍💋‍👩🏿	musi naine naine tume nahatoon
-👩🏿‍⚕	naisarst tume nahatoon
-👩🏿‍⚖	naiskohtunik tume nahatoon
-👩🏿‍🌾	naisfarmer tume nahatoon
-👩🏿‍🍳	naiskokk tume nahatoon
-👩🏿‍🍼	beebit toitev naine tume nahatoon
-👩🏿‍🎓	naisõpilane tume nahatoon
-👩🏿‍🎤	naislaulja tume nahatoon
-👩🏿‍🎨	naiskunstnik tume nahatoon
-👩🏿‍🏫	naisõpetaja tume nahatoon
-👩🏿‍🏭	naissoost tehasetööline tume nahatoon
-👩🏿‍🐰‍👩🏻	pidutsevad jänesekõrvadega naised tume nahatoon hele nahatoon
-👩🏿‍🐰‍👩🏼	pidutsevad jänesekõrvadega naised tume nahatoon keskmiselt hele nahatoon
-👩🏿‍🐰‍👩🏽	pidutsevad jänesekõrvadega naised tume nahatoon keskmine nahatoon
-👩🏿‍🐰‍👩🏾	pidutsevad jänesekõrvadega naised tume nahatoon keskmiselt tume nahatoon
-👩🏿‍💻	naisprogrammeerija tume nahatoon
-👩🏿‍💼	naiskontoritöötaja tume nahatoon
-👩🏿‍🔧	naismehaanik tume nahatoon
-👩🏿‍🔬	naisteadlane tume nahatoon
-👩🏿‍🚀	naisastronaut tume nahatoon
-👩🏿‍🚒	naistuletõrjuja tume nahatoon
-👩🏿‍🤝‍👨🏻	mees ja naine hoiavad käest kinni tume nahatoon hele nahatoon
-👩🏿‍🤝‍👨🏼	mees ja naine hoiavad käest kinni tume nahatoon keskmiselt hele nahatoon
-👩🏿‍🤝‍👨🏽	mees ja naine hoiavad käest kinni tume nahatoon keskmine nahatoon
-👩🏿‍🤝‍👨🏾	mees ja naine hoiavad käest kinni tume nahatoon keskmiselt tume nahatoon
-👩🏿‍🤝‍👩🏻	käest kinni hoidvad naised tume nahatoon hele nahatoon
-👩🏿‍🤝‍👩🏼	käest kinni hoidvad naised tume nahatoon keskmiselt hele nahatoon
-👩🏿‍🤝‍👩🏽	käest kinni hoidvad naised tume nahatoon keskmine nahatoon
-👩🏿‍🤝‍👩🏾	käest kinni hoidvad naised tume nahatoon keskmiselt tume nahatoon
-👩🏿‍🦯	valge kepiga naine tume nahatoon
-👩🏿‍🦯‍➡	valge kepiga naine tume nahatoon suunaga paremale
-👩🏿‍🦰	naine tume nahatoon punased juuksed
-👩🏿‍🦱	naine tume nahatoon lokkis juuksed
-👩🏿‍🦲	naine tume nahatoon kiilaspea
-👩🏿‍🦳	naine tume nahatoon heledad juuksed
-👩🏿‍🦼	elektriratastoolis olev naine tume nahatoon
-👩🏿‍🦼‍➡	elektriratastoolis olev naine tume nahatoon suunaga paremale
-👩🏿‍🦽	manuaalratastoolis olev naine tume nahatoon
-👩🏿‍🦽‍➡	manuaalratastoolis olev naine tume nahatoon suunaga paremale
-👩🏿‍🫯‍👩🏻	maadlevad naised tume nahatoon hele nahatoon
-👩🏿‍🫯‍👩🏼	maadlevad naised tume nahatoon keskmiselt hele nahatoon
-👩🏿‍🫯‍👩🏽	maadlevad naised tume nahatoon keskmine nahatoon
-👩🏿‍🫯‍👩🏾	maadlevad naised tume nahatoon keskmiselt tume nahatoon
-👩‍👦	perekond naine poiss
-👩‍👦‍👦	perekond naine poiss poiss
-👩‍👧	perekond naine tüdruk
-👩‍👧‍👦	perekond naine tüdruk poiss
-👩‍👧‍👧	perekond naine tüdruk tüdruk
-👩‍👩‍👦	perekond naine naine poiss
-👩‍👩‍👦‍👦	perekond naine naine poiss poiss
-👩‍👩‍👧	perekond naine naine tüdruk
-👩‍👩‍👧‍👦	perekond naine naine tüdruk poiss
-👩‍👩‍👧‍👧	perekond naine naine tüdruk tüdruk
-👩‍💻	naisprogrammeerija
-👩‍💼	naiskontoritöötaja
-👩‍🔧	naismehaanik
-👩‍🔬	naisteadlane
-👩‍🚀	naisastronaut
-👩‍🚒	naistuletõrjuja
-👩‍🦯	valge kepiga naine
-👩‍🦯‍➡	valge kepiga naine suunaga paremale
-👩‍🦰	naine punased juuksed
-👩‍🦱	naine lokkis juuksed
-👩‍🦲	naine kiilaspea
-👩‍🦳	naine heledad juuksed
-👩‍🦼	elektriratastoolis olev naine
-👩‍🦼‍➡	elektriratastoolis olev naine suunaga paremale
-👩‍🦽	manuaalratastoolis olev naine
-👩‍🦽‍➡	manuaalratastoolis olev naine suunaga paremale
+👩🏿✈	naispiloot tume nahatoon
+👩🏿❤👨🏻	paarike südamega naine mees tume nahatoon hele nahatoon
+👩🏿❤👨🏼	paarike südamega naine mees tume nahatoon keskmiselt hele nahatoon
+👩🏿❤👨🏽	paarike südamega naine mees tume nahatoon keskmine nahatoon
+👩🏿❤👨🏾	paarike südamega naine mees tume nahatoon keskmiselt tume nahatoon
+👩🏿❤👨🏿	paarike südamega naine mees tume nahatoon
+👩🏿❤👩🏻	paarike südamega naine naine tume nahatoon hele nahatoon
+👩🏿❤👩🏼	paarike südamega naine naine tume nahatoon keskmiselt hele nahatoon
+👩🏿❤👩🏽	paarike südamega naine naine tume nahatoon keskmine nahatoon
+👩🏿❤👩🏾	paarike südamega naine naine tume nahatoon keskmiselt tume nahatoon
+👩🏿❤👩🏿	paarike südamega naine naine tume nahatoon
+👩🏿❤💋👨🏻	musi naine mees tume nahatoon hele nahatoon
+👩🏿❤💋👨🏼	musi naine mees tume nahatoon keskmiselt hele nahatoon
+👩🏿❤💋👨🏽	musi naine mees tume nahatoon keskmine nahatoon
+👩🏿❤💋👨🏾	musi naine mees tume nahatoon keskmiselt tume nahatoon
+👩🏿❤💋👨🏿	musi naine mees tume nahatoon
+👩🏿❤💋👩🏻	musi naine naine tume nahatoon hele nahatoon
+👩🏿❤💋👩🏼	musi naine naine tume nahatoon keskmiselt hele nahatoon
+👩🏿❤💋👩🏽	musi naine naine tume nahatoon keskmine nahatoon
+👩🏿❤💋👩🏾	musi naine naine tume nahatoon keskmiselt tume nahatoon
+👩🏿❤💋👩🏿	musi naine naine tume nahatoon
+👩🏿⚕	naisarst tume nahatoon
+👩🏿⚖	naiskohtunik tume nahatoon
+👩🏿🌾	naisfarmer tume nahatoon
+👩🏿🍳	naiskokk tume nahatoon
+👩🏿🍼	beebit toitev naine tume nahatoon
+👩🏿🎓	naisõpilane tume nahatoon
+👩🏿🎤	naislaulja tume nahatoon
+👩🏿🎨	naiskunstnik tume nahatoon
+👩🏿🏫	naisõpetaja tume nahatoon
+👩🏿🏭	naissoost tehasetööline tume nahatoon
+👩🏿🐰👩🏻	pidutsevad jänesekõrvadega naised tume nahatoon hele nahatoon
+👩🏿🐰👩🏼	pidutsevad jänesekõrvadega naised tume nahatoon keskmiselt hele nahatoon
+👩🏿🐰👩🏽	pidutsevad jänesekõrvadega naised tume nahatoon keskmine nahatoon
+👩🏿🐰👩🏾	pidutsevad jänesekõrvadega naised tume nahatoon keskmiselt tume nahatoon
+👩🏿💻	naisprogrammeerija tume nahatoon
+👩🏿💼	naiskontoritöötaja tume nahatoon
+👩🏿🔧	naismehaanik tume nahatoon
+👩🏿🔬	naisteadlane tume nahatoon
+👩🏿🚀	naisastronaut tume nahatoon
+👩🏿🚒	naistuletõrjuja tume nahatoon
+👩🏿🤝👨🏻	mees ja naine hoiavad käest kinni tume nahatoon hele nahatoon
+👩🏿🤝👨🏼	mees ja naine hoiavad käest kinni tume nahatoon keskmiselt hele nahatoon
+👩🏿🤝👨🏽	mees ja naine hoiavad käest kinni tume nahatoon keskmine nahatoon
+👩🏿🤝👨🏾	mees ja naine hoiavad käest kinni tume nahatoon keskmiselt tume nahatoon
+👩🏿🤝👩🏻	käest kinni hoidvad naised tume nahatoon hele nahatoon
+👩🏿🤝👩🏼	käest kinni hoidvad naised tume nahatoon keskmiselt hele nahatoon
+👩🏿🤝👩🏽	käest kinni hoidvad naised tume nahatoon keskmine nahatoon
+👩🏿🤝👩🏾	käest kinni hoidvad naised tume nahatoon keskmiselt tume nahatoon
+👩🏿🦯	valge kepiga naine tume nahatoon
+👩🏿🦯➡	valge kepiga naine tume nahatoon suunaga paremale
+👩🏿🦰	naine tume nahatoon punased juuksed
+👩🏿🦱	naine tume nahatoon lokkis juuksed
+👩🏿🦲	naine tume nahatoon kiilaspea
+👩🏿🦳	naine tume nahatoon heledad juuksed
+👩🏿🦼	elektriratastoolis olev naine tume nahatoon
+👩🏿🦼➡	elektriratastoolis olev naine tume nahatoon suunaga paremale
+👩🏿🦽	manuaalratastoolis olev naine tume nahatoon
+👩🏿🦽➡	manuaalratastoolis olev naine tume nahatoon suunaga paremale
+👩🏿🫯👩🏻	maadlevad naised tume nahatoon hele nahatoon
+👩🏿🫯👩🏼	maadlevad naised tume nahatoon keskmiselt hele nahatoon
+👩🏿🫯👩🏽	maadlevad naised tume nahatoon keskmine nahatoon
+👩🏿🫯👩🏾	maadlevad naised tume nahatoon keskmiselt tume nahatoon
+👩👦	perekond naine poiss
+👩👦👦	perekond naine poiss poiss
+👩👧	perekond naine tüdruk
+👩👧👦	perekond naine tüdruk poiss
+👩👧👧	perekond naine tüdruk tüdruk
+👩👩👦	perekond naine naine poiss
+👩👩👦👦	perekond naine naine poiss poiss
+👩👩👧	perekond naine naine tüdruk
+👩👩👧👦	perekond naine naine tüdruk poiss
+👩👩👧👧	perekond naine naine tüdruk tüdruk
+👩💻	naisprogrammeerija
+👩💼	naiskontoritöötaja
+👩🔧	naismehaanik
+👩🔬	naisteadlane
+👩🚀	naisastronaut
+👩🚒	naistuletõrjuja
+👩🦯	valge kepiga naine
+👩🦯➡	valge kepiga naine suunaga paremale
+👩🦰	naine punased juuksed
+👩🦱	naine lokkis juuksed
+👩🦲	naine kiilaspea
+👩🦳	naine heledad juuksed
+👩🦼	elektriratastoolis olev naine
+👩🦼➡	elektriratastoolis olev naine suunaga paremale
+👩🦽	manuaalratastoolis olev naine
+👩🦽➡	manuaalratastoolis olev naine suunaga paremale
 👪	perekond
 👫	mees ja naine hoiavad käest kinni
 👫🏻	mees ja naine hoiavad käest kinni hele nahatoon
@@ -2006,77 +2006,77 @@ $textwords
 👭🏾	käest kinni hoidvad naised keskmiselt tume nahatoon
 👭🏿	käest kinni hoidvad naised tume nahatoon
 👮	politseinik
-👮‍♀	naispolitseinik
-👮‍♂	meespolitseinik
+👮♀	naispolitseinik
+👮♂	meespolitseinik
 👮🏻	politseinik hele nahatoon
-👮🏻‍♀	naispolitseinik hele nahatoon
-👮🏻‍♂	meespolitseinik hele nahatoon
+👮🏻♀	naispolitseinik hele nahatoon
+👮🏻♂	meespolitseinik hele nahatoon
 👮🏼	politseinik keskmiselt hele nahatoon
-👮🏼‍♀	naispolitseinik keskmiselt hele nahatoon
-👮🏼‍♂	meespolitseinik keskmiselt hele nahatoon
+👮🏼♀	naispolitseinik keskmiselt hele nahatoon
+👮🏼♂	meespolitseinik keskmiselt hele nahatoon
 👮🏽	politseinik keskmine nahatoon
-👮🏽‍♀	naispolitseinik keskmine nahatoon
-👮🏽‍♂	meespolitseinik keskmine nahatoon
+👮🏽♀	naispolitseinik keskmine nahatoon
+👮🏽♂	meespolitseinik keskmine nahatoon
 👮🏾	politseinik keskmiselt tume nahatoon
-👮🏾‍♀	naispolitseinik keskmiselt tume nahatoon
-👮🏾‍♂	meespolitseinik keskmiselt tume nahatoon
+👮🏾♀	naispolitseinik keskmiselt tume nahatoon
+👮🏾♂	meespolitseinik keskmiselt tume nahatoon
 👮🏿	politseinik tume nahatoon
-👮🏿‍♀	naispolitseinik tume nahatoon
-👮🏿‍♂	meespolitseinik tume nahatoon
+👮🏿♀	naispolitseinik tume nahatoon
+👮🏿♂	meespolitseinik tume nahatoon
 👯	pidutsevad jänesekõrvadega inimesed
-👯‍♀	pidutsevad jänesekõrvadega naised
-👯‍♂	pidutsevad jänesekõrvadega mehed
+👯♀	pidutsevad jänesekõrvadega naised
+👯♂	pidutsevad jänesekõrvadega mehed
 👯🏻	pidutsevad jänesekõrvadega inimesed hele nahatoon
-👯🏻‍♀	pidutsevad jänesekõrvadega naised hele nahatoon
-👯🏻‍♂	pidutsevad jänesekõrvadega mehed hele nahatoon
+👯🏻♀	pidutsevad jänesekõrvadega naised hele nahatoon
+👯🏻♂	pidutsevad jänesekõrvadega mehed hele nahatoon
 👯🏼	pidutsevad jänesekõrvadega inimesed keskmiselt hele nahatoon
-👯🏼‍♀	pidutsevad jänesekõrvadega naised keskmiselt hele nahatoon
-👯🏼‍♂	pidutsevad jänesekõrvadega mehed keskmiselt hele nahatoon
+👯🏼♀	pidutsevad jänesekõrvadega naised keskmiselt hele nahatoon
+👯🏼♂	pidutsevad jänesekõrvadega mehed keskmiselt hele nahatoon
 👯🏽	pidutsevad jänesekõrvadega inimesed keskmine nahatoon
-👯🏽‍♀	pidutsevad jänesekõrvadega naised keskmine nahatoon
-👯🏽‍♂	pidutsevad jänesekõrvadega mehed keskmine nahatoon
+👯🏽♀	pidutsevad jänesekõrvadega naised keskmine nahatoon
+👯🏽♂	pidutsevad jänesekõrvadega mehed keskmine nahatoon
 👯🏾	pidutsevad jänesekõrvadega inimesed keskmiselt tume nahatoon
-👯🏾‍♀	pidutsevad jänesekõrvadega naised keskmiselt tume nahatoon
-👯🏾‍♂	pidutsevad jänesekõrvadega mehed keskmiselt tume nahatoon
+👯🏾♀	pidutsevad jänesekõrvadega naised keskmiselt tume nahatoon
+👯🏾♂	pidutsevad jänesekõrvadega mehed keskmiselt tume nahatoon
 👯🏿	pidutsevad jänesekõrvadega inimesed tume nahatoon
-👯🏿‍♀	pidutsevad jänesekõrvadega naised tume nahatoon
-👯🏿‍♂	pidutsevad jänesekõrvadega mehed tume nahatoon
+👯🏿♀	pidutsevad jänesekõrvadega naised tume nahatoon
+👯🏿♂	pidutsevad jänesekõrvadega mehed tume nahatoon
 👰	loori kandev inimene
-👰‍♀	naine looriga
-👰‍♂	mees looriga
+👰♀	naine looriga
+👰♂	mees looriga
 👰🏻	loori kandev inimene hele nahatoon
-👰🏻‍♀	naine looriga hele nahatoon
-👰🏻‍♂	mees looriga hele nahatoon
+👰🏻♀	naine looriga hele nahatoon
+👰🏻♂	mees looriga hele nahatoon
 👰🏼	loori kandev inimene keskmiselt hele nahatoon
-👰🏼‍♀	naine looriga keskmiselt hele nahatoon
-👰🏼‍♂	mees looriga keskmiselt hele nahatoon
+👰🏼♀	naine looriga keskmiselt hele nahatoon
+👰🏼♂	mees looriga keskmiselt hele nahatoon
 👰🏽	loori kandev inimene keskmine nahatoon
-👰🏽‍♀	naine looriga keskmine nahatoon
-👰🏽‍♂	mees looriga keskmine nahatoon
+👰🏽♀	naine looriga keskmine nahatoon
+👰🏽♂	mees looriga keskmine nahatoon
 👰🏾	loori kandev inimene keskmiselt tume nahatoon
-👰🏾‍♀	naine looriga keskmiselt tume nahatoon
-👰🏾‍♂	mees looriga keskmiselt tume nahatoon
+👰🏾♀	naine looriga keskmiselt tume nahatoon
+👰🏾♂	mees looriga keskmiselt tume nahatoon
 👰🏿	loori kandev inimene tume nahatoon
-👰🏿‍♀	naine looriga tume nahatoon
-👰🏿‍♂	mees looriga tume nahatoon
+👰🏿♀	naine looriga tume nahatoon
+👰🏿♂	mees looriga tume nahatoon
 👱	inimene blondide juustega
-👱‍♀	naine blond
-👱‍♂	mees blond
+👱♀	naine blond
+👱♂	mees blond
 👱🏻	inimene hele nahatoon blondide juustega
-👱🏻‍♀	naine hele nahatoon blond
-👱🏻‍♂	mees hele nahatoon blond
+👱🏻♀	naine hele nahatoon blond
+👱🏻♂	mees hele nahatoon blond
 👱🏼	inimene keskmiselt hele nahatoon blondide juustega
-👱🏼‍♀	naine keskmiselt hele nahatoon blond
-👱🏼‍♂	mees keskmiselt hele nahatoon blond
+👱🏼♀	naine keskmiselt hele nahatoon blond
+👱🏼♂	mees keskmiselt hele nahatoon blond
 👱🏽	inimene keskmine nahatoon blondide juustega
-👱🏽‍♀	naine keskmine nahatoon blond
-👱🏽‍♂	mees keskmine nahatoon blond
+👱🏽♀	naine keskmine nahatoon blond
+👱🏽♂	mees keskmine nahatoon blond
 👱🏾	inimene keskmiselt tume nahatoon blondide juustega
-👱🏾‍♀	naine keskmiselt tume nahatoon blond
-👱🏾‍♂	mees keskmiselt tume nahatoon blond
+👱🏾♀	naine keskmiselt tume nahatoon blond
+👱🏾♂	mees keskmiselt tume nahatoon blond
 👱🏿	inimene tume nahatoon blondide juustega
-👱🏿‍♀	naine tume nahatoon blond
-👱🏿‍♂	mees tume nahatoon blond
+👱🏿♀	naine tume nahatoon blond
+👱🏿♂	mees tume nahatoon blond
 👲	Hiina mütsiga mees
 👲🏻	Hiina mütsiga mees hele nahatoon
 👲🏼	Hiina mütsiga mees keskmiselt hele nahatoon
@@ -2084,23 +2084,23 @@ $textwords
 👲🏾	Hiina mütsiga mees keskmiselt tume nahatoon
 👲🏿	Hiina mütsiga mees tume nahatoon
 👳	turbaniga inimene
-👳‍♀	naine turbaninga
-👳‍♂	mees turbaniga
+👳♀	naine turbaninga
+👳♂	mees turbaniga
 👳🏻	turbaniga inimene hele nahatoon
-👳🏻‍♀	naine turbaninga hele nahatoon
-👳🏻‍♂	mees turbaniga hele nahatoon
+👳🏻♀	naine turbaninga hele nahatoon
+👳🏻♂	mees turbaniga hele nahatoon
 👳🏼	turbaniga inimene keskmiselt hele nahatoon
-👳🏼‍♀	naine turbaninga keskmiselt hele nahatoon
-👳🏼‍♂	mees turbaniga keskmiselt hele nahatoon
+👳🏼♀	naine turbaninga keskmiselt hele nahatoon
+👳🏼♂	mees turbaniga keskmiselt hele nahatoon
 👳🏽	turbaniga inimene keskmine nahatoon
-👳🏽‍♀	naine turbaninga keskmine nahatoon
-👳🏽‍♂	mees turbaniga keskmine nahatoon
+👳🏽♀	naine turbaninga keskmine nahatoon
+👳🏽♂	mees turbaniga keskmine nahatoon
 👳🏾	turbaniga inimene keskmiselt tume nahatoon
-👳🏾‍♀	naine turbaninga keskmiselt tume nahatoon
-👳🏾‍♂	mees turbaniga keskmiselt tume nahatoon
+👳🏾♀	naine turbaninga keskmiselt tume nahatoon
+👳🏾♂	mees turbaniga keskmiselt tume nahatoon
 👳🏿	turbaniga inimene tume nahatoon
-👳🏿‍♀	naine turbaninga tume nahatoon
-👳🏿‍♂	mees turbaniga tume nahatoon
+👳🏿♀	naine turbaninga tume nahatoon
+👳🏿♂	mees turbaniga tume nahatoon
 👴	eakas mees
 👴🏻	eakas mees hele nahatoon
 👴🏼	eakas mees keskmiselt hele nahatoon
@@ -2120,23 +2120,23 @@ $textwords
 👶🏾	beebi keskmiselt tume nahatoon
 👶🏿	beebi tume nahatoon
 👷	ehitaja
-👷‍♀	naisehitaja
-👷‍♂	meesehitaja
+👷♀	naisehitaja
+👷♂	meesehitaja
 👷🏻	ehitaja hele nahatoon
-👷🏻‍♀	naisehitaja hele nahatoon
-👷🏻‍♂	meesehitaja hele nahatoon
+👷🏻♀	naisehitaja hele nahatoon
+👷🏻♂	meesehitaja hele nahatoon
 👷🏼	ehitaja keskmiselt hele nahatoon
-👷🏼‍♀	naisehitaja keskmiselt hele nahatoon
-👷🏼‍♂	meesehitaja keskmiselt hele nahatoon
+👷🏼♀	naisehitaja keskmiselt hele nahatoon
+👷🏼♂	meesehitaja keskmiselt hele nahatoon
 👷🏽	ehitaja keskmine nahatoon
-👷🏽‍♀	naisehitaja keskmine nahatoon
-👷🏽‍♂	meesehitaja keskmine nahatoon
+👷🏽♀	naisehitaja keskmine nahatoon
+👷🏽♂	meesehitaja keskmine nahatoon
 👷🏾	ehitaja keskmiselt tume nahatoon
-👷🏾‍♀	naisehitaja keskmiselt tume nahatoon
-👷🏾‍♂	meesehitaja keskmiselt tume nahatoon
+👷🏾♀	naisehitaja keskmiselt tume nahatoon
+👷🏾♂	meesehitaja keskmiselt tume nahatoon
 👷🏿	ehitaja tume nahatoon
-👷🏿‍♀	naisehitaja tume nahatoon
-👷🏿‍♂	meesehitaja tume nahatoon
+👷🏿♀	naisehitaja tume nahatoon
+👷🏿♂	meesehitaja tume nahatoon
 👸	printsess
 👸🏻	printsess hele nahatoon
 👸🏼	printsess keskmiselt hele nahatoon
@@ -2157,41 +2157,41 @@ $textwords
 👿	deemon
 💀	kolp
 💁	infoleti töötaja
-💁‍♀	infoleti naistöötaja
-💁‍♂	infoleti meestöötaja
+💁♀	infoleti naistöötaja
+💁♂	infoleti meestöötaja
 💁🏻	infoleti töötaja hele nahatoon
-💁🏻‍♀	infoleti naistöötaja hele nahatoon
-💁🏻‍♂	infoleti meestöötaja hele nahatoon
+💁🏻♀	infoleti naistöötaja hele nahatoon
+💁🏻♂	infoleti meestöötaja hele nahatoon
 💁🏼	infoleti töötaja keskmiselt hele nahatoon
-💁🏼‍♀	infoleti naistöötaja keskmiselt hele nahatoon
-💁🏼‍♂	infoleti meestöötaja keskmiselt hele nahatoon
+💁🏼♀	infoleti naistöötaja keskmiselt hele nahatoon
+💁🏼♂	infoleti meestöötaja keskmiselt hele nahatoon
 💁🏽	infoleti töötaja keskmine nahatoon
-💁🏽‍♀	infoleti naistöötaja keskmine nahatoon
-💁🏽‍♂	infoleti meestöötaja keskmine nahatoon
+💁🏽♀	infoleti naistöötaja keskmine nahatoon
+💁🏽♂	infoleti meestöötaja keskmine nahatoon
 💁🏾	infoleti töötaja keskmiselt tume nahatoon
-💁🏾‍♀	infoleti naistöötaja keskmiselt tume nahatoon
-💁🏾‍♂	infoleti meestöötaja keskmiselt tume nahatoon
+💁🏾♀	infoleti naistöötaja keskmiselt tume nahatoon
+💁🏾♂	infoleti meestöötaja keskmiselt tume nahatoon
 💁🏿	infoleti töötaja tume nahatoon
-💁🏿‍♀	infoleti naistöötaja tume nahatoon
-💁🏿‍♂	infoleti meestöötaja tume nahatoon
+💁🏿♀	infoleti naistöötaja tume nahatoon
+💁🏿♂	infoleti meestöötaja tume nahatoon
 💂	valvur
-💂‍♀	naisvalvur
-💂‍♂	meesvalvur
+💂♀	naisvalvur
+💂♂	meesvalvur
 💂🏻	valvur hele nahatoon
-💂🏻‍♀	naisvalvur hele nahatoon
-💂🏻‍♂	meesvalvur hele nahatoon
+💂🏻♀	naisvalvur hele nahatoon
+💂🏻♂	meesvalvur hele nahatoon
 💂🏼	valvur keskmiselt hele nahatoon
-💂🏼‍♀	naisvalvur keskmiselt hele nahatoon
-💂🏼‍♂	meesvalvur keskmiselt hele nahatoon
+💂🏼♀	naisvalvur keskmiselt hele nahatoon
+💂🏼♂	meesvalvur keskmiselt hele nahatoon
 💂🏽	valvur keskmine nahatoon
-💂🏽‍♀	naisvalvur keskmine nahatoon
-💂🏽‍♂	meesvalvur keskmine nahatoon
+💂🏽♀	naisvalvur keskmine nahatoon
+💂🏽♂	meesvalvur keskmine nahatoon
 💂🏾	valvur keskmiselt tume nahatoon
-💂🏾‍♀	naisvalvur keskmiselt tume nahatoon
-💂🏾‍♂	meesvalvur keskmiselt tume nahatoon
+💂🏾♀	naisvalvur keskmiselt tume nahatoon
+💂🏾♂	meesvalvur keskmiselt tume nahatoon
 💂🏿	valvur tume nahatoon
-💂🏿‍♀	naisvalvur tume nahatoon
-💂🏿‍♂	meesvalvur tume nahatoon
+💂🏿♀	naisvalvur tume nahatoon
+💂🏿♂	meesvalvur tume nahatoon
 💃	tantsiv naine
 💃🏻	tantsiv naine hele nahatoon
 💃🏼	tantsiv naine keskmiselt hele nahatoon
@@ -2206,41 +2206,41 @@ $textwords
 💅🏾	küünelakk keskmiselt tume nahatoon
 💅🏿	küünelakk tume nahatoon
 💆	näomassaaž
-💆‍♀	näomassaaži saav naine
-💆‍♂	näomassaaži saav mees
+💆♀	näomassaaži saav naine
+💆♂	näomassaaži saav mees
 💆🏻	näomassaaž hele nahatoon
-💆🏻‍♀	näomassaaži saav naine hele nahatoon
-💆🏻‍♂	näomassaaži saav mees hele nahatoon
+💆🏻♀	näomassaaži saav naine hele nahatoon
+💆🏻♂	näomassaaži saav mees hele nahatoon
 💆🏼	näomassaaž keskmiselt hele nahatoon
-💆🏼‍♀	näomassaaži saav naine keskmiselt hele nahatoon
-💆🏼‍♂	näomassaaži saav mees keskmiselt hele nahatoon
+💆🏼♀	näomassaaži saav naine keskmiselt hele nahatoon
+💆🏼♂	näomassaaži saav mees keskmiselt hele nahatoon
 💆🏽	näomassaaž keskmine nahatoon
-💆🏽‍♀	näomassaaži saav naine keskmine nahatoon
-💆🏽‍♂	näomassaaži saav mees keskmine nahatoon
+💆🏽♀	näomassaaži saav naine keskmine nahatoon
+💆🏽♂	näomassaaži saav mees keskmine nahatoon
 💆🏾	näomassaaž keskmiselt tume nahatoon
-💆🏾‍♀	näomassaaži saav naine keskmiselt tume nahatoon
-💆🏾‍♂	näomassaaži saav mees keskmiselt tume nahatoon
+💆🏾♀	näomassaaži saav naine keskmiselt tume nahatoon
+💆🏾♂	näomassaaži saav mees keskmiselt tume nahatoon
 💆🏿	näomassaaž tume nahatoon
-💆🏿‍♀	näomassaaži saav naine tume nahatoon
-💆🏿‍♂	näomassaaži saav mees tume nahatoon
+💆🏿♀	näomassaaži saav naine tume nahatoon
+💆🏿♂	näomassaaži saav mees tume nahatoon
 💇	juukselõikus
-💇‍♀	naine juuksuris
-💇‍♂	mees juuksuris
+💇♀	naine juuksuris
+💇♂	mees juuksuris
 💇🏻	juukselõikus hele nahatoon
-💇🏻‍♀	naine juuksuris hele nahatoon
-💇🏻‍♂	mees juuksuris hele nahatoon
+💇🏻♀	naine juuksuris hele nahatoon
+💇🏻♂	mees juuksuris hele nahatoon
 💇🏼	juukselõikus keskmiselt hele nahatoon
-💇🏼‍♀	naine juuksuris keskmiselt hele nahatoon
-💇🏼‍♂	mees juuksuris keskmiselt hele nahatoon
+💇🏼♀	naine juuksuris keskmiselt hele nahatoon
+💇🏼♂	mees juuksuris keskmiselt hele nahatoon
 💇🏽	juukselõikus keskmine nahatoon
-💇🏽‍♀	naine juuksuris keskmine nahatoon
-💇🏽‍♂	mees juuksuris keskmine nahatoon
+💇🏽♀	naine juuksuris keskmine nahatoon
+💇🏽♂	mees juuksuris keskmine nahatoon
 💇🏾	juukselõikus keskmiselt tume nahatoon
-💇🏾‍♀	naine juuksuris keskmiselt tume nahatoon
-💇🏾‍♂	mees juuksuris keskmiselt tume nahatoon
+💇🏾♀	naine juuksuris keskmiselt tume nahatoon
+💇🏾♂	mees juuksuris keskmiselt tume nahatoon
 💇🏿	juukselõikus tume nahatoon
-💇🏿‍♀	naine juuksuris tume nahatoon
-💇🏿‍♂	mees juuksuris tume nahatoon
+💇🏿♀	naine juuksuris tume nahatoon
+💇🏿♂	mees juuksuris tume nahatoon
 💈	habemeajaja tähis
 💉	süstal
 💊	tablett
@@ -2477,23 +2477,23 @@ $textwords
 🕴🏾	hõljuv ülikonnaga mees keskmiselt tume nahatoon
 🕴🏿	hõljuv ülikonnaga mees tume nahatoon
 🕵	detektiiv
-🕵‍♀	naisdetektiiv
-🕵‍♂	meesdetektiiv
+🕵♀	naisdetektiiv
+🕵♂	meesdetektiiv
 🕵🏻	detektiiv hele nahatoon
-🕵🏻‍♀	naisdetektiiv hele nahatoon
-🕵🏻‍♂	meesdetektiiv hele nahatoon
+🕵🏻♀	naisdetektiiv hele nahatoon
+🕵🏻♂	meesdetektiiv hele nahatoon
 🕵🏼	detektiiv keskmiselt hele nahatoon
-🕵🏼‍♀	naisdetektiiv keskmiselt hele nahatoon
-🕵🏼‍♂	meesdetektiiv keskmiselt hele nahatoon
+🕵🏼♀	naisdetektiiv keskmiselt hele nahatoon
+🕵🏼♂	meesdetektiiv keskmiselt hele nahatoon
 🕵🏽	detektiiv keskmine nahatoon
-🕵🏽‍♀	naisdetektiiv keskmine nahatoon
-🕵🏽‍♂	meesdetektiiv keskmine nahatoon
+🕵🏽♀	naisdetektiiv keskmine nahatoon
+🕵🏽♂	meesdetektiiv keskmine nahatoon
 🕵🏾	detektiiv keskmiselt tume nahatoon
-🕵🏾‍♀	naisdetektiiv keskmiselt tume nahatoon
-🕵🏾‍♂	meesdetektiiv keskmiselt tume nahatoon
+🕵🏾♀	naisdetektiiv keskmiselt tume nahatoon
+🕵🏾♂	meesdetektiiv keskmiselt tume nahatoon
 🕵🏿	detektiiv tume nahatoon
-🕵🏿‍♀	naisdetektiiv tume nahatoon
-🕵🏿‍♂	meesdetektiiv tume nahatoon
+🕵🏿♀	naisdetektiiv tume nahatoon
+🕵🏿♂	meesdetektiiv tume nahatoon
 🕶	päikeseprillid
 🕷	ämblik
 🕸	ämblikuvõrk
@@ -2600,7 +2600,7 @@ $textwords
 😬	grimassitav nägu
 😭	valjusti nuttev nägu
 😮	avatud suuga nägu
-😮‍💨	väljahingav nägu
+😮💨	väljahingav nägu
 😯	vaigistatud nägu
 😰	külma higiga kaetud ja avatud suuga nägu
 😱	hirmunult karjuv nägu
@@ -2608,9 +2608,9 @@ $textwords
 😳	punastav nägu
 😴	magav nägu
 😵	oimetu nägu
-😵‍💫	spiraalsilmadega nägu
+😵💫	spiraalsilmadega nägu
 😶	ilma suuta nägu
-😶‍🌫	nägu pilvedes
+😶🌫	nägu pilvedes
 😷	kirurgimaskiga kaetud nägu
 😸	lõbusate silmadega irvitav kass
 😹	rõõmupisarais kass
@@ -2623,85 +2623,85 @@ $textwords
 🙀	üllatunud kass
 🙁	veidi kulmu kortsutav nägu
 🙂	naeratusega nägu
-🙂‍↔	pearaputus
-🙂‍↕	peanoogutus
+🙂↔	pearaputus
+🙂↕	peanoogutus
 🙃	tagurpidi nägu
 🙄	pööritavate silmadega nägu
 🙅	eitav žest
-🙅‍♀	eitavat žesti näitav naine
-🙅‍♂	eitavat žesti näitav mees
+🙅♀	eitavat žesti näitav naine
+🙅♂	eitavat žesti näitav mees
 🙅🏻	eitav žest hele nahatoon
-🙅🏻‍♀	eitavat žesti näitav naine hele nahatoon
-🙅🏻‍♂	eitavat žesti näitav mees hele nahatoon
+🙅🏻♀	eitavat žesti näitav naine hele nahatoon
+🙅🏻♂	eitavat žesti näitav mees hele nahatoon
 🙅🏼	eitav žest keskmiselt hele nahatoon
-🙅🏼‍♀	eitavat žesti näitav naine keskmiselt hele nahatoon
-🙅🏼‍♂	eitavat žesti näitav mees keskmiselt hele nahatoon
+🙅🏼♀	eitavat žesti näitav naine keskmiselt hele nahatoon
+🙅🏼♂	eitavat žesti näitav mees keskmiselt hele nahatoon
 🙅🏽	eitav žest keskmine nahatoon
-🙅🏽‍♀	eitavat žesti näitav naine keskmine nahatoon
-🙅🏽‍♂	eitavat žesti näitav mees keskmine nahatoon
+🙅🏽♀	eitavat žesti näitav naine keskmine nahatoon
+🙅🏽♂	eitavat žesti näitav mees keskmine nahatoon
 🙅🏾	eitav žest keskmiselt tume nahatoon
-🙅🏾‍♀	eitavat žesti näitav naine keskmiselt tume nahatoon
-🙅🏾‍♂	eitavat žesti näitav mees keskmiselt tume nahatoon
+🙅🏾♀	eitavat žesti näitav naine keskmiselt tume nahatoon
+🙅🏾♂	eitavat žesti näitav mees keskmiselt tume nahatoon
 🙅🏿	eitav žest tume nahatoon
-🙅🏿‍♀	eitavat žesti näitav naine tume nahatoon
-🙅🏿‍♂	eitavat žesti näitav mees tume nahatoon
+🙅🏿♀	eitavat žesti näitav naine tume nahatoon
+🙅🏿♂	eitavat žesti näitav mees tume nahatoon
 🙆	nõustuv žest
-🙆‍♀	nõustuvat žesti näitav naine
-🙆‍♂	nõustuvat žesti näitav mees
+🙆♀	nõustuvat žesti näitav naine
+🙆♂	nõustuvat žesti näitav mees
 🙆🏻	nõustuv žest hele nahatoon
-🙆🏻‍♀	nõustuvat žesti näitav naine hele nahatoon
-🙆🏻‍♂	nõustuvat žesti näitav mees hele nahatoon
+🙆🏻♀	nõustuvat žesti näitav naine hele nahatoon
+🙆🏻♂	nõustuvat žesti näitav mees hele nahatoon
 🙆🏼	nõustuv žest keskmiselt hele nahatoon
-🙆🏼‍♀	nõustuvat žesti näitav naine keskmiselt hele nahatoon
-🙆🏼‍♂	nõustuvat žesti näitav mees keskmiselt hele nahatoon
+🙆🏼♀	nõustuvat žesti näitav naine keskmiselt hele nahatoon
+🙆🏼♂	nõustuvat žesti näitav mees keskmiselt hele nahatoon
 🙆🏽	nõustuv žest keskmine nahatoon
-🙆🏽‍♀	nõustuvat žesti näitav naine keskmine nahatoon
-🙆🏽‍♂	nõustuvat žesti näitav mees keskmine nahatoon
+🙆🏽♀	nõustuvat žesti näitav naine keskmine nahatoon
+🙆🏽♂	nõustuvat žesti näitav mees keskmine nahatoon
 🙆🏾	nõustuv žest keskmiselt tume nahatoon
-🙆🏾‍♀	nõustuvat žesti näitav naine keskmiselt tume nahatoon
-🙆🏾‍♂	nõustuvat žesti näitav mees keskmiselt tume nahatoon
+🙆🏾♀	nõustuvat žesti näitav naine keskmiselt tume nahatoon
+🙆🏾♂	nõustuvat žesti näitav mees keskmiselt tume nahatoon
 🙆🏿	nõustuv žest tume nahatoon
-🙆🏿‍♀	nõustuvat žesti näitav naine tume nahatoon
-🙆🏿‍♂	nõustuvat žesti näitav mees tume nahatoon
+🙆🏿♀	nõustuvat žesti näitav naine tume nahatoon
+🙆🏿♂	nõustuvat žesti näitav mees tume nahatoon
 🙇	kummardav inimene
-🙇‍♀	sügavalt kummarduv naine
-🙇‍♂	sügavalt kummarduv mees
+🙇♀	sügavalt kummarduv naine
+🙇♂	sügavalt kummarduv mees
 🙇🏻	kummardav inimene hele nahatoon
-🙇🏻‍♀	sügavalt kummarduv naine hele nahatoon
-🙇🏻‍♂	sügavalt kummarduv mees hele nahatoon
+🙇🏻♀	sügavalt kummarduv naine hele nahatoon
+🙇🏻♂	sügavalt kummarduv mees hele nahatoon
 🙇🏼	kummardav inimene keskmiselt hele nahatoon
-🙇🏼‍♀	sügavalt kummarduv naine keskmiselt hele nahatoon
-🙇🏼‍♂	sügavalt kummarduv mees keskmiselt hele nahatoon
+🙇🏼♀	sügavalt kummarduv naine keskmiselt hele nahatoon
+🙇🏼♂	sügavalt kummarduv mees keskmiselt hele nahatoon
 🙇🏽	kummardav inimene keskmine nahatoon
-🙇🏽‍♀	sügavalt kummarduv naine keskmine nahatoon
-🙇🏽‍♂	sügavalt kummarduv mees keskmine nahatoon
+🙇🏽♀	sügavalt kummarduv naine keskmine nahatoon
+🙇🏽♂	sügavalt kummarduv mees keskmine nahatoon
 🙇🏾	kummardav inimene keskmiselt tume nahatoon
-🙇🏾‍♀	sügavalt kummarduv naine keskmiselt tume nahatoon
-🙇🏾‍♂	sügavalt kummarduv mees keskmiselt tume nahatoon
+🙇🏾♀	sügavalt kummarduv naine keskmiselt tume nahatoon
+🙇🏾♂	sügavalt kummarduv mees keskmiselt tume nahatoon
 🙇🏿	kummardav inimene tume nahatoon
-🙇🏿‍♀	sügavalt kummarduv naine tume nahatoon
-🙇🏿‍♂	sügavalt kummarduv mees tume nahatoon
+🙇🏿♀	sügavalt kummarduv naine tume nahatoon
+🙇🏿♂	sügavalt kummarduv mees tume nahatoon
 🙈	kaetud silmadega ahv
 🙉	kaetud kõrvadega ahv
 🙊	kaetud suuga ahv
 🙋	kätt tõstev rõõmus inimene
-🙋‍♀	kätt tõstev naine
-🙋‍♂	kätt tõstev mees
+🙋♀	kätt tõstev naine
+🙋♂	kätt tõstev mees
 🙋🏻	kätt tõstev rõõmus inimene hele nahatoon
-🙋🏻‍♀	kätt tõstev naine hele nahatoon
-🙋🏻‍♂	kätt tõstev mees hele nahatoon
+🙋🏻♀	kätt tõstev naine hele nahatoon
+🙋🏻♂	kätt tõstev mees hele nahatoon
 🙋🏼	kätt tõstev rõõmus inimene keskmiselt hele nahatoon
-🙋🏼‍♀	kätt tõstev naine keskmiselt hele nahatoon
-🙋🏼‍♂	kätt tõstev mees keskmiselt hele nahatoon
+🙋🏼♀	kätt tõstev naine keskmiselt hele nahatoon
+🙋🏼♂	kätt tõstev mees keskmiselt hele nahatoon
 🙋🏽	kätt tõstev rõõmus inimene keskmine nahatoon
-🙋🏽‍♀	kätt tõstev naine keskmine nahatoon
-🙋🏽‍♂	kätt tõstev mees keskmine nahatoon
+🙋🏽♀	kätt tõstev naine keskmine nahatoon
+🙋🏽♂	kätt tõstev mees keskmine nahatoon
 🙋🏾	kätt tõstev rõõmus inimene keskmiselt tume nahatoon
-🙋🏾‍♀	kätt tõstev naine keskmiselt tume nahatoon
-🙋🏾‍♂	kätt tõstev mees keskmiselt tume nahatoon
+🙋🏾♀	kätt tõstev naine keskmiselt tume nahatoon
+🙋🏾♂	kätt tõstev mees keskmiselt tume nahatoon
 🙋🏿	kätt tõstev rõõmus inimene tume nahatoon
-🙋🏿‍♀	kätt tõstev naine tume nahatoon
-🙋🏿‍♂	kätt tõstev mees tume nahatoon
+🙋🏿♀	kätt tõstev naine tume nahatoon
+🙋🏿♂	kätt tõstev mees tume nahatoon
 🙌	ülestõstetud käed
 🙌🏻	ülestõstetud käed hele nahatoon
 🙌🏼	ülestõstetud käed keskmiselt hele nahatoon
@@ -2709,41 +2709,41 @@ $textwords
 🙌🏾	ülestõstetud käed keskmiselt tume nahatoon
 🙌🏿	ülestõstetud käed tume nahatoon
 🙍	kulmu kortsutav inimene
-🙍‍♀	kulmu kortsutav naine
-🙍‍♂	kulmu kortsutav mees
+🙍♀	kulmu kortsutav naine
+🙍♂	kulmu kortsutav mees
 🙍🏻	kulmu kortsutav inimene hele nahatoon
-🙍🏻‍♀	kulmu kortsutav naine hele nahatoon
-🙍🏻‍♂	kulmu kortsutav mees hele nahatoon
+🙍🏻♀	kulmu kortsutav naine hele nahatoon
+🙍🏻♂	kulmu kortsutav mees hele nahatoon
 🙍🏼	kulmu kortsutav inimene keskmiselt hele nahatoon
-🙍🏼‍♀	kulmu kortsutav naine keskmiselt hele nahatoon
-🙍🏼‍♂	kulmu kortsutav mees keskmiselt hele nahatoon
+🙍🏼♀	kulmu kortsutav naine keskmiselt hele nahatoon
+🙍🏼♂	kulmu kortsutav mees keskmiselt hele nahatoon
 🙍🏽	kulmu kortsutav inimene keskmine nahatoon
-🙍🏽‍♀	kulmu kortsutav naine keskmine nahatoon
-🙍🏽‍♂	kulmu kortsutav mees keskmine nahatoon
+🙍🏽♀	kulmu kortsutav naine keskmine nahatoon
+🙍🏽♂	kulmu kortsutav mees keskmine nahatoon
 🙍🏾	kulmu kortsutav inimene keskmiselt tume nahatoon
-🙍🏾‍♀	kulmu kortsutav naine keskmiselt tume nahatoon
-🙍🏾‍♂	kulmu kortsutav mees keskmiselt tume nahatoon
+🙍🏾♀	kulmu kortsutav naine keskmiselt tume nahatoon
+🙍🏾♂	kulmu kortsutav mees keskmiselt tume nahatoon
 🙍🏿	kulmu kortsutav inimene tume nahatoon
-🙍🏿‍♀	kulmu kortsutav naine tume nahatoon
-🙍🏿‍♂	kulmu kortsutav mees tume nahatoon
+🙍🏿♀	kulmu kortsutav naine tume nahatoon
+🙍🏿♂	kulmu kortsutav mees tume nahatoon
 🙎	mossitav inimene
-🙎‍♀	mossitav naine
-🙎‍♂	mossitav mees
+🙎♀	mossitav naine
+🙎♂	mossitav mees
 🙎🏻	mossitav inimene hele nahatoon
-🙎🏻‍♀	mossitav naine hele nahatoon
-🙎🏻‍♂	mossitav mees hele nahatoon
+🙎🏻♀	mossitav naine hele nahatoon
+🙎🏻♂	mossitav mees hele nahatoon
 🙎🏼	mossitav inimene keskmiselt hele nahatoon
-🙎🏼‍♀	mossitav naine keskmiselt hele nahatoon
-🙎🏼‍♂	mossitav mees keskmiselt hele nahatoon
+🙎🏼♀	mossitav naine keskmiselt hele nahatoon
+🙎🏼♂	mossitav mees keskmiselt hele nahatoon
 🙎🏽	mossitav inimene keskmine nahatoon
-🙎🏽‍♀	mossitav naine keskmine nahatoon
-🙎🏽‍♂	mossitav mees keskmine nahatoon
+🙎🏽♀	mossitav naine keskmine nahatoon
+🙎🏽♂	mossitav mees keskmine nahatoon
 🙎🏾	mossitav inimene keskmiselt tume nahatoon
-🙎🏾‍♀	mossitav naine keskmiselt tume nahatoon
-🙎🏾‍♂	mossitav mees keskmiselt tume nahatoon
+🙎🏾♀	mossitav naine keskmiselt tume nahatoon
+🙎🏾♂	mossitav mees keskmiselt tume nahatoon
 🙎🏿	mossitav inimene tume nahatoon
-🙎🏿‍♀	mossitav naine tume nahatoon
-🙎🏿‍♂	mossitav mees tume nahatoon
+🙎🏿♀	mossitav naine tume nahatoon
+🙎🏿♂	mossitav mees tume nahatoon
 🙏	palveasendis käed
 🙏🏻	palveasendis käed hele nahatoon
 🙏🏼	palveasendis käed keskmiselt hele nahatoon
@@ -2786,23 +2786,23 @@ $textwords
 🚡	köisraudtee
 🚢	laev
 🚣	aerupaadiga inimene
-🚣‍♀	aerupaadiga naine
-🚣‍♂	aerupaadiga mees
+🚣♀	aerupaadiga naine
+🚣♂	aerupaadiga mees
 🚣🏻	aerupaadiga inimene hele nahatoon
-🚣🏻‍♀	aerupaadiga naine hele nahatoon
-🚣🏻‍♂	aerupaadiga mees hele nahatoon
+🚣🏻♀	aerupaadiga naine hele nahatoon
+🚣🏻♂	aerupaadiga mees hele nahatoon
 🚣🏼	aerupaadiga inimene keskmiselt hele nahatoon
-🚣🏼‍♀	aerupaadiga naine keskmiselt hele nahatoon
-🚣🏼‍♂	aerupaadiga mees keskmiselt hele nahatoon
+🚣🏼♀	aerupaadiga naine keskmiselt hele nahatoon
+🚣🏼♂	aerupaadiga mees keskmiselt hele nahatoon
 🚣🏽	aerupaadiga inimene keskmine nahatoon
-🚣🏽‍♀	aerupaadiga naine keskmine nahatoon
-🚣🏽‍♂	aerupaadiga mees keskmine nahatoon
+🚣🏽♀	aerupaadiga naine keskmine nahatoon
+🚣🏽♂	aerupaadiga mees keskmine nahatoon
 🚣🏾	aerupaadiga inimene keskmiselt tume nahatoon
-🚣🏾‍♀	aerupaadiga naine keskmiselt tume nahatoon
-🚣🏾‍♂	aerupaadiga mees keskmiselt tume nahatoon
+🚣🏾♀	aerupaadiga naine keskmiselt tume nahatoon
+🚣🏾♂	aerupaadiga mees keskmiselt tume nahatoon
 🚣🏿	aerupaadiga inimene tume nahatoon
-🚣🏿‍♀	aerupaadiga naine tume nahatoon
-🚣🏿‍♂	aerupaadiga mees tume nahatoon
+🚣🏿♀	aerupaadiga naine tume nahatoon
+🚣🏿♂	aerupaadiga mees tume nahatoon
 🚤	kiirkaater
 🚥	horisontaalne foor
 🚦	vertikaalne foor
@@ -2820,77 +2820,77 @@ $textwords
 🚲	jalgratas
 🚳	jalgrattad keelatud
 🚴	jalgrattur
-🚴‍♀	naisrattur
-🚴‍♂	meesrattur
+🚴♀	naisrattur
+🚴♂	meesrattur
 🚴🏻	jalgrattur hele nahatoon
-🚴🏻‍♀	naisrattur hele nahatoon
-🚴🏻‍♂	meesrattur hele nahatoon
+🚴🏻♀	naisrattur hele nahatoon
+🚴🏻♂	meesrattur hele nahatoon
 🚴🏼	jalgrattur keskmiselt hele nahatoon
-🚴🏼‍♀	naisrattur keskmiselt hele nahatoon
-🚴🏼‍♂	meesrattur keskmiselt hele nahatoon
+🚴🏼♀	naisrattur keskmiselt hele nahatoon
+🚴🏼♂	meesrattur keskmiselt hele nahatoon
 🚴🏽	jalgrattur keskmine nahatoon
-🚴🏽‍♀	naisrattur keskmine nahatoon
-🚴🏽‍♂	meesrattur keskmine nahatoon
+🚴🏽♀	naisrattur keskmine nahatoon
+🚴🏽♂	meesrattur keskmine nahatoon
 🚴🏾	jalgrattur keskmiselt tume nahatoon
-🚴🏾‍♀	naisrattur keskmiselt tume nahatoon
-🚴🏾‍♂	meesrattur keskmiselt tume nahatoon
+🚴🏾♀	naisrattur keskmiselt tume nahatoon
+🚴🏾♂	meesrattur keskmiselt tume nahatoon
 🚴🏿	jalgrattur tume nahatoon
-🚴🏿‍♀	naisrattur tume nahatoon
-🚴🏿‍♂	meesrattur tume nahatoon
+🚴🏿♀	naisrattur tume nahatoon
+🚴🏿♂	meesrattur tume nahatoon
 🚵	mägirattur
-🚵‍♀	naismägirattur
-🚵‍♂	meesmägirattur
+🚵♀	naismägirattur
+🚵♂	meesmägirattur
 🚵🏻	mägirattur hele nahatoon
-🚵🏻‍♀	naismägirattur hele nahatoon
-🚵🏻‍♂	meesmägirattur hele nahatoon
+🚵🏻♀	naismägirattur hele nahatoon
+🚵🏻♂	meesmägirattur hele nahatoon
 🚵🏼	mägirattur keskmiselt hele nahatoon
-🚵🏼‍♀	naismägirattur keskmiselt hele nahatoon
-🚵🏼‍♂	meesmägirattur keskmiselt hele nahatoon
+🚵🏼♀	naismägirattur keskmiselt hele nahatoon
+🚵🏼♂	meesmägirattur keskmiselt hele nahatoon
 🚵🏽	mägirattur keskmine nahatoon
-🚵🏽‍♀	naismägirattur keskmine nahatoon
-🚵🏽‍♂	meesmägirattur keskmine nahatoon
+🚵🏽♀	naismägirattur keskmine nahatoon
+🚵🏽♂	meesmägirattur keskmine nahatoon
 🚵🏾	mägirattur keskmiselt tume nahatoon
-🚵🏾‍♀	naismägirattur keskmiselt tume nahatoon
-🚵🏾‍♂	meesmägirattur keskmiselt tume nahatoon
+🚵🏾♀	naismägirattur keskmiselt tume nahatoon
+🚵🏾♂	meesmägirattur keskmiselt tume nahatoon
 🚵🏿	mägirattur tume nahatoon
-🚵🏿‍♀	naismägirattur tume nahatoon
-🚵🏿‍♂	meesmägirattur tume nahatoon
+🚵🏿♀	naismägirattur tume nahatoon
+🚵🏿♂	meesmägirattur tume nahatoon
 🚶	jalakäija
-🚶‍➡	jalakäija suunaga paremale
-🚶‍♀	kõndiv naine
-🚶‍♀‍➡	kõndiv naine suunaga paremale
-🚶‍♂	kõndiv mees
-🚶‍♂‍➡	kõndiv mees suunaga paremale
+🚶➡	jalakäija suunaga paremale
+🚶♀	kõndiv naine
+🚶♀➡	kõndiv naine suunaga paremale
+🚶♂	kõndiv mees
+🚶♂➡	kõndiv mees suunaga paremale
 🚶🏻	jalakäija hele nahatoon
-🚶🏻‍➡	jalakäija hele nahatoon suunaga paremale
-🚶🏻‍♀	kõndiv naine hele nahatoon
-🚶🏻‍♀‍➡	kõndiv naine hele nahatoon suunaga paremale
-🚶🏻‍♂	kõndiv mees hele nahatoon
-🚶🏻‍♂‍➡	kõndiv mees hele nahatoon suunaga paremale
+🚶🏻➡	jalakäija hele nahatoon suunaga paremale
+🚶🏻♀	kõndiv naine hele nahatoon
+🚶🏻♀➡	kõndiv naine hele nahatoon suunaga paremale
+🚶🏻♂	kõndiv mees hele nahatoon
+🚶🏻♂➡	kõndiv mees hele nahatoon suunaga paremale
 🚶🏼	jalakäija keskmiselt hele nahatoon
-🚶🏼‍➡	jalakäija keskmiselt hele nahatoon suunaga paremale
-🚶🏼‍♀	kõndiv naine keskmiselt hele nahatoon
-🚶🏼‍♀‍➡	kõndiv naine keskmiselt hele nahatoon suunaga paremale
-🚶🏼‍♂	kõndiv mees keskmiselt hele nahatoon
-🚶🏼‍♂‍➡	kõndiv mees keskmiselt hele nahatoon suunaga paremale
+🚶🏼➡	jalakäija keskmiselt hele nahatoon suunaga paremale
+🚶🏼♀	kõndiv naine keskmiselt hele nahatoon
+🚶🏼♀➡	kõndiv naine keskmiselt hele nahatoon suunaga paremale
+🚶🏼♂	kõndiv mees keskmiselt hele nahatoon
+🚶🏼♂➡	kõndiv mees keskmiselt hele nahatoon suunaga paremale
 🚶🏽	jalakäija keskmine nahatoon
-🚶🏽‍➡	jalakäija keskmine nahatoon suunaga paremale
-🚶🏽‍♀	kõndiv naine keskmine nahatoon
-🚶🏽‍♀‍➡	kõndiv naine keskmine nahatoon suunaga paremale
-🚶🏽‍♂	kõndiv mees keskmine nahatoon
-🚶🏽‍♂‍➡	kõndiv mees keskmine nahatoon suunaga paremale
+🚶🏽➡	jalakäija keskmine nahatoon suunaga paremale
+🚶🏽♀	kõndiv naine keskmine nahatoon
+🚶🏽♀➡	kõndiv naine keskmine nahatoon suunaga paremale
+🚶🏽♂	kõndiv mees keskmine nahatoon
+🚶🏽♂➡	kõndiv mees keskmine nahatoon suunaga paremale
 🚶🏾	jalakäija keskmiselt tume nahatoon
-🚶🏾‍➡	jalakäija keskmiselt tume nahatoon suunaga paremale
-🚶🏾‍♀	kõndiv naine keskmiselt tume nahatoon
-🚶🏾‍♀‍➡	kõndiv naine keskmiselt tume nahatoon suunaga paremale
-🚶🏾‍♂	kõndiv mees keskmiselt tume nahatoon
-🚶🏾‍♂‍➡	kõndiv mees keskmiselt tume nahatoon suunaga paremale
+🚶🏾➡	jalakäija keskmiselt tume nahatoon suunaga paremale
+🚶🏾♀	kõndiv naine keskmiselt tume nahatoon
+🚶🏾♀➡	kõndiv naine keskmiselt tume nahatoon suunaga paremale
+🚶🏾♂	kõndiv mees keskmiselt tume nahatoon
+🚶🏾♂➡	kõndiv mees keskmiselt tume nahatoon suunaga paremale
 🚶🏿	jalakäija tume nahatoon
-🚶🏿‍➡	jalakäija tume nahatoon suunaga paremale
-🚶🏿‍♀	kõndiv naine tume nahatoon
-🚶🏿‍♀‍➡	kõndiv naine tume nahatoon suunaga paremale
-🚶🏿‍♂	kõndiv mees tume nahatoon
-🚶🏿‍♂‍➡	kõndiv mees tume nahatoon suunaga paremale
+🚶🏿➡	jalakäija tume nahatoon suunaga paremale
+🚶🏿♀	kõndiv naine tume nahatoon
+🚶🏿♀➡	kõndiv naine tume nahatoon suunaga paremale
+🚶🏿♂	kõndiv mees tume nahatoon
+🚶🏿♂➡	kõndiv mees tume nahatoon suunaga paremale
 🚷	jalakäijad keelatud
 🚸	lapsed teel
 🚹	meeste-WC
@@ -3043,23 +3043,23 @@ $textwords
 🤤	ilastav nägu
 🤥	valetav nägu
 🤦	meeleheide
-🤦‍♀	käega vastu pead lööv naine
-🤦‍♂	käega vastu pead lööv mees
+🤦♀	käega vastu pead lööv naine
+🤦♂	käega vastu pead lööv mees
 🤦🏻	meeleheide hele nahatoon
-🤦🏻‍♀	käega vastu pead lööv naine hele nahatoon
-🤦🏻‍♂	käega vastu pead lööv mees hele nahatoon
+🤦🏻♀	käega vastu pead lööv naine hele nahatoon
+🤦🏻♂	käega vastu pead lööv mees hele nahatoon
 🤦🏼	meeleheide keskmiselt hele nahatoon
-🤦🏼‍♀	käega vastu pead lööv naine keskmiselt hele nahatoon
-🤦🏼‍♂	käega vastu pead lööv mees keskmiselt hele nahatoon
+🤦🏼♀	käega vastu pead lööv naine keskmiselt hele nahatoon
+🤦🏼♂	käega vastu pead lööv mees keskmiselt hele nahatoon
 🤦🏽	meeleheide keskmine nahatoon
-🤦🏽‍♀	käega vastu pead lööv naine keskmine nahatoon
-🤦🏽‍♂	käega vastu pead lööv mees keskmine nahatoon
+🤦🏽♀	käega vastu pead lööv naine keskmine nahatoon
+🤦🏽♂	käega vastu pead lööv mees keskmine nahatoon
 🤦🏾	meeleheide keskmiselt tume nahatoon
-🤦🏾‍♀	käega vastu pead lööv naine keskmiselt tume nahatoon
-🤦🏾‍♂	käega vastu pead lööv mees keskmiselt tume nahatoon
+🤦🏾♀	käega vastu pead lööv naine keskmiselt tume nahatoon
+🤦🏾♂	käega vastu pead lööv mees keskmiselt tume nahatoon
 🤦🏿	meeleheide tume nahatoon
-🤦🏿‍♀	käega vastu pead lööv naine tume nahatoon
-🤦🏿‍♂	käega vastu pead lööv mees tume nahatoon
+🤦🏿♀	käega vastu pead lööv naine tume nahatoon
+🤦🏿♂	käega vastu pead lööv mees tume nahatoon
 🤧	aevastav nägu
 🤨	kergitatud kulmudega nägu
 🤩	staariga silmitsi
@@ -3100,23 +3100,23 @@ $textwords
 🤴🏾	prints keskmiselt tume nahatoon
 🤴🏿	prints tume nahatoon
 🤵	inimene smokingus
-🤵‍♀	naine smokingus
-🤵‍♂	mees smokingis
+🤵♀	naine smokingus
+🤵♂	mees smokingis
 🤵🏻	inimene smokingus hele nahatoon
-🤵🏻‍♀	naine smokingus hele nahatoon
-🤵🏻‍♂	mees smokingis hele nahatoon
+🤵🏻♀	naine smokingus hele nahatoon
+🤵🏻♂	mees smokingis hele nahatoon
 🤵🏼	inimene smokingus keskmiselt hele nahatoon
-🤵🏼‍♀	naine smokingus keskmiselt hele nahatoon
-🤵🏼‍♂	mees smokingis keskmiselt hele nahatoon
+🤵🏼♀	naine smokingus keskmiselt hele nahatoon
+🤵🏼♂	mees smokingis keskmiselt hele nahatoon
 🤵🏽	inimene smokingus keskmine nahatoon
-🤵🏽‍♀	naine smokingus keskmine nahatoon
-🤵🏽‍♂	mees smokingis keskmine nahatoon
+🤵🏽♀	naine smokingus keskmine nahatoon
+🤵🏽♂	mees smokingis keskmine nahatoon
 🤵🏾	inimene smokingus keskmiselt tume nahatoon
-🤵🏾‍♀	naine smokingus keskmiselt tume nahatoon
-🤵🏾‍♂	mees smokingis keskmiselt tume nahatoon
+🤵🏾♀	naine smokingus keskmiselt tume nahatoon
+🤵🏾♂	mees smokingis keskmiselt tume nahatoon
 🤵🏿	inimene smokingus tume nahatoon
-🤵🏿‍♀	naine smokingus tume nahatoon
-🤵🏿‍♂	mees smokingis tume nahatoon
+🤵🏿♀	naine smokingus tume nahatoon
+🤵🏿♂	mees smokingis tume nahatoon
 🤶	jõuluvana abikaasa
 🤶🏻	jõuluvana abikaasa hele nahatoon
 🤶🏼	jõuluvana abikaasa keskmiselt hele nahatoon
@@ -3124,114 +3124,114 @@ $textwords
 🤶🏾	jõuluvana abikaasa keskmiselt tume nahatoon
 🤶🏿	jõuluvana abikaasa tume nahatoon
 🤷	õlakehitus
-🤷‍♀	õlgu kehitav naine
-🤷‍♂	õlgu kehitav mees
+🤷♀	õlgu kehitav naine
+🤷♂	õlgu kehitav mees
 🤷🏻	õlakehitus hele nahatoon
-🤷🏻‍♀	õlgu kehitav naine hele nahatoon
-🤷🏻‍♂	õlgu kehitav mees hele nahatoon
+🤷🏻♀	õlgu kehitav naine hele nahatoon
+🤷🏻♂	õlgu kehitav mees hele nahatoon
 🤷🏼	õlakehitus keskmiselt hele nahatoon
-🤷🏼‍♀	õlgu kehitav naine keskmiselt hele nahatoon
-🤷🏼‍♂	õlgu kehitav mees keskmiselt hele nahatoon
+🤷🏼♀	õlgu kehitav naine keskmiselt hele nahatoon
+🤷🏼♂	õlgu kehitav mees keskmiselt hele nahatoon
 🤷🏽	õlakehitus keskmine nahatoon
-🤷🏽‍♀	õlgu kehitav naine keskmine nahatoon
-🤷🏽‍♂	õlgu kehitav mees keskmine nahatoon
+🤷🏽♀	õlgu kehitav naine keskmine nahatoon
+🤷🏽♂	õlgu kehitav mees keskmine nahatoon
 🤷🏾	õlakehitus keskmiselt tume nahatoon
-🤷🏾‍♀	õlgu kehitav naine keskmiselt tume nahatoon
-🤷🏾‍♂	õlgu kehitav mees keskmiselt tume nahatoon
+🤷🏾♀	õlgu kehitav naine keskmiselt tume nahatoon
+🤷🏾♂	õlgu kehitav mees keskmiselt tume nahatoon
 🤷🏿	õlakehitus tume nahatoon
-🤷🏿‍♀	õlgu kehitav naine tume nahatoon
-🤷🏿‍♂	õlgu kehitav mees tume nahatoon
+🤷🏿♀	õlgu kehitav naine tume nahatoon
+🤷🏿♂	õlgu kehitav mees tume nahatoon
 🤸	hundiratast viskav inimene
-🤸‍♀	hundiratast viskav naine
-🤸‍♂	hundiratast viskav mees
+🤸♀	hundiratast viskav naine
+🤸♂	hundiratast viskav mees
 🤸🏻	hundiratast viskav inimene hele nahatoon
-🤸🏻‍♀	hundiratast viskav naine hele nahatoon
-🤸🏻‍♂	hundiratast viskav mees hele nahatoon
+🤸🏻♀	hundiratast viskav naine hele nahatoon
+🤸🏻♂	hundiratast viskav mees hele nahatoon
 🤸🏼	hundiratast viskav inimene keskmiselt hele nahatoon
-🤸🏼‍♀	hundiratast viskav naine keskmiselt hele nahatoon
-🤸🏼‍♂	hundiratast viskav mees keskmiselt hele nahatoon
+🤸🏼♀	hundiratast viskav naine keskmiselt hele nahatoon
+🤸🏼♂	hundiratast viskav mees keskmiselt hele nahatoon
 🤸🏽	hundiratast viskav inimene keskmine nahatoon
-🤸🏽‍♀	hundiratast viskav naine keskmine nahatoon
-🤸🏽‍♂	hundiratast viskav mees keskmine nahatoon
+🤸🏽♀	hundiratast viskav naine keskmine nahatoon
+🤸🏽♂	hundiratast viskav mees keskmine nahatoon
 🤸🏾	hundiratast viskav inimene keskmiselt tume nahatoon
-🤸🏾‍♀	hundiratast viskav naine keskmiselt tume nahatoon
-🤸🏾‍♂	hundiratast viskav mees keskmiselt tume nahatoon
+🤸🏾♀	hundiratast viskav naine keskmiselt tume nahatoon
+🤸🏾♂	hundiratast viskav mees keskmiselt tume nahatoon
 🤸🏿	hundiratast viskav inimene tume nahatoon
-🤸🏿‍♀	hundiratast viskav naine tume nahatoon
-🤸🏿‍♂	hundiratast viskav mees tume nahatoon
+🤸🏿♀	hundiratast viskav naine tume nahatoon
+🤸🏿♂	hundiratast viskav mees tume nahatoon
 🤹	žonglöör
-🤹‍♀	naisžonglöör
-🤹‍♂	meesžonglöör
+🤹♀	naisžonglöör
+🤹♂	meesžonglöör
 🤹🏻	žonglöör hele nahatoon
-🤹🏻‍♀	naisžonglöör hele nahatoon
-🤹🏻‍♂	meesžonglöör hele nahatoon
+🤹🏻♀	naisžonglöör hele nahatoon
+🤹🏻♂	meesžonglöör hele nahatoon
 🤹🏼	žonglöör keskmiselt hele nahatoon
-🤹🏼‍♀	naisžonglöör keskmiselt hele nahatoon
-🤹🏼‍♂	meesžonglöör keskmiselt hele nahatoon
+🤹🏼♀	naisžonglöör keskmiselt hele nahatoon
+🤹🏼♂	meesžonglöör keskmiselt hele nahatoon
 🤹🏽	žonglöör keskmine nahatoon
-🤹🏽‍♀	naisžonglöör keskmine nahatoon
-🤹🏽‍♂	meesžonglöör keskmine nahatoon
+🤹🏽♀	naisžonglöör keskmine nahatoon
+🤹🏽♂	meesžonglöör keskmine nahatoon
 🤹🏾	žonglöör keskmiselt tume nahatoon
-🤹🏾‍♀	naisžonglöör keskmiselt tume nahatoon
-🤹🏾‍♂	meesžonglöör keskmiselt tume nahatoon
+🤹🏾♀	naisžonglöör keskmiselt tume nahatoon
+🤹🏾♂	meesžonglöör keskmiselt tume nahatoon
 🤹🏿	žonglöör tume nahatoon
-🤹🏿‍♀	naisžonglöör tume nahatoon
-🤹🏿‍♂	meesžonglöör tume nahatoon
+🤹🏿♀	naisžonglöör tume nahatoon
+🤹🏿♂	meesžonglöör tume nahatoon
 🤺	vehkleja
 🤼	maadlejad
-🤼‍♀	maadlevad naised
-🤼‍♂	maadlevad mehed
+🤼♀	maadlevad naised
+🤼♂	maadlevad mehed
 🤼🏻	maadlejad hele nahatoon
-🤼🏻‍♀	maadlevad naised hele nahatoon
-🤼🏻‍♂	maadlevad mehed hele nahatoon
+🤼🏻♀	maadlevad naised hele nahatoon
+🤼🏻♂	maadlevad mehed hele nahatoon
 🤼🏼	maadlejad keskmiselt hele nahatoon
-🤼🏼‍♀	maadlevad naised keskmiselt hele nahatoon
-🤼🏼‍♂	maadlevad mehed keskmiselt hele nahatoon
+🤼🏼♀	maadlevad naised keskmiselt hele nahatoon
+🤼🏼♂	maadlevad mehed keskmiselt hele nahatoon
 🤼🏽	maadlejad keskmine nahatoon
-🤼🏽‍♀	maadlevad naised keskmine nahatoon
-🤼🏽‍♂	maadlevad mehed keskmine nahatoon
+🤼🏽♀	maadlevad naised keskmine nahatoon
+🤼🏽♂	maadlevad mehed keskmine nahatoon
 🤼🏾	maadlejad keskmiselt tume nahatoon
-🤼🏾‍♀	maadlevad naised keskmiselt tume nahatoon
-🤼🏾‍♂	maadlevad mehed keskmiselt tume nahatoon
+🤼🏾♀	maadlevad naised keskmiselt tume nahatoon
+🤼🏾♂	maadlevad mehed keskmiselt tume nahatoon
 🤼🏿	maadlejad tume nahatoon
-🤼🏿‍♀	maadlevad naised tume nahatoon
-🤼🏿‍♂	maadlevad mehed tume nahatoon
+🤼🏿♀	maadlevad naised tume nahatoon
+🤼🏿♂	maadlevad mehed tume nahatoon
 🤽	veepalli mängiv inimene
-🤽‍♀	veepalli mängiv naine
-🤽‍♂	veepalli mängiv mees
+🤽♀	veepalli mängiv naine
+🤽♂	veepalli mängiv mees
 🤽🏻	veepalli mängiv inimene hele nahatoon
-🤽🏻‍♀	veepalli mängiv naine hele nahatoon
-🤽🏻‍♂	veepalli mängiv mees hele nahatoon
+🤽🏻♀	veepalli mängiv naine hele nahatoon
+🤽🏻♂	veepalli mängiv mees hele nahatoon
 🤽🏼	veepalli mängiv inimene keskmiselt hele nahatoon
-🤽🏼‍♀	veepalli mängiv naine keskmiselt hele nahatoon
-🤽🏼‍♂	veepalli mängiv mees keskmiselt hele nahatoon
+🤽🏼♀	veepalli mängiv naine keskmiselt hele nahatoon
+🤽🏼♂	veepalli mängiv mees keskmiselt hele nahatoon
 🤽🏽	veepalli mängiv inimene keskmine nahatoon
-🤽🏽‍♀	veepalli mängiv naine keskmine nahatoon
-🤽🏽‍♂	veepalli mängiv mees keskmine nahatoon
+🤽🏽♀	veepalli mängiv naine keskmine nahatoon
+🤽🏽♂	veepalli mängiv mees keskmine nahatoon
 🤽🏾	veepalli mängiv inimene keskmiselt tume nahatoon
-🤽🏾‍♀	veepalli mängiv naine keskmiselt tume nahatoon
-🤽🏾‍♂	veepalli mängiv mees keskmiselt tume nahatoon
+🤽🏾♀	veepalli mängiv naine keskmiselt tume nahatoon
+🤽🏾♂	veepalli mängiv mees keskmiselt tume nahatoon
 🤽🏿	veepalli mängiv inimene tume nahatoon
-🤽🏿‍♀	veepalli mängiv naine tume nahatoon
-🤽🏿‍♂	veepalli mängiv mees tume nahatoon
+🤽🏿♀	veepalli mängiv naine tume nahatoon
+🤽🏿♂	veepalli mängiv mees tume nahatoon
 🤾	käsipalli mängiv inimene
-🤾‍♀	käsipalli mängiv naine
-🤾‍♂	käsipalli mängiv mees
+🤾♀	käsipalli mängiv naine
+🤾♂	käsipalli mängiv mees
 🤾🏻	käsipalli mängiv inimene hele nahatoon
-🤾🏻‍♀	käsipalli mängiv naine hele nahatoon
-🤾🏻‍♂	käsipalli mängiv mees hele nahatoon
+🤾🏻♀	käsipalli mängiv naine hele nahatoon
+🤾🏻♂	käsipalli mängiv mees hele nahatoon
 🤾🏼	käsipalli mängiv inimene keskmiselt hele nahatoon
-🤾🏼‍♀	käsipalli mängiv naine keskmiselt hele nahatoon
-🤾🏼‍♂	käsipalli mängiv mees keskmiselt hele nahatoon
+🤾🏼♀	käsipalli mängiv naine keskmiselt hele nahatoon
+🤾🏼♂	käsipalli mängiv mees keskmiselt hele nahatoon
 🤾🏽	käsipalli mängiv inimene keskmine nahatoon
-🤾🏽‍♀	käsipalli mängiv naine keskmine nahatoon
-🤾🏽‍♂	käsipalli mängiv mees keskmine nahatoon
+🤾🏽♀	käsipalli mängiv naine keskmine nahatoon
+🤾🏽♂	käsipalli mängiv mees keskmine nahatoon
 🤾🏾	käsipalli mängiv inimene keskmiselt tume nahatoon
-🤾🏾‍♀	käsipalli mängiv naine keskmiselt tume nahatoon
-🤾🏾‍♂	käsipalli mängiv mees keskmiselt tume nahatoon
+🤾🏾♀	käsipalli mängiv naine keskmiselt tume nahatoon
+🤾🏾♂	käsipalli mängiv mees keskmiselt tume nahatoon
 🤾🏿	käsipalli mängiv inimene tume nahatoon
-🤾🏿‍♀	käsipalli mängiv naine tume nahatoon
-🤾🏿‍♂	käsipalli mängiv mees tume nahatoon
+🤾🏿♀	käsipalli mängiv naine tume nahatoon
+🤾🏿♂	käsipalli mängiv mees tume nahatoon
 🤿	sukeldumismask
 🥀	närbunud lill
 🥁	trumm
@@ -3368,41 +3368,41 @@ $textwords
 🦶🏿	jalalaba tume nahatoon
 🦷	hammas
 🦸	superkangelane
-🦸‍♀	naissuperkangelane
-🦸‍♂	meeskangelane
+🦸♀	naissuperkangelane
+🦸♂	meeskangelane
 🦸🏻	superkangelane hele nahatoon
-🦸🏻‍♀	naissuperkangelane hele nahatoon
-🦸🏻‍♂	meeskangelane hele nahatoon
+🦸🏻♀	naissuperkangelane hele nahatoon
+🦸🏻♂	meeskangelane hele nahatoon
 🦸🏼	superkangelane keskmiselt hele nahatoon
-🦸🏼‍♀	naissuperkangelane keskmiselt hele nahatoon
-🦸🏼‍♂	meeskangelane keskmiselt hele nahatoon
+🦸🏼♀	naissuperkangelane keskmiselt hele nahatoon
+🦸🏼♂	meeskangelane keskmiselt hele nahatoon
 🦸🏽	superkangelane keskmine nahatoon
-🦸🏽‍♀	naissuperkangelane keskmine nahatoon
-🦸🏽‍♂	meeskangelane keskmine nahatoon
+🦸🏽♀	naissuperkangelane keskmine nahatoon
+🦸🏽♂	meeskangelane keskmine nahatoon
 🦸🏾	superkangelane keskmiselt tume nahatoon
-🦸🏾‍♀	naissuperkangelane keskmiselt tume nahatoon
-🦸🏾‍♂	meeskangelane keskmiselt tume nahatoon
+🦸🏾♀	naissuperkangelane keskmiselt tume nahatoon
+🦸🏾♂	meeskangelane keskmiselt tume nahatoon
 🦸🏿	superkangelane tume nahatoon
-🦸🏿‍♀	naissuperkangelane tume nahatoon
-🦸🏿‍♂	meeskangelane tume nahatoon
+🦸🏿♀	naissuperkangelane tume nahatoon
+🦸🏿♂	meeskangelane tume nahatoon
 🦹	superkurikael
-🦹‍♀	naissoost superkurikael
-🦹‍♂	meessoost superkurikael
+🦹♀	naissoost superkurikael
+🦹♂	meessoost superkurikael
 🦹🏻	superkurikael hele nahatoon
-🦹🏻‍♀	naissoost superkurikael hele nahatoon
-🦹🏻‍♂	meessoost superkurikael hele nahatoon
+🦹🏻♀	naissoost superkurikael hele nahatoon
+🦹🏻♂	meessoost superkurikael hele nahatoon
 🦹🏼	superkurikael keskmiselt hele nahatoon
-🦹🏼‍♀	naissoost superkurikael keskmiselt hele nahatoon
-🦹🏼‍♂	meessoost superkurikael keskmiselt hele nahatoon
+🦹🏼♀	naissoost superkurikael keskmiselt hele nahatoon
+🦹🏼♂	meessoost superkurikael keskmiselt hele nahatoon
 🦹🏽	superkurikael keskmine nahatoon
-🦹🏽‍♀	naissoost superkurikael keskmine nahatoon
-🦹🏽‍♂	meessoost superkurikael keskmine nahatoon
+🦹🏽♀	naissoost superkurikael keskmine nahatoon
+🦹🏽♂	meessoost superkurikael keskmine nahatoon
 🦹🏾	superkurikael keskmiselt tume nahatoon
-🦹🏾‍♀	naissoost superkurikael keskmiselt tume nahatoon
-🦹🏾‍♂	meessoost superkurikael keskmiselt tume nahatoon
+🦹🏾♀	naissoost superkurikael keskmiselt tume nahatoon
+🦹🏾♂	meessoost superkurikael keskmiselt tume nahatoon
 🦹🏿	superkurikael tume nahatoon
-🦹🏿‍♀	naissoost superkurikael tume nahatoon
-🦹🏿‍♂	meessoost superkurikael tume nahatoon
+🦹🏿♀	naissoost superkurikael tume nahatoon
+🦹🏿♂	meessoost superkurikael tume nahatoon
 🦺	ohutusvest
 🦻	kuuldeaparaadiga kõrv
 🦻🏻	kuuldeaparaadiga kõrv hele nahatoon
@@ -3428,368 +3428,368 @@ $textwords
 🧋	pärlitee
 🧌	troll
 🧍	seisev inimene
-🧍‍♀	seisev naine
-🧍‍♂	seisev mees
+🧍♀	seisev naine
+🧍♂	seisev mees
 🧍🏻	seisev inimene hele nahatoon
-🧍🏻‍♀	seisev naine hele nahatoon
-🧍🏻‍♂	seisev mees hele nahatoon
+🧍🏻♀	seisev naine hele nahatoon
+🧍🏻♂	seisev mees hele nahatoon
 🧍🏼	seisev inimene keskmiselt hele nahatoon
-🧍🏼‍♀	seisev naine keskmiselt hele nahatoon
-🧍🏼‍♂	seisev mees keskmiselt hele nahatoon
+🧍🏼♀	seisev naine keskmiselt hele nahatoon
+🧍🏼♂	seisev mees keskmiselt hele nahatoon
 🧍🏽	seisev inimene keskmine nahatoon
-🧍🏽‍♀	seisev naine keskmine nahatoon
-🧍🏽‍♂	seisev mees keskmine nahatoon
+🧍🏽♀	seisev naine keskmine nahatoon
+🧍🏽♂	seisev mees keskmine nahatoon
 🧍🏾	seisev inimene keskmiselt tume nahatoon
-🧍🏾‍♀	seisev naine keskmiselt tume nahatoon
-🧍🏾‍♂	seisev mees keskmiselt tume nahatoon
+🧍🏾♀	seisev naine keskmiselt tume nahatoon
+🧍🏾♂	seisev mees keskmiselt tume nahatoon
 🧍🏿	seisev inimene tume nahatoon
-🧍🏿‍♀	seisev naine tume nahatoon
-🧍🏿‍♂	seisev mees tume nahatoon
+🧍🏿♀	seisev naine tume nahatoon
+🧍🏿♂	seisev mees tume nahatoon
 🧎	põlvitav inimene
-🧎‍➡	põlvitav inimene suunaga paremale
-🧎‍♀	põlvitav naine
-🧎‍♀‍➡	põlvitav naine suunaga paremale
-🧎‍♂	põlvitav mees
-🧎‍♂‍➡	põlvitav mees suunaga paremale
+🧎➡	põlvitav inimene suunaga paremale
+🧎♀	põlvitav naine
+🧎♀➡	põlvitav naine suunaga paremale
+🧎♂	põlvitav mees
+🧎♂➡	põlvitav mees suunaga paremale
 🧎🏻	põlvitav inimene hele nahatoon
-🧎🏻‍➡	põlvitav inimene hele nahatoon suunaga paremale
-🧎🏻‍♀	põlvitav naine hele nahatoon
-🧎🏻‍♀‍➡	põlvitav naine hele nahatoon suunaga paremale
-🧎🏻‍♂	põlvitav mees hele nahatoon
-🧎🏻‍♂‍➡	põlvitav mees hele nahatoon suunaga paremale
+🧎🏻➡	põlvitav inimene hele nahatoon suunaga paremale
+🧎🏻♀	põlvitav naine hele nahatoon
+🧎🏻♀➡	põlvitav naine hele nahatoon suunaga paremale
+🧎🏻♂	põlvitav mees hele nahatoon
+🧎🏻♂➡	põlvitav mees hele nahatoon suunaga paremale
 🧎🏼	põlvitav inimene keskmiselt hele nahatoon
-🧎🏼‍➡	põlvitav inimene keskmiselt hele nahatoon suunaga paremale
-🧎🏼‍♀	põlvitav naine keskmiselt hele nahatoon
-🧎🏼‍♀‍➡	põlvitav naine keskmiselt hele nahatoon suunaga paremale
-🧎🏼‍♂	põlvitav mees keskmiselt hele nahatoon
-🧎🏼‍♂‍➡	põlvitav mees keskmiselt hele nahatoon suunaga paremale
+🧎🏼➡	põlvitav inimene keskmiselt hele nahatoon suunaga paremale
+🧎🏼♀	põlvitav naine keskmiselt hele nahatoon
+🧎🏼♀➡	põlvitav naine keskmiselt hele nahatoon suunaga paremale
+🧎🏼♂	põlvitav mees keskmiselt hele nahatoon
+🧎🏼♂➡	põlvitav mees keskmiselt hele nahatoon suunaga paremale
 🧎🏽	põlvitav inimene keskmine nahatoon
-🧎🏽‍➡	põlvitav inimene keskmine nahatoon suunaga paremale
-🧎🏽‍♀	põlvitav naine keskmine nahatoon
-🧎🏽‍♀‍➡	põlvitav naine keskmine nahatoon suunaga paremale
-🧎🏽‍♂	põlvitav mees keskmine nahatoon
-🧎🏽‍♂‍➡	põlvitav mees keskmine nahatoon suunaga paremale
+🧎🏽➡	põlvitav inimene keskmine nahatoon suunaga paremale
+🧎🏽♀	põlvitav naine keskmine nahatoon
+🧎🏽♀➡	põlvitav naine keskmine nahatoon suunaga paremale
+🧎🏽♂	põlvitav mees keskmine nahatoon
+🧎🏽♂➡	põlvitav mees keskmine nahatoon suunaga paremale
 🧎🏾	põlvitav inimene keskmiselt tume nahatoon
-🧎🏾‍➡	põlvitav inimene keskmiselt tume nahatoon suunaga paremale
-🧎🏾‍♀	põlvitav naine keskmiselt tume nahatoon
-🧎🏾‍♀‍➡	põlvitav naine keskmiselt tume nahatoon suunaga paremale
-🧎🏾‍♂	põlvitav mees keskmiselt tume nahatoon
-🧎🏾‍♂‍➡	põlvitav mees keskmiselt tume nahatoon suunaga paremale
+🧎🏾➡	põlvitav inimene keskmiselt tume nahatoon suunaga paremale
+🧎🏾♀	põlvitav naine keskmiselt tume nahatoon
+🧎🏾♀➡	põlvitav naine keskmiselt tume nahatoon suunaga paremale
+🧎🏾♂	põlvitav mees keskmiselt tume nahatoon
+🧎🏾♂➡	põlvitav mees keskmiselt tume nahatoon suunaga paremale
 🧎🏿	põlvitav inimene tume nahatoon
-🧎🏿‍➡	põlvitav inimene tume nahatoon suunaga paremale
-🧎🏿‍♀	põlvitav naine tume nahatoon
-🧎🏿‍♀‍➡	põlvitav naine tume nahatoon suunaga paremale
-🧎🏿‍♂	põlvitav mees tume nahatoon
-🧎🏿‍♂‍➡	põlvitav mees tume nahatoon suunaga paremale
+🧎🏿➡	põlvitav inimene tume nahatoon suunaga paremale
+🧎🏿♀	põlvitav naine tume nahatoon
+🧎🏿♀➡	põlvitav naine tume nahatoon suunaga paremale
+🧎🏿♂	põlvitav mees tume nahatoon
+🧎🏿♂➡	põlvitav mees tume nahatoon suunaga paremale
 🧏	kurt inimene
-🧏‍♀	kurt naine
-🧏‍♂	kurt mees
+🧏♀	kurt naine
+🧏♂	kurt mees
 🧏🏻	kurt inimene hele nahatoon
-🧏🏻‍♀	kurt naine hele nahatoon
-🧏🏻‍♂	kurt mees hele nahatoon
+🧏🏻♀	kurt naine hele nahatoon
+🧏🏻♂	kurt mees hele nahatoon
 🧏🏼	kurt inimene keskmiselt hele nahatoon
-🧏🏼‍♀	kurt naine keskmiselt hele nahatoon
-🧏🏼‍♂	kurt mees keskmiselt hele nahatoon
+🧏🏼♀	kurt naine keskmiselt hele nahatoon
+🧏🏼♂	kurt mees keskmiselt hele nahatoon
 🧏🏽	kurt inimene keskmine nahatoon
-🧏🏽‍♀	kurt naine keskmine nahatoon
-🧏🏽‍♂	kurt mees keskmine nahatoon
+🧏🏽♀	kurt naine keskmine nahatoon
+🧏🏽♂	kurt mees keskmine nahatoon
 🧏🏾	kurt inimene keskmiselt tume nahatoon
-🧏🏾‍♀	kurt naine keskmiselt tume nahatoon
-🧏🏾‍♂	kurt mees keskmiselt tume nahatoon
+🧏🏾♀	kurt naine keskmiselt tume nahatoon
+🧏🏾♂	kurt mees keskmiselt tume nahatoon
 🧏🏿	kurt inimene tume nahatoon
-🧏🏿‍♀	kurt naine tume nahatoon
-🧏🏿‍♂	kurt mees tume nahatoon
+🧏🏿♀	kurt naine tume nahatoon
+🧏🏿♂	kurt mees tume nahatoon
 🧐	monokliga nägu
 🧑	täiskasvanu
-🧑‍✈	piloot
-🧑‍⚕	tervishoiutöötaja
-🧑‍⚖	kohtunik
-🧑‍🌾	talunik
-🧑‍🍳	kokk
-🧑‍🍼	beebit toitev inimene
-🧑‍🎄	päkats
-🧑‍🎓	õpilane
-🧑‍🎤	laulja
-🧑‍🎨	kunstnik
-🧑‍🏫	õpetaja
-🧑‍🏭	tehasetööline
+🧑✈	piloot
+🧑⚕	tervishoiutöötaja
+🧑⚖	kohtunik
+🧑🌾	talunik
+🧑🍳	kokk
+🧑🍼	beebit toitev inimene
+🧑🎄	päkats
+🧑🎓	õpilane
+🧑🎤	laulja
+🧑🎨	kunstnik
+🧑🏫	õpetaja
+🧑🏭	tehasetööline
 🧑🏻	täiskasvanu hele nahatoon
-🧑🏻‍✈	piloot hele nahatoon
-🧑🏻‍❤‍💋‍🧑🏼	musi täiskasvanu täiskasvanu hele nahatoon keskmiselt hele nahatoon
-🧑🏻‍❤‍💋‍🧑🏽	musi täiskasvanu täiskasvanu hele nahatoon keskmine nahatoon
-🧑🏻‍❤‍💋‍🧑🏾	musi täiskasvanu täiskasvanu hele nahatoon keskmiselt tume nahatoon
-🧑🏻‍❤‍💋‍🧑🏿	musi täiskasvanu täiskasvanu hele nahatoon tume nahatoon
-🧑🏻‍❤‍🧑🏼	paarike südamega täiskasvanu täiskasvanu hele nahatoon keskmiselt hele nahatoon
-🧑🏻‍❤‍🧑🏽	paarike südamega täiskasvanu täiskasvanu hele nahatoon keskmine nahatoon
-🧑🏻‍❤‍🧑🏾	paarike südamega täiskasvanu täiskasvanu hele nahatoon keskmiselt tume nahatoon
-🧑🏻‍❤‍🧑🏿	paarike südamega täiskasvanu täiskasvanu hele nahatoon tume nahatoon
-🧑🏻‍⚕	tervishoiutöötaja hele nahatoon
-🧑🏻‍⚖	kohtunik hele nahatoon
-🧑🏻‍🌾	talunik hele nahatoon
-🧑🏻‍🍳	kokk hele nahatoon
-🧑🏻‍🍼	beebit toitev inimene hele nahatoon
-🧑🏻‍🎄	päkats hele nahatoon
-🧑🏻‍🎓	õpilane hele nahatoon
-🧑🏻‍🎤	laulja hele nahatoon
-🧑🏻‍🎨	kunstnik hele nahatoon
-🧑🏻‍🏫	õpetaja hele nahatoon
-🧑🏻‍🏭	tehasetööline hele nahatoon
-🧑🏻‍🐰‍🧑🏼	pidutsevad jänesekõrvadega inimesed hele nahatoon keskmiselt hele nahatoon
-🧑🏻‍🐰‍🧑🏽	pidutsevad jänesekõrvadega inimesed hele nahatoon keskmine nahatoon
-🧑🏻‍🐰‍🧑🏾	pidutsevad jänesekõrvadega inimesed hele nahatoon keskmiselt tume nahatoon
-🧑🏻‍🐰‍🧑🏿	pidutsevad jänesekõrvadega inimesed hele nahatoon tume nahatoon
-🧑🏻‍💻	programmeerija hele nahatoon
-🧑🏻‍💼	kontoritöötaja hele nahatoon
-🧑🏻‍🔧	mehaanik hele nahatoon
-🧑🏻‍🔬	teadlane hele nahatoon
-🧑🏻‍🚀	astronaut hele nahatoon
-🧑🏻‍🚒	tuletõrjuja hele nahatoon
-🧑🏻‍🤝‍🧑🏻	inimesed hoiavad käest kinni hele nahatoon
-🧑🏻‍🤝‍🧑🏼	inimesed hoiavad käest kinni hele nahatoon keskmiselt hele nahatoon
-🧑🏻‍🤝‍🧑🏽	inimesed hoiavad käest kinni hele nahatoon keskmine nahatoon
-🧑🏻‍🤝‍🧑🏾	inimesed hoiavad käest kinni hele nahatoon keskmiselt tume nahatoon
-🧑🏻‍🤝‍🧑🏿	inimesed hoiavad käest kinni hele nahatoon tume nahatoon
-🧑🏻‍🦯	valge kepiga inimene hele nahatoon
-🧑🏻‍🦯‍➡	valge kepiga inimene hele nahatoon suunaga paremale
-🧑🏻‍🦰	täiskasvanu hele nahatoon punased juuksed
-🧑🏻‍🦱	täiskasvanu hele nahatoon lokkis juuksed
-🧑🏻‍🦲	täiskasvanu hele nahatoon kiilaspea
-🧑🏻‍🦳	täiskasvanu hele nahatoon heledad juuksed
-🧑🏻‍🦼	elektrilises ratastoolis inimene hele nahatoon
-🧑🏻‍🦼‍➡	elektrilises ratastoolis inimene hele nahatoon suunaga paremale
-🧑🏻‍🦽	manuaalses ratastoolis inimene hele nahatoon
-🧑🏻‍🦽‍➡	manuaalses ratastoolis inimene hele nahatoon suunaga paremale
-🧑🏻‍🩰	balletitantsija hele nahatoon
-🧑🏻‍🫯‍🧑🏼	maadlejad hele nahatoon keskmiselt hele nahatoon
-🧑🏻‍🫯‍🧑🏽	maadlejad hele nahatoon keskmine nahatoon
-🧑🏻‍🫯‍🧑🏾	maadlejad hele nahatoon keskmiselt tume nahatoon
-🧑🏻‍🫯‍🧑🏿	maadlejad hele nahatoon tume nahatoon
+🧑🏻✈	piloot hele nahatoon
+🧑🏻❤💋🧑🏼	musi täiskasvanu täiskasvanu hele nahatoon keskmiselt hele nahatoon
+🧑🏻❤💋🧑🏽	musi täiskasvanu täiskasvanu hele nahatoon keskmine nahatoon
+🧑🏻❤💋🧑🏾	musi täiskasvanu täiskasvanu hele nahatoon keskmiselt tume nahatoon
+🧑🏻❤💋🧑🏿	musi täiskasvanu täiskasvanu hele nahatoon tume nahatoon
+🧑🏻❤🧑🏼	paarike südamega täiskasvanu täiskasvanu hele nahatoon keskmiselt hele nahatoon
+🧑🏻❤🧑🏽	paarike südamega täiskasvanu täiskasvanu hele nahatoon keskmine nahatoon
+🧑🏻❤🧑🏾	paarike südamega täiskasvanu täiskasvanu hele nahatoon keskmiselt tume nahatoon
+🧑🏻❤🧑🏿	paarike südamega täiskasvanu täiskasvanu hele nahatoon tume nahatoon
+🧑🏻⚕	tervishoiutöötaja hele nahatoon
+🧑🏻⚖	kohtunik hele nahatoon
+🧑🏻🌾	talunik hele nahatoon
+🧑🏻🍳	kokk hele nahatoon
+🧑🏻🍼	beebit toitev inimene hele nahatoon
+🧑🏻🎄	päkats hele nahatoon
+🧑🏻🎓	õpilane hele nahatoon
+🧑🏻🎤	laulja hele nahatoon
+🧑🏻🎨	kunstnik hele nahatoon
+🧑🏻🏫	õpetaja hele nahatoon
+🧑🏻🏭	tehasetööline hele nahatoon
+🧑🏻🐰🧑🏼	pidutsevad jänesekõrvadega inimesed hele nahatoon keskmiselt hele nahatoon
+🧑🏻🐰🧑🏽	pidutsevad jänesekõrvadega inimesed hele nahatoon keskmine nahatoon
+🧑🏻🐰🧑🏾	pidutsevad jänesekõrvadega inimesed hele nahatoon keskmiselt tume nahatoon
+🧑🏻🐰🧑🏿	pidutsevad jänesekõrvadega inimesed hele nahatoon tume nahatoon
+🧑🏻💻	programmeerija hele nahatoon
+🧑🏻💼	kontoritöötaja hele nahatoon
+🧑🏻🔧	mehaanik hele nahatoon
+🧑🏻🔬	teadlane hele nahatoon
+🧑🏻🚀	astronaut hele nahatoon
+🧑🏻🚒	tuletõrjuja hele nahatoon
+🧑🏻🤝🧑🏻	inimesed hoiavad käest kinni hele nahatoon
+🧑🏻🤝🧑🏼	inimesed hoiavad käest kinni hele nahatoon keskmiselt hele nahatoon
+🧑🏻🤝🧑🏽	inimesed hoiavad käest kinni hele nahatoon keskmine nahatoon
+🧑🏻🤝🧑🏾	inimesed hoiavad käest kinni hele nahatoon keskmiselt tume nahatoon
+🧑🏻🤝🧑🏿	inimesed hoiavad käest kinni hele nahatoon tume nahatoon
+🧑🏻🦯	valge kepiga inimene hele nahatoon
+🧑🏻🦯➡	valge kepiga inimene hele nahatoon suunaga paremale
+🧑🏻🦰	täiskasvanu hele nahatoon punased juuksed
+🧑🏻🦱	täiskasvanu hele nahatoon lokkis juuksed
+🧑🏻🦲	täiskasvanu hele nahatoon kiilaspea
+🧑🏻🦳	täiskasvanu hele nahatoon heledad juuksed
+🧑🏻🦼	elektrilises ratastoolis inimene hele nahatoon
+🧑🏻🦼➡	elektrilises ratastoolis inimene hele nahatoon suunaga paremale
+🧑🏻🦽	manuaalses ratastoolis inimene hele nahatoon
+🧑🏻🦽➡	manuaalses ratastoolis inimene hele nahatoon suunaga paremale
+🧑🏻🩰	balletitantsija hele nahatoon
+🧑🏻🫯🧑🏼	maadlejad hele nahatoon keskmiselt hele nahatoon
+🧑🏻🫯🧑🏽	maadlejad hele nahatoon keskmine nahatoon
+🧑🏻🫯🧑🏾	maadlejad hele nahatoon keskmiselt tume nahatoon
+🧑🏻🫯🧑🏿	maadlejad hele nahatoon tume nahatoon
 🧑🏼	täiskasvanu keskmiselt hele nahatoon
-🧑🏼‍✈	piloot keskmiselt hele nahatoon
-🧑🏼‍❤‍💋‍🧑🏻	musi täiskasvanu täiskasvanu keskmiselt hele nahatoon hele nahatoon
-🧑🏼‍❤‍💋‍🧑🏽	musi täiskasvanu täiskasvanu keskmiselt hele nahatoon keskmine nahatoon
-🧑🏼‍❤‍💋‍🧑🏾	musi täiskasvanu täiskasvanu keskmiselt hele nahatoon keskmiselt tume nahatoon
-🧑🏼‍❤‍💋‍🧑🏿	musi täiskasvanu täiskasvanu keskmiselt hele nahatoon tume nahatoon
-🧑🏼‍❤‍🧑🏻	paarike südamega täiskasvanu täiskasvanu keskmiselt hele nahatoon hele nahatoon
-🧑🏼‍❤‍🧑🏽	paarike südamega täiskasvanu täiskasvanu keskmiselt hele nahatoon keskmine nahatoon
-🧑🏼‍❤‍🧑🏾	paarike südamega täiskasvanu täiskasvanu keskmiselt hele nahatoon keskmiselt tume nahatoon
-🧑🏼‍❤‍🧑🏿	paarike südamega täiskasvanu täiskasvanu keskmiselt hele nahatoon tume nahatoon
-🧑🏼‍⚕	tervishoiutöötaja keskmiselt hele nahatoon
-🧑🏼‍⚖	kohtunik keskmiselt hele nahatoon
-🧑🏼‍🌾	talunik keskmiselt hele nahatoon
-🧑🏼‍🍳	kokk keskmiselt hele nahatoon
-🧑🏼‍🍼	beebit toitev inimene keskmiselt hele nahatoon
-🧑🏼‍🎄	päkats keskmiselt hele nahatoon
-🧑🏼‍🎓	õpilane keskmiselt hele nahatoon
-🧑🏼‍🎤	laulja keskmiselt hele nahatoon
-🧑🏼‍🎨	kunstnik keskmiselt hele nahatoon
-🧑🏼‍🏫	õpetaja keskmiselt hele nahatoon
-🧑🏼‍🏭	tehasetööline keskmiselt hele nahatoon
-🧑🏼‍🐰‍🧑🏻	pidutsevad jänesekõrvadega inimesed keskmiselt hele nahatoon hele nahatoon
-🧑🏼‍🐰‍🧑🏽	pidutsevad jänesekõrvadega inimesed keskmiselt hele nahatoon keskmine nahatoon
-🧑🏼‍🐰‍🧑🏾	pidutsevad jänesekõrvadega inimesed keskmiselt hele nahatoon keskmiselt tume nahatoon
-🧑🏼‍🐰‍🧑🏿	pidutsevad jänesekõrvadega inimesed keskmiselt hele nahatoon tume nahatoon
-🧑🏼‍💻	programmeerija keskmiselt hele nahatoon
-🧑🏼‍💼	kontoritöötaja keskmiselt hele nahatoon
-🧑🏼‍🔧	mehaanik keskmiselt hele nahatoon
-🧑🏼‍🔬	teadlane keskmiselt hele nahatoon
-🧑🏼‍🚀	astronaut keskmiselt hele nahatoon
-🧑🏼‍🚒	tuletõrjuja keskmiselt hele nahatoon
-🧑🏼‍🤝‍🧑🏻	inimesed hoiavad käest kinni keskmiselt hele nahatoon hele nahatoon
-🧑🏼‍🤝‍🧑🏼	inimesed hoiavad käest kinni keskmiselt hele nahatoon
-🧑🏼‍🤝‍🧑🏽	inimesed hoiavad käest kinni keskmiselt hele nahatoon keskmine nahatoon
-🧑🏼‍🤝‍🧑🏾	inimesed hoiavad käest kinni keskmiselt hele nahatoon keskmiselt tume nahatoon
-🧑🏼‍🤝‍🧑🏿	inimesed hoiavad käest kinni keskmiselt hele nahatoon tume nahatoon
-🧑🏼‍🦯	valge kepiga inimene keskmiselt hele nahatoon
-🧑🏼‍🦯‍➡	valge kepiga inimene keskmiselt hele nahatoon suunaga paremale
-🧑🏼‍🦰	täiskasvanu keskmiselt hele nahatoon punased juuksed
-🧑🏼‍🦱	täiskasvanu keskmiselt hele nahatoon lokkis juuksed
-🧑🏼‍🦲	täiskasvanu keskmiselt hele nahatoon kiilaspea
-🧑🏼‍🦳	täiskasvanu keskmiselt hele nahatoon heledad juuksed
-🧑🏼‍🦼	elektrilises ratastoolis inimene keskmiselt hele nahatoon
-🧑🏼‍🦼‍➡	elektrilises ratastoolis inimene keskmiselt hele nahatoon suunaga paremale
-🧑🏼‍🦽	manuaalses ratastoolis inimene keskmiselt hele nahatoon
-🧑🏼‍🦽‍➡	manuaalses ratastoolis inimene keskmiselt hele nahatoon suunaga paremale
-🧑🏼‍🩰	balletitantsija keskmiselt hele nahatoon
-🧑🏼‍🫯‍🧑🏻	maadlejad keskmiselt hele nahatoon hele nahatoon
-🧑🏼‍🫯‍🧑🏽	maadlejad keskmiselt hele nahatoon keskmine nahatoon
-🧑🏼‍🫯‍🧑🏾	maadlejad keskmiselt hele nahatoon keskmiselt tume nahatoon
-🧑🏼‍🫯‍🧑🏿	maadlejad keskmiselt hele nahatoon tume nahatoon
+🧑🏼✈	piloot keskmiselt hele nahatoon
+🧑🏼❤💋🧑🏻	musi täiskasvanu täiskasvanu keskmiselt hele nahatoon hele nahatoon
+🧑🏼❤💋🧑🏽	musi täiskasvanu täiskasvanu keskmiselt hele nahatoon keskmine nahatoon
+🧑🏼❤💋🧑🏾	musi täiskasvanu täiskasvanu keskmiselt hele nahatoon keskmiselt tume nahatoon
+🧑🏼❤💋🧑🏿	musi täiskasvanu täiskasvanu keskmiselt hele nahatoon tume nahatoon
+🧑🏼❤🧑🏻	paarike südamega täiskasvanu täiskasvanu keskmiselt hele nahatoon hele nahatoon
+🧑🏼❤🧑🏽	paarike südamega täiskasvanu täiskasvanu keskmiselt hele nahatoon keskmine nahatoon
+🧑🏼❤🧑🏾	paarike südamega täiskasvanu täiskasvanu keskmiselt hele nahatoon keskmiselt tume nahatoon
+🧑🏼❤🧑🏿	paarike südamega täiskasvanu täiskasvanu keskmiselt hele nahatoon tume nahatoon
+🧑🏼⚕	tervishoiutöötaja keskmiselt hele nahatoon
+🧑🏼⚖	kohtunik keskmiselt hele nahatoon
+🧑🏼🌾	talunik keskmiselt hele nahatoon
+🧑🏼🍳	kokk keskmiselt hele nahatoon
+🧑🏼🍼	beebit toitev inimene keskmiselt hele nahatoon
+🧑🏼🎄	päkats keskmiselt hele nahatoon
+🧑🏼🎓	õpilane keskmiselt hele nahatoon
+🧑🏼🎤	laulja keskmiselt hele nahatoon
+🧑🏼🎨	kunstnik keskmiselt hele nahatoon
+🧑🏼🏫	õpetaja keskmiselt hele nahatoon
+🧑🏼🏭	tehasetööline keskmiselt hele nahatoon
+🧑🏼🐰🧑🏻	pidutsevad jänesekõrvadega inimesed keskmiselt hele nahatoon hele nahatoon
+🧑🏼🐰🧑🏽	pidutsevad jänesekõrvadega inimesed keskmiselt hele nahatoon keskmine nahatoon
+🧑🏼🐰🧑🏾	pidutsevad jänesekõrvadega inimesed keskmiselt hele nahatoon keskmiselt tume nahatoon
+🧑🏼🐰🧑🏿	pidutsevad jänesekõrvadega inimesed keskmiselt hele nahatoon tume nahatoon
+🧑🏼💻	programmeerija keskmiselt hele nahatoon
+🧑🏼💼	kontoritöötaja keskmiselt hele nahatoon
+🧑🏼🔧	mehaanik keskmiselt hele nahatoon
+🧑🏼🔬	teadlane keskmiselt hele nahatoon
+🧑🏼🚀	astronaut keskmiselt hele nahatoon
+🧑🏼🚒	tuletõrjuja keskmiselt hele nahatoon
+🧑🏼🤝🧑🏻	inimesed hoiavad käest kinni keskmiselt hele nahatoon hele nahatoon
+🧑🏼🤝🧑🏼	inimesed hoiavad käest kinni keskmiselt hele nahatoon
+🧑🏼🤝🧑🏽	inimesed hoiavad käest kinni keskmiselt hele nahatoon keskmine nahatoon
+🧑🏼🤝🧑🏾	inimesed hoiavad käest kinni keskmiselt hele nahatoon keskmiselt tume nahatoon
+🧑🏼🤝🧑🏿	inimesed hoiavad käest kinni keskmiselt hele nahatoon tume nahatoon
+🧑🏼🦯	valge kepiga inimene keskmiselt hele nahatoon
+🧑🏼🦯➡	valge kepiga inimene keskmiselt hele nahatoon suunaga paremale
+🧑🏼🦰	täiskasvanu keskmiselt hele nahatoon punased juuksed
+🧑🏼🦱	täiskasvanu keskmiselt hele nahatoon lokkis juuksed
+🧑🏼🦲	täiskasvanu keskmiselt hele nahatoon kiilaspea
+🧑🏼🦳	täiskasvanu keskmiselt hele nahatoon heledad juuksed
+🧑🏼🦼	elektrilises ratastoolis inimene keskmiselt hele nahatoon
+🧑🏼🦼➡	elektrilises ratastoolis inimene keskmiselt hele nahatoon suunaga paremale
+🧑🏼🦽	manuaalses ratastoolis inimene keskmiselt hele nahatoon
+🧑🏼🦽➡	manuaalses ratastoolis inimene keskmiselt hele nahatoon suunaga paremale
+🧑🏼🩰	balletitantsija keskmiselt hele nahatoon
+🧑🏼🫯🧑🏻	maadlejad keskmiselt hele nahatoon hele nahatoon
+🧑🏼🫯🧑🏽	maadlejad keskmiselt hele nahatoon keskmine nahatoon
+🧑🏼🫯🧑🏾	maadlejad keskmiselt hele nahatoon keskmiselt tume nahatoon
+🧑🏼🫯🧑🏿	maadlejad keskmiselt hele nahatoon tume nahatoon
 🧑🏽	täiskasvanu keskmine nahatoon
-🧑🏽‍✈	piloot keskmine nahatoon
-🧑🏽‍❤‍💋‍🧑🏻	musi täiskasvanu täiskasvanu keskmine nahatoon hele nahatoon
-🧑🏽‍❤‍💋‍🧑🏼	musi täiskasvanu täiskasvanu keskmine nahatoon keskmiselt hele nahatoon
-🧑🏽‍❤‍💋‍🧑🏾	musi täiskasvanu täiskasvanu keskmine nahatoon keskmiselt tume nahatoon
-🧑🏽‍❤‍💋‍🧑🏿	musi täiskasvanu täiskasvanu keskmine nahatoon tume nahatoon
-🧑🏽‍❤‍🧑🏻	paarike südamega täiskasvanu täiskasvanu keskmine nahatoon hele nahatoon
-🧑🏽‍❤‍🧑🏼	paarike südamega täiskasvanu täiskasvanu keskmine nahatoon keskmiselt hele nahatoon
-🧑🏽‍❤‍🧑🏾	paarike südamega täiskasvanu täiskasvanu keskmine nahatoon keskmiselt tume nahatoon
-🧑🏽‍❤‍🧑🏿	paarike südamega täiskasvanu täiskasvanu keskmine nahatoon tume nahatoon
-🧑🏽‍⚕	tervishoiutöötaja keskmine nahatoon
-🧑🏽‍⚖	kohtunik keskmine nahatoon
-🧑🏽‍🌾	talunik keskmine nahatoon
-🧑🏽‍🍳	kokk keskmine nahatoon
-🧑🏽‍🍼	beebit toitev inimene keskmine nahatoon
-🧑🏽‍🎄	päkats keskmine nahatoon
-🧑🏽‍🎓	õpilane keskmine nahatoon
-🧑🏽‍🎤	laulja keskmine nahatoon
-🧑🏽‍🎨	kunstnik keskmine nahatoon
-🧑🏽‍🏫	õpetaja keskmine nahatoon
-🧑🏽‍🏭	tehasetööline keskmine nahatoon
-🧑🏽‍🐰‍🧑🏻	pidutsevad jänesekõrvadega inimesed keskmine nahatoon hele nahatoon
-🧑🏽‍🐰‍🧑🏼	pidutsevad jänesekõrvadega inimesed keskmine nahatoon keskmiselt hele nahatoon
-🧑🏽‍🐰‍🧑🏾	pidutsevad jänesekõrvadega inimesed keskmine nahatoon keskmiselt tume nahatoon
-🧑🏽‍🐰‍🧑🏿	pidutsevad jänesekõrvadega inimesed keskmine nahatoon tume nahatoon
-🧑🏽‍💻	programmeerija keskmine nahatoon
-🧑🏽‍💼	kontoritöötaja keskmine nahatoon
-🧑🏽‍🔧	mehaanik keskmine nahatoon
-🧑🏽‍🔬	teadlane keskmine nahatoon
-🧑🏽‍🚀	astronaut keskmine nahatoon
-🧑🏽‍🚒	tuletõrjuja keskmine nahatoon
-🧑🏽‍🤝‍🧑🏻	inimesed hoiavad käest kinni keskmine nahatoon hele nahatoon
-🧑🏽‍🤝‍🧑🏼	inimesed hoiavad käest kinni keskmine nahatoon keskmiselt hele nahatoon
-🧑🏽‍🤝‍🧑🏽	inimesed hoiavad käest kinni keskmine nahatoon
-🧑🏽‍🤝‍🧑🏾	inimesed hoiavad käest kinni keskmine nahatoon keskmiselt tume nahatoon
-🧑🏽‍🤝‍🧑🏿	inimesed hoiavad käest kinni keskmine nahatoon tume nahatoon
-🧑🏽‍🦯	valge kepiga inimene keskmine nahatoon
-🧑🏽‍🦯‍➡	valge kepiga inimene keskmine nahatoon suunaga paremale
-🧑🏽‍🦰	täiskasvanu keskmine nahatoon punased juuksed
-🧑🏽‍🦱	täiskasvanu keskmine nahatoon lokkis juuksed
-🧑🏽‍🦲	täiskasvanu keskmine nahatoon kiilaspea
-🧑🏽‍🦳	täiskasvanu keskmine nahatoon heledad juuksed
-🧑🏽‍🦼	elektrilises ratastoolis inimene keskmine nahatoon
-🧑🏽‍🦼‍➡	elektrilises ratastoolis inimene keskmine nahatoon suunaga paremale
-🧑🏽‍🦽	manuaalses ratastoolis inimene keskmine nahatoon
-🧑🏽‍🦽‍➡	manuaalses ratastoolis inimene keskmine nahatoon suunaga paremale
-🧑🏽‍🩰	balletitantsija keskmine nahatoon
-🧑🏽‍🫯‍🧑🏻	maadlejad keskmine nahatoon hele nahatoon
-🧑🏽‍🫯‍🧑🏼	maadlejad keskmine nahatoon keskmiselt hele nahatoon
-🧑🏽‍🫯‍🧑🏾	maadlejad keskmine nahatoon keskmiselt tume nahatoon
-🧑🏽‍🫯‍🧑🏿	maadlejad keskmine nahatoon tume nahatoon
+🧑🏽✈	piloot keskmine nahatoon
+🧑🏽❤💋🧑🏻	musi täiskasvanu täiskasvanu keskmine nahatoon hele nahatoon
+🧑🏽❤💋🧑🏼	musi täiskasvanu täiskasvanu keskmine nahatoon keskmiselt hele nahatoon
+🧑🏽❤💋🧑🏾	musi täiskasvanu täiskasvanu keskmine nahatoon keskmiselt tume nahatoon
+🧑🏽❤💋🧑🏿	musi täiskasvanu täiskasvanu keskmine nahatoon tume nahatoon
+🧑🏽❤🧑🏻	paarike südamega täiskasvanu täiskasvanu keskmine nahatoon hele nahatoon
+🧑🏽❤🧑🏼	paarike südamega täiskasvanu täiskasvanu keskmine nahatoon keskmiselt hele nahatoon
+🧑🏽❤🧑🏾	paarike südamega täiskasvanu täiskasvanu keskmine nahatoon keskmiselt tume nahatoon
+🧑🏽❤🧑🏿	paarike südamega täiskasvanu täiskasvanu keskmine nahatoon tume nahatoon
+🧑🏽⚕	tervishoiutöötaja keskmine nahatoon
+🧑🏽⚖	kohtunik keskmine nahatoon
+🧑🏽🌾	talunik keskmine nahatoon
+🧑🏽🍳	kokk keskmine nahatoon
+🧑🏽🍼	beebit toitev inimene keskmine nahatoon
+🧑🏽🎄	päkats keskmine nahatoon
+🧑🏽🎓	õpilane keskmine nahatoon
+🧑🏽🎤	laulja keskmine nahatoon
+🧑🏽🎨	kunstnik keskmine nahatoon
+🧑🏽🏫	õpetaja keskmine nahatoon
+🧑🏽🏭	tehasetööline keskmine nahatoon
+🧑🏽🐰🧑🏻	pidutsevad jänesekõrvadega inimesed keskmine nahatoon hele nahatoon
+🧑🏽🐰🧑🏼	pidutsevad jänesekõrvadega inimesed keskmine nahatoon keskmiselt hele nahatoon
+🧑🏽🐰🧑🏾	pidutsevad jänesekõrvadega inimesed keskmine nahatoon keskmiselt tume nahatoon
+🧑🏽🐰🧑🏿	pidutsevad jänesekõrvadega inimesed keskmine nahatoon tume nahatoon
+🧑🏽💻	programmeerija keskmine nahatoon
+🧑🏽💼	kontoritöötaja keskmine nahatoon
+🧑🏽🔧	mehaanik keskmine nahatoon
+🧑🏽🔬	teadlane keskmine nahatoon
+🧑🏽🚀	astronaut keskmine nahatoon
+🧑🏽🚒	tuletõrjuja keskmine nahatoon
+🧑🏽🤝🧑🏻	inimesed hoiavad käest kinni keskmine nahatoon hele nahatoon
+🧑🏽🤝🧑🏼	inimesed hoiavad käest kinni keskmine nahatoon keskmiselt hele nahatoon
+🧑🏽🤝🧑🏽	inimesed hoiavad käest kinni keskmine nahatoon
+🧑🏽🤝🧑🏾	inimesed hoiavad käest kinni keskmine nahatoon keskmiselt tume nahatoon
+🧑🏽🤝🧑🏿	inimesed hoiavad käest kinni keskmine nahatoon tume nahatoon
+🧑🏽🦯	valge kepiga inimene keskmine nahatoon
+🧑🏽🦯➡	valge kepiga inimene keskmine nahatoon suunaga paremale
+🧑🏽🦰	täiskasvanu keskmine nahatoon punased juuksed
+🧑🏽🦱	täiskasvanu keskmine nahatoon lokkis juuksed
+🧑🏽🦲	täiskasvanu keskmine nahatoon kiilaspea
+🧑🏽🦳	täiskasvanu keskmine nahatoon heledad juuksed
+🧑🏽🦼	elektrilises ratastoolis inimene keskmine nahatoon
+🧑🏽🦼➡	elektrilises ratastoolis inimene keskmine nahatoon suunaga paremale
+🧑🏽🦽	manuaalses ratastoolis inimene keskmine nahatoon
+🧑🏽🦽➡	manuaalses ratastoolis inimene keskmine nahatoon suunaga paremale
+🧑🏽🩰	balletitantsija keskmine nahatoon
+🧑🏽🫯🧑🏻	maadlejad keskmine nahatoon hele nahatoon
+🧑🏽🫯🧑🏼	maadlejad keskmine nahatoon keskmiselt hele nahatoon
+🧑🏽🫯🧑🏾	maadlejad keskmine nahatoon keskmiselt tume nahatoon
+🧑🏽🫯🧑🏿	maadlejad keskmine nahatoon tume nahatoon
 🧑🏾	täiskasvanu keskmiselt tume nahatoon
-🧑🏾‍✈	piloot keskmiselt tume nahatoon
-🧑🏾‍❤‍💋‍🧑🏻	musi täiskasvanu täiskasvanu keskmiselt tume nahatoon hele nahatoon
-🧑🏾‍❤‍💋‍🧑🏼	musi täiskasvanu täiskasvanu keskmiselt tume nahatoon keskmiselt hele nahatoon
-🧑🏾‍❤‍💋‍🧑🏽	musi täiskasvanu täiskasvanu keskmiselt tume nahatoon keskmine nahatoon
-🧑🏾‍❤‍💋‍🧑🏿	musi täiskasvanu täiskasvanu keskmiselt tume nahatoon tume nahatoon
-🧑🏾‍❤‍🧑🏻	paarike südamega täiskasvanu täiskasvanu keskmiselt tume nahatoon hele nahatoon
-🧑🏾‍❤‍🧑🏼	paarike südamega täiskasvanu täiskasvanu keskmiselt tume nahatoon keskmiselt hele nahatoon
-🧑🏾‍❤‍🧑🏽	paarike südamega täiskasvanu täiskasvanu keskmiselt tume nahatoon keskmine nahatoon
-🧑🏾‍❤‍🧑🏿	paarike südamega täiskasvanu täiskasvanu keskmiselt tume nahatoon tume nahatoon
-🧑🏾‍⚕	tervishoiutöötaja keskmiselt tume nahatoon
-🧑🏾‍⚖	kohtunik keskmiselt tume nahatoon
-🧑🏾‍🌾	talunik keskmiselt tume nahatoon
-🧑🏾‍🍳	kokk keskmiselt tume nahatoon
-🧑🏾‍🍼	beebit toitev inimene keskmiselt tume nahatoon
-🧑🏾‍🎄	päkats keskmiselt tume nahatoon
-🧑🏾‍🎓	õpilane keskmiselt tume nahatoon
-🧑🏾‍🎤	laulja keskmiselt tume nahatoon
-🧑🏾‍🎨	kunstnik keskmiselt tume nahatoon
-🧑🏾‍🏫	õpetaja keskmiselt tume nahatoon
-🧑🏾‍🏭	tehasetööline keskmiselt tume nahatoon
-🧑🏾‍🐰‍🧑🏻	pidutsevad jänesekõrvadega inimesed keskmiselt tume nahatoon hele nahatoon
-🧑🏾‍🐰‍🧑🏼	pidutsevad jänesekõrvadega inimesed keskmiselt tume nahatoon keskmiselt hele nahatoon
-🧑🏾‍🐰‍🧑🏽	pidutsevad jänesekõrvadega inimesed keskmiselt tume nahatoon keskmine nahatoon
-🧑🏾‍🐰‍🧑🏿	pidutsevad jänesekõrvadega inimesed keskmiselt tume nahatoon tume nahatoon
-🧑🏾‍💻	programmeerija keskmiselt tume nahatoon
-🧑🏾‍💼	kontoritöötaja keskmiselt tume nahatoon
-🧑🏾‍🔧	mehaanik keskmiselt tume nahatoon
-🧑🏾‍🔬	teadlane keskmiselt tume nahatoon
-🧑🏾‍🚀	astronaut keskmiselt tume nahatoon
-🧑🏾‍🚒	tuletõrjuja keskmiselt tume nahatoon
-🧑🏾‍🤝‍🧑🏻	inimesed hoiavad käest kinni keskmiselt tume nahatoon hele nahatoon
-🧑🏾‍🤝‍🧑🏼	inimesed hoiavad käest kinni keskmiselt tume nahatoon keskmiselt hele nahatoon
-🧑🏾‍🤝‍🧑🏽	inimesed hoiavad käest kinni keskmiselt tume nahatoon keskmine nahatoon
-🧑🏾‍🤝‍🧑🏾	inimesed hoiavad käest kinni keskmiselt tume nahatoon
-🧑🏾‍🤝‍🧑🏿	inimesed hoiavad käest kinni keskmiselt tume nahatoon tume nahatoon
-🧑🏾‍🦯	valge kepiga inimene keskmiselt tume nahatoon
-🧑🏾‍🦯‍➡	valge kepiga inimene keskmiselt tume nahatoon suunaga paremale
-🧑🏾‍🦰	täiskasvanu keskmiselt tume nahatoon punased juuksed
-🧑🏾‍🦱	täiskasvanu keskmiselt tume nahatoon lokkis juuksed
-🧑🏾‍🦲	täiskasvanu keskmiselt tume nahatoon kiilaspea
-🧑🏾‍🦳	täiskasvanu keskmiselt tume nahatoon heledad juuksed
-🧑🏾‍🦼	elektrilises ratastoolis inimene keskmiselt tume nahatoon
-🧑🏾‍🦼‍➡	elektrilises ratastoolis inimene keskmiselt tume nahatoon suunaga paremale
-🧑🏾‍🦽	manuaalses ratastoolis inimene keskmiselt tume nahatoon
-🧑🏾‍🦽‍➡	manuaalses ratastoolis inimene keskmiselt tume nahatoon suunaga paremale
-🧑🏾‍🩰	balletitantsija keskmiselt tume nahatoon
-🧑🏾‍🫯‍🧑🏻	maadlejad keskmiselt tume nahatoon hele nahatoon
-🧑🏾‍🫯‍🧑🏼	maadlejad keskmiselt tume nahatoon keskmiselt hele nahatoon
-🧑🏾‍🫯‍🧑🏽	maadlejad keskmiselt tume nahatoon keskmine nahatoon
-🧑🏾‍🫯‍🧑🏿	maadlejad keskmiselt tume nahatoon tume nahatoon
+🧑🏾✈	piloot keskmiselt tume nahatoon
+🧑🏾❤💋🧑🏻	musi täiskasvanu täiskasvanu keskmiselt tume nahatoon hele nahatoon
+🧑🏾❤💋🧑🏼	musi täiskasvanu täiskasvanu keskmiselt tume nahatoon keskmiselt hele nahatoon
+🧑🏾❤💋🧑🏽	musi täiskasvanu täiskasvanu keskmiselt tume nahatoon keskmine nahatoon
+🧑🏾❤💋🧑🏿	musi täiskasvanu täiskasvanu keskmiselt tume nahatoon tume nahatoon
+🧑🏾❤🧑🏻	paarike südamega täiskasvanu täiskasvanu keskmiselt tume nahatoon hele nahatoon
+🧑🏾❤🧑🏼	paarike südamega täiskasvanu täiskasvanu keskmiselt tume nahatoon keskmiselt hele nahatoon
+🧑🏾❤🧑🏽	paarike südamega täiskasvanu täiskasvanu keskmiselt tume nahatoon keskmine nahatoon
+🧑🏾❤🧑🏿	paarike südamega täiskasvanu täiskasvanu keskmiselt tume nahatoon tume nahatoon
+🧑🏾⚕	tervishoiutöötaja keskmiselt tume nahatoon
+🧑🏾⚖	kohtunik keskmiselt tume nahatoon
+🧑🏾🌾	talunik keskmiselt tume nahatoon
+🧑🏾🍳	kokk keskmiselt tume nahatoon
+🧑🏾🍼	beebit toitev inimene keskmiselt tume nahatoon
+🧑🏾🎄	päkats keskmiselt tume nahatoon
+🧑🏾🎓	õpilane keskmiselt tume nahatoon
+🧑🏾🎤	laulja keskmiselt tume nahatoon
+🧑🏾🎨	kunstnik keskmiselt tume nahatoon
+🧑🏾🏫	õpetaja keskmiselt tume nahatoon
+🧑🏾🏭	tehasetööline keskmiselt tume nahatoon
+🧑🏾🐰🧑🏻	pidutsevad jänesekõrvadega inimesed keskmiselt tume nahatoon hele nahatoon
+🧑🏾🐰🧑🏼	pidutsevad jänesekõrvadega inimesed keskmiselt tume nahatoon keskmiselt hele nahatoon
+🧑🏾🐰🧑🏽	pidutsevad jänesekõrvadega inimesed keskmiselt tume nahatoon keskmine nahatoon
+🧑🏾🐰🧑🏿	pidutsevad jänesekõrvadega inimesed keskmiselt tume nahatoon tume nahatoon
+🧑🏾💻	programmeerija keskmiselt tume nahatoon
+🧑🏾💼	kontoritöötaja keskmiselt tume nahatoon
+🧑🏾🔧	mehaanik keskmiselt tume nahatoon
+🧑🏾🔬	teadlane keskmiselt tume nahatoon
+🧑🏾🚀	astronaut keskmiselt tume nahatoon
+🧑🏾🚒	tuletõrjuja keskmiselt tume nahatoon
+🧑🏾🤝🧑🏻	inimesed hoiavad käest kinni keskmiselt tume nahatoon hele nahatoon
+🧑🏾🤝🧑🏼	inimesed hoiavad käest kinni keskmiselt tume nahatoon keskmiselt hele nahatoon
+🧑🏾🤝🧑🏽	inimesed hoiavad käest kinni keskmiselt tume nahatoon keskmine nahatoon
+🧑🏾🤝🧑🏾	inimesed hoiavad käest kinni keskmiselt tume nahatoon
+🧑🏾🤝🧑🏿	inimesed hoiavad käest kinni keskmiselt tume nahatoon tume nahatoon
+🧑🏾🦯	valge kepiga inimene keskmiselt tume nahatoon
+🧑🏾🦯➡	valge kepiga inimene keskmiselt tume nahatoon suunaga paremale
+🧑🏾🦰	täiskasvanu keskmiselt tume nahatoon punased juuksed
+🧑🏾🦱	täiskasvanu keskmiselt tume nahatoon lokkis juuksed
+🧑🏾🦲	täiskasvanu keskmiselt tume nahatoon kiilaspea
+🧑🏾🦳	täiskasvanu keskmiselt tume nahatoon heledad juuksed
+🧑🏾🦼	elektrilises ratastoolis inimene keskmiselt tume nahatoon
+🧑🏾🦼➡	elektrilises ratastoolis inimene keskmiselt tume nahatoon suunaga paremale
+🧑🏾🦽	manuaalses ratastoolis inimene keskmiselt tume nahatoon
+🧑🏾🦽➡	manuaalses ratastoolis inimene keskmiselt tume nahatoon suunaga paremale
+🧑🏾🩰	balletitantsija keskmiselt tume nahatoon
+🧑🏾🫯🧑🏻	maadlejad keskmiselt tume nahatoon hele nahatoon
+🧑🏾🫯🧑🏼	maadlejad keskmiselt tume nahatoon keskmiselt hele nahatoon
+🧑🏾🫯🧑🏽	maadlejad keskmiselt tume nahatoon keskmine nahatoon
+🧑🏾🫯🧑🏿	maadlejad keskmiselt tume nahatoon tume nahatoon
 🧑🏿	täiskasvanu tume nahatoon
-🧑🏿‍✈	piloot tume nahatoon
-🧑🏿‍❤‍💋‍🧑🏻	musi täiskasvanu täiskasvanu tume nahatoon hele nahatoon
-🧑🏿‍❤‍💋‍🧑🏼	musi täiskasvanu täiskasvanu tume nahatoon keskmiselt hele nahatoon
-🧑🏿‍❤‍💋‍🧑🏽	musi täiskasvanu täiskasvanu tume nahatoon keskmine nahatoon
-🧑🏿‍❤‍💋‍🧑🏾	musi täiskasvanu täiskasvanu tume nahatoon keskmiselt tume nahatoon
-🧑🏿‍❤‍🧑🏻	paarike südamega täiskasvanu täiskasvanu tume nahatoon hele nahatoon
-🧑🏿‍❤‍🧑🏼	paarike südamega täiskasvanu täiskasvanu tume nahatoon keskmiselt hele nahatoon
-🧑🏿‍❤‍🧑🏽	paarike südamega täiskasvanu täiskasvanu tume nahatoon keskmine nahatoon
-🧑🏿‍❤‍🧑🏾	paarike südamega täiskasvanu täiskasvanu tume nahatoon keskmiselt tume nahatoon
-🧑🏿‍⚕	tervishoiutöötaja tume nahatoon
-🧑🏿‍⚖	kohtunik tume nahatoon
-🧑🏿‍🌾	talunik tume nahatoon
-🧑🏿‍🍳	kokk tume nahatoon
-🧑🏿‍🍼	beebit toitev inimene tume nahatoon
-🧑🏿‍🎄	päkats tume nahatoon
-🧑🏿‍🎓	õpilane tume nahatoon
-🧑🏿‍🎤	laulja tume nahatoon
-🧑🏿‍🎨	kunstnik tume nahatoon
-🧑🏿‍🏫	õpetaja tume nahatoon
-🧑🏿‍🏭	tehasetööline tume nahatoon
-🧑🏿‍🐰‍🧑🏻	pidutsevad jänesekõrvadega inimesed tume nahatoon hele nahatoon
-🧑🏿‍🐰‍🧑🏼	pidutsevad jänesekõrvadega inimesed tume nahatoon keskmiselt hele nahatoon
-🧑🏿‍🐰‍🧑🏽	pidutsevad jänesekõrvadega inimesed tume nahatoon keskmine nahatoon
-🧑🏿‍🐰‍🧑🏾	pidutsevad jänesekõrvadega inimesed tume nahatoon keskmiselt tume nahatoon
-🧑🏿‍💻	programmeerija tume nahatoon
-🧑🏿‍💼	kontoritöötaja tume nahatoon
-🧑🏿‍🔧	mehaanik tume nahatoon
-🧑🏿‍🔬	teadlane tume nahatoon
-🧑🏿‍🚀	astronaut tume nahatoon
-🧑🏿‍🚒	tuletõrjuja tume nahatoon
-🧑🏿‍🤝‍🧑🏻	inimesed hoiavad käest kinni tume nahatoon hele nahatoon
-🧑🏿‍🤝‍🧑🏼	inimesed hoiavad käest kinni tume nahatoon keskmiselt hele nahatoon
-🧑🏿‍🤝‍🧑🏽	inimesed hoiavad käest kinni tume nahatoon keskmine nahatoon
-🧑🏿‍🤝‍🧑🏾	inimesed hoiavad käest kinni tume nahatoon keskmiselt tume nahatoon
-🧑🏿‍🤝‍🧑🏿	inimesed hoiavad käest kinni tume nahatoon
-🧑🏿‍🦯	valge kepiga inimene tume nahatoon
-🧑🏿‍🦯‍➡	valge kepiga inimene tume nahatoon suunaga paremale
-🧑🏿‍🦰	täiskasvanu tume nahatoon punased juuksed
-🧑🏿‍🦱	täiskasvanu tume nahatoon lokkis juuksed
-🧑🏿‍🦲	täiskasvanu tume nahatoon kiilaspea
-🧑🏿‍🦳	täiskasvanu tume nahatoon heledad juuksed
-🧑🏿‍🦼	elektrilises ratastoolis inimene tume nahatoon
-🧑🏿‍🦼‍➡	elektrilises ratastoolis inimene tume nahatoon suunaga paremale
-🧑🏿‍🦽	manuaalses ratastoolis inimene tume nahatoon
-🧑🏿‍🦽‍➡	manuaalses ratastoolis inimene tume nahatoon suunaga paremale
-🧑🏿‍🩰	balletitantsija tume nahatoon
-🧑🏿‍🫯‍🧑🏻	maadlejad tume nahatoon hele nahatoon
-🧑🏿‍🫯‍🧑🏼	maadlejad tume nahatoon keskmiselt hele nahatoon
-🧑🏿‍🫯‍🧑🏽	maadlejad tume nahatoon keskmine nahatoon
-🧑🏿‍🫯‍🧑🏾	maadlejad tume nahatoon keskmiselt tume nahatoon
-🧑‍💻	programmeerija
-🧑‍💼	kontoritöötaja
-🧑‍🔧	mehaanik
-🧑‍🔬	teadlane
-🧑‍🚀	astronaut
-🧑‍🚒	tuletõrjuja
-🧑‍🤝‍🧑	inimesed hoiavad käest kinni
-🧑‍🦯	valge kepiga inimene
-🧑‍🦯‍➡	valge kepiga inimene suunaga paremale
-🧑‍🦰	täiskasvanu punased juuksed
-🧑‍🦱	täiskasvanu lokkis juuksed
-🧑‍🦲	täiskasvanu kiilaspea
-🧑‍🦳	täiskasvanu heledad juuksed
-🧑‍🦼	elektrilises ratastoolis inimene
-🧑‍🦼‍➡	elektrilises ratastoolis inimene suunaga paremale
-🧑‍🦽	manuaalses ratastoolis inimene
-🧑‍🦽‍➡	manuaalses ratastoolis inimene suunaga paremale
-🧑‍🧑‍🧒	perekond täiskasvanu täiskasvanu laps
-🧑‍🧑‍🧒‍🧒	perekond täiskasvanu täiskasvanu laps laps
-🧑‍🧒	perekond täiskasvanu laps
-🧑‍🧒‍🧒	perekond täiskasvanu laps laps
-🧑‍🩰	balletitantsija
+🧑🏿✈	piloot tume nahatoon
+🧑🏿❤💋🧑🏻	musi täiskasvanu täiskasvanu tume nahatoon hele nahatoon
+🧑🏿❤💋🧑🏼	musi täiskasvanu täiskasvanu tume nahatoon keskmiselt hele nahatoon
+🧑🏿❤💋🧑🏽	musi täiskasvanu täiskasvanu tume nahatoon keskmine nahatoon
+🧑🏿❤💋🧑🏾	musi täiskasvanu täiskasvanu tume nahatoon keskmiselt tume nahatoon
+🧑🏿❤🧑🏻	paarike südamega täiskasvanu täiskasvanu tume nahatoon hele nahatoon
+🧑🏿❤🧑🏼	paarike südamega täiskasvanu täiskasvanu tume nahatoon keskmiselt hele nahatoon
+🧑🏿❤🧑🏽	paarike südamega täiskasvanu täiskasvanu tume nahatoon keskmine nahatoon
+🧑🏿❤🧑🏾	paarike südamega täiskasvanu täiskasvanu tume nahatoon keskmiselt tume nahatoon
+🧑🏿⚕	tervishoiutöötaja tume nahatoon
+🧑🏿⚖	kohtunik tume nahatoon
+🧑🏿🌾	talunik tume nahatoon
+🧑🏿🍳	kokk tume nahatoon
+🧑🏿🍼	beebit toitev inimene tume nahatoon
+🧑🏿🎄	päkats tume nahatoon
+🧑🏿🎓	õpilane tume nahatoon
+🧑🏿🎤	laulja tume nahatoon
+🧑🏿🎨	kunstnik tume nahatoon
+🧑🏿🏫	õpetaja tume nahatoon
+🧑🏿🏭	tehasetööline tume nahatoon
+🧑🏿🐰🧑🏻	pidutsevad jänesekõrvadega inimesed tume nahatoon hele nahatoon
+🧑🏿🐰🧑🏼	pidutsevad jänesekõrvadega inimesed tume nahatoon keskmiselt hele nahatoon
+🧑🏿🐰🧑🏽	pidutsevad jänesekõrvadega inimesed tume nahatoon keskmine nahatoon
+🧑🏿🐰🧑🏾	pidutsevad jänesekõrvadega inimesed tume nahatoon keskmiselt tume nahatoon
+🧑🏿💻	programmeerija tume nahatoon
+🧑🏿💼	kontoritöötaja tume nahatoon
+🧑🏿🔧	mehaanik tume nahatoon
+🧑🏿🔬	teadlane tume nahatoon
+🧑🏿🚀	astronaut tume nahatoon
+🧑🏿🚒	tuletõrjuja tume nahatoon
+🧑🏿🤝🧑🏻	inimesed hoiavad käest kinni tume nahatoon hele nahatoon
+🧑🏿🤝🧑🏼	inimesed hoiavad käest kinni tume nahatoon keskmiselt hele nahatoon
+🧑🏿🤝🧑🏽	inimesed hoiavad käest kinni tume nahatoon keskmine nahatoon
+🧑🏿🤝🧑🏾	inimesed hoiavad käest kinni tume nahatoon keskmiselt tume nahatoon
+🧑🏿🤝🧑🏿	inimesed hoiavad käest kinni tume nahatoon
+🧑🏿🦯	valge kepiga inimene tume nahatoon
+🧑🏿🦯➡	valge kepiga inimene tume nahatoon suunaga paremale
+🧑🏿🦰	täiskasvanu tume nahatoon punased juuksed
+🧑🏿🦱	täiskasvanu tume nahatoon lokkis juuksed
+🧑🏿🦲	täiskasvanu tume nahatoon kiilaspea
+🧑🏿🦳	täiskasvanu tume nahatoon heledad juuksed
+🧑🏿🦼	elektrilises ratastoolis inimene tume nahatoon
+🧑🏿🦼➡	elektrilises ratastoolis inimene tume nahatoon suunaga paremale
+🧑🏿🦽	manuaalses ratastoolis inimene tume nahatoon
+🧑🏿🦽➡	manuaalses ratastoolis inimene tume nahatoon suunaga paremale
+🧑🏿🩰	balletitantsija tume nahatoon
+🧑🏿🫯🧑🏻	maadlejad tume nahatoon hele nahatoon
+🧑🏿🫯🧑🏼	maadlejad tume nahatoon keskmiselt hele nahatoon
+🧑🏿🫯🧑🏽	maadlejad tume nahatoon keskmine nahatoon
+🧑🏿🫯🧑🏾	maadlejad tume nahatoon keskmiselt tume nahatoon
+🧑💻	programmeerija
+🧑💼	kontoritöötaja
+🧑🔧	mehaanik
+🧑🔬	teadlane
+🧑🚀	astronaut
+🧑🚒	tuletõrjuja
+🧑🤝🧑	inimesed hoiavad käest kinni
+🧑🦯	valge kepiga inimene
+🧑🦯➡	valge kepiga inimene suunaga paremale
+🧑🦰	täiskasvanu punased juuksed
+🧑🦱	täiskasvanu lokkis juuksed
+🧑🦲	täiskasvanu kiilaspea
+🧑🦳	täiskasvanu heledad juuksed
+🧑🦼	elektrilises ratastoolis inimene
+🧑🦼➡	elektrilises ratastoolis inimene suunaga paremale
+🧑🦽	manuaalses ratastoolis inimene
+🧑🦽➡	manuaalses ratastoolis inimene suunaga paremale
+🧑🧑🧒	perekond täiskasvanu täiskasvanu laps
+🧑🧑🧒🧒	perekond täiskasvanu täiskasvanu laps laps
+🧑🧒	perekond täiskasvanu laps
+🧑🧒🧒	perekond täiskasvanu laps laps
+🧑🩰	balletitantsija
 🧒	laps
 🧒🏻	laps hele nahatoon
 🧒🏼	laps keskmiselt hele nahatoon
@@ -3803,23 +3803,23 @@ $textwords
 🧓🏾	eakas keskmiselt tume nahatoon
 🧓🏿	eakas tume nahatoon
 🧔	mees habemega
-🧔‍♀	habemega naine
-🧔‍♂	habemega mees
+🧔♀	habemega naine
+🧔♂	habemega mees
 🧔🏻	mees hele nahatoon habemega
-🧔🏻‍♀	habemega naine hele nahatoon
-🧔🏻‍♂	habemega mees hele nahatoon
+🧔🏻♀	habemega naine hele nahatoon
+🧔🏻♂	habemega mees hele nahatoon
 🧔🏼	mees keskmiselt hele nahatoon habemega
-🧔🏼‍♀	habemega naine keskmiselt hele nahatoon
-🧔🏼‍♂	habemega mees keskmiselt hele nahatoon
+🧔🏼♀	habemega naine keskmiselt hele nahatoon
+🧔🏼♂	habemega mees keskmiselt hele nahatoon
 🧔🏽	mees keskmine nahatoon habemega
-🧔🏽‍♀	habemega naine keskmine nahatoon
-🧔🏽‍♂	habemega mees keskmine nahatoon
+🧔🏽♀	habemega naine keskmine nahatoon
+🧔🏽♂	habemega mees keskmine nahatoon
 🧔🏾	mees keskmiselt tume nahatoon habemega
-🧔🏾‍♀	habemega naine keskmiselt tume nahatoon
-🧔🏾‍♂	habemega mees keskmiselt tume nahatoon
+🧔🏾♀	habemega naine keskmiselt tume nahatoon
+🧔🏾♂	habemega mees keskmiselt tume nahatoon
 🧔🏿	mees tume nahatoon habemega
-🧔🏿‍♀	habemega naine tume nahatoon
-🧔🏿‍♂	habemega mees tume nahatoon
+🧔🏿♀	habemega naine tume nahatoon
+🧔🏿♂	habemega mees tume nahatoon
 🧕	pearätiga naine
 🧕🏻	pearätiga naine hele nahatoon
 🧕🏼	pearätiga naine keskmiselt hele nahatoon
@@ -3827,155 +3827,155 @@ $textwords
 🧕🏾	pearätiga naine keskmiselt tume nahatoon
 🧕🏿	pearätiga naine tume nahatoon
 🧖	inimene leiliruumis
-🧖‍♀	naine leiliruumis
-🧖‍♂	leiliruumis olev mees
+🧖♀	naine leiliruumis
+🧖♂	leiliruumis olev mees
 🧖🏻	inimene leiliruumis hele nahatoon
-🧖🏻‍♀	naine leiliruumis hele nahatoon
-🧖🏻‍♂	leiliruumis olev mees hele nahatoon
+🧖🏻♀	naine leiliruumis hele nahatoon
+🧖🏻♂	leiliruumis olev mees hele nahatoon
 🧖🏼	inimene leiliruumis keskmiselt hele nahatoon
-🧖🏼‍♀	naine leiliruumis keskmiselt hele nahatoon
-🧖🏼‍♂	leiliruumis olev mees keskmiselt hele nahatoon
+🧖🏼♀	naine leiliruumis keskmiselt hele nahatoon
+🧖🏼♂	leiliruumis olev mees keskmiselt hele nahatoon
 🧖🏽	inimene leiliruumis keskmine nahatoon
-🧖🏽‍♀	naine leiliruumis keskmine nahatoon
-🧖🏽‍♂	leiliruumis olev mees keskmine nahatoon
+🧖🏽♀	naine leiliruumis keskmine nahatoon
+🧖🏽♂	leiliruumis olev mees keskmine nahatoon
 🧖🏾	inimene leiliruumis keskmiselt tume nahatoon
-🧖🏾‍♀	naine leiliruumis keskmiselt tume nahatoon
-🧖🏾‍♂	leiliruumis olev mees keskmiselt tume nahatoon
+🧖🏾♀	naine leiliruumis keskmiselt tume nahatoon
+🧖🏾♂	leiliruumis olev mees keskmiselt tume nahatoon
 🧖🏿	inimene leiliruumis tume nahatoon
-🧖🏿‍♀	naine leiliruumis tume nahatoon
-🧖🏿‍♂	leiliruumis olev mees tume nahatoon
+🧖🏿♀	naine leiliruumis tume nahatoon
+🧖🏿♂	leiliruumis olev mees tume nahatoon
 🧗	mäkke roniv inimene
-🧗‍♀	mäkke roniv naine
-🧗‍♂	mäkke roniv mees
+🧗♀	mäkke roniv naine
+🧗♂	mäkke roniv mees
 🧗🏻	mäkke roniv inimene hele nahatoon
-🧗🏻‍♀	mäkke roniv naine hele nahatoon
-🧗🏻‍♂	mäkke roniv mees hele nahatoon
+🧗🏻♀	mäkke roniv naine hele nahatoon
+🧗🏻♂	mäkke roniv mees hele nahatoon
 🧗🏼	mäkke roniv inimene keskmiselt hele nahatoon
-🧗🏼‍♀	mäkke roniv naine keskmiselt hele nahatoon
-🧗🏼‍♂	mäkke roniv mees keskmiselt hele nahatoon
+🧗🏼♀	mäkke roniv naine keskmiselt hele nahatoon
+🧗🏼♂	mäkke roniv mees keskmiselt hele nahatoon
 🧗🏽	mäkke roniv inimene keskmine nahatoon
-🧗🏽‍♀	mäkke roniv naine keskmine nahatoon
-🧗🏽‍♂	mäkke roniv mees keskmine nahatoon
+🧗🏽♀	mäkke roniv naine keskmine nahatoon
+🧗🏽♂	mäkke roniv mees keskmine nahatoon
 🧗🏾	mäkke roniv inimene keskmiselt tume nahatoon
-🧗🏾‍♀	mäkke roniv naine keskmiselt tume nahatoon
-🧗🏾‍♂	mäkke roniv mees keskmiselt tume nahatoon
+🧗🏾♀	mäkke roniv naine keskmiselt tume nahatoon
+🧗🏾♂	mäkke roniv mees keskmiselt tume nahatoon
 🧗🏿	mäkke roniv inimene tume nahatoon
-🧗🏿‍♀	mäkke roniv naine tume nahatoon
-🧗🏿‍♂	mäkke roniv mees tume nahatoon
+🧗🏿♀	mäkke roniv naine tume nahatoon
+🧗🏿♂	mäkke roniv mees tume nahatoon
 🧘	lootosasendis inimene
-🧘‍♀	lootosasendis naine
-🧘‍♂	lootosasendis mees
+🧘♀	lootosasendis naine
+🧘♂	lootosasendis mees
 🧘🏻	lootosasendis inimene hele nahatoon
-🧘🏻‍♀	lootosasendis naine hele nahatoon
-🧘🏻‍♂	lootosasendis mees hele nahatoon
+🧘🏻♀	lootosasendis naine hele nahatoon
+🧘🏻♂	lootosasendis mees hele nahatoon
 🧘🏼	lootosasendis inimene keskmiselt hele nahatoon
-🧘🏼‍♀	lootosasendis naine keskmiselt hele nahatoon
-🧘🏼‍♂	lootosasendis mees keskmiselt hele nahatoon
+🧘🏼♀	lootosasendis naine keskmiselt hele nahatoon
+🧘🏼♂	lootosasendis mees keskmiselt hele nahatoon
 🧘🏽	lootosasendis inimene keskmine nahatoon
-🧘🏽‍♀	lootosasendis naine keskmine nahatoon
-🧘🏽‍♂	lootosasendis mees keskmine nahatoon
+🧘🏽♀	lootosasendis naine keskmine nahatoon
+🧘🏽♂	lootosasendis mees keskmine nahatoon
 🧘🏾	lootosasendis inimene keskmiselt tume nahatoon
-🧘🏾‍♀	lootosasendis naine keskmiselt tume nahatoon
-🧘🏾‍♂	lootosasendis mees keskmiselt tume nahatoon
+🧘🏾♀	lootosasendis naine keskmiselt tume nahatoon
+🧘🏾♂	lootosasendis mees keskmiselt tume nahatoon
 🧘🏿	lootosasendis inimene tume nahatoon
-🧘🏿‍♀	lootosasendis naine tume nahatoon
-🧘🏿‍♂	lootosasendis mees tume nahatoon
+🧘🏿♀	lootosasendis naine tume nahatoon
+🧘🏿♂	lootosasendis mees tume nahatoon
 🧙	maag
-🧙‍♀	naismaag
-🧙‍♂	meesmaag
+🧙♀	naismaag
+🧙♂	meesmaag
 🧙🏻	maag hele nahatoon
-🧙🏻‍♀	naismaag hele nahatoon
-🧙🏻‍♂	meesmaag hele nahatoon
+🧙🏻♀	naismaag hele nahatoon
+🧙🏻♂	meesmaag hele nahatoon
 🧙🏼	maag keskmiselt hele nahatoon
-🧙🏼‍♀	naismaag keskmiselt hele nahatoon
-🧙🏼‍♂	meesmaag keskmiselt hele nahatoon
+🧙🏼♀	naismaag keskmiselt hele nahatoon
+🧙🏼♂	meesmaag keskmiselt hele nahatoon
 🧙🏽	maag keskmine nahatoon
-🧙🏽‍♀	naismaag keskmine nahatoon
-🧙🏽‍♂	meesmaag keskmine nahatoon
+🧙🏽♀	naismaag keskmine nahatoon
+🧙🏽♂	meesmaag keskmine nahatoon
 🧙🏾	maag keskmiselt tume nahatoon
-🧙🏾‍♀	naismaag keskmiselt tume nahatoon
-🧙🏾‍♂	meesmaag keskmiselt tume nahatoon
+🧙🏾♀	naismaag keskmiselt tume nahatoon
+🧙🏾♂	meesmaag keskmiselt tume nahatoon
 🧙🏿	maag tume nahatoon
-🧙🏿‍♀	naismaag tume nahatoon
-🧙🏿‍♂	meesmaag tume nahatoon
+🧙🏿♀	naismaag tume nahatoon
+🧙🏿♂	meesmaag tume nahatoon
 🧚	haldjas
-🧚‍♀	naishaldjas
-🧚‍♂	meeshaldjas
+🧚♀	naishaldjas
+🧚♂	meeshaldjas
 🧚🏻	haldjas hele nahatoon
-🧚🏻‍♀	naishaldjas hele nahatoon
-🧚🏻‍♂	meeshaldjas hele nahatoon
+🧚🏻♀	naishaldjas hele nahatoon
+🧚🏻♂	meeshaldjas hele nahatoon
 🧚🏼	haldjas keskmiselt hele nahatoon
-🧚🏼‍♀	naishaldjas keskmiselt hele nahatoon
-🧚🏼‍♂	meeshaldjas keskmiselt hele nahatoon
+🧚🏼♀	naishaldjas keskmiselt hele nahatoon
+🧚🏼♂	meeshaldjas keskmiselt hele nahatoon
 🧚🏽	haldjas keskmine nahatoon
-🧚🏽‍♀	naishaldjas keskmine nahatoon
-🧚🏽‍♂	meeshaldjas keskmine nahatoon
+🧚🏽♀	naishaldjas keskmine nahatoon
+🧚🏽♂	meeshaldjas keskmine nahatoon
 🧚🏾	haldjas keskmiselt tume nahatoon
-🧚🏾‍♀	naishaldjas keskmiselt tume nahatoon
-🧚🏾‍♂	meeshaldjas keskmiselt tume nahatoon
+🧚🏾♀	naishaldjas keskmiselt tume nahatoon
+🧚🏾♂	meeshaldjas keskmiselt tume nahatoon
 🧚🏿	haldjas tume nahatoon
-🧚🏿‍♀	naishaldjas tume nahatoon
-🧚🏿‍♂	meeshaldjas tume nahatoon
+🧚🏿♀	naishaldjas tume nahatoon
+🧚🏿♂	meeshaldjas tume nahatoon
 🧛	vampiir
-🧛‍♀	naisvampiir
-🧛‍♂	meesvampiir
+🧛♀	naisvampiir
+🧛♂	meesvampiir
 🧛🏻	vampiir hele nahatoon
-🧛🏻‍♀	naisvampiir hele nahatoon
-🧛🏻‍♂	meesvampiir hele nahatoon
+🧛🏻♀	naisvampiir hele nahatoon
+🧛🏻♂	meesvampiir hele nahatoon
 🧛🏼	vampiir keskmiselt hele nahatoon
-🧛🏼‍♀	naisvampiir keskmiselt hele nahatoon
-🧛🏼‍♂	meesvampiir keskmiselt hele nahatoon
+🧛🏼♀	naisvampiir keskmiselt hele nahatoon
+🧛🏼♂	meesvampiir keskmiselt hele nahatoon
 🧛🏽	vampiir keskmine nahatoon
-🧛🏽‍♀	naisvampiir keskmine nahatoon
-🧛🏽‍♂	meesvampiir keskmine nahatoon
+🧛🏽♀	naisvampiir keskmine nahatoon
+🧛🏽♂	meesvampiir keskmine nahatoon
 🧛🏾	vampiir keskmiselt tume nahatoon
-🧛🏾‍♀	naisvampiir keskmiselt tume nahatoon
-🧛🏾‍♂	meesvampiir keskmiselt tume nahatoon
+🧛🏾♀	naisvampiir keskmiselt tume nahatoon
+🧛🏾♂	meesvampiir keskmiselt tume nahatoon
 🧛🏿	vampiir tume nahatoon
-🧛🏿‍♀	naisvampiir tume nahatoon
-🧛🏿‍♂	meesvampiir tume nahatoon
+🧛🏿♀	naisvampiir tume nahatoon
+🧛🏿♂	meesvampiir tume nahatoon
 🧜	näkk
-🧜‍♀	merineitsi
-🧜‍♂	meesnäkk
+🧜♀	merineitsi
+🧜♂	meesnäkk
 🧜🏻	näkk hele nahatoon
-🧜🏻‍♀	merineitsi hele nahatoon
-🧜🏻‍♂	meesnäkk hele nahatoon
+🧜🏻♀	merineitsi hele nahatoon
+🧜🏻♂	meesnäkk hele nahatoon
 🧜🏼	näkk keskmiselt hele nahatoon
-🧜🏼‍♀	merineitsi keskmiselt hele nahatoon
-🧜🏼‍♂	meesnäkk keskmiselt hele nahatoon
+🧜🏼♀	merineitsi keskmiselt hele nahatoon
+🧜🏼♂	meesnäkk keskmiselt hele nahatoon
 🧜🏽	näkk keskmine nahatoon
-🧜🏽‍♀	merineitsi keskmine nahatoon
-🧜🏽‍♂	meesnäkk keskmine nahatoon
+🧜🏽♀	merineitsi keskmine nahatoon
+🧜🏽♂	meesnäkk keskmine nahatoon
 🧜🏾	näkk keskmiselt tume nahatoon
-🧜🏾‍♀	merineitsi keskmiselt tume nahatoon
-🧜🏾‍♂	meesnäkk keskmiselt tume nahatoon
+🧜🏾♀	merineitsi keskmiselt tume nahatoon
+🧜🏾♂	meesnäkk keskmiselt tume nahatoon
 🧜🏿	näkk tume nahatoon
-🧜🏿‍♀	merineitsi tume nahatoon
-🧜🏿‍♂	meesnäkk tume nahatoon
+🧜🏿♀	merineitsi tume nahatoon
+🧜🏿♂	meesnäkk tume nahatoon
 🧝	päkapikk
-🧝‍♀	naispäkapikk
-🧝‍♂	meespäkapikk
+🧝♀	naispäkapikk
+🧝♂	meespäkapikk
 🧝🏻	päkapikk hele nahatoon
-🧝🏻‍♀	naispäkapikk hele nahatoon
-🧝🏻‍♂	meespäkapikk hele nahatoon
+🧝🏻♀	naispäkapikk hele nahatoon
+🧝🏻♂	meespäkapikk hele nahatoon
 🧝🏼	päkapikk keskmiselt hele nahatoon
-🧝🏼‍♀	naispäkapikk keskmiselt hele nahatoon
-🧝🏼‍♂	meespäkapikk keskmiselt hele nahatoon
+🧝🏼♀	naispäkapikk keskmiselt hele nahatoon
+🧝🏼♂	meespäkapikk keskmiselt hele nahatoon
 🧝🏽	päkapikk keskmine nahatoon
-🧝🏽‍♀	naispäkapikk keskmine nahatoon
-🧝🏽‍♂	meespäkapikk keskmine nahatoon
+🧝🏽♀	naispäkapikk keskmine nahatoon
+🧝🏽♂	meespäkapikk keskmine nahatoon
 🧝🏾	päkapikk keskmiselt tume nahatoon
-🧝🏾‍♀	naispäkapikk keskmiselt tume nahatoon
-🧝🏾‍♂	meespäkapikk keskmiselt tume nahatoon
+🧝🏾♀	naispäkapikk keskmiselt tume nahatoon
+🧝🏾♂	meespäkapikk keskmiselt tume nahatoon
 🧝🏿	päkapikk tume nahatoon
-🧝🏿‍♀	naispäkapikk tume nahatoon
-🧝🏿‍♂	meespäkapikk tume nahatoon
+🧝🏿♀	naispäkapikk tume nahatoon
+🧝🏿♂	meespäkapikk tume nahatoon
 🧞	džinn
-🧞‍♀	naisdžinn
-🧞‍♂	meesdžinn
+🧞♀	naisdžinn
+🧞♂	meesdžinn
 🧟	zombi
-🧟‍♀	naiszombi
-🧟‍♂	meeszombi
+🧟♀	naiszombi
+🧟♂	meeszombi
 🧠	aju
 🧡	oranž süda
 🧢	nokkmüts
@@ -4148,30 +4148,30 @@ $textwords
 🫰🏿	pöialt ja nimetissõrme risti hoidev käsi tume nahatoon
 🫱	käsi paremale
 🫱🏻	käsi paremale hele nahatoon
-🫱🏻‍🫲🏼	käepigistus hele nahatoon keskmiselt hele nahatoon
-🫱🏻‍🫲🏽	käepigistus hele nahatoon keskmine nahatoon
-🫱🏻‍🫲🏾	käepigistus hele nahatoon keskmiselt tume nahatoon
-🫱🏻‍🫲🏿	käepigistus hele nahatoon tume nahatoon
+🫱🏻🫲🏼	käepigistus hele nahatoon keskmiselt hele nahatoon
+🫱🏻🫲🏽	käepigistus hele nahatoon keskmine nahatoon
+🫱🏻🫲🏾	käepigistus hele nahatoon keskmiselt tume nahatoon
+🫱🏻🫲🏿	käepigistus hele nahatoon tume nahatoon
 🫱🏼	käsi paremale keskmiselt hele nahatoon
-🫱🏼‍🫲🏻	käepigistus keskmiselt hele nahatoon hele nahatoon
-🫱🏼‍🫲🏽	käepigistus keskmiselt hele nahatoon keskmine nahatoon
-🫱🏼‍🫲🏾	käepigistus keskmiselt hele nahatoon keskmiselt tume nahatoon
-🫱🏼‍🫲🏿	käepigistus keskmiselt hele nahatoon tume nahatoon
+🫱🏼🫲🏻	käepigistus keskmiselt hele nahatoon hele nahatoon
+🫱🏼🫲🏽	käepigistus keskmiselt hele nahatoon keskmine nahatoon
+🫱🏼🫲🏾	käepigistus keskmiselt hele nahatoon keskmiselt tume nahatoon
+🫱🏼🫲🏿	käepigistus keskmiselt hele nahatoon tume nahatoon
 🫱🏽	käsi paremale keskmine nahatoon
-🫱🏽‍🫲🏻	käepigistus keskmine nahatoon hele nahatoon
-🫱🏽‍🫲🏼	käepigistus keskmine nahatoon keskmiselt hele nahatoon
-🫱🏽‍🫲🏾	käepigistus keskmine nahatoon keskmiselt tume nahatoon
-🫱🏽‍🫲🏿	käepigistus keskmine nahatoon tume nahatoon
+🫱🏽🫲🏻	käepigistus keskmine nahatoon hele nahatoon
+🫱🏽🫲🏼	käepigistus keskmine nahatoon keskmiselt hele nahatoon
+🫱🏽🫲🏾	käepigistus keskmine nahatoon keskmiselt tume nahatoon
+🫱🏽🫲🏿	käepigistus keskmine nahatoon tume nahatoon
 🫱🏾	käsi paremale keskmiselt tume nahatoon
-🫱🏾‍🫲🏻	käepigistus keskmiselt tume nahatoon hele nahatoon
-🫱🏾‍🫲🏼	käepigistus keskmiselt tume nahatoon keskmiselt hele nahatoon
-🫱🏾‍🫲🏽	käepigistus keskmiselt tume nahatoon keskmine nahatoon
-🫱🏾‍🫲🏿	käepigistus keskmiselt tume nahatoon tume nahatoon
+🫱🏾🫲🏻	käepigistus keskmiselt tume nahatoon hele nahatoon
+🫱🏾🫲🏼	käepigistus keskmiselt tume nahatoon keskmiselt hele nahatoon
+🫱🏾🫲🏽	käepigistus keskmiselt tume nahatoon keskmine nahatoon
+🫱🏾🫲🏿	käepigistus keskmiselt tume nahatoon tume nahatoon
 🫱🏿	käsi paremale tume nahatoon
-🫱🏿‍🫲🏻	käepigistus tume nahatoon hele nahatoon
-🫱🏿‍🫲🏼	käepigistus tume nahatoon keskmiselt hele nahatoon
-🫱🏿‍🫲🏽	käepigistus tume nahatoon keskmine nahatoon
-🫱🏿‍🫲🏾	käepigistus tume nahatoon keskmiselt tume nahatoon
+🫱🏿🫲🏻	käepigistus tume nahatoon hele nahatoon
+🫱🏿🫲🏼	käepigistus tume nahatoon keskmiselt hele nahatoon
+🫱🏿🫲🏽	käepigistus tume nahatoon keskmine nahatoon
+🫱🏿🫲🏾	käepigistus tume nahatoon keskmiselt tume nahatoon
 🫲	käsi vasakule
 🫲🏻	käsi vasakule hele nahatoon
 🫲🏼	käsi vasakule keskmiselt hele nahatoon

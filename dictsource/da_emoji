@@ -389,8 +389,8 @@ $textwords
 ❗	rødt udråbstegn
 ❣	hjerte som udråbstegn
 ❤	rødt hjerte
-❤‍🔥	brændende hjerte
-❤‍🩹	helende hjerte
+❤🔥	brændende hjerte
+❤🩹	helende hjerte
 ℗	copyright på lydoptagelse
 ✅	hvidt flueben
 ✊	løftet knytnæve
@@ -458,24 +458,24 @@ $textwords
 ⛹	person der dribler med en bold
 ⛺	telt
 ⛽	tankstation
-⛹‍♀	kvinde der dribler med en bold
-⛹‍♂	mand der dribler med en bold
+⛹♀	kvinde der dribler med en bold
+⛹♂	mand der dribler med en bold
 ⛹🏻	person der dribler med en bold lys teint
-⛹🏻‍♀	kvinde der dribler med en bold lys teint
-⛹🏻‍♂	mand der dribler med en bold lys teint
+⛹🏻♀	kvinde der dribler med en bold lys teint
+⛹🏻♂	mand der dribler med en bold lys teint
 ⛹🏼	person der dribler med en bold medium til lys teint
-⛹🏼‍♀	kvinde der dribler med en bold medium til lys teint
-⛹🏼‍♂	mand der dribler med en bold medium til lys teint
+⛹🏼♀	kvinde der dribler med en bold medium til lys teint
+⛹🏼♂	mand der dribler med en bold medium til lys teint
 ⛹🏽	person der dribler med en bold medium teint
-⛹🏽‍♀	kvinde der dribler med en bold medium teint
-⛹🏽‍♂	mand der dribler med en bold medium teint
+⛹🏽♀	kvinde der dribler med en bold medium teint
+⛹🏽♂	mand der dribler med en bold medium teint
 ⛹🏾	person der dribler med en bold medium til mørk teint
-⛹🏾‍♀	kvinde der dribler med en bold medium til mørk teint
-⛹🏾‍♂	mand der dribler med en bold medium til mørk teint
+⛹🏾♀	kvinde der dribler med en bold medium til mørk teint
+⛹🏾♂	mand der dribler med en bold medium til mørk teint
 ⛹🏿	person der dribler med en bold mørk teint
-⛹🏿‍♀	kvinde der dribler med en bold mørk teint
-⛹🏿‍♂	mand der dribler med en bold mørk teint
-⛓‍💥	brudt kæde
+⛹🏿♀	kvinde der dribler med en bold mørk teint
+⛹🏿♂	mand der dribler med en bold mørk teint
+⛓💥	brudt kæde
 ⭐	stjerne
 ⭕	stor rød cirkel
 ∞	uendelighedstegn
@@ -580,7 +580,7 @@ $textwords
 🍂	faldende blade
 🍃	blade i vinden
 🍄	svamp
-🍄‍🟫	brun svamp
+🍄🟫	brun svamp
 🍅	tomat
 🍆	aubergine
 🍇	vindruer
@@ -588,7 +588,7 @@ $textwords
 🍉	vandmelon
 🍊	appelsin
 🍋	citron
-🍋‍🟩	lime
+🍋🟩	lime
 🍌	banan
 🍍	ananas
 🍎	rødt æble
@@ -714,59 +714,59 @@ $textwords
 🏂🏾	snowboarder medium til mørk teint
 🏂🏿	snowboarder mørk teint
 🏃	løber
-🏃‍➡	løber mod højre
-🏃‍♀	kvinde løber
-🏃‍♀‍➡	kvinde løber mod højre
-🏃‍♂	mand løber
-🏃‍♂‍➡	mand løber mod højre
+🏃➡	løber mod højre
+🏃♀	kvinde løber
+🏃♀➡	kvinde løber mod højre
+🏃♂	mand løber
+🏃♂➡	mand løber mod højre
 🏃🏻	løber lys teint
-🏃🏻‍➡	løber lys teint og mod højre
-🏃🏻‍♀	kvinde løber lys teint
-🏃🏻‍♀‍➡	kvinde løber lys teint og mod højre
-🏃🏻‍♂	mand løber lys teint
-🏃🏻‍♂‍➡	mand løber lys teint og mod højre
+🏃🏻➡	løber lys teint og mod højre
+🏃🏻♀	kvinde løber lys teint
+🏃🏻♀➡	kvinde løber lys teint og mod højre
+🏃🏻♂	mand løber lys teint
+🏃🏻♂➡	mand løber lys teint og mod højre
 🏃🏼	løber medium til lys teint
-🏃🏼‍➡	løber medium til lys teint og mod højre
-🏃🏼‍♀	kvinde løber medium til lys teint
-🏃🏼‍♀‍➡	kvinde løber medium til lys teint og mod højre
-🏃🏼‍♂	mand løber medium til lys teint
-🏃🏼‍♂‍➡	mand løber medium til lys teint og mod højre
+🏃🏼➡	løber medium til lys teint og mod højre
+🏃🏼♀	kvinde løber medium til lys teint
+🏃🏼♀➡	kvinde løber medium til lys teint og mod højre
+🏃🏼♂	mand løber medium til lys teint
+🏃🏼♂➡	mand løber medium til lys teint og mod højre
 🏃🏽	løber medium teint
-🏃🏽‍➡	løber medium teint og mod højre
-🏃🏽‍♀	kvinde løber medium teint
-🏃🏽‍♀‍➡	kvinde løber medium teint og mod højre
-🏃🏽‍♂	mand løber medium teint
-🏃🏽‍♂‍➡	mand løber medium teint og mod højre
+🏃🏽➡	løber medium teint og mod højre
+🏃🏽♀	kvinde løber medium teint
+🏃🏽♀➡	kvinde løber medium teint og mod højre
+🏃🏽♂	mand løber medium teint
+🏃🏽♂➡	mand løber medium teint og mod højre
 🏃🏾	løber medium til mørk teint
-🏃🏾‍➡	løber medium til mørk teint og mod højre
-🏃🏾‍♀	kvinde løber medium til mørk teint
-🏃🏾‍♀‍➡	kvinde løber medium til mørk teint og mod højre
-🏃🏾‍♂	mand løber medium til mørk teint
-🏃🏾‍♂‍➡	mand løber medium til mørk teint og mod højre
+🏃🏾➡	løber medium til mørk teint og mod højre
+🏃🏾♀	kvinde løber medium til mørk teint
+🏃🏾♀➡	kvinde løber medium til mørk teint og mod højre
+🏃🏾♂	mand løber medium til mørk teint
+🏃🏾♂➡	mand løber medium til mørk teint og mod højre
 🏃🏿	løber mørk teint
-🏃🏿‍➡	løber mørk teint og mod højre
-🏃🏿‍♀	kvinde løber mørk teint
-🏃🏿‍♀‍➡	kvinde løber mørk teint og mod højre
-🏃🏿‍♂	mand løber mørk teint
-🏃🏿‍♂‍➡	mand løber mørk teint og mod højre
+🏃🏿➡	løber mørk teint og mod højre
+🏃🏿♀	kvinde løber mørk teint
+🏃🏿♀➡	kvinde løber mørk teint og mod højre
+🏃🏿♂	mand løber mørk teint
+🏃🏿♂➡	mand løber mørk teint og mod højre
 🏄	surfer
-🏄‍♀	kvindelig surfer
-🏄‍♂	mandlig surfer
+🏄♀	kvindelig surfer
+🏄♂	mandlig surfer
 🏄🏻	surfer lys teint
-🏄🏻‍♀	kvindelig surfer lys teint
-🏄🏻‍♂	mandlig surfer lys teint
+🏄🏻♀	kvindelig surfer lys teint
+🏄🏻♂	mandlig surfer lys teint
 🏄🏼	surfer medium til lys teint
-🏄🏼‍♀	kvindelig surfer medium til lys teint
-🏄🏼‍♂	mandlig surfer medium til lys teint
+🏄🏼♀	kvindelig surfer medium til lys teint
+🏄🏼♂	mandlig surfer medium til lys teint
 🏄🏽	surfer medium teint
-🏄🏽‍♀	kvindelig surfer medium teint
-🏄🏽‍♂	mandlig surfer medium teint
+🏄🏽♀	kvindelig surfer medium teint
+🏄🏽♂	mandlig surfer medium teint
 🏄🏾	surfer medium til mørk teint
-🏄🏾‍♀	kvindelig surfer medium til mørk teint
-🏄🏾‍♂	mandlig surfer medium til mørk teint
+🏄🏾♀	kvindelig surfer medium til mørk teint
+🏄🏾♂	mandlig surfer medium til mørk teint
 🏄🏿	surfer mørk teint
-🏄🏿‍♀	kvindelig surfer mørk teint
-🏄🏿‍♂	mandlig surfer mørk teint
+🏄🏿♀	kvindelig surfer mørk teint
+🏄🏿♂	mandlig surfer mørk teint
 🏅	sportsmedalje
 🏆	pokal
 🏇	hestevæddeløb
@@ -778,59 +778,59 @@ $textwords
 🏈	amerikansk fodbold
 🏉	rugbybold
 🏊	svømmer
-🏊‍♀	kvindelig svømmer
-🏊‍♂	mandlig svømmer
+🏊♀	kvindelig svømmer
+🏊♂	mandlig svømmer
 🏊🏻	svømmer lys teint
-🏊🏻‍♀	kvindelig svømmer lys teint
-🏊🏻‍♂	mandlig svømmer lys teint
+🏊🏻♀	kvindelig svømmer lys teint
+🏊🏻♂	mandlig svømmer lys teint
 🏊🏼	svømmer medium til lys teint
-🏊🏼‍♀	kvindelig svømmer medium til lys teint
-🏊🏼‍♂	mandlig svømmer medium til lys teint
+🏊🏼♀	kvindelig svømmer medium til lys teint
+🏊🏼♂	mandlig svømmer medium til lys teint
 🏊🏽	svømmer medium teint
-🏊🏽‍♀	kvindelig svømmer medium teint
-🏊🏽‍♂	mandlig svømmer medium teint
+🏊🏽♀	kvindelig svømmer medium teint
+🏊🏽♂	mandlig svømmer medium teint
 🏊🏾	svømmer medium til mørk teint
-🏊🏾‍♀	kvindelig svømmer medium til mørk teint
-🏊🏾‍♂	mandlig svømmer medium til mørk teint
+🏊🏾♀	kvindelig svømmer medium til mørk teint
+🏊🏾♂	mandlig svømmer medium til mørk teint
 🏊🏿	svømmer mørk teint
-🏊🏿‍♀	kvindelig svømmer mørk teint
-🏊🏿‍♂	mandlig svømmer mørk teint
+🏊🏿♀	kvindelig svømmer mørk teint
+🏊🏿♂	mandlig svømmer mørk teint
 🏋	vægtløfter
-🏋‍♀	kvindelig vægtløfter
-🏋‍♂	mandlig vægtløfter
+🏋♀	kvindelig vægtløfter
+🏋♂	mandlig vægtløfter
 🏋🏻	vægtløfter lys teint
-🏋🏻‍♀	kvindelig vægtløfter lys teint
-🏋🏻‍♂	mandlig vægtløfter lys teint
+🏋🏻♀	kvindelig vægtløfter lys teint
+🏋🏻♂	mandlig vægtløfter lys teint
 🏋🏼	vægtløfter medium til lys teint
-🏋🏼‍♀	kvindelig vægtløfter medium til lys teint
-🏋🏼‍♂	mandlig vægtløfter medium til lys teint
+🏋🏼♀	kvindelig vægtløfter medium til lys teint
+🏋🏼♂	mandlig vægtløfter medium til lys teint
 🏋🏽	vægtløfter medium teint
-🏋🏽‍♀	kvindelig vægtløfter medium teint
-🏋🏽‍♂	mandlig vægtløfter medium teint
+🏋🏽♀	kvindelig vægtløfter medium teint
+🏋🏽♂	mandlig vægtløfter medium teint
 🏋🏾	vægtløfter medium til mørk teint
-🏋🏾‍♀	kvindelig vægtløfter medium til mørk teint
-🏋🏾‍♂	mandlig vægtløfter medium til mørk teint
+🏋🏾♀	kvindelig vægtløfter medium til mørk teint
+🏋🏾♂	mandlig vægtløfter medium til mørk teint
 🏋🏿	vægtløfter mørk teint
-🏋🏿‍♀	kvindelig vægtløfter mørk teint
-🏋🏿‍♂	mandlig vægtløfter mørk teint
+🏋🏿♀	kvindelig vægtløfter mørk teint
+🏋🏿♂	mandlig vægtløfter mørk teint
 🏌	golfspiller
-🏌‍♀	kvindelig golfspiller
-🏌‍♂	mandlig golfspiller
+🏌♀	kvindelig golfspiller
+🏌♂	mandlig golfspiller
 🏌🏻	golfspiller lys teint
-🏌🏻‍♀	kvindelig golfspiller lys teint
-🏌🏻‍♂	mandlig golfspiller lys teint
+🏌🏻♀	kvindelig golfspiller lys teint
+🏌🏻♂	mandlig golfspiller lys teint
 🏌🏼	golfspiller medium til lys teint
-🏌🏼‍♀	kvindelig golfspiller medium til lys teint
-🏌🏼‍♂	mandlig golfspiller medium til lys teint
+🏌🏼♀	kvindelig golfspiller medium til lys teint
+🏌🏼♂	mandlig golfspiller medium til lys teint
 🏌🏽	golfspiller medium teint
-🏌🏽‍♀	kvindelig golfspiller medium teint
-🏌🏽‍♂	mandlig golfspiller medium teint
+🏌🏽♀	kvindelig golfspiller medium teint
+🏌🏽♂	mandlig golfspiller medium teint
 🏌🏾	golfspiller medium til mørk teint
-🏌🏾‍♀	kvindelig golfspiller medium til mørk teint
-🏌🏾‍♂	mandlig golfspiller medium til mørk teint
+🏌🏾♀	kvindelig golfspiller medium til mørk teint
+🏌🏾♂	mandlig golfspiller medium til mørk teint
 🏌🏿	golfspiller mørk teint
-🏌🏿‍♀	kvindelig golfspiller mørk teint
-🏌🏿‍♂	mandlig golfspiller mørk teint
+🏌🏿♀	kvindelig golfspiller mørk teint
+🏌🏿♂	mandlig golfspiller mørk teint
 🏍	motorcykel
 🏎	racerbil
 🏏	cricket
@@ -868,10 +868,10 @@ $textwords
 🏯	japansk slot
 🏰	slot
 🏳	hvidt flag
-🏳‍⚧	transkønnet flag
-🏳‍🌈	regnbueflag
+🏳⚧	transkønnet flag
+🏳🌈	regnbueflag
 🏴	sort flag
-🏴‍☠	piratflag
+🏴☠	piratflag
 🏵	roset
 🏷	mærkat
 🏸	badminton
@@ -886,7 +886,7 @@ $textwords
 🐆	leopard
 🐇	kanin
 🐈	kat
-🐈‍⬛	sort kat
+🐈⬛	sort kat
 🐉	drage
 🐊	krokodille
 🐋	hval
@@ -900,7 +900,7 @@ $textwords
 🐓	hane
 🐔	høne
 🐕	hund
-🐕‍🦺	servicehund
+🐕🦺	servicehund
 🐖	gris
 🐗	vildsvin
 🐘	elefant
@@ -918,8 +918,8 @@ $textwords
 🐤	kylling
 🐥	kylling forfra
 🐦	fugl
-🐦‍⬛	sort fugl
-🐦‍🔥	føniks
+🐦⬛	sort fugl
+🐦🔥	føniks
 🐧	pingvin
 🐨	koala
 🐩	puddel
@@ -941,14 +941,14 @@ $textwords
 🐹	hamsterhoved
 🐺	ulvehoved
 🐻	bjørnehoved
-🐻‍❄	isbjørn
+🐻❄	isbjørn
 🐼	pandahoved
 🐽	grisetryne
 🐾	poteaftryk
 🐿	jordegern
 👀	øjne
 👁	øje
-👁‍🗨	øje i taleboble
+👁🗨	øje i taleboble
 👂	øre
 👂🏻	øre lys teint
 👂🏼	øre medium til lys teint
@@ -1063,662 +1063,662 @@ $textwords
 👧🏾	pige medium til mørk teint
 👧🏿	pige mørk teint
 👨	mand
-👨‍✈	mandlig pilot
-👨‍❤‍👨	par med hjerte mand og mand
-👨‍❤‍💋‍👨	kys mand og mand
-👨‍⚕	mandlig sundhedsperson
-👨‍⚖	mandlig dommer
-👨‍🌾	landmand
-👨‍🍳	mandlig kok
-👨‍🍼	mand der mader baby
-👨‍🎓	mandlig studerende
-👨‍🎤	mandlig sanger
-👨‍🎨	mandlig kunstner
-👨‍🏫	mandlig lærer
-👨‍🏭	mandlig fabriksarbejder
+👨✈	mandlig pilot
+👨❤👨	par med hjerte mand og mand
+👨❤💋👨	kys mand og mand
+👨⚕	mandlig sundhedsperson
+👨⚖	mandlig dommer
+👨🌾	landmand
+👨🍳	mandlig kok
+👨🍼	mand der mader baby
+👨🎓	mandlig studerende
+👨🎤	mandlig sanger
+👨🎨	mandlig kunstner
+👨🏫	mandlig lærer
+👨🏭	mandlig fabriksarbejder
 👨🏻	mand lys teint
-👨🏻‍✈	mandlig pilot lys teint
-👨🏻‍❤‍👨🏻	par med hjerte mand mand og lys teint
-👨🏻‍❤‍👨🏼	par med hjerte mand mand lys teint og medium til lys teint
-👨🏻‍❤‍👨🏽	par med hjerte mand mand lys teint og medium teint
-👨🏻‍❤‍👨🏾	par med hjerte mand mand lys teint og medium til mørk teint
-👨🏻‍❤‍👨🏿	par med hjerte mand mand lys teint og mørk teint
-👨🏻‍❤‍💋‍👨🏻	kys mand mand og lys teint
-👨🏻‍❤‍💋‍👨🏼	kys mand mand lys teint og medium til lys teint
-👨🏻‍❤‍💋‍👨🏽	kys mand mand lys teint og medium teint
-👨🏻‍❤‍💋‍👨🏾	kys mand mand lys teint og medium til mørk teint
-👨🏻‍❤‍💋‍👨🏿	kys mand mand lys teint og mørk teint
-👨🏻‍⚕	mandlig sundhedsperson lys teint
-👨🏻‍⚖	mandlig dommer lys teint
-👨🏻‍🌾	landmand lys teint
-👨🏻‍🍳	mandlig kok lys teint
-👨🏻‍🍼	mand der mader baby lys teint
-👨🏻‍🎓	mandlig studerende lys teint
-👨🏻‍🎤	mandlig sanger lys teint
-👨🏻‍🎨	mandlig kunstner lys teint
-👨🏻‍🏫	mandlig lærer lys teint
-👨🏻‍🏭	mandlig fabriksarbejder lys teint
-👨🏻‍🐰‍👨🏼	mænd med kaninører lys teint og medium til lys teint
-👨🏻‍🐰‍👨🏽	mænd med kaninører lys teint og medium teint
-👨🏻‍🐰‍👨🏾	mænd med kaninører lys teint og medium til mørk teint
-👨🏻‍🐰‍👨🏿	mænd med kaninører lys teint og mørk teint
-👨🏻‍💻	mandlig IT-medarbejder lys teint
-👨🏻‍💼	mandlig kontoransat lys teint
-👨🏻‍🔧	mandlig mekaniker lys teint
-👨🏻‍🔬	mandlig forsker lys teint
-👨🏻‍🚀	mandlig astronaut lys teint
-👨🏻‍🚒	brandmand lys teint
-👨🏻‍🤝‍👨🏼	to mænd hånd i hånd lys teint og medium til lys teint
-👨🏻‍🤝‍👨🏽	to mænd hånd i hånd lys teint og medium teint
-👨🏻‍🤝‍👨🏾	to mænd hånd i hånd lys teint og medium til mørk teint
-👨🏻‍🤝‍👨🏿	to mænd hånd i hånd lys teint og mørk teint
-👨🏻‍🦯	mand med blindestok lys teint
-👨🏻‍🦯‍➡	mand med blindestok lys teint og mod højre
-👨🏻‍🦰	mand lys teint og rødt hår
-👨🏻‍🦱	mand lys teint og krøllet hår
-👨🏻‍🦲	mand lys teint og skaldet
-👨🏻‍🦳	mand lys teint og hvidt hår
-👨🏻‍🦼	mand i elektrisk kørestol lys teint
-👨🏻‍🦼‍➡	mand i elektrisk kørestol lys teint og mod højre
-👨🏻‍🦽	mand i manuel kørestol lys teint
-👨🏻‍🦽‍➡	mand i manuel kørestol lys teint og mod højre
-👨🏻‍🫯‍👨🏼	mandlige brydere lys teint og medium til lys teint
-👨🏻‍🫯‍👨🏽	mandlige brydere lys teint og medium teint
-👨🏻‍🫯‍👨🏾	mandlige brydere lys teint og medium til mørk teint
-👨🏻‍🫯‍👨🏿	mandlige brydere lys teint og mørk teint
+👨🏻✈	mandlig pilot lys teint
+👨🏻❤👨🏻	par med hjerte mand mand og lys teint
+👨🏻❤👨🏼	par med hjerte mand mand lys teint og medium til lys teint
+👨🏻❤👨🏽	par med hjerte mand mand lys teint og medium teint
+👨🏻❤👨🏾	par med hjerte mand mand lys teint og medium til mørk teint
+👨🏻❤👨🏿	par med hjerte mand mand lys teint og mørk teint
+👨🏻❤💋👨🏻	kys mand mand og lys teint
+👨🏻❤💋👨🏼	kys mand mand lys teint og medium til lys teint
+👨🏻❤💋👨🏽	kys mand mand lys teint og medium teint
+👨🏻❤💋👨🏾	kys mand mand lys teint og medium til mørk teint
+👨🏻❤💋👨🏿	kys mand mand lys teint og mørk teint
+👨🏻⚕	mandlig sundhedsperson lys teint
+👨🏻⚖	mandlig dommer lys teint
+👨🏻🌾	landmand lys teint
+👨🏻🍳	mandlig kok lys teint
+👨🏻🍼	mand der mader baby lys teint
+👨🏻🎓	mandlig studerende lys teint
+👨🏻🎤	mandlig sanger lys teint
+👨🏻🎨	mandlig kunstner lys teint
+👨🏻🏫	mandlig lærer lys teint
+👨🏻🏭	mandlig fabriksarbejder lys teint
+👨🏻🐰👨🏼	mænd med kaninører lys teint og medium til lys teint
+👨🏻🐰👨🏽	mænd med kaninører lys teint og medium teint
+👨🏻🐰👨🏾	mænd med kaninører lys teint og medium til mørk teint
+👨🏻🐰👨🏿	mænd med kaninører lys teint og mørk teint
+👨🏻💻	mandlig IT-medarbejder lys teint
+👨🏻💼	mandlig kontoransat lys teint
+👨🏻🔧	mandlig mekaniker lys teint
+👨🏻🔬	mandlig forsker lys teint
+👨🏻🚀	mandlig astronaut lys teint
+👨🏻🚒	brandmand lys teint
+👨🏻🤝👨🏼	to mænd hånd i hånd lys teint og medium til lys teint
+👨🏻🤝👨🏽	to mænd hånd i hånd lys teint og medium teint
+👨🏻🤝👨🏾	to mænd hånd i hånd lys teint og medium til mørk teint
+👨🏻🤝👨🏿	to mænd hånd i hånd lys teint og mørk teint
+👨🏻🦯	mand med blindestok lys teint
+👨🏻🦯➡	mand med blindestok lys teint og mod højre
+👨🏻🦰	mand lys teint og rødt hår
+👨🏻🦱	mand lys teint og krøllet hår
+👨🏻🦲	mand lys teint og skaldet
+👨🏻🦳	mand lys teint og hvidt hår
+👨🏻🦼	mand i elektrisk kørestol lys teint
+👨🏻🦼➡	mand i elektrisk kørestol lys teint og mod højre
+👨🏻🦽	mand i manuel kørestol lys teint
+👨🏻🦽➡	mand i manuel kørestol lys teint og mod højre
+👨🏻🫯👨🏼	mandlige brydere lys teint og medium til lys teint
+👨🏻🫯👨🏽	mandlige brydere lys teint og medium teint
+👨🏻🫯👨🏾	mandlige brydere lys teint og medium til mørk teint
+👨🏻🫯👨🏿	mandlige brydere lys teint og mørk teint
 👨🏼	mand medium til lys teint
-👨🏼‍✈	mandlig pilot medium til lys teint
-👨🏼‍❤‍👨🏻	par med hjerte mand mand medium til lys teint og lys teint
-👨🏼‍❤‍👨🏼	par med hjerte mand mand og medium til lys teint
-👨🏼‍❤‍👨🏽	par med hjerte mand mand medium til lys teint og medium teint
-👨🏼‍❤‍👨🏾	par med hjerte mand mand medium til lys teint og medium til mørk teint
-👨🏼‍❤‍👨🏿	par med hjerte mand mand medium til lys teint og mørk teint
-👨🏼‍❤‍💋‍👨🏻	kys mand mand medium til lys teint og lys teint
-👨🏼‍❤‍💋‍👨🏼	kys mand mand og medium til lys teint
-👨🏼‍❤‍💋‍👨🏽	kys mand mand medium til lys teint og medium teint
-👨🏼‍❤‍💋‍👨🏾	kys mand mand medium til lys teint og medium til mørk teint
-👨🏼‍❤‍💋‍👨🏿	kys mand mand medium til lys teint og mørk teint
-👨🏼‍⚕	mandlig sundhedsperson medium til lys teint
-👨🏼‍⚖	mandlig dommer medium til lys teint
-👨🏼‍🌾	landmand medium til lys teint
-👨🏼‍🍳	mandlig kok medium til lys teint
-👨🏼‍🍼	mand der mader baby medium til lys teint
-👨🏼‍🎓	mandlig studerende medium til lys teint
-👨🏼‍🎤	mandlig sanger medium til lys teint
-👨🏼‍🎨	mandlig kunstner medium til lys teint
-👨🏼‍🏫	mandlig lærer medium til lys teint
-👨🏼‍🏭	mandlig fabriksarbejder medium til lys teint
-👨🏼‍🐰‍👨🏻	mænd med kaninører medium til lys teint og lys teint
-👨🏼‍🐰‍👨🏽	mænd med kaninører medium til lys teint og medium teint
-👨🏼‍🐰‍👨🏾	mænd med kaninører medium til lys teint og medium til mørk teint
-👨🏼‍🐰‍👨🏿	mænd med kaninører medium til lys teint og mørk teint
-👨🏼‍💻	mandlig IT-medarbejder medium til lys teint
-👨🏼‍💼	mandlig kontoransat medium til lys teint
-👨🏼‍🔧	mandlig mekaniker medium til lys teint
-👨🏼‍🔬	mandlig forsker medium til lys teint
-👨🏼‍🚀	mandlig astronaut medium til lys teint
-👨🏼‍🚒	brandmand medium til lys teint
-👨🏼‍🤝‍👨🏻	to mænd hånd i hånd medium til lys teint og lys teint
-👨🏼‍🤝‍👨🏽	to mænd hånd i hånd medium til lys teint og medium teint
-👨🏼‍🤝‍👨🏾	to mænd hånd i hånd medium til lys teint og medium til mørk teint
-👨🏼‍🤝‍👨🏿	to mænd hånd i hånd medium til lys teint og mørk teint
-👨🏼‍🦯	mand med blindestok medium til lys teint
-👨🏼‍🦯‍➡	mand med blindestok medium til lys teint og mod højre
-👨🏼‍🦰	mand medium til lys teint og rødt hår
-👨🏼‍🦱	mand medium til lys teint og krøllet hår
-👨🏼‍🦲	mand medium til lys teint og skaldet
-👨🏼‍🦳	mand medium til lys teint og hvidt hår
-👨🏼‍🦼	mand i elektrisk kørestol medium til lys teint
-👨🏼‍🦼‍➡	mand i elektrisk kørestol medium til lys teint og mod højre
-👨🏼‍🦽	mand i manuel kørestol medium til lys teint
-👨🏼‍🦽‍➡	mand i manuel kørestol medium til lys teint og mod højre
-👨🏼‍🫯‍👨🏻	mandlige brydere medium til lys teint og lys teint
-👨🏼‍🫯‍👨🏽	mandlige brydere medium til lys teint og medium teint
-👨🏼‍🫯‍👨🏾	mandlige brydere medium til lys teint og medium til mørk teint
-👨🏼‍🫯‍👨🏿	mandlige brydere medium til lys teint og mørk teint
+👨🏼✈	mandlig pilot medium til lys teint
+👨🏼❤👨🏻	par med hjerte mand mand medium til lys teint og lys teint
+👨🏼❤👨🏼	par med hjerte mand mand og medium til lys teint
+👨🏼❤👨🏽	par med hjerte mand mand medium til lys teint og medium teint
+👨🏼❤👨🏾	par med hjerte mand mand medium til lys teint og medium til mørk teint
+👨🏼❤👨🏿	par med hjerte mand mand medium til lys teint og mørk teint
+👨🏼❤💋👨🏻	kys mand mand medium til lys teint og lys teint
+👨🏼❤💋👨🏼	kys mand mand og medium til lys teint
+👨🏼❤💋👨🏽	kys mand mand medium til lys teint og medium teint
+👨🏼❤💋👨🏾	kys mand mand medium til lys teint og medium til mørk teint
+👨🏼❤💋👨🏿	kys mand mand medium til lys teint og mørk teint
+👨🏼⚕	mandlig sundhedsperson medium til lys teint
+👨🏼⚖	mandlig dommer medium til lys teint
+👨🏼🌾	landmand medium til lys teint
+👨🏼🍳	mandlig kok medium til lys teint
+👨🏼🍼	mand der mader baby medium til lys teint
+👨🏼🎓	mandlig studerende medium til lys teint
+👨🏼🎤	mandlig sanger medium til lys teint
+👨🏼🎨	mandlig kunstner medium til lys teint
+👨🏼🏫	mandlig lærer medium til lys teint
+👨🏼🏭	mandlig fabriksarbejder medium til lys teint
+👨🏼🐰👨🏻	mænd med kaninører medium til lys teint og lys teint
+👨🏼🐰👨🏽	mænd med kaninører medium til lys teint og medium teint
+👨🏼🐰👨🏾	mænd med kaninører medium til lys teint og medium til mørk teint
+👨🏼🐰👨🏿	mænd med kaninører medium til lys teint og mørk teint
+👨🏼💻	mandlig IT-medarbejder medium til lys teint
+👨🏼💼	mandlig kontoransat medium til lys teint
+👨🏼🔧	mandlig mekaniker medium til lys teint
+👨🏼🔬	mandlig forsker medium til lys teint
+👨🏼🚀	mandlig astronaut medium til lys teint
+👨🏼🚒	brandmand medium til lys teint
+👨🏼🤝👨🏻	to mænd hånd i hånd medium til lys teint og lys teint
+👨🏼🤝👨🏽	to mænd hånd i hånd medium til lys teint og medium teint
+👨🏼🤝👨🏾	to mænd hånd i hånd medium til lys teint og medium til mørk teint
+👨🏼🤝👨🏿	to mænd hånd i hånd medium til lys teint og mørk teint
+👨🏼🦯	mand med blindestok medium til lys teint
+👨🏼🦯➡	mand med blindestok medium til lys teint og mod højre
+👨🏼🦰	mand medium til lys teint og rødt hår
+👨🏼🦱	mand medium til lys teint og krøllet hår
+👨🏼🦲	mand medium til lys teint og skaldet
+👨🏼🦳	mand medium til lys teint og hvidt hår
+👨🏼🦼	mand i elektrisk kørestol medium til lys teint
+👨🏼🦼➡	mand i elektrisk kørestol medium til lys teint og mod højre
+👨🏼🦽	mand i manuel kørestol medium til lys teint
+👨🏼🦽➡	mand i manuel kørestol medium til lys teint og mod højre
+👨🏼🫯👨🏻	mandlige brydere medium til lys teint og lys teint
+👨🏼🫯👨🏽	mandlige brydere medium til lys teint og medium teint
+👨🏼🫯👨🏾	mandlige brydere medium til lys teint og medium til mørk teint
+👨🏼🫯👨🏿	mandlige brydere medium til lys teint og mørk teint
 👨🏽	mand medium teint
-👨🏽‍✈	mandlig pilot medium teint
-👨🏽‍❤‍👨🏻	par med hjerte mand mand medium teint og lys teint
-👨🏽‍❤‍👨🏼	par med hjerte mand mand medium teint og medium til lys teint
-👨🏽‍❤‍👨🏽	par med hjerte mand mand og medium teint
-👨🏽‍❤‍👨🏾	par med hjerte mand mand medium teint og medium til mørk teint
-👨🏽‍❤‍👨🏿	par med hjerte mand mand medium teint og mørk teint
-👨🏽‍❤‍💋‍👨🏻	kys mand mand medium teint og lys teint
-👨🏽‍❤‍💋‍👨🏼	kys mand mand medium teint og medium til lys teint
-👨🏽‍❤‍💋‍👨🏽	kys mand mand og medium teint
-👨🏽‍❤‍💋‍👨🏾	kys mand mand medium teint og medium til mørk teint
-👨🏽‍❤‍💋‍👨🏿	kys mand mand medium teint og mørk teint
-👨🏽‍⚕	mandlig sundhedsperson medium teint
-👨🏽‍⚖	mandlig dommer medium teint
-👨🏽‍🌾	landmand medium teint
-👨🏽‍🍳	mandlig kok medium teint
-👨🏽‍🍼	mand der mader baby medium teint
-👨🏽‍🎓	mandlig studerende medium teint
-👨🏽‍🎤	mandlig sanger medium teint
-👨🏽‍🎨	mandlig kunstner medium teint
-👨🏽‍🏫	mandlig lærer medium teint
-👨🏽‍🏭	mandlig fabriksarbejder medium teint
-👨🏽‍🐰‍👨🏻	mænd med kaninører medium teint og lys teint
-👨🏽‍🐰‍👨🏼	mænd med kaninører medium teint og medium til lys teint
-👨🏽‍🐰‍👨🏾	mænd med kaninører medium teint og medium til mørk teint
-👨🏽‍🐰‍👨🏿	mænd med kaninører medium teint og mørk teint
-👨🏽‍💻	mandlig IT-medarbejder medium teint
-👨🏽‍💼	mandlig kontoransat medium teint
-👨🏽‍🔧	mandlig mekaniker medium teint
-👨🏽‍🔬	mandlig forsker medium teint
-👨🏽‍🚀	mandlig astronaut medium teint
-👨🏽‍🚒	brandmand medium teint
-👨🏽‍🤝‍👨🏻	to mænd hånd i hånd medium teint og lys teint
-👨🏽‍🤝‍👨🏼	to mænd hånd i hånd medium teint og medium til lys teint
-👨🏽‍🤝‍👨🏾	to mænd hånd i hånd medium teint og medium til mørk teint
-👨🏽‍🤝‍👨🏿	to mænd hånd i hånd medium teint og mørk teint
-👨🏽‍🦯	mand med blindestok medium teint
-👨🏽‍🦯‍➡	mand med blindestok medium teint og mod højre
-👨🏽‍🦰	mand medium teint og rødt hår
-👨🏽‍🦱	mand medium teint og krøllet hår
-👨🏽‍🦲	mand medium teint og skaldet
-👨🏽‍🦳	mand medium teint og hvidt hår
-👨🏽‍🦼	mand i elektrisk kørestol medium teint
-👨🏽‍🦼‍➡	mand i elektrisk kørestol medium teint og mod højre
-👨🏽‍🦽	mand i manuel kørestol medium teint
-👨🏽‍🦽‍➡	mand i manuel kørestol medium teint og mod højre
-👨🏽‍🫯‍👨🏻	mandlige brydere medium teint og lys teint
-👨🏽‍🫯‍👨🏼	mandlige brydere medium teint og medium til lys teint
-👨🏽‍🫯‍👨🏾	mandlige brydere medium teint og medium til mørk teint
-👨🏽‍🫯‍👨🏿	mandlige brydere medium teint og mørk teint
+👨🏽✈	mandlig pilot medium teint
+👨🏽❤👨🏻	par med hjerte mand mand medium teint og lys teint
+👨🏽❤👨🏼	par med hjerte mand mand medium teint og medium til lys teint
+👨🏽❤👨🏽	par med hjerte mand mand og medium teint
+👨🏽❤👨🏾	par med hjerte mand mand medium teint og medium til mørk teint
+👨🏽❤👨🏿	par med hjerte mand mand medium teint og mørk teint
+👨🏽❤💋👨🏻	kys mand mand medium teint og lys teint
+👨🏽❤💋👨🏼	kys mand mand medium teint og medium til lys teint
+👨🏽❤💋👨🏽	kys mand mand og medium teint
+👨🏽❤💋👨🏾	kys mand mand medium teint og medium til mørk teint
+👨🏽❤💋👨🏿	kys mand mand medium teint og mørk teint
+👨🏽⚕	mandlig sundhedsperson medium teint
+👨🏽⚖	mandlig dommer medium teint
+👨🏽🌾	landmand medium teint
+👨🏽🍳	mandlig kok medium teint
+👨🏽🍼	mand der mader baby medium teint
+👨🏽🎓	mandlig studerende medium teint
+👨🏽🎤	mandlig sanger medium teint
+👨🏽🎨	mandlig kunstner medium teint
+👨🏽🏫	mandlig lærer medium teint
+👨🏽🏭	mandlig fabriksarbejder medium teint
+👨🏽🐰👨🏻	mænd med kaninører medium teint og lys teint
+👨🏽🐰👨🏼	mænd med kaninører medium teint og medium til lys teint
+👨🏽🐰👨🏾	mænd med kaninører medium teint og medium til mørk teint
+👨🏽🐰👨🏿	mænd med kaninører medium teint og mørk teint
+👨🏽💻	mandlig IT-medarbejder medium teint
+👨🏽💼	mandlig kontoransat medium teint
+👨🏽🔧	mandlig mekaniker medium teint
+👨🏽🔬	mandlig forsker medium teint
+👨🏽🚀	mandlig astronaut medium teint
+👨🏽🚒	brandmand medium teint
+👨🏽🤝👨🏻	to mænd hånd i hånd medium teint og lys teint
+👨🏽🤝👨🏼	to mænd hånd i hånd medium teint og medium til lys teint
+👨🏽🤝👨🏾	to mænd hånd i hånd medium teint og medium til mørk teint
+👨🏽🤝👨🏿	to mænd hånd i hånd medium teint og mørk teint
+👨🏽🦯	mand med blindestok medium teint
+👨🏽🦯➡	mand med blindestok medium teint og mod højre
+👨🏽🦰	mand medium teint og rødt hår
+👨🏽🦱	mand medium teint og krøllet hår
+👨🏽🦲	mand medium teint og skaldet
+👨🏽🦳	mand medium teint og hvidt hår
+👨🏽🦼	mand i elektrisk kørestol medium teint
+👨🏽🦼➡	mand i elektrisk kørestol medium teint og mod højre
+👨🏽🦽	mand i manuel kørestol medium teint
+👨🏽🦽➡	mand i manuel kørestol medium teint og mod højre
+👨🏽🫯👨🏻	mandlige brydere medium teint og lys teint
+👨🏽🫯👨🏼	mandlige brydere medium teint og medium til lys teint
+👨🏽🫯👨🏾	mandlige brydere medium teint og medium til mørk teint
+👨🏽🫯👨🏿	mandlige brydere medium teint og mørk teint
 👨🏾	mand medium til mørk teint
-👨🏾‍✈	mandlig pilot medium til mørk teint
-👨🏾‍❤‍👨🏻	par med hjerte mand mand medium til mørk teint og lys teint
-👨🏾‍❤‍👨🏼	par med hjerte mand mand medium til mørk teint og medium til lys teint
-👨🏾‍❤‍👨🏽	par med hjerte mand mand medium til mørk teint og medium teint
-👨🏾‍❤‍👨🏾	par med hjerte mand mand og medium til mørk teint
-👨🏾‍❤‍👨🏿	par med hjerte mand mand medium til mørk teint og mørk teint
-👨🏾‍❤‍💋‍👨🏻	kys mand mand medium til mørk teint og lys teint
-👨🏾‍❤‍💋‍👨🏼	kys mand mand medium til mørk teint og medium til lys teint
-👨🏾‍❤‍💋‍👨🏽	kys mand mand medium til mørk teint og medium teint
-👨🏾‍❤‍💋‍👨🏾	kys mand mand og medium til mørk teint
-👨🏾‍❤‍💋‍👨🏿	kys mand mand medium til mørk teint og mørk teint
-👨🏾‍⚕	mandlig sundhedsperson medium til mørk teint
-👨🏾‍⚖	mandlig dommer medium til mørk teint
-👨🏾‍🌾	landmand medium til mørk teint
-👨🏾‍🍳	mandlig kok medium til mørk teint
-👨🏾‍🍼	mand der mader baby medium til mørk teint
-👨🏾‍🎓	mandlig studerende medium til mørk teint
-👨🏾‍🎤	mandlig sanger medium til mørk teint
-👨🏾‍🎨	mandlig kunstner medium til mørk teint
-👨🏾‍🏫	mandlig lærer medium til mørk teint
-👨🏾‍🏭	mandlig fabriksarbejder medium til mørk teint
-👨🏾‍🐰‍👨🏻	mænd med kaninører medium til mørk teint og lys teint
-👨🏾‍🐰‍👨🏼	mænd med kaninører medium til mørk teint og medium til lys teint
-👨🏾‍🐰‍👨🏽	mænd med kaninører medium til mørk teint og medium teint
-👨🏾‍🐰‍👨🏿	mænd med kaninører medium til mørk teint og mørk teint
-👨🏾‍💻	mandlig IT-medarbejder medium til mørk teint
-👨🏾‍💼	mandlig kontoransat medium til mørk teint
-👨🏾‍🔧	mandlig mekaniker medium til mørk teint
-👨🏾‍🔬	mandlig forsker medium til mørk teint
-👨🏾‍🚀	mandlig astronaut medium til mørk teint
-👨🏾‍🚒	brandmand medium til mørk teint
-👨🏾‍🤝‍👨🏻	to mænd hånd i hånd medium til mørk teint og lys teint
-👨🏾‍🤝‍👨🏼	to mænd hånd i hånd medium til mørk teint og medium til lys teint
-👨🏾‍🤝‍👨🏽	to mænd hånd i hånd medium til mørk teint og medium teint
-👨🏾‍🤝‍👨🏿	to mænd hånd i hånd medium til mørk teint og mørk teint
-👨🏾‍🦯	mand med blindestok medium til mørk teint
-👨🏾‍🦯‍➡	mand med blindestok medium til mørk teint og mod højre
-👨🏾‍🦰	mand medium til mørk teint og rødt hår
-👨🏾‍🦱	mand medium til mørk teint og krøllet hår
-👨🏾‍🦲	mand medium til mørk teint og skaldet
-👨🏾‍🦳	mand medium til mørk teint og hvidt hår
-👨🏾‍🦼	mand i elektrisk kørestol medium til mørk teint
-👨🏾‍🦼‍➡	mand i elektrisk kørestol medium til mørk teint og mod højre
-👨🏾‍🦽	mand i manuel kørestol medium til mørk teint
-👨🏾‍🦽‍➡	mand i manuel kørestol medium til mørk teint og mod højre
-👨🏾‍🫯‍👨🏻	mandlige brydere medium til mørk teint og lys teint
-👨🏾‍🫯‍👨🏼	mandlige brydere medium til mørk teint og medium til lys teint
-👨🏾‍🫯‍👨🏽	mandlige brydere medium til mørk teint og medium teint
-👨🏾‍🫯‍👨🏿	mandlige brydere medium til mørk teint og mørk teint
+👨🏾✈	mandlig pilot medium til mørk teint
+👨🏾❤👨🏻	par med hjerte mand mand medium til mørk teint og lys teint
+👨🏾❤👨🏼	par med hjerte mand mand medium til mørk teint og medium til lys teint
+👨🏾❤👨🏽	par med hjerte mand mand medium til mørk teint og medium teint
+👨🏾❤👨🏾	par med hjerte mand mand og medium til mørk teint
+👨🏾❤👨🏿	par med hjerte mand mand medium til mørk teint og mørk teint
+👨🏾❤💋👨🏻	kys mand mand medium til mørk teint og lys teint
+👨🏾❤💋👨🏼	kys mand mand medium til mørk teint og medium til lys teint
+👨🏾❤💋👨🏽	kys mand mand medium til mørk teint og medium teint
+👨🏾❤💋👨🏾	kys mand mand og medium til mørk teint
+👨🏾❤💋👨🏿	kys mand mand medium til mørk teint og mørk teint
+👨🏾⚕	mandlig sundhedsperson medium til mørk teint
+👨🏾⚖	mandlig dommer medium til mørk teint
+👨🏾🌾	landmand medium til mørk teint
+👨🏾🍳	mandlig kok medium til mørk teint
+👨🏾🍼	mand der mader baby medium til mørk teint
+👨🏾🎓	mandlig studerende medium til mørk teint
+👨🏾🎤	mandlig sanger medium til mørk teint
+👨🏾🎨	mandlig kunstner medium til mørk teint
+👨🏾🏫	mandlig lærer medium til mørk teint
+👨🏾🏭	mandlig fabriksarbejder medium til mørk teint
+👨🏾🐰👨🏻	mænd med kaninører medium til mørk teint og lys teint
+👨🏾🐰👨🏼	mænd med kaninører medium til mørk teint og medium til lys teint
+👨🏾🐰👨🏽	mænd med kaninører medium til mørk teint og medium teint
+👨🏾🐰👨🏿	mænd med kaninører medium til mørk teint og mørk teint
+👨🏾💻	mandlig IT-medarbejder medium til mørk teint
+👨🏾💼	mandlig kontoransat medium til mørk teint
+👨🏾🔧	mandlig mekaniker medium til mørk teint
+👨🏾🔬	mandlig forsker medium til mørk teint
+👨🏾🚀	mandlig astronaut medium til mørk teint
+👨🏾🚒	brandmand medium til mørk teint
+👨🏾🤝👨🏻	to mænd hånd i hånd medium til mørk teint og lys teint
+👨🏾🤝👨🏼	to mænd hånd i hånd medium til mørk teint og medium til lys teint
+👨🏾🤝👨🏽	to mænd hånd i hånd medium til mørk teint og medium teint
+👨🏾🤝👨🏿	to mænd hånd i hånd medium til mørk teint og mørk teint
+👨🏾🦯	mand med blindestok medium til mørk teint
+👨🏾🦯➡	mand med blindestok medium til mørk teint og mod højre
+👨🏾🦰	mand medium til mørk teint og rødt hår
+👨🏾🦱	mand medium til mørk teint og krøllet hår
+👨🏾🦲	mand medium til mørk teint og skaldet
+👨🏾🦳	mand medium til mørk teint og hvidt hår
+👨🏾🦼	mand i elektrisk kørestol medium til mørk teint
+👨🏾🦼➡	mand i elektrisk kørestol medium til mørk teint og mod højre
+👨🏾🦽	mand i manuel kørestol medium til mørk teint
+👨🏾🦽➡	mand i manuel kørestol medium til mørk teint og mod højre
+👨🏾🫯👨🏻	mandlige brydere medium til mørk teint og lys teint
+👨🏾🫯👨🏼	mandlige brydere medium til mørk teint og medium til lys teint
+👨🏾🫯👨🏽	mandlige brydere medium til mørk teint og medium teint
+👨🏾🫯👨🏿	mandlige brydere medium til mørk teint og mørk teint
 👨🏿	mand mørk teint
-👨🏿‍✈	mandlig pilot mørk teint
-👨🏿‍❤‍👨🏻	par med hjerte mand mand mørk teint og lys teint
-👨🏿‍❤‍👨🏼	par med hjerte mand mand mørk teint og medium til lys teint
-👨🏿‍❤‍👨🏽	par med hjerte mand mand mørk teint og medium teint
-👨🏿‍❤‍👨🏾	par med hjerte mand mand mørk teint og medium til mørk teint
-👨🏿‍❤‍👨🏿	par med hjerte mand mand og mørk teint
-👨🏿‍❤‍💋‍👨🏻	kys mand mand mørk teint og lys teint
-👨🏿‍❤‍💋‍👨🏼	kys mand mand mørk teint og medium til lys teint
-👨🏿‍❤‍💋‍👨🏽	kys mand mand mørk teint og medium teint
-👨🏿‍❤‍💋‍👨🏾	kys mand mand mørk teint og medium til mørk teint
-👨🏿‍❤‍💋‍👨🏿	kys mand mand og mørk teint
-👨🏿‍⚕	mandlig sundhedsperson mørk teint
-👨🏿‍⚖	mandlig dommer mørk teint
-👨🏿‍🌾	landmand mørk teint
-👨🏿‍🍳	mandlig kok mørk teint
-👨🏿‍🍼	mand der mader baby mørk teint
-👨🏿‍🎓	mandlig studerende mørk teint
-👨🏿‍🎤	mandlig sanger mørk teint
-👨🏿‍🎨	mandlig kunstner mørk teint
-👨🏿‍🏫	mandlig lærer mørk teint
-👨🏿‍🏭	mandlig fabriksarbejder mørk teint
-👨🏿‍🐰‍👨🏻	mænd med kaninører mørk teint og lys teint
-👨🏿‍🐰‍👨🏼	mænd med kaninører mørk teint og medium til lys teint
-👨🏿‍🐰‍👨🏽	mænd med kaninører mørk teint og medium teint
-👨🏿‍🐰‍👨🏾	mænd med kaninører mørk teint og medium til mørk teint
-👨🏿‍💻	mandlig IT-medarbejder mørk teint
-👨🏿‍💼	mandlig kontoransat mørk teint
-👨🏿‍🔧	mandlig mekaniker mørk teint
-👨🏿‍🔬	mandlig forsker mørk teint
-👨🏿‍🚀	mandlig astronaut mørk teint
-👨🏿‍🚒	brandmand mørk teint
-👨🏿‍🤝‍👨🏻	to mænd hånd i hånd mørk teint og lys teint
-👨🏿‍🤝‍👨🏼	to mænd hånd i hånd mørk teint og medium til lys teint
-👨🏿‍🤝‍👨🏽	to mænd hånd i hånd mørk teint og medium teint
-👨🏿‍🤝‍👨🏾	to mænd hånd i hånd mørk teint og medium til mørk teint
-👨🏿‍🦯	mand med blindestok mørk teint
-👨🏿‍🦯‍➡	mand med blindestok mørk teint og mod højre
-👨🏿‍🦰	mand mørk teint og rødt hår
-👨🏿‍🦱	mand mørk teint og krøllet hår
-👨🏿‍🦲	mand mørk teint og skaldet
-👨🏿‍🦳	mand mørk teint og hvidt hår
-👨🏿‍🦼	mand i elektrisk kørestol mørk teint
-👨🏿‍🦼‍➡	mand i elektrisk kørestol mørk teint og mod højre
-👨🏿‍🦽	mand i manuel kørestol mørk teint
-👨🏿‍🦽‍➡	mand i manuel kørestol mørk teint og mod højre
-👨🏿‍🫯‍👨🏻	mandlige brydere mørk teint og lys teint
-👨🏿‍🫯‍👨🏼	mandlige brydere mørk teint og medium til lys teint
-👨🏿‍🫯‍👨🏽	mandlige brydere mørk teint og medium teint
-👨🏿‍🫯‍👨🏾	mandlige brydere mørk teint og medium til mørk teint
-👨‍👦	familie mand og dreng
-👨‍👦‍👦	familie mand dreng og dreng
-👨‍👧	familie mand og pige
-👨‍👧‍👦	familie mand pige og dreng
-👨‍👧‍👧	familie mand pige og pige
-👨‍👨‍👦	familie mand mand og dreng
-👨‍👨‍👦‍👦	familie mand mand dreng og dreng
-👨‍👨‍👧	familie mand mand og pige
-👨‍👨‍👧‍👦	familie mand mand pige og dreng
-👨‍👨‍👧‍👧	familie mand mand pige og pige
-👨‍👩‍👦	familie mand kvinde og dreng
-👨‍👩‍👦‍👦	familie mand kvinde dreng og dreng
-👨‍👩‍👧	familie mand kvinde og pige
-👨‍👩‍👧‍👦	familie mand kvinde pige og dreng
-👨‍👩‍👧‍👧	familie mand kvinde pige og pige
-👨‍💻	mandlig IT-medarbejder
-👨‍💼	mandlig kontoransat
-👨‍🔧	mandlig mekaniker
-👨‍🔬	mandlig forsker
-👨‍🚀	mandlig astronaut
-👨‍🚒	brandmand
-👨‍🦯	mand med blindestok
-👨‍🦯‍➡	mand med blindestok mod højre
-👨‍🦰	mand rødt hår
-👨‍🦱	mand krøllet hår
-👨‍🦲	mand skaldet
-👨‍🦳	mand hvidt hår
-👨‍🦼	mand i elektrisk kørestol
-👨‍🦼‍➡	mand i elektrisk kørestol mod højre
-👨‍🦽	mand i manuel kørestol
-👨‍🦽‍➡	mand i manuel kørestol mod højre
+👨🏿✈	mandlig pilot mørk teint
+👨🏿❤👨🏻	par med hjerte mand mand mørk teint og lys teint
+👨🏿❤👨🏼	par med hjerte mand mand mørk teint og medium til lys teint
+👨🏿❤👨🏽	par med hjerte mand mand mørk teint og medium teint
+👨🏿❤👨🏾	par med hjerte mand mand mørk teint og medium til mørk teint
+👨🏿❤👨🏿	par med hjerte mand mand og mørk teint
+👨🏿❤💋👨🏻	kys mand mand mørk teint og lys teint
+👨🏿❤💋👨🏼	kys mand mand mørk teint og medium til lys teint
+👨🏿❤💋👨🏽	kys mand mand mørk teint og medium teint
+👨🏿❤💋👨🏾	kys mand mand mørk teint og medium til mørk teint
+👨🏿❤💋👨🏿	kys mand mand og mørk teint
+👨🏿⚕	mandlig sundhedsperson mørk teint
+👨🏿⚖	mandlig dommer mørk teint
+👨🏿🌾	landmand mørk teint
+👨🏿🍳	mandlig kok mørk teint
+👨🏿🍼	mand der mader baby mørk teint
+👨🏿🎓	mandlig studerende mørk teint
+👨🏿🎤	mandlig sanger mørk teint
+👨🏿🎨	mandlig kunstner mørk teint
+👨🏿🏫	mandlig lærer mørk teint
+👨🏿🏭	mandlig fabriksarbejder mørk teint
+👨🏿🐰👨🏻	mænd med kaninører mørk teint og lys teint
+👨🏿🐰👨🏼	mænd med kaninører mørk teint og medium til lys teint
+👨🏿🐰👨🏽	mænd med kaninører mørk teint og medium teint
+👨🏿🐰👨🏾	mænd med kaninører mørk teint og medium til mørk teint
+👨🏿💻	mandlig IT-medarbejder mørk teint
+👨🏿💼	mandlig kontoransat mørk teint
+👨🏿🔧	mandlig mekaniker mørk teint
+👨🏿🔬	mandlig forsker mørk teint
+👨🏿🚀	mandlig astronaut mørk teint
+👨🏿🚒	brandmand mørk teint
+👨🏿🤝👨🏻	to mænd hånd i hånd mørk teint og lys teint
+👨🏿🤝👨🏼	to mænd hånd i hånd mørk teint og medium til lys teint
+👨🏿🤝👨🏽	to mænd hånd i hånd mørk teint og medium teint
+👨🏿🤝👨🏾	to mænd hånd i hånd mørk teint og medium til mørk teint
+👨🏿🦯	mand med blindestok mørk teint
+👨🏿🦯➡	mand med blindestok mørk teint og mod højre
+👨🏿🦰	mand mørk teint og rødt hår
+👨🏿🦱	mand mørk teint og krøllet hår
+👨🏿🦲	mand mørk teint og skaldet
+👨🏿🦳	mand mørk teint og hvidt hår
+👨🏿🦼	mand i elektrisk kørestol mørk teint
+👨🏿🦼➡	mand i elektrisk kørestol mørk teint og mod højre
+👨🏿🦽	mand i manuel kørestol mørk teint
+👨🏿🦽➡	mand i manuel kørestol mørk teint og mod højre
+👨🏿🫯👨🏻	mandlige brydere mørk teint og lys teint
+👨🏿🫯👨🏼	mandlige brydere mørk teint og medium til lys teint
+👨🏿🫯👨🏽	mandlige brydere mørk teint og medium teint
+👨🏿🫯👨🏾	mandlige brydere mørk teint og medium til mørk teint
+👨👦	familie mand og dreng
+👨👦👦	familie mand dreng og dreng
+👨👧	familie mand og pige
+👨👧👦	familie mand pige og dreng
+👨👧👧	familie mand pige og pige
+👨👨👦	familie mand mand og dreng
+👨👨👦👦	familie mand mand dreng og dreng
+👨👨👧	familie mand mand og pige
+👨👨👧👦	familie mand mand pige og dreng
+👨👨👧👧	familie mand mand pige og pige
+👨👩👦	familie mand kvinde og dreng
+👨👩👦👦	familie mand kvinde dreng og dreng
+👨👩👧	familie mand kvinde og pige
+👨👩👧👦	familie mand kvinde pige og dreng
+👨👩👧👧	familie mand kvinde pige og pige
+👨💻	mandlig IT-medarbejder
+👨💼	mandlig kontoransat
+👨🔧	mandlig mekaniker
+👨🔬	mandlig forsker
+👨🚀	mandlig astronaut
+👨🚒	brandmand
+👨🦯	mand med blindestok
+👨🦯➡	mand med blindestok mod højre
+👨🦰	mand rødt hår
+👨🦱	mand krøllet hår
+👨🦲	mand skaldet
+👨🦳	mand hvidt hår
+👨🦼	mand i elektrisk kørestol
+👨🦼➡	mand i elektrisk kørestol mod højre
+👨🦽	mand i manuel kørestol
+👨🦽➡	mand i manuel kørestol mod højre
 👩	kvinde
-👩‍✈	kvindelig pilot
-👩‍❤‍👨	par med hjerte kvinde og mand
-👩‍❤‍👩	par med hjerte kvinde og kvinde
-👩‍❤‍💋‍👨	kys kvinde og mand
-👩‍❤‍💋‍👩	kys kvinde og kvinde
-👩‍⚕	kvindelig sundhedsperson
-👩‍⚖	kvindelig dommer
-👩‍🌾	kvindelig landmand
-👩‍🍳	kvindelig kok
-👩‍🍼	kvinde der mader baby
-👩‍🎓	kvindelig studerende
-👩‍🎤	sangerinde
-👩‍🎨	kvindelig kunstner
-👩‍🏫	kvindelig lærer
-👩‍🏭	kvindelig fabriksarbejder
+👩✈	kvindelig pilot
+👩❤👨	par med hjerte kvinde og mand
+👩❤👩	par med hjerte kvinde og kvinde
+👩❤💋👨	kys kvinde og mand
+👩❤💋👩	kys kvinde og kvinde
+👩⚕	kvindelig sundhedsperson
+👩⚖	kvindelig dommer
+👩🌾	kvindelig landmand
+👩🍳	kvindelig kok
+👩🍼	kvinde der mader baby
+👩🎓	kvindelig studerende
+👩🎤	sangerinde
+👩🎨	kvindelig kunstner
+👩🏫	kvindelig lærer
+👩🏭	kvindelig fabriksarbejder
 👩🏻	kvinde lys teint
-👩🏻‍✈	kvindelig pilot lys teint
-👩🏻‍❤‍👨🏻	par med hjerte kvinde mand og lys teint
-👩🏻‍❤‍👨🏼	par med hjerte kvinde mand lys teint og medium til lys teint
-👩🏻‍❤‍👨🏽	par med hjerte kvinde mand lys teint og medium teint
-👩🏻‍❤‍👨🏾	par med hjerte kvinde mand lys teint og medium til mørk teint
-👩🏻‍❤‍👨🏿	par med hjerte kvinde mand lys teint og mørk teint
-👩🏻‍❤‍👩🏻	par med hjerte kvinde kvinde og lys teint
-👩🏻‍❤‍👩🏼	par med hjerte kvinde kvinde lys teint og medium til lys teint
-👩🏻‍❤‍👩🏽	par med hjerte kvinde kvinde lys teint og medium teint
-👩🏻‍❤‍👩🏾	par med hjerte kvinde kvinde lys teint og medium til mørk teint
-👩🏻‍❤‍👩🏿	par med hjerte kvinde kvinde lys teint og mørk teint
-👩🏻‍❤‍💋‍👨🏻	kys kvinde mand og lys teint
-👩🏻‍❤‍💋‍👨🏼	kys kvinde mand lys teint og medium til lys teint
-👩🏻‍❤‍💋‍👨🏽	kys kvinde mand lys teint og medium teint
-👩🏻‍❤‍💋‍👨🏾	kys kvinde mand lys teint og medium til mørk teint
-👩🏻‍❤‍💋‍👨🏿	kys kvinde mand lys teint og mørk teint
-👩🏻‍❤‍💋‍👩🏻	kys kvinde kvinde og lys teint
-👩🏻‍❤‍💋‍👩🏼	kys kvinde kvinde lys teint og medium til lys teint
-👩🏻‍❤‍💋‍👩🏽	kys kvinde kvinde lys teint og medium teint
-👩🏻‍❤‍💋‍👩🏾	kys kvinde kvinde lys teint og medium til mørk teint
-👩🏻‍❤‍💋‍👩🏿	kys kvinde kvinde lys teint og mørk teint
-👩🏻‍⚕	kvindelig sundhedsperson lys teint
-👩🏻‍⚖	kvindelig dommer lys teint
-👩🏻‍🌾	kvindelig landmand lys teint
-👩🏻‍🍳	kvindelig kok lys teint
-👩🏻‍🍼	kvinde der mader baby lys teint
-👩🏻‍🎓	kvindelig studerende lys teint
-👩🏻‍🎤	sangerinde lys teint
-👩🏻‍🎨	kvindelig kunstner lys teint
-👩🏻‍🏫	kvindelig lærer lys teint
-👩🏻‍🏭	kvindelig fabriksarbejder lys teint
-👩🏻‍🐰‍👩🏼	kvinder med kaninører lys teint og medium til lys teint
-👩🏻‍🐰‍👩🏽	kvinder med kaninører lys teint og medium teint
-👩🏻‍🐰‍👩🏾	kvinder med kaninører lys teint og medium til mørk teint
-👩🏻‍🐰‍👩🏿	kvinder med kaninører lys teint og mørk teint
-👩🏻‍💻	kvindelig IT-medarbejder lys teint
-👩🏻‍💼	kvindelig kontoransat lys teint
-👩🏻‍🔧	kvindelig mekaniker lys teint
-👩🏻‍🔬	kvindelig forsker lys teint
-👩🏻‍🚀	kvindelig astronaut lys teint
-👩🏻‍🚒	kvindelig brandmand lys teint
-👩🏻‍🤝‍👨🏼	mand og kvinde hånd i hånd lys teint og medium til lys teint
-👩🏻‍🤝‍👨🏽	mand og kvinde hånd i hånd lys teint og medium teint
-👩🏻‍🤝‍👨🏾	mand og kvinde hånd i hånd lys teint og medium til mørk teint
-👩🏻‍🤝‍👨🏿	mand og kvinde hånd i hånd lys teint og mørk teint
-👩🏻‍🤝‍👩🏼	to kvinder hånd i hånd lys teint og medium til lys teint
-👩🏻‍🤝‍👩🏽	to kvinder hånd i hånd lys teint og medium teint
-👩🏻‍🤝‍👩🏾	to kvinder hånd i hånd lys teint og medium til mørk teint
-👩🏻‍🤝‍👩🏿	to kvinder hånd i hånd lys teint og mørk teint
-👩🏻‍🦯	kvinde med blindestok lys teint
-👩🏻‍🦯‍➡	kvinde med blindestok lys teint og mod højre
-👩🏻‍🦰	kvinde lys teint og rødt hår
-👩🏻‍🦱	kvinde lys teint og krøllet hår
-👩🏻‍🦲	kvinde lys teint og skaldet
-👩🏻‍🦳	kvinde lys teint og hvidt hår
-👩🏻‍🦼	kvinde i elektrisk kørestol lys teint
-👩🏻‍🦼‍➡	kvinde i elektrisk kørestol lys teint og mod højre
-👩🏻‍🦽	kvinde i manuel kørestol lys teint
-👩🏻‍🦽‍➡	kvinde i manuel kørestol lys teint og mod højre
-👩🏻‍🫯‍👩🏼	kvindelige brydere lys teint og medium til lys teint
-👩🏻‍🫯‍👩🏽	kvindelige brydere lys teint og medium teint
-👩🏻‍🫯‍👩🏾	kvindelige brydere lys teint og medium til mørk teint
-👩🏻‍🫯‍👩🏿	kvindelige brydere lys teint og mørk teint
+👩🏻✈	kvindelig pilot lys teint
+👩🏻❤👨🏻	par med hjerte kvinde mand og lys teint
+👩🏻❤👨🏼	par med hjerte kvinde mand lys teint og medium til lys teint
+👩🏻❤👨🏽	par med hjerte kvinde mand lys teint og medium teint
+👩🏻❤👨🏾	par med hjerte kvinde mand lys teint og medium til mørk teint
+👩🏻❤👨🏿	par med hjerte kvinde mand lys teint og mørk teint
+👩🏻❤👩🏻	par med hjerte kvinde kvinde og lys teint
+👩🏻❤👩🏼	par med hjerte kvinde kvinde lys teint og medium til lys teint
+👩🏻❤👩🏽	par med hjerte kvinde kvinde lys teint og medium teint
+👩🏻❤👩🏾	par med hjerte kvinde kvinde lys teint og medium til mørk teint
+👩🏻❤👩🏿	par med hjerte kvinde kvinde lys teint og mørk teint
+👩🏻❤💋👨🏻	kys kvinde mand og lys teint
+👩🏻❤💋👨🏼	kys kvinde mand lys teint og medium til lys teint
+👩🏻❤💋👨🏽	kys kvinde mand lys teint og medium teint
+👩🏻❤💋👨🏾	kys kvinde mand lys teint og medium til mørk teint
+👩🏻❤💋👨🏿	kys kvinde mand lys teint og mørk teint
+👩🏻❤💋👩🏻	kys kvinde kvinde og lys teint
+👩🏻❤💋👩🏼	kys kvinde kvinde lys teint og medium til lys teint
+👩🏻❤💋👩🏽	kys kvinde kvinde lys teint og medium teint
+👩🏻❤💋👩🏾	kys kvinde kvinde lys teint og medium til mørk teint
+👩🏻❤💋👩🏿	kys kvinde kvinde lys teint og mørk teint
+👩🏻⚕	kvindelig sundhedsperson lys teint
+👩🏻⚖	kvindelig dommer lys teint
+👩🏻🌾	kvindelig landmand lys teint
+👩🏻🍳	kvindelig kok lys teint
+👩🏻🍼	kvinde der mader baby lys teint
+👩🏻🎓	kvindelig studerende lys teint
+👩🏻🎤	sangerinde lys teint
+👩🏻🎨	kvindelig kunstner lys teint
+👩🏻🏫	kvindelig lærer lys teint
+👩🏻🏭	kvindelig fabriksarbejder lys teint
+👩🏻🐰👩🏼	kvinder med kaninører lys teint og medium til lys teint
+👩🏻🐰👩🏽	kvinder med kaninører lys teint og medium teint
+👩🏻🐰👩🏾	kvinder med kaninører lys teint og medium til mørk teint
+👩🏻🐰👩🏿	kvinder med kaninører lys teint og mørk teint
+👩🏻💻	kvindelig IT-medarbejder lys teint
+👩🏻💼	kvindelig kontoransat lys teint
+👩🏻🔧	kvindelig mekaniker lys teint
+👩🏻🔬	kvindelig forsker lys teint
+👩🏻🚀	kvindelig astronaut lys teint
+👩🏻🚒	kvindelig brandmand lys teint
+👩🏻🤝👨🏼	mand og kvinde hånd i hånd lys teint og medium til lys teint
+👩🏻🤝👨🏽	mand og kvinde hånd i hånd lys teint og medium teint
+👩🏻🤝👨🏾	mand og kvinde hånd i hånd lys teint og medium til mørk teint
+👩🏻🤝👨🏿	mand og kvinde hånd i hånd lys teint og mørk teint
+👩🏻🤝👩🏼	to kvinder hånd i hånd lys teint og medium til lys teint
+👩🏻🤝👩🏽	to kvinder hånd i hånd lys teint og medium teint
+👩🏻🤝👩🏾	to kvinder hånd i hånd lys teint og medium til mørk teint
+👩🏻🤝👩🏿	to kvinder hånd i hånd lys teint og mørk teint
+👩🏻🦯	kvinde med blindestok lys teint
+👩🏻🦯➡	kvinde med blindestok lys teint og mod højre
+👩🏻🦰	kvinde lys teint og rødt hår
+👩🏻🦱	kvinde lys teint og krøllet hår
+👩🏻🦲	kvinde lys teint og skaldet
+👩🏻🦳	kvinde lys teint og hvidt hår
+👩🏻🦼	kvinde i elektrisk kørestol lys teint
+👩🏻🦼➡	kvinde i elektrisk kørestol lys teint og mod højre
+👩🏻🦽	kvinde i manuel kørestol lys teint
+👩🏻🦽➡	kvinde i manuel kørestol lys teint og mod højre
+👩🏻🫯👩🏼	kvindelige brydere lys teint og medium til lys teint
+👩🏻🫯👩🏽	kvindelige brydere lys teint og medium teint
+👩🏻🫯👩🏾	kvindelige brydere lys teint og medium til mørk teint
+👩🏻🫯👩🏿	kvindelige brydere lys teint og mørk teint
 👩🏼	kvinde medium til lys teint
-👩🏼‍✈	kvindelig pilot medium til lys teint
-👩🏼‍❤‍👨🏻	par med hjerte kvinde mand medium til lys teint og lys teint
-👩🏼‍❤‍👨🏼	par med hjerte kvinde mand og medium til lys teint
-👩🏼‍❤‍👨🏽	par med hjerte kvinde mand medium til lys teint og medium teint
-👩🏼‍❤‍👨🏾	par med hjerte kvinde mand medium til lys teint og medium til mørk teint
-👩🏼‍❤‍👨🏿	par med hjerte kvinde mand medium til lys teint og mørk teint
-👩🏼‍❤‍👩🏻	par med hjerte kvinde kvinde medium til lys teint og lys teint
-👩🏼‍❤‍👩🏼	par med hjerte kvinde kvinde og medium til lys teint
-👩🏼‍❤‍👩🏽	par med hjerte kvinde kvinde medium til lys teint og medium teint
-👩🏼‍❤‍👩🏾	par med hjerte kvinde kvinde medium til lys teint og medium til mørk teint
-👩🏼‍❤‍👩🏿	par med hjerte kvinde kvinde medium til lys teint og mørk teint
-👩🏼‍❤‍💋‍👨🏻	kys kvinde mand medium til lys teint og lys teint
-👩🏼‍❤‍💋‍👨🏼	kys kvinde mand og medium til lys teint
-👩🏼‍❤‍💋‍👨🏽	kys kvinde mand medium til lys teint og medium teint
-👩🏼‍❤‍💋‍👨🏾	kys kvinde mand medium til lys teint og medium til mørk teint
-👩🏼‍❤‍💋‍👨🏿	kys kvinde mand medium til lys teint og mørk teint
-👩🏼‍❤‍💋‍👩🏻	kys kvinde kvinde medium til lys teint og lys teint
-👩🏼‍❤‍💋‍👩🏼	kys kvinde kvinde og medium til lys teint
-👩🏼‍❤‍💋‍👩🏽	kys kvinde kvinde medium til lys teint og medium teint
-👩🏼‍❤‍💋‍👩🏾	kys kvinde kvinde medium til lys teint og medium til mørk teint
-👩🏼‍❤‍💋‍👩🏿	kys kvinde kvinde medium til lys teint og mørk teint
-👩🏼‍⚕	kvindelig sundhedsperson medium til lys teint
-👩🏼‍⚖	kvindelig dommer medium til lys teint
-👩🏼‍🌾	kvindelig landmand medium til lys teint
-👩🏼‍🍳	kvindelig kok medium til lys teint
-👩🏼‍🍼	kvinde der mader baby medium til lys teint
-👩🏼‍🎓	kvindelig studerende medium til lys teint
-👩🏼‍🎤	sangerinde medium til lys teint
-👩🏼‍🎨	kvindelig kunstner medium til lys teint
-👩🏼‍🏫	kvindelig lærer medium til lys teint
-👩🏼‍🏭	kvindelig fabriksarbejder medium til lys teint
-👩🏼‍🐰‍👩🏻	kvinder med kaninører medium til lys teint og lys teint
-👩🏼‍🐰‍👩🏽	kvinder med kaninører medium til lys teint og medium teint
-👩🏼‍🐰‍👩🏾	kvinder med kaninører medium til lys teint og medium til mørk teint
-👩🏼‍🐰‍👩🏿	kvinder med kaninører medium til lys teint og mørk teint
-👩🏼‍💻	kvindelig IT-medarbejder medium til lys teint
-👩🏼‍💼	kvindelig kontoransat medium til lys teint
-👩🏼‍🔧	kvindelig mekaniker medium til lys teint
-👩🏼‍🔬	kvindelig forsker medium til lys teint
-👩🏼‍🚀	kvindelig astronaut medium til lys teint
-👩🏼‍🚒	kvindelig brandmand medium til lys teint
-👩🏼‍🤝‍👨🏻	mand og kvinde hånd i hånd medium til lys teint og lys teint
-👩🏼‍🤝‍👨🏽	mand og kvinde hånd i hånd medium til lys teint og medium teint
-👩🏼‍🤝‍👨🏾	mand og kvinde hånd i hånd medium til lys teint og medium til mørk teint
-👩🏼‍🤝‍👨🏿	mand og kvinde hånd i hånd medium til lys teint og mørk teint
-👩🏼‍🤝‍👩🏻	to kvinder hånd i hånd medium til lys teint og lys teint
-👩🏼‍🤝‍👩🏽	to kvinder hånd i hånd medium til lys teint og medium teint
-👩🏼‍🤝‍👩🏾	to kvinder hånd i hånd medium til lys teint og medium til mørk teint
-👩🏼‍🤝‍👩🏿	to kvinder hånd i hånd medium til lys teint og mørk teint
-👩🏼‍🦯	kvinde med blindestok medium til lys teint
-👩🏼‍🦯‍➡	kvinde med blindestok medium til lys teint og mod højre
-👩🏼‍🦰	kvinde medium til lys teint og rødt hår
-👩🏼‍🦱	kvinde medium til lys teint og krøllet hår
-👩🏼‍🦲	kvinde medium til lys teint og skaldet
-👩🏼‍🦳	kvinde medium til lys teint og hvidt hår
-👩🏼‍🦼	kvinde i elektrisk kørestol medium til lys teint
-👩🏼‍🦼‍➡	kvinde i elektrisk kørestol medium til lys teint og mod højre
-👩🏼‍🦽	kvinde i manuel kørestol medium til lys teint
-👩🏼‍🦽‍➡	kvinde i manuel kørestol medium til lys teint og mod højre
-👩🏼‍🫯‍👩🏻	kvindelige brydere medium til lys teint og lys teint
-👩🏼‍🫯‍👩🏽	kvindelige brydere medium til lys teint og medium teint
-👩🏼‍🫯‍👩🏾	kvindelige brydere medium til lys teint og medium til mørk teint
-👩🏼‍🫯‍👩🏿	kvindelige brydere medium til lys teint og mørk teint
+👩🏼✈	kvindelig pilot medium til lys teint
+👩🏼❤👨🏻	par med hjerte kvinde mand medium til lys teint og lys teint
+👩🏼❤👨🏼	par med hjerte kvinde mand og medium til lys teint
+👩🏼❤👨🏽	par med hjerte kvinde mand medium til lys teint og medium teint
+👩🏼❤👨🏾	par med hjerte kvinde mand medium til lys teint og medium til mørk teint
+👩🏼❤👨🏿	par med hjerte kvinde mand medium til lys teint og mørk teint
+👩🏼❤👩🏻	par med hjerte kvinde kvinde medium til lys teint og lys teint
+👩🏼❤👩🏼	par med hjerte kvinde kvinde og medium til lys teint
+👩🏼❤👩🏽	par med hjerte kvinde kvinde medium til lys teint og medium teint
+👩🏼❤👩🏾	par med hjerte kvinde kvinde medium til lys teint og medium til mørk teint
+👩🏼❤👩🏿	par med hjerte kvinde kvinde medium til lys teint og mørk teint
+👩🏼❤💋👨🏻	kys kvinde mand medium til lys teint og lys teint
+👩🏼❤💋👨🏼	kys kvinde mand og medium til lys teint
+👩🏼❤💋👨🏽	kys kvinde mand medium til lys teint og medium teint
+👩🏼❤💋👨🏾	kys kvinde mand medium til lys teint og medium til mørk teint
+👩🏼❤💋👨🏿	kys kvinde mand medium til lys teint og mørk teint
+👩🏼❤💋👩🏻	kys kvinde kvinde medium til lys teint og lys teint
+👩🏼❤💋👩🏼	kys kvinde kvinde og medium til lys teint
+👩🏼❤💋👩🏽	kys kvinde kvinde medium til lys teint og medium teint
+👩🏼❤💋👩🏾	kys kvinde kvinde medium til lys teint og medium til mørk teint
+👩🏼❤💋👩🏿	kys kvinde kvinde medium til lys teint og mørk teint
+👩🏼⚕	kvindelig sundhedsperson medium til lys teint
+👩🏼⚖	kvindelig dommer medium til lys teint
+👩🏼🌾	kvindelig landmand medium til lys teint
+👩🏼🍳	kvindelig kok medium til lys teint
+👩🏼🍼	kvinde der mader baby medium til lys teint
+👩🏼🎓	kvindelig studerende medium til lys teint
+👩🏼🎤	sangerinde medium til lys teint
+👩🏼🎨	kvindelig kunstner medium til lys teint
+👩🏼🏫	kvindelig lærer medium til lys teint
+👩🏼🏭	kvindelig fabriksarbejder medium til lys teint
+👩🏼🐰👩🏻	kvinder med kaninører medium til lys teint og lys teint
+👩🏼🐰👩🏽	kvinder med kaninører medium til lys teint og medium teint
+👩🏼🐰👩🏾	kvinder med kaninører medium til lys teint og medium til mørk teint
+👩🏼🐰👩🏿	kvinder med kaninører medium til lys teint og mørk teint
+👩🏼💻	kvindelig IT-medarbejder medium til lys teint
+👩🏼💼	kvindelig kontoransat medium til lys teint
+👩🏼🔧	kvindelig mekaniker medium til lys teint
+👩🏼🔬	kvindelig forsker medium til lys teint
+👩🏼🚀	kvindelig astronaut medium til lys teint
+👩🏼🚒	kvindelig brandmand medium til lys teint
+👩🏼🤝👨🏻	mand og kvinde hånd i hånd medium til lys teint og lys teint
+👩🏼🤝👨🏽	mand og kvinde hånd i hånd medium til lys teint og medium teint
+👩🏼🤝👨🏾	mand og kvinde hånd i hånd medium til lys teint og medium til mørk teint
+👩🏼🤝👨🏿	mand og kvinde hånd i hånd medium til lys teint og mørk teint
+👩🏼🤝👩🏻	to kvinder hånd i hånd medium til lys teint og lys teint
+👩🏼🤝👩🏽	to kvinder hånd i hånd medium til lys teint og medium teint
+👩🏼🤝👩🏾	to kvinder hånd i hånd medium til lys teint og medium til mørk teint
+👩🏼🤝👩🏿	to kvinder hånd i hånd medium til lys teint og mørk teint
+👩🏼🦯	kvinde med blindestok medium til lys teint
+👩🏼🦯➡	kvinde med blindestok medium til lys teint og mod højre
+👩🏼🦰	kvinde medium til lys teint og rødt hår
+👩🏼🦱	kvinde medium til lys teint og krøllet hår
+👩🏼🦲	kvinde medium til lys teint og skaldet
+👩🏼🦳	kvinde medium til lys teint og hvidt hår
+👩🏼🦼	kvinde i elektrisk kørestol medium til lys teint
+👩🏼🦼➡	kvinde i elektrisk kørestol medium til lys teint og mod højre
+👩🏼🦽	kvinde i manuel kørestol medium til lys teint
+👩🏼🦽➡	kvinde i manuel kørestol medium til lys teint og mod højre
+👩🏼🫯👩🏻	kvindelige brydere medium til lys teint og lys teint
+👩🏼🫯👩🏽	kvindelige brydere medium til lys teint og medium teint
+👩🏼🫯👩🏾	kvindelige brydere medium til lys teint og medium til mørk teint
+👩🏼🫯👩🏿	kvindelige brydere medium til lys teint og mørk teint
 👩🏽	kvinde medium teint
-👩🏽‍✈	kvindelig pilot medium teint
-👩🏽‍❤‍👨🏻	par med hjerte kvinde mand medium teint og lys teint
-👩🏽‍❤‍👨🏼	par med hjerte kvinde mand medium teint og medium til lys teint
-👩🏽‍❤‍👨🏽	par med hjerte kvinde mand og medium teint
-👩🏽‍❤‍👨🏾	par med hjerte kvinde mand medium teint og medium til mørk teint
-👩🏽‍❤‍👨🏿	par med hjerte kvinde mand medium teint og mørk teint
-👩🏽‍❤‍👩🏻	par med hjerte kvinde kvinde medium teint og lys teint
-👩🏽‍❤‍👩🏼	par med hjerte kvinde kvinde medium teint og medium til lys teint
-👩🏽‍❤‍👩🏽	par med hjerte kvinde kvinde og medium teint
-👩🏽‍❤‍👩🏾	par med hjerte kvinde kvinde medium teint og medium til mørk teint
-👩🏽‍❤‍👩🏿	par med hjerte kvinde kvinde medium teint og mørk teint
-👩🏽‍❤‍💋‍👨🏻	kys kvinde mand medium teint og lys teint
-👩🏽‍❤‍💋‍👨🏼	kys kvinde mand medium teint og medium til lys teint
-👩🏽‍❤‍💋‍👨🏽	kys kvinde mand og medium teint
-👩🏽‍❤‍💋‍👨🏾	kys kvinde mand medium teint og medium til mørk teint
-👩🏽‍❤‍💋‍👨🏿	kys kvinde mand medium teint og mørk teint
-👩🏽‍❤‍💋‍👩🏻	kys kvinde kvinde medium teint og lys teint
-👩🏽‍❤‍💋‍👩🏼	kys kvinde kvinde medium teint og medium til lys teint
-👩🏽‍❤‍💋‍👩🏽	kys kvinde kvinde og medium teint
-👩🏽‍❤‍💋‍👩🏾	kys kvinde kvinde medium teint og medium til mørk teint
-👩🏽‍❤‍💋‍👩🏿	kys kvinde kvinde medium teint og mørk teint
-👩🏽‍⚕	kvindelig sundhedsperson medium teint
-👩🏽‍⚖	kvindelig dommer medium teint
-👩🏽‍🌾	kvindelig landmand medium teint
-👩🏽‍🍳	kvindelig kok medium teint
-👩🏽‍🍼	kvinde der mader baby medium teint
-👩🏽‍🎓	kvindelig studerende medium teint
-👩🏽‍🎤	sangerinde medium teint
-👩🏽‍🎨	kvindelig kunstner medium teint
-👩🏽‍🏫	kvindelig lærer medium teint
-👩🏽‍🏭	kvindelig fabriksarbejder medium teint
-👩🏽‍🐰‍👩🏻	kvinder med kaninører medium teint og lys teint
-👩🏽‍🐰‍👩🏼	kvinder med kaninører medium teint og medium til lys teint
-👩🏽‍🐰‍👩🏾	kvinder med kaninører medium teint og medium til mørk teint
-👩🏽‍🐰‍👩🏿	kvinder med kaninører medium teint og mørk teint
-👩🏽‍💻	kvindelig IT-medarbejder medium teint
-👩🏽‍💼	kvindelig kontoransat medium teint
-👩🏽‍🔧	kvindelig mekaniker medium teint
-👩🏽‍🔬	kvindelig forsker medium teint
-👩🏽‍🚀	kvindelig astronaut medium teint
-👩🏽‍🚒	kvindelig brandmand medium teint
-👩🏽‍🤝‍👨🏻	mand og kvinde hånd i hånd medium teint og lys teint
-👩🏽‍🤝‍👨🏼	mand og kvinde hånd i hånd medium teint og medium til lys teint
-👩🏽‍🤝‍👨🏾	mand og kvinde hånd i hånd medium teint og medium til mørk teint
-👩🏽‍🤝‍👨🏿	mand og kvinde hånd i hånd medium teint og mørk teint
-👩🏽‍🤝‍👩🏻	to kvinder hånd i hånd medium teint og lys teint
-👩🏽‍🤝‍👩🏼	to kvinder hånd i hånd medium teint og medium til lys teint
-👩🏽‍🤝‍👩🏾	to kvinder hånd i hånd medium teint og medium til mørk teint
-👩🏽‍🤝‍👩🏿	to kvinder hånd i hånd medium teint og mørk teint
-👩🏽‍🦯	kvinde med blindestok medium teint
-👩🏽‍🦯‍➡	kvinde med blindestok medium teint og mod højre
-👩🏽‍🦰	kvinde medium teint og rødt hår
-👩🏽‍🦱	kvinde medium teint og krøllet hår
-👩🏽‍🦲	kvinde medium teint og skaldet
-👩🏽‍🦳	kvinde medium teint og hvidt hår
-👩🏽‍🦼	kvinde i elektrisk kørestol medium teint
-👩🏽‍🦼‍➡	kvinde i elektrisk kørestol medium teint og mod højre
-👩🏽‍🦽	kvinde i manuel kørestol medium teint
-👩🏽‍🦽‍➡	kvinde i manuel kørestol medium teint og mod højre
-👩🏽‍🫯‍👩🏻	kvindelige brydere medium teint og lys teint
-👩🏽‍🫯‍👩🏼	kvindelige brydere medium teint og medium til lys teint
-👩🏽‍🫯‍👩🏾	kvindelige brydere medium teint og medium til mørk teint
-👩🏽‍🫯‍👩🏿	kvindelige brydere medium teint og mørk teint
+👩🏽✈	kvindelig pilot medium teint
+👩🏽❤👨🏻	par med hjerte kvinde mand medium teint og lys teint
+👩🏽❤👨🏼	par med hjerte kvinde mand medium teint og medium til lys teint
+👩🏽❤👨🏽	par med hjerte kvinde mand og medium teint
+👩🏽❤👨🏾	par med hjerte kvinde mand medium teint og medium til mørk teint
+👩🏽❤👨🏿	par med hjerte kvinde mand medium teint og mørk teint
+👩🏽❤👩🏻	par med hjerte kvinde kvinde medium teint og lys teint
+👩🏽❤👩🏼	par med hjerte kvinde kvinde medium teint og medium til lys teint
+👩🏽❤👩🏽	par med hjerte kvinde kvinde og medium teint
+👩🏽❤👩🏾	par med hjerte kvinde kvinde medium teint og medium til mørk teint
+👩🏽❤👩🏿	par med hjerte kvinde kvinde medium teint og mørk teint
+👩🏽❤💋👨🏻	kys kvinde mand medium teint og lys teint
+👩🏽❤💋👨🏼	kys kvinde mand medium teint og medium til lys teint
+👩🏽❤💋👨🏽	kys kvinde mand og medium teint
+👩🏽❤💋👨🏾	kys kvinde mand medium teint og medium til mørk teint
+👩🏽❤💋👨🏿	kys kvinde mand medium teint og mørk teint
+👩🏽❤💋👩🏻	kys kvinde kvinde medium teint og lys teint
+👩🏽❤💋👩🏼	kys kvinde kvinde medium teint og medium til lys teint
+👩🏽❤💋👩🏽	kys kvinde kvinde og medium teint
+👩🏽❤💋👩🏾	kys kvinde kvinde medium teint og medium til mørk teint
+👩🏽❤💋👩🏿	kys kvinde kvinde medium teint og mørk teint
+👩🏽⚕	kvindelig sundhedsperson medium teint
+👩🏽⚖	kvindelig dommer medium teint
+👩🏽🌾	kvindelig landmand medium teint
+👩🏽🍳	kvindelig kok medium teint
+👩🏽🍼	kvinde der mader baby medium teint
+👩🏽🎓	kvindelig studerende medium teint
+👩🏽🎤	sangerinde medium teint
+👩🏽🎨	kvindelig kunstner medium teint
+👩🏽🏫	kvindelig lærer medium teint
+👩🏽🏭	kvindelig fabriksarbejder medium teint
+👩🏽🐰👩🏻	kvinder med kaninører medium teint og lys teint
+👩🏽🐰👩🏼	kvinder med kaninører medium teint og medium til lys teint
+👩🏽🐰👩🏾	kvinder med kaninører medium teint og medium til mørk teint
+👩🏽🐰👩🏿	kvinder med kaninører medium teint og mørk teint
+👩🏽💻	kvindelig IT-medarbejder medium teint
+👩🏽💼	kvindelig kontoransat medium teint
+👩🏽🔧	kvindelig mekaniker medium teint
+👩🏽🔬	kvindelig forsker medium teint
+👩🏽🚀	kvindelig astronaut medium teint
+👩🏽🚒	kvindelig brandmand medium teint
+👩🏽🤝👨🏻	mand og kvinde hånd i hånd medium teint og lys teint
+👩🏽🤝👨🏼	mand og kvinde hånd i hånd medium teint og medium til lys teint
+👩🏽🤝👨🏾	mand og kvinde hånd i hånd medium teint og medium til mørk teint
+👩🏽🤝👨🏿	mand og kvinde hånd i hånd medium teint og mørk teint
+👩🏽🤝👩🏻	to kvinder hånd i hånd medium teint og lys teint
+👩🏽🤝👩🏼	to kvinder hånd i hånd medium teint og medium til lys teint
+👩🏽🤝👩🏾	to kvinder hånd i hånd medium teint og medium til mørk teint
+👩🏽🤝👩🏿	to kvinder hånd i hånd medium teint og mørk teint
+👩🏽🦯	kvinde med blindestok medium teint
+👩🏽🦯➡	kvinde med blindestok medium teint og mod højre
+👩🏽🦰	kvinde medium teint og rødt hår
+👩🏽🦱	kvinde medium teint og krøllet hår
+👩🏽🦲	kvinde medium teint og skaldet
+👩🏽🦳	kvinde medium teint og hvidt hår
+👩🏽🦼	kvinde i elektrisk kørestol medium teint
+👩🏽🦼➡	kvinde i elektrisk kørestol medium teint og mod højre
+👩🏽🦽	kvinde i manuel kørestol medium teint
+👩🏽🦽➡	kvinde i manuel kørestol medium teint og mod højre
+👩🏽🫯👩🏻	kvindelige brydere medium teint og lys teint
+👩🏽🫯👩🏼	kvindelige brydere medium teint og medium til lys teint
+👩🏽🫯👩🏾	kvindelige brydere medium teint og medium til mørk teint
+👩🏽🫯👩🏿	kvindelige brydere medium teint og mørk teint
 👩🏾	kvinde medium til mørk teint
-👩🏾‍✈	kvindelig pilot medium til mørk teint
-👩🏾‍❤‍👨🏻	par med hjerte kvinde mand medium til mørk teint og lys teint
-👩🏾‍❤‍👨🏼	par med hjerte kvinde mand medium til mørk teint og medium til lys teint
-👩🏾‍❤‍👨🏽	par med hjerte kvinde mand medium til mørk teint og medium teint
-👩🏾‍❤‍👨🏾	par med hjerte kvinde mand og medium til mørk teint
-👩🏾‍❤‍👨🏿	par med hjerte kvinde mand medium til mørk teint og mørk teint
-👩🏾‍❤‍👩🏻	par med hjerte kvinde kvinde medium til mørk teint og lys teint
-👩🏾‍❤‍👩🏼	par med hjerte kvinde kvinde medium til mørk teint og medium til lys teint
-👩🏾‍❤‍👩🏽	par med hjerte kvinde kvinde medium til mørk teint og medium teint
-👩🏾‍❤‍👩🏾	par med hjerte kvinde kvinde og medium til mørk teint
-👩🏾‍❤‍👩🏿	par med hjerte kvinde kvinde medium til mørk teint og mørk teint
-👩🏾‍❤‍💋‍👨🏻	kys kvinde mand medium til mørk teint og lys teint
-👩🏾‍❤‍💋‍👨🏼	kys kvinde mand medium til mørk teint og medium til lys teint
-👩🏾‍❤‍💋‍👨🏽	kys kvinde mand medium til mørk teint og medium teint
-👩🏾‍❤‍💋‍👨🏾	kys kvinde mand og medium til mørk teint
-👩🏾‍❤‍💋‍👨🏿	kys kvinde mand medium til mørk teint og mørk teint
-👩🏾‍❤‍💋‍👩🏻	kys kvinde kvinde medium til mørk teint og lys teint
-👩🏾‍❤‍💋‍👩🏼	kys kvinde kvinde medium til mørk teint og medium til lys teint
-👩🏾‍❤‍💋‍👩🏽	kys kvinde kvinde medium til mørk teint og medium teint
-👩🏾‍❤‍💋‍👩🏾	kys kvinde kvinde og medium til mørk teint
-👩🏾‍❤‍💋‍👩🏿	kys kvinde kvinde medium til mørk teint og mørk teint
-👩🏾‍⚕	kvindelig sundhedsperson medium til mørk teint
-👩🏾‍⚖	kvindelig dommer medium til mørk teint
-👩🏾‍🌾	kvindelig landmand medium til mørk teint
-👩🏾‍🍳	kvindelig kok medium til mørk teint
-👩🏾‍🍼	kvinde der mader baby medium til mørk teint
-👩🏾‍🎓	kvindelig studerende medium til mørk teint
-👩🏾‍🎤	sangerinde medium til mørk teint
-👩🏾‍🎨	kvindelig kunstner medium til mørk teint
-👩🏾‍🏫	kvindelig lærer medium til mørk teint
-👩🏾‍🏭	kvindelig fabriksarbejder medium til mørk teint
-👩🏾‍🐰‍👩🏻	kvinder med kaninører medium til mørk teint og lys teint
-👩🏾‍🐰‍👩🏼	kvinder med kaninører medium til mørk teint og medium til lys teint
-👩🏾‍🐰‍👩🏽	kvinder med kaninører medium til mørk teint og medium teint
-👩🏾‍🐰‍👩🏿	kvinder med kaninører medium til mørk teint og mørk teint
-👩🏾‍💻	kvindelig IT-medarbejder medium til mørk teint
-👩🏾‍💼	kvindelig kontoransat medium til mørk teint
-👩🏾‍🔧	kvindelig mekaniker medium til mørk teint
-👩🏾‍🔬	kvindelig forsker medium til mørk teint
-👩🏾‍🚀	kvindelig astronaut medium til mørk teint
-👩🏾‍🚒	kvindelig brandmand medium til mørk teint
-👩🏾‍🤝‍👨🏻	mand og kvinde hånd i hånd medium til mørk teint og lys teint
-👩🏾‍🤝‍👨🏼	mand og kvinde hånd i hånd medium til mørk teint og medium til lys teint
-👩🏾‍🤝‍👨🏽	mand og kvinde hånd i hånd medium til mørk teint og medium teint
-👩🏾‍🤝‍👨🏿	mand og kvinde hånd i hånd medium til mørk teint og mørk teint
-👩🏾‍🤝‍👩🏻	to kvinder hånd i hånd medium til mørk teint og lys teint
-👩🏾‍🤝‍👩🏼	to kvinder hånd i hånd medium til mørk teint og medium til lys teint
-👩🏾‍🤝‍👩🏽	to kvinder hånd i hånd medium til mørk teint og medium teint
-👩🏾‍🤝‍👩🏿	to kvinder hånd i hånd medium til mørk teint og mørk teint
-👩🏾‍🦯	kvinde med blindestok medium til mørk teint
-👩🏾‍🦯‍➡	kvinde med blindestok medium til mørk teint og mod højre
-👩🏾‍🦰	kvinde medium til mørk teint og rødt hår
-👩🏾‍🦱	kvinde medium til mørk teint og krøllet hår
-👩🏾‍🦲	kvinde medium til mørk teint og skaldet
-👩🏾‍🦳	kvinde medium til mørk teint og hvidt hår
-👩🏾‍🦼	kvinde i elektrisk kørestol medium til mørk teint
-👩🏾‍🦼‍➡	kvinde i elektrisk kørestol medium til mørk teint og mod højre
-👩🏾‍🦽	kvinde i manuel kørestol medium til mørk teint
-👩🏾‍🦽‍➡	kvinde i manuel kørestol medium til mørk teint og mod højre
-👩🏾‍🫯‍👩🏻	kvindelige brydere medium til mørk teint og lys teint
-👩🏾‍🫯‍👩🏼	kvindelige brydere medium til mørk teint og medium til lys teint
-👩🏾‍🫯‍👩🏽	kvindelige brydere medium til mørk teint og medium teint
-👩🏾‍🫯‍👩🏿	kvindelige brydere medium til mørk teint og mørk teint
+👩🏾✈	kvindelig pilot medium til mørk teint
+👩🏾❤👨🏻	par med hjerte kvinde mand medium til mørk teint og lys teint
+👩🏾❤👨🏼	par med hjerte kvinde mand medium til mørk teint og medium til lys teint
+👩🏾❤👨🏽	par med hjerte kvinde mand medium til mørk teint og medium teint
+👩🏾❤👨🏾	par med hjerte kvinde mand og medium til mørk teint
+👩🏾❤👨🏿	par med hjerte kvinde mand medium til mørk teint og mørk teint
+👩🏾❤👩🏻	par med hjerte kvinde kvinde medium til mørk teint og lys teint
+👩🏾❤👩🏼	par med hjerte kvinde kvinde medium til mørk teint og medium til lys teint
+👩🏾❤👩🏽	par med hjerte kvinde kvinde medium til mørk teint og medium teint
+👩🏾❤👩🏾	par med hjerte kvinde kvinde og medium til mørk teint
+👩🏾❤👩🏿	par med hjerte kvinde kvinde medium til mørk teint og mørk teint
+👩🏾❤💋👨🏻	kys kvinde mand medium til mørk teint og lys teint
+👩🏾❤💋👨🏼	kys kvinde mand medium til mørk teint og medium til lys teint
+👩🏾❤💋👨🏽	kys kvinde mand medium til mørk teint og medium teint
+👩🏾❤💋👨🏾	kys kvinde mand og medium til mørk teint
+👩🏾❤💋👨🏿	kys kvinde mand medium til mørk teint og mørk teint
+👩🏾❤💋👩🏻	kys kvinde kvinde medium til mørk teint og lys teint
+👩🏾❤💋👩🏼	kys kvinde kvinde medium til mørk teint og medium til lys teint
+👩🏾❤💋👩🏽	kys kvinde kvinde medium til mørk teint og medium teint
+👩🏾❤💋👩🏾	kys kvinde kvinde og medium til mørk teint
+👩🏾❤💋👩🏿	kys kvinde kvinde medium til mørk teint og mørk teint
+👩🏾⚕	kvindelig sundhedsperson medium til mørk teint
+👩🏾⚖	kvindelig dommer medium til mørk teint
+👩🏾🌾	kvindelig landmand medium til mørk teint
+👩🏾🍳	kvindelig kok medium til mørk teint
+👩🏾🍼	kvinde der mader baby medium til mørk teint
+👩🏾🎓	kvindelig studerende medium til mørk teint
+👩🏾🎤	sangerinde medium til mørk teint
+👩🏾🎨	kvindelig kunstner medium til mørk teint
+👩🏾🏫	kvindelig lærer medium til mørk teint
+👩🏾🏭	kvindelig fabriksarbejder medium til mørk teint
+👩🏾🐰👩🏻	kvinder med kaninører medium til mørk teint og lys teint
+👩🏾🐰👩🏼	kvinder med kaninører medium til mørk teint og medium til lys teint
+👩🏾🐰👩🏽	kvinder med kaninører medium til mørk teint og medium teint
+👩🏾🐰👩🏿	kvinder med kaninører medium til mørk teint og mørk teint
+👩🏾💻	kvindelig IT-medarbejder medium til mørk teint
+👩🏾💼	kvindelig kontoransat medium til mørk teint
+👩🏾🔧	kvindelig mekaniker medium til mørk teint
+👩🏾🔬	kvindelig forsker medium til mørk teint
+👩🏾🚀	kvindelig astronaut medium til mørk teint
+👩🏾🚒	kvindelig brandmand medium til mørk teint
+👩🏾🤝👨🏻	mand og kvinde hånd i hånd medium til mørk teint og lys teint
+👩🏾🤝👨🏼	mand og kvinde hånd i hånd medium til mørk teint og medium til lys teint
+👩🏾🤝👨🏽	mand og kvinde hånd i hånd medium til mørk teint og medium teint
+👩🏾🤝👨🏿	mand og kvinde hånd i hånd medium til mørk teint og mørk teint
+👩🏾🤝👩🏻	to kvinder hånd i hånd medium til mørk teint og lys teint
+👩🏾🤝👩🏼	to kvinder hånd i hånd medium til mørk teint og medium til lys teint
+👩🏾🤝👩🏽	to kvinder hånd i hånd medium til mørk teint og medium teint
+👩🏾🤝👩🏿	to kvinder hånd i hånd medium til mørk teint og mørk teint
+👩🏾🦯	kvinde med blindestok medium til mørk teint
+👩🏾🦯➡	kvinde med blindestok medium til mørk teint og mod højre
+👩🏾🦰	kvinde medium til mørk teint og rødt hår
+👩🏾🦱	kvinde medium til mørk teint og krøllet hår
+👩🏾🦲	kvinde medium til mørk teint og skaldet
+👩🏾🦳	kvinde medium til mørk teint og hvidt hår
+👩🏾🦼	kvinde i elektrisk kørestol medium til mørk teint
+👩🏾🦼➡	kvinde i elektrisk kørestol medium til mørk teint og mod højre
+👩🏾🦽	kvinde i manuel kørestol medium til mørk teint
+👩🏾🦽➡	kvinde i manuel kørestol medium til mørk teint og mod højre
+👩🏾🫯👩🏻	kvindelige brydere medium til mørk teint og lys teint
+👩🏾🫯👩🏼	kvindelige brydere medium til mørk teint og medium til lys teint
+👩🏾🫯👩🏽	kvindelige brydere medium til mørk teint og medium teint
+👩🏾🫯👩🏿	kvindelige brydere medium til mørk teint og mørk teint
 👩🏿	kvinde mørk teint
-👩🏿‍✈	kvindelig pilot mørk teint
-👩🏿‍❤‍👨🏻	par med hjerte kvinde mand mørk teint og lys teint
-👩🏿‍❤‍👨🏼	par med hjerte kvinde mand mørk teint og medium til lys teint
-👩🏿‍❤‍👨🏽	par med hjerte kvinde mand mørk teint og medium teint
-👩🏿‍❤‍👨🏾	par med hjerte kvinde mand mørk teint og medium til mørk teint
-👩🏿‍❤‍👨🏿	par med hjerte kvinde mand og mørk teint
-👩🏿‍❤‍👩🏻	par med hjerte kvinde kvinde mørk teint og lys teint
-👩🏿‍❤‍👩🏼	par med hjerte kvinde kvinde mørk teint og medium til lys teint
-👩🏿‍❤‍👩🏽	par med hjerte kvinde kvinde mørk teint og medium teint
-👩🏿‍❤‍👩🏾	par med hjerte kvinde kvinde mørk teint og medium til mørk teint
-👩🏿‍❤‍👩🏿	par med hjerte kvinde kvinde og mørk teint
-👩🏿‍❤‍💋‍👨🏻	kys kvinde mand mørk teint og lys teint
-👩🏿‍❤‍💋‍👨🏼	kys kvinde mand mørk teint og medium til lys teint
-👩🏿‍❤‍💋‍👨🏽	kys kvinde mand mørk teint og medium teint
-👩🏿‍❤‍💋‍👨🏾	kys kvinde mand mørk teint og medium til mørk teint
-👩🏿‍❤‍💋‍👨🏿	kys kvinde mand og mørk teint
-👩🏿‍❤‍💋‍👩🏻	kys kvinde kvinde mørk teint og lys teint
-👩🏿‍❤‍💋‍👩🏼	kys kvinde kvinde mørk teint og medium til lys teint
-👩🏿‍❤‍💋‍👩🏽	kys kvinde kvinde mørk teint og medium teint
-👩🏿‍❤‍💋‍👩🏾	kys kvinde kvinde mørk teint og medium til mørk teint
-👩🏿‍❤‍💋‍👩🏿	kys kvinde kvinde og mørk teint
-👩🏿‍⚕	kvindelig sundhedsperson mørk teint
-👩🏿‍⚖	kvindelig dommer mørk teint
-👩🏿‍🌾	kvindelig landmand mørk teint
-👩🏿‍🍳	kvindelig kok mørk teint
-👩🏿‍🍼	kvinde der mader baby mørk teint
-👩🏿‍🎓	kvindelig studerende mørk teint
-👩🏿‍🎤	sangerinde mørk teint
-👩🏿‍🎨	kvindelig kunstner mørk teint
-👩🏿‍🏫	kvindelig lærer mørk teint
-👩🏿‍🏭	kvindelig fabriksarbejder mørk teint
-👩🏿‍🐰‍👩🏻	kvinder med kaninører mørk teint og lys teint
-👩🏿‍🐰‍👩🏼	kvinder med kaninører mørk teint og medium til lys teint
-👩🏿‍🐰‍👩🏽	kvinder med kaninører mørk teint og medium teint
-👩🏿‍🐰‍👩🏾	kvinder med kaninører mørk teint og medium til mørk teint
-👩🏿‍💻	kvindelig IT-medarbejder mørk teint
-👩🏿‍💼	kvindelig kontoransat mørk teint
-👩🏿‍🔧	kvindelig mekaniker mørk teint
-👩🏿‍🔬	kvindelig forsker mørk teint
-👩🏿‍🚀	kvindelig astronaut mørk teint
-👩🏿‍🚒	kvindelig brandmand mørk teint
-👩🏿‍🤝‍👨🏻	mand og kvinde hånd i hånd mørk teint og lys teint
-👩🏿‍🤝‍👨🏼	mand og kvinde hånd i hånd mørk teint og medium til lys teint
-👩🏿‍🤝‍👨🏽	mand og kvinde hånd i hånd mørk teint og medium teint
-👩🏿‍🤝‍👨🏾	mand og kvinde hånd i hånd mørk teint og medium til mørk teint
-👩🏿‍🤝‍👩🏻	to kvinder hånd i hånd mørk teint og lys teint
-👩🏿‍🤝‍👩🏼	to kvinder hånd i hånd mørk teint og medium til lys teint
-👩🏿‍🤝‍👩🏽	to kvinder hånd i hånd mørk teint og medium teint
-👩🏿‍🤝‍👩🏾	to kvinder hånd i hånd mørk teint og medium til mørk teint
-👩🏿‍🦯	kvinde med blindestok mørk teint
-👩🏿‍🦯‍➡	kvinde med blindestok mørk teint og mod højre
-👩🏿‍🦰	kvinde mørk teint og rødt hår
-👩🏿‍🦱	kvinde mørk teint og krøllet hår
-👩🏿‍🦲	kvinde mørk teint og skaldet
-👩🏿‍🦳	kvinde mørk teint og hvidt hår
-👩🏿‍🦼	kvinde i elektrisk kørestol mørk teint
-👩🏿‍🦼‍➡	kvinde i elektrisk kørestol mørk teint og mod højre
-👩🏿‍🦽	kvinde i manuel kørestol mørk teint
-👩🏿‍🦽‍➡	kvinde i manuel kørestol mørk teint og mod højre
-👩🏿‍🫯‍👩🏻	kvindelige brydere mørk teint og lys teint
-👩🏿‍🫯‍👩🏼	kvindelige brydere mørk teint og medium til lys teint
-👩🏿‍🫯‍👩🏽	kvindelige brydere mørk teint og medium teint
-👩🏿‍🫯‍👩🏾	kvindelige brydere mørk teint og medium til mørk teint
-👩‍👦	familie kvinde og dreng
-👩‍👦‍👦	familie kvinde dreng og dreng
-👩‍👧	familie kvinde og pige
-👩‍👧‍👦	familie kvinde pige og dreng
-👩‍👧‍👧	familie kvinde pige og pige
-👩‍👩‍👦	familie kvinde kvinde og dreng
-👩‍👩‍👦‍👦	familie kvinde kvinde dreng og dreng
-👩‍👩‍👧	familie kvinde kvinde og pige
-👩‍👩‍👧‍👦	familie kvinde kvinde pige og dreng
-👩‍👩‍👧‍👧	familie kvinde kvinde pige og pige
-👩‍💻	kvindelig IT-medarbejder
-👩‍💼	kvindelig kontoransat
-👩‍🔧	kvindelig mekaniker
-👩‍🔬	kvindelig forsker
-👩‍🚀	kvindelig astronaut
-👩‍🚒	kvindelig brandmand
-👩‍🦯	kvinde med blindestok
-👩‍🦯‍➡	kvinde med blindestok mod højre
-👩‍🦰	kvinde rødt hår
-👩‍🦱	kvinde krøllet hår
-👩‍🦲	kvinde skaldet
-👩‍🦳	kvinde hvidt hår
-👩‍🦼	kvinde i elektrisk kørestol
-👩‍🦼‍➡	kvinde i elektrisk kørestol mod højre
-👩‍🦽	kvinde i manuel kørestol
-👩‍🦽‍➡	kvinde i manuel kørestol mod højre
+👩🏿✈	kvindelig pilot mørk teint
+👩🏿❤👨🏻	par med hjerte kvinde mand mørk teint og lys teint
+👩🏿❤👨🏼	par med hjerte kvinde mand mørk teint og medium til lys teint
+👩🏿❤👨🏽	par med hjerte kvinde mand mørk teint og medium teint
+👩🏿❤👨🏾	par med hjerte kvinde mand mørk teint og medium til mørk teint
+👩🏿❤👨🏿	par med hjerte kvinde mand og mørk teint
+👩🏿❤👩🏻	par med hjerte kvinde kvinde mørk teint og lys teint
+👩🏿❤👩🏼	par med hjerte kvinde kvinde mørk teint og medium til lys teint
+👩🏿❤👩🏽	par med hjerte kvinde kvinde mørk teint og medium teint
+👩🏿❤👩🏾	par med hjerte kvinde kvinde mørk teint og medium til mørk teint
+👩🏿❤👩🏿	par med hjerte kvinde kvinde og mørk teint
+👩🏿❤💋👨🏻	kys kvinde mand mørk teint og lys teint
+👩🏿❤💋👨🏼	kys kvinde mand mørk teint og medium til lys teint
+👩🏿❤💋👨🏽	kys kvinde mand mørk teint og medium teint
+👩🏿❤💋👨🏾	kys kvinde mand mørk teint og medium til mørk teint
+👩🏿❤💋👨🏿	kys kvinde mand og mørk teint
+👩🏿❤💋👩🏻	kys kvinde kvinde mørk teint og lys teint
+👩🏿❤💋👩🏼	kys kvinde kvinde mørk teint og medium til lys teint
+👩🏿❤💋👩🏽	kys kvinde kvinde mørk teint og medium teint
+👩🏿❤💋👩🏾	kys kvinde kvinde mørk teint og medium til mørk teint
+👩🏿❤💋👩🏿	kys kvinde kvinde og mørk teint
+👩🏿⚕	kvindelig sundhedsperson mørk teint
+👩🏿⚖	kvindelig dommer mørk teint
+👩🏿🌾	kvindelig landmand mørk teint
+👩🏿🍳	kvindelig kok mørk teint
+👩🏿🍼	kvinde der mader baby mørk teint
+👩🏿🎓	kvindelig studerende mørk teint
+👩🏿🎤	sangerinde mørk teint
+👩🏿🎨	kvindelig kunstner mørk teint
+👩🏿🏫	kvindelig lærer mørk teint
+👩🏿🏭	kvindelig fabriksarbejder mørk teint
+👩🏿🐰👩🏻	kvinder med kaninører mørk teint og lys teint
+👩🏿🐰👩🏼	kvinder med kaninører mørk teint og medium til lys teint
+👩🏿🐰👩🏽	kvinder med kaninører mørk teint og medium teint
+👩🏿🐰👩🏾	kvinder med kaninører mørk teint og medium til mørk teint
+👩🏿💻	kvindelig IT-medarbejder mørk teint
+👩🏿💼	kvindelig kontoransat mørk teint
+👩🏿🔧	kvindelig mekaniker mørk teint
+👩🏿🔬	kvindelig forsker mørk teint
+👩🏿🚀	kvindelig astronaut mørk teint
+👩🏿🚒	kvindelig brandmand mørk teint
+👩🏿🤝👨🏻	mand og kvinde hånd i hånd mørk teint og lys teint
+👩🏿🤝👨🏼	mand og kvinde hånd i hånd mørk teint og medium til lys teint
+👩🏿🤝👨🏽	mand og kvinde hånd i hånd mørk teint og medium teint
+👩🏿🤝👨🏾	mand og kvinde hånd i hånd mørk teint og medium til mørk teint
+👩🏿🤝👩🏻	to kvinder hånd i hånd mørk teint og lys teint
+👩🏿🤝👩🏼	to kvinder hånd i hånd mørk teint og medium til lys teint
+👩🏿🤝👩🏽	to kvinder hånd i hånd mørk teint og medium teint
+👩🏿🤝👩🏾	to kvinder hånd i hånd mørk teint og medium til mørk teint
+👩🏿🦯	kvinde med blindestok mørk teint
+👩🏿🦯➡	kvinde med blindestok mørk teint og mod højre
+👩🏿🦰	kvinde mørk teint og rødt hår
+👩🏿🦱	kvinde mørk teint og krøllet hår
+👩🏿🦲	kvinde mørk teint og skaldet
+👩🏿🦳	kvinde mørk teint og hvidt hår
+👩🏿🦼	kvinde i elektrisk kørestol mørk teint
+👩🏿🦼➡	kvinde i elektrisk kørestol mørk teint og mod højre
+👩🏿🦽	kvinde i manuel kørestol mørk teint
+👩🏿🦽➡	kvinde i manuel kørestol mørk teint og mod højre
+👩🏿🫯👩🏻	kvindelige brydere mørk teint og lys teint
+👩🏿🫯👩🏼	kvindelige brydere mørk teint og medium til lys teint
+👩🏿🫯👩🏽	kvindelige brydere mørk teint og medium teint
+👩🏿🫯👩🏾	kvindelige brydere mørk teint og medium til mørk teint
+👩👦	familie kvinde og dreng
+👩👦👦	familie kvinde dreng og dreng
+👩👧	familie kvinde og pige
+👩👧👦	familie kvinde pige og dreng
+👩👧👧	familie kvinde pige og pige
+👩👩👦	familie kvinde kvinde og dreng
+👩👩👦👦	familie kvinde kvinde dreng og dreng
+👩👩👧	familie kvinde kvinde og pige
+👩👩👧👦	familie kvinde kvinde pige og dreng
+👩👩👧👧	familie kvinde kvinde pige og pige
+👩💻	kvindelig IT-medarbejder
+👩💼	kvindelig kontoransat
+👩🔧	kvindelig mekaniker
+👩🔬	kvindelig forsker
+👩🚀	kvindelig astronaut
+👩🚒	kvindelig brandmand
+👩🦯	kvinde med blindestok
+👩🦯➡	kvinde med blindestok mod højre
+👩🦰	kvinde rødt hår
+👩🦱	kvinde krøllet hår
+👩🦲	kvinde skaldet
+👩🦳	kvinde hvidt hår
+👩🦼	kvinde i elektrisk kørestol
+👩🦼➡	kvinde i elektrisk kørestol mod højre
+👩🦽	kvinde i manuel kørestol
+👩🦽➡	kvinde i manuel kørestol mod højre
 👪	familie
 👫	mand og kvinde hånd i hånd
 👫🏻	mand og kvinde hånd i hånd lys teint
@@ -1739,77 +1739,77 @@ $textwords
 👭🏾	to kvinder hånd i hånd medium til mørk teint
 👭🏿	to kvinder hånd i hånd mørk teint
 👮	politibetjent
-👮‍♀	kvindelig politibetjent
-👮‍♂	mandlig politibetjent
+👮♀	kvindelig politibetjent
+👮♂	mandlig politibetjent
 👮🏻	politibetjent lys teint
-👮🏻‍♀	kvindelig politibetjent lys teint
-👮🏻‍♂	mandlig politibetjent lys teint
+👮🏻♀	kvindelig politibetjent lys teint
+👮🏻♂	mandlig politibetjent lys teint
 👮🏼	politibetjent medium til lys teint
-👮🏼‍♀	kvindelig politibetjent medium til lys teint
-👮🏼‍♂	mandlig politibetjent medium til lys teint
+👮🏼♀	kvindelig politibetjent medium til lys teint
+👮🏼♂	mandlig politibetjent medium til lys teint
 👮🏽	politibetjent medium teint
-👮🏽‍♀	kvindelig politibetjent medium teint
-👮🏽‍♂	mandlig politibetjent medium teint
+👮🏽♀	kvindelig politibetjent medium teint
+👮🏽♂	mandlig politibetjent medium teint
 👮🏾	politibetjent medium til mørk teint
-👮🏾‍♀	kvindelig politibetjent medium til mørk teint
-👮🏾‍♂	mandlig politibetjent medium til mørk teint
+👮🏾♀	kvindelig politibetjent medium til mørk teint
+👮🏾♂	mandlig politibetjent medium til mørk teint
 👮🏿	politibetjent mørk teint
-👮🏿‍♀	kvindelig politibetjent mørk teint
-👮🏿‍♂	mandlig politibetjent mørk teint
+👮🏿♀	kvindelig politibetjent mørk teint
+👮🏿♂	mandlig politibetjent mørk teint
 👯	personer med kaninører
-👯‍♀	kvinder med kaninører
-👯‍♂	mænd med kaninører
+👯♀	kvinder med kaninører
+👯♂	mænd med kaninører
 👯🏻	personer med kaninører lys teint
-👯🏻‍♀	kvinder med kaninører lys teint
-👯🏻‍♂	mænd med kaninører lys teint
+👯🏻♀	kvinder med kaninører lys teint
+👯🏻♂	mænd med kaninører lys teint
 👯🏼	personer med kaninører medium til lys teint
-👯🏼‍♀	kvinder med kaninører medium til lys teint
-👯🏼‍♂	mænd med kaninører medium til lys teint
+👯🏼♀	kvinder med kaninører medium til lys teint
+👯🏼♂	mænd med kaninører medium til lys teint
 👯🏽	personer med kaninører medium teint
-👯🏽‍♀	kvinder med kaninører medium teint
-👯🏽‍♂	mænd med kaninører medium teint
+👯🏽♀	kvinder med kaninører medium teint
+👯🏽♂	mænd med kaninører medium teint
 👯🏾	personer med kaninører medium til mørk teint
-👯🏾‍♀	kvinder med kaninører medium til mørk teint
-👯🏾‍♂	mænd med kaninører medium til mørk teint
+👯🏾♀	kvinder med kaninører medium til mørk teint
+👯🏾♂	mænd med kaninører medium til mørk teint
 👯🏿	personer med kaninører mørk teint
-👯🏿‍♀	kvinder med kaninører mørk teint
-👯🏿‍♂	mænd med kaninører mørk teint
+👯🏿♀	kvinder med kaninører mørk teint
+👯🏿♂	mænd med kaninører mørk teint
 👰	person med brudeslør
-👰‍♀	kvinde med brudeslør
-👰‍♂	mand med brudeslør
+👰♀	kvinde med brudeslør
+👰♂	mand med brudeslør
 👰🏻	person med brudeslør lys teint
-👰🏻‍♀	kvinde med brudeslør lys teint
-👰🏻‍♂	mand med brudeslør lys teint
+👰🏻♀	kvinde med brudeslør lys teint
+👰🏻♂	mand med brudeslør lys teint
 👰🏼	person med brudeslør medium til lys teint
-👰🏼‍♀	kvinde med brudeslør medium til lys teint
-👰🏼‍♂	mand med brudeslør medium til lys teint
+👰🏼♀	kvinde med brudeslør medium til lys teint
+👰🏼♂	mand med brudeslør medium til lys teint
 👰🏽	person med brudeslør medium teint
-👰🏽‍♀	kvinde med brudeslør medium teint
-👰🏽‍♂	mand med brudeslør medium teint
+👰🏽♀	kvinde med brudeslør medium teint
+👰🏽♂	mand med brudeslør medium teint
 👰🏾	person med brudeslør medium til mørk teint
-👰🏾‍♀	kvinde med brudeslør medium til mørk teint
-👰🏾‍♂	mand med brudeslør medium til mørk teint
+👰🏾♀	kvinde med brudeslør medium til mørk teint
+👰🏾♂	mand med brudeslør medium til mørk teint
 👰🏿	person med brudeslør mørk teint
-👰🏿‍♀	kvinde med brudeslør mørk teint
-👰🏿‍♂	mand med brudeslør mørk teint
+👰🏿♀	kvinde med brudeslør mørk teint
+👰🏿♂	mand med brudeslør mørk teint
 👱	blond person
-👱‍♀	blond kvinde
-👱‍♂	blond mand
+👱♀	blond kvinde
+👱♂	blond mand
 👱🏻	blond person lys teint
-👱🏻‍♀	blond kvinde lys teint
-👱🏻‍♂	blond mand lys teint
+👱🏻♀	blond kvinde lys teint
+👱🏻♂	blond mand lys teint
 👱🏼	blond person medium til lys teint
-👱🏼‍♀	blond kvinde medium til lys teint
-👱🏼‍♂	blond mand medium til lys teint
+👱🏼♀	blond kvinde medium til lys teint
+👱🏼♂	blond mand medium til lys teint
 👱🏽	blond person medium teint
-👱🏽‍♀	blond kvinde medium teint
-👱🏽‍♂	blond mand medium teint
+👱🏽♀	blond kvinde medium teint
+👱🏽♂	blond mand medium teint
 👱🏾	blond person medium til mørk teint
-👱🏾‍♀	blond kvinde medium til mørk teint
-👱🏾‍♂	blond mand medium til mørk teint
+👱🏾♀	blond kvinde medium til mørk teint
+👱🏾♂	blond mand medium til mørk teint
 👱🏿	blond person mørk teint
-👱🏿‍♀	blond kvinde mørk teint
-👱🏿‍♂	blond mand mørk teint
+👱🏿♀	blond kvinde mørk teint
+👱🏿♂	blond mand mørk teint
 👲	mand med kinesisk hat
 👲🏻	mand med kinesisk hat lys teint
 👲🏼	mand med kinesisk hat medium til lys teint
@@ -1817,23 +1817,23 @@ $textwords
 👲🏾	mand med kinesisk hat medium til mørk teint
 👲🏿	mand med kinesisk hat mørk teint
 👳	person med turban
-👳‍♀	kvinde med turban
-👳‍♂	mand med turban
+👳♀	kvinde med turban
+👳♂	mand med turban
 👳🏻	person med turban lys teint
-👳🏻‍♀	kvinde med turban lys teint
-👳🏻‍♂	mand med turban lys teint
+👳🏻♀	kvinde med turban lys teint
+👳🏻♂	mand med turban lys teint
 👳🏼	person med turban medium til lys teint
-👳🏼‍♀	kvinde med turban medium til lys teint
-👳🏼‍♂	mand med turban medium til lys teint
+👳🏼♀	kvinde med turban medium til lys teint
+👳🏼♂	mand med turban medium til lys teint
 👳🏽	person med turban medium teint
-👳🏽‍♀	kvinde med turban medium teint
-👳🏽‍♂	mand med turban medium teint
+👳🏽♀	kvinde med turban medium teint
+👳🏽♂	mand med turban medium teint
 👳🏾	person med turban medium til mørk teint
-👳🏾‍♀	kvinde med turban medium til mørk teint
-👳🏾‍♂	mand med turban medium til mørk teint
+👳🏾♀	kvinde med turban medium til mørk teint
+👳🏾♂	mand med turban medium til mørk teint
 👳🏿	person med turban mørk teint
-👳🏿‍♀	kvinde med turban mørk teint
-👳🏿‍♂	mand med turban mørk teint
+👳🏿♀	kvinde med turban mørk teint
+👳🏿♂	mand med turban mørk teint
 👴	gammel mand
 👴🏻	gammel mand lys teint
 👴🏼	gammel mand medium til lys teint
@@ -1853,23 +1853,23 @@ $textwords
 👶🏾	baby medium til mørk teint
 👶🏿	baby mørk teint
 👷	bygningsarbejder
-👷‍♀	kvindelig bygningsarbejder
-👷‍♂	mandlig bygningsarbejder
+👷♀	kvindelig bygningsarbejder
+👷♂	mandlig bygningsarbejder
 👷🏻	bygningsarbejder lys teint
-👷🏻‍♀	kvindelig bygningsarbejder lys teint
-👷🏻‍♂	mandlig bygningsarbejder lys teint
+👷🏻♀	kvindelig bygningsarbejder lys teint
+👷🏻♂	mandlig bygningsarbejder lys teint
 👷🏼	bygningsarbejder medium til lys teint
-👷🏼‍♀	kvindelig bygningsarbejder medium til lys teint
-👷🏼‍♂	mandlig bygningsarbejder medium til lys teint
+👷🏼♀	kvindelig bygningsarbejder medium til lys teint
+👷🏼♂	mandlig bygningsarbejder medium til lys teint
 👷🏽	bygningsarbejder medium teint
-👷🏽‍♀	kvindelig bygningsarbejder medium teint
-👷🏽‍♂	mandlig bygningsarbejder medium teint
+👷🏽♀	kvindelig bygningsarbejder medium teint
+👷🏽♂	mandlig bygningsarbejder medium teint
 👷🏾	bygningsarbejder medium til mørk teint
-👷🏾‍♀	kvindelig bygningsarbejder medium til mørk teint
-👷🏾‍♂	mandlig bygningsarbejder medium til mørk teint
+👷🏾♀	kvindelig bygningsarbejder medium til mørk teint
+👷🏾♂	mandlig bygningsarbejder medium til mørk teint
 👷🏿	bygningsarbejder mørk teint
-👷🏿‍♀	kvindelig bygningsarbejder mørk teint
-👷🏿‍♂	mandlig bygningsarbejder mørk teint
+👷🏿♀	kvindelig bygningsarbejder mørk teint
+👷🏿♂	mandlig bygningsarbejder mørk teint
 👸	prinsesse
 👸🏻	prinsesse lys teint
 👸🏼	prinsesse medium til lys teint
@@ -1890,41 +1890,41 @@ $textwords
 👿	sur lilla djævel
 💀	kranium
 💁	person vender håndfladen op
-💁‍♀	kvinde vender håndfladen op
-💁‍♂	mand vender håndfladen op
+💁♀	kvinde vender håndfladen op
+💁♂	mand vender håndfladen op
 💁🏻	person vender håndfladen op lys teint
-💁🏻‍♀	kvinde vender håndfladen op lys teint
-💁🏻‍♂	mand vender håndfladen op lys teint
+💁🏻♀	kvinde vender håndfladen op lys teint
+💁🏻♂	mand vender håndfladen op lys teint
 💁🏼	person vender håndfladen op medium til lys teint
-💁🏼‍♀	kvinde vender håndfladen op medium til lys teint
-💁🏼‍♂	mand vender håndfladen op medium til lys teint
+💁🏼♀	kvinde vender håndfladen op medium til lys teint
+💁🏼♂	mand vender håndfladen op medium til lys teint
 💁🏽	person vender håndfladen op medium teint
-💁🏽‍♀	kvinde vender håndfladen op medium teint
-💁🏽‍♂	mand vender håndfladen op medium teint
+💁🏽♀	kvinde vender håndfladen op medium teint
+💁🏽♂	mand vender håndfladen op medium teint
 💁🏾	person vender håndfladen op medium til mørk teint
-💁🏾‍♀	kvinde vender håndfladen op medium til mørk teint
-💁🏾‍♂	mand vender håndfladen op medium til mørk teint
+💁🏾♀	kvinde vender håndfladen op medium til mørk teint
+💁🏾♂	mand vender håndfladen op medium til mørk teint
 💁🏿	person vender håndfladen op mørk teint
-💁🏿‍♀	kvinde vender håndfladen op mørk teint
-💁🏿‍♂	mand vender håndfladen op mørk teint
+💁🏿♀	kvinde vender håndfladen op mørk teint
+💁🏿♂	mand vender håndfladen op mørk teint
 💂	garder
-💂‍♀	kvindelig garder
-💂‍♂	mandlig garder
+💂♀	kvindelig garder
+💂♂	mandlig garder
 💂🏻	garder lys teint
-💂🏻‍♀	kvindelig garder lys teint
-💂🏻‍♂	mandlig garder lys teint
+💂🏻♀	kvindelig garder lys teint
+💂🏻♂	mandlig garder lys teint
 💂🏼	garder medium til lys teint
-💂🏼‍♀	kvindelig garder medium til lys teint
-💂🏼‍♂	mandlig garder medium til lys teint
+💂🏼♀	kvindelig garder medium til lys teint
+💂🏼♂	mandlig garder medium til lys teint
 💂🏽	garder medium teint
-💂🏽‍♀	kvindelig garder medium teint
-💂🏽‍♂	mandlig garder medium teint
+💂🏽♀	kvindelig garder medium teint
+💂🏽♂	mandlig garder medium teint
 💂🏾	garder medium til mørk teint
-💂🏾‍♀	kvindelig garder medium til mørk teint
-💂🏾‍♂	mandlig garder medium til mørk teint
+💂🏾♀	kvindelig garder medium til mørk teint
+💂🏾♂	mandlig garder medium til mørk teint
 💂🏿	garder mørk teint
-💂🏿‍♀	kvindelig garder mørk teint
-💂🏿‍♂	mandlig garder mørk teint
+💂🏿♀	kvindelig garder mørk teint
+💂🏿♂	mandlig garder mørk teint
 💃	danser
 💃🏻	danser lys teint
 💃🏼	danser medium til lys teint
@@ -1939,41 +1939,41 @@ $textwords
 💅🏾	neglelak medium til mørk teint
 💅🏿	neglelak mørk teint
 💆	ansigtsmassage
-💆‍♀	kvinde får ansigtsmassage
-💆‍♂	mand får ansigtsmassage
+💆♀	kvinde får ansigtsmassage
+💆♂	mand får ansigtsmassage
 💆🏻	ansigtsmassage lys teint
-💆🏻‍♀	kvinde får ansigtsmassage lys teint
-💆🏻‍♂	mand får ansigtsmassage lys teint
+💆🏻♀	kvinde får ansigtsmassage lys teint
+💆🏻♂	mand får ansigtsmassage lys teint
 💆🏼	ansigtsmassage medium til lys teint
-💆🏼‍♀	kvinde får ansigtsmassage medium til lys teint
-💆🏼‍♂	mand får ansigtsmassage medium til lys teint
+💆🏼♀	kvinde får ansigtsmassage medium til lys teint
+💆🏼♂	mand får ansigtsmassage medium til lys teint
 💆🏽	ansigtsmassage medium teint
-💆🏽‍♀	kvinde får ansigtsmassage medium teint
-💆🏽‍♂	mand får ansigtsmassage medium teint
+💆🏽♀	kvinde får ansigtsmassage medium teint
+💆🏽♂	mand får ansigtsmassage medium teint
 💆🏾	ansigtsmassage medium til mørk teint
-💆🏾‍♀	kvinde får ansigtsmassage medium til mørk teint
-💆🏾‍♂	mand får ansigtsmassage medium til mørk teint
+💆🏾♀	kvinde får ansigtsmassage medium til mørk teint
+💆🏾♂	mand får ansigtsmassage medium til mørk teint
 💆🏿	ansigtsmassage mørk teint
-💆🏿‍♀	kvinde får ansigtsmassage mørk teint
-💆🏿‍♂	mand får ansigtsmassage mørk teint
+💆🏿♀	kvinde får ansigtsmassage mørk teint
+💆🏿♂	mand får ansigtsmassage mørk teint
 💇	bliver klippet
-💇‍♀	kvinde bliver klippet
-💇‍♂	mand bliver klippet
+💇♀	kvinde bliver klippet
+💇♂	mand bliver klippet
 💇🏻	bliver klippet lys teint
-💇🏻‍♀	kvinde bliver klippet lys teint
-💇🏻‍♂	mand bliver klippet lys teint
+💇🏻♀	kvinde bliver klippet lys teint
+💇🏻♂	mand bliver klippet lys teint
 💇🏼	bliver klippet medium til lys teint
-💇🏼‍♀	kvinde bliver klippet medium til lys teint
-💇🏼‍♂	mand bliver klippet medium til lys teint
+💇🏼♀	kvinde bliver klippet medium til lys teint
+💇🏼♂	mand bliver klippet medium til lys teint
 💇🏽	bliver klippet medium teint
-💇🏽‍♀	kvinde bliver klippet medium teint
-💇🏽‍♂	mand bliver klippet medium teint
+💇🏽♀	kvinde bliver klippet medium teint
+💇🏽♂	mand bliver klippet medium teint
 💇🏾	bliver klippet medium til mørk teint
-💇🏾‍♀	kvinde bliver klippet medium til mørk teint
-💇🏾‍♂	mand bliver klippet medium til mørk teint
+💇🏾♀	kvinde bliver klippet medium til mørk teint
+💇🏾♂	mand bliver klippet medium til mørk teint
 💇🏿	bliver klippet mørk teint
-💇🏿‍♀	kvinde bliver klippet mørk teint
-💇🏿‍♂	mand bliver klippet mørk teint
+💇🏿♀	kvinde bliver klippet mørk teint
+💇🏿♂	mand bliver klippet mørk teint
 💈	barber
 💉	sprøjte
 💊	pille
@@ -2209,23 +2209,23 @@ $textwords
 🕴🏾	svævende forretningsmand medium til mørk teint
 🕴🏿	svævende forretningsmand mørk teint
 🕵	detektiv
-🕵‍♀	kvindelig detektiv
-🕵‍♂	mandlig detektiv
+🕵♀	kvindelig detektiv
+🕵♂	mandlig detektiv
 🕵🏻	detektiv lys teint
-🕵🏻‍♀	kvindelig detektiv lys teint
-🕵🏻‍♂	mandlig detektiv lys teint
+🕵🏻♀	kvindelig detektiv lys teint
+🕵🏻♂	mandlig detektiv lys teint
 🕵🏼	detektiv medium til lys teint
-🕵🏼‍♀	kvindelig detektiv medium til lys teint
-🕵🏼‍♂	mandlig detektiv medium til lys teint
+🕵🏼♀	kvindelig detektiv medium til lys teint
+🕵🏼♂	mandlig detektiv medium til lys teint
 🕵🏽	detektiv medium teint
-🕵🏽‍♀	kvindelig detektiv medium teint
-🕵🏽‍♂	mandlig detektiv medium teint
+🕵🏽♀	kvindelig detektiv medium teint
+🕵🏽♂	mandlig detektiv medium teint
 🕵🏾	detektiv medium til mørk teint
-🕵🏾‍♀	kvindelig detektiv medium til mørk teint
-🕵🏾‍♂	mandlig detektiv medium til mørk teint
+🕵🏾♀	kvindelig detektiv medium til mørk teint
+🕵🏾♂	mandlig detektiv medium til mørk teint
 🕵🏿	detektiv mørk teint
-🕵🏿‍♀	kvindelig detektiv mørk teint
-🕵🏿‍♂	mandlig detektiv mørk teint
+🕵🏿♀	kvindelig detektiv mørk teint
+🕵🏿♂	mandlig detektiv mørk teint
 🕶	solbriller
 🕷	edderkop
 🕸	edderkoppespind
@@ -2332,7 +2332,7 @@ $textwords
 😬	sammenbidt ansigt
 😭	stortudende ansigt
 😮	ansigt med åben mund
-😮‍💨	udåndende ansigt
+😮💨	udåndende ansigt
 😯	tavst ansigt
 😰	ansigt med åben mund og koldsved
 😱	skrigende ansigt
@@ -2340,9 +2340,9 @@ $textwords
 😳	rødmende ansigt
 😴	sovende ansigt
 😵	svimmelt ansigt
-😵‍💫	ansigt med spiraløjne
+😵💫	ansigt med spiraløjne
 😶	ansigt uden mund
-😶‍🌫	ansigt i sky
+😶🌫	ansigt i sky
 😷	ansigt med mundbind
 😸	grinende kat
 😹	kat med glædestårer
@@ -2355,85 +2355,85 @@ $textwords
 🙀	overrasket kat
 🙁	lidt trist ansigt
 🙂	let smilende ansigt
-🙂‍↔	ryster på hovedet vandret
-🙂‍↕	ryster på hovedet lodret
+🙂↔	ryster på hovedet vandret
+🙂↕	ryster på hovedet lodret
 🙃	omvendt ansigt
 🙄	ansigt med rullende øjne
 🙅	signalerer nej
-🙅‍♀	kvinde signalerer nej
-🙅‍♂	mand signalerer nej
+🙅♀	kvinde signalerer nej
+🙅♂	mand signalerer nej
 🙅🏻	signalerer nej lys teint
-🙅🏻‍♀	kvinde signalerer nej lys teint
-🙅🏻‍♂	mand signalerer nej lys teint
+🙅🏻♀	kvinde signalerer nej lys teint
+🙅🏻♂	mand signalerer nej lys teint
 🙅🏼	signalerer nej medium til lys teint
-🙅🏼‍♀	kvinde signalerer nej medium til lys teint
-🙅🏼‍♂	mand signalerer nej medium til lys teint
+🙅🏼♀	kvinde signalerer nej medium til lys teint
+🙅🏼♂	mand signalerer nej medium til lys teint
 🙅🏽	signalerer nej medium teint
-🙅🏽‍♀	kvinde signalerer nej medium teint
-🙅🏽‍♂	mand signalerer nej medium teint
+🙅🏽♀	kvinde signalerer nej medium teint
+🙅🏽♂	mand signalerer nej medium teint
 🙅🏾	signalerer nej medium til mørk teint
-🙅🏾‍♀	kvinde signalerer nej medium til mørk teint
-🙅🏾‍♂	mand signalerer nej medium til mørk teint
+🙅🏾♀	kvinde signalerer nej medium til mørk teint
+🙅🏾♂	mand signalerer nej medium til mørk teint
 🙅🏿	signalerer nej mørk teint
-🙅🏿‍♀	kvinde signalerer nej mørk teint
-🙅🏿‍♂	mand signalerer nej mørk teint
+🙅🏿♀	kvinde signalerer nej mørk teint
+🙅🏿♂	mand signalerer nej mørk teint
 🙆	signalerer ok
-🙆‍♀	kvinde signalerer ok
-🙆‍♂	mand signalerer ok
+🙆♀	kvinde signalerer ok
+🙆♂	mand signalerer ok
 🙆🏻	signalerer ok lys teint
-🙆🏻‍♀	kvinde signalerer ok lys teint
-🙆🏻‍♂	mand signalerer ok lys teint
+🙆🏻♀	kvinde signalerer ok lys teint
+🙆🏻♂	mand signalerer ok lys teint
 🙆🏼	signalerer ok medium til lys teint
-🙆🏼‍♀	kvinde signalerer ok medium til lys teint
-🙆🏼‍♂	mand signalerer ok medium til lys teint
+🙆🏼♀	kvinde signalerer ok medium til lys teint
+🙆🏼♂	mand signalerer ok medium til lys teint
 🙆🏽	signalerer ok medium teint
-🙆🏽‍♀	kvinde signalerer ok medium teint
-🙆🏽‍♂	mand signalerer ok medium teint
+🙆🏽♀	kvinde signalerer ok medium teint
+🙆🏽♂	mand signalerer ok medium teint
 🙆🏾	signalerer ok medium til mørk teint
-🙆🏾‍♀	kvinde signalerer ok medium til mørk teint
-🙆🏾‍♂	mand signalerer ok medium til mørk teint
+🙆🏾♀	kvinde signalerer ok medium til mørk teint
+🙆🏾♂	mand signalerer ok medium til mørk teint
 🙆🏿	signalerer ok mørk teint
-🙆🏿‍♀	kvinde signalerer ok mørk teint
-🙆🏿‍♂	mand signalerer ok mørk teint
+🙆🏿♀	kvinde signalerer ok mørk teint
+🙆🏿♂	mand signalerer ok mørk teint
 🙇	person bukker dybt
-🙇‍♀	kvinde bukker dybt
-🙇‍♂	mand bukker dybt
+🙇♀	kvinde bukker dybt
+🙇♂	mand bukker dybt
 🙇🏻	person bukker dybt lys teint
-🙇🏻‍♀	kvinde bukker dybt lys teint
-🙇🏻‍♂	mand bukker dybt lys teint
+🙇🏻♀	kvinde bukker dybt lys teint
+🙇🏻♂	mand bukker dybt lys teint
 🙇🏼	person bukker dybt medium til lys teint
-🙇🏼‍♀	kvinde bukker dybt medium til lys teint
-🙇🏼‍♂	mand bukker dybt medium til lys teint
+🙇🏼♀	kvinde bukker dybt medium til lys teint
+🙇🏼♂	mand bukker dybt medium til lys teint
 🙇🏽	person bukker dybt medium teint
-🙇🏽‍♀	kvinde bukker dybt medium teint
-🙇🏽‍♂	mand bukker dybt medium teint
+🙇🏽♀	kvinde bukker dybt medium teint
+🙇🏽♂	mand bukker dybt medium teint
 🙇🏾	person bukker dybt medium til mørk teint
-🙇🏾‍♀	kvinde bukker dybt medium til mørk teint
-🙇🏾‍♂	mand bukker dybt medium til mørk teint
+🙇🏾♀	kvinde bukker dybt medium til mørk teint
+🙇🏾♂	mand bukker dybt medium til mørk teint
 🙇🏿	person bukker dybt mørk teint
-🙇🏿‍♀	kvinde bukker dybt mørk teint
-🙇🏿‍♂	mand bukker dybt mørk teint
+🙇🏿♀	kvinde bukker dybt mørk teint
+🙇🏿♂	mand bukker dybt mørk teint
 🙈	ikke se
 🙉	ikke høre
 🙊	ikke tale
 🙋	person med løftet hånd
-🙋‍♀	kvinde med løftet hånd
-🙋‍♂	mand med løftet hånd
+🙋♀	kvinde med løftet hånd
+🙋♂	mand med løftet hånd
 🙋🏻	person med løftet hånd lys teint
-🙋🏻‍♀	kvinde med løftet hånd lys teint
-🙋🏻‍♂	mand med løftet hånd lys teint
+🙋🏻♀	kvinde med løftet hånd lys teint
+🙋🏻♂	mand med løftet hånd lys teint
 🙋🏼	person med løftet hånd medium til lys teint
-🙋🏼‍♀	kvinde med løftet hånd medium til lys teint
-🙋🏼‍♂	mand med løftet hånd medium til lys teint
+🙋🏼♀	kvinde med løftet hånd medium til lys teint
+🙋🏼♂	mand med løftet hånd medium til lys teint
 🙋🏽	person med løftet hånd medium teint
-🙋🏽‍♀	kvinde med løftet hånd medium teint
-🙋🏽‍♂	mand med løftet hånd medium teint
+🙋🏽♀	kvinde med løftet hånd medium teint
+🙋🏽♂	mand med løftet hånd medium teint
 🙋🏾	person med løftet hånd medium til mørk teint
-🙋🏾‍♀	kvinde med løftet hånd medium til mørk teint
-🙋🏾‍♂	mand med løftet hånd medium til mørk teint
+🙋🏾♀	kvinde med løftet hånd medium til mørk teint
+🙋🏾♂	mand med løftet hånd medium til mørk teint
 🙋🏿	person med løftet hånd mørk teint
-🙋🏿‍♀	kvinde med løftet hånd mørk teint
-🙋🏿‍♂	mand med løftet hånd mørk teint
+🙋🏿♀	kvinde med løftet hånd mørk teint
+🙋🏿♂	mand med løftet hånd mørk teint
 🙌	løftede hænder
 🙌🏻	løftede hænder lys teint
 🙌🏼	løftede hænder medium til lys teint
@@ -2441,41 +2441,41 @@ $textwords
 🙌🏾	løftede hænder medium til mørk teint
 🙌🏿	løftede hænder mørk teint
 🙍	Utilfreds person
-🙍‍♀	Utilfreds kvinde
-🙍‍♂	Utilfreds mand
+🙍♀	Utilfreds kvinde
+🙍♂	Utilfreds mand
 🙍🏻	Utilfreds person lys teint
-🙍🏻‍♀	Utilfreds kvinde lys teint
-🙍🏻‍♂	Utilfreds mand lys teint
+🙍🏻♀	Utilfreds kvinde lys teint
+🙍🏻♂	Utilfreds mand lys teint
 🙍🏼	Utilfreds person medium til lys teint
-🙍🏼‍♀	Utilfreds kvinde medium til lys teint
-🙍🏼‍♂	Utilfreds mand medium til lys teint
+🙍🏼♀	Utilfreds kvinde medium til lys teint
+🙍🏼♂	Utilfreds mand medium til lys teint
 🙍🏽	Utilfreds person medium teint
-🙍🏽‍♀	Utilfreds kvinde medium teint
-🙍🏽‍♂	Utilfreds mand medium teint
+🙍🏽♀	Utilfreds kvinde medium teint
+🙍🏽♂	Utilfreds mand medium teint
 🙍🏾	Utilfreds person medium til mørk teint
-🙍🏾‍♀	Utilfreds kvinde medium til mørk teint
-🙍🏾‍♂	Utilfreds mand medium til mørk teint
+🙍🏾♀	Utilfreds kvinde medium til mørk teint
+🙍🏾♂	Utilfreds mand medium til mørk teint
 🙍🏿	Utilfreds person mørk teint
-🙍🏿‍♀	Utilfreds kvinde mørk teint
-🙍🏿‍♂	Utilfreds mand mørk teint
+🙍🏿♀	Utilfreds kvinde mørk teint
+🙍🏿♂	Utilfreds mand mørk teint
 🙎	surmulende person
-🙎‍♀	surmulende kvinde
-🙎‍♂	surmulende mand
+🙎♀	surmulende kvinde
+🙎♂	surmulende mand
 🙎🏻	surmulende person lys teint
-🙎🏻‍♀	surmulende kvinde lys teint
-🙎🏻‍♂	surmulende mand lys teint
+🙎🏻♀	surmulende kvinde lys teint
+🙎🏻♂	surmulende mand lys teint
 🙎🏼	surmulende person medium til lys teint
-🙎🏼‍♀	surmulende kvinde medium til lys teint
-🙎🏼‍♂	surmulende mand medium til lys teint
+🙎🏼♀	surmulende kvinde medium til lys teint
+🙎🏼♂	surmulende mand medium til lys teint
 🙎🏽	surmulende person medium teint
-🙎🏽‍♀	surmulende kvinde medium teint
-🙎🏽‍♂	surmulende mand medium teint
+🙎🏽♀	surmulende kvinde medium teint
+🙎🏽♂	surmulende mand medium teint
 🙎🏾	surmulende person medium til mørk teint
-🙎🏾‍♀	surmulende kvinde medium til mørk teint
-🙎🏾‍♂	surmulende mand medium til mørk teint
+🙎🏾♀	surmulende kvinde medium til mørk teint
+🙎🏾♂	surmulende mand medium til mørk teint
 🙎🏿	surmulende person mørk teint
-🙎🏿‍♀	surmulende kvinde mørk teint
-🙎🏿‍♂	surmulende mand mørk teint
+🙎🏿♀	surmulende kvinde mørk teint
+🙎🏿♂	surmulende mand mørk teint
 🙏	foldede hænder
 🙏🏻	foldede hænder lys teint
 🙏🏼	foldede hænder medium til lys teint
@@ -2518,23 +2518,23 @@ $textwords
 🚡	svævebane
 🚢	skib
 🚣	roer
-🚣‍♀	kvinde i robåd
-🚣‍♂	mand i robåd
+🚣♀	kvinde i robåd
+🚣♂	mand i robåd
 🚣🏻	roer lys teint
-🚣🏻‍♀	kvinde i robåd lys teint
-🚣🏻‍♂	mand i robåd lys teint
+🚣🏻♀	kvinde i robåd lys teint
+🚣🏻♂	mand i robåd lys teint
 🚣🏼	roer medium til lys teint
-🚣🏼‍♀	kvinde i robåd medium til lys teint
-🚣🏼‍♂	mand i robåd medium til lys teint
+🚣🏼♀	kvinde i robåd medium til lys teint
+🚣🏼♂	mand i robåd medium til lys teint
 🚣🏽	roer medium teint
-🚣🏽‍♀	kvinde i robåd medium teint
-🚣🏽‍♂	mand i robåd medium teint
+🚣🏽♀	kvinde i robåd medium teint
+🚣🏽♂	mand i robåd medium teint
 🚣🏾	roer medium til mørk teint
-🚣🏾‍♀	kvinde i robåd medium til mørk teint
-🚣🏾‍♂	mand i robåd medium til mørk teint
+🚣🏾♀	kvinde i robåd medium til mørk teint
+🚣🏾♂	mand i robåd medium til mørk teint
 🚣🏿	roer mørk teint
-🚣🏿‍♀	kvinde i robåd mørk teint
-🚣🏿‍♂	mand i robåd mørk teint
+🚣🏿♀	kvinde i robåd mørk teint
+🚣🏿♂	mand i robåd mørk teint
 🚤	speedbåd
 🚥	liggende trafiklys
 🚦	trafiklys
@@ -2552,77 +2552,77 @@ $textwords
 🚲	cykel
 🚳	cykler forbudt
 🚴	cyklist
-🚴‍♀	kvindelig cyklist
-🚴‍♂	mandlig cyklist
+🚴♀	kvindelig cyklist
+🚴♂	mandlig cyklist
 🚴🏻	cyklist lys teint
-🚴🏻‍♀	kvindelig cyklist lys teint
-🚴🏻‍♂	mandlig cyklist lys teint
+🚴🏻♀	kvindelig cyklist lys teint
+🚴🏻♂	mandlig cyklist lys teint
 🚴🏼	cyklist medium til lys teint
-🚴🏼‍♀	kvindelig cyklist medium til lys teint
-🚴🏼‍♂	mandlig cyklist medium til lys teint
+🚴🏼♀	kvindelig cyklist medium til lys teint
+🚴🏼♂	mandlig cyklist medium til lys teint
 🚴🏽	cyklist medium teint
-🚴🏽‍♀	kvindelig cyklist medium teint
-🚴🏽‍♂	mandlig cyklist medium teint
+🚴🏽♀	kvindelig cyklist medium teint
+🚴🏽♂	mandlig cyklist medium teint
 🚴🏾	cyklist medium til mørk teint
-🚴🏾‍♀	kvindelig cyklist medium til mørk teint
-🚴🏾‍♂	mandlig cyklist medium til mørk teint
+🚴🏾♀	kvindelig cyklist medium til mørk teint
+🚴🏾♂	mandlig cyklist medium til mørk teint
 🚴🏿	cyklist mørk teint
-🚴🏿‍♀	kvindelig cyklist mørk teint
-🚴🏿‍♂	mandlig cyklist mørk teint
+🚴🏿♀	kvindelig cyklist mørk teint
+🚴🏿♂	mandlig cyklist mørk teint
 🚵	mountainbikerytter
-🚵‍♀	kvinde på mountainbike
-🚵‍♂	mand på mountainbike
+🚵♀	kvinde på mountainbike
+🚵♂	mand på mountainbike
 🚵🏻	mountainbikerytter lys teint
-🚵🏻‍♀	kvinde på mountainbike lys teint
-🚵🏻‍♂	mand på mountainbike lys teint
+🚵🏻♀	kvinde på mountainbike lys teint
+🚵🏻♂	mand på mountainbike lys teint
 🚵🏼	mountainbikerytter medium til lys teint
-🚵🏼‍♀	kvinde på mountainbike medium til lys teint
-🚵🏼‍♂	mand på mountainbike medium til lys teint
+🚵🏼♀	kvinde på mountainbike medium til lys teint
+🚵🏼♂	mand på mountainbike medium til lys teint
 🚵🏽	mountainbikerytter medium teint
-🚵🏽‍♀	kvinde på mountainbike medium teint
-🚵🏽‍♂	mand på mountainbike medium teint
+🚵🏽♀	kvinde på mountainbike medium teint
+🚵🏽♂	mand på mountainbike medium teint
 🚵🏾	mountainbikerytter medium til mørk teint
-🚵🏾‍♀	kvinde på mountainbike medium til mørk teint
-🚵🏾‍♂	mand på mountainbike medium til mørk teint
+🚵🏾♀	kvinde på mountainbike medium til mørk teint
+🚵🏾♂	mand på mountainbike medium til mørk teint
 🚵🏿	mountainbikerytter mørk teint
-🚵🏿‍♀	kvinde på mountainbike mørk teint
-🚵🏿‍♂	mand på mountainbike mørk teint
+🚵🏿♀	kvinde på mountainbike mørk teint
+🚵🏿♂	mand på mountainbike mørk teint
 🚶	fodgænger
-🚶‍➡	fodgænger mod højre
-🚶‍♀	kvinde går
-🚶‍♀‍➡	kvinde går mod højre
-🚶‍♂	mand går
-🚶‍♂‍➡	mand går mod højre
+🚶➡	fodgænger mod højre
+🚶♀	kvinde går
+🚶♀➡	kvinde går mod højre
+🚶♂	mand går
+🚶♂➡	mand går mod højre
 🚶🏻	fodgænger lys teint
-🚶🏻‍➡	fodgænger lys teint og mod højre
-🚶🏻‍♀	kvinde går lys teint
-🚶🏻‍♀‍➡	kvinde går lys teint og mod højre
-🚶🏻‍♂	mand går lys teint
-🚶🏻‍♂‍➡	mand går lys teint og mod højre
+🚶🏻➡	fodgænger lys teint og mod højre
+🚶🏻♀	kvinde går lys teint
+🚶🏻♀➡	kvinde går lys teint og mod højre
+🚶🏻♂	mand går lys teint
+🚶🏻♂➡	mand går lys teint og mod højre
 🚶🏼	fodgænger medium til lys teint
-🚶🏼‍➡	fodgænger medium til lys teint og mod højre
-🚶🏼‍♀	kvinde går medium til lys teint
-🚶🏼‍♀‍➡	kvinde går medium til lys teint og mod højre
-🚶🏼‍♂	mand går medium til lys teint
-🚶🏼‍♂‍➡	mand går medium til lys teint og mod højre
+🚶🏼➡	fodgænger medium til lys teint og mod højre
+🚶🏼♀	kvinde går medium til lys teint
+🚶🏼♀➡	kvinde går medium til lys teint og mod højre
+🚶🏼♂	mand går medium til lys teint
+🚶🏼♂➡	mand går medium til lys teint og mod højre
 🚶🏽	fodgænger medium teint
-🚶🏽‍➡	fodgænger medium teint og mod højre
-🚶🏽‍♀	kvinde går medium teint
-🚶🏽‍♀‍➡	kvinde går medium teint og mod højre
-🚶🏽‍♂	mand går medium teint
-🚶🏽‍♂‍➡	mand går medium teint og mod højre
+🚶🏽➡	fodgænger medium teint og mod højre
+🚶🏽♀	kvinde går medium teint
+🚶🏽♀➡	kvinde går medium teint og mod højre
+🚶🏽♂	mand går medium teint
+🚶🏽♂➡	mand går medium teint og mod højre
 🚶🏾	fodgænger medium til mørk teint
-🚶🏾‍➡	fodgænger medium til mørk teint og mod højre
-🚶🏾‍♀	kvinde går medium til mørk teint
-🚶🏾‍♀‍➡	kvinde går medium til mørk teint og mod højre
-🚶🏾‍♂	mand går medium til mørk teint
-🚶🏾‍♂‍➡	mand går medium til mørk teint og mod højre
+🚶🏾➡	fodgænger medium til mørk teint og mod højre
+🚶🏾♀	kvinde går medium til mørk teint
+🚶🏾♀➡	kvinde går medium til mørk teint og mod højre
+🚶🏾♂	mand går medium til mørk teint
+🚶🏾♂➡	mand går medium til mørk teint og mod højre
 🚶🏿	fodgænger mørk teint
-🚶🏿‍➡	fodgænger mørk teint og mod højre
-🚶🏿‍♀	kvinde går mørk teint
-🚶🏿‍♀‍➡	kvinde går mørk teint og mod højre
-🚶🏿‍♂	mand går mørk teint
-🚶🏿‍♂‍➡	mand går mørk teint og mod højre
+🚶🏿➡	fodgænger mørk teint og mod højre
+🚶🏿♀	kvinde går mørk teint
+🚶🏿♀➡	kvinde går mørk teint og mod højre
+🚶🏿♂	mand går mørk teint
+🚶🏿♂➡	mand går mørk teint og mod højre
 🚷	ingen fodgængere
 🚸	børn krydser vej
 🚹	herretoilet
@@ -2775,23 +2775,23 @@ $textwords
 🤤	savlende ansigt
 🤥	løgneransigt
 🤦	slå sig for panden
-🤦‍♀	kvinde slår sig for panden
-🤦‍♂	mand slår sig for panden
+🤦♀	kvinde slår sig for panden
+🤦♂	mand slår sig for panden
 🤦🏻	slå sig for panden lys teint
-🤦🏻‍♀	kvinde slår sig for panden lys teint
-🤦🏻‍♂	mand slår sig for panden lys teint
+🤦🏻♀	kvinde slår sig for panden lys teint
+🤦🏻♂	mand slår sig for panden lys teint
 🤦🏼	slå sig for panden medium til lys teint
-🤦🏼‍♀	kvinde slår sig for panden medium til lys teint
-🤦🏼‍♂	mand slår sig for panden medium til lys teint
+🤦🏼♀	kvinde slår sig for panden medium til lys teint
+🤦🏼♂	mand slår sig for panden medium til lys teint
 🤦🏽	slå sig for panden medium teint
-🤦🏽‍♀	kvinde slår sig for panden medium teint
-🤦🏽‍♂	mand slår sig for panden medium teint
+🤦🏽♀	kvinde slår sig for panden medium teint
+🤦🏽♂	mand slår sig for panden medium teint
 🤦🏾	slå sig for panden medium til mørk teint
-🤦🏾‍♀	kvinde slår sig for panden medium til mørk teint
-🤦🏾‍♂	mand slår sig for panden medium til mørk teint
+🤦🏾♀	kvinde slår sig for panden medium til mørk teint
+🤦🏾♂	mand slår sig for panden medium til mørk teint
 🤦🏿	slå sig for panden mørk teint
-🤦🏿‍♀	kvinde slår sig for panden mørk teint
-🤦🏿‍♂	mand slår sig for panden mørk teint
+🤦🏿♀	kvinde slår sig for panden mørk teint
+🤦🏿♂	mand slår sig for panden mørk teint
 🤧	nysende ansigt
 🤨	ansigt med løftet øjenbryn
 🤩	benovet
@@ -2832,23 +2832,23 @@ $textwords
 🤴🏾	prins medium til mørk teint
 🤴🏿	prins mørk teint
 🤵	person i smoking
-🤵‍♀	kvinde i smoking
-🤵‍♂	mand i smoking
+🤵♀	kvinde i smoking
+🤵♂	mand i smoking
 🤵🏻	person i smoking lys teint
-🤵🏻‍♀	kvinde i smoking lys teint
-🤵🏻‍♂	mand i smoking lys teint
+🤵🏻♀	kvinde i smoking lys teint
+🤵🏻♂	mand i smoking lys teint
 🤵🏼	person i smoking medium til lys teint
-🤵🏼‍♀	kvinde i smoking medium til lys teint
-🤵🏼‍♂	mand i smoking medium til lys teint
+🤵🏼♀	kvinde i smoking medium til lys teint
+🤵🏼♂	mand i smoking medium til lys teint
 🤵🏽	person i smoking medium teint
-🤵🏽‍♀	kvinde i smoking medium teint
-🤵🏽‍♂	mand i smoking medium teint
+🤵🏽♀	kvinde i smoking medium teint
+🤵🏽♂	mand i smoking medium teint
 🤵🏾	person i smoking medium til mørk teint
-🤵🏾‍♀	kvinde i smoking medium til mørk teint
-🤵🏾‍♂	mand i smoking medium til mørk teint
+🤵🏾♀	kvinde i smoking medium til mørk teint
+🤵🏾♂	mand i smoking medium til mørk teint
 🤵🏿	person i smoking mørk teint
-🤵🏿‍♀	kvinde i smoking mørk teint
-🤵🏿‍♂	mand i smoking mørk teint
+🤵🏿♀	kvinde i smoking mørk teint
+🤵🏿♂	mand i smoking mørk teint
 🤶	julemandens kone
 🤶🏻	julemandens kone lys teint
 🤶🏼	julemandens kone medium til lys teint
@@ -2856,114 +2856,114 @@ $textwords
 🤶🏾	julemandens kone medium til mørk teint
 🤶🏿	julemandens kone mørk teint
 🤷	trækker på skuldrene
-🤷‍♀	kvinde trækker på skuldrene
-🤷‍♂	mand trækker på skuldrene
+🤷♀	kvinde trækker på skuldrene
+🤷♂	mand trækker på skuldrene
 🤷🏻	trækker på skuldrene lys teint
-🤷🏻‍♀	kvinde trækker på skuldrene lys teint
-🤷🏻‍♂	mand trækker på skuldrene lys teint
+🤷🏻♀	kvinde trækker på skuldrene lys teint
+🤷🏻♂	mand trækker på skuldrene lys teint
 🤷🏼	trækker på skuldrene medium til lys teint
-🤷🏼‍♀	kvinde trækker på skuldrene medium til lys teint
-🤷🏼‍♂	mand trækker på skuldrene medium til lys teint
+🤷🏼♀	kvinde trækker på skuldrene medium til lys teint
+🤷🏼♂	mand trækker på skuldrene medium til lys teint
 🤷🏽	trækker på skuldrene medium teint
-🤷🏽‍♀	kvinde trækker på skuldrene medium teint
-🤷🏽‍♂	mand trækker på skuldrene medium teint
+🤷🏽♀	kvinde trækker på skuldrene medium teint
+🤷🏽♂	mand trækker på skuldrene medium teint
 🤷🏾	trækker på skuldrene medium til mørk teint
-🤷🏾‍♀	kvinde trækker på skuldrene medium til mørk teint
-🤷🏾‍♂	mand trækker på skuldrene medium til mørk teint
+🤷🏾♀	kvinde trækker på skuldrene medium til mørk teint
+🤷🏾♂	mand trækker på skuldrene medium til mørk teint
 🤷🏿	trækker på skuldrene mørk teint
-🤷🏿‍♀	kvinde trækker på skuldrene mørk teint
-🤷🏿‍♂	mand trækker på skuldrene mørk teint
+🤷🏿♀	kvinde trækker på skuldrene mørk teint
+🤷🏿♂	mand trækker på skuldrene mørk teint
 🤸	person slår vejrmølle
-🤸‍♀	kvinde slår vejrmøller
-🤸‍♂	mand slår vejrmøller
+🤸♀	kvinde slår vejrmøller
+🤸♂	mand slår vejrmøller
 🤸🏻	person slår vejrmølle lys teint
-🤸🏻‍♀	kvinde slår vejrmøller lys teint
-🤸🏻‍♂	mand slår vejrmøller lys teint
+🤸🏻♀	kvinde slår vejrmøller lys teint
+🤸🏻♂	mand slår vejrmøller lys teint
 🤸🏼	person slår vejrmølle medium til lys teint
-🤸🏼‍♀	kvinde slår vejrmøller medium til lys teint
-🤸🏼‍♂	mand slår vejrmøller medium til lys teint
+🤸🏼♀	kvinde slår vejrmøller medium til lys teint
+🤸🏼♂	mand slår vejrmøller medium til lys teint
 🤸🏽	person slår vejrmølle medium teint
-🤸🏽‍♀	kvinde slår vejrmøller medium teint
-🤸🏽‍♂	mand slår vejrmøller medium teint
+🤸🏽♀	kvinde slår vejrmøller medium teint
+🤸🏽♂	mand slår vejrmøller medium teint
 🤸🏾	person slår vejrmølle medium til mørk teint
-🤸🏾‍♀	kvinde slår vejrmøller medium til mørk teint
-🤸🏾‍♂	mand slår vejrmøller medium til mørk teint
+🤸🏾♀	kvinde slår vejrmøller medium til mørk teint
+🤸🏾♂	mand slår vejrmøller medium til mørk teint
 🤸🏿	person slår vejrmølle mørk teint
-🤸🏿‍♀	kvinde slår vejrmøller mørk teint
-🤸🏿‍♂	mand slår vejrmøller mørk teint
+🤸🏿♀	kvinde slår vejrmøller mørk teint
+🤸🏿♂	mand slår vejrmøller mørk teint
 🤹	jonglør
-🤹‍♀	kvindelig jonglør
-🤹‍♂	mandlig jonglør
+🤹♀	kvindelig jonglør
+🤹♂	mandlig jonglør
 🤹🏻	jonglør lys teint
-🤹🏻‍♀	kvindelig jonglør lys teint
-🤹🏻‍♂	mandlig jonglør lys teint
+🤹🏻♀	kvindelig jonglør lys teint
+🤹🏻♂	mandlig jonglør lys teint
 🤹🏼	jonglør medium til lys teint
-🤹🏼‍♀	kvindelig jonglør medium til lys teint
-🤹🏼‍♂	mandlig jonglør medium til lys teint
+🤹🏼♀	kvindelig jonglør medium til lys teint
+🤹🏼♂	mandlig jonglør medium til lys teint
 🤹🏽	jonglør medium teint
-🤹🏽‍♀	kvindelig jonglør medium teint
-🤹🏽‍♂	mandlig jonglør medium teint
+🤹🏽♀	kvindelig jonglør medium teint
+🤹🏽♂	mandlig jonglør medium teint
 🤹🏾	jonglør medium til mørk teint
-🤹🏾‍♀	kvindelig jonglør medium til mørk teint
-🤹🏾‍♂	mandlig jonglør medium til mørk teint
+🤹🏾♀	kvindelig jonglør medium til mørk teint
+🤹🏾♂	mandlig jonglør medium til mørk teint
 🤹🏿	jonglør mørk teint
-🤹🏿‍♀	kvindelig jonglør mørk teint
-🤹🏿‍♂	mandlig jonglør mørk teint
+🤹🏿♀	kvindelig jonglør mørk teint
+🤹🏿♂	mandlig jonglør mørk teint
 🤺	fægter
 🤼	brydere
-🤼‍♀	kvindelige brydere
-🤼‍♂	mandlige brydere
+🤼♀	kvindelige brydere
+🤼♂	mandlige brydere
 🤼🏻	brydere lys teint
-🤼🏻‍♀	kvindelige brydere lys teint
-🤼🏻‍♂	mandlige brydere lys teint
+🤼🏻♀	kvindelige brydere lys teint
+🤼🏻♂	mandlige brydere lys teint
 🤼🏼	brydere medium til lys teint
-🤼🏼‍♀	kvindelige brydere medium til lys teint
-🤼🏼‍♂	mandlige brydere medium til lys teint
+🤼🏼♀	kvindelige brydere medium til lys teint
+🤼🏼♂	mandlige brydere medium til lys teint
 🤼🏽	brydere medium teint
-🤼🏽‍♀	kvindelige brydere medium teint
-🤼🏽‍♂	mandlige brydere medium teint
+🤼🏽♀	kvindelige brydere medium teint
+🤼🏽♂	mandlige brydere medium teint
 🤼🏾	brydere medium til mørk teint
-🤼🏾‍♀	kvindelige brydere medium til mørk teint
-🤼🏾‍♂	mandlige brydere medium til mørk teint
+🤼🏾♀	kvindelige brydere medium til mørk teint
+🤼🏾♂	mandlige brydere medium til mørk teint
 🤼🏿	brydere mørk teint
-🤼🏿‍♀	kvindelige brydere mørk teint
-🤼🏿‍♂	mandlige brydere mørk teint
+🤼🏿♀	kvindelige brydere mørk teint
+🤼🏿♂	mandlige brydere mørk teint
 🤽	vandpolospiller
-🤽‍♀	kvindelig vandpolospiller
-🤽‍♂	mandlig vandpolospiller
+🤽♀	kvindelig vandpolospiller
+🤽♂	mandlig vandpolospiller
 🤽🏻	vandpolospiller lys teint
-🤽🏻‍♀	kvindelig vandpolospiller lys teint
-🤽🏻‍♂	mandlig vandpolospiller lys teint
+🤽🏻♀	kvindelig vandpolospiller lys teint
+🤽🏻♂	mandlig vandpolospiller lys teint
 🤽🏼	vandpolospiller medium til lys teint
-🤽🏼‍♀	kvindelig vandpolospiller medium til lys teint
-🤽🏼‍♂	mandlig vandpolospiller medium til lys teint
+🤽🏼♀	kvindelig vandpolospiller medium til lys teint
+🤽🏼♂	mandlig vandpolospiller medium til lys teint
 🤽🏽	vandpolospiller medium teint
-🤽🏽‍♀	kvindelig vandpolospiller medium teint
-🤽🏽‍♂	mandlig vandpolospiller medium teint
+🤽🏽♀	kvindelig vandpolospiller medium teint
+🤽🏽♂	mandlig vandpolospiller medium teint
 🤽🏾	vandpolospiller medium til mørk teint
-🤽🏾‍♀	kvindelig vandpolospiller medium til mørk teint
-🤽🏾‍♂	mandlig vandpolospiller medium til mørk teint
+🤽🏾♀	kvindelig vandpolospiller medium til mørk teint
+🤽🏾♂	mandlig vandpolospiller medium til mørk teint
 🤽🏿	vandpolospiller mørk teint
-🤽🏿‍♀	kvindelig vandpolospiller mørk teint
-🤽🏿‍♂	mandlig vandpolospiller mørk teint
+🤽🏿♀	kvindelig vandpolospiller mørk teint
+🤽🏿♂	mandlig vandpolospiller mørk teint
 🤾	håndboldspiller
-🤾‍♀	kvindelig håndboldspiller
-🤾‍♂	mandlig håndboldspiller
+🤾♀	kvindelig håndboldspiller
+🤾♂	mandlig håndboldspiller
 🤾🏻	håndboldspiller lys teint
-🤾🏻‍♀	kvindelig håndboldspiller lys teint
-🤾🏻‍♂	mandlig håndboldspiller lys teint
+🤾🏻♀	kvindelig håndboldspiller lys teint
+🤾🏻♂	mandlig håndboldspiller lys teint
 🤾🏼	håndboldspiller medium til lys teint
-🤾🏼‍♀	kvindelig håndboldspiller medium til lys teint
-🤾🏼‍♂	mandlig håndboldspiller medium til lys teint
+🤾🏼♀	kvindelig håndboldspiller medium til lys teint
+🤾🏼♂	mandlig håndboldspiller medium til lys teint
 🤾🏽	håndboldspiller medium teint
-🤾🏽‍♀	kvindelig håndboldspiller medium teint
-🤾🏽‍♂	mandlig håndboldspiller medium teint
+🤾🏽♀	kvindelig håndboldspiller medium teint
+🤾🏽♂	mandlig håndboldspiller medium teint
 🤾🏾	håndboldspiller medium til mørk teint
-🤾🏾‍♀	kvindelig håndboldspiller medium til mørk teint
-🤾🏾‍♂	mandlig håndboldspiller medium til mørk teint
+🤾🏾♀	kvindelig håndboldspiller medium til mørk teint
+🤾🏾♂	mandlig håndboldspiller medium til mørk teint
 🤾🏿	håndboldspiller mørk teint
-🤾🏿‍♀	kvindelig håndboldspiller mørk teint
-🤾🏿‍♂	mandlig håndboldspiller mørk teint
+🤾🏿♀	kvindelig håndboldspiller mørk teint
+🤾🏿♂	mandlig håndboldspiller mørk teint
 🤿	dykkermaske
 🥀	vissen blomst
 🥁	tromme
@@ -3100,41 +3100,41 @@ $textwords
 🦶🏿	fod mørk teint
 🦷	tand
 🦸	superhelt
-🦸‍♀	kvindelig superhelt
-🦸‍♂	mandlig superhelt
+🦸♀	kvindelig superhelt
+🦸♂	mandlig superhelt
 🦸🏻	superhelt lys teint
-🦸🏻‍♀	kvindelig superhelt lys teint
-🦸🏻‍♂	mandlig superhelt lys teint
+🦸🏻♀	kvindelig superhelt lys teint
+🦸🏻♂	mandlig superhelt lys teint
 🦸🏼	superhelt medium til lys teint
-🦸🏼‍♀	kvindelig superhelt medium til lys teint
-🦸🏼‍♂	mandlig superhelt medium til lys teint
+🦸🏼♀	kvindelig superhelt medium til lys teint
+🦸🏼♂	mandlig superhelt medium til lys teint
 🦸🏽	superhelt medium teint
-🦸🏽‍♀	kvindelig superhelt medium teint
-🦸🏽‍♂	mandlig superhelt medium teint
+🦸🏽♀	kvindelig superhelt medium teint
+🦸🏽♂	mandlig superhelt medium teint
 🦸🏾	superhelt medium til mørk teint
-🦸🏾‍♀	kvindelig superhelt medium til mørk teint
-🦸🏾‍♂	mandlig superhelt medium til mørk teint
+🦸🏾♀	kvindelig superhelt medium til mørk teint
+🦸🏾♂	mandlig superhelt medium til mørk teint
 🦸🏿	superhelt mørk teint
-🦸🏿‍♀	kvindelig superhelt mørk teint
-🦸🏿‍♂	mandlig superhelt mørk teint
+🦸🏿♀	kvindelig superhelt mørk teint
+🦸🏿♂	mandlig superhelt mørk teint
 🦹	superskurk
-🦹‍♀	kvindelig superskurk
-🦹‍♂	mandlig superskurk
+🦹♀	kvindelig superskurk
+🦹♂	mandlig superskurk
 🦹🏻	superskurk lys teint
-🦹🏻‍♀	kvindelig superskurk lys teint
-🦹🏻‍♂	mandlig superskurk lys teint
+🦹🏻♀	kvindelig superskurk lys teint
+🦹🏻♂	mandlig superskurk lys teint
 🦹🏼	superskurk medium til lys teint
-🦹🏼‍♀	kvindelig superskurk medium til lys teint
-🦹🏼‍♂	mandlig superskurk medium til lys teint
+🦹🏼♀	kvindelig superskurk medium til lys teint
+🦹🏼♂	mandlig superskurk medium til lys teint
 🦹🏽	superskurk medium teint
-🦹🏽‍♀	kvindelig superskurk medium teint
-🦹🏽‍♂	mandlig superskurk medium teint
+🦹🏽♀	kvindelig superskurk medium teint
+🦹🏽♂	mandlig superskurk medium teint
 🦹🏾	superskurk medium til mørk teint
-🦹🏾‍♀	kvindelig superskurk medium til mørk teint
-🦹🏾‍♂	mandlig superskurk medium til mørk teint
+🦹🏾♀	kvindelig superskurk medium til mørk teint
+🦹🏾♂	mandlig superskurk medium til mørk teint
 🦹🏿	superskurk mørk teint
-🦹🏿‍♀	kvindelig superskurk mørk teint
-🦹🏿‍♂	mandlig superskurk mørk teint
+🦹🏿♀	kvindelig superskurk mørk teint
+🦹🏿♂	mandlig superskurk mørk teint
 🦺	sikkerhedsvest
 🦻	øre med høreapparat
 🦻🏻	øre med høreapparat lys teint
@@ -3160,368 +3160,368 @@ $textwords
 🧋	bubble tea
 🧌	trold
 🧍	stående person
-🧍‍♀	stående kvinde
-🧍‍♂	stående mand
+🧍♀	stående kvinde
+🧍♂	stående mand
 🧍🏻	stående person lys teint
-🧍🏻‍♀	stående kvinde lys teint
-🧍🏻‍♂	stående mand lys teint
+🧍🏻♀	stående kvinde lys teint
+🧍🏻♂	stående mand lys teint
 🧍🏼	stående person medium til lys teint
-🧍🏼‍♀	stående kvinde medium til lys teint
-🧍🏼‍♂	stående mand medium til lys teint
+🧍🏼♀	stående kvinde medium til lys teint
+🧍🏼♂	stående mand medium til lys teint
 🧍🏽	stående person medium teint
-🧍🏽‍♀	stående kvinde medium teint
-🧍🏽‍♂	stående mand medium teint
+🧍🏽♀	stående kvinde medium teint
+🧍🏽♂	stående mand medium teint
 🧍🏾	stående person medium til mørk teint
-🧍🏾‍♀	stående kvinde medium til mørk teint
-🧍🏾‍♂	stående mand medium til mørk teint
+🧍🏾♀	stående kvinde medium til mørk teint
+🧍🏾♂	stående mand medium til mørk teint
 🧍🏿	stående person mørk teint
-🧍🏿‍♀	stående kvinde mørk teint
-🧍🏿‍♂	stående mand mørk teint
+🧍🏿♀	stående kvinde mørk teint
+🧍🏿♂	stående mand mørk teint
 🧎	knælende person
-🧎‍➡	knælende person mod højre
-🧎‍♀	knælende kvinde
-🧎‍♀‍➡	knælende kvinde mod højre
-🧎‍♂	knælende mand
-🧎‍♂‍➡	knælende mand mod højre
+🧎➡	knælende person mod højre
+🧎♀	knælende kvinde
+🧎♀➡	knælende kvinde mod højre
+🧎♂	knælende mand
+🧎♂➡	knælende mand mod højre
 🧎🏻	knælende person lys teint
-🧎🏻‍➡	knælende person lys teint og mod højre
-🧎🏻‍♀	knælende kvinde lys teint
-🧎🏻‍♀‍➡	knælende kvinde lys teint og mod højre
-🧎🏻‍♂	knælende mand lys teint
-🧎🏻‍♂‍➡	knælende mand lys teint og mod højre
+🧎🏻➡	knælende person lys teint og mod højre
+🧎🏻♀	knælende kvinde lys teint
+🧎🏻♀➡	knælende kvinde lys teint og mod højre
+🧎🏻♂	knælende mand lys teint
+🧎🏻♂➡	knælende mand lys teint og mod højre
 🧎🏼	knælende person medium til lys teint
-🧎🏼‍➡	knælende person medium til lys teint og mod højre
-🧎🏼‍♀	knælende kvinde medium til lys teint
-🧎🏼‍♀‍➡	knælende kvinde medium til lys teint og mod højre
-🧎🏼‍♂	knælende mand medium til lys teint
-🧎🏼‍♂‍➡	knælende mand medium til lys teint og mod højre
+🧎🏼➡	knælende person medium til lys teint og mod højre
+🧎🏼♀	knælende kvinde medium til lys teint
+🧎🏼♀➡	knælende kvinde medium til lys teint og mod højre
+🧎🏼♂	knælende mand medium til lys teint
+🧎🏼♂➡	knælende mand medium til lys teint og mod højre
 🧎🏽	knælende person medium teint
-🧎🏽‍➡	knælende person medium teint og mod højre
-🧎🏽‍♀	knælende kvinde medium teint
-🧎🏽‍♀‍➡	knælende kvinde medium teint og mod højre
-🧎🏽‍♂	knælende mand medium teint
-🧎🏽‍♂‍➡	knælende mand medium teint og mod højre
+🧎🏽➡	knælende person medium teint og mod højre
+🧎🏽♀	knælende kvinde medium teint
+🧎🏽♀➡	knælende kvinde medium teint og mod højre
+🧎🏽♂	knælende mand medium teint
+🧎🏽♂➡	knælende mand medium teint og mod højre
 🧎🏾	knælende person medium til mørk teint
-🧎🏾‍➡	knælende person medium til mørk teint og mod højre
-🧎🏾‍♀	knælende kvinde medium til mørk teint
-🧎🏾‍♀‍➡	knælende kvinde medium til mørk teint og mod højre
-🧎🏾‍♂	knælende mand medium til mørk teint
-🧎🏾‍♂‍➡	knælende mand medium til mørk teint og mod højre
+🧎🏾➡	knælende person medium til mørk teint og mod højre
+🧎🏾♀	knælende kvinde medium til mørk teint
+🧎🏾♀➡	knælende kvinde medium til mørk teint og mod højre
+🧎🏾♂	knælende mand medium til mørk teint
+🧎🏾♂➡	knælende mand medium til mørk teint og mod højre
 🧎🏿	knælende person mørk teint
-🧎🏿‍➡	knælende person mørk teint og mod højre
-🧎🏿‍♀	knælende kvinde mørk teint
-🧎🏿‍♀‍➡	knælende kvinde mørk teint og mod højre
-🧎🏿‍♂	knælende mand mørk teint
-🧎🏿‍♂‍➡	knælende mand mørk teint og mod højre
+🧎🏿➡	knælende person mørk teint og mod højre
+🧎🏿♀	knælende kvinde mørk teint
+🧎🏿♀➡	knælende kvinde mørk teint og mod højre
+🧎🏿♂	knælende mand mørk teint
+🧎🏿♂➡	knælende mand mørk teint og mod højre
 🧏	døv person
-🧏‍♀	døv kvinde
-🧏‍♂	døv mand
+🧏♀	døv kvinde
+🧏♂	døv mand
 🧏🏻	døv person lys teint
-🧏🏻‍♀	døv kvinde lys teint
-🧏🏻‍♂	døv mand lys teint
+🧏🏻♀	døv kvinde lys teint
+🧏🏻♂	døv mand lys teint
 🧏🏼	døv person medium til lys teint
-🧏🏼‍♀	døv kvinde medium til lys teint
-🧏🏼‍♂	døv mand medium til lys teint
+🧏🏼♀	døv kvinde medium til lys teint
+🧏🏼♂	døv mand medium til lys teint
 🧏🏽	døv person medium teint
-🧏🏽‍♀	døv kvinde medium teint
-🧏🏽‍♂	døv mand medium teint
+🧏🏽♀	døv kvinde medium teint
+🧏🏽♂	døv mand medium teint
 🧏🏾	døv person medium til mørk teint
-🧏🏾‍♀	døv kvinde medium til mørk teint
-🧏🏾‍♂	døv mand medium til mørk teint
+🧏🏾♀	døv kvinde medium til mørk teint
+🧏🏾♂	døv mand medium til mørk teint
 🧏🏿	døv person mørk teint
-🧏🏿‍♀	døv kvinde mørk teint
-🧏🏿‍♂	døv mand mørk teint
+🧏🏿♀	døv kvinde mørk teint
+🧏🏿♂	døv mand mørk teint
 🧐	ansigt med monokel
 🧑	voksen
-🧑‍✈	pilot
-🧑‍⚕	sundhedspersonale
-🧑‍⚖	dommer
-🧑‍🌾	bonde
-🧑‍🍳	kok
-🧑‍🍼	person der mader baby
-🧑‍🎄	julenisse
-🧑‍🎓	studerende
-🧑‍🎤	sanger
-🧑‍🎨	kunstner
-🧑‍🏫	lærer
-🧑‍🏭	fabriksarbejder
+🧑✈	pilot
+🧑⚕	sundhedspersonale
+🧑⚖	dommer
+🧑🌾	bonde
+🧑🍳	kok
+🧑🍼	person der mader baby
+🧑🎄	julenisse
+🧑🎓	studerende
+🧑🎤	sanger
+🧑🎨	kunstner
+🧑🏫	lærer
+🧑🏭	fabriksarbejder
 🧑🏻	voksen lys teint
-🧑🏻‍✈	pilot lys teint
-🧑🏻‍❤‍💋‍🧑🏼	kys voksen voksen lys teint og medium til lys teint
-🧑🏻‍❤‍💋‍🧑🏽	kys voksen voksen lys teint og medium teint
-🧑🏻‍❤‍💋‍🧑🏾	kys voksen voksen lys teint og medium til mørk teint
-🧑🏻‍❤‍💋‍🧑🏿	kys voksen voksen lys teint og mørk teint
-🧑🏻‍❤‍🧑🏼	par med hjerte voksen voksen lys teint og medium til lys teint
-🧑🏻‍❤‍🧑🏽	par med hjerte voksen voksen lys teint og medium teint
-🧑🏻‍❤‍🧑🏾	par med hjerte voksen voksen lys teint og medium til mørk teint
-🧑🏻‍❤‍🧑🏿	par med hjerte voksen voksen lys teint og mørk teint
-🧑🏻‍⚕	sundhedspersonale lys teint
-🧑🏻‍⚖	dommer lys teint
-🧑🏻‍🌾	bonde lys teint
-🧑🏻‍🍳	kok lys teint
-🧑🏻‍🍼	person der mader baby lys teint
-🧑🏻‍🎄	julenisse lys teint
-🧑🏻‍🎓	studerende lys teint
-🧑🏻‍🎤	sanger lys teint
-🧑🏻‍🎨	kunstner lys teint
-🧑🏻‍🏫	lærer lys teint
-🧑🏻‍🏭	fabriksarbejder lys teint
-🧑🏻‍🐰‍🧑🏼	personer med kaninører lys teint og medium til lys teint
-🧑🏻‍🐰‍🧑🏽	personer med kaninører lys teint og medium teint
-🧑🏻‍🐰‍🧑🏾	personer med kaninører lys teint og medium til mørk teint
-🧑🏻‍🐰‍🧑🏿	personer med kaninører lys teint og mørk teint
-🧑🏻‍💻	it-medarbejder lys teint
-🧑🏻‍💼	kontoransat lys teint
-🧑🏻‍🔧	mekaniker lys teint
-🧑🏻‍🔬	forsker lys teint
-🧑🏻‍🚀	astronaut lys teint
-🧑🏻‍🚒	brandfolk lys teint
-🧑🏻‍🤝‍🧑🏻	personer hånd i hånd lys teint
-🧑🏻‍🤝‍🧑🏼	personer hånd i hånd lys teint og medium til lys teint
-🧑🏻‍🤝‍🧑🏽	personer hånd i hånd lys teint og medium teint
-🧑🏻‍🤝‍🧑🏾	personer hånd i hånd lys teint og medium til mørk teint
-🧑🏻‍🤝‍🧑🏿	personer hånd i hånd lys teint og mørk teint
-🧑🏻‍🦯	person med blindestok lys teint
-🧑🏻‍🦯‍➡	person med blindestok lys teint og mod højre
-🧑🏻‍🦰	voksen lys teint og rødt hår
-🧑🏻‍🦱	voksen lys teint og krøllet hår
-🧑🏻‍🦲	voksen lys teint og skaldet
-🧑🏻‍🦳	voksen lys teint og hvidt hår
-🧑🏻‍🦼	person i elkørestol lys teint
-🧑🏻‍🦼‍➡	person i elkørestol lys teint og mod højre
-🧑🏻‍🦽	person i manuel kørestol lys teint
-🧑🏻‍🦽‍➡	person i manuel kørestol lys teint og mod højre
-🧑🏻‍🩰	balletdanser lys teint
-🧑🏻‍🫯‍🧑🏼	brydere lys teint og medium til lys teint
-🧑🏻‍🫯‍🧑🏽	brydere lys teint og medium teint
-🧑🏻‍🫯‍🧑🏾	brydere lys teint og medium til mørk teint
-🧑🏻‍🫯‍🧑🏿	brydere lys teint og mørk teint
+🧑🏻✈	pilot lys teint
+🧑🏻❤💋🧑🏼	kys voksen voksen lys teint og medium til lys teint
+🧑🏻❤💋🧑🏽	kys voksen voksen lys teint og medium teint
+🧑🏻❤💋🧑🏾	kys voksen voksen lys teint og medium til mørk teint
+🧑🏻❤💋🧑🏿	kys voksen voksen lys teint og mørk teint
+🧑🏻❤🧑🏼	par med hjerte voksen voksen lys teint og medium til lys teint
+🧑🏻❤🧑🏽	par med hjerte voksen voksen lys teint og medium teint
+🧑🏻❤🧑🏾	par med hjerte voksen voksen lys teint og medium til mørk teint
+🧑🏻❤🧑🏿	par med hjerte voksen voksen lys teint og mørk teint
+🧑🏻⚕	sundhedspersonale lys teint
+🧑🏻⚖	dommer lys teint
+🧑🏻🌾	bonde lys teint
+🧑🏻🍳	kok lys teint
+🧑🏻🍼	person der mader baby lys teint
+🧑🏻🎄	julenisse lys teint
+🧑🏻🎓	studerende lys teint
+🧑🏻🎤	sanger lys teint
+🧑🏻🎨	kunstner lys teint
+🧑🏻🏫	lærer lys teint
+🧑🏻🏭	fabriksarbejder lys teint
+🧑🏻🐰🧑🏼	personer med kaninører lys teint og medium til lys teint
+🧑🏻🐰🧑🏽	personer med kaninører lys teint og medium teint
+🧑🏻🐰🧑🏾	personer med kaninører lys teint og medium til mørk teint
+🧑🏻🐰🧑🏿	personer med kaninører lys teint og mørk teint
+🧑🏻💻	it-medarbejder lys teint
+🧑🏻💼	kontoransat lys teint
+🧑🏻🔧	mekaniker lys teint
+🧑🏻🔬	forsker lys teint
+🧑🏻🚀	astronaut lys teint
+🧑🏻🚒	brandfolk lys teint
+🧑🏻🤝🧑🏻	personer hånd i hånd lys teint
+🧑🏻🤝🧑🏼	personer hånd i hånd lys teint og medium til lys teint
+🧑🏻🤝🧑🏽	personer hånd i hånd lys teint og medium teint
+🧑🏻🤝🧑🏾	personer hånd i hånd lys teint og medium til mørk teint
+🧑🏻🤝🧑🏿	personer hånd i hånd lys teint og mørk teint
+🧑🏻🦯	person med blindestok lys teint
+🧑🏻🦯➡	person med blindestok lys teint og mod højre
+🧑🏻🦰	voksen lys teint og rødt hår
+🧑🏻🦱	voksen lys teint og krøllet hår
+🧑🏻🦲	voksen lys teint og skaldet
+🧑🏻🦳	voksen lys teint og hvidt hår
+🧑🏻🦼	person i elkørestol lys teint
+🧑🏻🦼➡	person i elkørestol lys teint og mod højre
+🧑🏻🦽	person i manuel kørestol lys teint
+🧑🏻🦽➡	person i manuel kørestol lys teint og mod højre
+🧑🏻🩰	balletdanser lys teint
+🧑🏻🫯🧑🏼	brydere lys teint og medium til lys teint
+🧑🏻🫯🧑🏽	brydere lys teint og medium teint
+🧑🏻🫯🧑🏾	brydere lys teint og medium til mørk teint
+🧑🏻🫯🧑🏿	brydere lys teint og mørk teint
 🧑🏼	voksen medium til lys teint
-🧑🏼‍✈	pilot medium til lys teint
-🧑🏼‍❤‍💋‍🧑🏻	kys voksen voksen medium til lys teint og lys teint
-🧑🏼‍❤‍💋‍🧑🏽	kys voksen voksen medium til lys teint og medium teint
-🧑🏼‍❤‍💋‍🧑🏾	kys voksen voksen medium til lys teint og medium til mørk teint
-🧑🏼‍❤‍💋‍🧑🏿	kys voksen voksen medium til lys teint og mørk teint
-🧑🏼‍❤‍🧑🏻	par med hjerte voksen voksen medium til lys teint og lys teint
-🧑🏼‍❤‍🧑🏽	par med hjerte voksen voksen medium til lys teint og medium teint
-🧑🏼‍❤‍🧑🏾	par med hjerte voksen voksen medium til lys teint og medium til mørk teint
-🧑🏼‍❤‍🧑🏿	par med hjerte voksen voksen medium til lys teint og mørk teint
-🧑🏼‍⚕	sundhedspersonale medium til lys teint
-🧑🏼‍⚖	dommer medium til lys teint
-🧑🏼‍🌾	bonde medium til lys teint
-🧑🏼‍🍳	kok medium til lys teint
-🧑🏼‍🍼	person der mader baby medium til lys teint
-🧑🏼‍🎄	julenisse medium til lys teint
-🧑🏼‍🎓	studerende medium til lys teint
-🧑🏼‍🎤	sanger medium til lys teint
-🧑🏼‍🎨	kunstner medium til lys teint
-🧑🏼‍🏫	lærer medium til lys teint
-🧑🏼‍🏭	fabriksarbejder medium til lys teint
-🧑🏼‍🐰‍🧑🏻	personer med kaninører medium til lys teint og lys teint
-🧑🏼‍🐰‍🧑🏽	personer med kaninører medium til lys teint og medium teint
-🧑🏼‍🐰‍🧑🏾	personer med kaninører medium til lys teint og medium til mørk teint
-🧑🏼‍🐰‍🧑🏿	personer med kaninører medium til lys teint og mørk teint
-🧑🏼‍💻	it-medarbejder medium til lys teint
-🧑🏼‍💼	kontoransat medium til lys teint
-🧑🏼‍🔧	mekaniker medium til lys teint
-🧑🏼‍🔬	forsker medium til lys teint
-🧑🏼‍🚀	astronaut medium til lys teint
-🧑🏼‍🚒	brandfolk medium til lys teint
-🧑🏼‍🤝‍🧑🏻	personer hånd i hånd medium til lys teint og lys teint
-🧑🏼‍🤝‍🧑🏼	personer hånd i hånd medium til lys teint
-🧑🏼‍🤝‍🧑🏽	personer hånd i hånd medium til lys teint og medium teint
-🧑🏼‍🤝‍🧑🏾	personer hånd i hånd medium til lys teint og medium til mørk teint
-🧑🏼‍🤝‍🧑🏿	personer hånd i hånd medium til lys teint og mørk teint
-🧑🏼‍🦯	person med blindestok medium til lys teint
-🧑🏼‍🦯‍➡	person med blindestok medium til lys teint og mod højre
-🧑🏼‍🦰	voksen medium til lys teint og rødt hår
-🧑🏼‍🦱	voksen medium til lys teint og krøllet hår
-🧑🏼‍🦲	voksen medium til lys teint og skaldet
-🧑🏼‍🦳	voksen medium til lys teint og hvidt hår
-🧑🏼‍🦼	person i elkørestol medium til lys teint
-🧑🏼‍🦼‍➡	person i elkørestol medium til lys teint og mod højre
-🧑🏼‍🦽	person i manuel kørestol medium til lys teint
-🧑🏼‍🦽‍➡	person i manuel kørestol medium til lys teint og mod højre
-🧑🏼‍🩰	balletdanser medium til lys teint
-🧑🏼‍🫯‍🧑🏻	brydere medium til lys teint og lys teint
-🧑🏼‍🫯‍🧑🏽	brydere medium til lys teint og medium teint
-🧑🏼‍🫯‍🧑🏾	brydere medium til lys teint og medium til mørk teint
-🧑🏼‍🫯‍🧑🏿	brydere medium til lys teint og mørk teint
+🧑🏼✈	pilot medium til lys teint
+🧑🏼❤💋🧑🏻	kys voksen voksen medium til lys teint og lys teint
+🧑🏼❤💋🧑🏽	kys voksen voksen medium til lys teint og medium teint
+🧑🏼❤💋🧑🏾	kys voksen voksen medium til lys teint og medium til mørk teint
+🧑🏼❤💋🧑🏿	kys voksen voksen medium til lys teint og mørk teint
+🧑🏼❤🧑🏻	par med hjerte voksen voksen medium til lys teint og lys teint
+🧑🏼❤🧑🏽	par med hjerte voksen voksen medium til lys teint og medium teint
+🧑🏼❤🧑🏾	par med hjerte voksen voksen medium til lys teint og medium til mørk teint
+🧑🏼❤🧑🏿	par med hjerte voksen voksen medium til lys teint og mørk teint
+🧑🏼⚕	sundhedspersonale medium til lys teint
+🧑🏼⚖	dommer medium til lys teint
+🧑🏼🌾	bonde medium til lys teint
+🧑🏼🍳	kok medium til lys teint
+🧑🏼🍼	person der mader baby medium til lys teint
+🧑🏼🎄	julenisse medium til lys teint
+🧑🏼🎓	studerende medium til lys teint
+🧑🏼🎤	sanger medium til lys teint
+🧑🏼🎨	kunstner medium til lys teint
+🧑🏼🏫	lærer medium til lys teint
+🧑🏼🏭	fabriksarbejder medium til lys teint
+🧑🏼🐰🧑🏻	personer med kaninører medium til lys teint og lys teint
+🧑🏼🐰🧑🏽	personer med kaninører medium til lys teint og medium teint
+🧑🏼🐰🧑🏾	personer med kaninører medium til lys teint og medium til mørk teint
+🧑🏼🐰🧑🏿	personer med kaninører medium til lys teint og mørk teint
+🧑🏼💻	it-medarbejder medium til lys teint
+🧑🏼💼	kontoransat medium til lys teint
+🧑🏼🔧	mekaniker medium til lys teint
+🧑🏼🔬	forsker medium til lys teint
+🧑🏼🚀	astronaut medium til lys teint
+🧑🏼🚒	brandfolk medium til lys teint
+🧑🏼🤝🧑🏻	personer hånd i hånd medium til lys teint og lys teint
+🧑🏼🤝🧑🏼	personer hånd i hånd medium til lys teint
+🧑🏼🤝🧑🏽	personer hånd i hånd medium til lys teint og medium teint
+🧑🏼🤝🧑🏾	personer hånd i hånd medium til lys teint og medium til mørk teint
+🧑🏼🤝🧑🏿	personer hånd i hånd medium til lys teint og mørk teint
+🧑🏼🦯	person med blindestok medium til lys teint
+🧑🏼🦯➡	person med blindestok medium til lys teint og mod højre
+🧑🏼🦰	voksen medium til lys teint og rødt hår
+🧑🏼🦱	voksen medium til lys teint og krøllet hår
+🧑🏼🦲	voksen medium til lys teint og skaldet
+🧑🏼🦳	voksen medium til lys teint og hvidt hår
+🧑🏼🦼	person i elkørestol medium til lys teint
+🧑🏼🦼➡	person i elkørestol medium til lys teint og mod højre
+🧑🏼🦽	person i manuel kørestol medium til lys teint
+🧑🏼🦽➡	person i manuel kørestol medium til lys teint og mod højre
+🧑🏼🩰	balletdanser medium til lys teint
+🧑🏼🫯🧑🏻	brydere medium til lys teint og lys teint
+🧑🏼🫯🧑🏽	brydere medium til lys teint og medium teint
+🧑🏼🫯🧑🏾	brydere medium til lys teint og medium til mørk teint
+🧑🏼🫯🧑🏿	brydere medium til lys teint og mørk teint
 🧑🏽	voksen medium teint
-🧑🏽‍✈	pilot medium teint
-🧑🏽‍❤‍💋‍🧑🏻	kys voksen voksen medium teint og lys teint
-🧑🏽‍❤‍💋‍🧑🏼	kys voksen voksen medium teint og medium til lys teint
-🧑🏽‍❤‍💋‍🧑🏾	kys voksen voksen medium teint og medium til mørk teint
-🧑🏽‍❤‍💋‍🧑🏿	kys voksen voksen medium teint og mørk teint
-🧑🏽‍❤‍🧑🏻	par med hjerte voksen voksen medium teint og lys teint
-🧑🏽‍❤‍🧑🏼	par med hjerte voksen voksen medium teint og medium til lys teint
-🧑🏽‍❤‍🧑🏾	par med hjerte voksen voksen medium teint og medium til mørk teint
-🧑🏽‍❤‍🧑🏿	par med hjerte voksen voksen medium teint og mørk teint
-🧑🏽‍⚕	sundhedspersonale medium teint
-🧑🏽‍⚖	dommer medium teint
-🧑🏽‍🌾	bonde medium teint
-🧑🏽‍🍳	kok medium teint
-🧑🏽‍🍼	person der mader baby medium teint
-🧑🏽‍🎄	julenisse medium teint
-🧑🏽‍🎓	studerende medium teint
-🧑🏽‍🎤	sanger medium teint
-🧑🏽‍🎨	kunstner medium teint
-🧑🏽‍🏫	lærer medium teint
-🧑🏽‍🏭	fabriksarbejder medium teint
-🧑🏽‍🐰‍🧑🏻	personer med kaninører medium teint og lys teint
-🧑🏽‍🐰‍🧑🏼	personer med kaninører medium teint og medium til lys teint
-🧑🏽‍🐰‍🧑🏾	personer med kaninører medium teint og medium til mørk teint
-🧑🏽‍🐰‍🧑🏿	personer med kaninører medium teint og mørk teint
-🧑🏽‍💻	it-medarbejder medium teint
-🧑🏽‍💼	kontoransat medium teint
-🧑🏽‍🔧	mekaniker medium teint
-🧑🏽‍🔬	forsker medium teint
-🧑🏽‍🚀	astronaut medium teint
-🧑🏽‍🚒	brandfolk medium teint
-🧑🏽‍🤝‍🧑🏻	personer hånd i hånd medium teint og lys teint
-🧑🏽‍🤝‍🧑🏼	personer hånd i hånd medium teint og medium til lys teint
-🧑🏽‍🤝‍🧑🏽	personer hånd i hånd medium teint
-🧑🏽‍🤝‍🧑🏾	personer hånd i hånd medium teint og medium til mørk teint
-🧑🏽‍🤝‍🧑🏿	personer hånd i hånd medium teint og mørk teint
-🧑🏽‍🦯	person med blindestok medium teint
-🧑🏽‍🦯‍➡	person med blindestok medium teint og mod højre
-🧑🏽‍🦰	voksen medium teint og rødt hår
-🧑🏽‍🦱	voksen medium teint og krøllet hår
-🧑🏽‍🦲	voksen medium teint og skaldet
-🧑🏽‍🦳	voksen medium teint og hvidt hår
-🧑🏽‍🦼	person i elkørestol medium teint
-🧑🏽‍🦼‍➡	person i elkørestol medium teint og mod højre
-🧑🏽‍🦽	person i manuel kørestol medium teint
-🧑🏽‍🦽‍➡	person i manuel kørestol medium teint og mod højre
-🧑🏽‍🩰	balletdanser medium teint
-🧑🏽‍🫯‍🧑🏻	brydere medium teint og lys teint
-🧑🏽‍🫯‍🧑🏼	brydere medium teint og medium til lys teint
-🧑🏽‍🫯‍🧑🏾	brydere medium teint og medium til mørk teint
-🧑🏽‍🫯‍🧑🏿	brydere medium teint og mørk teint
+🧑🏽✈	pilot medium teint
+🧑🏽❤💋🧑🏻	kys voksen voksen medium teint og lys teint
+🧑🏽❤💋🧑🏼	kys voksen voksen medium teint og medium til lys teint
+🧑🏽❤💋🧑🏾	kys voksen voksen medium teint og medium til mørk teint
+🧑🏽❤💋🧑🏿	kys voksen voksen medium teint og mørk teint
+🧑🏽❤🧑🏻	par med hjerte voksen voksen medium teint og lys teint
+🧑🏽❤🧑🏼	par med hjerte voksen voksen medium teint og medium til lys teint
+🧑🏽❤🧑🏾	par med hjerte voksen voksen medium teint og medium til mørk teint
+🧑🏽❤🧑🏿	par med hjerte voksen voksen medium teint og mørk teint
+🧑🏽⚕	sundhedspersonale medium teint
+🧑🏽⚖	dommer medium teint
+🧑🏽🌾	bonde medium teint
+🧑🏽🍳	kok medium teint
+🧑🏽🍼	person der mader baby medium teint
+🧑🏽🎄	julenisse medium teint
+🧑🏽🎓	studerende medium teint
+🧑🏽🎤	sanger medium teint
+🧑🏽🎨	kunstner medium teint
+🧑🏽🏫	lærer medium teint
+🧑🏽🏭	fabriksarbejder medium teint
+🧑🏽🐰🧑🏻	personer med kaninører medium teint og lys teint
+🧑🏽🐰🧑🏼	personer med kaninører medium teint og medium til lys teint
+🧑🏽🐰🧑🏾	personer med kaninører medium teint og medium til mørk teint
+🧑🏽🐰🧑🏿	personer med kaninører medium teint og mørk teint
+🧑🏽💻	it-medarbejder medium teint
+🧑🏽💼	kontoransat medium teint
+🧑🏽🔧	mekaniker medium teint
+🧑🏽🔬	forsker medium teint
+🧑🏽🚀	astronaut medium teint
+🧑🏽🚒	brandfolk medium teint
+🧑🏽🤝🧑🏻	personer hånd i hånd medium teint og lys teint
+🧑🏽🤝🧑🏼	personer hånd i hånd medium teint og medium til lys teint
+🧑🏽🤝🧑🏽	personer hånd i hånd medium teint
+🧑🏽🤝🧑🏾	personer hånd i hånd medium teint og medium til mørk teint
+🧑🏽🤝🧑🏿	personer hånd i hånd medium teint og mørk teint
+🧑🏽🦯	person med blindestok medium teint
+🧑🏽🦯➡	person med blindestok medium teint og mod højre
+🧑🏽🦰	voksen medium teint og rødt hår
+🧑🏽🦱	voksen medium teint og krøllet hår
+🧑🏽🦲	voksen medium teint og skaldet
+🧑🏽🦳	voksen medium teint og hvidt hår
+🧑🏽🦼	person i elkørestol medium teint
+🧑🏽🦼➡	person i elkørestol medium teint og mod højre
+🧑🏽🦽	person i manuel kørestol medium teint
+🧑🏽🦽➡	person i manuel kørestol medium teint og mod højre
+🧑🏽🩰	balletdanser medium teint
+🧑🏽🫯🧑🏻	brydere medium teint og lys teint
+🧑🏽🫯🧑🏼	brydere medium teint og medium til lys teint
+🧑🏽🫯🧑🏾	brydere medium teint og medium til mørk teint
+🧑🏽🫯🧑🏿	brydere medium teint og mørk teint
 🧑🏾	voksen medium til mørk teint
-🧑🏾‍✈	pilot medium til mørk teint
-🧑🏾‍❤‍💋‍🧑🏻	kys voksen voksen medium til mørk teint og lys teint
-🧑🏾‍❤‍💋‍🧑🏼	kys voksen voksen medium til mørk teint og medium til lys teint
-🧑🏾‍❤‍💋‍🧑🏽	kys voksen voksen medium til mørk teint og medium teint
-🧑🏾‍❤‍💋‍🧑🏿	kys voksen voksen medium til mørk teint og mørk teint
-🧑🏾‍❤‍🧑🏻	par med hjerte voksen voksen medium til mørk teint og lys teint
-🧑🏾‍❤‍🧑🏼	par med hjerte voksen voksen medium til mørk teint og medium til lys teint
-🧑🏾‍❤‍🧑🏽	par med hjerte voksen voksen medium til mørk teint og medium teint
-🧑🏾‍❤‍🧑🏿	par med hjerte voksen voksen medium til mørk teint og mørk teint
-🧑🏾‍⚕	sundhedspersonale medium til mørk teint
-🧑🏾‍⚖	dommer medium til mørk teint
-🧑🏾‍🌾	bonde medium til mørk teint
-🧑🏾‍🍳	kok medium til mørk teint
-🧑🏾‍🍼	person der mader baby medium til mørk teint
-🧑🏾‍🎄	julenisse medium til mørk teint
-🧑🏾‍🎓	studerende medium til mørk teint
-🧑🏾‍🎤	sanger medium til mørk teint
-🧑🏾‍🎨	kunstner medium til mørk teint
-🧑🏾‍🏫	lærer medium til mørk teint
-🧑🏾‍🏭	fabriksarbejder medium til mørk teint
-🧑🏾‍🐰‍🧑🏻	personer med kaninører medium til mørk teint og lys teint
-🧑🏾‍🐰‍🧑🏼	personer med kaninører medium til mørk teint og medium til lys teint
-🧑🏾‍🐰‍🧑🏽	personer med kaninører medium til mørk teint og medium teint
-🧑🏾‍🐰‍🧑🏿	personer med kaninører medium til mørk teint og mørk teint
-🧑🏾‍💻	it-medarbejder medium til mørk teint
-🧑🏾‍💼	kontoransat medium til mørk teint
-🧑🏾‍🔧	mekaniker medium til mørk teint
-🧑🏾‍🔬	forsker medium til mørk teint
-🧑🏾‍🚀	astronaut medium til mørk teint
-🧑🏾‍🚒	brandfolk medium til mørk teint
-🧑🏾‍🤝‍🧑🏻	personer hånd i hånd medium til mørk teint og lys teint
-🧑🏾‍🤝‍🧑🏼	personer hånd i hånd medium til mørk teint og medium til lys teint
-🧑🏾‍🤝‍🧑🏽	personer hånd i hånd medium til mørk teint og medium teint
-🧑🏾‍🤝‍🧑🏾	personer hånd i hånd medium til mørk teint
-🧑🏾‍🤝‍🧑🏿	personer hånd i hånd medium til mørk teint og mørk teint
-🧑🏾‍🦯	person med blindestok medium til mørk teint
-🧑🏾‍🦯‍➡	person med blindestok medium til mørk teint og mod højre
-🧑🏾‍🦰	voksen medium til mørk teint og rødt hår
-🧑🏾‍🦱	voksen medium til mørk teint og krøllet hår
-🧑🏾‍🦲	voksen medium til mørk teint og skaldet
-🧑🏾‍🦳	voksen medium til mørk teint og hvidt hår
-🧑🏾‍🦼	person i elkørestol medium til mørk teint
-🧑🏾‍🦼‍➡	person i elkørestol medium til mørk teint og mod højre
-🧑🏾‍🦽	person i manuel kørestol medium til mørk teint
-🧑🏾‍🦽‍➡	person i manuel kørestol medium til mørk teint og mod højre
-🧑🏾‍🩰	balletdanser medium til mørk teint
-🧑🏾‍🫯‍🧑🏻	brydere medium til mørk teint og lys teint
-🧑🏾‍🫯‍🧑🏼	brydere medium til mørk teint og medium til lys teint
-🧑🏾‍🫯‍🧑🏽	brydere medium til mørk teint og medium teint
-🧑🏾‍🫯‍🧑🏿	brydere medium til mørk teint og mørk teint
+🧑🏾✈	pilot medium til mørk teint
+🧑🏾❤💋🧑🏻	kys voksen voksen medium til mørk teint og lys teint
+🧑🏾❤💋🧑🏼	kys voksen voksen medium til mørk teint og medium til lys teint
+🧑🏾❤💋🧑🏽	kys voksen voksen medium til mørk teint og medium teint
+🧑🏾❤💋🧑🏿	kys voksen voksen medium til mørk teint og mørk teint
+🧑🏾❤🧑🏻	par med hjerte voksen voksen medium til mørk teint og lys teint
+🧑🏾❤🧑🏼	par med hjerte voksen voksen medium til mørk teint og medium til lys teint
+🧑🏾❤🧑🏽	par med hjerte voksen voksen medium til mørk teint og medium teint
+🧑🏾❤🧑🏿	par med hjerte voksen voksen medium til mørk teint og mørk teint
+🧑🏾⚕	sundhedspersonale medium til mørk teint
+🧑🏾⚖	dommer medium til mørk teint
+🧑🏾🌾	bonde medium til mørk teint
+🧑🏾🍳	kok medium til mørk teint
+🧑🏾🍼	person der mader baby medium til mørk teint
+🧑🏾🎄	julenisse medium til mørk teint
+🧑🏾🎓	studerende medium til mørk teint
+🧑🏾🎤	sanger medium til mørk teint
+🧑🏾🎨	kunstner medium til mørk teint
+🧑🏾🏫	lærer medium til mørk teint
+🧑🏾🏭	fabriksarbejder medium til mørk teint
+🧑🏾🐰🧑🏻	personer med kaninører medium til mørk teint og lys teint
+🧑🏾🐰🧑🏼	personer med kaninører medium til mørk teint og medium til lys teint
+🧑🏾🐰🧑🏽	personer med kaninører medium til mørk teint og medium teint
+🧑🏾🐰🧑🏿	personer med kaninører medium til mørk teint og mørk teint
+🧑🏾💻	it-medarbejder medium til mørk teint
+🧑🏾💼	kontoransat medium til mørk teint
+🧑🏾🔧	mekaniker medium til mørk teint
+🧑🏾🔬	forsker medium til mørk teint
+🧑🏾🚀	astronaut medium til mørk teint
+🧑🏾🚒	brandfolk medium til mørk teint
+🧑🏾🤝🧑🏻	personer hånd i hånd medium til mørk teint og lys teint
+🧑🏾🤝🧑🏼	personer hånd i hånd medium til mørk teint og medium til lys teint
+🧑🏾🤝🧑🏽	personer hånd i hånd medium til mørk teint og medium teint
+🧑🏾🤝🧑🏾	personer hånd i hånd medium til mørk teint
+🧑🏾🤝🧑🏿	personer hånd i hånd medium til mørk teint og mørk teint
+🧑🏾🦯	person med blindestok medium til mørk teint
+🧑🏾🦯➡	person med blindestok medium til mørk teint og mod højre
+🧑🏾🦰	voksen medium til mørk teint og rødt hår
+🧑🏾🦱	voksen medium til mørk teint og krøllet hår
+🧑🏾🦲	voksen medium til mørk teint og skaldet
+🧑🏾🦳	voksen medium til mørk teint og hvidt hår
+🧑🏾🦼	person i elkørestol medium til mørk teint
+🧑🏾🦼➡	person i elkørestol medium til mørk teint og mod højre
+🧑🏾🦽	person i manuel kørestol medium til mørk teint
+🧑🏾🦽➡	person i manuel kørestol medium til mørk teint og mod højre
+🧑🏾🩰	balletdanser medium til mørk teint
+🧑🏾🫯🧑🏻	brydere medium til mørk teint og lys teint
+🧑🏾🫯🧑🏼	brydere medium til mørk teint og medium til lys teint
+🧑🏾🫯🧑🏽	brydere medium til mørk teint og medium teint
+🧑🏾🫯🧑🏿	brydere medium til mørk teint og mørk teint
 🧑🏿	voksen mørk teint
-🧑🏿‍✈	pilot mørk teint
-🧑🏿‍❤‍💋‍🧑🏻	kys voksen voksen mørk teint og lys teint
-🧑🏿‍❤‍💋‍🧑🏼	kys voksen voksen mørk teint og medium til lys teint
-🧑🏿‍❤‍💋‍🧑🏽	kys voksen voksen mørk teint og medium teint
-🧑🏿‍❤‍💋‍🧑🏾	kys voksen voksen mørk teint og medium til mørk teint
-🧑🏿‍❤‍🧑🏻	par med hjerte voksen voksen mørk teint og lys teint
-🧑🏿‍❤‍🧑🏼	par med hjerte voksen voksen mørk teint og medium til lys teint
-🧑🏿‍❤‍🧑🏽	par med hjerte voksen voksen mørk teint og medium teint
-🧑🏿‍❤‍🧑🏾	par med hjerte voksen voksen mørk teint og medium til mørk teint
-🧑🏿‍⚕	sundhedspersonale mørk teint
-🧑🏿‍⚖	dommer mørk teint
-🧑🏿‍🌾	bonde mørk teint
-🧑🏿‍🍳	kok mørk teint
-🧑🏿‍🍼	person der mader baby mørk teint
-🧑🏿‍🎄	julenisse mørk teint
-🧑🏿‍🎓	studerende mørk teint
-🧑🏿‍🎤	sanger mørk teint
-🧑🏿‍🎨	kunstner mørk teint
-🧑🏿‍🏫	lærer mørk teint
-🧑🏿‍🏭	fabriksarbejder mørk teint
-🧑🏿‍🐰‍🧑🏻	personer med kaninører mørk teint og lys teint
-🧑🏿‍🐰‍🧑🏼	personer med kaninører mørk teint og medium til lys teint
-🧑🏿‍🐰‍🧑🏽	personer med kaninører mørk teint og medium teint
-🧑🏿‍🐰‍🧑🏾	personer med kaninører mørk teint og medium til mørk teint
-🧑🏿‍💻	it-medarbejder mørk teint
-🧑🏿‍💼	kontoransat mørk teint
-🧑🏿‍🔧	mekaniker mørk teint
-🧑🏿‍🔬	forsker mørk teint
-🧑🏿‍🚀	astronaut mørk teint
-🧑🏿‍🚒	brandfolk mørk teint
-🧑🏿‍🤝‍🧑🏻	personer hånd i hånd mørk teint og lys teint
-🧑🏿‍🤝‍🧑🏼	personer hånd i hånd mørk teint og medium til lys teint
-🧑🏿‍🤝‍🧑🏽	personer hånd i hånd mørk teint og medium teint
-🧑🏿‍🤝‍🧑🏾	personer hånd i hånd mørk teint og medium til mørk teint
-🧑🏿‍🤝‍🧑🏿	personer hånd i hånd mørk teint
-🧑🏿‍🦯	person med blindestok mørk teint
-🧑🏿‍🦯‍➡	person med blindestok mørk teint og mod højre
-🧑🏿‍🦰	voksen mørk teint og rødt hår
-🧑🏿‍🦱	voksen mørk teint og krøllet hår
-🧑🏿‍🦲	voksen mørk teint og skaldet
-🧑🏿‍🦳	voksen mørk teint og hvidt hår
-🧑🏿‍🦼	person i elkørestol mørk teint
-🧑🏿‍🦼‍➡	person i elkørestol mørk teint og mod højre
-🧑🏿‍🦽	person i manuel kørestol mørk teint
-🧑🏿‍🦽‍➡	person i manuel kørestol mørk teint og mod højre
-🧑🏿‍🩰	balletdanser mørk teint
-🧑🏿‍🫯‍🧑🏻	brydere mørk teint og lys teint
-🧑🏿‍🫯‍🧑🏼	brydere mørk teint og medium til lys teint
-🧑🏿‍🫯‍🧑🏽	brydere mørk teint og medium teint
-🧑🏿‍🫯‍🧑🏾	brydere mørk teint og medium til mørk teint
-🧑‍💻	it-medarbejder
-🧑‍💼	kontoransat
-🧑‍🔧	mekaniker
-🧑‍🔬	forsker
-🧑‍🚀	astronaut
-🧑‍🚒	brandfolk
-🧑‍🤝‍🧑	personer hånd i hånd
-🧑‍🦯	person med blindestok
-🧑‍🦯‍➡	person med blindestok mod højre
-🧑‍🦰	voksen rødt hår
-🧑‍🦱	voksen krøllet hår
-🧑‍🦲	voksen skaldet
-🧑‍🦳	voksen hvidt hår
-🧑‍🦼	person i elkørestol
-🧑‍🦼‍➡	person i elkørestol mod højre
-🧑‍🦽	person i manuel kørestol
-🧑‍🦽‍➡	person i manuel kørestol mod højre
-🧑‍🧑‍🧒	familie voksen voksen barn
-🧑‍🧑‍🧒‍🧒	familie voksen voksen barn barn
-🧑‍🧒	familie voksen barn
-🧑‍🧒‍🧒	familie voksen barn barn
-🧑‍🩰	balletdanser
+🧑🏿✈	pilot mørk teint
+🧑🏿❤💋🧑🏻	kys voksen voksen mørk teint og lys teint
+🧑🏿❤💋🧑🏼	kys voksen voksen mørk teint og medium til lys teint
+🧑🏿❤💋🧑🏽	kys voksen voksen mørk teint og medium teint
+🧑🏿❤💋🧑🏾	kys voksen voksen mørk teint og medium til mørk teint
+🧑🏿❤🧑🏻	par med hjerte voksen voksen mørk teint og lys teint
+🧑🏿❤🧑🏼	par med hjerte voksen voksen mørk teint og medium til lys teint
+🧑🏿❤🧑🏽	par med hjerte voksen voksen mørk teint og medium teint
+🧑🏿❤🧑🏾	par med hjerte voksen voksen mørk teint og medium til mørk teint
+🧑🏿⚕	sundhedspersonale mørk teint
+🧑🏿⚖	dommer mørk teint
+🧑🏿🌾	bonde mørk teint
+🧑🏿🍳	kok mørk teint
+🧑🏿🍼	person der mader baby mørk teint
+🧑🏿🎄	julenisse mørk teint
+🧑🏿🎓	studerende mørk teint
+🧑🏿🎤	sanger mørk teint
+🧑🏿🎨	kunstner mørk teint
+🧑🏿🏫	lærer mørk teint
+🧑🏿🏭	fabriksarbejder mørk teint
+🧑🏿🐰🧑🏻	personer med kaninører mørk teint og lys teint
+🧑🏿🐰🧑🏼	personer med kaninører mørk teint og medium til lys teint
+🧑🏿🐰🧑🏽	personer med kaninører mørk teint og medium teint
+🧑🏿🐰🧑🏾	personer med kaninører mørk teint og medium til mørk teint
+🧑🏿💻	it-medarbejder mørk teint
+🧑🏿💼	kontoransat mørk teint
+🧑🏿🔧	mekaniker mørk teint
+🧑🏿🔬	forsker mørk teint
+🧑🏿🚀	astronaut mørk teint
+🧑🏿🚒	brandfolk mørk teint
+🧑🏿🤝🧑🏻	personer hånd i hånd mørk teint og lys teint
+🧑🏿🤝🧑🏼	personer hånd i hånd mørk teint og medium til lys teint
+🧑🏿🤝🧑🏽	personer hånd i hånd mørk teint og medium teint
+🧑🏿🤝🧑🏾	personer hånd i hånd mørk teint og medium til mørk teint
+🧑🏿🤝🧑🏿	personer hånd i hånd mørk teint
+🧑🏿🦯	person med blindestok mørk teint
+🧑🏿🦯➡	person med blindestok mørk teint og mod højre
+🧑🏿🦰	voksen mørk teint og rødt hår
+🧑🏿🦱	voksen mørk teint og krøllet hår
+🧑🏿🦲	voksen mørk teint og skaldet
+🧑🏿🦳	voksen mørk teint og hvidt hår
+🧑🏿🦼	person i elkørestol mørk teint
+🧑🏿🦼➡	person i elkørestol mørk teint og mod højre
+🧑🏿🦽	person i manuel kørestol mørk teint
+🧑🏿🦽➡	person i manuel kørestol mørk teint og mod højre
+🧑🏿🩰	balletdanser mørk teint
+🧑🏿🫯🧑🏻	brydere mørk teint og lys teint
+🧑🏿🫯🧑🏼	brydere mørk teint og medium til lys teint
+🧑🏿🫯🧑🏽	brydere mørk teint og medium teint
+🧑🏿🫯🧑🏾	brydere mørk teint og medium til mørk teint
+🧑💻	it-medarbejder
+🧑💼	kontoransat
+🧑🔧	mekaniker
+🧑🔬	forsker
+🧑🚀	astronaut
+🧑🚒	brandfolk
+🧑🤝🧑	personer hånd i hånd
+🧑🦯	person med blindestok
+🧑🦯➡	person med blindestok mod højre
+🧑🦰	voksen rødt hår
+🧑🦱	voksen krøllet hår
+🧑🦲	voksen skaldet
+🧑🦳	voksen hvidt hår
+🧑🦼	person i elkørestol
+🧑🦼➡	person i elkørestol mod højre
+🧑🦽	person i manuel kørestol
+🧑🦽➡	person i manuel kørestol mod højre
+🧑🧑🧒	familie voksen voksen barn
+🧑🧑🧒🧒	familie voksen voksen barn barn
+🧑🧒	familie voksen barn
+🧑🧒🧒	familie voksen barn barn
+🧑🩰	balletdanser
 🧒	barn
 🧒🏻	barn lys teint
 🧒🏼	barn medium til lys teint
@@ -3535,23 +3535,23 @@ $textwords
 🧓🏾	ældre menneske medium til mørk teint
 🧓🏿	ældre menneske mørk teint
 🧔	person med skæg
-🧔‍♀	kvinde med skæg
-🧔‍♂	mand med skæg
+🧔♀	kvinde med skæg
+🧔♂	mand med skæg
 🧔🏻	person med skæg lys teint
-🧔🏻‍♀	kvinde med skæg lys teint
-🧔🏻‍♂	mand med skæg lys teint
+🧔🏻♀	kvinde med skæg lys teint
+🧔🏻♂	mand med skæg lys teint
 🧔🏼	person med skæg medium til lys teint
-🧔🏼‍♀	kvinde med skæg medium til lys teint
-🧔🏼‍♂	mand med skæg medium til lys teint
+🧔🏼♀	kvinde med skæg medium til lys teint
+🧔🏼♂	mand med skæg medium til lys teint
 🧔🏽	person med skæg medium teint
-🧔🏽‍♀	kvinde med skæg medium teint
-🧔🏽‍♂	mand med skæg medium teint
+🧔🏽♀	kvinde med skæg medium teint
+🧔🏽♂	mand med skæg medium teint
 🧔🏾	person med skæg medium til mørk teint
-🧔🏾‍♀	kvinde med skæg medium til mørk teint
-🧔🏾‍♂	mand med skæg medium til mørk teint
+🧔🏾♀	kvinde med skæg medium til mørk teint
+🧔🏾♂	mand med skæg medium til mørk teint
 🧔🏿	person med skæg mørk teint
-🧔🏿‍♀	kvinde med skæg mørk teint
-🧔🏿‍♂	mand med skæg mørk teint
+🧔🏿♀	kvinde med skæg mørk teint
+🧔🏿♂	mand med skæg mørk teint
 🧕	kvinde med tørklæde
 🧕🏻	kvinde med tørklæde lys teint
 🧕🏼	kvinde med tørklæde medium til lys teint
@@ -3559,155 +3559,155 @@ $textwords
 🧕🏾	kvinde med tørklæde medium til mørk teint
 🧕🏿	kvinde med tørklæde mørk teint
 🧖	person i dampbad
-🧖‍♀	kvinde i dampbad
-🧖‍♂	mand i dampbad
+🧖♀	kvinde i dampbad
+🧖♂	mand i dampbad
 🧖🏻	person i dampbad lys teint
-🧖🏻‍♀	kvinde i dampbad lys teint
-🧖🏻‍♂	mand i dampbad lys teint
+🧖🏻♀	kvinde i dampbad lys teint
+🧖🏻♂	mand i dampbad lys teint
 🧖🏼	person i dampbad medium til lys teint
-🧖🏼‍♀	kvinde i dampbad medium til lys teint
-🧖🏼‍♂	mand i dampbad medium til lys teint
+🧖🏼♀	kvinde i dampbad medium til lys teint
+🧖🏼♂	mand i dampbad medium til lys teint
 🧖🏽	person i dampbad medium teint
-🧖🏽‍♀	kvinde i dampbad medium teint
-🧖🏽‍♂	mand i dampbad medium teint
+🧖🏽♀	kvinde i dampbad medium teint
+🧖🏽♂	mand i dampbad medium teint
 🧖🏾	person i dampbad medium til mørk teint
-🧖🏾‍♀	kvinde i dampbad medium til mørk teint
-🧖🏾‍♂	mand i dampbad medium til mørk teint
+🧖🏾♀	kvinde i dampbad medium til mørk teint
+🧖🏾♂	mand i dampbad medium til mørk teint
 🧖🏿	person i dampbad mørk teint
-🧖🏿‍♀	kvinde i dampbad mørk teint
-🧖🏿‍♂	mand i dampbad mørk teint
+🧖🏿♀	kvinde i dampbad mørk teint
+🧖🏿♂	mand i dampbad mørk teint
 🧗	bjergbestiger
-🧗‍♀	kvindelig bjergbestiger
-🧗‍♂	mandlig bjergbestiger
+🧗♀	kvindelig bjergbestiger
+🧗♂	mandlig bjergbestiger
 🧗🏻	bjergbestiger lys teint
-🧗🏻‍♀	kvindelig bjergbestiger lys teint
-🧗🏻‍♂	mandlig bjergbestiger lys teint
+🧗🏻♀	kvindelig bjergbestiger lys teint
+🧗🏻♂	mandlig bjergbestiger lys teint
 🧗🏼	bjergbestiger medium til lys teint
-🧗🏼‍♀	kvindelig bjergbestiger medium til lys teint
-🧗🏼‍♂	mandlig bjergbestiger medium til lys teint
+🧗🏼♀	kvindelig bjergbestiger medium til lys teint
+🧗🏼♂	mandlig bjergbestiger medium til lys teint
 🧗🏽	bjergbestiger medium teint
-🧗🏽‍♀	kvindelig bjergbestiger medium teint
-🧗🏽‍♂	mandlig bjergbestiger medium teint
+🧗🏽♀	kvindelig bjergbestiger medium teint
+🧗🏽♂	mandlig bjergbestiger medium teint
 🧗🏾	bjergbestiger medium til mørk teint
-🧗🏾‍♀	kvindelig bjergbestiger medium til mørk teint
-🧗🏾‍♂	mandlig bjergbestiger medium til mørk teint
+🧗🏾♀	kvindelig bjergbestiger medium til mørk teint
+🧗🏾♂	mandlig bjergbestiger medium til mørk teint
 🧗🏿	bjergbestiger mørk teint
-🧗🏿‍♀	kvindelig bjergbestiger mørk teint
-🧗🏿‍♂	mandlig bjergbestiger mørk teint
+🧗🏿♀	kvindelig bjergbestiger mørk teint
+🧗🏿♂	mandlig bjergbestiger mørk teint
 🧘	lotusstilling
-🧘‍♀	kvinde i lotusstilling
-🧘‍♂	mand i lotusstilling
+🧘♀	kvinde i lotusstilling
+🧘♂	mand i lotusstilling
 🧘🏻	lotusstilling lys teint
-🧘🏻‍♀	kvinde i lotusstilling lys teint
-🧘🏻‍♂	mand i lotusstilling lys teint
+🧘🏻♀	kvinde i lotusstilling lys teint
+🧘🏻♂	mand i lotusstilling lys teint
 🧘🏼	lotusstilling medium til lys teint
-🧘🏼‍♀	kvinde i lotusstilling medium til lys teint
-🧘🏼‍♂	mand i lotusstilling medium til lys teint
+🧘🏼♀	kvinde i lotusstilling medium til lys teint
+🧘🏼♂	mand i lotusstilling medium til lys teint
 🧘🏽	lotusstilling medium teint
-🧘🏽‍♀	kvinde i lotusstilling medium teint
-🧘🏽‍♂	mand i lotusstilling medium teint
+🧘🏽♀	kvinde i lotusstilling medium teint
+🧘🏽♂	mand i lotusstilling medium teint
 🧘🏾	lotusstilling medium til mørk teint
-🧘🏾‍♀	kvinde i lotusstilling medium til mørk teint
-🧘🏾‍♂	mand i lotusstilling medium til mørk teint
+🧘🏾♀	kvinde i lotusstilling medium til mørk teint
+🧘🏾♂	mand i lotusstilling medium til mørk teint
 🧘🏿	lotusstilling mørk teint
-🧘🏿‍♀	kvinde i lotusstilling mørk teint
-🧘🏿‍♂	mand i lotusstilling mørk teint
+🧘🏿♀	kvinde i lotusstilling mørk teint
+🧘🏿♂	mand i lotusstilling mørk teint
 🧙	magiker
-🧙‍♀	kvindelig magiker
-🧙‍♂	mandlig magiker
+🧙♀	kvindelig magiker
+🧙♂	mandlig magiker
 🧙🏻	magiker lys teint
-🧙🏻‍♀	kvindelig magiker lys teint
-🧙🏻‍♂	mandlig magiker lys teint
+🧙🏻♀	kvindelig magiker lys teint
+🧙🏻♂	mandlig magiker lys teint
 🧙🏼	magiker medium til lys teint
-🧙🏼‍♀	kvindelig magiker medium til lys teint
-🧙🏼‍♂	mandlig magiker medium til lys teint
+🧙🏼♀	kvindelig magiker medium til lys teint
+🧙🏼♂	mandlig magiker medium til lys teint
 🧙🏽	magiker medium teint
-🧙🏽‍♀	kvindelig magiker medium teint
-🧙🏽‍♂	mandlig magiker medium teint
+🧙🏽♀	kvindelig magiker medium teint
+🧙🏽♂	mandlig magiker medium teint
 🧙🏾	magiker medium til mørk teint
-🧙🏾‍♀	kvindelig magiker medium til mørk teint
-🧙🏾‍♂	mandlig magiker medium til mørk teint
+🧙🏾♀	kvindelig magiker medium til mørk teint
+🧙🏾♂	mandlig magiker medium til mørk teint
 🧙🏿	magiker mørk teint
-🧙🏿‍♀	kvindelig magiker mørk teint
-🧙🏿‍♂	mandlig magiker mørk teint
+🧙🏿♀	kvindelig magiker mørk teint
+🧙🏿♂	mandlig magiker mørk teint
 🧚	fe
-🧚‍♀	kvindelig fe
-🧚‍♂	mandlig fe
+🧚♀	kvindelig fe
+🧚♂	mandlig fe
 🧚🏻	fe lys teint
-🧚🏻‍♀	kvindelig fe lys teint
-🧚🏻‍♂	mandlig fe lys teint
+🧚🏻♀	kvindelig fe lys teint
+🧚🏻♂	mandlig fe lys teint
 🧚🏼	fe medium til lys teint
-🧚🏼‍♀	kvindelig fe medium til lys teint
-🧚🏼‍♂	mandlig fe medium til lys teint
+🧚🏼♀	kvindelig fe medium til lys teint
+🧚🏼♂	mandlig fe medium til lys teint
 🧚🏽	fe medium teint
-🧚🏽‍♀	kvindelig fe medium teint
-🧚🏽‍♂	mandlig fe medium teint
+🧚🏽♀	kvindelig fe medium teint
+🧚🏽♂	mandlig fe medium teint
 🧚🏾	fe medium til mørk teint
-🧚🏾‍♀	kvindelig fe medium til mørk teint
-🧚🏾‍♂	mandlig fe medium til mørk teint
+🧚🏾♀	kvindelig fe medium til mørk teint
+🧚🏾♂	mandlig fe medium til mørk teint
 🧚🏿	fe mørk teint
-🧚🏿‍♀	kvindelig fe mørk teint
-🧚🏿‍♂	mandlig fe mørk teint
+🧚🏿♀	kvindelig fe mørk teint
+🧚🏿♂	mandlig fe mørk teint
 🧛	vampyr
-🧛‍♀	kvindelig vampyr
-🧛‍♂	mandlig vampyr
+🧛♀	kvindelig vampyr
+🧛♂	mandlig vampyr
 🧛🏻	vampyr lys teint
-🧛🏻‍♀	kvindelig vampyr lys teint
-🧛🏻‍♂	mandlig vampyr lys teint
+🧛🏻♀	kvindelig vampyr lys teint
+🧛🏻♂	mandlig vampyr lys teint
 🧛🏼	vampyr medium til lys teint
-🧛🏼‍♀	kvindelig vampyr medium til lys teint
-🧛🏼‍♂	mandlig vampyr medium til lys teint
+🧛🏼♀	kvindelig vampyr medium til lys teint
+🧛🏼♂	mandlig vampyr medium til lys teint
 🧛🏽	vampyr medium teint
-🧛🏽‍♀	kvindelig vampyr medium teint
-🧛🏽‍♂	mandlig vampyr medium teint
+🧛🏽♀	kvindelig vampyr medium teint
+🧛🏽♂	mandlig vampyr medium teint
 🧛🏾	vampyr medium til mørk teint
-🧛🏾‍♀	kvindelig vampyr medium til mørk teint
-🧛🏾‍♂	mandlig vampyr medium til mørk teint
+🧛🏾♀	kvindelig vampyr medium til mørk teint
+🧛🏾♂	mandlig vampyr medium til mørk teint
 🧛🏿	vampyr mørk teint
-🧛🏿‍♀	kvindelig vampyr mørk teint
-🧛🏿‍♂	mandlig vampyr mørk teint
+🧛🏿♀	kvindelig vampyr mørk teint
+🧛🏿♂	mandlig vampyr mørk teint
 🧜	havvæsen
-🧜‍♀	havfrue
-🧜‍♂	havmand
+🧜♀	havfrue
+🧜♂	havmand
 🧜🏻	havvæsen lys teint
-🧜🏻‍♀	havfrue lys teint
-🧜🏻‍♂	havmand lys teint
+🧜🏻♀	havfrue lys teint
+🧜🏻♂	havmand lys teint
 🧜🏼	havvæsen medium til lys teint
-🧜🏼‍♀	havfrue medium til lys teint
-🧜🏼‍♂	havmand medium til lys teint
+🧜🏼♀	havfrue medium til lys teint
+🧜🏼♂	havmand medium til lys teint
 🧜🏽	havvæsen medium teint
-🧜🏽‍♀	havfrue medium teint
-🧜🏽‍♂	havmand medium teint
+🧜🏽♀	havfrue medium teint
+🧜🏽♂	havmand medium teint
 🧜🏾	havvæsen medium til mørk teint
-🧜🏾‍♀	havfrue medium til mørk teint
-🧜🏾‍♂	havmand medium til mørk teint
+🧜🏾♀	havfrue medium til mørk teint
+🧜🏾♂	havmand medium til mørk teint
 🧜🏿	havvæsen mørk teint
-🧜🏿‍♀	havfrue mørk teint
-🧜🏿‍♂	havmand mørk teint
+🧜🏿♀	havfrue mørk teint
+🧜🏿♂	havmand mørk teint
 🧝	elver
-🧝‍♀	elverkvinde
-🧝‍♂	elvermand
+🧝♀	elverkvinde
+🧝♂	elvermand
 🧝🏻	elver lys teint
-🧝🏻‍♀	elverkvinde lys teint
-🧝🏻‍♂	elvermand lys teint
+🧝🏻♀	elverkvinde lys teint
+🧝🏻♂	elvermand lys teint
 🧝🏼	elver medium til lys teint
-🧝🏼‍♀	elverkvinde medium til lys teint
-🧝🏼‍♂	elvermand medium til lys teint
+🧝🏼♀	elverkvinde medium til lys teint
+🧝🏼♂	elvermand medium til lys teint
 🧝🏽	elver medium teint
-🧝🏽‍♀	elverkvinde medium teint
-🧝🏽‍♂	elvermand medium teint
+🧝🏽♀	elverkvinde medium teint
+🧝🏽♂	elvermand medium teint
 🧝🏾	elver medium til mørk teint
-🧝🏾‍♀	elverkvinde medium til mørk teint
-🧝🏾‍♂	elvermand medium til mørk teint
+🧝🏾♀	elverkvinde medium til mørk teint
+🧝🏾♂	elvermand medium til mørk teint
 🧝🏿	elver mørk teint
-🧝🏿‍♀	elverkvinde mørk teint
-🧝🏿‍♂	elvermand mørk teint
+🧝🏿♀	elverkvinde mørk teint
+🧝🏿♂	elvermand mørk teint
 🧞	magisk ånd
-🧞‍♀	kvindelig magisk ånd
-🧞‍♂	mandlig magisk ånd
+🧞♀	kvindelig magisk ånd
+🧞♂	mandlig magisk ånd
 🧟	zombie
-🧟‍♀	kvindelig zombie
-🧟‍♂	mandlig zombie
+🧟♀	kvindelig zombie
+🧟♂	mandlig zombie
 🧠	hjerne
 🧡	orange hjerte
 🧢	kasket
@@ -3880,30 +3880,30 @@ $textwords
 🫰🏿	krydset pegefinger og tommelfinger mørk teint
 🫱	hånd til højre
 🫱🏻	hånd til højre lys teint
-🫱🏻‍🫲🏼	håndtryk lys teint og medium til lys teint
-🫱🏻‍🫲🏽	håndtryk lys teint og medium teint
-🫱🏻‍🫲🏾	håndtryk lys teint og medium til mørk teint
-🫱🏻‍🫲🏿	håndtryk lys teint og mørk teint
+🫱🏻🫲🏼	håndtryk lys teint og medium til lys teint
+🫱🏻🫲🏽	håndtryk lys teint og medium teint
+🫱🏻🫲🏾	håndtryk lys teint og medium til mørk teint
+🫱🏻🫲🏿	håndtryk lys teint og mørk teint
 🫱🏼	hånd til højre medium til lys teint
-🫱🏼‍🫲🏻	håndtryk medium til lys teint og lys teint
-🫱🏼‍🫲🏽	håndtryk medium til lys teint og medium teint
-🫱🏼‍🫲🏾	håndtryk medium til lys teint og medium til mørk teint
-🫱🏼‍🫲🏿	håndtryk medium til lys teint og mørk teint
+🫱🏼🫲🏻	håndtryk medium til lys teint og lys teint
+🫱🏼🫲🏽	håndtryk medium til lys teint og medium teint
+🫱🏼🫲🏾	håndtryk medium til lys teint og medium til mørk teint
+🫱🏼🫲🏿	håndtryk medium til lys teint og mørk teint
 🫱🏽	hånd til højre medium teint
-🫱🏽‍🫲🏻	håndtryk medium teint og lys teint
-🫱🏽‍🫲🏼	håndtryk medium teint og medium til lys teint
-🫱🏽‍🫲🏾	håndtryk medium teint og medium til mørk teint
-🫱🏽‍🫲🏿	håndtryk medium teint og mørk teint
+🫱🏽🫲🏻	håndtryk medium teint og lys teint
+🫱🏽🫲🏼	håndtryk medium teint og medium til lys teint
+🫱🏽🫲🏾	håndtryk medium teint og medium til mørk teint
+🫱🏽🫲🏿	håndtryk medium teint og mørk teint
 🫱🏾	hånd til højre medium til mørk teint
-🫱🏾‍🫲🏻	håndtryk medium til mørk teint og lys teint
-🫱🏾‍🫲🏼	håndtryk medium til mørk teint og medium til lys teint
-🫱🏾‍🫲🏽	håndtryk medium til mørk teint og medium teint
-🫱🏾‍🫲🏿	håndtryk medium til mørk teint og mørk teint
+🫱🏾🫲🏻	håndtryk medium til mørk teint og lys teint
+🫱🏾🫲🏼	håndtryk medium til mørk teint og medium til lys teint
+🫱🏾🫲🏽	håndtryk medium til mørk teint og medium teint
+🫱🏾🫲🏿	håndtryk medium til mørk teint og mørk teint
 🫱🏿	hånd til højre mørk teint
-🫱🏿‍🫲🏻	håndtryk mørk teint og lys teint
-🫱🏿‍🫲🏼	håndtryk mørk teint og medium til lys teint
-🫱🏿‍🫲🏽	håndtryk mørk teint og medium teint
-🫱🏿‍🫲🏾	håndtryk mørk teint og medium til mørk teint
+🫱🏿🫲🏻	håndtryk mørk teint og lys teint
+🫱🏿🫲🏼	håndtryk mørk teint og medium til lys teint
+🫱🏿🫲🏽	håndtryk mørk teint og medium teint
+🫱🏿🫲🏾	håndtryk mørk teint og medium til mørk teint
 🫲	hånd til venstre
 🫲🏻	hånd til venstre lys teint
 🫲🏼	hånd til venstre medium til lys teint

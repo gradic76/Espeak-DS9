@@ -16,6 +16,7 @@ $textwords
 ₩	won
 ₰	ceiniog yr Almaen
 ₮	Tugrik Mongolia
+€	ewro
 ฿	Baht Gwlad Thai
 ៛	Riel Cambodia
 ؋	Afghani Afghanistan
@@ -394,8 +395,8 @@ $textwords
 ❗	ebychnod
 ❣	ebychiad trwm galon
 ❤	calon goch
-❤‍🔥	calon ar dân
-❤‍🩹	trwsio calon
+❤🔥	calon ar dân
+❤🩹	trwsio calon
 ℗	hawlfraint recordio sain
 ✅	marc tic gwyn trwm
 ✊	dwrn wedi codi
@@ -463,24 +464,24 @@ $textwords
 ⛹	person â phêl
 ⛺	pabell
 ⛽	pwmp tanwydd
-⛹‍♀	menyw â phêl
-⛹‍♂	dyn â phêl
+⛹♀	menyw â phêl
+⛹♂	dyn â phêl
 ⛹🏻	person â phêl arlliw croen golau
-⛹🏻‍♀	menyw â phêl arlliw croen golau
-⛹🏻‍♂	dyn â phêl arlliw croen golau
+⛹🏻♀	menyw â phêl arlliw croen golau
+⛹🏻♂	dyn â phêl arlliw croen golau
 ⛹🏼	person â phêl arlliw croen canolig-golau
-⛹🏼‍♀	menyw â phêl arlliw croen canolig-golau
-⛹🏼‍♂	dyn â phêl arlliw croen canolig-golau
+⛹🏼♀	menyw â phêl arlliw croen canolig-golau
+⛹🏼♂	dyn â phêl arlliw croen canolig-golau
 ⛹🏽	person â phêl arlliw croen canolog
-⛹🏽‍♀	menyw â phêl arlliw croen canolog
-⛹🏽‍♂	dyn â phêl arlliw croen canolog
+⛹🏽♀	menyw â phêl arlliw croen canolog
+⛹🏽♂	dyn â phêl arlliw croen canolog
 ⛹🏾	person â phêl arlliw croen canolig-tywyll
-⛹🏾‍♀	menyw â phêl arlliw croen canolig-tywyll
-⛹🏾‍♂	dyn â phêl arlliw croen canolig-tywyll
+⛹🏾♀	menyw â phêl arlliw croen canolig-tywyll
+⛹🏾♂	dyn â phêl arlliw croen canolig-tywyll
 ⛹🏿	person â phêl arlliw croen tywyll
-⛹🏿‍♀	menyw â phêl arlliw croen tywyll
-⛹🏿‍♂	dyn â phêl arlliw croen tywyll
-⛓‍💥	cadwyn wedi torri
+⛹🏿♀	menyw â phêl arlliw croen tywyll
+⛹🏿♂	dyn â phêl arlliw croen tywyll
+⛓💥	cadwyn wedi torri
 ⭐	seren ganolig wen
 ⭕	cylch coch gwag
 ∞	arwydd anfeidredd
@@ -844,7 +845,7 @@ $textwords
 🍂	deilen yn cwympo
 🍃	deilen yn crynu yn y gwynt
 🍄	madarch
-🍄‍🟫	madarch brown
+🍄🟫	madarch brown
 🍅	tomato
 🍆	ŵylyst
 🍇	grawnwin
@@ -852,7 +853,7 @@ $textwords
 🍉	melon dŵr
 🍊	tanjerin
 🍋	lemwn
-🍋‍🟩	leim
+🍋🟩	leim
 🍌	banana
 🍍	pinafal
 🍎	afal coch
@@ -978,59 +979,59 @@ $textwords
 🏂🏾	eirafyrddiwr arlliw croen canolig-tywyll
 🏂🏿	eirafyrddiwr arlliw croen tywyll
 🏃	person yn rhedeg
-🏃‍➡	person yn rhedeg wynebu i’r dde
-🏃‍♀	menyw yn rhedeg
-🏃‍♀‍➡	menyw yn rhedeg wynebu i’r dde
-🏃‍♂	dyn yn rhedeg
-🏃‍♂‍➡	dyn yn rhedeg wynebu i’r dde
+🏃➡	person yn rhedeg wynebu i’r dde
+🏃♀	menyw yn rhedeg
+🏃♀➡	menyw yn rhedeg wynebu i’r dde
+🏃♂	dyn yn rhedeg
+🏃♂➡	dyn yn rhedeg wynebu i’r dde
 🏃🏻	person yn rhedeg arlliw croen golau
-🏃🏻‍➡	person yn rhedeg arlliw croen golau wynebu i’r dde
-🏃🏻‍♀	menyw yn rhedeg arlliw croen golau
-🏃🏻‍♀‍➡	menyw yn rhedeg arlliw croen golau wynebu i’r dde
-🏃🏻‍♂	dyn yn rhedeg arlliw croen golau
-🏃🏻‍♂‍➡	dyn yn rhedeg arlliw croen golau wynebu i’r dde
+🏃🏻➡	person yn rhedeg arlliw croen golau wynebu i’r dde
+🏃🏻♀	menyw yn rhedeg arlliw croen golau
+🏃🏻♀➡	menyw yn rhedeg arlliw croen golau wynebu i’r dde
+🏃🏻♂	dyn yn rhedeg arlliw croen golau
+🏃🏻♂➡	dyn yn rhedeg arlliw croen golau wynebu i’r dde
 🏃🏼	person yn rhedeg arlliw croen canolig-golau
-🏃🏼‍➡	person yn rhedeg arlliw croen canolig-golau wynebu i’r dde
-🏃🏼‍♀	menyw yn rhedeg arlliw croen canolig-golau
-🏃🏼‍♀‍➡	menyw yn rhedeg arlliw croen canolig-golau wynebu i’r dde
-🏃🏼‍♂	dyn yn rhedeg arlliw croen canolig-golau
-🏃🏼‍♂‍➡	dyn yn rhedeg arlliw croen canolig-golau wynebu i’r dde
+🏃🏼➡	person yn rhedeg arlliw croen canolig-golau wynebu i’r dde
+🏃🏼♀	menyw yn rhedeg arlliw croen canolig-golau
+🏃🏼♀➡	menyw yn rhedeg arlliw croen canolig-golau wynebu i’r dde
+🏃🏼♂	dyn yn rhedeg arlliw croen canolig-golau
+🏃🏼♂➡	dyn yn rhedeg arlliw croen canolig-golau wynebu i’r dde
 🏃🏽	person yn rhedeg arlliw croen canolog
-🏃🏽‍➡	person yn rhedeg arlliw croen canolog wynebu i’r dde
-🏃🏽‍♀	menyw yn rhedeg arlliw croen canolog
-🏃🏽‍♀‍➡	menyw yn rhedeg arlliw croen canolog wynebu i’r dde
-🏃🏽‍♂	dyn yn rhedeg arlliw croen canolog
-🏃🏽‍♂‍➡	dyn yn rhedeg arlliw croen canolog wynebu i’r dde
+🏃🏽➡	person yn rhedeg arlliw croen canolog wynebu i’r dde
+🏃🏽♀	menyw yn rhedeg arlliw croen canolog
+🏃🏽♀➡	menyw yn rhedeg arlliw croen canolog wynebu i’r dde
+🏃🏽♂	dyn yn rhedeg arlliw croen canolog
+🏃🏽♂➡	dyn yn rhedeg arlliw croen canolog wynebu i’r dde
 🏃🏾	person yn rhedeg arlliw croen canolig-tywyll
-🏃🏾‍➡	person yn rhedeg arlliw croen canolig-tywyll wynebu i’r dde
-🏃🏾‍♀	menyw yn rhedeg arlliw croen canolig-tywyll
-🏃🏾‍♀‍➡	menyw yn rhedeg arlliw croen canolig-tywyll wynebu i’r dde
-🏃🏾‍♂	dyn yn rhedeg arlliw croen canolig-tywyll
-🏃🏾‍♂‍➡	dyn yn rhedeg arlliw croen canolig-tywyll wynebu i’r dde
+🏃🏾➡	person yn rhedeg arlliw croen canolig-tywyll wynebu i’r dde
+🏃🏾♀	menyw yn rhedeg arlliw croen canolig-tywyll
+🏃🏾♀➡	menyw yn rhedeg arlliw croen canolig-tywyll wynebu i’r dde
+🏃🏾♂	dyn yn rhedeg arlliw croen canolig-tywyll
+🏃🏾♂➡	dyn yn rhedeg arlliw croen canolig-tywyll wynebu i’r dde
 🏃🏿	person yn rhedeg arlliw croen tywyll
-🏃🏿‍➡	person yn rhedeg arlliw croen tywyll wynebu i’r dde
-🏃🏿‍♀	menyw yn rhedeg arlliw croen tywyll
-🏃🏿‍♀‍➡	menyw yn rhedeg arlliw croen tywyll wynebu i’r dde
-🏃🏿‍♂	dyn yn rhedeg arlliw croen tywyll
-🏃🏿‍♂‍➡	dyn yn rhedeg arlliw croen tywyll wynebu i’r dde
+🏃🏿➡	person yn rhedeg arlliw croen tywyll wynebu i’r dde
+🏃🏿♀	menyw yn rhedeg arlliw croen tywyll
+🏃🏿♀➡	menyw yn rhedeg arlliw croen tywyll wynebu i’r dde
+🏃🏿♂	dyn yn rhedeg arlliw croen tywyll
+🏃🏿♂➡	dyn yn rhedeg arlliw croen tywyll wynebu i’r dde
 🏄	person yn syrffio
-🏄‍♀	menyw yn syrffio
-🏄‍♂	dyn yn syrffio
+🏄♀	menyw yn syrffio
+🏄♂	dyn yn syrffio
 🏄🏻	person yn syrffio arlliw croen golau
-🏄🏻‍♀	menyw yn syrffio arlliw croen golau
-🏄🏻‍♂	dyn yn syrffio arlliw croen golau
+🏄🏻♀	menyw yn syrffio arlliw croen golau
+🏄🏻♂	dyn yn syrffio arlliw croen golau
 🏄🏼	person yn syrffio arlliw croen canolig-golau
-🏄🏼‍♀	menyw yn syrffio arlliw croen canolig-golau
-🏄🏼‍♂	dyn yn syrffio arlliw croen canolig-golau
+🏄🏼♀	menyw yn syrffio arlliw croen canolig-golau
+🏄🏼♂	dyn yn syrffio arlliw croen canolig-golau
 🏄🏽	person yn syrffio arlliw croen canolog
-🏄🏽‍♀	menyw yn syrffio arlliw croen canolog
-🏄🏽‍♂	dyn yn syrffio arlliw croen canolog
+🏄🏽♀	menyw yn syrffio arlliw croen canolog
+🏄🏽♂	dyn yn syrffio arlliw croen canolog
 🏄🏾	person yn syrffio arlliw croen canolig-tywyll
-🏄🏾‍♀	menyw yn syrffio arlliw croen canolig-tywyll
-🏄🏾‍♂	dyn yn syrffio arlliw croen canolig-tywyll
+🏄🏾♀	menyw yn syrffio arlliw croen canolig-tywyll
+🏄🏾♂	dyn yn syrffio arlliw croen canolig-tywyll
 🏄🏿	person yn syrffio arlliw croen tywyll
-🏄🏿‍♀	menyw yn syrffio arlliw croen tywyll
-🏄🏿‍♂	dyn yn syrffio arlliw croen tywyll
+🏄🏿♀	menyw yn syrffio arlliw croen tywyll
+🏄🏿♂	dyn yn syrffio arlliw croen tywyll
 🏅	medal chwaraeon
 🏆	tlws
 🏇	rasio ceffylau
@@ -1042,59 +1043,59 @@ $textwords
 🏈	pêl droed Americanaidd
 🏉	pêl rygbi
 🏊	person yn nofio
-🏊‍♀	menyw yn nofio
-🏊‍♂	dyn yn nofio
+🏊♀	menyw yn nofio
+🏊♂	dyn yn nofio
 🏊🏻	person yn nofio arlliw croen golau
-🏊🏻‍♀	menyw yn nofio arlliw croen golau
-🏊🏻‍♂	dyn yn nofio arlliw croen golau
+🏊🏻♀	menyw yn nofio arlliw croen golau
+🏊🏻♂	dyn yn nofio arlliw croen golau
 🏊🏼	person yn nofio arlliw croen canolig-golau
-🏊🏼‍♀	menyw yn nofio arlliw croen canolig-golau
-🏊🏼‍♂	dyn yn nofio arlliw croen canolig-golau
+🏊🏼♀	menyw yn nofio arlliw croen canolig-golau
+🏊🏼♂	dyn yn nofio arlliw croen canolig-golau
 🏊🏽	person yn nofio arlliw croen canolog
-🏊🏽‍♀	menyw yn nofio arlliw croen canolog
-🏊🏽‍♂	dyn yn nofio arlliw croen canolog
+🏊🏽♀	menyw yn nofio arlliw croen canolog
+🏊🏽♂	dyn yn nofio arlliw croen canolog
 🏊🏾	person yn nofio arlliw croen canolig-tywyll
-🏊🏾‍♀	menyw yn nofio arlliw croen canolig-tywyll
-🏊🏾‍♂	dyn yn nofio arlliw croen canolig-tywyll
+🏊🏾♀	menyw yn nofio arlliw croen canolig-tywyll
+🏊🏾♂	dyn yn nofio arlliw croen canolig-tywyll
 🏊🏿	person yn nofio arlliw croen tywyll
-🏊🏿‍♀	menyw yn nofio arlliw croen tywyll
-🏊🏿‍♂	dyn yn nofio arlliw croen tywyll
+🏊🏿♀	menyw yn nofio arlliw croen tywyll
+🏊🏿♂	dyn yn nofio arlliw croen tywyll
 🏋	person yn codi pwysau
-🏋‍♀	menyw yn codi pwysau
-🏋‍♂	dyn yn codi pwysau
+🏋♀	menyw yn codi pwysau
+🏋♂	dyn yn codi pwysau
 🏋🏻	person yn codi pwysau arlliw croen golau
-🏋🏻‍♀	menyw yn codi pwysau arlliw croen golau
-🏋🏻‍♂	dyn yn codi pwysau arlliw croen golau
+🏋🏻♀	menyw yn codi pwysau arlliw croen golau
+🏋🏻♂	dyn yn codi pwysau arlliw croen golau
 🏋🏼	person yn codi pwysau arlliw croen canolig-golau
-🏋🏼‍♀	menyw yn codi pwysau arlliw croen canolig-golau
-🏋🏼‍♂	dyn yn codi pwysau arlliw croen canolig-golau
+🏋🏼♀	menyw yn codi pwysau arlliw croen canolig-golau
+🏋🏼♂	dyn yn codi pwysau arlliw croen canolig-golau
 🏋🏽	person yn codi pwysau arlliw croen canolog
-🏋🏽‍♀	menyw yn codi pwysau arlliw croen canolog
-🏋🏽‍♂	dyn yn codi pwysau arlliw croen canolog
+🏋🏽♀	menyw yn codi pwysau arlliw croen canolog
+🏋🏽♂	dyn yn codi pwysau arlliw croen canolog
 🏋🏾	person yn codi pwysau arlliw croen canolig-tywyll
-🏋🏾‍♀	menyw yn codi pwysau arlliw croen canolig-tywyll
-🏋🏾‍♂	dyn yn codi pwysau arlliw croen canolig-tywyll
+🏋🏾♀	menyw yn codi pwysau arlliw croen canolig-tywyll
+🏋🏾♂	dyn yn codi pwysau arlliw croen canolig-tywyll
 🏋🏿	person yn codi pwysau arlliw croen tywyll
-🏋🏿‍♀	menyw yn codi pwysau arlliw croen tywyll
-🏋🏿‍♂	dyn yn codi pwysau arlliw croen tywyll
+🏋🏿♀	menyw yn codi pwysau arlliw croen tywyll
+🏋🏿♂	dyn yn codi pwysau arlliw croen tywyll
 🏌	person yn chwarae golff
-🏌‍♀	menyw yn chwarae golff
-🏌‍♂	dyn yn chwarae golff
+🏌♀	menyw yn chwarae golff
+🏌♂	dyn yn chwarae golff
 🏌🏻	person yn chwarae golff arlliw croen golau
-🏌🏻‍♀	menyw yn chwarae golff arlliw croen golau
-🏌🏻‍♂	dyn yn chwarae golff arlliw croen golau
+🏌🏻♀	menyw yn chwarae golff arlliw croen golau
+🏌🏻♂	dyn yn chwarae golff arlliw croen golau
 🏌🏼	person yn chwarae golff arlliw croen canolig-golau
-🏌🏼‍♀	menyw yn chwarae golff arlliw croen canolig-golau
-🏌🏼‍♂	dyn yn chwarae golff arlliw croen canolig-golau
+🏌🏼♀	menyw yn chwarae golff arlliw croen canolig-golau
+🏌🏼♂	dyn yn chwarae golff arlliw croen canolig-golau
 🏌🏽	person yn chwarae golff arlliw croen canolog
-🏌🏽‍♀	menyw yn chwarae golff arlliw croen canolog
-🏌🏽‍♂	dyn yn chwarae golff arlliw croen canolog
+🏌🏽♀	menyw yn chwarae golff arlliw croen canolog
+🏌🏽♂	dyn yn chwarae golff arlliw croen canolog
 🏌🏾	person yn chwarae golff arlliw croen canolig-tywyll
-🏌🏾‍♀	menyw yn chwarae golff arlliw croen canolig-tywyll
-🏌🏾‍♂	dyn yn chwarae golff arlliw croen canolig-tywyll
+🏌🏾♀	menyw yn chwarae golff arlliw croen canolig-tywyll
+🏌🏾♂	dyn yn chwarae golff arlliw croen canolig-tywyll
 🏌🏿	person yn chwarae golff arlliw croen tywyll
-🏌🏿‍♀	menyw yn chwarae golff arlliw croen tywyll
-🏌🏿‍♂	dyn yn chwarae golff arlliw croen tywyll
+🏌🏿♀	menyw yn chwarae golff arlliw croen tywyll
+🏌🏿♂	dyn yn chwarae golff arlliw croen tywyll
 🏍	beic modur
 🏎	car rasio
 🏏	criced
@@ -1132,10 +1133,10 @@ $textwords
 🏯	castell Japaneaidd
 🏰	castell
 🏳	chwifio baner wen
-🏳‍⚧	baner las pinc a gwyn
-🏳‍🌈	baner enfys
+🏳⚧	baner las pinc a gwyn
+🏳🌈	baner enfys
 🏴	chwifio baner ddu
-🏴‍☠	baner môr-leidr
+🏴☠	baner môr-leidr
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	baner Lloegr
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	baner Yr Alban
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	baner Cymru
@@ -1153,7 +1154,7 @@ $textwords
 🐆	llewpard
 🐇	cwningen
 🐈	cath
-🐈‍⬛	cath ddu
+🐈⬛	cath ddu
 🐉	draig
 🐊	crocodeil
 🐋	morfil
@@ -1167,7 +1168,7 @@ $textwords
 🐓	ceiliog
 🐔	iâr
 🐕	ci
-🐕‍🦺	ci cymorth
+🐕🦺	ci cymorth
 🐖	mochyn
 🐗	baedd
 🐘	eliffant
@@ -1185,8 +1186,8 @@ $textwords
 🐤	cyw bach
 🐥	cyw iâr yn blaen-wynebu
 🐦	aderyn
-🐦‍⬛	aderyn du
-🐦‍🔥	ffenics
+🐦⬛	aderyn du
+🐦🔥	ffenics
 🐧	pengwin
 🐨	coala
 🐩	pwdl
@@ -1208,14 +1209,14 @@ $textwords
 🐹	wyneb bochdew
 🐺	blaidd
 🐻	wyneb arth
-🐻‍❄	arth wen
+🐻❄	arth wen
 🐼	wyneb panda
 🐽	trwyn mochyn
 🐾	olion pawen
 🐿	gwiwer resog
 👀	llygaid
 👁	llygad
-👁‍🗨	llygad mewn cwmwl
+👁🗨	llygad mewn cwmwl
 👂	clust
 👂🏻	clust arlliw croen golau
 👂🏼	clust arlliw croen canolig-golau
@@ -1330,662 +1331,662 @@ $textwords
 👧🏾	merch arlliw croen canolig-tywyll
 👧🏿	merch arlliw croen tywyll
 👨	dyn
-👨‍✈	peilot gwrywaidd
-👨‍❤‍👨	pâr a chalon dyn dyn
-👨‍❤‍💋‍👨	cusan dyn dyn
-👨‍⚕	gweithiwr iechyd gwrywaidd
-👨‍⚖	barnwr
-👨‍🌾	ffermwr
-👨‍🍳	cogydd
-👨‍🍼	dyn yn bwydo babi
-👨‍🎓	myfyriwr
-👨‍🎤	cantor
-👨‍🎨	arlunydd
-👨‍🏫	athro
-👨‍🏭	gweithiwr ffatri
+👨✈	peilot gwrywaidd
+👨❤👨	pâr a chalon dyn dyn
+👨❤💋👨	cusan dyn dyn
+👨⚕	gweithiwr iechyd gwrywaidd
+👨⚖	barnwr
+👨🌾	ffermwr
+👨🍳	cogydd
+👨🍼	dyn yn bwydo babi
+👨🎓	myfyriwr
+👨🎤	cantor
+👨🎨	arlunydd
+👨🏫	athro
+👨🏭	gweithiwr ffatri
 👨🏻	dyn arlliw croen golau
-👨🏻‍✈	peilot gwrywaidd arlliw croen golau
-👨🏻‍❤‍👨🏻	pâr a chalon dyn dyn arlliw croen golau
-👨🏻‍❤‍👨🏼	pâr a chalon dyn dyn arlliw croen golau arlliw croen canolig-golau
-👨🏻‍❤‍👨🏽	pâr a chalon dyn dyn arlliw croen golau arlliw croen canolog
-👨🏻‍❤‍👨🏾	pâr a chalon dyn dyn arlliw croen golau arlliw croen canolig-tywyll
-👨🏻‍❤‍👨🏿	pâr a chalon dyn dyn arlliw croen golau arlliw croen tywyll
-👨🏻‍❤‍💋‍👨🏻	cusan dyn dyn arlliw croen golau
-👨🏻‍❤‍💋‍👨🏼	cusan dyn dyn arlliw croen golau arlliw croen canolig-golau
-👨🏻‍❤‍💋‍👨🏽	cusan dyn dyn arlliw croen golau arlliw croen canolog
-👨🏻‍❤‍💋‍👨🏾	cusan dyn dyn arlliw croen golau arlliw croen canolig-tywyll
-👨🏻‍❤‍💋‍👨🏿	cusan dyn dyn arlliw croen golau arlliw croen tywyll
-👨🏻‍⚕	gweithiwr iechyd gwrywaidd arlliw croen golau
-👨🏻‍⚖	barnwr arlliw croen golau
-👨🏻‍🌾	ffermwr arlliw croen golau
-👨🏻‍🍳	cogydd arlliw croen golau
-👨🏻‍🍼	dyn yn bwydo babi arlliw croen golau
-👨🏻‍🎓	myfyriwr arlliw croen golau
-👨🏻‍🎤	cantor arlliw croen golau
-👨🏻‍🎨	arlunydd arlliw croen golau
-👨🏻‍🏫	athro arlliw croen golau
-👨🏻‍🏭	gweithiwr ffatri arlliw croen golau
-👨🏻‍🐰‍👨🏼	dyn mewn parti arlliw croen golau arlliw croen canolig-golau
-👨🏻‍🐰‍👨🏽	dyn mewn parti arlliw croen golau arlliw croen canolog
-👨🏻‍🐰‍👨🏾	dyn mewn parti arlliw croen golau arlliw croen canolig-tywyll
-👨🏻‍🐰‍👨🏿	dyn mewn parti arlliw croen golau arlliw croen tywyll
-👨🏻‍💻	technolegwr arlliw croen golau
-👨🏻‍💼	gweithiwr swyddfa gwrywaidd arlliw croen golau
-👨🏻‍🔧	peiriannydd gwrywaidd arlliw croen golau
-👨🏻‍🔬	gwyddonydd arlliw croen golau
-👨🏻‍🚀	gofodwr arlliw croen golau
-👨🏻‍🚒	dyn tân arlliw croen golau
-👨🏻‍🤝‍👨🏼	dau ddyn yn dal dwylo arlliw croen golau arlliw croen canolig-golau
-👨🏻‍🤝‍👨🏽	dau ddyn yn dal dwylo arlliw croen golau arlliw croen canolog
-👨🏻‍🤝‍👨🏾	dau ddyn yn dal dwylo arlliw croen golau arlliw croen canolig-tywyll
-👨🏻‍🤝‍👨🏿	dau ddyn yn dal dwylo arlliw croen golau arlliw croen tywyll
-👨🏻‍🦯	dyn â ffon wen arlliw croen golau
-👨🏻‍🦯‍➡	dyn â ffon wen arlliw croen golau wynebu i’r dde
-👨🏻‍🦰	dyn arlliw croen golau gwallt coch
-👨🏻‍🦱	dyn arlliw croen golau gwallt cyrliog
-👨🏻‍🦲	dyn arlliw croen golau moel
-👨🏻‍🦳	dyn arlliw croen golau gwallt gwyn
-👨🏻‍🦼	dyn mewn cadair olwyn fodur arlliw croen golau
-👨🏻‍🦼‍➡	dyn mewn cadair olwyn fodur arlliw croen golau wynebu i’r dde
-👨🏻‍🦽	dyn mewn cadair olwyn arlliw croen golau
-👨🏻‍🦽‍➡	dyn mewn cadair olwyn arlliw croen golau wynebu i’r dde
-👨🏻‍🫯‍👨🏼	dynion yn reslo arlliw croen golau arlliw croen canolig-golau
-👨🏻‍🫯‍👨🏽	dynion yn reslo arlliw croen golau arlliw croen canolog
-👨🏻‍🫯‍👨🏾	dynion yn reslo arlliw croen golau arlliw croen canolig-tywyll
-👨🏻‍🫯‍👨🏿	dynion yn reslo arlliw croen golau arlliw croen tywyll
+👨🏻✈	peilot gwrywaidd arlliw croen golau
+👨🏻❤👨🏻	pâr a chalon dyn dyn arlliw croen golau
+👨🏻❤👨🏼	pâr a chalon dyn dyn arlliw croen golau arlliw croen canolig-golau
+👨🏻❤👨🏽	pâr a chalon dyn dyn arlliw croen golau arlliw croen canolog
+👨🏻❤👨🏾	pâr a chalon dyn dyn arlliw croen golau arlliw croen canolig-tywyll
+👨🏻❤👨🏿	pâr a chalon dyn dyn arlliw croen golau arlliw croen tywyll
+👨🏻❤💋👨🏻	cusan dyn dyn arlliw croen golau
+👨🏻❤💋👨🏼	cusan dyn dyn arlliw croen golau arlliw croen canolig-golau
+👨🏻❤💋👨🏽	cusan dyn dyn arlliw croen golau arlliw croen canolog
+👨🏻❤💋👨🏾	cusan dyn dyn arlliw croen golau arlliw croen canolig-tywyll
+👨🏻❤💋👨🏿	cusan dyn dyn arlliw croen golau arlliw croen tywyll
+👨🏻⚕	gweithiwr iechyd gwrywaidd arlliw croen golau
+👨🏻⚖	barnwr arlliw croen golau
+👨🏻🌾	ffermwr arlliw croen golau
+👨🏻🍳	cogydd arlliw croen golau
+👨🏻🍼	dyn yn bwydo babi arlliw croen golau
+👨🏻🎓	myfyriwr arlliw croen golau
+👨🏻🎤	cantor arlliw croen golau
+👨🏻🎨	arlunydd arlliw croen golau
+👨🏻🏫	athro arlliw croen golau
+👨🏻🏭	gweithiwr ffatri arlliw croen golau
+👨🏻🐰👨🏼	dyn mewn parti arlliw croen golau arlliw croen canolig-golau
+👨🏻🐰👨🏽	dyn mewn parti arlliw croen golau arlliw croen canolog
+👨🏻🐰👨🏾	dyn mewn parti arlliw croen golau arlliw croen canolig-tywyll
+👨🏻🐰👨🏿	dyn mewn parti arlliw croen golau arlliw croen tywyll
+👨🏻💻	technolegwr arlliw croen golau
+👨🏻💼	gweithiwr swyddfa gwrywaidd arlliw croen golau
+👨🏻🔧	peiriannydd gwrywaidd arlliw croen golau
+👨🏻🔬	gwyddonydd arlliw croen golau
+👨🏻🚀	gofodwr arlliw croen golau
+👨🏻🚒	dyn tân arlliw croen golau
+👨🏻🤝👨🏼	dau ddyn yn dal dwylo arlliw croen golau arlliw croen canolig-golau
+👨🏻🤝👨🏽	dau ddyn yn dal dwylo arlliw croen golau arlliw croen canolog
+👨🏻🤝👨🏾	dau ddyn yn dal dwylo arlliw croen golau arlliw croen canolig-tywyll
+👨🏻🤝👨🏿	dau ddyn yn dal dwylo arlliw croen golau arlliw croen tywyll
+👨🏻🦯	dyn â ffon wen arlliw croen golau
+👨🏻🦯➡	dyn â ffon wen arlliw croen golau wynebu i’r dde
+👨🏻🦰	dyn arlliw croen golau gwallt coch
+👨🏻🦱	dyn arlliw croen golau gwallt cyrliog
+👨🏻🦲	dyn arlliw croen golau moel
+👨🏻🦳	dyn arlliw croen golau gwallt gwyn
+👨🏻🦼	dyn mewn cadair olwyn fodur arlliw croen golau
+👨🏻🦼➡	dyn mewn cadair olwyn fodur arlliw croen golau wynebu i’r dde
+👨🏻🦽	dyn mewn cadair olwyn arlliw croen golau
+👨🏻🦽➡	dyn mewn cadair olwyn arlliw croen golau wynebu i’r dde
+👨🏻🫯👨🏼	dynion yn reslo arlliw croen golau arlliw croen canolig-golau
+👨🏻🫯👨🏽	dynion yn reslo arlliw croen golau arlliw croen canolog
+👨🏻🫯👨🏾	dynion yn reslo arlliw croen golau arlliw croen canolig-tywyll
+👨🏻🫯👨🏿	dynion yn reslo arlliw croen golau arlliw croen tywyll
 👨🏼	dyn arlliw croen canolig-golau
-👨🏼‍✈	peilot gwrywaidd arlliw croen canolig-golau
-👨🏼‍❤‍👨🏻	pâr a chalon dyn dyn arlliw croen canolig-golau arlliw croen golau
-👨🏼‍❤‍👨🏼	pâr a chalon dyn dyn arlliw croen canolig-golau
-👨🏼‍❤‍👨🏽	pâr a chalon dyn dyn arlliw croen canolig-golau arlliw croen canolog
-👨🏼‍❤‍👨🏾	pâr a chalon dyn dyn arlliw croen canolig-golau arlliw croen canolig-tywyll
-👨🏼‍❤‍👨🏿	pâr a chalon dyn dyn arlliw croen canolig-golau arlliw croen tywyll
-👨🏼‍❤‍💋‍👨🏻	cusan dyn dyn arlliw croen canolig-golau arlliw croen golau
-👨🏼‍❤‍💋‍👨🏼	cusan dyn dyn arlliw croen canolig-golau
-👨🏼‍❤‍💋‍👨🏽	cusan dyn dyn arlliw croen canolig-golau arlliw croen canolog
-👨🏼‍❤‍💋‍👨🏾	cusan dyn dyn arlliw croen canolig-golau arlliw croen canolig-tywyll
-👨🏼‍❤‍💋‍👨🏿	cusan dyn dyn arlliw croen canolig-golau arlliw croen tywyll
-👨🏼‍⚕	gweithiwr iechyd gwrywaidd arlliw croen canolig-golau
-👨🏼‍⚖	barnwr arlliw croen canolig-golau
-👨🏼‍🌾	ffermwr arlliw croen canolig-golau
-👨🏼‍🍳	cogydd arlliw croen canolig-golau
-👨🏼‍🍼	dyn yn bwydo babi arlliw croen canolig-golau
-👨🏼‍🎓	myfyriwr arlliw croen canolig-golau
-👨🏼‍🎤	cantor arlliw croen canolig-golau
-👨🏼‍🎨	arlunydd arlliw croen canolig-golau
-👨🏼‍🏫	athro arlliw croen canolig-golau
-👨🏼‍🏭	gweithiwr ffatri arlliw croen canolig-golau
-👨🏼‍🐰‍👨🏻	dyn mewn parti arlliw croen canolig-golau arlliw croen golau
-👨🏼‍🐰‍👨🏽	dyn mewn parti arlliw croen canolig-golau arlliw croen canolog
-👨🏼‍🐰‍👨🏾	dyn mewn parti arlliw croen canolig-golau arlliw croen canolig-tywyll
-👨🏼‍🐰‍👨🏿	dyn mewn parti arlliw croen canolig-golau arlliw croen tywyll
-👨🏼‍💻	technolegwr arlliw croen canolig-golau
-👨🏼‍💼	gweithiwr swyddfa gwrywaidd arlliw croen canolig-golau
-👨🏼‍🔧	peiriannydd gwrywaidd arlliw croen canolig-golau
-👨🏼‍🔬	gwyddonydd arlliw croen canolig-golau
-👨🏼‍🚀	gofodwr arlliw croen canolig-golau
-👨🏼‍🚒	dyn tân arlliw croen canolig-golau
-👨🏼‍🤝‍👨🏻	dau ddyn yn dal dwylo arlliw croen canolig-golau arlliw croen golau
-👨🏼‍🤝‍👨🏽	dau ddyn yn dal dwylo arlliw croen canolig-golau arlliw croen canolog
-👨🏼‍🤝‍👨🏾	dau ddyn yn dal dwylo arlliw croen canolig-golau arlliw croen canolig-tywyll
-👨🏼‍🤝‍👨🏿	dau ddyn yn dal dwylo arlliw croen canolig-golau arlliw croen tywyll
-👨🏼‍🦯	dyn â ffon wen arlliw croen canolig-golau
-👨🏼‍🦯‍➡	dyn â ffon wen arlliw croen canolig-golau wynebu i’r dde
-👨🏼‍🦰	dyn arlliw croen canolig-golau gwallt coch
-👨🏼‍🦱	dyn arlliw croen canolig-golau gwallt cyrliog
-👨🏼‍🦲	dyn arlliw croen canolig-golau moel
-👨🏼‍🦳	dyn arlliw croen canolig-golau gwallt gwyn
-👨🏼‍🦼	dyn mewn cadair olwyn fodur arlliw croen canolig-golau
-👨🏼‍🦼‍➡	dyn mewn cadair olwyn fodur arlliw croen canolig-golau wynebu i’r dde
-👨🏼‍🦽	dyn mewn cadair olwyn arlliw croen canolig-golau
-👨🏼‍🦽‍➡	dyn mewn cadair olwyn arlliw croen canolig-golau wynebu i’r dde
-👨🏼‍🫯‍👨🏻	dynion yn reslo arlliw croen canolig-golau arlliw croen golau
-👨🏼‍🫯‍👨🏽	dynion yn reslo arlliw croen canolig-golau arlliw croen canolog
-👨🏼‍🫯‍👨🏾	dynion yn reslo arlliw croen canolig-golau arlliw croen canolig-tywyll
-👨🏼‍🫯‍👨🏿	dynion yn reslo arlliw croen canolig-golau arlliw croen tywyll
+👨🏼✈	peilot gwrywaidd arlliw croen canolig-golau
+👨🏼❤👨🏻	pâr a chalon dyn dyn arlliw croen canolig-golau arlliw croen golau
+👨🏼❤👨🏼	pâr a chalon dyn dyn arlliw croen canolig-golau
+👨🏼❤👨🏽	pâr a chalon dyn dyn arlliw croen canolig-golau arlliw croen canolog
+👨🏼❤👨🏾	pâr a chalon dyn dyn arlliw croen canolig-golau arlliw croen canolig-tywyll
+👨🏼❤👨🏿	pâr a chalon dyn dyn arlliw croen canolig-golau arlliw croen tywyll
+👨🏼❤💋👨🏻	cusan dyn dyn arlliw croen canolig-golau arlliw croen golau
+👨🏼❤💋👨🏼	cusan dyn dyn arlliw croen canolig-golau
+👨🏼❤💋👨🏽	cusan dyn dyn arlliw croen canolig-golau arlliw croen canolog
+👨🏼❤💋👨🏾	cusan dyn dyn arlliw croen canolig-golau arlliw croen canolig-tywyll
+👨🏼❤💋👨🏿	cusan dyn dyn arlliw croen canolig-golau arlliw croen tywyll
+👨🏼⚕	gweithiwr iechyd gwrywaidd arlliw croen canolig-golau
+👨🏼⚖	barnwr arlliw croen canolig-golau
+👨🏼🌾	ffermwr arlliw croen canolig-golau
+👨🏼🍳	cogydd arlliw croen canolig-golau
+👨🏼🍼	dyn yn bwydo babi arlliw croen canolig-golau
+👨🏼🎓	myfyriwr arlliw croen canolig-golau
+👨🏼🎤	cantor arlliw croen canolig-golau
+👨🏼🎨	arlunydd arlliw croen canolig-golau
+👨🏼🏫	athro arlliw croen canolig-golau
+👨🏼🏭	gweithiwr ffatri arlliw croen canolig-golau
+👨🏼🐰👨🏻	dyn mewn parti arlliw croen canolig-golau arlliw croen golau
+👨🏼🐰👨🏽	dyn mewn parti arlliw croen canolig-golau arlliw croen canolog
+👨🏼🐰👨🏾	dyn mewn parti arlliw croen canolig-golau arlliw croen canolig-tywyll
+👨🏼🐰👨🏿	dyn mewn parti arlliw croen canolig-golau arlliw croen tywyll
+👨🏼💻	technolegwr arlliw croen canolig-golau
+👨🏼💼	gweithiwr swyddfa gwrywaidd arlliw croen canolig-golau
+👨🏼🔧	peiriannydd gwrywaidd arlliw croen canolig-golau
+👨🏼🔬	gwyddonydd arlliw croen canolig-golau
+👨🏼🚀	gofodwr arlliw croen canolig-golau
+👨🏼🚒	dyn tân arlliw croen canolig-golau
+👨🏼🤝👨🏻	dau ddyn yn dal dwylo arlliw croen canolig-golau arlliw croen golau
+👨🏼🤝👨🏽	dau ddyn yn dal dwylo arlliw croen canolig-golau arlliw croen canolog
+👨🏼🤝👨🏾	dau ddyn yn dal dwylo arlliw croen canolig-golau arlliw croen canolig-tywyll
+👨🏼🤝👨🏿	dau ddyn yn dal dwylo arlliw croen canolig-golau arlliw croen tywyll
+👨🏼🦯	dyn â ffon wen arlliw croen canolig-golau
+👨🏼🦯➡	dyn â ffon wen arlliw croen canolig-golau wynebu i’r dde
+👨🏼🦰	dyn arlliw croen canolig-golau gwallt coch
+👨🏼🦱	dyn arlliw croen canolig-golau gwallt cyrliog
+👨🏼🦲	dyn arlliw croen canolig-golau moel
+👨🏼🦳	dyn arlliw croen canolig-golau gwallt gwyn
+👨🏼🦼	dyn mewn cadair olwyn fodur arlliw croen canolig-golau
+👨🏼🦼➡	dyn mewn cadair olwyn fodur arlliw croen canolig-golau wynebu i’r dde
+👨🏼🦽	dyn mewn cadair olwyn arlliw croen canolig-golau
+👨🏼🦽➡	dyn mewn cadair olwyn arlliw croen canolig-golau wynebu i’r dde
+👨🏼🫯👨🏻	dynion yn reslo arlliw croen canolig-golau arlliw croen golau
+👨🏼🫯👨🏽	dynion yn reslo arlliw croen canolig-golau arlliw croen canolog
+👨🏼🫯👨🏾	dynion yn reslo arlliw croen canolig-golau arlliw croen canolig-tywyll
+👨🏼🫯👨🏿	dynion yn reslo arlliw croen canolig-golau arlliw croen tywyll
 👨🏽	dyn arlliw croen canolog
-👨🏽‍✈	peilot gwrywaidd arlliw croen canolog
-👨🏽‍❤‍👨🏻	pâr a chalon dyn dyn arlliw croen canolog arlliw croen golau
-👨🏽‍❤‍👨🏼	pâr a chalon dyn dyn arlliw croen canolog arlliw croen canolig-golau
-👨🏽‍❤‍👨🏽	pâr a chalon dyn dyn arlliw croen canolog
-👨🏽‍❤‍👨🏾	pâr a chalon dyn dyn arlliw croen canolog arlliw croen canolig-tywyll
-👨🏽‍❤‍👨🏿	pâr a chalon dyn dyn arlliw croen canolog arlliw croen tywyll
-👨🏽‍❤‍💋‍👨🏻	cusan dyn dyn arlliw croen canolog arlliw croen golau
-👨🏽‍❤‍💋‍👨🏼	cusan dyn dyn arlliw croen canolog arlliw croen canolig-golau
-👨🏽‍❤‍💋‍👨🏽	cusan dyn dyn arlliw croen canolog
-👨🏽‍❤‍💋‍👨🏾	cusan dyn dyn arlliw croen canolog arlliw croen canolig-tywyll
-👨🏽‍❤‍💋‍👨🏿	cusan dyn dyn arlliw croen canolog arlliw croen tywyll
-👨🏽‍⚕	gweithiwr iechyd gwrywaidd arlliw croen canolog
-👨🏽‍⚖	barnwr arlliw croen canolog
-👨🏽‍🌾	ffermwr arlliw croen canolog
-👨🏽‍🍳	cogydd arlliw croen canolog
-👨🏽‍🍼	dyn yn bwydo babi arlliw croen canolog
-👨🏽‍🎓	myfyriwr arlliw croen canolog
-👨🏽‍🎤	cantor arlliw croen canolog
-👨🏽‍🎨	arlunydd arlliw croen canolog
-👨🏽‍🏫	athro arlliw croen canolog
-👨🏽‍🏭	gweithiwr ffatri arlliw croen canolog
-👨🏽‍🐰‍👨🏻	dyn mewn parti arlliw croen canolog arlliw croen golau
-👨🏽‍🐰‍👨🏼	dyn mewn parti arlliw croen canolog arlliw croen canolig-golau
-👨🏽‍🐰‍👨🏾	dyn mewn parti arlliw croen canolog arlliw croen canolig-tywyll
-👨🏽‍🐰‍👨🏿	dyn mewn parti arlliw croen canolog arlliw croen tywyll
-👨🏽‍💻	technolegwr arlliw croen canolog
-👨🏽‍💼	gweithiwr swyddfa gwrywaidd arlliw croen canolog
-👨🏽‍🔧	peiriannydd gwrywaidd arlliw croen canolog
-👨🏽‍🔬	gwyddonydd arlliw croen canolog
-👨🏽‍🚀	gofodwr arlliw croen canolog
-👨🏽‍🚒	dyn tân arlliw croen canolog
-👨🏽‍🤝‍👨🏻	dau ddyn yn dal dwylo arlliw croen canolog arlliw croen golau
-👨🏽‍🤝‍👨🏼	dau ddyn yn dal dwylo arlliw croen canolog arlliw croen canolig-golau
-👨🏽‍🤝‍👨🏾	dau ddyn yn dal dwylo arlliw croen canolog arlliw croen canolig-tywyll
-👨🏽‍🤝‍👨🏿	dau ddyn yn dal dwylo arlliw croen canolog arlliw croen tywyll
-👨🏽‍🦯	dyn â ffon wen arlliw croen canolog
-👨🏽‍🦯‍➡	dyn â ffon wen arlliw croen canolog wynebu i’r dde
-👨🏽‍🦰	dyn arlliw croen canolog gwallt coch
-👨🏽‍🦱	dyn arlliw croen canolog gwallt cyrliog
-👨🏽‍🦲	dyn arlliw croen canolog moel
-👨🏽‍🦳	dyn arlliw croen canolog gwallt gwyn
-👨🏽‍🦼	dyn mewn cadair olwyn fodur arlliw croen canolog
-👨🏽‍🦼‍➡	dyn mewn cadair olwyn fodur arlliw croen canolog wynebu i’r dde
-👨🏽‍🦽	dyn mewn cadair olwyn arlliw croen canolog
-👨🏽‍🦽‍➡	dyn mewn cadair olwyn arlliw croen canolog wynebu i’r dde
-👨🏽‍🫯‍👨🏻	dynion yn reslo arlliw croen canolog arlliw croen golau
-👨🏽‍🫯‍👨🏼	dynion yn reslo arlliw croen canolog arlliw croen canolig-golau
-👨🏽‍🫯‍👨🏾	dynion yn reslo arlliw croen canolog arlliw croen canolig-tywyll
-👨🏽‍🫯‍👨🏿	dynion yn reslo arlliw croen canolog arlliw croen tywyll
+👨🏽✈	peilot gwrywaidd arlliw croen canolog
+👨🏽❤👨🏻	pâr a chalon dyn dyn arlliw croen canolog arlliw croen golau
+👨🏽❤👨🏼	pâr a chalon dyn dyn arlliw croen canolog arlliw croen canolig-golau
+👨🏽❤👨🏽	pâr a chalon dyn dyn arlliw croen canolog
+👨🏽❤👨🏾	pâr a chalon dyn dyn arlliw croen canolog arlliw croen canolig-tywyll
+👨🏽❤👨🏿	pâr a chalon dyn dyn arlliw croen canolog arlliw croen tywyll
+👨🏽❤💋👨🏻	cusan dyn dyn arlliw croen canolog arlliw croen golau
+👨🏽❤💋👨🏼	cusan dyn dyn arlliw croen canolog arlliw croen canolig-golau
+👨🏽❤💋👨🏽	cusan dyn dyn arlliw croen canolog
+👨🏽❤💋👨🏾	cusan dyn dyn arlliw croen canolog arlliw croen canolig-tywyll
+👨🏽❤💋👨🏿	cusan dyn dyn arlliw croen canolog arlliw croen tywyll
+👨🏽⚕	gweithiwr iechyd gwrywaidd arlliw croen canolog
+👨🏽⚖	barnwr arlliw croen canolog
+👨🏽🌾	ffermwr arlliw croen canolog
+👨🏽🍳	cogydd arlliw croen canolog
+👨🏽🍼	dyn yn bwydo babi arlliw croen canolog
+👨🏽🎓	myfyriwr arlliw croen canolog
+👨🏽🎤	cantor arlliw croen canolog
+👨🏽🎨	arlunydd arlliw croen canolog
+👨🏽🏫	athro arlliw croen canolog
+👨🏽🏭	gweithiwr ffatri arlliw croen canolog
+👨🏽🐰👨🏻	dyn mewn parti arlliw croen canolog arlliw croen golau
+👨🏽🐰👨🏼	dyn mewn parti arlliw croen canolog arlliw croen canolig-golau
+👨🏽🐰👨🏾	dyn mewn parti arlliw croen canolog arlliw croen canolig-tywyll
+👨🏽🐰👨🏿	dyn mewn parti arlliw croen canolog arlliw croen tywyll
+👨🏽💻	technolegwr arlliw croen canolog
+👨🏽💼	gweithiwr swyddfa gwrywaidd arlliw croen canolog
+👨🏽🔧	peiriannydd gwrywaidd arlliw croen canolog
+👨🏽🔬	gwyddonydd arlliw croen canolog
+👨🏽🚀	gofodwr arlliw croen canolog
+👨🏽🚒	dyn tân arlliw croen canolog
+👨🏽🤝👨🏻	dau ddyn yn dal dwylo arlliw croen canolog arlliw croen golau
+👨🏽🤝👨🏼	dau ddyn yn dal dwylo arlliw croen canolog arlliw croen canolig-golau
+👨🏽🤝👨🏾	dau ddyn yn dal dwylo arlliw croen canolog arlliw croen canolig-tywyll
+👨🏽🤝👨🏿	dau ddyn yn dal dwylo arlliw croen canolog arlliw croen tywyll
+👨🏽🦯	dyn â ffon wen arlliw croen canolog
+👨🏽🦯➡	dyn â ffon wen arlliw croen canolog wynebu i’r dde
+👨🏽🦰	dyn arlliw croen canolog gwallt coch
+👨🏽🦱	dyn arlliw croen canolog gwallt cyrliog
+👨🏽🦲	dyn arlliw croen canolog moel
+👨🏽🦳	dyn arlliw croen canolog gwallt gwyn
+👨🏽🦼	dyn mewn cadair olwyn fodur arlliw croen canolog
+👨🏽🦼➡	dyn mewn cadair olwyn fodur arlliw croen canolog wynebu i’r dde
+👨🏽🦽	dyn mewn cadair olwyn arlliw croen canolog
+👨🏽🦽➡	dyn mewn cadair olwyn arlliw croen canolog wynebu i’r dde
+👨🏽🫯👨🏻	dynion yn reslo arlliw croen canolog arlliw croen golau
+👨🏽🫯👨🏼	dynion yn reslo arlliw croen canolog arlliw croen canolig-golau
+👨🏽🫯👨🏾	dynion yn reslo arlliw croen canolog arlliw croen canolig-tywyll
+👨🏽🫯👨🏿	dynion yn reslo arlliw croen canolog arlliw croen tywyll
 👨🏾	dyn arlliw croen canolig-tywyll
-👨🏾‍✈	peilot gwrywaidd arlliw croen canolig-tywyll
-👨🏾‍❤‍👨🏻	pâr a chalon dyn dyn arlliw croen canolig-tywyll arlliw croen golau
-👨🏾‍❤‍👨🏼	pâr a chalon dyn dyn arlliw croen canolig-tywyll arlliw croen canolig-golau
-👨🏾‍❤‍👨🏽	pâr a chalon dyn dyn arlliw croen canolig-tywyll arlliw croen canolog
-👨🏾‍❤‍👨🏾	pâr a chalon dyn dyn arlliw croen canolig-tywyll
-👨🏾‍❤‍👨🏿	pâr a chalon dyn dyn arlliw croen canolig-tywyll arlliw croen tywyll
-👨🏾‍❤‍💋‍👨🏻	cusan dyn dyn arlliw croen canolig-tywyll arlliw croen golau
-👨🏾‍❤‍💋‍👨🏼	cusan dyn dyn arlliw croen canolig-tywyll arlliw croen canolig-golau
-👨🏾‍❤‍💋‍👨🏽	cusan dyn dyn arlliw croen canolig-tywyll arlliw croen canolog
-👨🏾‍❤‍💋‍👨🏾	cusan dyn dyn arlliw croen canolig-tywyll
-👨🏾‍❤‍💋‍👨🏿	cusan dyn dyn arlliw croen canolig-tywyll arlliw croen tywyll
-👨🏾‍⚕	gweithiwr iechyd gwrywaidd arlliw croen canolig-tywyll
-👨🏾‍⚖	barnwr arlliw croen canolig-tywyll
-👨🏾‍🌾	ffermwr arlliw croen canolig-tywyll
-👨🏾‍🍳	cogydd arlliw croen canolig-tywyll
-👨🏾‍🍼	dyn yn bwydo babi arlliw croen canolig-tywyll
-👨🏾‍🎓	myfyriwr arlliw croen canolig-tywyll
-👨🏾‍🎤	cantor arlliw croen canolig-tywyll
-👨🏾‍🎨	arlunydd arlliw croen canolig-tywyll
-👨🏾‍🏫	athro arlliw croen canolig-tywyll
-👨🏾‍🏭	gweithiwr ffatri arlliw croen canolig-tywyll
-👨🏾‍🐰‍👨🏻	dyn mewn parti arlliw croen canolig-tywyll arlliw croen golau
-👨🏾‍🐰‍👨🏼	dyn mewn parti arlliw croen canolig-tywyll arlliw croen canolig-golau
-👨🏾‍🐰‍👨🏽	dyn mewn parti arlliw croen canolig-tywyll arlliw croen canolog
-👨🏾‍🐰‍👨🏿	dyn mewn parti arlliw croen canolig-tywyll arlliw croen tywyll
-👨🏾‍💻	technolegwr arlliw croen canolig-tywyll
-👨🏾‍💼	gweithiwr swyddfa gwrywaidd arlliw croen canolig-tywyll
-👨🏾‍🔧	peiriannydd gwrywaidd arlliw croen canolig-tywyll
-👨🏾‍🔬	gwyddonydd arlliw croen canolig-tywyll
-👨🏾‍🚀	gofodwr arlliw croen canolig-tywyll
-👨🏾‍🚒	dyn tân arlliw croen canolig-tywyll
-👨🏾‍🤝‍👨🏻	dau ddyn yn dal dwylo arlliw croen canolig-tywyll arlliw croen golau
-👨🏾‍🤝‍👨🏼	dau ddyn yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolig-golau
-👨🏾‍🤝‍👨🏽	dau ddyn yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolog
-👨🏾‍🤝‍👨🏿	dau ddyn yn dal dwylo arlliw croen canolig-tywyll arlliw croen tywyll
-👨🏾‍🦯	dyn â ffon wen arlliw croen canolig-tywyll
-👨🏾‍🦯‍➡	dyn â ffon wen arlliw croen canolig-tywyll wynebu i’r dde
-👨🏾‍🦰	dyn arlliw croen canolig-tywyll gwallt coch
-👨🏾‍🦱	dyn arlliw croen canolig-tywyll gwallt cyrliog
-👨🏾‍🦲	dyn arlliw croen canolig-tywyll moel
-👨🏾‍🦳	dyn arlliw croen canolig-tywyll gwallt gwyn
-👨🏾‍🦼	dyn mewn cadair olwyn fodur arlliw croen canolig-tywyll
-👨🏾‍🦼‍➡	dyn mewn cadair olwyn fodur arlliw croen canolig-tywyll wynebu i’r dde
-👨🏾‍🦽	dyn mewn cadair olwyn arlliw croen canolig-tywyll
-👨🏾‍🦽‍➡	dyn mewn cadair olwyn arlliw croen canolig-tywyll wynebu i’r dde
-👨🏾‍🫯‍👨🏻	dynion yn reslo arlliw croen canolig-tywyll arlliw croen golau
-👨🏾‍🫯‍👨🏼	dynion yn reslo arlliw croen canolig-tywyll arlliw croen canolig-golau
-👨🏾‍🫯‍👨🏽	dynion yn reslo arlliw croen canolig-tywyll arlliw croen canolog
-👨🏾‍🫯‍👨🏿	dynion yn reslo arlliw croen canolig-tywyll arlliw croen tywyll
+👨🏾✈	peilot gwrywaidd arlliw croen canolig-tywyll
+👨🏾❤👨🏻	pâr a chalon dyn dyn arlliw croen canolig-tywyll arlliw croen golau
+👨🏾❤👨🏼	pâr a chalon dyn dyn arlliw croen canolig-tywyll arlliw croen canolig-golau
+👨🏾❤👨🏽	pâr a chalon dyn dyn arlliw croen canolig-tywyll arlliw croen canolog
+👨🏾❤👨🏾	pâr a chalon dyn dyn arlliw croen canolig-tywyll
+👨🏾❤👨🏿	pâr a chalon dyn dyn arlliw croen canolig-tywyll arlliw croen tywyll
+👨🏾❤💋👨🏻	cusan dyn dyn arlliw croen canolig-tywyll arlliw croen golau
+👨🏾❤💋👨🏼	cusan dyn dyn arlliw croen canolig-tywyll arlliw croen canolig-golau
+👨🏾❤💋👨🏽	cusan dyn dyn arlliw croen canolig-tywyll arlliw croen canolog
+👨🏾❤💋👨🏾	cusan dyn dyn arlliw croen canolig-tywyll
+👨🏾❤💋👨🏿	cusan dyn dyn arlliw croen canolig-tywyll arlliw croen tywyll
+👨🏾⚕	gweithiwr iechyd gwrywaidd arlliw croen canolig-tywyll
+👨🏾⚖	barnwr arlliw croen canolig-tywyll
+👨🏾🌾	ffermwr arlliw croen canolig-tywyll
+👨🏾🍳	cogydd arlliw croen canolig-tywyll
+👨🏾🍼	dyn yn bwydo babi arlliw croen canolig-tywyll
+👨🏾🎓	myfyriwr arlliw croen canolig-tywyll
+👨🏾🎤	cantor arlliw croen canolig-tywyll
+👨🏾🎨	arlunydd arlliw croen canolig-tywyll
+👨🏾🏫	athro arlliw croen canolig-tywyll
+👨🏾🏭	gweithiwr ffatri arlliw croen canolig-tywyll
+👨🏾🐰👨🏻	dyn mewn parti arlliw croen canolig-tywyll arlliw croen golau
+👨🏾🐰👨🏼	dyn mewn parti arlliw croen canolig-tywyll arlliw croen canolig-golau
+👨🏾🐰👨🏽	dyn mewn parti arlliw croen canolig-tywyll arlliw croen canolog
+👨🏾🐰👨🏿	dyn mewn parti arlliw croen canolig-tywyll arlliw croen tywyll
+👨🏾💻	technolegwr arlliw croen canolig-tywyll
+👨🏾💼	gweithiwr swyddfa gwrywaidd arlliw croen canolig-tywyll
+👨🏾🔧	peiriannydd gwrywaidd arlliw croen canolig-tywyll
+👨🏾🔬	gwyddonydd arlliw croen canolig-tywyll
+👨🏾🚀	gofodwr arlliw croen canolig-tywyll
+👨🏾🚒	dyn tân arlliw croen canolig-tywyll
+👨🏾🤝👨🏻	dau ddyn yn dal dwylo arlliw croen canolig-tywyll arlliw croen golau
+👨🏾🤝👨🏼	dau ddyn yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolig-golau
+👨🏾🤝👨🏽	dau ddyn yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolog
+👨🏾🤝👨🏿	dau ddyn yn dal dwylo arlliw croen canolig-tywyll arlliw croen tywyll
+👨🏾🦯	dyn â ffon wen arlliw croen canolig-tywyll
+👨🏾🦯➡	dyn â ffon wen arlliw croen canolig-tywyll wynebu i’r dde
+👨🏾🦰	dyn arlliw croen canolig-tywyll gwallt coch
+👨🏾🦱	dyn arlliw croen canolig-tywyll gwallt cyrliog
+👨🏾🦲	dyn arlliw croen canolig-tywyll moel
+👨🏾🦳	dyn arlliw croen canolig-tywyll gwallt gwyn
+👨🏾🦼	dyn mewn cadair olwyn fodur arlliw croen canolig-tywyll
+👨🏾🦼➡	dyn mewn cadair olwyn fodur arlliw croen canolig-tywyll wynebu i’r dde
+👨🏾🦽	dyn mewn cadair olwyn arlliw croen canolig-tywyll
+👨🏾🦽➡	dyn mewn cadair olwyn arlliw croen canolig-tywyll wynebu i’r dde
+👨🏾🫯👨🏻	dynion yn reslo arlliw croen canolig-tywyll arlliw croen golau
+👨🏾🫯👨🏼	dynion yn reslo arlliw croen canolig-tywyll arlliw croen canolig-golau
+👨🏾🫯👨🏽	dynion yn reslo arlliw croen canolig-tywyll arlliw croen canolog
+👨🏾🫯👨🏿	dynion yn reslo arlliw croen canolig-tywyll arlliw croen tywyll
 👨🏿	dyn arlliw croen tywyll
-👨🏿‍✈	peilot gwrywaidd arlliw croen tywyll
-👨🏿‍❤‍👨🏻	pâr a chalon dyn dyn arlliw croen tywyll arlliw croen golau
-👨🏿‍❤‍👨🏼	pâr a chalon dyn dyn arlliw croen tywyll arlliw croen canolig-golau
-👨🏿‍❤‍👨🏽	pâr a chalon dyn dyn arlliw croen tywyll arlliw croen canolog
-👨🏿‍❤‍👨🏾	pâr a chalon dyn dyn arlliw croen tywyll arlliw croen canolig-tywyll
-👨🏿‍❤‍👨🏿	pâr a chalon dyn dyn arlliw croen tywyll
-👨🏿‍❤‍💋‍👨🏻	cusan dyn dyn arlliw croen tywyll arlliw croen golau
-👨🏿‍❤‍💋‍👨🏼	cusan dyn dyn arlliw croen tywyll arlliw croen canolig-golau
-👨🏿‍❤‍💋‍👨🏽	cusan dyn dyn arlliw croen tywyll arlliw croen canolog
-👨🏿‍❤‍💋‍👨🏾	cusan dyn dyn arlliw croen tywyll arlliw croen canolig-tywyll
-👨🏿‍❤‍💋‍👨🏿	cusan dyn dyn arlliw croen tywyll
-👨🏿‍⚕	gweithiwr iechyd gwrywaidd arlliw croen tywyll
-👨🏿‍⚖	barnwr arlliw croen tywyll
-👨🏿‍🌾	ffermwr arlliw croen tywyll
-👨🏿‍🍳	cogydd arlliw croen tywyll
-👨🏿‍🍼	dyn yn bwydo babi arlliw croen tywyll
-👨🏿‍🎓	myfyriwr arlliw croen tywyll
-👨🏿‍🎤	cantor arlliw croen tywyll
-👨🏿‍🎨	arlunydd arlliw croen tywyll
-👨🏿‍🏫	athro arlliw croen tywyll
-👨🏿‍🏭	gweithiwr ffatri arlliw croen tywyll
-👨🏿‍🐰‍👨🏻	dyn mewn parti arlliw croen tywyll arlliw croen golau
-👨🏿‍🐰‍👨🏼	dyn mewn parti arlliw croen tywyll arlliw croen canolig-golau
-👨🏿‍🐰‍👨🏽	dyn mewn parti arlliw croen tywyll arlliw croen canolog
-👨🏿‍🐰‍👨🏾	dyn mewn parti arlliw croen tywyll arlliw croen canolig-tywyll
-👨🏿‍💻	technolegwr arlliw croen tywyll
-👨🏿‍💼	gweithiwr swyddfa gwrywaidd arlliw croen tywyll
-👨🏿‍🔧	peiriannydd gwrywaidd arlliw croen tywyll
-👨🏿‍🔬	gwyddonydd arlliw croen tywyll
-👨🏿‍🚀	gofodwr arlliw croen tywyll
-👨🏿‍🚒	dyn tân arlliw croen tywyll
-👨🏿‍🤝‍👨🏻	dau ddyn yn dal dwylo arlliw croen tywyll arlliw croen golau
-👨🏿‍🤝‍👨🏼	dau ddyn yn dal dwylo arlliw croen tywyll arlliw croen canolig-golau
-👨🏿‍🤝‍👨🏽	dau ddyn yn dal dwylo arlliw croen tywyll arlliw croen canolog
-👨🏿‍🤝‍👨🏾	dau ddyn yn dal dwylo arlliw croen tywyll arlliw croen canolig-tywyll
-👨🏿‍🦯	dyn â ffon wen arlliw croen tywyll
-👨🏿‍🦯‍➡	dyn â ffon wen arlliw croen tywyll wynebu i’r dde
-👨🏿‍🦰	dyn arlliw croen tywyll gwallt coch
-👨🏿‍🦱	dyn arlliw croen tywyll gwallt cyrliog
-👨🏿‍🦲	dyn arlliw croen tywyll moel
-👨🏿‍🦳	dyn arlliw croen tywyll gwallt gwyn
-👨🏿‍🦼	dyn mewn cadair olwyn fodur arlliw croen tywyll
-👨🏿‍🦼‍➡	dyn mewn cadair olwyn fodur arlliw croen tywyll wynebu i’r dde
-👨🏿‍🦽	dyn mewn cadair olwyn arlliw croen tywyll
-👨🏿‍🦽‍➡	dyn mewn cadair olwyn arlliw croen tywyll wynebu i’r dde
-👨🏿‍🫯‍👨🏻	dynion yn reslo arlliw croen tywyll arlliw croen golau
-👨🏿‍🫯‍👨🏼	dynion yn reslo arlliw croen tywyll arlliw croen canolig-golau
-👨🏿‍🫯‍👨🏽	dynion yn reslo arlliw croen tywyll arlliw croen canolog
-👨🏿‍🫯‍👨🏾	dynion yn reslo arlliw croen tywyll arlliw croen canolig-tywyll
-👨‍👦	teulu dyn bachgen
-👨‍👦‍👦	teulu dyn bachgen bachgen
-👨‍👧	teulu dyn merch
-👨‍👧‍👦	teulu dyn merch bachgen
-👨‍👧‍👧	teulu dyn merch merch
-👨‍👨‍👦	teulu dyn dyn bachgen
-👨‍👨‍👦‍👦	teulu dyn dyn bachgen bachgen
-👨‍👨‍👧	teulu dyn dyn merch
-👨‍👨‍👧‍👦	teulu dyn dyn merch bachgen
-👨‍👨‍👧‍👧	teulu dyn dyn merch merch
-👨‍👩‍👦	teulu dyn menyw bachgen
-👨‍👩‍👦‍👦	teulu dyn menyw bachgen bachgen
-👨‍👩‍👧	teulu dyn menyw merch
-👨‍👩‍👧‍👦	teulu dyn menyw merch bachgen
-👨‍👩‍👧‍👧	teulu dyn menyw merch merch
-👨‍💻	technolegwr
-👨‍💼	gweithiwr swyddfa gwrywaidd
-👨‍🔧	peiriannydd gwrywaidd
-👨‍🔬	gwyddonydd
-👨‍🚀	gofodwr
-👨‍🚒	dyn tân
-👨‍🦯	dyn â ffon wen
-👨‍🦯‍➡	dyn â ffon wen wynebu i’r dde
-👨‍🦰	dyn gwallt coch
-👨‍🦱	dyn gwallt cyrliog
-👨‍🦲	dyn moel
-👨‍🦳	dyn gwallt gwyn
-👨‍🦼	dyn mewn cadair olwyn fodur
-👨‍🦼‍➡	dyn mewn cadair olwyn fodur wynebu i’r dde
-👨‍🦽	dyn mewn cadair olwyn
-👨‍🦽‍➡	dyn mewn cadair olwyn wynebu i’r dde
+👨🏿✈	peilot gwrywaidd arlliw croen tywyll
+👨🏿❤👨🏻	pâr a chalon dyn dyn arlliw croen tywyll arlliw croen golau
+👨🏿❤👨🏼	pâr a chalon dyn dyn arlliw croen tywyll arlliw croen canolig-golau
+👨🏿❤👨🏽	pâr a chalon dyn dyn arlliw croen tywyll arlliw croen canolog
+👨🏿❤👨🏾	pâr a chalon dyn dyn arlliw croen tywyll arlliw croen canolig-tywyll
+👨🏿❤👨🏿	pâr a chalon dyn dyn arlliw croen tywyll
+👨🏿❤💋👨🏻	cusan dyn dyn arlliw croen tywyll arlliw croen golau
+👨🏿❤💋👨🏼	cusan dyn dyn arlliw croen tywyll arlliw croen canolig-golau
+👨🏿❤💋👨🏽	cusan dyn dyn arlliw croen tywyll arlliw croen canolog
+👨🏿❤💋👨🏾	cusan dyn dyn arlliw croen tywyll arlliw croen canolig-tywyll
+👨🏿❤💋👨🏿	cusan dyn dyn arlliw croen tywyll
+👨🏿⚕	gweithiwr iechyd gwrywaidd arlliw croen tywyll
+👨🏿⚖	barnwr arlliw croen tywyll
+👨🏿🌾	ffermwr arlliw croen tywyll
+👨🏿🍳	cogydd arlliw croen tywyll
+👨🏿🍼	dyn yn bwydo babi arlliw croen tywyll
+👨🏿🎓	myfyriwr arlliw croen tywyll
+👨🏿🎤	cantor arlliw croen tywyll
+👨🏿🎨	arlunydd arlliw croen tywyll
+👨🏿🏫	athro arlliw croen tywyll
+👨🏿🏭	gweithiwr ffatri arlliw croen tywyll
+👨🏿🐰👨🏻	dyn mewn parti arlliw croen tywyll arlliw croen golau
+👨🏿🐰👨🏼	dyn mewn parti arlliw croen tywyll arlliw croen canolig-golau
+👨🏿🐰👨🏽	dyn mewn parti arlliw croen tywyll arlliw croen canolog
+👨🏿🐰👨🏾	dyn mewn parti arlliw croen tywyll arlliw croen canolig-tywyll
+👨🏿💻	technolegwr arlliw croen tywyll
+👨🏿💼	gweithiwr swyddfa gwrywaidd arlliw croen tywyll
+👨🏿🔧	peiriannydd gwrywaidd arlliw croen tywyll
+👨🏿🔬	gwyddonydd arlliw croen tywyll
+👨🏿🚀	gofodwr arlliw croen tywyll
+👨🏿🚒	dyn tân arlliw croen tywyll
+👨🏿🤝👨🏻	dau ddyn yn dal dwylo arlliw croen tywyll arlliw croen golau
+👨🏿🤝👨🏼	dau ddyn yn dal dwylo arlliw croen tywyll arlliw croen canolig-golau
+👨🏿🤝👨🏽	dau ddyn yn dal dwylo arlliw croen tywyll arlliw croen canolog
+👨🏿🤝👨🏾	dau ddyn yn dal dwylo arlliw croen tywyll arlliw croen canolig-tywyll
+👨🏿🦯	dyn â ffon wen arlliw croen tywyll
+👨🏿🦯➡	dyn â ffon wen arlliw croen tywyll wynebu i’r dde
+👨🏿🦰	dyn arlliw croen tywyll gwallt coch
+👨🏿🦱	dyn arlliw croen tywyll gwallt cyrliog
+👨🏿🦲	dyn arlliw croen tywyll moel
+👨🏿🦳	dyn arlliw croen tywyll gwallt gwyn
+👨🏿🦼	dyn mewn cadair olwyn fodur arlliw croen tywyll
+👨🏿🦼➡	dyn mewn cadair olwyn fodur arlliw croen tywyll wynebu i’r dde
+👨🏿🦽	dyn mewn cadair olwyn arlliw croen tywyll
+👨🏿🦽➡	dyn mewn cadair olwyn arlliw croen tywyll wynebu i’r dde
+👨🏿🫯👨🏻	dynion yn reslo arlliw croen tywyll arlliw croen golau
+👨🏿🫯👨🏼	dynion yn reslo arlliw croen tywyll arlliw croen canolig-golau
+👨🏿🫯👨🏽	dynion yn reslo arlliw croen tywyll arlliw croen canolog
+👨🏿🫯👨🏾	dynion yn reslo arlliw croen tywyll arlliw croen canolig-tywyll
+👨👦	teulu dyn bachgen
+👨👦👦	teulu dyn bachgen bachgen
+👨👧	teulu dyn merch
+👨👧👦	teulu dyn merch bachgen
+👨👧👧	teulu dyn merch merch
+👨👨👦	teulu dyn dyn bachgen
+👨👨👦👦	teulu dyn dyn bachgen bachgen
+👨👨👧	teulu dyn dyn merch
+👨👨👧👦	teulu dyn dyn merch bachgen
+👨👨👧👧	teulu dyn dyn merch merch
+👨👩👦	teulu dyn menyw bachgen
+👨👩👦👦	teulu dyn menyw bachgen bachgen
+👨👩👧	teulu dyn menyw merch
+👨👩👧👦	teulu dyn menyw merch bachgen
+👨👩👧👧	teulu dyn menyw merch merch
+👨💻	technolegwr
+👨💼	gweithiwr swyddfa gwrywaidd
+👨🔧	peiriannydd gwrywaidd
+👨🔬	gwyddonydd
+👨🚀	gofodwr
+👨🚒	dyn tân
+👨🦯	dyn â ffon wen
+👨🦯➡	dyn â ffon wen wynebu i’r dde
+👨🦰	dyn gwallt coch
+👨🦱	dyn gwallt cyrliog
+👨🦲	dyn moel
+👨🦳	dyn gwallt gwyn
+👨🦼	dyn mewn cadair olwyn fodur
+👨🦼➡	dyn mewn cadair olwyn fodur wynebu i’r dde
+👨🦽	dyn mewn cadair olwyn
+👨🦽➡	dyn mewn cadair olwyn wynebu i’r dde
 👩	menyw
-👩‍✈	peilot benywaidd
-👩‍❤‍👨	pâr a chalon menyw dyn
-👩‍❤‍👩	pâr a chalon menyw menyw
-👩‍❤‍💋‍👨	cusan menyw dyn
-👩‍❤‍💋‍👩	cusan menyw menyw
-👩‍⚕	gweithiwr iechyd benywaidd
-👩‍⚖	barnwres
-👩‍🌾	ffarmwraig
-👩‍🍳	cogyddes
-👩‍🍼	menyw yn bwydo babi
-👩‍🎓	myfyrwraig
-👩‍🎤	cantores
-👩‍🎨	arlunwraig
-👩‍🏫	athrawes
-👩‍🏭	gweithwraig ffatri
+👩✈	peilot benywaidd
+👩❤👨	pâr a chalon menyw dyn
+👩❤👩	pâr a chalon menyw menyw
+👩❤💋👨	cusan menyw dyn
+👩❤💋👩	cusan menyw menyw
+👩⚕	gweithiwr iechyd benywaidd
+👩⚖	barnwres
+👩🌾	ffarmwraig
+👩🍳	cogyddes
+👩🍼	menyw yn bwydo babi
+👩🎓	myfyrwraig
+👩🎤	cantores
+👩🎨	arlunwraig
+👩🏫	athrawes
+👩🏭	gweithwraig ffatri
 👩🏻	menyw arlliw croen golau
-👩🏻‍✈	peilot benywaidd arlliw croen golau
-👩🏻‍❤‍👨🏻	pâr a chalon menyw dyn arlliw croen golau
-👩🏻‍❤‍👨🏼	pâr a chalon menyw dyn arlliw croen golau arlliw croen canolig-golau
-👩🏻‍❤‍👨🏽	pâr a chalon menyw dyn arlliw croen golau arlliw croen canolog
-👩🏻‍❤‍👨🏾	pâr a chalon menyw dyn arlliw croen golau arlliw croen canolig-tywyll
-👩🏻‍❤‍👨🏿	pâr a chalon menyw dyn arlliw croen golau arlliw croen tywyll
-👩🏻‍❤‍👩🏻	pâr a chalon menyw menyw arlliw croen golau
-👩🏻‍❤‍👩🏼	pâr a chalon menyw menyw arlliw croen golau arlliw croen canolig-golau
-👩🏻‍❤‍👩🏽	pâr a chalon menyw menyw arlliw croen golau arlliw croen canolog
-👩🏻‍❤‍👩🏾	pâr a chalon menyw menyw arlliw croen golau arlliw croen canolig-tywyll
-👩🏻‍❤‍👩🏿	pâr a chalon menyw menyw arlliw croen golau arlliw croen tywyll
-👩🏻‍❤‍💋‍👨🏻	cusan menyw dyn arlliw croen golau
-👩🏻‍❤‍💋‍👨🏼	cusan menyw dyn arlliw croen golau arlliw croen canolig-golau
-👩🏻‍❤‍💋‍👨🏽	cusan menyw dyn arlliw croen golau arlliw croen canolog
-👩🏻‍❤‍💋‍👨🏾	cusan menyw dyn arlliw croen golau arlliw croen canolig-tywyll
-👩🏻‍❤‍💋‍👨🏿	cusan menyw dyn arlliw croen golau arlliw croen tywyll
-👩🏻‍❤‍💋‍👩🏻	cusan menyw menyw arlliw croen golau
-👩🏻‍❤‍💋‍👩🏼	cusan menyw menyw arlliw croen golau arlliw croen canolig-golau
-👩🏻‍❤‍💋‍👩🏽	cusan menyw menyw arlliw croen golau arlliw croen canolog
-👩🏻‍❤‍💋‍👩🏾	cusan menyw menyw arlliw croen golau arlliw croen canolig-tywyll
-👩🏻‍❤‍💋‍👩🏿	cusan menyw menyw arlliw croen golau arlliw croen tywyll
-👩🏻‍⚕	gweithiwr iechyd benywaidd arlliw croen golau
-👩🏻‍⚖	barnwres arlliw croen golau
-👩🏻‍🌾	ffarmwraig arlliw croen golau
-👩🏻‍🍳	cogyddes arlliw croen golau
-👩🏻‍🍼	menyw yn bwydo babi arlliw croen golau
-👩🏻‍🎓	myfyrwraig arlliw croen golau
-👩🏻‍🎤	cantores arlliw croen golau
-👩🏻‍🎨	arlunwraig arlliw croen golau
-👩🏻‍🏫	athrawes arlliw croen golau
-👩🏻‍🏭	gweithwraig ffatri arlliw croen golau
-👩🏻‍🐰‍👩🏼	menyw mewn parti arlliw croen golau arlliw croen canolig-golau
-👩🏻‍🐰‍👩🏽	menyw mewn parti arlliw croen golau arlliw croen canolog
-👩🏻‍🐰‍👩🏾	menyw mewn parti arlliw croen golau arlliw croen canolig-tywyll
-👩🏻‍🐰‍👩🏿	menyw mewn parti arlliw croen golau arlliw croen tywyll
-👩🏻‍💻	technolegwraig arlliw croen golau
-👩🏻‍💼	gweithiwr swyddfa benywaidd arlliw croen golau
-👩🏻‍🔧	peiriannydd benywaidd arlliw croen golau
-👩🏻‍🔬	gwyddonwraig arlliw croen golau
-👩🏻‍🚀	gofodwraig arlliw croen golau
-👩🏻‍🚒	menyw tân arlliw croen golau
-👩🏻‍🤝‍👨🏼	dyn a menyw yn dal dwylo arlliw croen golau arlliw croen canolig-golau
-👩🏻‍🤝‍👨🏽	dyn a menyw yn dal dwylo arlliw croen golau arlliw croen canolog
-👩🏻‍🤝‍👨🏾	dyn a menyw yn dal dwylo arlliw croen golau arlliw croen canolig-tywyll
-👩🏻‍🤝‍👨🏿	dyn a menyw yn dal dwylo arlliw croen golau arlliw croen tywyll
-👩🏻‍🤝‍👩🏼	dwy fenyw yn dal dwylo arlliw croen golau arlliw croen canolig-golau
-👩🏻‍🤝‍👩🏽	dwy fenyw yn dal dwylo arlliw croen golau arlliw croen canolog
-👩🏻‍🤝‍👩🏾	dwy fenyw yn dal dwylo arlliw croen golau arlliw croen canolig-tywyll
-👩🏻‍🤝‍👩🏿	dwy fenyw yn dal dwylo arlliw croen golau arlliw croen tywyll
-👩🏻‍🦯	menyw â ffon wen arlliw croen golau
-👩🏻‍🦯‍➡	menyw â ffon wen arlliw croen golau wynebu i’r dde
-👩🏻‍🦰	menyw arlliw croen golau gwallt coch
-👩🏻‍🦱	menyw arlliw croen golau gwallt cyrliog
-👩🏻‍🦲	menyw arlliw croen golau moel
-👩🏻‍🦳	menyw arlliw croen golau gwallt gwyn
-👩🏻‍🦼	menyw mewn cadair olwyn fodur arlliw croen golau
-👩🏻‍🦼‍➡	menyw mewn cadair olwyn fodur arlliw croen golau wynebu i’r dde
-👩🏻‍🦽	menyw mewn cadair olwyn arlliw croen golau
-👩🏻‍🦽‍➡	menyw mewn cadair olwyn arlliw croen golau wynebu i’r dde
-👩🏻‍🫯‍👩🏼	menywod yn reslo arlliw croen golau arlliw croen canolig-golau
-👩🏻‍🫯‍👩🏽	menywod yn reslo arlliw croen golau arlliw croen canolog
-👩🏻‍🫯‍👩🏾	menywod yn reslo arlliw croen golau arlliw croen canolig-tywyll
-👩🏻‍🫯‍👩🏿	menywod yn reslo arlliw croen golau arlliw croen tywyll
+👩🏻✈	peilot benywaidd arlliw croen golau
+👩🏻❤👨🏻	pâr a chalon menyw dyn arlliw croen golau
+👩🏻❤👨🏼	pâr a chalon menyw dyn arlliw croen golau arlliw croen canolig-golau
+👩🏻❤👨🏽	pâr a chalon menyw dyn arlliw croen golau arlliw croen canolog
+👩🏻❤👨🏾	pâr a chalon menyw dyn arlliw croen golau arlliw croen canolig-tywyll
+👩🏻❤👨🏿	pâr a chalon menyw dyn arlliw croen golau arlliw croen tywyll
+👩🏻❤👩🏻	pâr a chalon menyw menyw arlliw croen golau
+👩🏻❤👩🏼	pâr a chalon menyw menyw arlliw croen golau arlliw croen canolig-golau
+👩🏻❤👩🏽	pâr a chalon menyw menyw arlliw croen golau arlliw croen canolog
+👩🏻❤👩🏾	pâr a chalon menyw menyw arlliw croen golau arlliw croen canolig-tywyll
+👩🏻❤👩🏿	pâr a chalon menyw menyw arlliw croen golau arlliw croen tywyll
+👩🏻❤💋👨🏻	cusan menyw dyn arlliw croen golau
+👩🏻❤💋👨🏼	cusan menyw dyn arlliw croen golau arlliw croen canolig-golau
+👩🏻❤💋👨🏽	cusan menyw dyn arlliw croen golau arlliw croen canolog
+👩🏻❤💋👨🏾	cusan menyw dyn arlliw croen golau arlliw croen canolig-tywyll
+👩🏻❤💋👨🏿	cusan menyw dyn arlliw croen golau arlliw croen tywyll
+👩🏻❤💋👩🏻	cusan menyw menyw arlliw croen golau
+👩🏻❤💋👩🏼	cusan menyw menyw arlliw croen golau arlliw croen canolig-golau
+👩🏻❤💋👩🏽	cusan menyw menyw arlliw croen golau arlliw croen canolog
+👩🏻❤💋👩🏾	cusan menyw menyw arlliw croen golau arlliw croen canolig-tywyll
+👩🏻❤💋👩🏿	cusan menyw menyw arlliw croen golau arlliw croen tywyll
+👩🏻⚕	gweithiwr iechyd benywaidd arlliw croen golau
+👩🏻⚖	barnwres arlliw croen golau
+👩🏻🌾	ffarmwraig arlliw croen golau
+👩🏻🍳	cogyddes arlliw croen golau
+👩🏻🍼	menyw yn bwydo babi arlliw croen golau
+👩🏻🎓	myfyrwraig arlliw croen golau
+👩🏻🎤	cantores arlliw croen golau
+👩🏻🎨	arlunwraig arlliw croen golau
+👩🏻🏫	athrawes arlliw croen golau
+👩🏻🏭	gweithwraig ffatri arlliw croen golau
+👩🏻🐰👩🏼	menyw mewn parti arlliw croen golau arlliw croen canolig-golau
+👩🏻🐰👩🏽	menyw mewn parti arlliw croen golau arlliw croen canolog
+👩🏻🐰👩🏾	menyw mewn parti arlliw croen golau arlliw croen canolig-tywyll
+👩🏻🐰👩🏿	menyw mewn parti arlliw croen golau arlliw croen tywyll
+👩🏻💻	technolegwraig arlliw croen golau
+👩🏻💼	gweithiwr swyddfa benywaidd arlliw croen golau
+👩🏻🔧	peiriannydd benywaidd arlliw croen golau
+👩🏻🔬	gwyddonwraig arlliw croen golau
+👩🏻🚀	gofodwraig arlliw croen golau
+👩🏻🚒	menyw tân arlliw croen golau
+👩🏻🤝👨🏼	dyn a menyw yn dal dwylo arlliw croen golau arlliw croen canolig-golau
+👩🏻🤝👨🏽	dyn a menyw yn dal dwylo arlliw croen golau arlliw croen canolog
+👩🏻🤝👨🏾	dyn a menyw yn dal dwylo arlliw croen golau arlliw croen canolig-tywyll
+👩🏻🤝👨🏿	dyn a menyw yn dal dwylo arlliw croen golau arlliw croen tywyll
+👩🏻🤝👩🏼	dwy fenyw yn dal dwylo arlliw croen golau arlliw croen canolig-golau
+👩🏻🤝👩🏽	dwy fenyw yn dal dwylo arlliw croen golau arlliw croen canolog
+👩🏻🤝👩🏾	dwy fenyw yn dal dwylo arlliw croen golau arlliw croen canolig-tywyll
+👩🏻🤝👩🏿	dwy fenyw yn dal dwylo arlliw croen golau arlliw croen tywyll
+👩🏻🦯	menyw â ffon wen arlliw croen golau
+👩🏻🦯➡	menyw â ffon wen arlliw croen golau wynebu i’r dde
+👩🏻🦰	menyw arlliw croen golau gwallt coch
+👩🏻🦱	menyw arlliw croen golau gwallt cyrliog
+👩🏻🦲	menyw arlliw croen golau moel
+👩🏻🦳	menyw arlliw croen golau gwallt gwyn
+👩🏻🦼	menyw mewn cadair olwyn fodur arlliw croen golau
+👩🏻🦼➡	menyw mewn cadair olwyn fodur arlliw croen golau wynebu i’r dde
+👩🏻🦽	menyw mewn cadair olwyn arlliw croen golau
+👩🏻🦽➡	menyw mewn cadair olwyn arlliw croen golau wynebu i’r dde
+👩🏻🫯👩🏼	menywod yn reslo arlliw croen golau arlliw croen canolig-golau
+👩🏻🫯👩🏽	menywod yn reslo arlliw croen golau arlliw croen canolog
+👩🏻🫯👩🏾	menywod yn reslo arlliw croen golau arlliw croen canolig-tywyll
+👩🏻🫯👩🏿	menywod yn reslo arlliw croen golau arlliw croen tywyll
 👩🏼	menyw arlliw croen canolig-golau
-👩🏼‍✈	peilot benywaidd arlliw croen canolig-golau
-👩🏼‍❤‍👨🏻	pâr a chalon menyw dyn arlliw croen canolig-golau arlliw croen golau
-👩🏼‍❤‍👨🏼	pâr a chalon menyw dyn arlliw croen canolig-golau
-👩🏼‍❤‍👨🏽	pâr a chalon menyw dyn arlliw croen canolig-golau arlliw croen canolog
-👩🏼‍❤‍👨🏾	pâr a chalon menyw dyn arlliw croen canolig-golau arlliw croen canolig-tywyll
-👩🏼‍❤‍👨🏿	pâr a chalon menyw dyn arlliw croen canolig-golau arlliw croen tywyll
-👩🏼‍❤‍👩🏻	pâr a chalon menyw menyw arlliw croen canolig-golau arlliw croen golau
-👩🏼‍❤‍👩🏼	pâr a chalon menyw menyw arlliw croen canolig-golau
-👩🏼‍❤‍👩🏽	pâr a chalon menyw menyw arlliw croen canolig-golau arlliw croen canolog
-👩🏼‍❤‍👩🏾	pâr a chalon menyw menyw arlliw croen canolig-golau arlliw croen canolig-tywyll
-👩🏼‍❤‍👩🏿	pâr a chalon menyw menyw arlliw croen canolig-golau arlliw croen tywyll
-👩🏼‍❤‍💋‍👨🏻	cusan menyw dyn arlliw croen canolig-golau arlliw croen golau
-👩🏼‍❤‍💋‍👨🏼	cusan menyw dyn arlliw croen canolig-golau
-👩🏼‍❤‍💋‍👨🏽	cusan menyw dyn arlliw croen canolig-golau arlliw croen canolog
-👩🏼‍❤‍💋‍👨🏾	cusan menyw dyn arlliw croen canolig-golau arlliw croen canolig-tywyll
-👩🏼‍❤‍💋‍👨🏿	cusan menyw dyn arlliw croen canolig-golau arlliw croen tywyll
-👩🏼‍❤‍💋‍👩🏻	cusan menyw menyw arlliw croen canolig-golau arlliw croen golau
-👩🏼‍❤‍💋‍👩🏼	cusan menyw menyw arlliw croen canolig-golau
-👩🏼‍❤‍💋‍👩🏽	cusan menyw menyw arlliw croen canolig-golau arlliw croen canolog
-👩🏼‍❤‍💋‍👩🏾	cusan menyw menyw arlliw croen canolig-golau arlliw croen canolig-tywyll
-👩🏼‍❤‍💋‍👩🏿	cusan menyw menyw arlliw croen canolig-golau arlliw croen tywyll
-👩🏼‍⚕	gweithiwr iechyd benywaidd arlliw croen canolig-golau
-👩🏼‍⚖	barnwres arlliw croen canolig-golau
-👩🏼‍🌾	ffarmwraig arlliw croen canolig-golau
-👩🏼‍🍳	cogyddes arlliw croen canolig-golau
-👩🏼‍🍼	menyw yn bwydo babi arlliw croen canolig-golau
-👩🏼‍🎓	myfyrwraig arlliw croen canolig-golau
-👩🏼‍🎤	cantores arlliw croen canolig-golau
-👩🏼‍🎨	arlunwraig arlliw croen canolig-golau
-👩🏼‍🏫	athrawes arlliw croen canolig-golau
-👩🏼‍🏭	gweithwraig ffatri arlliw croen canolig-golau
-👩🏼‍🐰‍👩🏻	menyw mewn parti arlliw croen canolig-golau arlliw croen golau
-👩🏼‍🐰‍👩🏽	menyw mewn parti arlliw croen canolig-golau arlliw croen canolog
-👩🏼‍🐰‍👩🏾	menyw mewn parti arlliw croen canolig-golau arlliw croen canolig-tywyll
-👩🏼‍🐰‍👩🏿	menyw mewn parti arlliw croen canolig-golau arlliw croen tywyll
-👩🏼‍💻	technolegwraig arlliw croen canolig-golau
-👩🏼‍💼	gweithiwr swyddfa benywaidd arlliw croen canolig-golau
-👩🏼‍🔧	peiriannydd benywaidd arlliw croen canolig-golau
-👩🏼‍🔬	gwyddonwraig arlliw croen canolig-golau
-👩🏼‍🚀	gofodwraig arlliw croen canolig-golau
-👩🏼‍🚒	menyw tân arlliw croen canolig-golau
-👩🏼‍🤝‍👨🏻	dyn a menyw yn dal dwylo arlliw croen canolig-golau arlliw croen golau
-👩🏼‍🤝‍👨🏽	dyn a menyw yn dal dwylo arlliw croen canolig-golau arlliw croen canolog
-👩🏼‍🤝‍👨🏾	dyn a menyw yn dal dwylo arlliw croen canolig-golau arlliw croen canolig-tywyll
-👩🏼‍🤝‍👨🏿	dyn a menyw yn dal dwylo arlliw croen canolig-golau arlliw croen tywyll
-👩🏼‍🤝‍👩🏻	dwy fenyw yn dal dwylo arlliw croen canolig-golau arlliw croen golau
-👩🏼‍🤝‍👩🏽	dwy fenyw yn dal dwylo arlliw croen canolig-golau arlliw croen canolog
-👩🏼‍🤝‍👩🏾	dwy fenyw yn dal dwylo arlliw croen canolig-golau arlliw croen canolig-tywyll
-👩🏼‍🤝‍👩🏿	dwy fenyw yn dal dwylo arlliw croen canolig-golau arlliw croen tywyll
-👩🏼‍🦯	menyw â ffon wen arlliw croen canolig-golau
-👩🏼‍🦯‍➡	menyw â ffon wen arlliw croen canolig-golau wynebu i’r dde
-👩🏼‍🦰	menyw arlliw croen canolig-golau gwallt coch
-👩🏼‍🦱	menyw arlliw croen canolig-golau gwallt cyrliog
-👩🏼‍🦲	menyw arlliw croen canolig-golau moel
-👩🏼‍🦳	menyw arlliw croen canolig-golau gwallt gwyn
-👩🏼‍🦼	menyw mewn cadair olwyn fodur arlliw croen canolig-golau
-👩🏼‍🦼‍➡	menyw mewn cadair olwyn fodur arlliw croen canolig-golau wynebu i’r dde
-👩🏼‍🦽	menyw mewn cadair olwyn arlliw croen canolig-golau
-👩🏼‍🦽‍➡	menyw mewn cadair olwyn arlliw croen canolig-golau wynebu i’r dde
-👩🏼‍🫯‍👩🏻	menywod yn reslo arlliw croen canolig-golau arlliw croen golau
-👩🏼‍🫯‍👩🏽	menywod yn reslo arlliw croen canolig-golau arlliw croen canolog
-👩🏼‍🫯‍👩🏾	menywod yn reslo arlliw croen canolig-golau arlliw croen canolig-tywyll
-👩🏼‍🫯‍👩🏿	menywod yn reslo arlliw croen canolig-golau arlliw croen tywyll
+👩🏼✈	peilot benywaidd arlliw croen canolig-golau
+👩🏼❤👨🏻	pâr a chalon menyw dyn arlliw croen canolig-golau arlliw croen golau
+👩🏼❤👨🏼	pâr a chalon menyw dyn arlliw croen canolig-golau
+👩🏼❤👨🏽	pâr a chalon menyw dyn arlliw croen canolig-golau arlliw croen canolog
+👩🏼❤👨🏾	pâr a chalon menyw dyn arlliw croen canolig-golau arlliw croen canolig-tywyll
+👩🏼❤👨🏿	pâr a chalon menyw dyn arlliw croen canolig-golau arlliw croen tywyll
+👩🏼❤👩🏻	pâr a chalon menyw menyw arlliw croen canolig-golau arlliw croen golau
+👩🏼❤👩🏼	pâr a chalon menyw menyw arlliw croen canolig-golau
+👩🏼❤👩🏽	pâr a chalon menyw menyw arlliw croen canolig-golau arlliw croen canolog
+👩🏼❤👩🏾	pâr a chalon menyw menyw arlliw croen canolig-golau arlliw croen canolig-tywyll
+👩🏼❤👩🏿	pâr a chalon menyw menyw arlliw croen canolig-golau arlliw croen tywyll
+👩🏼❤💋👨🏻	cusan menyw dyn arlliw croen canolig-golau arlliw croen golau
+👩🏼❤💋👨🏼	cusan menyw dyn arlliw croen canolig-golau
+👩🏼❤💋👨🏽	cusan menyw dyn arlliw croen canolig-golau arlliw croen canolog
+👩🏼❤💋👨🏾	cusan menyw dyn arlliw croen canolig-golau arlliw croen canolig-tywyll
+👩🏼❤💋👨🏿	cusan menyw dyn arlliw croen canolig-golau arlliw croen tywyll
+👩🏼❤💋👩🏻	cusan menyw menyw arlliw croen canolig-golau arlliw croen golau
+👩🏼❤💋👩🏼	cusan menyw menyw arlliw croen canolig-golau
+👩🏼❤💋👩🏽	cusan menyw menyw arlliw croen canolig-golau arlliw croen canolog
+👩🏼❤💋👩🏾	cusan menyw menyw arlliw croen canolig-golau arlliw croen canolig-tywyll
+👩🏼❤💋👩🏿	cusan menyw menyw arlliw croen canolig-golau arlliw croen tywyll
+👩🏼⚕	gweithiwr iechyd benywaidd arlliw croen canolig-golau
+👩🏼⚖	barnwres arlliw croen canolig-golau
+👩🏼🌾	ffarmwraig arlliw croen canolig-golau
+👩🏼🍳	cogyddes arlliw croen canolig-golau
+👩🏼🍼	menyw yn bwydo babi arlliw croen canolig-golau
+👩🏼🎓	myfyrwraig arlliw croen canolig-golau
+👩🏼🎤	cantores arlliw croen canolig-golau
+👩🏼🎨	arlunwraig arlliw croen canolig-golau
+👩🏼🏫	athrawes arlliw croen canolig-golau
+👩🏼🏭	gweithwraig ffatri arlliw croen canolig-golau
+👩🏼🐰👩🏻	menyw mewn parti arlliw croen canolig-golau arlliw croen golau
+👩🏼🐰👩🏽	menyw mewn parti arlliw croen canolig-golau arlliw croen canolog
+👩🏼🐰👩🏾	menyw mewn parti arlliw croen canolig-golau arlliw croen canolig-tywyll
+👩🏼🐰👩🏿	menyw mewn parti arlliw croen canolig-golau arlliw croen tywyll
+👩🏼💻	technolegwraig arlliw croen canolig-golau
+👩🏼💼	gweithiwr swyddfa benywaidd arlliw croen canolig-golau
+👩🏼🔧	peiriannydd benywaidd arlliw croen canolig-golau
+👩🏼🔬	gwyddonwraig arlliw croen canolig-golau
+👩🏼🚀	gofodwraig arlliw croen canolig-golau
+👩🏼🚒	menyw tân arlliw croen canolig-golau
+👩🏼🤝👨🏻	dyn a menyw yn dal dwylo arlliw croen canolig-golau arlliw croen golau
+👩🏼🤝👨🏽	dyn a menyw yn dal dwylo arlliw croen canolig-golau arlliw croen canolog
+👩🏼🤝👨🏾	dyn a menyw yn dal dwylo arlliw croen canolig-golau arlliw croen canolig-tywyll
+👩🏼🤝👨🏿	dyn a menyw yn dal dwylo arlliw croen canolig-golau arlliw croen tywyll
+👩🏼🤝👩🏻	dwy fenyw yn dal dwylo arlliw croen canolig-golau arlliw croen golau
+👩🏼🤝👩🏽	dwy fenyw yn dal dwylo arlliw croen canolig-golau arlliw croen canolog
+👩🏼🤝👩🏾	dwy fenyw yn dal dwylo arlliw croen canolig-golau arlliw croen canolig-tywyll
+👩🏼🤝👩🏿	dwy fenyw yn dal dwylo arlliw croen canolig-golau arlliw croen tywyll
+👩🏼🦯	menyw â ffon wen arlliw croen canolig-golau
+👩🏼🦯➡	menyw â ffon wen arlliw croen canolig-golau wynebu i’r dde
+👩🏼🦰	menyw arlliw croen canolig-golau gwallt coch
+👩🏼🦱	menyw arlliw croen canolig-golau gwallt cyrliog
+👩🏼🦲	menyw arlliw croen canolig-golau moel
+👩🏼🦳	menyw arlliw croen canolig-golau gwallt gwyn
+👩🏼🦼	menyw mewn cadair olwyn fodur arlliw croen canolig-golau
+👩🏼🦼➡	menyw mewn cadair olwyn fodur arlliw croen canolig-golau wynebu i’r dde
+👩🏼🦽	menyw mewn cadair olwyn arlliw croen canolig-golau
+👩🏼🦽➡	menyw mewn cadair olwyn arlliw croen canolig-golau wynebu i’r dde
+👩🏼🫯👩🏻	menywod yn reslo arlliw croen canolig-golau arlliw croen golau
+👩🏼🫯👩🏽	menywod yn reslo arlliw croen canolig-golau arlliw croen canolog
+👩🏼🫯👩🏾	menywod yn reslo arlliw croen canolig-golau arlliw croen canolig-tywyll
+👩🏼🫯👩🏿	menywod yn reslo arlliw croen canolig-golau arlliw croen tywyll
 👩🏽	menyw arlliw croen canolog
-👩🏽‍✈	peilot benywaidd arlliw croen canolog
-👩🏽‍❤‍👨🏻	pâr a chalon menyw dyn arlliw croen canolog arlliw croen golau
-👩🏽‍❤‍👨🏼	pâr a chalon menyw dyn arlliw croen canolog arlliw croen canolig-golau
-👩🏽‍❤‍👨🏽	pâr a chalon menyw dyn arlliw croen canolog
-👩🏽‍❤‍👨🏾	pâr a chalon menyw dyn arlliw croen canolog arlliw croen canolig-tywyll
-👩🏽‍❤‍👨🏿	pâr a chalon menyw dyn arlliw croen canolog arlliw croen tywyll
-👩🏽‍❤‍👩🏻	pâr a chalon menyw menyw arlliw croen canolog arlliw croen golau
-👩🏽‍❤‍👩🏼	pâr a chalon menyw menyw arlliw croen canolog arlliw croen canolig-golau
-👩🏽‍❤‍👩🏽	pâr a chalon menyw menyw arlliw croen canolog
-👩🏽‍❤‍👩🏾	pâr a chalon menyw menyw arlliw croen canolog arlliw croen canolig-tywyll
-👩🏽‍❤‍👩🏿	pâr a chalon menyw menyw arlliw croen canolog arlliw croen tywyll
-👩🏽‍❤‍💋‍👨🏻	cusan menyw dyn arlliw croen canolog arlliw croen golau
-👩🏽‍❤‍💋‍👨🏼	cusan menyw dyn arlliw croen canolog arlliw croen canolig-golau
-👩🏽‍❤‍💋‍👨🏽	cusan menyw dyn arlliw croen canolog
-👩🏽‍❤‍💋‍👨🏾	cusan menyw dyn arlliw croen canolog arlliw croen canolig-tywyll
-👩🏽‍❤‍💋‍👨🏿	cusan menyw dyn arlliw croen canolog arlliw croen tywyll
-👩🏽‍❤‍💋‍👩🏻	cusan menyw menyw arlliw croen canolog arlliw croen golau
-👩🏽‍❤‍💋‍👩🏼	cusan menyw menyw arlliw croen canolog arlliw croen canolig-golau
-👩🏽‍❤‍💋‍👩🏽	cusan menyw menyw arlliw croen canolog
-👩🏽‍❤‍💋‍👩🏾	cusan menyw menyw arlliw croen canolog arlliw croen canolig-tywyll
-👩🏽‍❤‍💋‍👩🏿	cusan menyw menyw arlliw croen canolog arlliw croen tywyll
-👩🏽‍⚕	gweithiwr iechyd benywaidd arlliw croen canolog
-👩🏽‍⚖	barnwres arlliw croen canolog
-👩🏽‍🌾	ffarmwraig arlliw croen canolog
-👩🏽‍🍳	cogyddes arlliw croen canolog
-👩🏽‍🍼	menyw yn bwydo babi arlliw croen canolog
-👩🏽‍🎓	myfyrwraig arlliw croen canolog
-👩🏽‍🎤	cantores arlliw croen canolog
-👩🏽‍🎨	arlunwraig arlliw croen canolog
-👩🏽‍🏫	athrawes arlliw croen canolog
-👩🏽‍🏭	gweithwraig ffatri arlliw croen canolog
-👩🏽‍🐰‍👩🏻	menyw mewn parti arlliw croen canolog arlliw croen golau
-👩🏽‍🐰‍👩🏼	menyw mewn parti arlliw croen canolog arlliw croen canolig-golau
-👩🏽‍🐰‍👩🏾	menyw mewn parti arlliw croen canolog arlliw croen canolig-tywyll
-👩🏽‍🐰‍👩🏿	menyw mewn parti arlliw croen canolog arlliw croen tywyll
-👩🏽‍💻	technolegwraig arlliw croen canolog
-👩🏽‍💼	gweithiwr swyddfa benywaidd arlliw croen canolog
-👩🏽‍🔧	peiriannydd benywaidd arlliw croen canolog
-👩🏽‍🔬	gwyddonwraig arlliw croen canolog
-👩🏽‍🚀	gofodwraig arlliw croen canolog
-👩🏽‍🚒	menyw tân arlliw croen canolog
-👩🏽‍🤝‍👨🏻	dyn a menyw yn dal dwylo arlliw croen canolog arlliw croen golau
-👩🏽‍🤝‍👨🏼	dyn a menyw yn dal dwylo arlliw croen canolog arlliw croen canolig-golau
-👩🏽‍🤝‍👨🏾	dyn a menyw yn dal dwylo arlliw croen canolog arlliw croen canolig-tywyll
-👩🏽‍🤝‍👨🏿	dyn a menyw yn dal dwylo arlliw croen canolog arlliw croen tywyll
-👩🏽‍🤝‍👩🏻	dwy fenyw yn dal dwylo arlliw croen canolog arlliw croen golau
-👩🏽‍🤝‍👩🏼	dwy fenyw yn dal dwylo arlliw croen canolog arlliw croen canolig-golau
-👩🏽‍🤝‍👩🏾	dwy fenyw yn dal dwylo arlliw croen canolog arlliw croen canolig-tywyll
-👩🏽‍🤝‍👩🏿	dwy fenyw yn dal dwylo arlliw croen canolog arlliw croen tywyll
-👩🏽‍🦯	menyw â ffon wen arlliw croen canolog
-👩🏽‍🦯‍➡	menyw â ffon wen arlliw croen canolog wynebu i’r dde
-👩🏽‍🦰	menyw arlliw croen canolog gwallt coch
-👩🏽‍🦱	menyw arlliw croen canolog gwallt cyrliog
-👩🏽‍🦲	menyw arlliw croen canolog moel
-👩🏽‍🦳	menyw arlliw croen canolog gwallt gwyn
-👩🏽‍🦼	menyw mewn cadair olwyn fodur arlliw croen canolog
-👩🏽‍🦼‍➡	menyw mewn cadair olwyn fodur arlliw croen canolog wynebu i’r dde
-👩🏽‍🦽	menyw mewn cadair olwyn arlliw croen canolog
-👩🏽‍🦽‍➡	menyw mewn cadair olwyn arlliw croen canolog wynebu i’r dde
-👩🏽‍🫯‍👩🏻	menywod yn reslo arlliw croen canolog arlliw croen golau
-👩🏽‍🫯‍👩🏼	menywod yn reslo arlliw croen canolog arlliw croen canolig-golau
-👩🏽‍🫯‍👩🏾	menywod yn reslo arlliw croen canolog arlliw croen canolig-tywyll
-👩🏽‍🫯‍👩🏿	menywod yn reslo arlliw croen canolog arlliw croen tywyll
+👩🏽✈	peilot benywaidd arlliw croen canolog
+👩🏽❤👨🏻	pâr a chalon menyw dyn arlliw croen canolog arlliw croen golau
+👩🏽❤👨🏼	pâr a chalon menyw dyn arlliw croen canolog arlliw croen canolig-golau
+👩🏽❤👨🏽	pâr a chalon menyw dyn arlliw croen canolog
+👩🏽❤👨🏾	pâr a chalon menyw dyn arlliw croen canolog arlliw croen canolig-tywyll
+👩🏽❤👨🏿	pâr a chalon menyw dyn arlliw croen canolog arlliw croen tywyll
+👩🏽❤👩🏻	pâr a chalon menyw menyw arlliw croen canolog arlliw croen golau
+👩🏽❤👩🏼	pâr a chalon menyw menyw arlliw croen canolog arlliw croen canolig-golau
+👩🏽❤👩🏽	pâr a chalon menyw menyw arlliw croen canolog
+👩🏽❤👩🏾	pâr a chalon menyw menyw arlliw croen canolog arlliw croen canolig-tywyll
+👩🏽❤👩🏿	pâr a chalon menyw menyw arlliw croen canolog arlliw croen tywyll
+👩🏽❤💋👨🏻	cusan menyw dyn arlliw croen canolog arlliw croen golau
+👩🏽❤💋👨🏼	cusan menyw dyn arlliw croen canolog arlliw croen canolig-golau
+👩🏽❤💋👨🏽	cusan menyw dyn arlliw croen canolog
+👩🏽❤💋👨🏾	cusan menyw dyn arlliw croen canolog arlliw croen canolig-tywyll
+👩🏽❤💋👨🏿	cusan menyw dyn arlliw croen canolog arlliw croen tywyll
+👩🏽❤💋👩🏻	cusan menyw menyw arlliw croen canolog arlliw croen golau
+👩🏽❤💋👩🏼	cusan menyw menyw arlliw croen canolog arlliw croen canolig-golau
+👩🏽❤💋👩🏽	cusan menyw menyw arlliw croen canolog
+👩🏽❤💋👩🏾	cusan menyw menyw arlliw croen canolog arlliw croen canolig-tywyll
+👩🏽❤💋👩🏿	cusan menyw menyw arlliw croen canolog arlliw croen tywyll
+👩🏽⚕	gweithiwr iechyd benywaidd arlliw croen canolog
+👩🏽⚖	barnwres arlliw croen canolog
+👩🏽🌾	ffarmwraig arlliw croen canolog
+👩🏽🍳	cogyddes arlliw croen canolog
+👩🏽🍼	menyw yn bwydo babi arlliw croen canolog
+👩🏽🎓	myfyrwraig arlliw croen canolog
+👩🏽🎤	cantores arlliw croen canolog
+👩🏽🎨	arlunwraig arlliw croen canolog
+👩🏽🏫	athrawes arlliw croen canolog
+👩🏽🏭	gweithwraig ffatri arlliw croen canolog
+👩🏽🐰👩🏻	menyw mewn parti arlliw croen canolog arlliw croen golau
+👩🏽🐰👩🏼	menyw mewn parti arlliw croen canolog arlliw croen canolig-golau
+👩🏽🐰👩🏾	menyw mewn parti arlliw croen canolog arlliw croen canolig-tywyll
+👩🏽🐰👩🏿	menyw mewn parti arlliw croen canolog arlliw croen tywyll
+👩🏽💻	technolegwraig arlliw croen canolog
+👩🏽💼	gweithiwr swyddfa benywaidd arlliw croen canolog
+👩🏽🔧	peiriannydd benywaidd arlliw croen canolog
+👩🏽🔬	gwyddonwraig arlliw croen canolog
+👩🏽🚀	gofodwraig arlliw croen canolog
+👩🏽🚒	menyw tân arlliw croen canolog
+👩🏽🤝👨🏻	dyn a menyw yn dal dwylo arlliw croen canolog arlliw croen golau
+👩🏽🤝👨🏼	dyn a menyw yn dal dwylo arlliw croen canolog arlliw croen canolig-golau
+👩🏽🤝👨🏾	dyn a menyw yn dal dwylo arlliw croen canolog arlliw croen canolig-tywyll
+👩🏽🤝👨🏿	dyn a menyw yn dal dwylo arlliw croen canolog arlliw croen tywyll
+👩🏽🤝👩🏻	dwy fenyw yn dal dwylo arlliw croen canolog arlliw croen golau
+👩🏽🤝👩🏼	dwy fenyw yn dal dwylo arlliw croen canolog arlliw croen canolig-golau
+👩🏽🤝👩🏾	dwy fenyw yn dal dwylo arlliw croen canolog arlliw croen canolig-tywyll
+👩🏽🤝👩🏿	dwy fenyw yn dal dwylo arlliw croen canolog arlliw croen tywyll
+👩🏽🦯	menyw â ffon wen arlliw croen canolog
+👩🏽🦯➡	menyw â ffon wen arlliw croen canolog wynebu i’r dde
+👩🏽🦰	menyw arlliw croen canolog gwallt coch
+👩🏽🦱	menyw arlliw croen canolog gwallt cyrliog
+👩🏽🦲	menyw arlliw croen canolog moel
+👩🏽🦳	menyw arlliw croen canolog gwallt gwyn
+👩🏽🦼	menyw mewn cadair olwyn fodur arlliw croen canolog
+👩🏽🦼➡	menyw mewn cadair olwyn fodur arlliw croen canolog wynebu i’r dde
+👩🏽🦽	menyw mewn cadair olwyn arlliw croen canolog
+👩🏽🦽➡	menyw mewn cadair olwyn arlliw croen canolog wynebu i’r dde
+👩🏽🫯👩🏻	menywod yn reslo arlliw croen canolog arlliw croen golau
+👩🏽🫯👩🏼	menywod yn reslo arlliw croen canolog arlliw croen canolig-golau
+👩🏽🫯👩🏾	menywod yn reslo arlliw croen canolog arlliw croen canolig-tywyll
+👩🏽🫯👩🏿	menywod yn reslo arlliw croen canolog arlliw croen tywyll
 👩🏾	menyw arlliw croen canolig-tywyll
-👩🏾‍✈	peilot benywaidd arlliw croen canolig-tywyll
-👩🏾‍❤‍👨🏻	pâr a chalon menyw dyn arlliw croen canolig-tywyll arlliw croen golau
-👩🏾‍❤‍👨🏼	pâr a chalon menyw dyn arlliw croen canolig-tywyll arlliw croen canolig-golau
-👩🏾‍❤‍👨🏽	pâr a chalon menyw dyn arlliw croen canolig-tywyll arlliw croen canolog
-👩🏾‍❤‍👨🏾	pâr a chalon menyw dyn arlliw croen canolig-tywyll
-👩🏾‍❤‍👨🏿	pâr a chalon menyw dyn arlliw croen canolig-tywyll arlliw croen tywyll
-👩🏾‍❤‍👩🏻	pâr a chalon menyw menyw arlliw croen canolig-tywyll arlliw croen golau
-👩🏾‍❤‍👩🏼	pâr a chalon menyw menyw arlliw croen canolig-tywyll arlliw croen canolig-golau
-👩🏾‍❤‍👩🏽	pâr a chalon menyw menyw arlliw croen canolig-tywyll arlliw croen canolog
-👩🏾‍❤‍👩🏾	pâr a chalon menyw menyw arlliw croen canolig-tywyll
-👩🏾‍❤‍👩🏿	pâr a chalon menyw menyw arlliw croen canolig-tywyll arlliw croen tywyll
-👩🏾‍❤‍💋‍👨🏻	cusan menyw dyn arlliw croen canolig-tywyll arlliw croen golau
-👩🏾‍❤‍💋‍👨🏼	cusan menyw dyn arlliw croen canolig-tywyll arlliw croen canolig-golau
-👩🏾‍❤‍💋‍👨🏽	cusan menyw dyn arlliw croen canolig-tywyll arlliw croen canolog
-👩🏾‍❤‍💋‍👨🏾	cusan menyw dyn arlliw croen canolig-tywyll
-👩🏾‍❤‍💋‍👨🏿	cusan menyw dyn arlliw croen canolig-tywyll arlliw croen tywyll
-👩🏾‍❤‍💋‍👩🏻	cusan menyw menyw arlliw croen canolig-tywyll arlliw croen golau
-👩🏾‍❤‍💋‍👩🏼	cusan menyw menyw arlliw croen canolig-tywyll arlliw croen canolig-golau
-👩🏾‍❤‍💋‍👩🏽	cusan menyw menyw arlliw croen canolig-tywyll arlliw croen canolog
-👩🏾‍❤‍💋‍👩🏾	cusan menyw menyw arlliw croen canolig-tywyll
-👩🏾‍❤‍💋‍👩🏿	cusan menyw menyw arlliw croen canolig-tywyll arlliw croen tywyll
-👩🏾‍⚕	gweithiwr iechyd benywaidd arlliw croen canolig-tywyll
-👩🏾‍⚖	barnwres arlliw croen canolig-tywyll
-👩🏾‍🌾	ffarmwraig arlliw croen canolig-tywyll
-👩🏾‍🍳	cogyddes arlliw croen canolig-tywyll
-👩🏾‍🍼	menyw yn bwydo babi arlliw croen canolig-tywyll
-👩🏾‍🎓	myfyrwraig arlliw croen canolig-tywyll
-👩🏾‍🎤	cantores arlliw croen canolig-tywyll
-👩🏾‍🎨	arlunwraig arlliw croen canolig-tywyll
-👩🏾‍🏫	athrawes arlliw croen canolig-tywyll
-👩🏾‍🏭	gweithwraig ffatri arlliw croen canolig-tywyll
-👩🏾‍🐰‍👩🏻	menyw mewn parti arlliw croen canolig-tywyll arlliw croen golau
-👩🏾‍🐰‍👩🏼	menyw mewn parti arlliw croen canolig-tywyll arlliw croen canolig-golau
-👩🏾‍🐰‍👩🏽	menyw mewn parti arlliw croen canolig-tywyll arlliw croen canolog
-👩🏾‍🐰‍👩🏿	menyw mewn parti arlliw croen canolig-tywyll arlliw croen tywyll
-👩🏾‍💻	technolegwraig arlliw croen canolig-tywyll
-👩🏾‍💼	gweithiwr swyddfa benywaidd arlliw croen canolig-tywyll
-👩🏾‍🔧	peiriannydd benywaidd arlliw croen canolig-tywyll
-👩🏾‍🔬	gwyddonwraig arlliw croen canolig-tywyll
-👩🏾‍🚀	gofodwraig arlliw croen canolig-tywyll
-👩🏾‍🚒	menyw tân arlliw croen canolig-tywyll
-👩🏾‍🤝‍👨🏻	dyn a menyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen golau
-👩🏾‍🤝‍👨🏼	dyn a menyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolig-golau
-👩🏾‍🤝‍👨🏽	dyn a menyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolog
-👩🏾‍🤝‍👨🏿	dyn a menyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen tywyll
-👩🏾‍🤝‍👩🏻	dwy fenyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen golau
-👩🏾‍🤝‍👩🏼	dwy fenyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolig-golau
-👩🏾‍🤝‍👩🏽	dwy fenyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolog
-👩🏾‍🤝‍👩🏿	dwy fenyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen tywyll
-👩🏾‍🦯	menyw â ffon wen arlliw croen canolig-tywyll
-👩🏾‍🦯‍➡	menyw â ffon wen arlliw croen canolig-tywyll wynebu i’r dde
-👩🏾‍🦰	menyw arlliw croen canolig-tywyll gwallt coch
-👩🏾‍🦱	menyw arlliw croen canolig-tywyll gwallt cyrliog
-👩🏾‍🦲	menyw arlliw croen canolig-tywyll moel
-👩🏾‍🦳	menyw arlliw croen canolig-tywyll gwallt gwyn
-👩🏾‍🦼	menyw mewn cadair olwyn fodur arlliw croen canolig-tywyll
-👩🏾‍🦼‍➡	menyw mewn cadair olwyn fodur arlliw croen canolig-tywyll wynebu i’r dde
-👩🏾‍🦽	menyw mewn cadair olwyn arlliw croen canolig-tywyll
-👩🏾‍🦽‍➡	menyw mewn cadair olwyn arlliw croen canolig-tywyll wynebu i’r dde
-👩🏾‍🫯‍👩🏻	menywod yn reslo arlliw croen canolig-tywyll arlliw croen golau
-👩🏾‍🫯‍👩🏼	menywod yn reslo arlliw croen canolig-tywyll arlliw croen canolig-golau
-👩🏾‍🫯‍👩🏽	menywod yn reslo arlliw croen canolig-tywyll arlliw croen canolog
-👩🏾‍🫯‍👩🏿	menywod yn reslo arlliw croen canolig-tywyll arlliw croen tywyll
+👩🏾✈	peilot benywaidd arlliw croen canolig-tywyll
+👩🏾❤👨🏻	pâr a chalon menyw dyn arlliw croen canolig-tywyll arlliw croen golau
+👩🏾❤👨🏼	pâr a chalon menyw dyn arlliw croen canolig-tywyll arlliw croen canolig-golau
+👩🏾❤👨🏽	pâr a chalon menyw dyn arlliw croen canolig-tywyll arlliw croen canolog
+👩🏾❤👨🏾	pâr a chalon menyw dyn arlliw croen canolig-tywyll
+👩🏾❤👨🏿	pâr a chalon menyw dyn arlliw croen canolig-tywyll arlliw croen tywyll
+👩🏾❤👩🏻	pâr a chalon menyw menyw arlliw croen canolig-tywyll arlliw croen golau
+👩🏾❤👩🏼	pâr a chalon menyw menyw arlliw croen canolig-tywyll arlliw croen canolig-golau
+👩🏾❤👩🏽	pâr a chalon menyw menyw arlliw croen canolig-tywyll arlliw croen canolog
+👩🏾❤👩🏾	pâr a chalon menyw menyw arlliw croen canolig-tywyll
+👩🏾❤👩🏿	pâr a chalon menyw menyw arlliw croen canolig-tywyll arlliw croen tywyll
+👩🏾❤💋👨🏻	cusan menyw dyn arlliw croen canolig-tywyll arlliw croen golau
+👩🏾❤💋👨🏼	cusan menyw dyn arlliw croen canolig-tywyll arlliw croen canolig-golau
+👩🏾❤💋👨🏽	cusan menyw dyn arlliw croen canolig-tywyll arlliw croen canolog
+👩🏾❤💋👨🏾	cusan menyw dyn arlliw croen canolig-tywyll
+👩🏾❤💋👨🏿	cusan menyw dyn arlliw croen canolig-tywyll arlliw croen tywyll
+👩🏾❤💋👩🏻	cusan menyw menyw arlliw croen canolig-tywyll arlliw croen golau
+👩🏾❤💋👩🏼	cusan menyw menyw arlliw croen canolig-tywyll arlliw croen canolig-golau
+👩🏾❤💋👩🏽	cusan menyw menyw arlliw croen canolig-tywyll arlliw croen canolog
+👩🏾❤💋👩🏾	cusan menyw menyw arlliw croen canolig-tywyll
+👩🏾❤💋👩🏿	cusan menyw menyw arlliw croen canolig-tywyll arlliw croen tywyll
+👩🏾⚕	gweithiwr iechyd benywaidd arlliw croen canolig-tywyll
+👩🏾⚖	barnwres arlliw croen canolig-tywyll
+👩🏾🌾	ffarmwraig arlliw croen canolig-tywyll
+👩🏾🍳	cogyddes arlliw croen canolig-tywyll
+👩🏾🍼	menyw yn bwydo babi arlliw croen canolig-tywyll
+👩🏾🎓	myfyrwraig arlliw croen canolig-tywyll
+👩🏾🎤	cantores arlliw croen canolig-tywyll
+👩🏾🎨	arlunwraig arlliw croen canolig-tywyll
+👩🏾🏫	athrawes arlliw croen canolig-tywyll
+👩🏾🏭	gweithwraig ffatri arlliw croen canolig-tywyll
+👩🏾🐰👩🏻	menyw mewn parti arlliw croen canolig-tywyll arlliw croen golau
+👩🏾🐰👩🏼	menyw mewn parti arlliw croen canolig-tywyll arlliw croen canolig-golau
+👩🏾🐰👩🏽	menyw mewn parti arlliw croen canolig-tywyll arlliw croen canolog
+👩🏾🐰👩🏿	menyw mewn parti arlliw croen canolig-tywyll arlliw croen tywyll
+👩🏾💻	technolegwraig arlliw croen canolig-tywyll
+👩🏾💼	gweithiwr swyddfa benywaidd arlliw croen canolig-tywyll
+👩🏾🔧	peiriannydd benywaidd arlliw croen canolig-tywyll
+👩🏾🔬	gwyddonwraig arlliw croen canolig-tywyll
+👩🏾🚀	gofodwraig arlliw croen canolig-tywyll
+👩🏾🚒	menyw tân arlliw croen canolig-tywyll
+👩🏾🤝👨🏻	dyn a menyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen golau
+👩🏾🤝👨🏼	dyn a menyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolig-golau
+👩🏾🤝👨🏽	dyn a menyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolog
+👩🏾🤝👨🏿	dyn a menyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen tywyll
+👩🏾🤝👩🏻	dwy fenyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen golau
+👩🏾🤝👩🏼	dwy fenyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolig-golau
+👩🏾🤝👩🏽	dwy fenyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolog
+👩🏾🤝👩🏿	dwy fenyw yn dal dwylo arlliw croen canolig-tywyll arlliw croen tywyll
+👩🏾🦯	menyw â ffon wen arlliw croen canolig-tywyll
+👩🏾🦯➡	menyw â ffon wen arlliw croen canolig-tywyll wynebu i’r dde
+👩🏾🦰	menyw arlliw croen canolig-tywyll gwallt coch
+👩🏾🦱	menyw arlliw croen canolig-tywyll gwallt cyrliog
+👩🏾🦲	menyw arlliw croen canolig-tywyll moel
+👩🏾🦳	menyw arlliw croen canolig-tywyll gwallt gwyn
+👩🏾🦼	menyw mewn cadair olwyn fodur arlliw croen canolig-tywyll
+👩🏾🦼➡	menyw mewn cadair olwyn fodur arlliw croen canolig-tywyll wynebu i’r dde
+👩🏾🦽	menyw mewn cadair olwyn arlliw croen canolig-tywyll
+👩🏾🦽➡	menyw mewn cadair olwyn arlliw croen canolig-tywyll wynebu i’r dde
+👩🏾🫯👩🏻	menywod yn reslo arlliw croen canolig-tywyll arlliw croen golau
+👩🏾🫯👩🏼	menywod yn reslo arlliw croen canolig-tywyll arlliw croen canolig-golau
+👩🏾🫯👩🏽	menywod yn reslo arlliw croen canolig-tywyll arlliw croen canolog
+👩🏾🫯👩🏿	menywod yn reslo arlliw croen canolig-tywyll arlliw croen tywyll
 👩🏿	menyw arlliw croen tywyll
-👩🏿‍✈	peilot benywaidd arlliw croen tywyll
-👩🏿‍❤‍👨🏻	pâr a chalon menyw dyn arlliw croen tywyll arlliw croen golau
-👩🏿‍❤‍👨🏼	pâr a chalon menyw dyn arlliw croen tywyll arlliw croen canolig-golau
-👩🏿‍❤‍👨🏽	pâr a chalon menyw dyn arlliw croen tywyll arlliw croen canolog
-👩🏿‍❤‍👨🏾	pâr a chalon menyw dyn arlliw croen tywyll arlliw croen canolig-tywyll
-👩🏿‍❤‍👨🏿	pâr a chalon menyw dyn arlliw croen tywyll
-👩🏿‍❤‍👩🏻	pâr a chalon menyw menyw arlliw croen tywyll arlliw croen golau
-👩🏿‍❤‍👩🏼	pâr a chalon menyw menyw arlliw croen tywyll arlliw croen canolig-golau
-👩🏿‍❤‍👩🏽	pâr a chalon menyw menyw arlliw croen tywyll arlliw croen canolog
-👩🏿‍❤‍👩🏾	pâr a chalon menyw menyw arlliw croen tywyll arlliw croen canolig-tywyll
-👩🏿‍❤‍👩🏿	pâr a chalon menyw menyw arlliw croen tywyll
-👩🏿‍❤‍💋‍👨🏻	cusan menyw dyn arlliw croen tywyll arlliw croen golau
-👩🏿‍❤‍💋‍👨🏼	cusan menyw dyn arlliw croen tywyll arlliw croen canolig-golau
-👩🏿‍❤‍💋‍👨🏽	cusan menyw dyn arlliw croen tywyll arlliw croen canolog
-👩🏿‍❤‍💋‍👨🏾	cusan menyw dyn arlliw croen tywyll arlliw croen canolig-tywyll
-👩🏿‍❤‍💋‍👨🏿	cusan menyw dyn arlliw croen tywyll
-👩🏿‍❤‍💋‍👩🏻	cusan menyw menyw arlliw croen tywyll arlliw croen golau
-👩🏿‍❤‍💋‍👩🏼	cusan menyw menyw arlliw croen tywyll arlliw croen canolig-golau
-👩🏿‍❤‍💋‍👩🏽	cusan menyw menyw arlliw croen tywyll arlliw croen canolog
-👩🏿‍❤‍💋‍👩🏾	cusan menyw menyw arlliw croen tywyll arlliw croen canolig-tywyll
-👩🏿‍❤‍💋‍👩🏿	cusan menyw menyw arlliw croen tywyll
-👩🏿‍⚕	gweithiwr iechyd benywaidd arlliw croen tywyll
-👩🏿‍⚖	barnwres arlliw croen tywyll
-👩🏿‍🌾	ffarmwraig arlliw croen tywyll
-👩🏿‍🍳	cogyddes arlliw croen tywyll
-👩🏿‍🍼	menyw yn bwydo babi arlliw croen tywyll
-👩🏿‍🎓	myfyrwraig arlliw croen tywyll
-👩🏿‍🎤	cantores arlliw croen tywyll
-👩🏿‍🎨	arlunwraig arlliw croen tywyll
-👩🏿‍🏫	athrawes arlliw croen tywyll
-👩🏿‍🏭	gweithwraig ffatri arlliw croen tywyll
-👩🏿‍🐰‍👩🏻	menyw mewn parti arlliw croen tywyll arlliw croen golau
-👩🏿‍🐰‍👩🏼	menyw mewn parti arlliw croen tywyll arlliw croen canolig-golau
-👩🏿‍🐰‍👩🏽	menyw mewn parti arlliw croen tywyll arlliw croen canolog
-👩🏿‍🐰‍👩🏾	menyw mewn parti arlliw croen tywyll arlliw croen canolig-tywyll
-👩🏿‍💻	technolegwraig arlliw croen tywyll
-👩🏿‍💼	gweithiwr swyddfa benywaidd arlliw croen tywyll
-👩🏿‍🔧	peiriannydd benywaidd arlliw croen tywyll
-👩🏿‍🔬	gwyddonwraig arlliw croen tywyll
-👩🏿‍🚀	gofodwraig arlliw croen tywyll
-👩🏿‍🚒	menyw tân arlliw croen tywyll
-👩🏿‍🤝‍👨🏻	dyn a menyw yn dal dwylo arlliw croen tywyll arlliw croen golau
-👩🏿‍🤝‍👨🏼	dyn a menyw yn dal dwylo arlliw croen tywyll arlliw croen canolig-golau
-👩🏿‍🤝‍👨🏽	dyn a menyw yn dal dwylo arlliw croen tywyll arlliw croen canolog
-👩🏿‍🤝‍👨🏾	dyn a menyw yn dal dwylo arlliw croen tywyll arlliw croen canolig-tywyll
-👩🏿‍🤝‍👩🏻	dwy fenyw yn dal dwylo arlliw croen tywyll arlliw croen golau
-👩🏿‍🤝‍👩🏼	dwy fenyw yn dal dwylo arlliw croen tywyll arlliw croen canolig-golau
-👩🏿‍🤝‍👩🏽	dwy fenyw yn dal dwylo arlliw croen tywyll arlliw croen canolog
-👩🏿‍🤝‍👩🏾	dwy fenyw yn dal dwylo arlliw croen tywyll arlliw croen canolig-tywyll
-👩🏿‍🦯	menyw â ffon wen arlliw croen tywyll
-👩🏿‍🦯‍➡	menyw â ffon wen arlliw croen tywyll wynebu i’r dde
-👩🏿‍🦰	menyw arlliw croen tywyll gwallt coch
-👩🏿‍🦱	menyw arlliw croen tywyll gwallt cyrliog
-👩🏿‍🦲	menyw arlliw croen tywyll moel
-👩🏿‍🦳	menyw arlliw croen tywyll gwallt gwyn
-👩🏿‍🦼	menyw mewn cadair olwyn fodur arlliw croen tywyll
-👩🏿‍🦼‍➡	menyw mewn cadair olwyn fodur arlliw croen tywyll wynebu i’r dde
-👩🏿‍🦽	menyw mewn cadair olwyn arlliw croen tywyll
-👩🏿‍🦽‍➡	menyw mewn cadair olwyn arlliw croen tywyll wynebu i’r dde
-👩🏿‍🫯‍👩🏻	menywod yn reslo arlliw croen tywyll arlliw croen golau
-👩🏿‍🫯‍👩🏼	menywod yn reslo arlliw croen tywyll arlliw croen canolig-golau
-👩🏿‍🫯‍👩🏽	menywod yn reslo arlliw croen tywyll arlliw croen canolog
-👩🏿‍🫯‍👩🏾	menywod yn reslo arlliw croen tywyll arlliw croen canolig-tywyll
-👩‍👦	teulu menyw bachgen
-👩‍👦‍👦	teulu menyw bachgen bachgen
-👩‍👧	teulu menyw merch
-👩‍👧‍👦	teulu menyw merch bachgen
-👩‍👧‍👧	teulu menyw merch merch
-👩‍👩‍👦	teulu menyw menyw bachgen
-👩‍👩‍👦‍👦	teulu menyw menyw bachgen bachgen
-👩‍👩‍👧	teulu menyw menyw merch
-👩‍👩‍👧‍👦	teulu menyw menyw merch bachgen
-👩‍👩‍👧‍👧	teulu menyw menyw merch merch
-👩‍💻	technolegwraig
-👩‍💼	gweithiwr swyddfa benywaidd
-👩‍🔧	peiriannydd benywaidd
-👩‍🔬	gwyddonwraig
-👩‍🚀	gofodwraig
-👩‍🚒	menyw tân
-👩‍🦯	menyw â ffon wen
-👩‍🦯‍➡	menyw â ffon wen wynebu i’r dde
-👩‍🦰	menyw gwallt coch
-👩‍🦱	menyw gwallt cyrliog
-👩‍🦲	menyw moel
-👩‍🦳	menyw gwallt gwyn
-👩‍🦼	menyw mewn cadair olwyn fodur
-👩‍🦼‍➡	menyw mewn cadair olwyn fodur wynebu i’r dde
-👩‍🦽	menyw mewn cadair olwyn
-👩‍🦽‍➡	menyw mewn cadair olwyn wynebu i’r dde
+👩🏿✈	peilot benywaidd arlliw croen tywyll
+👩🏿❤👨🏻	pâr a chalon menyw dyn arlliw croen tywyll arlliw croen golau
+👩🏿❤👨🏼	pâr a chalon menyw dyn arlliw croen tywyll arlliw croen canolig-golau
+👩🏿❤👨🏽	pâr a chalon menyw dyn arlliw croen tywyll arlliw croen canolog
+👩🏿❤👨🏾	pâr a chalon menyw dyn arlliw croen tywyll arlliw croen canolig-tywyll
+👩🏿❤👨🏿	pâr a chalon menyw dyn arlliw croen tywyll
+👩🏿❤👩🏻	pâr a chalon menyw menyw arlliw croen tywyll arlliw croen golau
+👩🏿❤👩🏼	pâr a chalon menyw menyw arlliw croen tywyll arlliw croen canolig-golau
+👩🏿❤👩🏽	pâr a chalon menyw menyw arlliw croen tywyll arlliw croen canolog
+👩🏿❤👩🏾	pâr a chalon menyw menyw arlliw croen tywyll arlliw croen canolig-tywyll
+👩🏿❤👩🏿	pâr a chalon menyw menyw arlliw croen tywyll
+👩🏿❤💋👨🏻	cusan menyw dyn arlliw croen tywyll arlliw croen golau
+👩🏿❤💋👨🏼	cusan menyw dyn arlliw croen tywyll arlliw croen canolig-golau
+👩🏿❤💋👨🏽	cusan menyw dyn arlliw croen tywyll arlliw croen canolog
+👩🏿❤💋👨🏾	cusan menyw dyn arlliw croen tywyll arlliw croen canolig-tywyll
+👩🏿❤💋👨🏿	cusan menyw dyn arlliw croen tywyll
+👩🏿❤💋👩🏻	cusan menyw menyw arlliw croen tywyll arlliw croen golau
+👩🏿❤💋👩🏼	cusan menyw menyw arlliw croen tywyll arlliw croen canolig-golau
+👩🏿❤💋👩🏽	cusan menyw menyw arlliw croen tywyll arlliw croen canolog
+👩🏿❤💋👩🏾	cusan menyw menyw arlliw croen tywyll arlliw croen canolig-tywyll
+👩🏿❤💋👩🏿	cusan menyw menyw arlliw croen tywyll
+👩🏿⚕	gweithiwr iechyd benywaidd arlliw croen tywyll
+👩🏿⚖	barnwres arlliw croen tywyll
+👩🏿🌾	ffarmwraig arlliw croen tywyll
+👩🏿🍳	cogyddes arlliw croen tywyll
+👩🏿🍼	menyw yn bwydo babi arlliw croen tywyll
+👩🏿🎓	myfyrwraig arlliw croen tywyll
+👩🏿🎤	cantores arlliw croen tywyll
+👩🏿🎨	arlunwraig arlliw croen tywyll
+👩🏿🏫	athrawes arlliw croen tywyll
+👩🏿🏭	gweithwraig ffatri arlliw croen tywyll
+👩🏿🐰👩🏻	menyw mewn parti arlliw croen tywyll arlliw croen golau
+👩🏿🐰👩🏼	menyw mewn parti arlliw croen tywyll arlliw croen canolig-golau
+👩🏿🐰👩🏽	menyw mewn parti arlliw croen tywyll arlliw croen canolog
+👩🏿🐰👩🏾	menyw mewn parti arlliw croen tywyll arlliw croen canolig-tywyll
+👩🏿💻	technolegwraig arlliw croen tywyll
+👩🏿💼	gweithiwr swyddfa benywaidd arlliw croen tywyll
+👩🏿🔧	peiriannydd benywaidd arlliw croen tywyll
+👩🏿🔬	gwyddonwraig arlliw croen tywyll
+👩🏿🚀	gofodwraig arlliw croen tywyll
+👩🏿🚒	menyw tân arlliw croen tywyll
+👩🏿🤝👨🏻	dyn a menyw yn dal dwylo arlliw croen tywyll arlliw croen golau
+👩🏿🤝👨🏼	dyn a menyw yn dal dwylo arlliw croen tywyll arlliw croen canolig-golau
+👩🏿🤝👨🏽	dyn a menyw yn dal dwylo arlliw croen tywyll arlliw croen canolog
+👩🏿🤝👨🏾	dyn a menyw yn dal dwylo arlliw croen tywyll arlliw croen canolig-tywyll
+👩🏿🤝👩🏻	dwy fenyw yn dal dwylo arlliw croen tywyll arlliw croen golau
+👩🏿🤝👩🏼	dwy fenyw yn dal dwylo arlliw croen tywyll arlliw croen canolig-golau
+👩🏿🤝👩🏽	dwy fenyw yn dal dwylo arlliw croen tywyll arlliw croen canolog
+👩🏿🤝👩🏾	dwy fenyw yn dal dwylo arlliw croen tywyll arlliw croen canolig-tywyll
+👩🏿🦯	menyw â ffon wen arlliw croen tywyll
+👩🏿🦯➡	menyw â ffon wen arlliw croen tywyll wynebu i’r dde
+👩🏿🦰	menyw arlliw croen tywyll gwallt coch
+👩🏿🦱	menyw arlliw croen tywyll gwallt cyrliog
+👩🏿🦲	menyw arlliw croen tywyll moel
+👩🏿🦳	menyw arlliw croen tywyll gwallt gwyn
+👩🏿🦼	menyw mewn cadair olwyn fodur arlliw croen tywyll
+👩🏿🦼➡	menyw mewn cadair olwyn fodur arlliw croen tywyll wynebu i’r dde
+👩🏿🦽	menyw mewn cadair olwyn arlliw croen tywyll
+👩🏿🦽➡	menyw mewn cadair olwyn arlliw croen tywyll wynebu i’r dde
+👩🏿🫯👩🏻	menywod yn reslo arlliw croen tywyll arlliw croen golau
+👩🏿🫯👩🏼	menywod yn reslo arlliw croen tywyll arlliw croen canolig-golau
+👩🏿🫯👩🏽	menywod yn reslo arlliw croen tywyll arlliw croen canolog
+👩🏿🫯👩🏾	menywod yn reslo arlliw croen tywyll arlliw croen canolig-tywyll
+👩👦	teulu menyw bachgen
+👩👦👦	teulu menyw bachgen bachgen
+👩👧	teulu menyw merch
+👩👧👦	teulu menyw merch bachgen
+👩👧👧	teulu menyw merch merch
+👩👩👦	teulu menyw menyw bachgen
+👩👩👦👦	teulu menyw menyw bachgen bachgen
+👩👩👧	teulu menyw menyw merch
+👩👩👧👦	teulu menyw menyw merch bachgen
+👩👩👧👧	teulu menyw menyw merch merch
+👩💻	technolegwraig
+👩💼	gweithiwr swyddfa benywaidd
+👩🔧	peiriannydd benywaidd
+👩🔬	gwyddonwraig
+👩🚀	gofodwraig
+👩🚒	menyw tân
+👩🦯	menyw â ffon wen
+👩🦯➡	menyw â ffon wen wynebu i’r dde
+👩🦰	menyw gwallt coch
+👩🦱	menyw gwallt cyrliog
+👩🦲	menyw moel
+👩🦳	menyw gwallt gwyn
+👩🦼	menyw mewn cadair olwyn fodur
+👩🦼➡	menyw mewn cadair olwyn fodur wynebu i’r dde
+👩🦽	menyw mewn cadair olwyn
+👩🦽➡	menyw mewn cadair olwyn wynebu i’r dde
 👪	teulu
 👫	dyn a menyw yn dal dwylo
 👫🏻	dyn a menyw yn dal dwylo arlliw croen golau
@@ -2006,77 +2007,77 @@ $textwords
 👭🏾	dwy fenyw yn dal dwylo arlliw croen canolig-tywyll
 👭🏿	dwy fenyw yn dal dwylo arlliw croen tywyll
 👮	heddwas
-👮‍♀	swyddog heddlu benywaidd
-👮‍♂	swyddog heddlu gwrywaidd
+👮♀	swyddog heddlu benywaidd
+👮♂	swyddog heddlu gwrywaidd
 👮🏻	heddwas arlliw croen golau
-👮🏻‍♀	swyddog heddlu benywaidd arlliw croen golau
-👮🏻‍♂	swyddog heddlu gwrywaidd arlliw croen golau
+👮🏻♀	swyddog heddlu benywaidd arlliw croen golau
+👮🏻♂	swyddog heddlu gwrywaidd arlliw croen golau
 👮🏼	heddwas arlliw croen canolig-golau
-👮🏼‍♀	swyddog heddlu benywaidd arlliw croen canolig-golau
-👮🏼‍♂	swyddog heddlu gwrywaidd arlliw croen canolig-golau
+👮🏼♀	swyddog heddlu benywaidd arlliw croen canolig-golau
+👮🏼♂	swyddog heddlu gwrywaidd arlliw croen canolig-golau
 👮🏽	heddwas arlliw croen canolog
-👮🏽‍♀	swyddog heddlu benywaidd arlliw croen canolog
-👮🏽‍♂	swyddog heddlu gwrywaidd arlliw croen canolog
+👮🏽♀	swyddog heddlu benywaidd arlliw croen canolog
+👮🏽♂	swyddog heddlu gwrywaidd arlliw croen canolog
 👮🏾	heddwas arlliw croen canolig-tywyll
-👮🏾‍♀	swyddog heddlu benywaidd arlliw croen canolig-tywyll
-👮🏾‍♂	swyddog heddlu gwrywaidd arlliw croen canolig-tywyll
+👮🏾♀	swyddog heddlu benywaidd arlliw croen canolig-tywyll
+👮🏾♂	swyddog heddlu gwrywaidd arlliw croen canolig-tywyll
 👮🏿	heddwas arlliw croen tywyll
-👮🏿‍♀	swyddog heddlu benywaidd arlliw croen tywyll
-👮🏿‍♂	swyddog heddlu gwrywaidd arlliw croen tywyll
+👮🏿♀	swyddog heddlu benywaidd arlliw croen tywyll
+👮🏿♂	swyddog heddlu gwrywaidd arlliw croen tywyll
 👯	pobl mewn parti
-👯‍♀	menyw mewn parti
-👯‍♂	dyn mewn parti
+👯♀	menyw mewn parti
+👯♂	dyn mewn parti
 👯🏻	pobl mewn parti arlliw croen golau
-👯🏻‍♀	menyw mewn parti arlliw croen golau
-👯🏻‍♂	dyn mewn parti arlliw croen golau
+👯🏻♀	menyw mewn parti arlliw croen golau
+👯🏻♂	dyn mewn parti arlliw croen golau
 👯🏼	pobl mewn parti arlliw croen canolig-golau
-👯🏼‍♀	menyw mewn parti arlliw croen canolig-golau
-👯🏼‍♂	dyn mewn parti arlliw croen canolig-golau
+👯🏼♀	menyw mewn parti arlliw croen canolig-golau
+👯🏼♂	dyn mewn parti arlliw croen canolig-golau
 👯🏽	pobl mewn parti arlliw croen canolog
-👯🏽‍♀	menyw mewn parti arlliw croen canolog
-👯🏽‍♂	dyn mewn parti arlliw croen canolog
+👯🏽♀	menyw mewn parti arlliw croen canolog
+👯🏽♂	dyn mewn parti arlliw croen canolog
 👯🏾	pobl mewn parti arlliw croen canolig-tywyll
-👯🏾‍♀	menyw mewn parti arlliw croen canolig-tywyll
-👯🏾‍♂	dyn mewn parti arlliw croen canolig-tywyll
+👯🏾♀	menyw mewn parti arlliw croen canolig-tywyll
+👯🏾♂	dyn mewn parti arlliw croen canolig-tywyll
 👯🏿	pobl mewn parti arlliw croen tywyll
-👯🏿‍♀	menyw mewn parti arlliw croen tywyll
-👯🏿‍♂	dyn mewn parti arlliw croen tywyll
+👯🏿♀	menyw mewn parti arlliw croen tywyll
+👯🏿♂	dyn mewn parti arlliw croen tywyll
 👰	person yn gwisgo llen
-👰‍♀	menyw yn gwisgo llen
-👰‍♂	dyn yn gwisgo llen
+👰♀	menyw yn gwisgo llen
+👰♂	dyn yn gwisgo llen
 👰🏻	person yn gwisgo llen arlliw croen golau
-👰🏻‍♀	menyw yn gwisgo llen arlliw croen golau
-👰🏻‍♂	dyn yn gwisgo llen arlliw croen golau
+👰🏻♀	menyw yn gwisgo llen arlliw croen golau
+👰🏻♂	dyn yn gwisgo llen arlliw croen golau
 👰🏼	person yn gwisgo llen arlliw croen canolig-golau
-👰🏼‍♀	menyw yn gwisgo llen arlliw croen canolig-golau
-👰🏼‍♂	dyn yn gwisgo llen arlliw croen canolig-golau
+👰🏼♀	menyw yn gwisgo llen arlliw croen canolig-golau
+👰🏼♂	dyn yn gwisgo llen arlliw croen canolig-golau
 👰🏽	person yn gwisgo llen arlliw croen canolog
-👰🏽‍♀	menyw yn gwisgo llen arlliw croen canolog
-👰🏽‍♂	dyn yn gwisgo llen arlliw croen canolog
+👰🏽♀	menyw yn gwisgo llen arlliw croen canolog
+👰🏽♂	dyn yn gwisgo llen arlliw croen canolog
 👰🏾	person yn gwisgo llen arlliw croen canolig-tywyll
-👰🏾‍♀	menyw yn gwisgo llen arlliw croen canolig-tywyll
-👰🏾‍♂	dyn yn gwisgo llen arlliw croen canolig-tywyll
+👰🏾♀	menyw yn gwisgo llen arlliw croen canolig-tywyll
+👰🏾♂	dyn yn gwisgo llen arlliw croen canolig-tywyll
 👰🏿	person yn gwisgo llen arlliw croen tywyll
-👰🏿‍♀	menyw yn gwisgo llen arlliw croen tywyll
-👰🏿‍♂	dyn yn gwisgo llen arlliw croen tywyll
+👰🏿♀	menyw yn gwisgo llen arlliw croen tywyll
+👰🏿♂	dyn yn gwisgo llen arlliw croen tywyll
 👱	person â gwallt golau
-👱‍♀	menyw â gwallt golau
-👱‍♂	dyn â gwallt golau
+👱♀	menyw â gwallt golau
+👱♂	dyn â gwallt golau
 👱🏻	person â gwallt golau arlliw croen golau
-👱🏻‍♀	menyw â gwallt golau arlliw croen golau
-👱🏻‍♂	dyn â gwallt golau arlliw croen golau
+👱🏻♀	menyw â gwallt golau arlliw croen golau
+👱🏻♂	dyn â gwallt golau arlliw croen golau
 👱🏼	person â gwallt golau arlliw croen canolig-golau
-👱🏼‍♀	menyw â gwallt golau arlliw croen canolig-golau
-👱🏼‍♂	dyn â gwallt golau arlliw croen canolig-golau
+👱🏼♀	menyw â gwallt golau arlliw croen canolig-golau
+👱🏼♂	dyn â gwallt golau arlliw croen canolig-golau
 👱🏽	person â gwallt golau arlliw croen canolog
-👱🏽‍♀	menyw â gwallt golau arlliw croen canolog
-👱🏽‍♂	dyn â gwallt golau arlliw croen canolog
+👱🏽♀	menyw â gwallt golau arlliw croen canolog
+👱🏽♂	dyn â gwallt golau arlliw croen canolog
 👱🏾	person â gwallt golau arlliw croen canolig-tywyll
-👱🏾‍♀	menyw â gwallt golau arlliw croen canolig-tywyll
-👱🏾‍♂	dyn â gwallt golau arlliw croen canolig-tywyll
+👱🏾♀	menyw â gwallt golau arlliw croen canolig-tywyll
+👱🏾♂	dyn â gwallt golau arlliw croen canolig-tywyll
 👱🏿	person â gwallt golau arlliw croen tywyll
-👱🏿‍♀	menyw â gwallt golau arlliw croen tywyll
-👱🏿‍♂	dyn â gwallt golau arlliw croen tywyll
+👱🏿♀	menyw â gwallt golau arlliw croen tywyll
+👱🏿♂	dyn â gwallt golau arlliw croen tywyll
 👲	dyn â chap Tsieineaidd
 👲🏻	dyn â chap Tsieineaidd arlliw croen golau
 👲🏼	dyn â chap Tsieineaidd arlliw croen canolig-golau
@@ -2084,23 +2085,23 @@ $textwords
 👲🏾	dyn â chap Tsieineaidd arlliw croen canolig-tywyll
 👲🏿	dyn â chap Tsieineaidd arlliw croen tywyll
 👳	person yn gwisgo twrban
-👳‍♀	menyw â thwrban
-👳‍♂	dyn â thwrban
+👳♀	menyw â thwrban
+👳♂	dyn â thwrban
 👳🏻	person yn gwisgo twrban arlliw croen golau
-👳🏻‍♀	menyw â thwrban arlliw croen golau
-👳🏻‍♂	dyn â thwrban arlliw croen golau
+👳🏻♀	menyw â thwrban arlliw croen golau
+👳🏻♂	dyn â thwrban arlliw croen golau
 👳🏼	person yn gwisgo twrban arlliw croen canolig-golau
-👳🏼‍♀	menyw â thwrban arlliw croen canolig-golau
-👳🏼‍♂	dyn â thwrban arlliw croen canolig-golau
+👳🏼♀	menyw â thwrban arlliw croen canolig-golau
+👳🏼♂	dyn â thwrban arlliw croen canolig-golau
 👳🏽	person yn gwisgo twrban arlliw croen canolog
-👳🏽‍♀	menyw â thwrban arlliw croen canolog
-👳🏽‍♂	dyn â thwrban arlliw croen canolog
+👳🏽♀	menyw â thwrban arlliw croen canolog
+👳🏽♂	dyn â thwrban arlliw croen canolog
 👳🏾	person yn gwisgo twrban arlliw croen canolig-tywyll
-👳🏾‍♀	menyw â thwrban arlliw croen canolig-tywyll
-👳🏾‍♂	dyn â thwrban arlliw croen canolig-tywyll
+👳🏾♀	menyw â thwrban arlliw croen canolig-tywyll
+👳🏾♂	dyn â thwrban arlliw croen canolig-tywyll
 👳🏿	person yn gwisgo twrban arlliw croen tywyll
-👳🏿‍♀	menyw â thwrban arlliw croen tywyll
-👳🏿‍♂	dyn â thwrban arlliw croen tywyll
+👳🏿♀	menyw â thwrban arlliw croen tywyll
+👳🏿♂	dyn â thwrban arlliw croen tywyll
 👴	hen ddyn
 👴🏻	hen ddyn arlliw croen golau
 👴🏼	hen ddyn arlliw croen canolig-golau
@@ -2120,23 +2121,23 @@ $textwords
 👶🏾	babi arlliw croen canolig-tywyll
 👶🏿	babi arlliw croen tywyll
 👷	adeiladwr
-👷‍♀	gweithiwr adeiladu benywaidd
-👷‍♂	gweithiwr adeiladu gwrywaidd
+👷♀	gweithiwr adeiladu benywaidd
+👷♂	gweithiwr adeiladu gwrywaidd
 👷🏻	adeiladwr arlliw croen golau
-👷🏻‍♀	gweithiwr adeiladu benywaidd arlliw croen golau
-👷🏻‍♂	gweithiwr adeiladu gwrywaidd arlliw croen golau
+👷🏻♀	gweithiwr adeiladu benywaidd arlliw croen golau
+👷🏻♂	gweithiwr adeiladu gwrywaidd arlliw croen golau
 👷🏼	adeiladwr arlliw croen canolig-golau
-👷🏼‍♀	gweithiwr adeiladu benywaidd arlliw croen canolig-golau
-👷🏼‍♂	gweithiwr adeiladu gwrywaidd arlliw croen canolig-golau
+👷🏼♀	gweithiwr adeiladu benywaidd arlliw croen canolig-golau
+👷🏼♂	gweithiwr adeiladu gwrywaidd arlliw croen canolig-golau
 👷🏽	adeiladwr arlliw croen canolog
-👷🏽‍♀	gweithiwr adeiladu benywaidd arlliw croen canolog
-👷🏽‍♂	gweithiwr adeiladu gwrywaidd arlliw croen canolog
+👷🏽♀	gweithiwr adeiladu benywaidd arlliw croen canolog
+👷🏽♂	gweithiwr adeiladu gwrywaidd arlliw croen canolog
 👷🏾	adeiladwr arlliw croen canolig-tywyll
-👷🏾‍♀	gweithiwr adeiladu benywaidd arlliw croen canolig-tywyll
-👷🏾‍♂	gweithiwr adeiladu gwrywaidd arlliw croen canolig-tywyll
+👷🏾♀	gweithiwr adeiladu benywaidd arlliw croen canolig-tywyll
+👷🏾♂	gweithiwr adeiladu gwrywaidd arlliw croen canolig-tywyll
 👷🏿	adeiladwr arlliw croen tywyll
-👷🏿‍♀	gweithiwr adeiladu benywaidd arlliw croen tywyll
-👷🏿‍♂	gweithiwr adeiladu gwrywaidd arlliw croen tywyll
+👷🏿♀	gweithiwr adeiladu benywaidd arlliw croen tywyll
+👷🏿♂	gweithiwr adeiladu gwrywaidd arlliw croen tywyll
 👸	tywysoges
 👸🏻	tywysoges arlliw croen golau
 👸🏼	tywysoges arlliw croen canolig-golau
@@ -2157,41 +2158,41 @@ $textwords
 👿	wyneb dig â chyrn
 💀	penglog
 💁	person yn gwyro llaw
-💁‍♀	menyw yn gwyro ei llaw
-💁‍♂	dyn yn gwyro ei law
+💁♀	menyw yn gwyro ei llaw
+💁♂	dyn yn gwyro ei law
 💁🏻	person yn gwyro llaw arlliw croen golau
-💁🏻‍♀	menyw yn gwyro ei llaw arlliw croen golau
-💁🏻‍♂	dyn yn gwyro ei law arlliw croen golau
+💁🏻♀	menyw yn gwyro ei llaw arlliw croen golau
+💁🏻♂	dyn yn gwyro ei law arlliw croen golau
 💁🏼	person yn gwyro llaw arlliw croen canolig-golau
-💁🏼‍♀	menyw yn gwyro ei llaw arlliw croen canolig-golau
-💁🏼‍♂	dyn yn gwyro ei law arlliw croen canolig-golau
+💁🏼♀	menyw yn gwyro ei llaw arlliw croen canolig-golau
+💁🏼♂	dyn yn gwyro ei law arlliw croen canolig-golau
 💁🏽	person yn gwyro llaw arlliw croen canolog
-💁🏽‍♀	menyw yn gwyro ei llaw arlliw croen canolog
-💁🏽‍♂	dyn yn gwyro ei law arlliw croen canolog
+💁🏽♀	menyw yn gwyro ei llaw arlliw croen canolog
+💁🏽♂	dyn yn gwyro ei law arlliw croen canolog
 💁🏾	person yn gwyro llaw arlliw croen canolig-tywyll
-💁🏾‍♀	menyw yn gwyro ei llaw arlliw croen canolig-tywyll
-💁🏾‍♂	dyn yn gwyro ei law arlliw croen canolig-tywyll
+💁🏾♀	menyw yn gwyro ei llaw arlliw croen canolig-tywyll
+💁🏾♂	dyn yn gwyro ei law arlliw croen canolig-tywyll
 💁🏿	person yn gwyro llaw arlliw croen tywyll
-💁🏿‍♀	menyw yn gwyro ei llaw arlliw croen tywyll
-💁🏿‍♂	dyn yn gwyro ei law arlliw croen tywyll
+💁🏿♀	menyw yn gwyro ei llaw arlliw croen tywyll
+💁🏿♂	dyn yn gwyro ei law arlliw croen tywyll
 💂	gwarchodfilwr
-💂‍♀	gwarchodydd benywaidd
-💂‍♂	gwarchodydd gwrywaidd
+💂♀	gwarchodydd benywaidd
+💂♂	gwarchodydd gwrywaidd
 💂🏻	gwarchodfilwr arlliw croen golau
-💂🏻‍♀	gwarchodydd benywaidd arlliw croen golau
-💂🏻‍♂	gwarchodydd gwrywaidd arlliw croen golau
+💂🏻♀	gwarchodydd benywaidd arlliw croen golau
+💂🏻♂	gwarchodydd gwrywaidd arlliw croen golau
 💂🏼	gwarchodfilwr arlliw croen canolig-golau
-💂🏼‍♀	gwarchodydd benywaidd arlliw croen canolig-golau
-💂🏼‍♂	gwarchodydd gwrywaidd arlliw croen canolig-golau
+💂🏼♀	gwarchodydd benywaidd arlliw croen canolig-golau
+💂🏼♂	gwarchodydd gwrywaidd arlliw croen canolig-golau
 💂🏽	gwarchodfilwr arlliw croen canolog
-💂🏽‍♀	gwarchodydd benywaidd arlliw croen canolog
-💂🏽‍♂	gwarchodydd gwrywaidd arlliw croen canolog
+💂🏽♀	gwarchodydd benywaidd arlliw croen canolog
+💂🏽♂	gwarchodydd gwrywaidd arlliw croen canolog
 💂🏾	gwarchodfilwr arlliw croen canolig-tywyll
-💂🏾‍♀	gwarchodydd benywaidd arlliw croen canolig-tywyll
-💂🏾‍♂	gwarchodydd gwrywaidd arlliw croen canolig-tywyll
+💂🏾♀	gwarchodydd benywaidd arlliw croen canolig-tywyll
+💂🏾♂	gwarchodydd gwrywaidd arlliw croen canolig-tywyll
 💂🏿	gwarchodfilwr arlliw croen tywyll
-💂🏿‍♀	gwarchodydd benywaidd arlliw croen tywyll
-💂🏿‍♂	gwarchodydd gwrywaidd arlliw croen tywyll
+💂🏿♀	gwarchodydd benywaidd arlliw croen tywyll
+💂🏿♂	gwarchodydd gwrywaidd arlliw croen tywyll
 💃	menyw yn dawnsio
 💃🏻	menyw yn dawnsio arlliw croen golau
 💃🏼	menyw yn dawnsio arlliw croen canolig-golau
@@ -2206,41 +2207,41 @@ $textwords
 💅🏾	farnais ewinedd arlliw croen canolig-tywyll
 💅🏿	farnais ewinedd arlliw croen tywyll
 💆	person yn derbyn tyluniad
-💆‍♀	menyw yn derbyn tyluniad i’w wyneb
-💆‍♂	dyn yn derbyn tyluniad i’w wyneb
+💆♀	menyw yn derbyn tyluniad i’w wyneb
+💆♂	dyn yn derbyn tyluniad i’w wyneb
 💆🏻	person yn derbyn tyluniad arlliw croen golau
-💆🏻‍♀	menyw yn derbyn tyluniad i’w wyneb arlliw croen golau
-💆🏻‍♂	dyn yn derbyn tyluniad i’w wyneb arlliw croen golau
+💆🏻♀	menyw yn derbyn tyluniad i’w wyneb arlliw croen golau
+💆🏻♂	dyn yn derbyn tyluniad i’w wyneb arlliw croen golau
 💆🏼	person yn derbyn tyluniad arlliw croen canolig-golau
-💆🏼‍♀	menyw yn derbyn tyluniad i’w wyneb arlliw croen canolig-golau
-💆🏼‍♂	dyn yn derbyn tyluniad i’w wyneb arlliw croen canolig-golau
+💆🏼♀	menyw yn derbyn tyluniad i’w wyneb arlliw croen canolig-golau
+💆🏼♂	dyn yn derbyn tyluniad i’w wyneb arlliw croen canolig-golau
 💆🏽	person yn derbyn tyluniad arlliw croen canolog
-💆🏽‍♀	menyw yn derbyn tyluniad i’w wyneb arlliw croen canolog
-💆🏽‍♂	dyn yn derbyn tyluniad i’w wyneb arlliw croen canolog
+💆🏽♀	menyw yn derbyn tyluniad i’w wyneb arlliw croen canolog
+💆🏽♂	dyn yn derbyn tyluniad i’w wyneb arlliw croen canolog
 💆🏾	person yn derbyn tyluniad arlliw croen canolig-tywyll
-💆🏾‍♀	menyw yn derbyn tyluniad i’w wyneb arlliw croen canolig-tywyll
-💆🏾‍♂	dyn yn derbyn tyluniad i’w wyneb arlliw croen canolig-tywyll
+💆🏾♀	menyw yn derbyn tyluniad i’w wyneb arlliw croen canolig-tywyll
+💆🏾♂	dyn yn derbyn tyluniad i’w wyneb arlliw croen canolig-tywyll
 💆🏿	person yn derbyn tyluniad arlliw croen tywyll
-💆🏿‍♀	menyw yn derbyn tyluniad i’w wyneb arlliw croen tywyll
-💆🏿‍♂	dyn yn derbyn tyluniad i’w wyneb arlliw croen tywyll
+💆🏿♀	menyw yn derbyn tyluniad i’w wyneb arlliw croen tywyll
+💆🏿♂	dyn yn derbyn tyluniad i’w wyneb arlliw croen tywyll
 💇	person yn cael ei wallt wedi’u torri
-💇‍♀	menyw yn cael ei gwallt wedi’u torri
-💇‍♂	dyn yn cael ei wallt wedi’u torri
+💇♀	menyw yn cael ei gwallt wedi’u torri
+💇♂	dyn yn cael ei wallt wedi’u torri
 💇🏻	person yn cael ei wallt wedi’u torri arlliw croen golau
-💇🏻‍♀	menyw yn cael ei gwallt wedi’u torri arlliw croen golau
-💇🏻‍♂	dyn yn cael ei wallt wedi’u torri arlliw croen golau
+💇🏻♀	menyw yn cael ei gwallt wedi’u torri arlliw croen golau
+💇🏻♂	dyn yn cael ei wallt wedi’u torri arlliw croen golau
 💇🏼	person yn cael ei wallt wedi’u torri arlliw croen canolig-golau
-💇🏼‍♀	menyw yn cael ei gwallt wedi’u torri arlliw croen canolig-golau
-💇🏼‍♂	dyn yn cael ei wallt wedi’u torri arlliw croen canolig-golau
+💇🏼♀	menyw yn cael ei gwallt wedi’u torri arlliw croen canolig-golau
+💇🏼♂	dyn yn cael ei wallt wedi’u torri arlliw croen canolig-golau
 💇🏽	person yn cael ei wallt wedi’u torri arlliw croen canolog
-💇🏽‍♀	menyw yn cael ei gwallt wedi’u torri arlliw croen canolog
-💇🏽‍♂	dyn yn cael ei wallt wedi’u torri arlliw croen canolog
+💇🏽♀	menyw yn cael ei gwallt wedi’u torri arlliw croen canolog
+💇🏽♂	dyn yn cael ei wallt wedi’u torri arlliw croen canolog
 💇🏾	person yn cael ei wallt wedi’u torri arlliw croen canolig-tywyll
-💇🏾‍♀	menyw yn cael ei gwallt wedi’u torri arlliw croen canolig-tywyll
-💇🏾‍♂	dyn yn cael ei wallt wedi’u torri arlliw croen canolig-tywyll
+💇🏾♀	menyw yn cael ei gwallt wedi’u torri arlliw croen canolig-tywyll
+💇🏾♂	dyn yn cael ei wallt wedi’u torri arlliw croen canolig-tywyll
 💇🏿	person yn cael ei wallt wedi’u torri arlliw croen tywyll
-💇🏿‍♀	menyw yn cael ei gwallt wedi’u torri arlliw croen tywyll
-💇🏿‍♂	dyn yn cael ei wallt wedi’u torri arlliw croen tywyll
+💇🏿♀	menyw yn cael ei gwallt wedi’u torri arlliw croen tywyll
+💇🏿♂	dyn yn cael ei wallt wedi’u torri arlliw croen tywyll
 💈	polyn barbwr
 💉	chwistrell
 💊	pilsen
@@ -2477,23 +2478,23 @@ $textwords
 🕴🏾	dyn mewn gwisg fusnes yn ymddyrchafu arlliw croen canolig-tywyll
 🕴🏿	dyn mewn gwisg fusnes yn ymddyrchafu arlliw croen tywyll
 🕵	ditectif
-🕵‍♀	ditectif benywaidd
-🕵‍♂	ditectif gwrywaidd
+🕵♀	ditectif benywaidd
+🕵♂	ditectif gwrywaidd
 🕵🏻	ditectif arlliw croen golau
-🕵🏻‍♀	ditectif benywaidd arlliw croen golau
-🕵🏻‍♂	ditectif gwrywaidd arlliw croen golau
+🕵🏻♀	ditectif benywaidd arlliw croen golau
+🕵🏻♂	ditectif gwrywaidd arlliw croen golau
 🕵🏼	ditectif arlliw croen canolig-golau
-🕵🏼‍♀	ditectif benywaidd arlliw croen canolig-golau
-🕵🏼‍♂	ditectif gwrywaidd arlliw croen canolig-golau
+🕵🏼♀	ditectif benywaidd arlliw croen canolig-golau
+🕵🏼♂	ditectif gwrywaidd arlliw croen canolig-golau
 🕵🏽	ditectif arlliw croen canolog
-🕵🏽‍♀	ditectif benywaidd arlliw croen canolog
-🕵🏽‍♂	ditectif gwrywaidd arlliw croen canolog
+🕵🏽♀	ditectif benywaidd arlliw croen canolog
+🕵🏽♂	ditectif gwrywaidd arlliw croen canolog
 🕵🏾	ditectif arlliw croen canolig-tywyll
-🕵🏾‍♀	ditectif benywaidd arlliw croen canolig-tywyll
-🕵🏾‍♂	ditectif gwrywaidd arlliw croen canolig-tywyll
+🕵🏾♀	ditectif benywaidd arlliw croen canolig-tywyll
+🕵🏾♂	ditectif gwrywaidd arlliw croen canolig-tywyll
 🕵🏿	ditectif arlliw croen tywyll
-🕵🏿‍♀	ditectif benywaidd arlliw croen tywyll
-🕵🏿‍♂	ditectif gwrywaidd arlliw croen tywyll
+🕵🏿♀	ditectif benywaidd arlliw croen tywyll
+🕵🏿♂	ditectif gwrywaidd arlliw croen tywyll
 🕶	sbectol haul
 🕷	pry copyn
 🕸	gwe pry cop
@@ -2600,7 +2601,7 @@ $textwords
 😬	wyneb ag ystum
 😭	wyneb yn beichio crio
 😮	wyneb â cheg agored
-😮‍💨	wyneb anadlu allan
+😮💨	wyneb anadlu allan
 😯	wyneb distewi
 😰	wyneb â cheg agored a chwys o ofid
 😱	wyneb yn sgrechian ag ofn
@@ -2608,9 +2609,9 @@ $textwords
 😳	wyneb yn gwrido
 😴	wyneb yn cysgu
 😵	wyneb wedi llorio
-😵‍💫	wyneb â llygaid troellog
+😵💫	wyneb â llygaid troellog
 😶	wyneb heb geg
-😶‍🌫	wyneb mewn cymylau
+😶🌫	wyneb mewn cymylau
 😷	wyneb â mwgwd meddygol
 😸	wyneb cath yn gwenu â cheg agored a gwên yn y llygaid
 😹	wyneb cath â dagrau o hapusrwydd
@@ -2623,85 +2624,85 @@ $textwords
 🙀	wyneb cath luddedig
 🙁	wyneb â pheth gwg arni
 🙂	wyneb ag ychydig o wên arni
-🙂‍↔	pen yn ysgwyd o ochr i ochr
-🙂‍↕	pen yn ysgwyd i fyny ac i lawr
+🙂↔	pen yn ysgwyd o ochr i ochr
+🙂↕	pen yn ysgwyd i fyny ac i lawr
 🙃	wyneb â’i ben i waered
 🙄	wyneb â llygaid yn rholio
 🙅	person yn ystumio nad yw’n iawn
-🙅‍♀	menyw yn ystumio nad yw’n iawn
-🙅‍♂	dyn yn ystumio nad yw’n iawn
+🙅♀	menyw yn ystumio nad yw’n iawn
+🙅♂	dyn yn ystumio nad yw’n iawn
 🙅🏻	person yn ystumio nad yw’n iawn arlliw croen golau
-🙅🏻‍♀	menyw yn ystumio nad yw’n iawn arlliw croen golau
-🙅🏻‍♂	dyn yn ystumio nad yw’n iawn arlliw croen golau
+🙅🏻♀	menyw yn ystumio nad yw’n iawn arlliw croen golau
+🙅🏻♂	dyn yn ystumio nad yw’n iawn arlliw croen golau
 🙅🏼	person yn ystumio nad yw’n iawn arlliw croen canolig-golau
-🙅🏼‍♀	menyw yn ystumio nad yw’n iawn arlliw croen canolig-golau
-🙅🏼‍♂	dyn yn ystumio nad yw’n iawn arlliw croen canolig-golau
+🙅🏼♀	menyw yn ystumio nad yw’n iawn arlliw croen canolig-golau
+🙅🏼♂	dyn yn ystumio nad yw’n iawn arlliw croen canolig-golau
 🙅🏽	person yn ystumio nad yw’n iawn arlliw croen canolog
-🙅🏽‍♀	menyw yn ystumio nad yw’n iawn arlliw croen canolog
-🙅🏽‍♂	dyn yn ystumio nad yw’n iawn arlliw croen canolog
+🙅🏽♀	menyw yn ystumio nad yw’n iawn arlliw croen canolog
+🙅🏽♂	dyn yn ystumio nad yw’n iawn arlliw croen canolog
 🙅🏾	person yn ystumio nad yw’n iawn arlliw croen canolig-tywyll
-🙅🏾‍♀	menyw yn ystumio nad yw’n iawn arlliw croen canolig-tywyll
-🙅🏾‍♂	dyn yn ystumio nad yw’n iawn arlliw croen canolig-tywyll
+🙅🏾♀	menyw yn ystumio nad yw’n iawn arlliw croen canolig-tywyll
+🙅🏾♂	dyn yn ystumio nad yw’n iawn arlliw croen canolig-tywyll
 🙅🏿	person yn ystumio nad yw’n iawn arlliw croen tywyll
-🙅🏿‍♀	menyw yn ystumio nad yw’n iawn arlliw croen tywyll
-🙅🏿‍♂	dyn yn ystumio nad yw’n iawn arlliw croen tywyll
+🙅🏿♀	menyw yn ystumio nad yw’n iawn arlliw croen tywyll
+🙅🏿♂	dyn yn ystumio nad yw’n iawn arlliw croen tywyll
 🙆	person yn ystumio iawn
-🙆‍♀	menyw yn ystumio iawn
-🙆‍♂	dyn yn ystumio iawn
+🙆♀	menyw yn ystumio iawn
+🙆♂	dyn yn ystumio iawn
 🙆🏻	person yn ystumio iawn arlliw croen golau
-🙆🏻‍♀	menyw yn ystumio iawn arlliw croen golau
-🙆🏻‍♂	dyn yn ystumio iawn arlliw croen golau
+🙆🏻♀	menyw yn ystumio iawn arlliw croen golau
+🙆🏻♂	dyn yn ystumio iawn arlliw croen golau
 🙆🏼	person yn ystumio iawn arlliw croen canolig-golau
-🙆🏼‍♀	menyw yn ystumio iawn arlliw croen canolig-golau
-🙆🏼‍♂	dyn yn ystumio iawn arlliw croen canolig-golau
+🙆🏼♀	menyw yn ystumio iawn arlliw croen canolig-golau
+🙆🏼♂	dyn yn ystumio iawn arlliw croen canolig-golau
 🙆🏽	person yn ystumio iawn arlliw croen canolog
-🙆🏽‍♀	menyw yn ystumio iawn arlliw croen canolog
-🙆🏽‍♂	dyn yn ystumio iawn arlliw croen canolog
+🙆🏽♀	menyw yn ystumio iawn arlliw croen canolog
+🙆🏽♂	dyn yn ystumio iawn arlliw croen canolog
 🙆🏾	person yn ystumio iawn arlliw croen canolig-tywyll
-🙆🏾‍♀	menyw yn ystumio iawn arlliw croen canolig-tywyll
-🙆🏾‍♂	dyn yn ystumio iawn arlliw croen canolig-tywyll
+🙆🏾♀	menyw yn ystumio iawn arlliw croen canolig-tywyll
+🙆🏾♂	dyn yn ystumio iawn arlliw croen canolig-tywyll
 🙆🏿	person yn ystumio iawn arlliw croen tywyll
-🙆🏿‍♀	menyw yn ystumio iawn arlliw croen tywyll
-🙆🏿‍♂	dyn yn ystumio iawn arlliw croen tywyll
+🙆🏿♀	menyw yn ystumio iawn arlliw croen tywyll
+🙆🏿♂	dyn yn ystumio iawn arlliw croen tywyll
 🙇	person yn ymgrymu
-🙇‍♀	menyw yn ymgrymu’n isel
-🙇‍♂	dyn yn ymgrymu’n isel
+🙇♀	menyw yn ymgrymu’n isel
+🙇♂	dyn yn ymgrymu’n isel
 🙇🏻	person yn ymgrymu arlliw croen golau
-🙇🏻‍♀	menyw yn ymgrymu’n isel arlliw croen golau
-🙇🏻‍♂	dyn yn ymgrymu’n isel arlliw croen golau
+🙇🏻♀	menyw yn ymgrymu’n isel arlliw croen golau
+🙇🏻♂	dyn yn ymgrymu’n isel arlliw croen golau
 🙇🏼	person yn ymgrymu arlliw croen canolig-golau
-🙇🏼‍♀	menyw yn ymgrymu’n isel arlliw croen canolig-golau
-🙇🏼‍♂	dyn yn ymgrymu’n isel arlliw croen canolig-golau
+🙇🏼♀	menyw yn ymgrymu’n isel arlliw croen canolig-golau
+🙇🏼♂	dyn yn ymgrymu’n isel arlliw croen canolig-golau
 🙇🏽	person yn ymgrymu arlliw croen canolog
-🙇🏽‍♀	menyw yn ymgrymu’n isel arlliw croen canolog
-🙇🏽‍♂	dyn yn ymgrymu’n isel arlliw croen canolog
+🙇🏽♀	menyw yn ymgrymu’n isel arlliw croen canolog
+🙇🏽♂	dyn yn ymgrymu’n isel arlliw croen canolog
 🙇🏾	person yn ymgrymu arlliw croen canolig-tywyll
-🙇🏾‍♀	menyw yn ymgrymu’n isel arlliw croen canolig-tywyll
-🙇🏾‍♂	dyn yn ymgrymu’n isel arlliw croen canolig-tywyll
+🙇🏾♀	menyw yn ymgrymu’n isel arlliw croen canolig-tywyll
+🙇🏾♂	dyn yn ymgrymu’n isel arlliw croen canolig-tywyll
 🙇🏿	person yn ymgrymu arlliw croen tywyll
-🙇🏿‍♀	menyw yn ymgrymu’n isel arlliw croen tywyll
-🙇🏿‍♂	dyn yn ymgrymu’n isel arlliw croen tywyll
+🙇🏿♀	menyw yn ymgrymu’n isel arlliw croen tywyll
+🙇🏿♂	dyn yn ymgrymu’n isel arlliw croen tywyll
 🙈	mwnci gweld dim drwg
 🙉	clywed dim drwg
 🙊	siarad dim drwg
 🙋	person yn codi llaw
-🙋‍♀	menyw yn codi ei llaw
-🙋‍♂	dyn yn codi ei law
+🙋♀	menyw yn codi ei llaw
+🙋♂	dyn yn codi ei law
 🙋🏻	person yn codi llaw arlliw croen golau
-🙋🏻‍♀	menyw yn codi ei llaw arlliw croen golau
-🙋🏻‍♂	dyn yn codi ei law arlliw croen golau
+🙋🏻♀	menyw yn codi ei llaw arlliw croen golau
+🙋🏻♂	dyn yn codi ei law arlliw croen golau
 🙋🏼	person yn codi llaw arlliw croen canolig-golau
-🙋🏼‍♀	menyw yn codi ei llaw arlliw croen canolig-golau
-🙋🏼‍♂	dyn yn codi ei law arlliw croen canolig-golau
+🙋🏼♀	menyw yn codi ei llaw arlliw croen canolig-golau
+🙋🏼♂	dyn yn codi ei law arlliw croen canolig-golau
 🙋🏽	person yn codi llaw arlliw croen canolog
-🙋🏽‍♀	menyw yn codi ei llaw arlliw croen canolog
-🙋🏽‍♂	dyn yn codi ei law arlliw croen canolog
+🙋🏽♀	menyw yn codi ei llaw arlliw croen canolog
+🙋🏽♂	dyn yn codi ei law arlliw croen canolog
 🙋🏾	person yn codi llaw arlliw croen canolig-tywyll
-🙋🏾‍♀	menyw yn codi ei llaw arlliw croen canolig-tywyll
-🙋🏾‍♂	dyn yn codi ei law arlliw croen canolig-tywyll
+🙋🏾♀	menyw yn codi ei llaw arlliw croen canolig-tywyll
+🙋🏾♂	dyn yn codi ei law arlliw croen canolig-tywyll
 🙋🏿	person yn codi llaw arlliw croen tywyll
-🙋🏿‍♀	menyw yn codi ei llaw arlliw croen tywyll
-🙋🏿‍♂	dyn yn codi ei law arlliw croen tywyll
+🙋🏿♀	menyw yn codi ei llaw arlliw croen tywyll
+🙋🏿♂	dyn yn codi ei law arlliw croen tywyll
 🙌	person yn codi dwylo
 🙌🏻	person yn codi dwylo arlliw croen golau
 🙌🏼	person yn codi dwylo arlliw croen canolig-golau
@@ -2709,41 +2710,41 @@ $textwords
 🙌🏾	person yn codi dwylo arlliw croen canolig-tywyll
 🙌🏿	person yn codi dwylo arlliw croen tywyll
 🙍	person yn gwgu
-🙍‍♀	menyw yn gwgu
-🙍‍♂	dyn yn gwgu
+🙍♀	menyw yn gwgu
+🙍♂	dyn yn gwgu
 🙍🏻	person yn gwgu arlliw croen golau
-🙍🏻‍♀	menyw yn gwgu arlliw croen golau
-🙍🏻‍♂	dyn yn gwgu arlliw croen golau
+🙍🏻♀	menyw yn gwgu arlliw croen golau
+🙍🏻♂	dyn yn gwgu arlliw croen golau
 🙍🏼	person yn gwgu arlliw croen canolig-golau
-🙍🏼‍♀	menyw yn gwgu arlliw croen canolig-golau
-🙍🏼‍♂	dyn yn gwgu arlliw croen canolig-golau
+🙍🏼♀	menyw yn gwgu arlliw croen canolig-golau
+🙍🏼♂	dyn yn gwgu arlliw croen canolig-golau
 🙍🏽	person yn gwgu arlliw croen canolog
-🙍🏽‍♀	menyw yn gwgu arlliw croen canolog
-🙍🏽‍♂	dyn yn gwgu arlliw croen canolog
+🙍🏽♀	menyw yn gwgu arlliw croen canolog
+🙍🏽♂	dyn yn gwgu arlliw croen canolog
 🙍🏾	person yn gwgu arlliw croen canolig-tywyll
-🙍🏾‍♀	menyw yn gwgu arlliw croen canolig-tywyll
-🙍🏾‍♂	dyn yn gwgu arlliw croen canolig-tywyll
+🙍🏾♀	menyw yn gwgu arlliw croen canolig-tywyll
+🙍🏾♂	dyn yn gwgu arlliw croen canolig-tywyll
 🙍🏿	person yn gwgu arlliw croen tywyll
-🙍🏿‍♀	menyw yn gwgu arlliw croen tywyll
-🙍🏿‍♂	dyn yn gwgu arlliw croen tywyll
+🙍🏿♀	menyw yn gwgu arlliw croen tywyll
+🙍🏿♂	dyn yn gwgu arlliw croen tywyll
 🙎	person yn pwdu
-🙎‍♀	menyw yn pwdu
-🙎‍♂	dyn yn pwdu
+🙎♀	menyw yn pwdu
+🙎♂	dyn yn pwdu
 🙎🏻	person yn pwdu arlliw croen golau
-🙎🏻‍♀	menyw yn pwdu arlliw croen golau
-🙎🏻‍♂	dyn yn pwdu arlliw croen golau
+🙎🏻♀	menyw yn pwdu arlliw croen golau
+🙎🏻♂	dyn yn pwdu arlliw croen golau
 🙎🏼	person yn pwdu arlliw croen canolig-golau
-🙎🏼‍♀	menyw yn pwdu arlliw croen canolig-golau
-🙎🏼‍♂	dyn yn pwdu arlliw croen canolig-golau
+🙎🏼♀	menyw yn pwdu arlliw croen canolig-golau
+🙎🏼♂	dyn yn pwdu arlliw croen canolig-golau
 🙎🏽	person yn pwdu arlliw croen canolog
-🙎🏽‍♀	menyw yn pwdu arlliw croen canolog
-🙎🏽‍♂	dyn yn pwdu arlliw croen canolog
+🙎🏽♀	menyw yn pwdu arlliw croen canolog
+🙎🏽♂	dyn yn pwdu arlliw croen canolog
 🙎🏾	person yn pwdu arlliw croen canolig-tywyll
-🙎🏾‍♀	menyw yn pwdu arlliw croen canolig-tywyll
-🙎🏾‍♂	dyn yn pwdu arlliw croen canolig-tywyll
+🙎🏾♀	menyw yn pwdu arlliw croen canolig-tywyll
+🙎🏾♂	dyn yn pwdu arlliw croen canolig-tywyll
 🙎🏿	person yn pwdu arlliw croen tywyll
-🙎🏿‍♀	menyw yn pwdu arlliw croen tywyll
-🙎🏿‍♂	dyn yn pwdu arlliw croen tywyll
+🙎🏿♀	menyw yn pwdu arlliw croen tywyll
+🙎🏿♂	dyn yn pwdu arlliw croen tywyll
 🙏	dwylo wedi plygu
 🙏🏻	dwylo wedi plygu arlliw croen golau
 🙏🏼	dwylo wedi plygu arlliw croen canolig-golau
@@ -2786,23 +2787,23 @@ $textwords
 🚡	tramffordd awyrol
 🚢	llong
 🚣	person yn rhwyfo cwch
-🚣‍♀	menyw yn rhwyfo cwch
-🚣‍♂	dyn yn rhwyfo cwch
+🚣♀	menyw yn rhwyfo cwch
+🚣♂	dyn yn rhwyfo cwch
 🚣🏻	person yn rhwyfo cwch arlliw croen golau
-🚣🏻‍♀	menyw yn rhwyfo cwch arlliw croen golau
-🚣🏻‍♂	dyn yn rhwyfo cwch arlliw croen golau
+🚣🏻♀	menyw yn rhwyfo cwch arlliw croen golau
+🚣🏻♂	dyn yn rhwyfo cwch arlliw croen golau
 🚣🏼	person yn rhwyfo cwch arlliw croen canolig-golau
-🚣🏼‍♀	menyw yn rhwyfo cwch arlliw croen canolig-golau
-🚣🏼‍♂	dyn yn rhwyfo cwch arlliw croen canolig-golau
+🚣🏼♀	menyw yn rhwyfo cwch arlliw croen canolig-golau
+🚣🏼♂	dyn yn rhwyfo cwch arlliw croen canolig-golau
 🚣🏽	person yn rhwyfo cwch arlliw croen canolog
-🚣🏽‍♀	menyw yn rhwyfo cwch arlliw croen canolog
-🚣🏽‍♂	dyn yn rhwyfo cwch arlliw croen canolog
+🚣🏽♀	menyw yn rhwyfo cwch arlliw croen canolog
+🚣🏽♂	dyn yn rhwyfo cwch arlliw croen canolog
 🚣🏾	person yn rhwyfo cwch arlliw croen canolig-tywyll
-🚣🏾‍♀	menyw yn rhwyfo cwch arlliw croen canolig-tywyll
-🚣🏾‍♂	dyn yn rhwyfo cwch arlliw croen canolig-tywyll
+🚣🏾♀	menyw yn rhwyfo cwch arlliw croen canolig-tywyll
+🚣🏾♂	dyn yn rhwyfo cwch arlliw croen canolig-tywyll
 🚣🏿	person yn rhwyfo cwch arlliw croen tywyll
-🚣🏿‍♀	menyw yn rhwyfo cwch arlliw croen tywyll
-🚣🏿‍♂	dyn yn rhwyfo cwch arlliw croen tywyll
+🚣🏿♀	menyw yn rhwyfo cwch arlliw croen tywyll
+🚣🏿♂	dyn yn rhwyfo cwch arlliw croen tywyll
 🚤	cwch gwib
 🚥	golau traffig llorweddol
 🚦	golau traffig fertigol
@@ -2820,77 +2821,77 @@ $textwords
 🚲	beic
 🚳	dim beiciau
 🚴	person yn beicio
-🚴‍♀	menyw yn beicio
-🚴‍♂	dyn yn beicio
+🚴♀	menyw yn beicio
+🚴♂	dyn yn beicio
 🚴🏻	person yn beicio arlliw croen golau
-🚴🏻‍♀	menyw yn beicio arlliw croen golau
-🚴🏻‍♂	dyn yn beicio arlliw croen golau
+🚴🏻♀	menyw yn beicio arlliw croen golau
+🚴🏻♂	dyn yn beicio arlliw croen golau
 🚴🏼	person yn beicio arlliw croen canolig-golau
-🚴🏼‍♀	menyw yn beicio arlliw croen canolig-golau
-🚴🏼‍♂	dyn yn beicio arlliw croen canolig-golau
+🚴🏼♀	menyw yn beicio arlliw croen canolig-golau
+🚴🏼♂	dyn yn beicio arlliw croen canolig-golau
 🚴🏽	person yn beicio arlliw croen canolog
-🚴🏽‍♀	menyw yn beicio arlliw croen canolog
-🚴🏽‍♂	dyn yn beicio arlliw croen canolog
+🚴🏽♀	menyw yn beicio arlliw croen canolog
+🚴🏽♂	dyn yn beicio arlliw croen canolog
 🚴🏾	person yn beicio arlliw croen canolig-tywyll
-🚴🏾‍♀	menyw yn beicio arlliw croen canolig-tywyll
-🚴🏾‍♂	dyn yn beicio arlliw croen canolig-tywyll
+🚴🏾♀	menyw yn beicio arlliw croen canolig-tywyll
+🚴🏾♂	dyn yn beicio arlliw croen canolig-tywyll
 🚴🏿	person yn beicio arlliw croen tywyll
-🚴🏿‍♀	menyw yn beicio arlliw croen tywyll
-🚴🏿‍♂	dyn yn beicio arlliw croen tywyll
+🚴🏿♀	menyw yn beicio arlliw croen tywyll
+🚴🏿♂	dyn yn beicio arlliw croen tywyll
 🚵	person yn beicio mynydd
-🚵‍♀	menyw yn beicio mynydd
-🚵‍♂	dyn yn beicio mynydd
+🚵♀	menyw yn beicio mynydd
+🚵♂	dyn yn beicio mynydd
 🚵🏻	person yn beicio mynydd arlliw croen golau
-🚵🏻‍♀	menyw yn beicio mynydd arlliw croen golau
-🚵🏻‍♂	dyn yn beicio mynydd arlliw croen golau
+🚵🏻♀	menyw yn beicio mynydd arlliw croen golau
+🚵🏻♂	dyn yn beicio mynydd arlliw croen golau
 🚵🏼	person yn beicio mynydd arlliw croen canolig-golau
-🚵🏼‍♀	menyw yn beicio mynydd arlliw croen canolig-golau
-🚵🏼‍♂	dyn yn beicio mynydd arlliw croen canolig-golau
+🚵🏼♀	menyw yn beicio mynydd arlliw croen canolig-golau
+🚵🏼♂	dyn yn beicio mynydd arlliw croen canolig-golau
 🚵🏽	person yn beicio mynydd arlliw croen canolog
-🚵🏽‍♀	menyw yn beicio mynydd arlliw croen canolog
-🚵🏽‍♂	dyn yn beicio mynydd arlliw croen canolog
+🚵🏽♀	menyw yn beicio mynydd arlliw croen canolog
+🚵🏽♂	dyn yn beicio mynydd arlliw croen canolog
 🚵🏾	person yn beicio mynydd arlliw croen canolig-tywyll
-🚵🏾‍♀	menyw yn beicio mynydd arlliw croen canolig-tywyll
-🚵🏾‍♂	dyn yn beicio mynydd arlliw croen canolig-tywyll
+🚵🏾♀	menyw yn beicio mynydd arlliw croen canolig-tywyll
+🚵🏾♂	dyn yn beicio mynydd arlliw croen canolig-tywyll
 🚵🏿	person yn beicio mynydd arlliw croen tywyll
-🚵🏿‍♀	menyw yn beicio mynydd arlliw croen tywyll
-🚵🏿‍♂	dyn yn beicio mynydd arlliw croen tywyll
+🚵🏿♀	menyw yn beicio mynydd arlliw croen tywyll
+🚵🏿♂	dyn yn beicio mynydd arlliw croen tywyll
 🚶	person yn cerdded
-🚶‍➡	person yn cerdded wynebu i’r dde
-🚶‍♀	menyw yn cerdded
-🚶‍♀‍➡	menyw yn cerdded wynebu i’r dde
-🚶‍♂	dyn yn cerdded
-🚶‍♂‍➡	dyn yn cerdded wynebu i’r dde
+🚶➡	person yn cerdded wynebu i’r dde
+🚶♀	menyw yn cerdded
+🚶♀➡	menyw yn cerdded wynebu i’r dde
+🚶♂	dyn yn cerdded
+🚶♂➡	dyn yn cerdded wynebu i’r dde
 🚶🏻	person yn cerdded arlliw croen golau
-🚶🏻‍➡	person yn cerdded arlliw croen golau wynebu i’r dde
-🚶🏻‍♀	menyw yn cerdded arlliw croen golau
-🚶🏻‍♀‍➡	menyw yn cerdded arlliw croen golau wynebu i’r dde
-🚶🏻‍♂	dyn yn cerdded arlliw croen golau
-🚶🏻‍♂‍➡	dyn yn cerdded arlliw croen golau wynebu i’r dde
+🚶🏻➡	person yn cerdded arlliw croen golau wynebu i’r dde
+🚶🏻♀	menyw yn cerdded arlliw croen golau
+🚶🏻♀➡	menyw yn cerdded arlliw croen golau wynebu i’r dde
+🚶🏻♂	dyn yn cerdded arlliw croen golau
+🚶🏻♂➡	dyn yn cerdded arlliw croen golau wynebu i’r dde
 🚶🏼	person yn cerdded arlliw croen canolig-golau
-🚶🏼‍➡	person yn cerdded arlliw croen canolig-golau wynebu i’r dde
-🚶🏼‍♀	menyw yn cerdded arlliw croen canolig-golau
-🚶🏼‍♀‍➡	menyw yn cerdded arlliw croen canolig-golau wynebu i’r dde
-🚶🏼‍♂	dyn yn cerdded arlliw croen canolig-golau
-🚶🏼‍♂‍➡	dyn yn cerdded arlliw croen canolig-golau wynebu i’r dde
+🚶🏼➡	person yn cerdded arlliw croen canolig-golau wynebu i’r dde
+🚶🏼♀	menyw yn cerdded arlliw croen canolig-golau
+🚶🏼♀➡	menyw yn cerdded arlliw croen canolig-golau wynebu i’r dde
+🚶🏼♂	dyn yn cerdded arlliw croen canolig-golau
+🚶🏼♂➡	dyn yn cerdded arlliw croen canolig-golau wynebu i’r dde
 🚶🏽	person yn cerdded arlliw croen canolog
-🚶🏽‍➡	person yn cerdded arlliw croen canolog wynebu i’r dde
-🚶🏽‍♀	menyw yn cerdded arlliw croen canolog
-🚶🏽‍♀‍➡	menyw yn cerdded arlliw croen canolog wynebu i’r dde
-🚶🏽‍♂	dyn yn cerdded arlliw croen canolog
-🚶🏽‍♂‍➡	dyn yn cerdded arlliw croen canolog wynebu i’r dde
+🚶🏽➡	person yn cerdded arlliw croen canolog wynebu i’r dde
+🚶🏽♀	menyw yn cerdded arlliw croen canolog
+🚶🏽♀➡	menyw yn cerdded arlliw croen canolog wynebu i’r dde
+🚶🏽♂	dyn yn cerdded arlliw croen canolog
+🚶🏽♂➡	dyn yn cerdded arlliw croen canolog wynebu i’r dde
 🚶🏾	person yn cerdded arlliw croen canolig-tywyll
-🚶🏾‍➡	person yn cerdded arlliw croen canolig-tywyll wynebu i’r dde
-🚶🏾‍♀	menyw yn cerdded arlliw croen canolig-tywyll
-🚶🏾‍♀‍➡	menyw yn cerdded arlliw croen canolig-tywyll wynebu i’r dde
-🚶🏾‍♂	dyn yn cerdded arlliw croen canolig-tywyll
-🚶🏾‍♂‍➡	dyn yn cerdded arlliw croen canolig-tywyll wynebu i’r dde
+🚶🏾➡	person yn cerdded arlliw croen canolig-tywyll wynebu i’r dde
+🚶🏾♀	menyw yn cerdded arlliw croen canolig-tywyll
+🚶🏾♀➡	menyw yn cerdded arlliw croen canolig-tywyll wynebu i’r dde
+🚶🏾♂	dyn yn cerdded arlliw croen canolig-tywyll
+🚶🏾♂➡	dyn yn cerdded arlliw croen canolig-tywyll wynebu i’r dde
 🚶🏿	person yn cerdded arlliw croen tywyll
-🚶🏿‍➡	person yn cerdded arlliw croen tywyll wynebu i’r dde
-🚶🏿‍♀	menyw yn cerdded arlliw croen tywyll
-🚶🏿‍♀‍➡	menyw yn cerdded arlliw croen tywyll wynebu i’r dde
-🚶🏿‍♂	dyn yn cerdded arlliw croen tywyll
-🚶🏿‍♂‍➡	dyn yn cerdded arlliw croen tywyll wynebu i’r dde
+🚶🏿➡	person yn cerdded arlliw croen tywyll wynebu i’r dde
+🚶🏿♀	menyw yn cerdded arlliw croen tywyll
+🚶🏿♀➡	menyw yn cerdded arlliw croen tywyll wynebu i’r dde
+🚶🏿♂	dyn yn cerdded arlliw croen tywyll
+🚶🏿♂➡	dyn yn cerdded arlliw croen tywyll wynebu i’r dde
 🚷	dim cerddwyr
 🚸	plant yn croesi
 🚹	ystafell ymolchi i ddynion
@@ -3043,23 +3044,23 @@ $textwords
 🤤	wyneb glafoerio
 🤥	wyneb celwydd
 🤦	cledr i’r wyneb
-🤦‍♀	menyw yn codi cledr i’w wyneb
-🤦‍♂	dyn yn codi cledr i’w wyneb
+🤦♀	menyw yn codi cledr i’w wyneb
+🤦♂	dyn yn codi cledr i’w wyneb
 🤦🏻	cledr i’r wyneb arlliw croen golau
-🤦🏻‍♀	menyw yn codi cledr i’w wyneb arlliw croen golau
-🤦🏻‍♂	dyn yn codi cledr i’w wyneb arlliw croen golau
+🤦🏻♀	menyw yn codi cledr i’w wyneb arlliw croen golau
+🤦🏻♂	dyn yn codi cledr i’w wyneb arlliw croen golau
 🤦🏼	cledr i’r wyneb arlliw croen canolig-golau
-🤦🏼‍♀	menyw yn codi cledr i’w wyneb arlliw croen canolig-golau
-🤦🏼‍♂	dyn yn codi cledr i’w wyneb arlliw croen canolig-golau
+🤦🏼♀	menyw yn codi cledr i’w wyneb arlliw croen canolig-golau
+🤦🏼♂	dyn yn codi cledr i’w wyneb arlliw croen canolig-golau
 🤦🏽	cledr i’r wyneb arlliw croen canolog
-🤦🏽‍♀	menyw yn codi cledr i’w wyneb arlliw croen canolog
-🤦🏽‍♂	dyn yn codi cledr i’w wyneb arlliw croen canolog
+🤦🏽♀	menyw yn codi cledr i’w wyneb arlliw croen canolog
+🤦🏽♂	dyn yn codi cledr i’w wyneb arlliw croen canolog
 🤦🏾	cledr i’r wyneb arlliw croen canolig-tywyll
-🤦🏾‍♀	menyw yn codi cledr i’w wyneb arlliw croen canolig-tywyll
-🤦🏾‍♂	dyn yn codi cledr i’w wyneb arlliw croen canolig-tywyll
+🤦🏾♀	menyw yn codi cledr i’w wyneb arlliw croen canolig-tywyll
+🤦🏾♂	dyn yn codi cledr i’w wyneb arlliw croen canolig-tywyll
 🤦🏿	cledr i’r wyneb arlliw croen tywyll
-🤦🏿‍♀	menyw yn codi cledr i’w wyneb arlliw croen tywyll
-🤦🏿‍♂	dyn yn codi cledr i’w wyneb arlliw croen tywyll
+🤦🏿♀	menyw yn codi cledr i’w wyneb arlliw croen tywyll
+🤦🏿♂	dyn yn codi cledr i’w wyneb arlliw croen tywyll
 🤧	wyneb tisian
 🤨	wyneb gydag ael wedi codi
 🤩	wyneb â ser yn y llygaid
@@ -3100,23 +3101,23 @@ $textwords
 🤴🏾	tywysog arlliw croen canolig-tywyll
 🤴🏿	tywysog arlliw croen tywyll
 🤵	person mewn siaced ginio
-🤵‍♀	menyw mewn siaced ginio
-🤵‍♂	dyn mewn siaced ginio
+🤵♀	menyw mewn siaced ginio
+🤵♂	dyn mewn siaced ginio
 🤵🏻	person mewn siaced ginio arlliw croen golau
-🤵🏻‍♀	menyw mewn siaced ginio arlliw croen golau
-🤵🏻‍♂	dyn mewn siaced ginio arlliw croen golau
+🤵🏻♀	menyw mewn siaced ginio arlliw croen golau
+🤵🏻♂	dyn mewn siaced ginio arlliw croen golau
 🤵🏼	person mewn siaced ginio arlliw croen canolig-golau
-🤵🏼‍♀	menyw mewn siaced ginio arlliw croen canolig-golau
-🤵🏼‍♂	dyn mewn siaced ginio arlliw croen canolig-golau
+🤵🏼♀	menyw mewn siaced ginio arlliw croen canolig-golau
+🤵🏼♂	dyn mewn siaced ginio arlliw croen canolig-golau
 🤵🏽	person mewn siaced ginio arlliw croen canolog
-🤵🏽‍♀	menyw mewn siaced ginio arlliw croen canolog
-🤵🏽‍♂	dyn mewn siaced ginio arlliw croen canolog
+🤵🏽♀	menyw mewn siaced ginio arlliw croen canolog
+🤵🏽♂	dyn mewn siaced ginio arlliw croen canolog
 🤵🏾	person mewn siaced ginio arlliw croen canolig-tywyll
-🤵🏾‍♀	menyw mewn siaced ginio arlliw croen canolig-tywyll
-🤵🏾‍♂	dyn mewn siaced ginio arlliw croen canolig-tywyll
+🤵🏾♀	menyw mewn siaced ginio arlliw croen canolig-tywyll
+🤵🏾♂	dyn mewn siaced ginio arlliw croen canolig-tywyll
 🤵🏿	person mewn siaced ginio arlliw croen tywyll
-🤵🏿‍♀	menyw mewn siaced ginio arlliw croen tywyll
-🤵🏿‍♂	dyn mewn siaced ginio arlliw croen tywyll
+🤵🏿♀	menyw mewn siaced ginio arlliw croen tywyll
+🤵🏿♂	dyn mewn siaced ginio arlliw croen tywyll
 🤶	Siân Corn
 🤶🏻	Siân Corn arlliw croen golau
 🤶🏼	Siân Corn arlliw croen canolig-golau
@@ -3124,114 +3125,114 @@ $textwords
 🤶🏾	Siân Corn arlliw croen canolig-tywyll
 🤶🏿	Siân Corn arlliw croen tywyll
 🤷	codi gwar
-🤷‍♀	menyw yn codi gwar
-🤷‍♂	dyn yn codi gwar
+🤷♀	menyw yn codi gwar
+🤷♂	dyn yn codi gwar
 🤷🏻	codi gwar arlliw croen golau
-🤷🏻‍♀	menyw yn codi gwar arlliw croen golau
-🤷🏻‍♂	dyn yn codi gwar arlliw croen golau
+🤷🏻♀	menyw yn codi gwar arlliw croen golau
+🤷🏻♂	dyn yn codi gwar arlliw croen golau
 🤷🏼	codi gwar arlliw croen canolig-golau
-🤷🏼‍♀	menyw yn codi gwar arlliw croen canolig-golau
-🤷🏼‍♂	dyn yn codi gwar arlliw croen canolig-golau
+🤷🏼♀	menyw yn codi gwar arlliw croen canolig-golau
+🤷🏼♂	dyn yn codi gwar arlliw croen canolig-golau
 🤷🏽	codi gwar arlliw croen canolog
-🤷🏽‍♀	menyw yn codi gwar arlliw croen canolog
-🤷🏽‍♂	dyn yn codi gwar arlliw croen canolog
+🤷🏽♀	menyw yn codi gwar arlliw croen canolog
+🤷🏽♂	dyn yn codi gwar arlliw croen canolog
 🤷🏾	codi gwar arlliw croen canolig-tywyll
-🤷🏾‍♀	menyw yn codi gwar arlliw croen canolig-tywyll
-🤷🏾‍♂	dyn yn codi gwar arlliw croen canolig-tywyll
+🤷🏾♀	menyw yn codi gwar arlliw croen canolig-tywyll
+🤷🏾♂	dyn yn codi gwar arlliw croen canolig-tywyll
 🤷🏿	codi gwar arlliw croen tywyll
-🤷🏿‍♀	menyw yn codi gwar arlliw croen tywyll
-🤷🏿‍♂	dyn yn codi gwar arlliw croen tywyll
+🤷🏿♀	menyw yn codi gwar arlliw croen tywyll
+🤷🏿♂	dyn yn codi gwar arlliw croen tywyll
 🤸	olwyn droi
-🤸‍♀	menyw yn gwneud olwyn dro
-🤸‍♂	dyn yn gwneud olwyn dro
+🤸♀	menyw yn gwneud olwyn dro
+🤸♂	dyn yn gwneud olwyn dro
 🤸🏻	olwyn droi arlliw croen golau
-🤸🏻‍♀	menyw yn gwneud olwyn dro arlliw croen golau
-🤸🏻‍♂	dyn yn gwneud olwyn dro arlliw croen golau
+🤸🏻♀	menyw yn gwneud olwyn dro arlliw croen golau
+🤸🏻♂	dyn yn gwneud olwyn dro arlliw croen golau
 🤸🏼	olwyn droi arlliw croen canolig-golau
-🤸🏼‍♀	menyw yn gwneud olwyn dro arlliw croen canolig-golau
-🤸🏼‍♂	dyn yn gwneud olwyn dro arlliw croen canolig-golau
+🤸🏼♀	menyw yn gwneud olwyn dro arlliw croen canolig-golau
+🤸🏼♂	dyn yn gwneud olwyn dro arlliw croen canolig-golau
 🤸🏽	olwyn droi arlliw croen canolog
-🤸🏽‍♀	menyw yn gwneud olwyn dro arlliw croen canolog
-🤸🏽‍♂	dyn yn gwneud olwyn dro arlliw croen canolog
+🤸🏽♀	menyw yn gwneud olwyn dro arlliw croen canolog
+🤸🏽♂	dyn yn gwneud olwyn dro arlliw croen canolog
 🤸🏾	olwyn droi arlliw croen canolig-tywyll
-🤸🏾‍♀	menyw yn gwneud olwyn dro arlliw croen canolig-tywyll
-🤸🏾‍♂	dyn yn gwneud olwyn dro arlliw croen canolig-tywyll
+🤸🏾♀	menyw yn gwneud olwyn dro arlliw croen canolig-tywyll
+🤸🏾♂	dyn yn gwneud olwyn dro arlliw croen canolig-tywyll
 🤸🏿	olwyn droi arlliw croen tywyll
-🤸🏿‍♀	menyw yn gwneud olwyn dro arlliw croen tywyll
-🤸🏿‍♂	dyn yn gwneud olwyn dro arlliw croen tywyll
+🤸🏿♀	menyw yn gwneud olwyn dro arlliw croen tywyll
+🤸🏿♂	dyn yn gwneud olwyn dro arlliw croen tywyll
 🤹	jyglo
-🤹‍♀	menyw yn jyglo
-🤹‍♂	dyn yn jyglo
+🤹♀	menyw yn jyglo
+🤹♂	dyn yn jyglo
 🤹🏻	jyglo arlliw croen golau
-🤹🏻‍♀	menyw yn jyglo arlliw croen golau
-🤹🏻‍♂	dyn yn jyglo arlliw croen golau
+🤹🏻♀	menyw yn jyglo arlliw croen golau
+🤹🏻♂	dyn yn jyglo arlliw croen golau
 🤹🏼	jyglo arlliw croen canolig-golau
-🤹🏼‍♀	menyw yn jyglo arlliw croen canolig-golau
-🤹🏼‍♂	dyn yn jyglo arlliw croen canolig-golau
+🤹🏼♀	menyw yn jyglo arlliw croen canolig-golau
+🤹🏼♂	dyn yn jyglo arlliw croen canolig-golau
 🤹🏽	jyglo arlliw croen canolog
-🤹🏽‍♀	menyw yn jyglo arlliw croen canolog
-🤹🏽‍♂	dyn yn jyglo arlliw croen canolog
+🤹🏽♀	menyw yn jyglo arlliw croen canolog
+🤹🏽♂	dyn yn jyglo arlliw croen canolog
 🤹🏾	jyglo arlliw croen canolig-tywyll
-🤹🏾‍♀	menyw yn jyglo arlliw croen canolig-tywyll
-🤹🏾‍♂	dyn yn jyglo arlliw croen canolig-tywyll
+🤹🏾♀	menyw yn jyglo arlliw croen canolig-tywyll
+🤹🏾♂	dyn yn jyglo arlliw croen canolig-tywyll
 🤹🏿	jyglo arlliw croen tywyll
-🤹🏿‍♀	menyw yn jyglo arlliw croen tywyll
-🤹🏿‍♂	dyn yn jyglo arlliw croen tywyll
+🤹🏿♀	menyw yn jyglo arlliw croen tywyll
+🤹🏿♂	dyn yn jyglo arlliw croen tywyll
 🤺	ffensiwr
 🤼	taflwyr codwm
-🤼‍♀	menywod yn reslo
-🤼‍♂	dynion yn reslo
+🤼♀	menywod yn reslo
+🤼♂	dynion yn reslo
 🤼🏻	taflwyr codwm arlliw croen golau
-🤼🏻‍♀	menywod yn reslo arlliw croen golau
-🤼🏻‍♂	dynion yn reslo arlliw croen golau
+🤼🏻♀	menywod yn reslo arlliw croen golau
+🤼🏻♂	dynion yn reslo arlliw croen golau
 🤼🏼	taflwyr codwm arlliw croen canolig-golau
-🤼🏼‍♀	menywod yn reslo arlliw croen canolig-golau
-🤼🏼‍♂	dynion yn reslo arlliw croen canolig-golau
+🤼🏼♀	menywod yn reslo arlliw croen canolig-golau
+🤼🏼♂	dynion yn reslo arlliw croen canolig-golau
 🤼🏽	taflwyr codwm arlliw croen canolog
-🤼🏽‍♀	menywod yn reslo arlliw croen canolog
-🤼🏽‍♂	dynion yn reslo arlliw croen canolog
+🤼🏽♀	menywod yn reslo arlliw croen canolog
+🤼🏽♂	dynion yn reslo arlliw croen canolog
 🤼🏾	taflwyr codwm arlliw croen canolig-tywyll
-🤼🏾‍♀	menywod yn reslo arlliw croen canolig-tywyll
-🤼🏾‍♂	dynion yn reslo arlliw croen canolig-tywyll
+🤼🏾♀	menywod yn reslo arlliw croen canolig-tywyll
+🤼🏾♂	dynion yn reslo arlliw croen canolig-tywyll
 🤼🏿	taflwyr codwm arlliw croen tywyll
-🤼🏿‍♀	menywod yn reslo arlliw croen tywyll
-🤼🏿‍♂	dynion yn reslo arlliw croen tywyll
+🤼🏿♀	menywod yn reslo arlliw croen tywyll
+🤼🏿♂	dynion yn reslo arlliw croen tywyll
 🤽	polo dŵr
-🤽‍♀	menyw yn chwarae polo dŵr
-🤽‍♂	dyn yn chwarae polo dŵr
+🤽♀	menyw yn chwarae polo dŵr
+🤽♂	dyn yn chwarae polo dŵr
 🤽🏻	polo dŵr arlliw croen golau
-🤽🏻‍♀	menyw yn chwarae polo dŵr arlliw croen golau
-🤽🏻‍♂	dyn yn chwarae polo dŵr arlliw croen golau
+🤽🏻♀	menyw yn chwarae polo dŵr arlliw croen golau
+🤽🏻♂	dyn yn chwarae polo dŵr arlliw croen golau
 🤽🏼	polo dŵr arlliw croen canolig-golau
-🤽🏼‍♀	menyw yn chwarae polo dŵr arlliw croen canolig-golau
-🤽🏼‍♂	dyn yn chwarae polo dŵr arlliw croen canolig-golau
+🤽🏼♀	menyw yn chwarae polo dŵr arlliw croen canolig-golau
+🤽🏼♂	dyn yn chwarae polo dŵr arlliw croen canolig-golau
 🤽🏽	polo dŵr arlliw croen canolog
-🤽🏽‍♀	menyw yn chwarae polo dŵr arlliw croen canolog
-🤽🏽‍♂	dyn yn chwarae polo dŵr arlliw croen canolog
+🤽🏽♀	menyw yn chwarae polo dŵr arlliw croen canolog
+🤽🏽♂	dyn yn chwarae polo dŵr arlliw croen canolog
 🤽🏾	polo dŵr arlliw croen canolig-tywyll
-🤽🏾‍♀	menyw yn chwarae polo dŵr arlliw croen canolig-tywyll
-🤽🏾‍♂	dyn yn chwarae polo dŵr arlliw croen canolig-tywyll
+🤽🏾♀	menyw yn chwarae polo dŵr arlliw croen canolig-tywyll
+🤽🏾♂	dyn yn chwarae polo dŵr arlliw croen canolig-tywyll
 🤽🏿	polo dŵr arlliw croen tywyll
-🤽🏿‍♀	menyw yn chwarae polo dŵr arlliw croen tywyll
-🤽🏿‍♂	dyn yn chwarae polo dŵr arlliw croen tywyll
+🤽🏿♀	menyw yn chwarae polo dŵr arlliw croen tywyll
+🤽🏿♂	dyn yn chwarae polo dŵr arlliw croen tywyll
 🤾	pêl-law
-🤾‍♀	menyw yn chwarae pêl law
-🤾‍♂	dyn yn chwarae pêl law
+🤾♀	menyw yn chwarae pêl law
+🤾♂	dyn yn chwarae pêl law
 🤾🏻	pêl-law arlliw croen golau
-🤾🏻‍♀	menyw yn chwarae pêl law arlliw croen golau
-🤾🏻‍♂	dyn yn chwarae pêl law arlliw croen golau
+🤾🏻♀	menyw yn chwarae pêl law arlliw croen golau
+🤾🏻♂	dyn yn chwarae pêl law arlliw croen golau
 🤾🏼	pêl-law arlliw croen canolig-golau
-🤾🏼‍♀	menyw yn chwarae pêl law arlliw croen canolig-golau
-🤾🏼‍♂	dyn yn chwarae pêl law arlliw croen canolig-golau
+🤾🏼♀	menyw yn chwarae pêl law arlliw croen canolig-golau
+🤾🏼♂	dyn yn chwarae pêl law arlliw croen canolig-golau
 🤾🏽	pêl-law arlliw croen canolog
-🤾🏽‍♀	menyw yn chwarae pêl law arlliw croen canolog
-🤾🏽‍♂	dyn yn chwarae pêl law arlliw croen canolog
+🤾🏽♀	menyw yn chwarae pêl law arlliw croen canolog
+🤾🏽♂	dyn yn chwarae pêl law arlliw croen canolog
 🤾🏾	pêl-law arlliw croen canolig-tywyll
-🤾🏾‍♀	menyw yn chwarae pêl law arlliw croen canolig-tywyll
-🤾🏾‍♂	dyn yn chwarae pêl law arlliw croen canolig-tywyll
+🤾🏾♀	menyw yn chwarae pêl law arlliw croen canolig-tywyll
+🤾🏾♂	dyn yn chwarae pêl law arlliw croen canolig-tywyll
 🤾🏿	pêl-law arlliw croen tywyll
-🤾🏿‍♀	menyw yn chwarae pêl law arlliw croen tywyll
-🤾🏿‍♂	dyn yn chwarae pêl law arlliw croen tywyll
+🤾🏿♀	menyw yn chwarae pêl law arlliw croen tywyll
+🤾🏿♂	dyn yn chwarae pêl law arlliw croen tywyll
 🤿	masg deifio
 🥀	blodyn wedi gwiwo
 🥁	drwm
@@ -3368,41 +3369,41 @@ $textwords
 🦶🏿	troed arlliw croen tywyll
 🦷	dant
 🦸	archarwr
-🦸‍♀	archarwr benywaidd
-🦸‍♂	archarwr gwrywaidd
+🦸♀	archarwr benywaidd
+🦸♂	archarwr gwrywaidd
 🦸🏻	archarwr arlliw croen golau
-🦸🏻‍♀	archarwr benywaidd arlliw croen golau
-🦸🏻‍♂	archarwr gwrywaidd arlliw croen golau
+🦸🏻♀	archarwr benywaidd arlliw croen golau
+🦸🏻♂	archarwr gwrywaidd arlliw croen golau
 🦸🏼	archarwr arlliw croen canolig-golau
-🦸🏼‍♀	archarwr benywaidd arlliw croen canolig-golau
-🦸🏼‍♂	archarwr gwrywaidd arlliw croen canolig-golau
+🦸🏼♀	archarwr benywaidd arlliw croen canolig-golau
+🦸🏼♂	archarwr gwrywaidd arlliw croen canolig-golau
 🦸🏽	archarwr arlliw croen canolog
-🦸🏽‍♀	archarwr benywaidd arlliw croen canolog
-🦸🏽‍♂	archarwr gwrywaidd arlliw croen canolog
+🦸🏽♀	archarwr benywaidd arlliw croen canolog
+🦸🏽♂	archarwr gwrywaidd arlliw croen canolog
 🦸🏾	archarwr arlliw croen canolig-tywyll
-🦸🏾‍♀	archarwr benywaidd arlliw croen canolig-tywyll
-🦸🏾‍♂	archarwr gwrywaidd arlliw croen canolig-tywyll
+🦸🏾♀	archarwr benywaidd arlliw croen canolig-tywyll
+🦸🏾♂	archarwr gwrywaidd arlliw croen canolig-tywyll
 🦸🏿	archarwr arlliw croen tywyll
-🦸🏿‍♀	archarwr benywaidd arlliw croen tywyll
-🦸🏿‍♂	archarwr gwrywaidd arlliw croen tywyll
+🦸🏿♀	archarwr benywaidd arlliw croen tywyll
+🦸🏿♂	archarwr gwrywaidd arlliw croen tywyll
 🦹	archleidr
-🦹‍♀	archleidr benywaidd
-🦹‍♂	archleidr gwrywaidd
+🦹♀	archleidr benywaidd
+🦹♂	archleidr gwrywaidd
 🦹🏻	archleidr arlliw croen golau
-🦹🏻‍♀	archleidr benywaidd arlliw croen golau
-🦹🏻‍♂	archleidr gwrywaidd arlliw croen golau
+🦹🏻♀	archleidr benywaidd arlliw croen golau
+🦹🏻♂	archleidr gwrywaidd arlliw croen golau
 🦹🏼	archleidr arlliw croen canolig-golau
-🦹🏼‍♀	archleidr benywaidd arlliw croen canolig-golau
-🦹🏼‍♂	archleidr gwrywaidd arlliw croen canolig-golau
+🦹🏼♀	archleidr benywaidd arlliw croen canolig-golau
+🦹🏼♂	archleidr gwrywaidd arlliw croen canolig-golau
 🦹🏽	archleidr arlliw croen canolog
-🦹🏽‍♀	archleidr benywaidd arlliw croen canolog
-🦹🏽‍♂	archleidr gwrywaidd arlliw croen canolog
+🦹🏽♀	archleidr benywaidd arlliw croen canolog
+🦹🏽♂	archleidr gwrywaidd arlliw croen canolog
 🦹🏾	archleidr arlliw croen canolig-tywyll
-🦹🏾‍♀	archleidr benywaidd arlliw croen canolig-tywyll
-🦹🏾‍♂	archleidr gwrywaidd arlliw croen canolig-tywyll
+🦹🏾♀	archleidr benywaidd arlliw croen canolig-tywyll
+🦹🏾♂	archleidr gwrywaidd arlliw croen canolig-tywyll
 🦹🏿	archleidr arlliw croen tywyll
-🦹🏿‍♀	archleidr benywaidd arlliw croen tywyll
-🦹🏿‍♂	archleidr gwrywaidd arlliw croen tywyll
+🦹🏿♀	archleidr benywaidd arlliw croen tywyll
+🦹🏿♂	archleidr gwrywaidd arlliw croen tywyll
 🦺	siaced ddiogelwch
 🦻	clust gyda chymorth clyw
 🦻🏻	clust gyda chymorth clyw arlliw croen golau
@@ -3428,368 +3429,368 @@ $textwords
 🧋	te swigod
 🧌	ellyll
 🧍	person yn sefyll
-🧍‍♀	menyw yn sefyll
-🧍‍♂	dyn yn sefyll
+🧍♀	menyw yn sefyll
+🧍♂	dyn yn sefyll
 🧍🏻	person yn sefyll arlliw croen golau
-🧍🏻‍♀	menyw yn sefyll arlliw croen golau
-🧍🏻‍♂	dyn yn sefyll arlliw croen golau
+🧍🏻♀	menyw yn sefyll arlliw croen golau
+🧍🏻♂	dyn yn sefyll arlliw croen golau
 🧍🏼	person yn sefyll arlliw croen canolig-golau
-🧍🏼‍♀	menyw yn sefyll arlliw croen canolig-golau
-🧍🏼‍♂	dyn yn sefyll arlliw croen canolig-golau
+🧍🏼♀	menyw yn sefyll arlliw croen canolig-golau
+🧍🏼♂	dyn yn sefyll arlliw croen canolig-golau
 🧍🏽	person yn sefyll arlliw croen canolog
-🧍🏽‍♀	menyw yn sefyll arlliw croen canolog
-🧍🏽‍♂	dyn yn sefyll arlliw croen canolog
+🧍🏽♀	menyw yn sefyll arlliw croen canolog
+🧍🏽♂	dyn yn sefyll arlliw croen canolog
 🧍🏾	person yn sefyll arlliw croen canolig-tywyll
-🧍🏾‍♀	menyw yn sefyll arlliw croen canolig-tywyll
-🧍🏾‍♂	dyn yn sefyll arlliw croen canolig-tywyll
+🧍🏾♀	menyw yn sefyll arlliw croen canolig-tywyll
+🧍🏾♂	dyn yn sefyll arlliw croen canolig-tywyll
 🧍🏿	person yn sefyll arlliw croen tywyll
-🧍🏿‍♀	menyw yn sefyll arlliw croen tywyll
-🧍🏿‍♂	dyn yn sefyll arlliw croen tywyll
+🧍🏿♀	menyw yn sefyll arlliw croen tywyll
+🧍🏿♂	dyn yn sefyll arlliw croen tywyll
 🧎	person yn penlinio
-🧎‍➡	person yn penlinio wynebu i’r dde
-🧎‍♀	menyw yn penlinio
-🧎‍♀‍➡	menyw yn penlinio wynebu i’r dde
-🧎‍♂	dyn yn penlinio
-🧎‍♂‍➡	dyn yn penlinio wynebu i’r dde
+🧎➡	person yn penlinio wynebu i’r dde
+🧎♀	menyw yn penlinio
+🧎♀➡	menyw yn penlinio wynebu i’r dde
+🧎♂	dyn yn penlinio
+🧎♂➡	dyn yn penlinio wynebu i’r dde
 🧎🏻	person yn penlinio arlliw croen golau
-🧎🏻‍➡	person yn penlinio arlliw croen golau wynebu i’r dde
-🧎🏻‍♀	menyw yn penlinio arlliw croen golau
-🧎🏻‍♀‍➡	menyw yn penlinio arlliw croen golau wynebu i’r dde
-🧎🏻‍♂	dyn yn penlinio arlliw croen golau
-🧎🏻‍♂‍➡	dyn yn penlinio arlliw croen golau wynebu i’r dde
+🧎🏻➡	person yn penlinio arlliw croen golau wynebu i’r dde
+🧎🏻♀	menyw yn penlinio arlliw croen golau
+🧎🏻♀➡	menyw yn penlinio arlliw croen golau wynebu i’r dde
+🧎🏻♂	dyn yn penlinio arlliw croen golau
+🧎🏻♂➡	dyn yn penlinio arlliw croen golau wynebu i’r dde
 🧎🏼	person yn penlinio arlliw croen canolig-golau
-🧎🏼‍➡	person yn penlinio arlliw croen canolig-golau wynebu i’r dde
-🧎🏼‍♀	menyw yn penlinio arlliw croen canolig-golau
-🧎🏼‍♀‍➡	menyw yn penlinio arlliw croen canolig-golau wynebu i’r dde
-🧎🏼‍♂	dyn yn penlinio arlliw croen canolig-golau
-🧎🏼‍♂‍➡	dyn yn penlinio arlliw croen canolig-golau wynebu i’r dde
+🧎🏼➡	person yn penlinio arlliw croen canolig-golau wynebu i’r dde
+🧎🏼♀	menyw yn penlinio arlliw croen canolig-golau
+🧎🏼♀➡	menyw yn penlinio arlliw croen canolig-golau wynebu i’r dde
+🧎🏼♂	dyn yn penlinio arlliw croen canolig-golau
+🧎🏼♂➡	dyn yn penlinio arlliw croen canolig-golau wynebu i’r dde
 🧎🏽	person yn penlinio arlliw croen canolog
-🧎🏽‍➡	person yn penlinio arlliw croen canolog wynebu i’r dde
-🧎🏽‍♀	menyw yn penlinio arlliw croen canolog
-🧎🏽‍♀‍➡	menyw yn penlinio arlliw croen canolog wynebu i’r dde
-🧎🏽‍♂	dyn yn penlinio arlliw croen canolog
-🧎🏽‍♂‍➡	dyn yn penlinio arlliw croen canolog wynebu i’r dde
+🧎🏽➡	person yn penlinio arlliw croen canolog wynebu i’r dde
+🧎🏽♀	menyw yn penlinio arlliw croen canolog
+🧎🏽♀➡	menyw yn penlinio arlliw croen canolog wynebu i’r dde
+🧎🏽♂	dyn yn penlinio arlliw croen canolog
+🧎🏽♂➡	dyn yn penlinio arlliw croen canolog wynebu i’r dde
 🧎🏾	person yn penlinio arlliw croen canolig-tywyll
-🧎🏾‍➡	person yn penlinio arlliw croen canolig-tywyll wynebu i’r dde
-🧎🏾‍♀	menyw yn penlinio arlliw croen canolig-tywyll
-🧎🏾‍♀‍➡	menyw yn penlinio arlliw croen canolig-tywyll wynebu i’r dde
-🧎🏾‍♂	dyn yn penlinio arlliw croen canolig-tywyll
-🧎🏾‍♂‍➡	dyn yn penlinio arlliw croen canolig-tywyll wynebu i’r dde
+🧎🏾➡	person yn penlinio arlliw croen canolig-tywyll wynebu i’r dde
+🧎🏾♀	menyw yn penlinio arlliw croen canolig-tywyll
+🧎🏾♀➡	menyw yn penlinio arlliw croen canolig-tywyll wynebu i’r dde
+🧎🏾♂	dyn yn penlinio arlliw croen canolig-tywyll
+🧎🏾♂➡	dyn yn penlinio arlliw croen canolig-tywyll wynebu i’r dde
 🧎🏿	person yn penlinio arlliw croen tywyll
-🧎🏿‍➡	person yn penlinio arlliw croen tywyll wynebu i’r dde
-🧎🏿‍♀	menyw yn penlinio arlliw croen tywyll
-🧎🏿‍♀‍➡	menyw yn penlinio arlliw croen tywyll wynebu i’r dde
-🧎🏿‍♂	dyn yn penlinio arlliw croen tywyll
-🧎🏿‍♂‍➡	dyn yn penlinio arlliw croen tywyll wynebu i’r dde
+🧎🏿➡	person yn penlinio arlliw croen tywyll wynebu i’r dde
+🧎🏿♀	menyw yn penlinio arlliw croen tywyll
+🧎🏿♀➡	menyw yn penlinio arlliw croen tywyll wynebu i’r dde
+🧎🏿♂	dyn yn penlinio arlliw croen tywyll
+🧎🏿♂➡	dyn yn penlinio arlliw croen tywyll wynebu i’r dde
 🧏	person byddar
-🧏‍♀	menyw fyddar
-🧏‍♂	dyn byddar
+🧏♀	menyw fyddar
+🧏♂	dyn byddar
 🧏🏻	person byddar arlliw croen golau
-🧏🏻‍♀	menyw fyddar arlliw croen golau
-🧏🏻‍♂	dyn byddar arlliw croen golau
+🧏🏻♀	menyw fyddar arlliw croen golau
+🧏🏻♂	dyn byddar arlliw croen golau
 🧏🏼	person byddar arlliw croen canolig-golau
-🧏🏼‍♀	menyw fyddar arlliw croen canolig-golau
-🧏🏼‍♂	dyn byddar arlliw croen canolig-golau
+🧏🏼♀	menyw fyddar arlliw croen canolig-golau
+🧏🏼♂	dyn byddar arlliw croen canolig-golau
 🧏🏽	person byddar arlliw croen canolog
-🧏🏽‍♀	menyw fyddar arlliw croen canolog
-🧏🏽‍♂	dyn byddar arlliw croen canolog
+🧏🏽♀	menyw fyddar arlliw croen canolog
+🧏🏽♂	dyn byddar arlliw croen canolog
 🧏🏾	person byddar arlliw croen canolig-tywyll
-🧏🏾‍♀	menyw fyddar arlliw croen canolig-tywyll
-🧏🏾‍♂	dyn byddar arlliw croen canolig-tywyll
+🧏🏾♀	menyw fyddar arlliw croen canolig-tywyll
+🧏🏾♂	dyn byddar arlliw croen canolig-tywyll
 🧏🏿	person byddar arlliw croen tywyll
-🧏🏿‍♀	menyw fyddar arlliw croen tywyll
-🧏🏿‍♂	dyn byddar arlliw croen tywyll
+🧏🏿♀	menyw fyddar arlliw croen tywyll
+🧏🏿♂	dyn byddar arlliw croen tywyll
 🧐	wyneb gyda monocl
 🧑	person
-🧑‍✈	peilot
-🧑‍⚕	gweithiwr iechyd
-🧑‍⚖	person sy’n barnu
-🧑‍🌾	person sy’n ffermio
-🧑‍🍳	person sy’n coginio
-🧑‍🍼	person yn bwydo babi
-🧑‍🎄	mx claus
-🧑‍🎓	person sy’n astudio
-🧑‍🎤	person sy’n canu
-🧑‍🎨	artist
-🧑‍🏫	person sy’n addysgu
-🧑‍🏭	person sy’n gweithio mewn ffatri
+🧑✈	peilot
+🧑⚕	gweithiwr iechyd
+🧑⚖	person sy’n barnu
+🧑🌾	person sy’n ffermio
+🧑🍳	person sy’n coginio
+🧑🍼	person yn bwydo babi
+🧑🎄	mx claus
+🧑🎓	person sy’n astudio
+🧑🎤	person sy’n canu
+🧑🎨	artist
+🧑🏫	person sy’n addysgu
+🧑🏭	person sy’n gweithio mewn ffatri
 🧑🏻	person arlliw croen golau
-🧑🏻‍✈	peilot arlliw croen golau
-🧑🏻‍❤‍💋‍🧑🏼	cusan person person arlliw croen golau arlliw croen canolig-golau
-🧑🏻‍❤‍💋‍🧑🏽	cusan person person arlliw croen golau arlliw croen canolog
-🧑🏻‍❤‍💋‍🧑🏾	cusan person person arlliw croen golau arlliw croen canolig-tywyll
-🧑🏻‍❤‍💋‍🧑🏿	cusan person person arlliw croen golau arlliw croen tywyll
-🧑🏻‍❤‍🧑🏼	pâr a chalon person person arlliw croen golau arlliw croen canolig-golau
-🧑🏻‍❤‍🧑🏽	pâr a chalon person person arlliw croen golau arlliw croen canolog
-🧑🏻‍❤‍🧑🏾	pâr a chalon person person arlliw croen golau arlliw croen canolig-tywyll
-🧑🏻‍❤‍🧑🏿	pâr a chalon person person arlliw croen golau arlliw croen tywyll
-🧑🏻‍⚕	gweithiwr iechyd arlliw croen golau
-🧑🏻‍⚖	person sy’n barnu arlliw croen golau
-🧑🏻‍🌾	person sy’n ffermio arlliw croen golau
-🧑🏻‍🍳	person sy’n coginio arlliw croen golau
-🧑🏻‍🍼	person yn bwydo babi arlliw croen golau
-🧑🏻‍🎄	mx claus arlliw croen golau
-🧑🏻‍🎓	person sy’n astudio arlliw croen golau
-🧑🏻‍🎤	person sy’n canu arlliw croen golau
-🧑🏻‍🎨	artist arlliw croen golau
-🧑🏻‍🏫	person sy’n addysgu arlliw croen golau
-🧑🏻‍🏭	person sy’n gweithio mewn ffatri arlliw croen golau
-🧑🏻‍🐰‍🧑🏼	pobl mewn parti arlliw croen golau arlliw croen canolig-golau
-🧑🏻‍🐰‍🧑🏽	pobl mewn parti arlliw croen golau arlliw croen canolog
-🧑🏻‍🐰‍🧑🏾	pobl mewn parti arlliw croen golau arlliw croen canolig-tywyll
-🧑🏻‍🐰‍🧑🏿	pobl mewn parti arlliw croen golau arlliw croen tywyll
-🧑🏻‍💻	technolegydd arlliw croen golau
-🧑🏻‍💼	gweithiwr swyddfa arlliw croen golau
-🧑🏻‍🔧	mecanig arlliw croen golau
-🧑🏻‍🔬	person sy’n ymwneud â gwyddoniaeth arlliw croen golau
-🧑🏻‍🚀	gofod-deithiwr arlliw croen golau
-🧑🏻‍🚒	diffoddwr tân arlliw croen golau
-🧑🏻‍🤝‍🧑🏻	pobl yn dal dwylo arlliw croen golau
-🧑🏻‍🤝‍🧑🏼	pobl yn dal dwylo arlliw croen golau arlliw croen canolig-golau
-🧑🏻‍🤝‍🧑🏽	pobl yn dal dwylo arlliw croen golau arlliw croen canolog
-🧑🏻‍🤝‍🧑🏾	pobl yn dal dwylo arlliw croen golau arlliw croen canolig-tywyll
-🧑🏻‍🤝‍🧑🏿	pobl yn dal dwylo arlliw croen golau arlliw croen tywyll
-🧑🏻‍🦯	person â ffon gerdded arlliw croen golau
-🧑🏻‍🦯‍➡	person â ffon gerdded arlliw croen golau wynebu i’r dde
-🧑🏻‍🦰	person arlliw croen golau gwallt coch
-🧑🏻‍🦱	person arlliw croen golau gwallt cyrliog
-🧑🏻‍🦲	person arlliw croen golau moel
-🧑🏻‍🦳	person arlliw croen golau gwallt gwyn
-🧑🏻‍🦼	person mewn cadair olwyn drydan arlliw croen golau
-🧑🏻‍🦼‍➡	person mewn cadair olwyn drydan arlliw croen golau wynebu i’r dde
-🧑🏻‍🦽	person mewn cadair olwyn â llaw arlliw croen golau
-🧑🏻‍🦽‍➡	person mewn cadair olwyn â llaw arlliw croen golau wynebu i’r dde
-🧑🏻‍🩰	dawnsiwr/dawnswraig bale arlliw croen golau
-🧑🏻‍🫯‍🧑🏼	taflwyr codwm arlliw croen golau arlliw croen canolig-golau
-🧑🏻‍🫯‍🧑🏽	taflwyr codwm arlliw croen golau arlliw croen canolog
-🧑🏻‍🫯‍🧑🏾	taflwyr codwm arlliw croen golau arlliw croen canolig-tywyll
-🧑🏻‍🫯‍🧑🏿	taflwyr codwm arlliw croen golau arlliw croen tywyll
+🧑🏻✈	peilot arlliw croen golau
+🧑🏻❤💋🧑🏼	cusan person person arlliw croen golau arlliw croen canolig-golau
+🧑🏻❤💋🧑🏽	cusan person person arlliw croen golau arlliw croen canolog
+🧑🏻❤💋🧑🏾	cusan person person arlliw croen golau arlliw croen canolig-tywyll
+🧑🏻❤💋🧑🏿	cusan person person arlliw croen golau arlliw croen tywyll
+🧑🏻❤🧑🏼	pâr a chalon person person arlliw croen golau arlliw croen canolig-golau
+🧑🏻❤🧑🏽	pâr a chalon person person arlliw croen golau arlliw croen canolog
+🧑🏻❤🧑🏾	pâr a chalon person person arlliw croen golau arlliw croen canolig-tywyll
+🧑🏻❤🧑🏿	pâr a chalon person person arlliw croen golau arlliw croen tywyll
+🧑🏻⚕	gweithiwr iechyd arlliw croen golau
+🧑🏻⚖	person sy’n barnu arlliw croen golau
+🧑🏻🌾	person sy’n ffermio arlliw croen golau
+🧑🏻🍳	person sy’n coginio arlliw croen golau
+🧑🏻🍼	person yn bwydo babi arlliw croen golau
+🧑🏻🎄	mx claus arlliw croen golau
+🧑🏻🎓	person sy’n astudio arlliw croen golau
+🧑🏻🎤	person sy’n canu arlliw croen golau
+🧑🏻🎨	artist arlliw croen golau
+🧑🏻🏫	person sy’n addysgu arlliw croen golau
+🧑🏻🏭	person sy’n gweithio mewn ffatri arlliw croen golau
+🧑🏻🐰🧑🏼	pobl mewn parti arlliw croen golau arlliw croen canolig-golau
+🧑🏻🐰🧑🏽	pobl mewn parti arlliw croen golau arlliw croen canolog
+🧑🏻🐰🧑🏾	pobl mewn parti arlliw croen golau arlliw croen canolig-tywyll
+🧑🏻🐰🧑🏿	pobl mewn parti arlliw croen golau arlliw croen tywyll
+🧑🏻💻	technolegydd arlliw croen golau
+🧑🏻💼	gweithiwr swyddfa arlliw croen golau
+🧑🏻🔧	mecanig arlliw croen golau
+🧑🏻🔬	person sy’n ymwneud â gwyddoniaeth arlliw croen golau
+🧑🏻🚀	gofod-deithiwr arlliw croen golau
+🧑🏻🚒	diffoddwr tân arlliw croen golau
+🧑🏻🤝🧑🏻	pobl yn dal dwylo arlliw croen golau
+🧑🏻🤝🧑🏼	pobl yn dal dwylo arlliw croen golau arlliw croen canolig-golau
+🧑🏻🤝🧑🏽	pobl yn dal dwylo arlliw croen golau arlliw croen canolog
+🧑🏻🤝🧑🏾	pobl yn dal dwylo arlliw croen golau arlliw croen canolig-tywyll
+🧑🏻🤝🧑🏿	pobl yn dal dwylo arlliw croen golau arlliw croen tywyll
+🧑🏻🦯	person â ffon gerdded arlliw croen golau
+🧑🏻🦯➡	person â ffon gerdded arlliw croen golau wynebu i’r dde
+🧑🏻🦰	person arlliw croen golau gwallt coch
+🧑🏻🦱	person arlliw croen golau gwallt cyrliog
+🧑🏻🦲	person arlliw croen golau moel
+🧑🏻🦳	person arlliw croen golau gwallt gwyn
+🧑🏻🦼	person mewn cadair olwyn drydan arlliw croen golau
+🧑🏻🦼➡	person mewn cadair olwyn drydan arlliw croen golau wynebu i’r dde
+🧑🏻🦽	person mewn cadair olwyn â llaw arlliw croen golau
+🧑🏻🦽➡	person mewn cadair olwyn â llaw arlliw croen golau wynebu i’r dde
+🧑🏻🩰	dawnsiwr/dawnswraig bale arlliw croen golau
+🧑🏻🫯🧑🏼	taflwyr codwm arlliw croen golau arlliw croen canolig-golau
+🧑🏻🫯🧑🏽	taflwyr codwm arlliw croen golau arlliw croen canolog
+🧑🏻🫯🧑🏾	taflwyr codwm arlliw croen golau arlliw croen canolig-tywyll
+🧑🏻🫯🧑🏿	taflwyr codwm arlliw croen golau arlliw croen tywyll
 🧑🏼	person arlliw croen canolig-golau
-🧑🏼‍✈	peilot arlliw croen canolig-golau
-🧑🏼‍❤‍💋‍🧑🏻	cusan person person arlliw croen canolig-golau arlliw croen golau
-🧑🏼‍❤‍💋‍🧑🏽	cusan person person arlliw croen canolig-golau arlliw croen canolog
-🧑🏼‍❤‍💋‍🧑🏾	cusan person person arlliw croen canolig-golau arlliw croen canolig-tywyll
-🧑🏼‍❤‍💋‍🧑🏿	cusan person person arlliw croen canolig-golau arlliw croen tywyll
-🧑🏼‍❤‍🧑🏻	pâr a chalon person person arlliw croen canolig-golau arlliw croen golau
-🧑🏼‍❤‍🧑🏽	pâr a chalon person person arlliw croen canolig-golau arlliw croen canolog
-🧑🏼‍❤‍🧑🏾	pâr a chalon person person arlliw croen canolig-golau arlliw croen canolig-tywyll
-🧑🏼‍❤‍🧑🏿	pâr a chalon person person arlliw croen canolig-golau arlliw croen tywyll
-🧑🏼‍⚕	gweithiwr iechyd arlliw croen canolig-golau
-🧑🏼‍⚖	person sy’n barnu arlliw croen canolig-golau
-🧑🏼‍🌾	person sy’n ffermio arlliw croen canolig-golau
-🧑🏼‍🍳	person sy’n coginio arlliw croen canolig-golau
-🧑🏼‍🍼	person yn bwydo babi arlliw croen canolig-golau
-🧑🏼‍🎄	mx claus arlliw croen canolig-golau
-🧑🏼‍🎓	person sy’n astudio arlliw croen canolig-golau
-🧑🏼‍🎤	person sy’n canu arlliw croen canolig-golau
-🧑🏼‍🎨	artist arlliw croen canolig-golau
-🧑🏼‍🏫	person sy’n addysgu arlliw croen canolig-golau
-🧑🏼‍🏭	person sy’n gweithio mewn ffatri arlliw croen canolig-golau
-🧑🏼‍🐰‍🧑🏻	pobl mewn parti arlliw croen canolig-golau arlliw croen golau
-🧑🏼‍🐰‍🧑🏽	pobl mewn parti arlliw croen canolig-golau arlliw croen canolog
-🧑🏼‍🐰‍🧑🏾	pobl mewn parti arlliw croen canolig-golau arlliw croen canolig-tywyll
-🧑🏼‍🐰‍🧑🏿	pobl mewn parti arlliw croen canolig-golau arlliw croen tywyll
-🧑🏼‍💻	technolegydd arlliw croen canolig-golau
-🧑🏼‍💼	gweithiwr swyddfa arlliw croen canolig-golau
-🧑🏼‍🔧	mecanig arlliw croen canolig-golau
-🧑🏼‍🔬	person sy’n ymwneud â gwyddoniaeth arlliw croen canolig-golau
-🧑🏼‍🚀	gofod-deithiwr arlliw croen canolig-golau
-🧑🏼‍🚒	diffoddwr tân arlliw croen canolig-golau
-🧑🏼‍🤝‍🧑🏻	pobl yn dal dwylo arlliw croen canolig-golau arlliw croen golau
-🧑🏼‍🤝‍🧑🏼	pobl yn dal dwylo arlliw croen canolig-golau
-🧑🏼‍🤝‍🧑🏽	pobl yn dal dwylo arlliw croen canolig-golau arlliw croen canolog
-🧑🏼‍🤝‍🧑🏾	pobl yn dal dwylo arlliw croen canolig-golau arlliw croen canolig-tywyll
-🧑🏼‍🤝‍🧑🏿	pobl yn dal dwylo arlliw croen canolig-golau arlliw croen tywyll
-🧑🏼‍🦯	person â ffon gerdded arlliw croen canolig-golau
-🧑🏼‍🦯‍➡	person â ffon gerdded arlliw croen canolig-golau wynebu i’r dde
-🧑🏼‍🦰	person arlliw croen canolig-golau gwallt coch
-🧑🏼‍🦱	person arlliw croen canolig-golau gwallt cyrliog
-🧑🏼‍🦲	person arlliw croen canolig-golau moel
-🧑🏼‍🦳	person arlliw croen canolig-golau gwallt gwyn
-🧑🏼‍🦼	person mewn cadair olwyn drydan arlliw croen canolig-golau
-🧑🏼‍🦼‍➡	person mewn cadair olwyn drydan arlliw croen canolig-golau wynebu i’r dde
-🧑🏼‍🦽	person mewn cadair olwyn â llaw arlliw croen canolig-golau
-🧑🏼‍🦽‍➡	person mewn cadair olwyn â llaw arlliw croen canolig-golau wynebu i’r dde
-🧑🏼‍🩰	dawnsiwr/dawnswraig bale arlliw croen canolig-golau
-🧑🏼‍🫯‍🧑🏻	taflwyr codwm arlliw croen canolig-golau arlliw croen golau
-🧑🏼‍🫯‍🧑🏽	taflwyr codwm arlliw croen canolig-golau arlliw croen canolog
-🧑🏼‍🫯‍🧑🏾	taflwyr codwm arlliw croen canolig-golau arlliw croen canolig-tywyll
-🧑🏼‍🫯‍🧑🏿	taflwyr codwm arlliw croen canolig-golau arlliw croen tywyll
+🧑🏼✈	peilot arlliw croen canolig-golau
+🧑🏼❤💋🧑🏻	cusan person person arlliw croen canolig-golau arlliw croen golau
+🧑🏼❤💋🧑🏽	cusan person person arlliw croen canolig-golau arlliw croen canolog
+🧑🏼❤💋🧑🏾	cusan person person arlliw croen canolig-golau arlliw croen canolig-tywyll
+🧑🏼❤💋🧑🏿	cusan person person arlliw croen canolig-golau arlliw croen tywyll
+🧑🏼❤🧑🏻	pâr a chalon person person arlliw croen canolig-golau arlliw croen golau
+🧑🏼❤🧑🏽	pâr a chalon person person arlliw croen canolig-golau arlliw croen canolog
+🧑🏼❤🧑🏾	pâr a chalon person person arlliw croen canolig-golau arlliw croen canolig-tywyll
+🧑🏼❤🧑🏿	pâr a chalon person person arlliw croen canolig-golau arlliw croen tywyll
+🧑🏼⚕	gweithiwr iechyd arlliw croen canolig-golau
+🧑🏼⚖	person sy’n barnu arlliw croen canolig-golau
+🧑🏼🌾	person sy’n ffermio arlliw croen canolig-golau
+🧑🏼🍳	person sy’n coginio arlliw croen canolig-golau
+🧑🏼🍼	person yn bwydo babi arlliw croen canolig-golau
+🧑🏼🎄	mx claus arlliw croen canolig-golau
+🧑🏼🎓	person sy’n astudio arlliw croen canolig-golau
+🧑🏼🎤	person sy’n canu arlliw croen canolig-golau
+🧑🏼🎨	artist arlliw croen canolig-golau
+🧑🏼🏫	person sy’n addysgu arlliw croen canolig-golau
+🧑🏼🏭	person sy’n gweithio mewn ffatri arlliw croen canolig-golau
+🧑🏼🐰🧑🏻	pobl mewn parti arlliw croen canolig-golau arlliw croen golau
+🧑🏼🐰🧑🏽	pobl mewn parti arlliw croen canolig-golau arlliw croen canolog
+🧑🏼🐰🧑🏾	pobl mewn parti arlliw croen canolig-golau arlliw croen canolig-tywyll
+🧑🏼🐰🧑🏿	pobl mewn parti arlliw croen canolig-golau arlliw croen tywyll
+🧑🏼💻	technolegydd arlliw croen canolig-golau
+🧑🏼💼	gweithiwr swyddfa arlliw croen canolig-golau
+🧑🏼🔧	mecanig arlliw croen canolig-golau
+🧑🏼🔬	person sy’n ymwneud â gwyddoniaeth arlliw croen canolig-golau
+🧑🏼🚀	gofod-deithiwr arlliw croen canolig-golau
+🧑🏼🚒	diffoddwr tân arlliw croen canolig-golau
+🧑🏼🤝🧑🏻	pobl yn dal dwylo arlliw croen canolig-golau arlliw croen golau
+🧑🏼🤝🧑🏼	pobl yn dal dwylo arlliw croen canolig-golau
+🧑🏼🤝🧑🏽	pobl yn dal dwylo arlliw croen canolig-golau arlliw croen canolog
+🧑🏼🤝🧑🏾	pobl yn dal dwylo arlliw croen canolig-golau arlliw croen canolig-tywyll
+🧑🏼🤝🧑🏿	pobl yn dal dwylo arlliw croen canolig-golau arlliw croen tywyll
+🧑🏼🦯	person â ffon gerdded arlliw croen canolig-golau
+🧑🏼🦯➡	person â ffon gerdded arlliw croen canolig-golau wynebu i’r dde
+🧑🏼🦰	person arlliw croen canolig-golau gwallt coch
+🧑🏼🦱	person arlliw croen canolig-golau gwallt cyrliog
+🧑🏼🦲	person arlliw croen canolig-golau moel
+🧑🏼🦳	person arlliw croen canolig-golau gwallt gwyn
+🧑🏼🦼	person mewn cadair olwyn drydan arlliw croen canolig-golau
+🧑🏼🦼➡	person mewn cadair olwyn drydan arlliw croen canolig-golau wynebu i’r dde
+🧑🏼🦽	person mewn cadair olwyn â llaw arlliw croen canolig-golau
+🧑🏼🦽➡	person mewn cadair olwyn â llaw arlliw croen canolig-golau wynebu i’r dde
+🧑🏼🩰	dawnsiwr/dawnswraig bale arlliw croen canolig-golau
+🧑🏼🫯🧑🏻	taflwyr codwm arlliw croen canolig-golau arlliw croen golau
+🧑🏼🫯🧑🏽	taflwyr codwm arlliw croen canolig-golau arlliw croen canolog
+🧑🏼🫯🧑🏾	taflwyr codwm arlliw croen canolig-golau arlliw croen canolig-tywyll
+🧑🏼🫯🧑🏿	taflwyr codwm arlliw croen canolig-golau arlliw croen tywyll
 🧑🏽	person arlliw croen canolog
-🧑🏽‍✈	peilot arlliw croen canolog
-🧑🏽‍❤‍💋‍🧑🏻	cusan person person arlliw croen canolog arlliw croen golau
-🧑🏽‍❤‍💋‍🧑🏼	cusan person person arlliw croen canolog arlliw croen canolig-golau
-🧑🏽‍❤‍💋‍🧑🏾	cusan person person arlliw croen canolog arlliw croen canolig-tywyll
-🧑🏽‍❤‍💋‍🧑🏿	cusan person person arlliw croen canolog arlliw croen tywyll
-🧑🏽‍❤‍🧑🏻	pâr a chalon person person arlliw croen canolog arlliw croen golau
-🧑🏽‍❤‍🧑🏼	pâr a chalon person person arlliw croen canolog arlliw croen canolig-golau
-🧑🏽‍❤‍🧑🏾	pâr a chalon person person arlliw croen canolog arlliw croen canolig-tywyll
-🧑🏽‍❤‍🧑🏿	pâr a chalon person person arlliw croen canolog arlliw croen tywyll
-🧑🏽‍⚕	gweithiwr iechyd arlliw croen canolog
-🧑🏽‍⚖	person sy’n barnu arlliw croen canolog
-🧑🏽‍🌾	person sy’n ffermio arlliw croen canolog
-🧑🏽‍🍳	person sy’n coginio arlliw croen canolog
-🧑🏽‍🍼	person yn bwydo babi arlliw croen canolog
-🧑🏽‍🎄	mx claus arlliw croen canolog
-🧑🏽‍🎓	person sy’n astudio arlliw croen canolog
-🧑🏽‍🎤	person sy’n canu arlliw croen canolog
-🧑🏽‍🎨	artist arlliw croen canolog
-🧑🏽‍🏫	person sy’n addysgu arlliw croen canolog
-🧑🏽‍🏭	person sy’n gweithio mewn ffatri arlliw croen canolog
-🧑🏽‍🐰‍🧑🏻	pobl mewn parti arlliw croen canolog arlliw croen golau
-🧑🏽‍🐰‍🧑🏼	pobl mewn parti arlliw croen canolog arlliw croen canolig-golau
-🧑🏽‍🐰‍🧑🏾	pobl mewn parti arlliw croen canolog arlliw croen canolig-tywyll
-🧑🏽‍🐰‍🧑🏿	pobl mewn parti arlliw croen canolog arlliw croen tywyll
-🧑🏽‍💻	technolegydd arlliw croen canolog
-🧑🏽‍💼	gweithiwr swyddfa arlliw croen canolog
-🧑🏽‍🔧	mecanig arlliw croen canolog
-🧑🏽‍🔬	person sy’n ymwneud â gwyddoniaeth arlliw croen canolog
-🧑🏽‍🚀	gofod-deithiwr arlliw croen canolog
-🧑🏽‍🚒	diffoddwr tân arlliw croen canolog
-🧑🏽‍🤝‍🧑🏻	pobl yn dal dwylo arlliw croen canolog arlliw croen golau
-🧑🏽‍🤝‍🧑🏼	pobl yn dal dwylo arlliw croen canolog arlliw croen canolig-golau
-🧑🏽‍🤝‍🧑🏽	pobl yn dal dwylo arlliw croen canolog
-🧑🏽‍🤝‍🧑🏾	pobl yn dal dwylo arlliw croen canolog arlliw croen canolig-tywyll
-🧑🏽‍🤝‍🧑🏿	pobl yn dal dwylo arlliw croen canolog arlliw croen tywyll
-🧑🏽‍🦯	person â ffon gerdded arlliw croen canolog
-🧑🏽‍🦯‍➡	person â ffon gerdded arlliw croen canolog wynebu i’r dde
-🧑🏽‍🦰	person arlliw croen canolog gwallt coch
-🧑🏽‍🦱	person arlliw croen canolog gwallt cyrliog
-🧑🏽‍🦲	person arlliw croen canolog moel
-🧑🏽‍🦳	person arlliw croen canolog gwallt gwyn
-🧑🏽‍🦼	person mewn cadair olwyn drydan arlliw croen canolog
-🧑🏽‍🦼‍➡	person mewn cadair olwyn drydan arlliw croen canolog wynebu i’r dde
-🧑🏽‍🦽	person mewn cadair olwyn â llaw arlliw croen canolog
-🧑🏽‍🦽‍➡	person mewn cadair olwyn â llaw arlliw croen canolog wynebu i’r dde
-🧑🏽‍🩰	dawnsiwr/dawnswraig bale arlliw croen canolog
-🧑🏽‍🫯‍🧑🏻	taflwyr codwm arlliw croen canolog arlliw croen golau
-🧑🏽‍🫯‍🧑🏼	taflwyr codwm arlliw croen canolog arlliw croen canolig-golau
-🧑🏽‍🫯‍🧑🏾	taflwyr codwm arlliw croen canolog arlliw croen canolig-tywyll
-🧑🏽‍🫯‍🧑🏿	taflwyr codwm arlliw croen canolog arlliw croen tywyll
+🧑🏽✈	peilot arlliw croen canolog
+🧑🏽❤💋🧑🏻	cusan person person arlliw croen canolog arlliw croen golau
+🧑🏽❤💋🧑🏼	cusan person person arlliw croen canolog arlliw croen canolig-golau
+🧑🏽❤💋🧑🏾	cusan person person arlliw croen canolog arlliw croen canolig-tywyll
+🧑🏽❤💋🧑🏿	cusan person person arlliw croen canolog arlliw croen tywyll
+🧑🏽❤🧑🏻	pâr a chalon person person arlliw croen canolog arlliw croen golau
+🧑🏽❤🧑🏼	pâr a chalon person person arlliw croen canolog arlliw croen canolig-golau
+🧑🏽❤🧑🏾	pâr a chalon person person arlliw croen canolog arlliw croen canolig-tywyll
+🧑🏽❤🧑🏿	pâr a chalon person person arlliw croen canolog arlliw croen tywyll
+🧑🏽⚕	gweithiwr iechyd arlliw croen canolog
+🧑🏽⚖	person sy’n barnu arlliw croen canolog
+🧑🏽🌾	person sy’n ffermio arlliw croen canolog
+🧑🏽🍳	person sy’n coginio arlliw croen canolog
+🧑🏽🍼	person yn bwydo babi arlliw croen canolog
+🧑🏽🎄	mx claus arlliw croen canolog
+🧑🏽🎓	person sy’n astudio arlliw croen canolog
+🧑🏽🎤	person sy’n canu arlliw croen canolog
+🧑🏽🎨	artist arlliw croen canolog
+🧑🏽🏫	person sy’n addysgu arlliw croen canolog
+🧑🏽🏭	person sy’n gweithio mewn ffatri arlliw croen canolog
+🧑🏽🐰🧑🏻	pobl mewn parti arlliw croen canolog arlliw croen golau
+🧑🏽🐰🧑🏼	pobl mewn parti arlliw croen canolog arlliw croen canolig-golau
+🧑🏽🐰🧑🏾	pobl mewn parti arlliw croen canolog arlliw croen canolig-tywyll
+🧑🏽🐰🧑🏿	pobl mewn parti arlliw croen canolog arlliw croen tywyll
+🧑🏽💻	technolegydd arlliw croen canolog
+🧑🏽💼	gweithiwr swyddfa arlliw croen canolog
+🧑🏽🔧	mecanig arlliw croen canolog
+🧑🏽🔬	person sy’n ymwneud â gwyddoniaeth arlliw croen canolog
+🧑🏽🚀	gofod-deithiwr arlliw croen canolog
+🧑🏽🚒	diffoddwr tân arlliw croen canolog
+🧑🏽🤝🧑🏻	pobl yn dal dwylo arlliw croen canolog arlliw croen golau
+🧑🏽🤝🧑🏼	pobl yn dal dwylo arlliw croen canolog arlliw croen canolig-golau
+🧑🏽🤝🧑🏽	pobl yn dal dwylo arlliw croen canolog
+🧑🏽🤝🧑🏾	pobl yn dal dwylo arlliw croen canolog arlliw croen canolig-tywyll
+🧑🏽🤝🧑🏿	pobl yn dal dwylo arlliw croen canolog arlliw croen tywyll
+🧑🏽🦯	person â ffon gerdded arlliw croen canolog
+🧑🏽🦯➡	person â ffon gerdded arlliw croen canolog wynebu i’r dde
+🧑🏽🦰	person arlliw croen canolog gwallt coch
+🧑🏽🦱	person arlliw croen canolog gwallt cyrliog
+🧑🏽🦲	person arlliw croen canolog moel
+🧑🏽🦳	person arlliw croen canolog gwallt gwyn
+🧑🏽🦼	person mewn cadair olwyn drydan arlliw croen canolog
+🧑🏽🦼➡	person mewn cadair olwyn drydan arlliw croen canolog wynebu i’r dde
+🧑🏽🦽	person mewn cadair olwyn â llaw arlliw croen canolog
+🧑🏽🦽➡	person mewn cadair olwyn â llaw arlliw croen canolog wynebu i’r dde
+🧑🏽🩰	dawnsiwr/dawnswraig bale arlliw croen canolog
+🧑🏽🫯🧑🏻	taflwyr codwm arlliw croen canolog arlliw croen golau
+🧑🏽🫯🧑🏼	taflwyr codwm arlliw croen canolog arlliw croen canolig-golau
+🧑🏽🫯🧑🏾	taflwyr codwm arlliw croen canolog arlliw croen canolig-tywyll
+🧑🏽🫯🧑🏿	taflwyr codwm arlliw croen canolog arlliw croen tywyll
 🧑🏾	person arlliw croen canolig-tywyll
-🧑🏾‍✈	peilot arlliw croen canolig-tywyll
-🧑🏾‍❤‍💋‍🧑🏻	cusan person person arlliw croen canolig-tywyll arlliw croen golau
-🧑🏾‍❤‍💋‍🧑🏼	cusan person person arlliw croen canolig-tywyll arlliw croen canolig-golau
-🧑🏾‍❤‍💋‍🧑🏽	cusan person person arlliw croen canolig-tywyll arlliw croen canolog
-🧑🏾‍❤‍💋‍🧑🏿	cusan person person arlliw croen canolig-tywyll arlliw croen tywyll
-🧑🏾‍❤‍🧑🏻	pâr a chalon person person arlliw croen canolig-tywyll arlliw croen golau
-🧑🏾‍❤‍🧑🏼	pâr a chalon person person arlliw croen canolig-tywyll arlliw croen canolig-golau
-🧑🏾‍❤‍🧑🏽	pâr a chalon person person arlliw croen canolig-tywyll arlliw croen canolog
-🧑🏾‍❤‍🧑🏿	pâr a chalon person person arlliw croen canolig-tywyll arlliw croen tywyll
-🧑🏾‍⚕	gweithiwr iechyd arlliw croen canolig-tywyll
-🧑🏾‍⚖	person sy’n barnu arlliw croen canolig-tywyll
-🧑🏾‍🌾	person sy’n ffermio arlliw croen canolig-tywyll
-🧑🏾‍🍳	person sy’n coginio arlliw croen canolig-tywyll
-🧑🏾‍🍼	person yn bwydo babi arlliw croen canolig-tywyll
-🧑🏾‍🎄	mx claus arlliw croen canolig-tywyll
-🧑🏾‍🎓	person sy’n astudio arlliw croen canolig-tywyll
-🧑🏾‍🎤	person sy’n canu arlliw croen canolig-tywyll
-🧑🏾‍🎨	artist arlliw croen canolig-tywyll
-🧑🏾‍🏫	person sy’n addysgu arlliw croen canolig-tywyll
-🧑🏾‍🏭	person sy’n gweithio mewn ffatri arlliw croen canolig-tywyll
-🧑🏾‍🐰‍🧑🏻	pobl mewn parti arlliw croen canolig-tywyll arlliw croen golau
-🧑🏾‍🐰‍🧑🏼	pobl mewn parti arlliw croen canolig-tywyll arlliw croen canolig-golau
-🧑🏾‍🐰‍🧑🏽	pobl mewn parti arlliw croen canolig-tywyll arlliw croen canolog
-🧑🏾‍🐰‍🧑🏿	pobl mewn parti arlliw croen canolig-tywyll arlliw croen tywyll
-🧑🏾‍💻	technolegydd arlliw croen canolig-tywyll
-🧑🏾‍💼	gweithiwr swyddfa arlliw croen canolig-tywyll
-🧑🏾‍🔧	mecanig arlliw croen canolig-tywyll
-🧑🏾‍🔬	person sy’n ymwneud â gwyddoniaeth arlliw croen canolig-tywyll
-🧑🏾‍🚀	gofod-deithiwr arlliw croen canolig-tywyll
-🧑🏾‍🚒	diffoddwr tân arlliw croen canolig-tywyll
-🧑🏾‍🤝‍🧑🏻	pobl yn dal dwylo arlliw croen canolig-tywyll arlliw croen golau
-🧑🏾‍🤝‍🧑🏼	pobl yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolig-golau
-🧑🏾‍🤝‍🧑🏽	pobl yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolog
-🧑🏾‍🤝‍🧑🏾	pobl yn dal dwylo arlliw croen canolig-tywyll
-🧑🏾‍🤝‍🧑🏿	pobl yn dal dwylo arlliw croen canolig-tywyll arlliw croen tywyll
-🧑🏾‍🦯	person â ffon gerdded arlliw croen canolig-tywyll
-🧑🏾‍🦯‍➡	person â ffon gerdded arlliw croen canolig-tywyll wynebu i’r dde
-🧑🏾‍🦰	person arlliw croen canolig-tywyll gwallt coch
-🧑🏾‍🦱	person arlliw croen canolig-tywyll gwallt cyrliog
-🧑🏾‍🦲	person arlliw croen canolig-tywyll moel
-🧑🏾‍🦳	person arlliw croen canolig-tywyll gwallt gwyn
-🧑🏾‍🦼	person mewn cadair olwyn drydan arlliw croen canolig-tywyll
-🧑🏾‍🦼‍➡	person mewn cadair olwyn drydan arlliw croen canolig-tywyll wynebu i’r dde
-🧑🏾‍🦽	person mewn cadair olwyn â llaw arlliw croen canolig-tywyll
-🧑🏾‍🦽‍➡	person mewn cadair olwyn â llaw arlliw croen canolig-tywyll wynebu i’r dde
-🧑🏾‍🩰	dawnsiwr/dawnswraig bale arlliw croen canolig-tywyll
-🧑🏾‍🫯‍🧑🏻	taflwyr codwm arlliw croen canolig-tywyll arlliw croen golau
-🧑🏾‍🫯‍🧑🏼	taflwyr codwm arlliw croen canolig-tywyll arlliw croen canolig-golau
-🧑🏾‍🫯‍🧑🏽	taflwyr codwm arlliw croen canolig-tywyll arlliw croen canolog
-🧑🏾‍🫯‍🧑🏿	taflwyr codwm arlliw croen canolig-tywyll arlliw croen tywyll
+🧑🏾✈	peilot arlliw croen canolig-tywyll
+🧑🏾❤💋🧑🏻	cusan person person arlliw croen canolig-tywyll arlliw croen golau
+🧑🏾❤💋🧑🏼	cusan person person arlliw croen canolig-tywyll arlliw croen canolig-golau
+🧑🏾❤💋🧑🏽	cusan person person arlliw croen canolig-tywyll arlliw croen canolog
+🧑🏾❤💋🧑🏿	cusan person person arlliw croen canolig-tywyll arlliw croen tywyll
+🧑🏾❤🧑🏻	pâr a chalon person person arlliw croen canolig-tywyll arlliw croen golau
+🧑🏾❤🧑🏼	pâr a chalon person person arlliw croen canolig-tywyll arlliw croen canolig-golau
+🧑🏾❤🧑🏽	pâr a chalon person person arlliw croen canolig-tywyll arlliw croen canolog
+🧑🏾❤🧑🏿	pâr a chalon person person arlliw croen canolig-tywyll arlliw croen tywyll
+🧑🏾⚕	gweithiwr iechyd arlliw croen canolig-tywyll
+🧑🏾⚖	person sy’n barnu arlliw croen canolig-tywyll
+🧑🏾🌾	person sy’n ffermio arlliw croen canolig-tywyll
+🧑🏾🍳	person sy’n coginio arlliw croen canolig-tywyll
+🧑🏾🍼	person yn bwydo babi arlliw croen canolig-tywyll
+🧑🏾🎄	mx claus arlliw croen canolig-tywyll
+🧑🏾🎓	person sy’n astudio arlliw croen canolig-tywyll
+🧑🏾🎤	person sy’n canu arlliw croen canolig-tywyll
+🧑🏾🎨	artist arlliw croen canolig-tywyll
+🧑🏾🏫	person sy’n addysgu arlliw croen canolig-tywyll
+🧑🏾🏭	person sy’n gweithio mewn ffatri arlliw croen canolig-tywyll
+🧑🏾🐰🧑🏻	pobl mewn parti arlliw croen canolig-tywyll arlliw croen golau
+🧑🏾🐰🧑🏼	pobl mewn parti arlliw croen canolig-tywyll arlliw croen canolig-golau
+🧑🏾🐰🧑🏽	pobl mewn parti arlliw croen canolig-tywyll arlliw croen canolog
+🧑🏾🐰🧑🏿	pobl mewn parti arlliw croen canolig-tywyll arlliw croen tywyll
+🧑🏾💻	technolegydd arlliw croen canolig-tywyll
+🧑🏾💼	gweithiwr swyddfa arlliw croen canolig-tywyll
+🧑🏾🔧	mecanig arlliw croen canolig-tywyll
+🧑🏾🔬	person sy’n ymwneud â gwyddoniaeth arlliw croen canolig-tywyll
+🧑🏾🚀	gofod-deithiwr arlliw croen canolig-tywyll
+🧑🏾🚒	diffoddwr tân arlliw croen canolig-tywyll
+🧑🏾🤝🧑🏻	pobl yn dal dwylo arlliw croen canolig-tywyll arlliw croen golau
+🧑🏾🤝🧑🏼	pobl yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolig-golau
+🧑🏾🤝🧑🏽	pobl yn dal dwylo arlliw croen canolig-tywyll arlliw croen canolog
+🧑🏾🤝🧑🏾	pobl yn dal dwylo arlliw croen canolig-tywyll
+🧑🏾🤝🧑🏿	pobl yn dal dwylo arlliw croen canolig-tywyll arlliw croen tywyll
+🧑🏾🦯	person â ffon gerdded arlliw croen canolig-tywyll
+🧑🏾🦯➡	person â ffon gerdded arlliw croen canolig-tywyll wynebu i’r dde
+🧑🏾🦰	person arlliw croen canolig-tywyll gwallt coch
+🧑🏾🦱	person arlliw croen canolig-tywyll gwallt cyrliog
+🧑🏾🦲	person arlliw croen canolig-tywyll moel
+🧑🏾🦳	person arlliw croen canolig-tywyll gwallt gwyn
+🧑🏾🦼	person mewn cadair olwyn drydan arlliw croen canolig-tywyll
+🧑🏾🦼➡	person mewn cadair olwyn drydan arlliw croen canolig-tywyll wynebu i’r dde
+🧑🏾🦽	person mewn cadair olwyn â llaw arlliw croen canolig-tywyll
+🧑🏾🦽➡	person mewn cadair olwyn â llaw arlliw croen canolig-tywyll wynebu i’r dde
+🧑🏾🩰	dawnsiwr/dawnswraig bale arlliw croen canolig-tywyll
+🧑🏾🫯🧑🏻	taflwyr codwm arlliw croen canolig-tywyll arlliw croen golau
+🧑🏾🫯🧑🏼	taflwyr codwm arlliw croen canolig-tywyll arlliw croen canolig-golau
+🧑🏾🫯🧑🏽	taflwyr codwm arlliw croen canolig-tywyll arlliw croen canolog
+🧑🏾🫯🧑🏿	taflwyr codwm arlliw croen canolig-tywyll arlliw croen tywyll
 🧑🏿	person arlliw croen tywyll
-🧑🏿‍✈	peilot arlliw croen tywyll
-🧑🏿‍❤‍💋‍🧑🏻	cusan person person arlliw croen tywyll arlliw croen golau
-🧑🏿‍❤‍💋‍🧑🏼	cusan person person arlliw croen tywyll arlliw croen canolig-golau
-🧑🏿‍❤‍💋‍🧑🏽	cusan person person arlliw croen tywyll arlliw croen canolog
-🧑🏿‍❤‍💋‍🧑🏾	cusan person person arlliw croen tywyll arlliw croen canolig-tywyll
-🧑🏿‍❤‍🧑🏻	pâr a chalon person person arlliw croen tywyll arlliw croen golau
-🧑🏿‍❤‍🧑🏼	pâr a chalon person person arlliw croen tywyll arlliw croen canolig-golau
-🧑🏿‍❤‍🧑🏽	pâr a chalon person person arlliw croen tywyll arlliw croen canolog
-🧑🏿‍❤‍🧑🏾	pâr a chalon person person arlliw croen tywyll arlliw croen canolig-tywyll
-🧑🏿‍⚕	gweithiwr iechyd arlliw croen tywyll
-🧑🏿‍⚖	person sy’n barnu arlliw croen tywyll
-🧑🏿‍🌾	person sy’n ffermio arlliw croen tywyll
-🧑🏿‍🍳	person sy’n coginio arlliw croen tywyll
-🧑🏿‍🍼	person yn bwydo babi arlliw croen tywyll
-🧑🏿‍🎄	mx claus arlliw croen tywyll
-🧑🏿‍🎓	person sy’n astudio arlliw croen tywyll
-🧑🏿‍🎤	person sy’n canu arlliw croen tywyll
-🧑🏿‍🎨	artist arlliw croen tywyll
-🧑🏿‍🏫	person sy’n addysgu arlliw croen tywyll
-🧑🏿‍🏭	person sy’n gweithio mewn ffatri arlliw croen tywyll
-🧑🏿‍🐰‍🧑🏻	pobl mewn parti arlliw croen tywyll arlliw croen golau
-🧑🏿‍🐰‍🧑🏼	pobl mewn parti arlliw croen tywyll arlliw croen canolig-golau
-🧑🏿‍🐰‍🧑🏽	pobl mewn parti arlliw croen tywyll arlliw croen canolog
-🧑🏿‍🐰‍🧑🏾	pobl mewn parti arlliw croen tywyll arlliw croen canolig-tywyll
-🧑🏿‍💻	technolegydd arlliw croen tywyll
-🧑🏿‍💼	gweithiwr swyddfa arlliw croen tywyll
-🧑🏿‍🔧	mecanig arlliw croen tywyll
-🧑🏿‍🔬	person sy’n ymwneud â gwyddoniaeth arlliw croen tywyll
-🧑🏿‍🚀	gofod-deithiwr arlliw croen tywyll
-🧑🏿‍🚒	diffoddwr tân arlliw croen tywyll
-🧑🏿‍🤝‍🧑🏻	pobl yn dal dwylo arlliw croen tywyll arlliw croen golau
-🧑🏿‍🤝‍🧑🏼	pobl yn dal dwylo arlliw croen tywyll arlliw croen canolig-golau
-🧑🏿‍🤝‍🧑🏽	pobl yn dal dwylo arlliw croen tywyll arlliw croen canolog
-🧑🏿‍🤝‍🧑🏾	pobl yn dal dwylo arlliw croen tywyll arlliw croen canolig-tywyll
-🧑🏿‍🤝‍🧑🏿	pobl yn dal dwylo arlliw croen tywyll
-🧑🏿‍🦯	person â ffon gerdded arlliw croen tywyll
-🧑🏿‍🦯‍➡	person â ffon gerdded arlliw croen tywyll wynebu i’r dde
-🧑🏿‍🦰	person arlliw croen tywyll gwallt coch
-🧑🏿‍🦱	person arlliw croen tywyll gwallt cyrliog
-🧑🏿‍🦲	person arlliw croen tywyll moel
-🧑🏿‍🦳	person arlliw croen tywyll gwallt gwyn
-🧑🏿‍🦼	person mewn cadair olwyn drydan arlliw croen tywyll
-🧑🏿‍🦼‍➡	person mewn cadair olwyn drydan arlliw croen tywyll wynebu i’r dde
-🧑🏿‍🦽	person mewn cadair olwyn â llaw arlliw croen tywyll
-🧑🏿‍🦽‍➡	person mewn cadair olwyn â llaw arlliw croen tywyll wynebu i’r dde
-🧑🏿‍🩰	dawnsiwr/dawnswraig bale arlliw croen tywyll
-🧑🏿‍🫯‍🧑🏻	taflwyr codwm arlliw croen tywyll arlliw croen golau
-🧑🏿‍🫯‍🧑🏼	taflwyr codwm arlliw croen tywyll arlliw croen canolig-golau
-🧑🏿‍🫯‍🧑🏽	taflwyr codwm arlliw croen tywyll arlliw croen canolog
-🧑🏿‍🫯‍🧑🏾	taflwyr codwm arlliw croen tywyll arlliw croen canolig-tywyll
-🧑‍💻	technolegydd
-🧑‍💼	gweithiwr swyddfa
-🧑‍🔧	mecanig
-🧑‍🔬	person sy’n ymwneud â gwyddoniaeth
-🧑‍🚀	gofod-deithiwr
-🧑‍🚒	diffoddwr tân
-🧑‍🤝‍🧑	pobl yn dal dwylo
-🧑‍🦯	person â ffon gerdded
-🧑‍🦯‍➡	person â ffon gerdded wynebu i’r dde
-🧑‍🦰	person gwallt coch
-🧑‍🦱	person gwallt cyrliog
-🧑‍🦲	person moel
-🧑‍🦳	person gwallt gwyn
-🧑‍🦼	person mewn cadair olwyn drydan
-🧑‍🦼‍➡	person mewn cadair olwyn drydan wynebu i’r dde
-🧑‍🦽	person mewn cadair olwyn â llaw
-🧑‍🦽‍➡	person mewn cadair olwyn â llaw wynebu i’r dde
-🧑‍🧑‍🧒	teulu oedolyn oedolyn plentyn
-🧑‍🧑‍🧒‍🧒	teulu oedolyn oedolyn plentyn plentyn
-🧑‍🧒	teulu oedolyn plentyn
-🧑‍🧒‍🧒	teulu oedolyn plentyn plentyn
-🧑‍🩰	dawnsiwr/dawnswraig bale
+🧑🏿✈	peilot arlliw croen tywyll
+🧑🏿❤💋🧑🏻	cusan person person arlliw croen tywyll arlliw croen golau
+🧑🏿❤💋🧑🏼	cusan person person arlliw croen tywyll arlliw croen canolig-golau
+🧑🏿❤💋🧑🏽	cusan person person arlliw croen tywyll arlliw croen canolog
+🧑🏿❤💋🧑🏾	cusan person person arlliw croen tywyll arlliw croen canolig-tywyll
+🧑🏿❤🧑🏻	pâr a chalon person person arlliw croen tywyll arlliw croen golau
+🧑🏿❤🧑🏼	pâr a chalon person person arlliw croen tywyll arlliw croen canolig-golau
+🧑🏿❤🧑🏽	pâr a chalon person person arlliw croen tywyll arlliw croen canolog
+🧑🏿❤🧑🏾	pâr a chalon person person arlliw croen tywyll arlliw croen canolig-tywyll
+🧑🏿⚕	gweithiwr iechyd arlliw croen tywyll
+🧑🏿⚖	person sy’n barnu arlliw croen tywyll
+🧑🏿🌾	person sy’n ffermio arlliw croen tywyll
+🧑🏿🍳	person sy’n coginio arlliw croen tywyll
+🧑🏿🍼	person yn bwydo babi arlliw croen tywyll
+🧑🏿🎄	mx claus arlliw croen tywyll
+🧑🏿🎓	person sy’n astudio arlliw croen tywyll
+🧑🏿🎤	person sy’n canu arlliw croen tywyll
+🧑🏿🎨	artist arlliw croen tywyll
+🧑🏿🏫	person sy’n addysgu arlliw croen tywyll
+🧑🏿🏭	person sy’n gweithio mewn ffatri arlliw croen tywyll
+🧑🏿🐰🧑🏻	pobl mewn parti arlliw croen tywyll arlliw croen golau
+🧑🏿🐰🧑🏼	pobl mewn parti arlliw croen tywyll arlliw croen canolig-golau
+🧑🏿🐰🧑🏽	pobl mewn parti arlliw croen tywyll arlliw croen canolog
+🧑🏿🐰🧑🏾	pobl mewn parti arlliw croen tywyll arlliw croen canolig-tywyll
+🧑🏿💻	technolegydd arlliw croen tywyll
+🧑🏿💼	gweithiwr swyddfa arlliw croen tywyll
+🧑🏿🔧	mecanig arlliw croen tywyll
+🧑🏿🔬	person sy’n ymwneud â gwyddoniaeth arlliw croen tywyll
+🧑🏿🚀	gofod-deithiwr arlliw croen tywyll
+🧑🏿🚒	diffoddwr tân arlliw croen tywyll
+🧑🏿🤝🧑🏻	pobl yn dal dwylo arlliw croen tywyll arlliw croen golau
+🧑🏿🤝🧑🏼	pobl yn dal dwylo arlliw croen tywyll arlliw croen canolig-golau
+🧑🏿🤝🧑🏽	pobl yn dal dwylo arlliw croen tywyll arlliw croen canolog
+🧑🏿🤝🧑🏾	pobl yn dal dwylo arlliw croen tywyll arlliw croen canolig-tywyll
+🧑🏿🤝🧑🏿	pobl yn dal dwylo arlliw croen tywyll
+🧑🏿🦯	person â ffon gerdded arlliw croen tywyll
+🧑🏿🦯➡	person â ffon gerdded arlliw croen tywyll wynebu i’r dde
+🧑🏿🦰	person arlliw croen tywyll gwallt coch
+🧑🏿🦱	person arlliw croen tywyll gwallt cyrliog
+🧑🏿🦲	person arlliw croen tywyll moel
+🧑🏿🦳	person arlliw croen tywyll gwallt gwyn
+🧑🏿🦼	person mewn cadair olwyn drydan arlliw croen tywyll
+🧑🏿🦼➡	person mewn cadair olwyn drydan arlliw croen tywyll wynebu i’r dde
+🧑🏿🦽	person mewn cadair olwyn â llaw arlliw croen tywyll
+🧑🏿🦽➡	person mewn cadair olwyn â llaw arlliw croen tywyll wynebu i’r dde
+🧑🏿🩰	dawnsiwr/dawnswraig bale arlliw croen tywyll
+🧑🏿🫯🧑🏻	taflwyr codwm arlliw croen tywyll arlliw croen golau
+🧑🏿🫯🧑🏼	taflwyr codwm arlliw croen tywyll arlliw croen canolig-golau
+🧑🏿🫯🧑🏽	taflwyr codwm arlliw croen tywyll arlliw croen canolog
+🧑🏿🫯🧑🏾	taflwyr codwm arlliw croen tywyll arlliw croen canolig-tywyll
+🧑💻	technolegydd
+🧑💼	gweithiwr swyddfa
+🧑🔧	mecanig
+🧑🔬	person sy’n ymwneud â gwyddoniaeth
+🧑🚀	gofod-deithiwr
+🧑🚒	diffoddwr tân
+🧑🤝🧑	pobl yn dal dwylo
+🧑🦯	person â ffon gerdded
+🧑🦯➡	person â ffon gerdded wynebu i’r dde
+🧑🦰	person gwallt coch
+🧑🦱	person gwallt cyrliog
+🧑🦲	person moel
+🧑🦳	person gwallt gwyn
+🧑🦼	person mewn cadair olwyn drydan
+🧑🦼➡	person mewn cadair olwyn drydan wynebu i’r dde
+🧑🦽	person mewn cadair olwyn â llaw
+🧑🦽➡	person mewn cadair olwyn â llaw wynebu i’r dde
+🧑🧑🧒	teulu oedolyn oedolyn plentyn
+🧑🧑🧒🧒	teulu oedolyn oedolyn plentyn plentyn
+🧑🧒	teulu oedolyn plentyn
+🧑🧒🧒	teulu oedolyn plentyn plentyn
+🧑🩰	dawnsiwr/dawnswraig bale
 🧒	plentyn
 🧒🏻	plentyn arlliw croen golau
 🧒🏼	plentyn arlliw croen canolig-golau
@@ -3803,23 +3804,23 @@ $textwords
 🧓🏾	oedolyn oedranus arlliw croen canolig-tywyll
 🧓🏿	oedolyn oedranus arlliw croen tywyll
 🧔	person barf
-🧔‍♀	menyw barf
-🧔‍♂	dyn barf
+🧔♀	menyw barf
+🧔♂	dyn barf
 🧔🏻	person arlliw croen golau barf
-🧔🏻‍♀	menyw arlliw croen golau barf
-🧔🏻‍♂	dyn arlliw croen golau barf
+🧔🏻♀	menyw arlliw croen golau barf
+🧔🏻♂	dyn arlliw croen golau barf
 🧔🏼	person arlliw croen canolig-golau barf
-🧔🏼‍♀	menyw arlliw croen canolig-golau barf
-🧔🏼‍♂	dyn arlliw croen canolig-golau barf
+🧔🏼♀	menyw arlliw croen canolig-golau barf
+🧔🏼♂	dyn arlliw croen canolig-golau barf
 🧔🏽	person arlliw croen canolog barf
-🧔🏽‍♀	menyw arlliw croen canolog barf
-🧔🏽‍♂	dyn arlliw croen canolog barf
+🧔🏽♀	menyw arlliw croen canolog barf
+🧔🏽♂	dyn arlliw croen canolog barf
 🧔🏾	person arlliw croen canolig-tywyll barf
-🧔🏾‍♀	menyw arlliw croen canolig-tywyll barf
-🧔🏾‍♂	dyn arlliw croen canolig-tywyll barf
+🧔🏾♀	menyw arlliw croen canolig-tywyll barf
+🧔🏾♂	dyn arlliw croen canolig-tywyll barf
 🧔🏿	person arlliw croen tywyll barf
-🧔🏿‍♀	menyw arlliw croen tywyll barf
-🧔🏿‍♂	dyn arlliw croen tywyll barf
+🧔🏿♀	menyw arlliw croen tywyll barf
+🧔🏿♂	dyn arlliw croen tywyll barf
 🧕	menyw â phensgarff
 🧕🏻	menyw â phensgarff arlliw croen golau
 🧕🏼	menyw â phensgarff arlliw croen canolig-golau
@@ -3827,155 +3828,155 @@ $textwords
 🧕🏾	menyw â phensgarff arlliw croen canolig-tywyll
 🧕🏿	menyw â phensgarff arlliw croen tywyll
 🧖	person mewn ystafell llawn stêm
-🧖‍♀	menyw mewn ystafell llawn stêm
-🧖‍♂	dyn mewn ystafell llawn stêm
+🧖♀	menyw mewn ystafell llawn stêm
+🧖♂	dyn mewn ystafell llawn stêm
 🧖🏻	person mewn ystafell llawn stêm arlliw croen golau
-🧖🏻‍♀	menyw mewn ystafell llawn stêm arlliw croen golau
-🧖🏻‍♂	dyn mewn ystafell llawn stêm arlliw croen golau
+🧖🏻♀	menyw mewn ystafell llawn stêm arlliw croen golau
+🧖🏻♂	dyn mewn ystafell llawn stêm arlliw croen golau
 🧖🏼	person mewn ystafell llawn stêm arlliw croen canolig-golau
-🧖🏼‍♀	menyw mewn ystafell llawn stêm arlliw croen canolig-golau
-🧖🏼‍♂	dyn mewn ystafell llawn stêm arlliw croen canolig-golau
+🧖🏼♀	menyw mewn ystafell llawn stêm arlliw croen canolig-golau
+🧖🏼♂	dyn mewn ystafell llawn stêm arlliw croen canolig-golau
 🧖🏽	person mewn ystafell llawn stêm arlliw croen canolog
-🧖🏽‍♀	menyw mewn ystafell llawn stêm arlliw croen canolog
-🧖🏽‍♂	dyn mewn ystafell llawn stêm arlliw croen canolog
+🧖🏽♀	menyw mewn ystafell llawn stêm arlliw croen canolog
+🧖🏽♂	dyn mewn ystafell llawn stêm arlliw croen canolog
 🧖🏾	person mewn ystafell llawn stêm arlliw croen canolig-tywyll
-🧖🏾‍♀	menyw mewn ystafell llawn stêm arlliw croen canolig-tywyll
-🧖🏾‍♂	dyn mewn ystafell llawn stêm arlliw croen canolig-tywyll
+🧖🏾♀	menyw mewn ystafell llawn stêm arlliw croen canolig-tywyll
+🧖🏾♂	dyn mewn ystafell llawn stêm arlliw croen canolig-tywyll
 🧖🏿	person mewn ystafell llawn stêm arlliw croen tywyll
-🧖🏿‍♀	menyw mewn ystafell llawn stêm arlliw croen tywyll
-🧖🏿‍♂	dyn mewn ystafell llawn stêm arlliw croen tywyll
+🧖🏿♀	menyw mewn ystafell llawn stêm arlliw croen tywyll
+🧖🏿♂	dyn mewn ystafell llawn stêm arlliw croen tywyll
 🧗	person yn dringo
-🧗‍♀	menyw yn dringo
-🧗‍♂	dyn yn dringo
+🧗♀	menyw yn dringo
+🧗♂	dyn yn dringo
 🧗🏻	person yn dringo arlliw croen golau
-🧗🏻‍♀	menyw yn dringo arlliw croen golau
-🧗🏻‍♂	dyn yn dringo arlliw croen golau
+🧗🏻♀	menyw yn dringo arlliw croen golau
+🧗🏻♂	dyn yn dringo arlliw croen golau
 🧗🏼	person yn dringo arlliw croen canolig-golau
-🧗🏼‍♀	menyw yn dringo arlliw croen canolig-golau
-🧗🏼‍♂	dyn yn dringo arlliw croen canolig-golau
+🧗🏼♀	menyw yn dringo arlliw croen canolig-golau
+🧗🏼♂	dyn yn dringo arlliw croen canolig-golau
 🧗🏽	person yn dringo arlliw croen canolog
-🧗🏽‍♀	menyw yn dringo arlliw croen canolog
-🧗🏽‍♂	dyn yn dringo arlliw croen canolog
+🧗🏽♀	menyw yn dringo arlliw croen canolog
+🧗🏽♂	dyn yn dringo arlliw croen canolog
 🧗🏾	person yn dringo arlliw croen canolig-tywyll
-🧗🏾‍♀	menyw yn dringo arlliw croen canolig-tywyll
-🧗🏾‍♂	dyn yn dringo arlliw croen canolig-tywyll
+🧗🏾♀	menyw yn dringo arlliw croen canolig-tywyll
+🧗🏾♂	dyn yn dringo arlliw croen canolig-tywyll
 🧗🏿	person yn dringo arlliw croen tywyll
-🧗🏿‍♀	menyw yn dringo arlliw croen tywyll
-🧗🏿‍♂	dyn yn dringo arlliw croen tywyll
+🧗🏿♀	menyw yn dringo arlliw croen tywyll
+🧗🏿♂	dyn yn dringo arlliw croen tywyll
 🧘	person mewn ystum lingroes
-🧘‍♀	menyw mewn ystum lingroes
-🧘‍♂	dyn mewn ystum lingroes
+🧘♀	menyw mewn ystum lingroes
+🧘♂	dyn mewn ystum lingroes
 🧘🏻	person mewn ystum lingroes arlliw croen golau
-🧘🏻‍♀	menyw mewn ystum lingroes arlliw croen golau
-🧘🏻‍♂	dyn mewn ystum lingroes arlliw croen golau
+🧘🏻♀	menyw mewn ystum lingroes arlliw croen golau
+🧘🏻♂	dyn mewn ystum lingroes arlliw croen golau
 🧘🏼	person mewn ystum lingroes arlliw croen canolig-golau
-🧘🏼‍♀	menyw mewn ystum lingroes arlliw croen canolig-golau
-🧘🏼‍♂	dyn mewn ystum lingroes arlliw croen canolig-golau
+🧘🏼♀	menyw mewn ystum lingroes arlliw croen canolig-golau
+🧘🏼♂	dyn mewn ystum lingroes arlliw croen canolig-golau
 🧘🏽	person mewn ystum lingroes arlliw croen canolog
-🧘🏽‍♀	menyw mewn ystum lingroes arlliw croen canolog
-🧘🏽‍♂	dyn mewn ystum lingroes arlliw croen canolog
+🧘🏽♀	menyw mewn ystum lingroes arlliw croen canolog
+🧘🏽♂	dyn mewn ystum lingroes arlliw croen canolog
 🧘🏾	person mewn ystum lingroes arlliw croen canolig-tywyll
-🧘🏾‍♀	menyw mewn ystum lingroes arlliw croen canolig-tywyll
-🧘🏾‍♂	dyn mewn ystum lingroes arlliw croen canolig-tywyll
+🧘🏾♀	menyw mewn ystum lingroes arlliw croen canolig-tywyll
+🧘🏾♂	dyn mewn ystum lingroes arlliw croen canolig-tywyll
 🧘🏿	person mewn ystum lingroes arlliw croen tywyll
-🧘🏿‍♀	menyw mewn ystum lingroes arlliw croen tywyll
-🧘🏿‍♂	dyn mewn ystum lingroes arlliw croen tywyll
+🧘🏿♀	menyw mewn ystum lingroes arlliw croen tywyll
+🧘🏿♂	dyn mewn ystum lingroes arlliw croen tywyll
 🧙	dewin
-🧙‍♀	dewin benywaidd
-🧙‍♂	dewin gwrywaidd
+🧙♀	dewin benywaidd
+🧙♂	dewin gwrywaidd
 🧙🏻	dewin arlliw croen golau
-🧙🏻‍♀	dewin benywaidd arlliw croen golau
-🧙🏻‍♂	dewin gwrywaidd arlliw croen golau
+🧙🏻♀	dewin benywaidd arlliw croen golau
+🧙🏻♂	dewin gwrywaidd arlliw croen golau
 🧙🏼	dewin arlliw croen canolig-golau
-🧙🏼‍♀	dewin benywaidd arlliw croen canolig-golau
-🧙🏼‍♂	dewin gwrywaidd arlliw croen canolig-golau
+🧙🏼♀	dewin benywaidd arlliw croen canolig-golau
+🧙🏼♂	dewin gwrywaidd arlliw croen canolig-golau
 🧙🏽	dewin arlliw croen canolog
-🧙🏽‍♀	dewin benywaidd arlliw croen canolog
-🧙🏽‍♂	dewin gwrywaidd arlliw croen canolog
+🧙🏽♀	dewin benywaidd arlliw croen canolog
+🧙🏽♂	dewin gwrywaidd arlliw croen canolog
 🧙🏾	dewin arlliw croen canolig-tywyll
-🧙🏾‍♀	dewin benywaidd arlliw croen canolig-tywyll
-🧙🏾‍♂	dewin gwrywaidd arlliw croen canolig-tywyll
+🧙🏾♀	dewin benywaidd arlliw croen canolig-tywyll
+🧙🏾♂	dewin gwrywaidd arlliw croen canolig-tywyll
 🧙🏿	dewin arlliw croen tywyll
-🧙🏿‍♀	dewin benywaidd arlliw croen tywyll
-🧙🏿‍♂	dewin gwrywaidd arlliw croen tywyll
+🧙🏿♀	dewin benywaidd arlliw croen tywyll
+🧙🏿♂	dewin gwrywaidd arlliw croen tywyll
 🧚	tylwyth teg
-🧚‍♀	tylwythen deg
-🧚‍♂	tylwythen teg
+🧚♀	tylwythen deg
+🧚♂	tylwythen teg
 🧚🏻	tylwyth teg arlliw croen golau
-🧚🏻‍♀	tylwythen deg arlliw croen golau
-🧚🏻‍♂	tylwythen teg arlliw croen golau
+🧚🏻♀	tylwythen deg arlliw croen golau
+🧚🏻♂	tylwythen teg arlliw croen golau
 🧚🏼	tylwyth teg arlliw croen canolig-golau
-🧚🏼‍♀	tylwythen deg arlliw croen canolig-golau
-🧚🏼‍♂	tylwythen teg arlliw croen canolig-golau
+🧚🏼♀	tylwythen deg arlliw croen canolig-golau
+🧚🏼♂	tylwythen teg arlliw croen canolig-golau
 🧚🏽	tylwyth teg arlliw croen canolog
-🧚🏽‍♀	tylwythen deg arlliw croen canolog
-🧚🏽‍♂	tylwythen teg arlliw croen canolog
+🧚🏽♀	tylwythen deg arlliw croen canolog
+🧚🏽♂	tylwythen teg arlliw croen canolog
 🧚🏾	tylwyth teg arlliw croen canolig-tywyll
-🧚🏾‍♀	tylwythen deg arlliw croen canolig-tywyll
-🧚🏾‍♂	tylwythen teg arlliw croen canolig-tywyll
+🧚🏾♀	tylwythen deg arlliw croen canolig-tywyll
+🧚🏾♂	tylwythen teg arlliw croen canolig-tywyll
 🧚🏿	tylwyth teg arlliw croen tywyll
-🧚🏿‍♀	tylwythen deg arlliw croen tywyll
-🧚🏿‍♂	tylwythen teg arlliw croen tywyll
+🧚🏿♀	tylwythen deg arlliw croen tywyll
+🧚🏿♂	tylwythen teg arlliw croen tywyll
 🧛	fampir
-🧛‍♀	fampir benywaidd
-🧛‍♂	fampir gwrywaidd
+🧛♀	fampir benywaidd
+🧛♂	fampir gwrywaidd
 🧛🏻	fampir arlliw croen golau
-🧛🏻‍♀	fampir benywaidd arlliw croen golau
-🧛🏻‍♂	fampir gwrywaidd arlliw croen golau
+🧛🏻♀	fampir benywaidd arlliw croen golau
+🧛🏻♂	fampir gwrywaidd arlliw croen golau
 🧛🏼	fampir arlliw croen canolig-golau
-🧛🏼‍♀	fampir benywaidd arlliw croen canolig-golau
-🧛🏼‍♂	fampir gwrywaidd arlliw croen canolig-golau
+🧛🏼♀	fampir benywaidd arlliw croen canolig-golau
+🧛🏼♂	fampir gwrywaidd arlliw croen canolig-golau
 🧛🏽	fampir arlliw croen canolog
-🧛🏽‍♀	fampir benywaidd arlliw croen canolog
-🧛🏽‍♂	fampir gwrywaidd arlliw croen canolog
+🧛🏽♀	fampir benywaidd arlliw croen canolog
+🧛🏽♂	fampir gwrywaidd arlliw croen canolog
 🧛🏾	fampir arlliw croen canolig-tywyll
-🧛🏾‍♀	fampir benywaidd arlliw croen canolig-tywyll
-🧛🏾‍♂	fampir gwrywaidd arlliw croen canolig-tywyll
+🧛🏾♀	fampir benywaidd arlliw croen canolig-tywyll
+🧛🏾♂	fampir gwrywaidd arlliw croen canolig-tywyll
 🧛🏿	fampir arlliw croen tywyll
-🧛🏿‍♀	fampir benywaidd arlliw croen tywyll
-🧛🏿‍♂	fampir gwrywaidd arlliw croen tywyll
+🧛🏿♀	fampir benywaidd arlliw croen tywyll
+🧛🏿♂	fampir gwrywaidd arlliw croen tywyll
 🧜	môrberson
-🧜‍♀	môr-forwyn
-🧜‍♂	morwas
+🧜♀	môr-forwyn
+🧜♂	morwas
 🧜🏻	môrberson arlliw croen golau
-🧜🏻‍♀	môr-forwyn arlliw croen golau
-🧜🏻‍♂	morwas arlliw croen golau
+🧜🏻♀	môr-forwyn arlliw croen golau
+🧜🏻♂	morwas arlliw croen golau
 🧜🏼	môrberson arlliw croen canolig-golau
-🧜🏼‍♀	môr-forwyn arlliw croen canolig-golau
-🧜🏼‍♂	morwas arlliw croen canolig-golau
+🧜🏼♀	môr-forwyn arlliw croen canolig-golau
+🧜🏼♂	morwas arlliw croen canolig-golau
 🧜🏽	môrberson arlliw croen canolog
-🧜🏽‍♀	môr-forwyn arlliw croen canolog
-🧜🏽‍♂	morwas arlliw croen canolog
+🧜🏽♀	môr-forwyn arlliw croen canolog
+🧜🏽♂	morwas arlliw croen canolog
 🧜🏾	môrberson arlliw croen canolig-tywyll
-🧜🏾‍♀	môr-forwyn arlliw croen canolig-tywyll
-🧜🏾‍♂	morwas arlliw croen canolig-tywyll
+🧜🏾♀	môr-forwyn arlliw croen canolig-tywyll
+🧜🏾♂	morwas arlliw croen canolig-tywyll
 🧜🏿	môrberson arlliw croen tywyll
-🧜🏿‍♀	môr-forwyn arlliw croen tywyll
-🧜🏿‍♂	morwas arlliw croen tywyll
+🧜🏿♀	môr-forwyn arlliw croen tywyll
+🧜🏿♂	morwas arlliw croen tywyll
 🧝	coblyn
-🧝‍♀	coblyn benywaidd
-🧝‍♂	coblyn gwrwywaidd
+🧝♀	coblyn benywaidd
+🧝♂	coblyn gwrwywaidd
 🧝🏻	coblyn arlliw croen golau
-🧝🏻‍♀	coblyn benywaidd arlliw croen golau
-🧝🏻‍♂	coblyn gwrwywaidd arlliw croen golau
+🧝🏻♀	coblyn benywaidd arlliw croen golau
+🧝🏻♂	coblyn gwrwywaidd arlliw croen golau
 🧝🏼	coblyn arlliw croen canolig-golau
-🧝🏼‍♀	coblyn benywaidd arlliw croen canolig-golau
-🧝🏼‍♂	coblyn gwrwywaidd arlliw croen canolig-golau
+🧝🏼♀	coblyn benywaidd arlliw croen canolig-golau
+🧝🏼♂	coblyn gwrwywaidd arlliw croen canolig-golau
 🧝🏽	coblyn arlliw croen canolog
-🧝🏽‍♀	coblyn benywaidd arlliw croen canolog
-🧝🏽‍♂	coblyn gwrwywaidd arlliw croen canolog
+🧝🏽♀	coblyn benywaidd arlliw croen canolog
+🧝🏽♂	coblyn gwrwywaidd arlliw croen canolog
 🧝🏾	coblyn arlliw croen canolig-tywyll
-🧝🏾‍♀	coblyn benywaidd arlliw croen canolig-tywyll
-🧝🏾‍♂	coblyn gwrwywaidd arlliw croen canolig-tywyll
+🧝🏾♀	coblyn benywaidd arlliw croen canolig-tywyll
+🧝🏾♂	coblyn gwrwywaidd arlliw croen canolig-tywyll
 🧝🏿	coblyn arlliw croen tywyll
-🧝🏿‍♀	coblyn benywaidd arlliw croen tywyll
-🧝🏿‍♂	coblyn gwrwywaidd arlliw croen tywyll
+🧝🏿♀	coblyn benywaidd arlliw croen tywyll
+🧝🏿♂	coblyn gwrwywaidd arlliw croen tywyll
 🧞	genie
-🧞‍♀	genie benywaidd
-🧞‍♂	genie gwrywaidd
+🧞♀	genie benywaidd
+🧞♂	genie gwrywaidd
 🧟	sombi
-🧟‍♀	sombi benywaidd
-🧟‍♂	sombi gwrywaidd
+🧟♀	sombi benywaidd
+🧟♂	sombi gwrywaidd
 🧠	ymennydd
 🧡	calon oren
 🧢	cap pêl fas
@@ -4148,30 +4149,30 @@ $textwords
 🫰🏿	llaw gyda bys mynegai a bawd wedi’u croesi arlliw croen tywyll
 🫱	llaw i’r dde
 🫱🏻	llaw i’r dde arlliw croen golau
-🫱🏻‍🫲🏼	ysgwyd dwylo arlliw croen golau arlliw croen canolig-golau
-🫱🏻‍🫲🏽	ysgwyd dwylo arlliw croen golau arlliw croen canolog
-🫱🏻‍🫲🏾	ysgwyd dwylo arlliw croen golau arlliw croen canolig-tywyll
-🫱🏻‍🫲🏿	ysgwyd dwylo arlliw croen golau arlliw croen tywyll
+🫱🏻🫲🏼	ysgwyd dwylo arlliw croen golau arlliw croen canolig-golau
+🫱🏻🫲🏽	ysgwyd dwylo arlliw croen golau arlliw croen canolog
+🫱🏻🫲🏾	ysgwyd dwylo arlliw croen golau arlliw croen canolig-tywyll
+🫱🏻🫲🏿	ysgwyd dwylo arlliw croen golau arlliw croen tywyll
 🫱🏼	llaw i’r dde arlliw croen canolig-golau
-🫱🏼‍🫲🏻	ysgwyd dwylo arlliw croen canolig-golau arlliw croen golau
-🫱🏼‍🫲🏽	ysgwyd dwylo arlliw croen canolig-golau arlliw croen canolog
-🫱🏼‍🫲🏾	ysgwyd dwylo arlliw croen canolig-golau arlliw croen canolig-tywyll
-🫱🏼‍🫲🏿	ysgwyd dwylo arlliw croen canolig-golau arlliw croen tywyll
+🫱🏼🫲🏻	ysgwyd dwylo arlliw croen canolig-golau arlliw croen golau
+🫱🏼🫲🏽	ysgwyd dwylo arlliw croen canolig-golau arlliw croen canolog
+🫱🏼🫲🏾	ysgwyd dwylo arlliw croen canolig-golau arlliw croen canolig-tywyll
+🫱🏼🫲🏿	ysgwyd dwylo arlliw croen canolig-golau arlliw croen tywyll
 🫱🏽	llaw i’r dde arlliw croen canolog
-🫱🏽‍🫲🏻	ysgwyd dwylo arlliw croen canolog arlliw croen golau
-🫱🏽‍🫲🏼	ysgwyd dwylo arlliw croen canolog arlliw croen canolig-golau
-🫱🏽‍🫲🏾	ysgwyd dwylo arlliw croen canolog arlliw croen canolig-tywyll
-🫱🏽‍🫲🏿	ysgwyd dwylo arlliw croen canolog arlliw croen tywyll
+🫱🏽🫲🏻	ysgwyd dwylo arlliw croen canolog arlliw croen golau
+🫱🏽🫲🏼	ysgwyd dwylo arlliw croen canolog arlliw croen canolig-golau
+🫱🏽🫲🏾	ysgwyd dwylo arlliw croen canolog arlliw croen canolig-tywyll
+🫱🏽🫲🏿	ysgwyd dwylo arlliw croen canolog arlliw croen tywyll
 🫱🏾	llaw i’r dde arlliw croen canolig-tywyll
-🫱🏾‍🫲🏻	ysgwyd dwylo arlliw croen canolig-tywyll arlliw croen golau
-🫱🏾‍🫲🏼	ysgwyd dwylo arlliw croen canolig-tywyll arlliw croen canolig-golau
-🫱🏾‍🫲🏽	ysgwyd dwylo arlliw croen canolig-tywyll arlliw croen canolog
-🫱🏾‍🫲🏿	ysgwyd dwylo arlliw croen canolig-tywyll arlliw croen tywyll
+🫱🏾🫲🏻	ysgwyd dwylo arlliw croen canolig-tywyll arlliw croen golau
+🫱🏾🫲🏼	ysgwyd dwylo arlliw croen canolig-tywyll arlliw croen canolig-golau
+🫱🏾🫲🏽	ysgwyd dwylo arlliw croen canolig-tywyll arlliw croen canolog
+🫱🏾🫲🏿	ysgwyd dwylo arlliw croen canolig-tywyll arlliw croen tywyll
 🫱🏿	llaw i’r dde arlliw croen tywyll
-🫱🏿‍🫲🏻	ysgwyd dwylo arlliw croen tywyll arlliw croen golau
-🫱🏿‍🫲🏼	ysgwyd dwylo arlliw croen tywyll arlliw croen canolig-golau
-🫱🏿‍🫲🏽	ysgwyd dwylo arlliw croen tywyll arlliw croen canolog
-🫱🏿‍🫲🏾	ysgwyd dwylo arlliw croen tywyll arlliw croen canolig-tywyll
+🫱🏿🫲🏻	ysgwyd dwylo arlliw croen tywyll arlliw croen golau
+🫱🏿🫲🏼	ysgwyd dwylo arlliw croen tywyll arlliw croen canolig-golau
+🫱🏿🫲🏽	ysgwyd dwylo arlliw croen tywyll arlliw croen canolog
+🫱🏿🫲🏾	ysgwyd dwylo arlliw croen tywyll arlliw croen canolig-tywyll
 🫲	llaw i’r chwith
 🫲🏻	llaw i’r chwith arlliw croen golau
 🫲🏼	llaw i’r chwith arlliw croen canolig-golau

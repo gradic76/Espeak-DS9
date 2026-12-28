@@ -17,6 +17,7 @@ $textwords
 ₩	won
 ₰	tysk pfennig
 ₮	mongolske tugrik
+€	euro
 ฿	thailandske baht
 ៛	kambodsjanske riel
 ؋	afghanske afghani
@@ -395,8 +396,8 @@ $textwords
 ❗	rødt utropstegn
 ❣	utropstegn med hjerte
 ❤	rødt hjerte
-❤‍🔥	hjerte i brann
-❤‍🩹	lindret hjerte
+❤🔥	hjerte i brann
+❤🩹	lindret hjerte
 ℗	opphavsrett for lydopptak
 ✅	hakemerke i firkant
 ✊	hevet knyttneve
@@ -464,24 +465,24 @@ $textwords
 ⛹	person med ball
 ⛺	telt
 ⛽	bensinpumpe
-⛹‍♀	kvinne med ball
-⛹‍♂	mann med ball
+⛹♀	kvinne med ball
+⛹♂	mann med ball
 ⛹🏻	person med ball hudtype 1–2
-⛹🏻‍♀	kvinne med ball hudtype 1–2
-⛹🏻‍♂	mann med ball hudtype 1–2
+⛹🏻♀	kvinne med ball hudtype 1–2
+⛹🏻♂	mann med ball hudtype 1–2
 ⛹🏼	person med ball hudtype 3
-⛹🏼‍♀	kvinne med ball hudtype 3
-⛹🏼‍♂	mann med ball hudtype 3
+⛹🏼♀	kvinne med ball hudtype 3
+⛹🏼♂	mann med ball hudtype 3
 ⛹🏽	person med ball hudtype 4
-⛹🏽‍♀	kvinne med ball hudtype 4
-⛹🏽‍♂	mann med ball hudtype 4
+⛹🏽♀	kvinne med ball hudtype 4
+⛹🏽♂	mann med ball hudtype 4
 ⛹🏾	person med ball hudtype 5
-⛹🏾‍♀	kvinne med ball hudtype 5
-⛹🏾‍♂	mann med ball hudtype 5
+⛹🏾♀	kvinne med ball hudtype 5
+⛹🏾♂	mann med ball hudtype 5
 ⛹🏿	person med ball hudtype 6
-⛹🏿‍♀	kvinne med ball hudtype 6
-⛹🏿‍♂	mann med ball hudtype 6
-⛓‍💥	brutt lenke
+⛹🏿♀	kvinne med ball hudtype 6
+⛹🏿♂	mann med ball hudtype 6
+⛓💥	brutt lenke
 ⭐	stjerne
 ⭕	tykk rød sirkel
 ∞	uendelighetstegn
@@ -845,7 +846,7 @@ $textwords
 🍂	høstblad
 🍃	blader i vind
 🍄	sopp
-🍄‍🟫	brun sopp
+🍄🟫	brun sopp
 🍅	tomat
 🍆	aubergine
 🍇	druer
@@ -853,7 +854,7 @@ $textwords
 🍉	vannmelon
 🍊	mandarin
 🍋	sitron
-🍋‍🟩	lime
+🍋🟩	lime
 🍌	banan
 🍍	ananas
 🍎	rødt eple
@@ -979,59 +980,59 @@ $textwords
 🏂🏾	snowboarder hudtype 5
 🏂🏿	snowboarder hudtype 6
 🏃	løper
-🏃‍➡	løper vendt mot høyre
-🏃‍♀	kvinnelig løper
-🏃‍♀‍➡	kvinnelig løper vendt mot høyre
-🏃‍♂	mannlig løper
-🏃‍♂‍➡	mannlig løper vendt mot høyre
+🏃➡	løper vendt mot høyre
+🏃♀	kvinnelig løper
+🏃♀➡	kvinnelig løper vendt mot høyre
+🏃♂	mannlig løper
+🏃♂➡	mannlig løper vendt mot høyre
 🏃🏻	løper hudtype 1–2
-🏃🏻‍➡	løper hudtype 1–2 vendt mot høyre
-🏃🏻‍♀	kvinnelig løper hudtype 1–2
-🏃🏻‍♀‍➡	kvinnelig løper hudtype 1–2 vendt mot høyre
-🏃🏻‍♂	mannlig løper hudtype 1–2
-🏃🏻‍♂‍➡	mannlig løper hudtype 1–2 vendt mot høyre
+🏃🏻➡	løper hudtype 1–2 vendt mot høyre
+🏃🏻♀	kvinnelig løper hudtype 1–2
+🏃🏻♀➡	kvinnelig løper hudtype 1–2 vendt mot høyre
+🏃🏻♂	mannlig løper hudtype 1–2
+🏃🏻♂➡	mannlig løper hudtype 1–2 vendt mot høyre
 🏃🏼	løper hudtype 3
-🏃🏼‍➡	løper hudtype 3 vendt mot høyre
-🏃🏼‍♀	kvinnelig løper hudtype 3
-🏃🏼‍♀‍➡	kvinnelig løper hudtype 3 vendt mot høyre
-🏃🏼‍♂	mannlig løper hudtype 3
-🏃🏼‍♂‍➡	mannlig løper hudtype 3 vendt mot høyre
+🏃🏼➡	løper hudtype 3 vendt mot høyre
+🏃🏼♀	kvinnelig løper hudtype 3
+🏃🏼♀➡	kvinnelig løper hudtype 3 vendt mot høyre
+🏃🏼♂	mannlig løper hudtype 3
+🏃🏼♂➡	mannlig løper hudtype 3 vendt mot høyre
 🏃🏽	løper hudtype 4
-🏃🏽‍➡	løper hudtype 4 vendt mot høyre
-🏃🏽‍♀	kvinnelig løper hudtype 4
-🏃🏽‍♀‍➡	kvinnelig løper hudtype 4 vendt mot høyre
-🏃🏽‍♂	mannlig løper hudtype 4
-🏃🏽‍♂‍➡	mannlig løper hudtype 4 vendt mot høyre
+🏃🏽➡	løper hudtype 4 vendt mot høyre
+🏃🏽♀	kvinnelig løper hudtype 4
+🏃🏽♀➡	kvinnelig løper hudtype 4 vendt mot høyre
+🏃🏽♂	mannlig løper hudtype 4
+🏃🏽♂➡	mannlig løper hudtype 4 vendt mot høyre
 🏃🏾	løper hudtype 5
-🏃🏾‍➡	løper hudtype 5 vendt mot høyre
-🏃🏾‍♀	kvinnelig løper hudtype 5
-🏃🏾‍♀‍➡	kvinnelig løper hudtype 5 vendt mot høyre
-🏃🏾‍♂	mannlig løper hudtype 5
-🏃🏾‍♂‍➡	mannlig løper hudtype 5 vendt mot høyre
+🏃🏾➡	løper hudtype 5 vendt mot høyre
+🏃🏾♀	kvinnelig løper hudtype 5
+🏃🏾♀➡	kvinnelig løper hudtype 5 vendt mot høyre
+🏃🏾♂	mannlig løper hudtype 5
+🏃🏾♂➡	mannlig løper hudtype 5 vendt mot høyre
 🏃🏿	løper hudtype 6
-🏃🏿‍➡	løper hudtype 6 vendt mot høyre
-🏃🏿‍♀	kvinnelig løper hudtype 6
-🏃🏿‍♀‍➡	kvinnelig løper hudtype 6 vendt mot høyre
-🏃🏿‍♂	mannlig løper hudtype 6
-🏃🏿‍♂‍➡	mannlig løper hudtype 6 vendt mot høyre
+🏃🏿➡	løper hudtype 6 vendt mot høyre
+🏃🏿♀	kvinnelig løper hudtype 6
+🏃🏿♀➡	kvinnelig løper hudtype 6 vendt mot høyre
+🏃🏿♂	mannlig løper hudtype 6
+🏃🏿♂➡	mannlig løper hudtype 6 vendt mot høyre
 🏄	surfer
-🏄‍♀	kvinnelig surfer
-🏄‍♂	mannlig surfer
+🏄♀	kvinnelig surfer
+🏄♂	mannlig surfer
 🏄🏻	surfer hudtype 1–2
-🏄🏻‍♀	kvinnelig surfer hudtype 1–2
-🏄🏻‍♂	mannlig surfer hudtype 1–2
+🏄🏻♀	kvinnelig surfer hudtype 1–2
+🏄🏻♂	mannlig surfer hudtype 1–2
 🏄🏼	surfer hudtype 3
-🏄🏼‍♀	kvinnelig surfer hudtype 3
-🏄🏼‍♂	mannlig surfer hudtype 3
+🏄🏼♀	kvinnelig surfer hudtype 3
+🏄🏼♂	mannlig surfer hudtype 3
 🏄🏽	surfer hudtype 4
-🏄🏽‍♀	kvinnelig surfer hudtype 4
-🏄🏽‍♂	mannlig surfer hudtype 4
+🏄🏽♀	kvinnelig surfer hudtype 4
+🏄🏽♂	mannlig surfer hudtype 4
 🏄🏾	surfer hudtype 5
-🏄🏾‍♀	kvinnelig surfer hudtype 5
-🏄🏾‍♂	mannlig surfer hudtype 5
+🏄🏾♀	kvinnelig surfer hudtype 5
+🏄🏾♂	mannlig surfer hudtype 5
 🏄🏿	surfer hudtype 6
-🏄🏿‍♀	kvinnelig surfer hudtype 6
-🏄🏿‍♂	mannlig surfer hudtype 6
+🏄🏿♀	kvinnelig surfer hudtype 6
+🏄🏿♂	mannlig surfer hudtype 6
 🏅	idrettsmedalje
 🏆	trofé
 🏇	hesteveddeløp
@@ -1043,59 +1044,59 @@ $textwords
 🏈	amerikansk fotball
 🏉	rugby
 🏊	svømmer
-🏊‍♀	kvinnelig svømmer
-🏊‍♂	mannlig svømmer
+🏊♀	kvinnelig svømmer
+🏊♂	mannlig svømmer
 🏊🏻	svømmer hudtype 1–2
-🏊🏻‍♀	kvinnelig svømmer hudtype 1–2
-🏊🏻‍♂	mannlig svømmer hudtype 1–2
+🏊🏻♀	kvinnelig svømmer hudtype 1–2
+🏊🏻♂	mannlig svømmer hudtype 1–2
 🏊🏼	svømmer hudtype 3
-🏊🏼‍♀	kvinnelig svømmer hudtype 3
-🏊🏼‍♂	mannlig svømmer hudtype 3
+🏊🏼♀	kvinnelig svømmer hudtype 3
+🏊🏼♂	mannlig svømmer hudtype 3
 🏊🏽	svømmer hudtype 4
-🏊🏽‍♀	kvinnelig svømmer hudtype 4
-🏊🏽‍♂	mannlig svømmer hudtype 4
+🏊🏽♀	kvinnelig svømmer hudtype 4
+🏊🏽♂	mannlig svømmer hudtype 4
 🏊🏾	svømmer hudtype 5
-🏊🏾‍♀	kvinnelig svømmer hudtype 5
-🏊🏾‍♂	mannlig svømmer hudtype 5
+🏊🏾♀	kvinnelig svømmer hudtype 5
+🏊🏾♂	mannlig svømmer hudtype 5
 🏊🏿	svømmer hudtype 6
-🏊🏿‍♀	kvinnelig svømmer hudtype 6
-🏊🏿‍♂	mannlig svømmer hudtype 6
+🏊🏿♀	kvinnelig svømmer hudtype 6
+🏊🏿♂	mannlig svømmer hudtype 6
 🏋	vektløfter
-🏋‍♀	kvinnelig vektløfter
-🏋‍♂	mannlig vektløfter
+🏋♀	kvinnelig vektløfter
+🏋♂	mannlig vektløfter
 🏋🏻	vektløfter hudtype 1–2
-🏋🏻‍♀	kvinnelig vektløfter hudtype 1–2
-🏋🏻‍♂	mannlig vektløfter hudtype 1–2
+🏋🏻♀	kvinnelig vektløfter hudtype 1–2
+🏋🏻♂	mannlig vektløfter hudtype 1–2
 🏋🏼	vektløfter hudtype 3
-🏋🏼‍♀	kvinnelig vektløfter hudtype 3
-🏋🏼‍♂	mannlig vektløfter hudtype 3
+🏋🏼♀	kvinnelig vektløfter hudtype 3
+🏋🏼♂	mannlig vektløfter hudtype 3
 🏋🏽	vektløfter hudtype 4
-🏋🏽‍♀	kvinnelig vektløfter hudtype 4
-🏋🏽‍♂	mannlig vektløfter hudtype 4
+🏋🏽♀	kvinnelig vektløfter hudtype 4
+🏋🏽♂	mannlig vektløfter hudtype 4
 🏋🏾	vektløfter hudtype 5
-🏋🏾‍♀	kvinnelig vektløfter hudtype 5
-🏋🏾‍♂	mannlig vektløfter hudtype 5
+🏋🏾♀	kvinnelig vektløfter hudtype 5
+🏋🏾♂	mannlig vektløfter hudtype 5
 🏋🏿	vektløfter hudtype 6
-🏋🏿‍♀	kvinnelig vektløfter hudtype 6
-🏋🏿‍♂	mannlig vektløfter hudtype 6
+🏋🏿♀	kvinnelig vektløfter hudtype 6
+🏋🏿♂	mannlig vektløfter hudtype 6
 🏌	golfspiller
-🏌‍♀	kvinnelig golfspiller
-🏌‍♂	mannlig golfspiller
+🏌♀	kvinnelig golfspiller
+🏌♂	mannlig golfspiller
 🏌🏻	golfspiller hudtype 1–2
-🏌🏻‍♀	kvinnelig golfspiller hudtype 1–2
-🏌🏻‍♂	mannlig golfspiller hudtype 1–2
+🏌🏻♀	kvinnelig golfspiller hudtype 1–2
+🏌🏻♂	mannlig golfspiller hudtype 1–2
 🏌🏼	golfspiller hudtype 3
-🏌🏼‍♀	kvinnelig golfspiller hudtype 3
-🏌🏼‍♂	mannlig golfspiller hudtype 3
+🏌🏼♀	kvinnelig golfspiller hudtype 3
+🏌🏼♂	mannlig golfspiller hudtype 3
 🏌🏽	golfspiller hudtype 4
-🏌🏽‍♀	kvinnelig golfspiller hudtype 4
-🏌🏽‍♂	mannlig golfspiller hudtype 4
+🏌🏽♀	kvinnelig golfspiller hudtype 4
+🏌🏽♂	mannlig golfspiller hudtype 4
 🏌🏾	golfspiller hudtype 5
-🏌🏾‍♀	kvinnelig golfspiller hudtype 5
-🏌🏾‍♂	mannlig golfspiller hudtype 5
+🏌🏾♀	kvinnelig golfspiller hudtype 5
+🏌🏾♂	mannlig golfspiller hudtype 5
 🏌🏿	golfspiller hudtype 6
-🏌🏿‍♀	kvinnelig golfspiller hudtype 6
-🏌🏿‍♂	mannlig golfspiller hudtype 6
+🏌🏿♀	kvinnelig golfspiller hudtype 6
+🏌🏿♂	mannlig golfspiller hudtype 6
 🏍	motorsykkel
 🏎	racerbil
 🏏	cricket
@@ -1133,10 +1134,10 @@ $textwords
 🏯	japansk slott
 🏰	slott
 🏳	hvitt flagg
-🏳‍⚧	transpersonflagg
-🏳‍🌈	regnbueflagg
+🏳⚧	transpersonflagg
+🏳🌈	regnbueflagg
 🏴	svart flagg
-🏴‍☠	sjørøverflagg
+🏴☠	sjørøverflagg
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	flagg England
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	flagg Skottland
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	flagg Wales
@@ -1154,7 +1155,7 @@ $textwords
 🐆	leopard
 🐇	kanin
 🐈	katt
-🐈‍⬛	svart katt
+🐈⬛	svart katt
 🐉	drage
 🐊	krokodille
 🐋	hval
@@ -1168,7 +1169,7 @@ $textwords
 🐓	hane
 🐔	høne
 🐕	hund
-🐕‍🦺	servicehund
+🐕🦺	servicehund
 🐖	gris
 🐗	villsvin
 🐘	elefant
@@ -1186,8 +1187,8 @@ $textwords
 🐤	kylling
 🐥	kylling forfra
 🐦	fugl
-🐦‍⬛	svart fugl
-🐦‍🔥	føniks
+🐦⬛	svart fugl
+🐦🔥	føniks
 🐧	pingvin
 🐨	koala
 🐩	puddel
@@ -1209,14 +1210,14 @@ $textwords
 🐹	hamster
 🐺	ulv
 🐻	bjørn
-🐻‍❄	isbjørn
+🐻❄	isbjørn
 🐼	panda
 🐽	grisetryne
 🐾	poteavtrykk
 🐿	ekorn
 👀	øyne
 👁	øye
-👁‍🗨	øye i snakkeboble
+👁🗨	øye i snakkeboble
 👂	øre
 👂🏻	øre hudtype 1–2
 👂🏼	øre hudtype 3
@@ -1331,662 +1332,662 @@ $textwords
 👧🏾	jente hudtype 5
 👧🏿	jente hudtype 6
 👨	mann
-👨‍✈	mannlig pilot
-👨‍❤‍👨	par med hjerte mann mann
-👨‍❤‍💋‍👨	kyss mann mann
-👨‍⚕	mannlig helsearbeider
-👨‍⚖	mannlig dommer
-👨‍🌾	mannlig gårdbruker
-👨‍🍳	mannlig kokk
-👨‍🍼	mann som mater baby
-👨‍🎓	mannlig student
-👨‍🎤	mannlig artist
-👨‍🎨	mannlig kunstner
-👨‍🏫	mannlig lærer
-👨‍🏭	mannlig industriarbeider
+👨✈	mannlig pilot
+👨❤👨	par med hjerte mann mann
+👨❤💋👨	kyss mann mann
+👨⚕	mannlig helsearbeider
+👨⚖	mannlig dommer
+👨🌾	mannlig gårdbruker
+👨🍳	mannlig kokk
+👨🍼	mann som mater baby
+👨🎓	mannlig student
+👨🎤	mannlig artist
+👨🎨	mannlig kunstner
+👨🏫	mannlig lærer
+👨🏭	mannlig industriarbeider
 👨🏻	mann hudtype 1–2
-👨🏻‍✈	mannlig pilot hudtype 1–2
-👨🏻‍❤‍👨🏻	par med hjerte mann mann hudtype 1–2
-👨🏻‍❤‍👨🏼	par med hjerte mann mann hudtype 1–2 hudtype 3
-👨🏻‍❤‍👨🏽	par med hjerte mann mann hudtype 1–2 hudtype 4
-👨🏻‍❤‍👨🏾	par med hjerte mann mann hudtype 1–2 hudtype 5
-👨🏻‍❤‍👨🏿	par med hjerte mann mann hudtype 1–2 hudtype 6
-👨🏻‍❤‍💋‍👨🏻	kyss mann mann hudtype 1–2
-👨🏻‍❤‍💋‍👨🏼	kyss mann mann hudtype 1–2 hudtype 3
-👨🏻‍❤‍💋‍👨🏽	kyss mann mann hudtype 1–2 hudtype 4
-👨🏻‍❤‍💋‍👨🏾	kyss mann mann hudtype 1–2 hudtype 5
-👨🏻‍❤‍💋‍👨🏿	kyss mann mann hudtype 1–2 hudtype 6
-👨🏻‍⚕	mannlig helsearbeider hudtype 1–2
-👨🏻‍⚖	mannlig dommer hudtype 1–2
-👨🏻‍🌾	mannlig gårdbruker hudtype 1–2
-👨🏻‍🍳	mannlig kokk hudtype 1–2
-👨🏻‍🍼	mann som mater baby hudtype 1–2
-👨🏻‍🎓	mannlig student hudtype 1–2
-👨🏻‍🎤	mannlig artist hudtype 1–2
-👨🏻‍🎨	mannlig kunstner hudtype 1–2
-👨🏻‍🏫	mannlig lærer hudtype 1–2
-👨🏻‍🏭	mannlig industriarbeider hudtype 1–2
-👨🏻‍🐰‍👨🏼	menn med kaninører hudtype 1–2 hudtype 3
-👨🏻‍🐰‍👨🏽	menn med kaninører hudtype 1–2 hudtype 4
-👨🏻‍🐰‍👨🏾	menn med kaninører hudtype 1–2 hudtype 5
-👨🏻‍🐰‍👨🏿	menn med kaninører hudtype 1–2 hudtype 6
-👨🏻‍💻	mannlig IT-ekspert hudtype 1–2
-👨🏻‍💼	mannlig kontorarbeider hudtype 1–2
-👨🏻‍🔧	mannlig mekaniker hudtype 1–2
-👨🏻‍🔬	mannlig forsker hudtype 1–2
-👨🏻‍🚀	mannlig astronaut hudtype 1–2
-👨🏻‍🚒	mannlig brannkonstabel hudtype 1–2
-👨🏻‍🤝‍👨🏼	menn som leier hudtype 1–2 hudtype 3
-👨🏻‍🤝‍👨🏽	menn som leier hudtype 1–2 hudtype 4
-👨🏻‍🤝‍👨🏾	menn som leier hudtype 1–2 hudtype 5
-👨🏻‍🤝‍👨🏿	menn som leier hudtype 1–2 hudtype 6
-👨🏻‍🦯	mann med blindestokk hudtype 1–2
-👨🏻‍🦯‍➡	mann med blindestokk hudtype 1–2 vendt mot høyre
-👨🏻‍🦰	mann hudtype 1–2 rødt hår
-👨🏻‍🦱	mann hudtype 1–2 kruset hår
-👨🏻‍🦲	mann hudtype 1–2 skallet
-👨🏻‍🦳	mann hudtype 1–2 grått hår
-👨🏻‍🦼	mann i motorisert rullestol hudtype 1–2
-👨🏻‍🦼‍➡	mann i motorisert rullestol hudtype 1–2 vendt mot høyre
-👨🏻‍🦽	mann i manuell rullestol hudtype 1–2
-👨🏻‍🦽‍➡	mann i manuell rullestol hudtype 1–2 vendt mot høyre
-👨🏻‍🫯‍👨🏼	mannlige brytere hudtype 1–2 hudtype 3
-👨🏻‍🫯‍👨🏽	mannlige brytere hudtype 1–2 hudtype 4
-👨🏻‍🫯‍👨🏾	mannlige brytere hudtype 1–2 hudtype 5
-👨🏻‍🫯‍👨🏿	mannlige brytere hudtype 1–2 hudtype 6
+👨🏻✈	mannlig pilot hudtype 1–2
+👨🏻❤👨🏻	par med hjerte mann mann hudtype 1–2
+👨🏻❤👨🏼	par med hjerte mann mann hudtype 1–2 hudtype 3
+👨🏻❤👨🏽	par med hjerte mann mann hudtype 1–2 hudtype 4
+👨🏻❤👨🏾	par med hjerte mann mann hudtype 1–2 hudtype 5
+👨🏻❤👨🏿	par med hjerte mann mann hudtype 1–2 hudtype 6
+👨🏻❤💋👨🏻	kyss mann mann hudtype 1–2
+👨🏻❤💋👨🏼	kyss mann mann hudtype 1–2 hudtype 3
+👨🏻❤💋👨🏽	kyss mann mann hudtype 1–2 hudtype 4
+👨🏻❤💋👨🏾	kyss mann mann hudtype 1–2 hudtype 5
+👨🏻❤💋👨🏿	kyss mann mann hudtype 1–2 hudtype 6
+👨🏻⚕	mannlig helsearbeider hudtype 1–2
+👨🏻⚖	mannlig dommer hudtype 1–2
+👨🏻🌾	mannlig gårdbruker hudtype 1–2
+👨🏻🍳	mannlig kokk hudtype 1–2
+👨🏻🍼	mann som mater baby hudtype 1–2
+👨🏻🎓	mannlig student hudtype 1–2
+👨🏻🎤	mannlig artist hudtype 1–2
+👨🏻🎨	mannlig kunstner hudtype 1–2
+👨🏻🏫	mannlig lærer hudtype 1–2
+👨🏻🏭	mannlig industriarbeider hudtype 1–2
+👨🏻🐰👨🏼	menn med kaninører hudtype 1–2 hudtype 3
+👨🏻🐰👨🏽	menn med kaninører hudtype 1–2 hudtype 4
+👨🏻🐰👨🏾	menn med kaninører hudtype 1–2 hudtype 5
+👨🏻🐰👨🏿	menn med kaninører hudtype 1–2 hudtype 6
+👨🏻💻	mannlig IT-ekspert hudtype 1–2
+👨🏻💼	mannlig kontorarbeider hudtype 1–2
+👨🏻🔧	mannlig mekaniker hudtype 1–2
+👨🏻🔬	mannlig forsker hudtype 1–2
+👨🏻🚀	mannlig astronaut hudtype 1–2
+👨🏻🚒	mannlig brannkonstabel hudtype 1–2
+👨🏻🤝👨🏼	menn som leier hudtype 1–2 hudtype 3
+👨🏻🤝👨🏽	menn som leier hudtype 1–2 hudtype 4
+👨🏻🤝👨🏾	menn som leier hudtype 1–2 hudtype 5
+👨🏻🤝👨🏿	menn som leier hudtype 1–2 hudtype 6
+👨🏻🦯	mann med blindestokk hudtype 1–2
+👨🏻🦯➡	mann med blindestokk hudtype 1–2 vendt mot høyre
+👨🏻🦰	mann hudtype 1–2 rødt hår
+👨🏻🦱	mann hudtype 1–2 kruset hår
+👨🏻🦲	mann hudtype 1–2 skallet
+👨🏻🦳	mann hudtype 1–2 grått hår
+👨🏻🦼	mann i motorisert rullestol hudtype 1–2
+👨🏻🦼➡	mann i motorisert rullestol hudtype 1–2 vendt mot høyre
+👨🏻🦽	mann i manuell rullestol hudtype 1–2
+👨🏻🦽➡	mann i manuell rullestol hudtype 1–2 vendt mot høyre
+👨🏻🫯👨🏼	mannlige brytere hudtype 1–2 hudtype 3
+👨🏻🫯👨🏽	mannlige brytere hudtype 1–2 hudtype 4
+👨🏻🫯👨🏾	mannlige brytere hudtype 1–2 hudtype 5
+👨🏻🫯👨🏿	mannlige brytere hudtype 1–2 hudtype 6
 👨🏼	mann hudtype 3
-👨🏼‍✈	mannlig pilot hudtype 3
-👨🏼‍❤‍👨🏻	par med hjerte mann mann hudtype 3 hudtype 1–2
-👨🏼‍❤‍👨🏼	par med hjerte mann mann hudtype 3
-👨🏼‍❤‍👨🏽	par med hjerte mann mann hudtype 3 hudtype 4
-👨🏼‍❤‍👨🏾	par med hjerte mann mann hudtype 3 hudtype 5
-👨🏼‍❤‍👨🏿	par med hjerte mann mann hudtype 3 hudtype 6
-👨🏼‍❤‍💋‍👨🏻	kyss mann mann hudtype 3 hudtype 1–2
-👨🏼‍❤‍💋‍👨🏼	kyss mann mann hudtype 3
-👨🏼‍❤‍💋‍👨🏽	kyss mann mann hudtype 3 hudtype 4
-👨🏼‍❤‍💋‍👨🏾	kyss mann mann hudtype 3 hudtype 5
-👨🏼‍❤‍💋‍👨🏿	kyss mann mann hudtype 3 hudtype 6
-👨🏼‍⚕	mannlig helsearbeider hudtype 3
-👨🏼‍⚖	mannlig dommer hudtype 3
-👨🏼‍🌾	mannlig gårdbruker hudtype 3
-👨🏼‍🍳	mannlig kokk hudtype 3
-👨🏼‍🍼	mann som mater baby hudtype 3
-👨🏼‍🎓	mannlig student hudtype 3
-👨🏼‍🎤	mannlig artist hudtype 3
-👨🏼‍🎨	mannlig kunstner hudtype 3
-👨🏼‍🏫	mannlig lærer hudtype 3
-👨🏼‍🏭	mannlig industriarbeider hudtype 3
-👨🏼‍🐰‍👨🏻	menn med kaninører hudtype 3 hudtype 1–2
-👨🏼‍🐰‍👨🏽	menn med kaninører hudtype 3 hudtype 4
-👨🏼‍🐰‍👨🏾	menn med kaninører hudtype 3 hudtype 5
-👨🏼‍🐰‍👨🏿	menn med kaninører hudtype 3 hudtype 6
-👨🏼‍💻	mannlig IT-ekspert hudtype 3
-👨🏼‍💼	mannlig kontorarbeider hudtype 3
-👨🏼‍🔧	mannlig mekaniker hudtype 3
-👨🏼‍🔬	mannlig forsker hudtype 3
-👨🏼‍🚀	mannlig astronaut hudtype 3
-👨🏼‍🚒	mannlig brannkonstabel hudtype 3
-👨🏼‍🤝‍👨🏻	menn som leier hudtype 3 hudtype 1–2
-👨🏼‍🤝‍👨🏽	menn som leier hudtype 3 hudtype 4
-👨🏼‍🤝‍👨🏾	menn som leier hudtype 3 hudtype 5
-👨🏼‍🤝‍👨🏿	menn som leier hudtype 3 hudtype 6
-👨🏼‍🦯	mann med blindestokk hudtype 3
-👨🏼‍🦯‍➡	mann med blindestokk hudtype 3 vendt mot høyre
-👨🏼‍🦰	mann hudtype 3 rødt hår
-👨🏼‍🦱	mann hudtype 3 kruset hår
-👨🏼‍🦲	mann hudtype 3 skallet
-👨🏼‍🦳	mann hudtype 3 grått hår
-👨🏼‍🦼	mann i motorisert rullestol hudtype 3
-👨🏼‍🦼‍➡	mann i motorisert rullestol hudtype 3 vendt mot høyre
-👨🏼‍🦽	mann i manuell rullestol hudtype 3
-👨🏼‍🦽‍➡	mann i manuell rullestol hudtype 3 vendt mot høyre
-👨🏼‍🫯‍👨🏻	mannlige brytere hudtype 3 hudtype 1–2
-👨🏼‍🫯‍👨🏽	mannlige brytere hudtype 3 hudtype 4
-👨🏼‍🫯‍👨🏾	mannlige brytere hudtype 3 hudtype 5
-👨🏼‍🫯‍👨🏿	mannlige brytere hudtype 3 hudtype 6
+👨🏼✈	mannlig pilot hudtype 3
+👨🏼❤👨🏻	par med hjerte mann mann hudtype 3 hudtype 1–2
+👨🏼❤👨🏼	par med hjerte mann mann hudtype 3
+👨🏼❤👨🏽	par med hjerte mann mann hudtype 3 hudtype 4
+👨🏼❤👨🏾	par med hjerte mann mann hudtype 3 hudtype 5
+👨🏼❤👨🏿	par med hjerte mann mann hudtype 3 hudtype 6
+👨🏼❤💋👨🏻	kyss mann mann hudtype 3 hudtype 1–2
+👨🏼❤💋👨🏼	kyss mann mann hudtype 3
+👨🏼❤💋👨🏽	kyss mann mann hudtype 3 hudtype 4
+👨🏼❤💋👨🏾	kyss mann mann hudtype 3 hudtype 5
+👨🏼❤💋👨🏿	kyss mann mann hudtype 3 hudtype 6
+👨🏼⚕	mannlig helsearbeider hudtype 3
+👨🏼⚖	mannlig dommer hudtype 3
+👨🏼🌾	mannlig gårdbruker hudtype 3
+👨🏼🍳	mannlig kokk hudtype 3
+👨🏼🍼	mann som mater baby hudtype 3
+👨🏼🎓	mannlig student hudtype 3
+👨🏼🎤	mannlig artist hudtype 3
+👨🏼🎨	mannlig kunstner hudtype 3
+👨🏼🏫	mannlig lærer hudtype 3
+👨🏼🏭	mannlig industriarbeider hudtype 3
+👨🏼🐰👨🏻	menn med kaninører hudtype 3 hudtype 1–2
+👨🏼🐰👨🏽	menn med kaninører hudtype 3 hudtype 4
+👨🏼🐰👨🏾	menn med kaninører hudtype 3 hudtype 5
+👨🏼🐰👨🏿	menn med kaninører hudtype 3 hudtype 6
+👨🏼💻	mannlig IT-ekspert hudtype 3
+👨🏼💼	mannlig kontorarbeider hudtype 3
+👨🏼🔧	mannlig mekaniker hudtype 3
+👨🏼🔬	mannlig forsker hudtype 3
+👨🏼🚀	mannlig astronaut hudtype 3
+👨🏼🚒	mannlig brannkonstabel hudtype 3
+👨🏼🤝👨🏻	menn som leier hudtype 3 hudtype 1–2
+👨🏼🤝👨🏽	menn som leier hudtype 3 hudtype 4
+👨🏼🤝👨🏾	menn som leier hudtype 3 hudtype 5
+👨🏼🤝👨🏿	menn som leier hudtype 3 hudtype 6
+👨🏼🦯	mann med blindestokk hudtype 3
+👨🏼🦯➡	mann med blindestokk hudtype 3 vendt mot høyre
+👨🏼🦰	mann hudtype 3 rødt hår
+👨🏼🦱	mann hudtype 3 kruset hår
+👨🏼🦲	mann hudtype 3 skallet
+👨🏼🦳	mann hudtype 3 grått hår
+👨🏼🦼	mann i motorisert rullestol hudtype 3
+👨🏼🦼➡	mann i motorisert rullestol hudtype 3 vendt mot høyre
+👨🏼🦽	mann i manuell rullestol hudtype 3
+👨🏼🦽➡	mann i manuell rullestol hudtype 3 vendt mot høyre
+👨🏼🫯👨🏻	mannlige brytere hudtype 3 hudtype 1–2
+👨🏼🫯👨🏽	mannlige brytere hudtype 3 hudtype 4
+👨🏼🫯👨🏾	mannlige brytere hudtype 3 hudtype 5
+👨🏼🫯👨🏿	mannlige brytere hudtype 3 hudtype 6
 👨🏽	mann hudtype 4
-👨🏽‍✈	mannlig pilot hudtype 4
-👨🏽‍❤‍👨🏻	par med hjerte mann mann hudtype 4 hudtype 1–2
-👨🏽‍❤‍👨🏼	par med hjerte mann mann hudtype 4 hudtype 3
-👨🏽‍❤‍👨🏽	par med hjerte mann mann hudtype 4
-👨🏽‍❤‍👨🏾	par med hjerte mann mann hudtype 4 hudtype 5
-👨🏽‍❤‍👨🏿	par med hjerte mann mann hudtype 4 hudtype 6
-👨🏽‍❤‍💋‍👨🏻	kyss mann mann hudtype 4 hudtype 1–2
-👨🏽‍❤‍💋‍👨🏼	kyss mann mann hudtype 4 hudtype 3
-👨🏽‍❤‍💋‍👨🏽	kyss mann mann hudtype 4
-👨🏽‍❤‍💋‍👨🏾	kyss mann mann hudtype 4 hudtype 5
-👨🏽‍❤‍💋‍👨🏿	kyss mann mann hudtype 4 hudtype 6
-👨🏽‍⚕	mannlig helsearbeider hudtype 4
-👨🏽‍⚖	mannlig dommer hudtype 4
-👨🏽‍🌾	mannlig gårdbruker hudtype 4
-👨🏽‍🍳	mannlig kokk hudtype 4
-👨🏽‍🍼	mann som mater baby hudtype 4
-👨🏽‍🎓	mannlig student hudtype 4
-👨🏽‍🎤	mannlig artist hudtype 4
-👨🏽‍🎨	mannlig kunstner hudtype 4
-👨🏽‍🏫	mannlig lærer hudtype 4
-👨🏽‍🏭	mannlig industriarbeider hudtype 4
-👨🏽‍🐰‍👨🏻	menn med kaninører hudtype 4 hudtype 1–2
-👨🏽‍🐰‍👨🏼	menn med kaninører hudtype 4 hudtype 3
-👨🏽‍🐰‍👨🏾	menn med kaninører hudtype 4 hudtype 5
-👨🏽‍🐰‍👨🏿	menn med kaninører hudtype 4 hudtype 6
-👨🏽‍💻	mannlig IT-ekspert hudtype 4
-👨🏽‍💼	mannlig kontorarbeider hudtype 4
-👨🏽‍🔧	mannlig mekaniker hudtype 4
-👨🏽‍🔬	mannlig forsker hudtype 4
-👨🏽‍🚀	mannlig astronaut hudtype 4
-👨🏽‍🚒	mannlig brannkonstabel hudtype 4
-👨🏽‍🤝‍👨🏻	menn som leier hudtype 4 hudtype 1–2
-👨🏽‍🤝‍👨🏼	menn som leier hudtype 4 hudtype 3
-👨🏽‍🤝‍👨🏾	menn som leier hudtype 4 hudtype 5
-👨🏽‍🤝‍👨🏿	menn som leier hudtype 4 hudtype 6
-👨🏽‍🦯	mann med blindestokk hudtype 4
-👨🏽‍🦯‍➡	mann med blindestokk hudtype 4 vendt mot høyre
-👨🏽‍🦰	mann hudtype 4 rødt hår
-👨🏽‍🦱	mann hudtype 4 kruset hår
-👨🏽‍🦲	mann hudtype 4 skallet
-👨🏽‍🦳	mann hudtype 4 grått hår
-👨🏽‍🦼	mann i motorisert rullestol hudtype 4
-👨🏽‍🦼‍➡	mann i motorisert rullestol hudtype 4 vendt mot høyre
-👨🏽‍🦽	mann i manuell rullestol hudtype 4
-👨🏽‍🦽‍➡	mann i manuell rullestol hudtype 4 vendt mot høyre
-👨🏽‍🫯‍👨🏻	mannlige brytere hudtype 4 hudtype 1–2
-👨🏽‍🫯‍👨🏼	mannlige brytere hudtype 4 hudtype 3
-👨🏽‍🫯‍👨🏾	mannlige brytere hudtype 4 hudtype 5
-👨🏽‍🫯‍👨🏿	mannlige brytere hudtype 4 hudtype 6
+👨🏽✈	mannlig pilot hudtype 4
+👨🏽❤👨🏻	par med hjerte mann mann hudtype 4 hudtype 1–2
+👨🏽❤👨🏼	par med hjerte mann mann hudtype 4 hudtype 3
+👨🏽❤👨🏽	par med hjerte mann mann hudtype 4
+👨🏽❤👨🏾	par med hjerte mann mann hudtype 4 hudtype 5
+👨🏽❤👨🏿	par med hjerte mann mann hudtype 4 hudtype 6
+👨🏽❤💋👨🏻	kyss mann mann hudtype 4 hudtype 1–2
+👨🏽❤💋👨🏼	kyss mann mann hudtype 4 hudtype 3
+👨🏽❤💋👨🏽	kyss mann mann hudtype 4
+👨🏽❤💋👨🏾	kyss mann mann hudtype 4 hudtype 5
+👨🏽❤💋👨🏿	kyss mann mann hudtype 4 hudtype 6
+👨🏽⚕	mannlig helsearbeider hudtype 4
+👨🏽⚖	mannlig dommer hudtype 4
+👨🏽🌾	mannlig gårdbruker hudtype 4
+👨🏽🍳	mannlig kokk hudtype 4
+👨🏽🍼	mann som mater baby hudtype 4
+👨🏽🎓	mannlig student hudtype 4
+👨🏽🎤	mannlig artist hudtype 4
+👨🏽🎨	mannlig kunstner hudtype 4
+👨🏽🏫	mannlig lærer hudtype 4
+👨🏽🏭	mannlig industriarbeider hudtype 4
+👨🏽🐰👨🏻	menn med kaninører hudtype 4 hudtype 1–2
+👨🏽🐰👨🏼	menn med kaninører hudtype 4 hudtype 3
+👨🏽🐰👨🏾	menn med kaninører hudtype 4 hudtype 5
+👨🏽🐰👨🏿	menn med kaninører hudtype 4 hudtype 6
+👨🏽💻	mannlig IT-ekspert hudtype 4
+👨🏽💼	mannlig kontorarbeider hudtype 4
+👨🏽🔧	mannlig mekaniker hudtype 4
+👨🏽🔬	mannlig forsker hudtype 4
+👨🏽🚀	mannlig astronaut hudtype 4
+👨🏽🚒	mannlig brannkonstabel hudtype 4
+👨🏽🤝👨🏻	menn som leier hudtype 4 hudtype 1–2
+👨🏽🤝👨🏼	menn som leier hudtype 4 hudtype 3
+👨🏽🤝👨🏾	menn som leier hudtype 4 hudtype 5
+👨🏽🤝👨🏿	menn som leier hudtype 4 hudtype 6
+👨🏽🦯	mann med blindestokk hudtype 4
+👨🏽🦯➡	mann med blindestokk hudtype 4 vendt mot høyre
+👨🏽🦰	mann hudtype 4 rødt hår
+👨🏽🦱	mann hudtype 4 kruset hår
+👨🏽🦲	mann hudtype 4 skallet
+👨🏽🦳	mann hudtype 4 grått hår
+👨🏽🦼	mann i motorisert rullestol hudtype 4
+👨🏽🦼➡	mann i motorisert rullestol hudtype 4 vendt mot høyre
+👨🏽🦽	mann i manuell rullestol hudtype 4
+👨🏽🦽➡	mann i manuell rullestol hudtype 4 vendt mot høyre
+👨🏽🫯👨🏻	mannlige brytere hudtype 4 hudtype 1–2
+👨🏽🫯👨🏼	mannlige brytere hudtype 4 hudtype 3
+👨🏽🫯👨🏾	mannlige brytere hudtype 4 hudtype 5
+👨🏽🫯👨🏿	mannlige brytere hudtype 4 hudtype 6
 👨🏾	mann hudtype 5
-👨🏾‍✈	mannlig pilot hudtype 5
-👨🏾‍❤‍👨🏻	par med hjerte mann mann hudtype 5 hudtype 1–2
-👨🏾‍❤‍👨🏼	par med hjerte mann mann hudtype 5 hudtype 3
-👨🏾‍❤‍👨🏽	par med hjerte mann mann hudtype 5 hudtype 4
-👨🏾‍❤‍👨🏾	par med hjerte mann mann hudtype 5
-👨🏾‍❤‍👨🏿	par med hjerte mann mann hudtype 5 hudtype 6
-👨🏾‍❤‍💋‍👨🏻	kyss mann mann hudtype 5 hudtype 1–2
-👨🏾‍❤‍💋‍👨🏼	kyss mann mann hudtype 5 hudtype 3
-👨🏾‍❤‍💋‍👨🏽	kyss mann mann hudtype 5 hudtype 4
-👨🏾‍❤‍💋‍👨🏾	kyss mann mann hudtype 5
-👨🏾‍❤‍💋‍👨🏿	kyss mann mann hudtype 5 hudtype 6
-👨🏾‍⚕	mannlig helsearbeider hudtype 5
-👨🏾‍⚖	mannlig dommer hudtype 5
-👨🏾‍🌾	mannlig gårdbruker hudtype 5
-👨🏾‍🍳	mannlig kokk hudtype 5
-👨🏾‍🍼	mann som mater baby hudtype 5
-👨🏾‍🎓	mannlig student hudtype 5
-👨🏾‍🎤	mannlig artist hudtype 5
-👨🏾‍🎨	mannlig kunstner hudtype 5
-👨🏾‍🏫	mannlig lærer hudtype 5
-👨🏾‍🏭	mannlig industriarbeider hudtype 5
-👨🏾‍🐰‍👨🏻	menn med kaninører hudtype 5 hudtype 1–2
-👨🏾‍🐰‍👨🏼	menn med kaninører hudtype 5 hudtype 3
-👨🏾‍🐰‍👨🏽	menn med kaninører hudtype 5 hudtype 4
-👨🏾‍🐰‍👨🏿	menn med kaninører hudtype 5 hudtype 6
-👨🏾‍💻	mannlig IT-ekspert hudtype 5
-👨🏾‍💼	mannlig kontorarbeider hudtype 5
-👨🏾‍🔧	mannlig mekaniker hudtype 5
-👨🏾‍🔬	mannlig forsker hudtype 5
-👨🏾‍🚀	mannlig astronaut hudtype 5
-👨🏾‍🚒	mannlig brannkonstabel hudtype 5
-👨🏾‍🤝‍👨🏻	menn som leier hudtype 5 hudtype 1–2
-👨🏾‍🤝‍👨🏼	menn som leier hudtype 5 hudtype 3
-👨🏾‍🤝‍👨🏽	menn som leier hudtype 5 hudtype 4
-👨🏾‍🤝‍👨🏿	menn som leier hudtype 5 hudtype 6
-👨🏾‍🦯	mann med blindestokk hudtype 5
-👨🏾‍🦯‍➡	mann med blindestokk hudtype 5 vendt mot høyre
-👨🏾‍🦰	mann hudtype 5 rødt hår
-👨🏾‍🦱	mann hudtype 5 kruset hår
-👨🏾‍🦲	mann hudtype 5 skallet
-👨🏾‍🦳	mann hudtype 5 grått hår
-👨🏾‍🦼	mann i motorisert rullestol hudtype 5
-👨🏾‍🦼‍➡	mann i motorisert rullestol hudtype 5 vendt mot høyre
-👨🏾‍🦽	mann i manuell rullestol hudtype 5
-👨🏾‍🦽‍➡	mann i manuell rullestol hudtype 5 vendt mot høyre
-👨🏾‍🫯‍👨🏻	mannlige brytere hudtype 5 hudtype 1–2
-👨🏾‍🫯‍👨🏼	mannlige brytere hudtype 5 hudtype 3
-👨🏾‍🫯‍👨🏽	mannlige brytere hudtype 5 hudtype 4
-👨🏾‍🫯‍👨🏿	mannlige brytere hudtype 5 hudtype 6
+👨🏾✈	mannlig pilot hudtype 5
+👨🏾❤👨🏻	par med hjerte mann mann hudtype 5 hudtype 1–2
+👨🏾❤👨🏼	par med hjerte mann mann hudtype 5 hudtype 3
+👨🏾❤👨🏽	par med hjerte mann mann hudtype 5 hudtype 4
+👨🏾❤👨🏾	par med hjerte mann mann hudtype 5
+👨🏾❤👨🏿	par med hjerte mann mann hudtype 5 hudtype 6
+👨🏾❤💋👨🏻	kyss mann mann hudtype 5 hudtype 1–2
+👨🏾❤💋👨🏼	kyss mann mann hudtype 5 hudtype 3
+👨🏾❤💋👨🏽	kyss mann mann hudtype 5 hudtype 4
+👨🏾❤💋👨🏾	kyss mann mann hudtype 5
+👨🏾❤💋👨🏿	kyss mann mann hudtype 5 hudtype 6
+👨🏾⚕	mannlig helsearbeider hudtype 5
+👨🏾⚖	mannlig dommer hudtype 5
+👨🏾🌾	mannlig gårdbruker hudtype 5
+👨🏾🍳	mannlig kokk hudtype 5
+👨🏾🍼	mann som mater baby hudtype 5
+👨🏾🎓	mannlig student hudtype 5
+👨🏾🎤	mannlig artist hudtype 5
+👨🏾🎨	mannlig kunstner hudtype 5
+👨🏾🏫	mannlig lærer hudtype 5
+👨🏾🏭	mannlig industriarbeider hudtype 5
+👨🏾🐰👨🏻	menn med kaninører hudtype 5 hudtype 1–2
+👨🏾🐰👨🏼	menn med kaninører hudtype 5 hudtype 3
+👨🏾🐰👨🏽	menn med kaninører hudtype 5 hudtype 4
+👨🏾🐰👨🏿	menn med kaninører hudtype 5 hudtype 6
+👨🏾💻	mannlig IT-ekspert hudtype 5
+👨🏾💼	mannlig kontorarbeider hudtype 5
+👨🏾🔧	mannlig mekaniker hudtype 5
+👨🏾🔬	mannlig forsker hudtype 5
+👨🏾🚀	mannlig astronaut hudtype 5
+👨🏾🚒	mannlig brannkonstabel hudtype 5
+👨🏾🤝👨🏻	menn som leier hudtype 5 hudtype 1–2
+👨🏾🤝👨🏼	menn som leier hudtype 5 hudtype 3
+👨🏾🤝👨🏽	menn som leier hudtype 5 hudtype 4
+👨🏾🤝👨🏿	menn som leier hudtype 5 hudtype 6
+👨🏾🦯	mann med blindestokk hudtype 5
+👨🏾🦯➡	mann med blindestokk hudtype 5 vendt mot høyre
+👨🏾🦰	mann hudtype 5 rødt hår
+👨🏾🦱	mann hudtype 5 kruset hår
+👨🏾🦲	mann hudtype 5 skallet
+👨🏾🦳	mann hudtype 5 grått hår
+👨🏾🦼	mann i motorisert rullestol hudtype 5
+👨🏾🦼➡	mann i motorisert rullestol hudtype 5 vendt mot høyre
+👨🏾🦽	mann i manuell rullestol hudtype 5
+👨🏾🦽➡	mann i manuell rullestol hudtype 5 vendt mot høyre
+👨🏾🫯👨🏻	mannlige brytere hudtype 5 hudtype 1–2
+👨🏾🫯👨🏼	mannlige brytere hudtype 5 hudtype 3
+👨🏾🫯👨🏽	mannlige brytere hudtype 5 hudtype 4
+👨🏾🫯👨🏿	mannlige brytere hudtype 5 hudtype 6
 👨🏿	mann hudtype 6
-👨🏿‍✈	mannlig pilot hudtype 6
-👨🏿‍❤‍👨🏻	par med hjerte mann mann hudtype 6 hudtype 1–2
-👨🏿‍❤‍👨🏼	par med hjerte mann mann hudtype 6 hudtype 3
-👨🏿‍❤‍👨🏽	par med hjerte mann mann hudtype 6 hudtype 4
-👨🏿‍❤‍👨🏾	par med hjerte mann mann hudtype 6 hudtype 5
-👨🏿‍❤‍👨🏿	par med hjerte mann mann hudtype 6
-👨🏿‍❤‍💋‍👨🏻	kyss mann mann hudtype 6 hudtype 1–2
-👨🏿‍❤‍💋‍👨🏼	kyss mann mann hudtype 6 hudtype 3
-👨🏿‍❤‍💋‍👨🏽	kyss mann mann hudtype 6 hudtype 4
-👨🏿‍❤‍💋‍👨🏾	kyss mann mann hudtype 6 hudtype 5
-👨🏿‍❤‍💋‍👨🏿	kyss mann mann hudtype 6
-👨🏿‍⚕	mannlig helsearbeider hudtype 6
-👨🏿‍⚖	mannlig dommer hudtype 6
-👨🏿‍🌾	mannlig gårdbruker hudtype 6
-👨🏿‍🍳	mannlig kokk hudtype 6
-👨🏿‍🍼	mann som mater baby hudtype 6
-👨🏿‍🎓	mannlig student hudtype 6
-👨🏿‍🎤	mannlig artist hudtype 6
-👨🏿‍🎨	mannlig kunstner hudtype 6
-👨🏿‍🏫	mannlig lærer hudtype 6
-👨🏿‍🏭	mannlig industriarbeider hudtype 6
-👨🏿‍🐰‍👨🏻	menn med kaninører hudtype 6 hudtype 1–2
-👨🏿‍🐰‍👨🏼	menn med kaninører hudtype 6 hudtype 3
-👨🏿‍🐰‍👨🏽	menn med kaninører hudtype 6 hudtype 4
-👨🏿‍🐰‍👨🏾	menn med kaninører hudtype 6 hudtype 5
-👨🏿‍💻	mannlig IT-ekspert hudtype 6
-👨🏿‍💼	mannlig kontorarbeider hudtype 6
-👨🏿‍🔧	mannlig mekaniker hudtype 6
-👨🏿‍🔬	mannlig forsker hudtype 6
-👨🏿‍🚀	mannlig astronaut hudtype 6
-👨🏿‍🚒	mannlig brannkonstabel hudtype 6
-👨🏿‍🤝‍👨🏻	menn som leier hudtype 6 hudtype 1–2
-👨🏿‍🤝‍👨🏼	menn som leier hudtype 6 hudtype 3
-👨🏿‍🤝‍👨🏽	menn som leier hudtype 6 hudtype 4
-👨🏿‍🤝‍👨🏾	menn som leier hudtype 6 hudtype 5
-👨🏿‍🦯	mann med blindestokk hudtype 6
-👨🏿‍🦯‍➡	mann med blindestokk hudtype 6 vendt mot høyre
-👨🏿‍🦰	mann hudtype 6 rødt hår
-👨🏿‍🦱	mann hudtype 6 kruset hår
-👨🏿‍🦲	mann hudtype 6 skallet
-👨🏿‍🦳	mann hudtype 6 grått hår
-👨🏿‍🦼	mann i motorisert rullestol hudtype 6
-👨🏿‍🦼‍➡	mann i motorisert rullestol hudtype 6 vendt mot høyre
-👨🏿‍🦽	mann i manuell rullestol hudtype 6
-👨🏿‍🦽‍➡	mann i manuell rullestol hudtype 6 vendt mot høyre
-👨🏿‍🫯‍👨🏻	mannlige brytere hudtype 6 hudtype 1–2
-👨🏿‍🫯‍👨🏼	mannlige brytere hudtype 6 hudtype 3
-👨🏿‍🫯‍👨🏽	mannlige brytere hudtype 6 hudtype 4
-👨🏿‍🫯‍👨🏾	mannlige brytere hudtype 6 hudtype 5
-👨‍👦	familie mann gutt
-👨‍👦‍👦	familie mann gutt gutt
-👨‍👧	familie mann jente
-👨‍👧‍👦	familie mann jente gutt
-👨‍👧‍👧	familie mann jente jente
-👨‍👨‍👦	familie mann mann gutt
-👨‍👨‍👦‍👦	familie mann mann gutt gutt
-👨‍👨‍👧	familie mann mann jente
-👨‍👨‍👧‍👦	familie mann mann jente gutt
-👨‍👨‍👧‍👧	familie mann mann jente jente
-👨‍👩‍👦	familie mann kvinne gutt
-👨‍👩‍👦‍👦	familie mann kvinne gutt gutt
-👨‍👩‍👧	familie mann kvinne jente
-👨‍👩‍👧‍👦	familie mann kvinne jente gutt
-👨‍👩‍👧‍👧	familie mann kvinne jente jente
-👨‍💻	mannlig IT-ekspert
-👨‍💼	mannlig kontorarbeider
-👨‍🔧	mannlig mekaniker
-👨‍🔬	mannlig forsker
-👨‍🚀	mannlig astronaut
-👨‍🚒	mannlig brannkonstabel
-👨‍🦯	mann med blindestokk
-👨‍🦯‍➡	mann med blindestokk vendt mot høyre
-👨‍🦰	mann rødt hår
-👨‍🦱	mann kruset hår
-👨‍🦲	mann skallet
-👨‍🦳	mann grått hår
-👨‍🦼	mann i motorisert rullestol
-👨‍🦼‍➡	mann i motorisert rullestol vendt mot høyre
-👨‍🦽	mann i manuell rullestol
-👨‍🦽‍➡	mann i manuell rullestol vendt mot høyre
+👨🏿✈	mannlig pilot hudtype 6
+👨🏿❤👨🏻	par med hjerte mann mann hudtype 6 hudtype 1–2
+👨🏿❤👨🏼	par med hjerte mann mann hudtype 6 hudtype 3
+👨🏿❤👨🏽	par med hjerte mann mann hudtype 6 hudtype 4
+👨🏿❤👨🏾	par med hjerte mann mann hudtype 6 hudtype 5
+👨🏿❤👨🏿	par med hjerte mann mann hudtype 6
+👨🏿❤💋👨🏻	kyss mann mann hudtype 6 hudtype 1–2
+👨🏿❤💋👨🏼	kyss mann mann hudtype 6 hudtype 3
+👨🏿❤💋👨🏽	kyss mann mann hudtype 6 hudtype 4
+👨🏿❤💋👨🏾	kyss mann mann hudtype 6 hudtype 5
+👨🏿❤💋👨🏿	kyss mann mann hudtype 6
+👨🏿⚕	mannlig helsearbeider hudtype 6
+👨🏿⚖	mannlig dommer hudtype 6
+👨🏿🌾	mannlig gårdbruker hudtype 6
+👨🏿🍳	mannlig kokk hudtype 6
+👨🏿🍼	mann som mater baby hudtype 6
+👨🏿🎓	mannlig student hudtype 6
+👨🏿🎤	mannlig artist hudtype 6
+👨🏿🎨	mannlig kunstner hudtype 6
+👨🏿🏫	mannlig lærer hudtype 6
+👨🏿🏭	mannlig industriarbeider hudtype 6
+👨🏿🐰👨🏻	menn med kaninører hudtype 6 hudtype 1–2
+👨🏿🐰👨🏼	menn med kaninører hudtype 6 hudtype 3
+👨🏿🐰👨🏽	menn med kaninører hudtype 6 hudtype 4
+👨🏿🐰👨🏾	menn med kaninører hudtype 6 hudtype 5
+👨🏿💻	mannlig IT-ekspert hudtype 6
+👨🏿💼	mannlig kontorarbeider hudtype 6
+👨🏿🔧	mannlig mekaniker hudtype 6
+👨🏿🔬	mannlig forsker hudtype 6
+👨🏿🚀	mannlig astronaut hudtype 6
+👨🏿🚒	mannlig brannkonstabel hudtype 6
+👨🏿🤝👨🏻	menn som leier hudtype 6 hudtype 1–2
+👨🏿🤝👨🏼	menn som leier hudtype 6 hudtype 3
+👨🏿🤝👨🏽	menn som leier hudtype 6 hudtype 4
+👨🏿🤝👨🏾	menn som leier hudtype 6 hudtype 5
+👨🏿🦯	mann med blindestokk hudtype 6
+👨🏿🦯➡	mann med blindestokk hudtype 6 vendt mot høyre
+👨🏿🦰	mann hudtype 6 rødt hår
+👨🏿🦱	mann hudtype 6 kruset hår
+👨🏿🦲	mann hudtype 6 skallet
+👨🏿🦳	mann hudtype 6 grått hår
+👨🏿🦼	mann i motorisert rullestol hudtype 6
+👨🏿🦼➡	mann i motorisert rullestol hudtype 6 vendt mot høyre
+👨🏿🦽	mann i manuell rullestol hudtype 6
+👨🏿🦽➡	mann i manuell rullestol hudtype 6 vendt mot høyre
+👨🏿🫯👨🏻	mannlige brytere hudtype 6 hudtype 1–2
+👨🏿🫯👨🏼	mannlige brytere hudtype 6 hudtype 3
+👨🏿🫯👨🏽	mannlige brytere hudtype 6 hudtype 4
+👨🏿🫯👨🏾	mannlige brytere hudtype 6 hudtype 5
+👨👦	familie mann gutt
+👨👦👦	familie mann gutt gutt
+👨👧	familie mann jente
+👨👧👦	familie mann jente gutt
+👨👧👧	familie mann jente jente
+👨👨👦	familie mann mann gutt
+👨👨👦👦	familie mann mann gutt gutt
+👨👨👧	familie mann mann jente
+👨👨👧👦	familie mann mann jente gutt
+👨👨👧👧	familie mann mann jente jente
+👨👩👦	familie mann kvinne gutt
+👨👩👦👦	familie mann kvinne gutt gutt
+👨👩👧	familie mann kvinne jente
+👨👩👧👦	familie mann kvinne jente gutt
+👨👩👧👧	familie mann kvinne jente jente
+👨💻	mannlig IT-ekspert
+👨💼	mannlig kontorarbeider
+👨🔧	mannlig mekaniker
+👨🔬	mannlig forsker
+👨🚀	mannlig astronaut
+👨🚒	mannlig brannkonstabel
+👨🦯	mann med blindestokk
+👨🦯➡	mann med blindestokk vendt mot høyre
+👨🦰	mann rødt hår
+👨🦱	mann kruset hår
+👨🦲	mann skallet
+👨🦳	mann grått hår
+👨🦼	mann i motorisert rullestol
+👨🦼➡	mann i motorisert rullestol vendt mot høyre
+👨🦽	mann i manuell rullestol
+👨🦽➡	mann i manuell rullestol vendt mot høyre
 👩	kvinne
-👩‍✈	kvinnelig pilot
-👩‍❤‍👨	par med hjerte kvinne mann
-👩‍❤‍👩	par med hjerte kvinne kvinne
-👩‍❤‍💋‍👨	kyss kvinne mann
-👩‍❤‍💋‍👩	kyss kvinne kvinne
-👩‍⚕	kvinnelig helsearbeider
-👩‍⚖	kvinnelig dommer
-👩‍🌾	kvinnelig gårdbruker
-👩‍🍳	kvinnelig kokk
-👩‍🍼	kvinne som mater baby
-👩‍🎓	kvinnelig student
-👩‍🎤	kvinnelig artist
-👩‍🎨	kvinnelig kunstner
-👩‍🏫	kvinnelig lærer
-👩‍🏭	kvinnelig industriarbeider
+👩✈	kvinnelig pilot
+👩❤👨	par med hjerte kvinne mann
+👩❤👩	par med hjerte kvinne kvinne
+👩❤💋👨	kyss kvinne mann
+👩❤💋👩	kyss kvinne kvinne
+👩⚕	kvinnelig helsearbeider
+👩⚖	kvinnelig dommer
+👩🌾	kvinnelig gårdbruker
+👩🍳	kvinnelig kokk
+👩🍼	kvinne som mater baby
+👩🎓	kvinnelig student
+👩🎤	kvinnelig artist
+👩🎨	kvinnelig kunstner
+👩🏫	kvinnelig lærer
+👩🏭	kvinnelig industriarbeider
 👩🏻	kvinne hudtype 1–2
-👩🏻‍✈	kvinnelig pilot hudtype 1–2
-👩🏻‍❤‍👨🏻	par med hjerte kvinne mann hudtype 1–2
-👩🏻‍❤‍👨🏼	par med hjerte kvinne mann hudtype 1–2 hudtype 3
-👩🏻‍❤‍👨🏽	par med hjerte kvinne mann hudtype 1–2 hudtype 4
-👩🏻‍❤‍👨🏾	par med hjerte kvinne mann hudtype 1–2 hudtype 5
-👩🏻‍❤‍👨🏿	par med hjerte kvinne mann hudtype 1–2 hudtype 6
-👩🏻‍❤‍👩🏻	par med hjerte kvinne kvinne hudtype 1–2
-👩🏻‍❤‍👩🏼	par med hjerte kvinne kvinne hudtype 1–2 hudtype 3
-👩🏻‍❤‍👩🏽	par med hjerte kvinne kvinne hudtype 1–2 hudtype 4
-👩🏻‍❤‍👩🏾	par med hjerte kvinne kvinne hudtype 1–2 hudtype 5
-👩🏻‍❤‍👩🏿	par med hjerte kvinne kvinne hudtype 1–2 hudtype 6
-👩🏻‍❤‍💋‍👨🏻	kyss kvinne mann hudtype 1–2
-👩🏻‍❤‍💋‍👨🏼	kyss kvinne mann hudtype 1–2 hudtype 3
-👩🏻‍❤‍💋‍👨🏽	kyss kvinne mann hudtype 1–2 hudtype 4
-👩🏻‍❤‍💋‍👨🏾	kyss kvinne mann hudtype 1–2 hudtype 5
-👩🏻‍❤‍💋‍👨🏿	kyss kvinne mann hudtype 1–2 hudtype 6
-👩🏻‍❤‍💋‍👩🏻	kyss kvinne kvinne hudtype 1–2
-👩🏻‍❤‍💋‍👩🏼	kyss kvinne kvinne hudtype 1–2 hudtype 3
-👩🏻‍❤‍💋‍👩🏽	kyss kvinne kvinne hudtype 1–2 hudtype 4
-👩🏻‍❤‍💋‍👩🏾	kyss kvinne kvinne hudtype 1–2 hudtype 5
-👩🏻‍❤‍💋‍👩🏿	kyss kvinne kvinne hudtype 1–2 hudtype 6
-👩🏻‍⚕	kvinnelig helsearbeider hudtype 1–2
-👩🏻‍⚖	kvinnelig dommer hudtype 1–2
-👩🏻‍🌾	kvinnelig gårdbruker hudtype 1–2
-👩🏻‍🍳	kvinnelig kokk hudtype 1–2
-👩🏻‍🍼	kvinne som mater baby hudtype 1–2
-👩🏻‍🎓	kvinnelig student hudtype 1–2
-👩🏻‍🎤	kvinnelig artist hudtype 1–2
-👩🏻‍🎨	kvinnelig kunstner hudtype 1–2
-👩🏻‍🏫	kvinnelig lærer hudtype 1–2
-👩🏻‍🏭	kvinnelig industriarbeider hudtype 1–2
-👩🏻‍🐰‍👩🏼	kvinner med kaninører hudtype 1–2 hudtype 3
-👩🏻‍🐰‍👩🏽	kvinner med kaninører hudtype 1–2 hudtype 4
-👩🏻‍🐰‍👩🏾	kvinner med kaninører hudtype 1–2 hudtype 5
-👩🏻‍🐰‍👩🏿	kvinner med kaninører hudtype 1–2 hudtype 6
-👩🏻‍💻	kvinnelig IT-ekspert hudtype 1–2
-👩🏻‍💼	kvinnelig kontorarbeider hudtype 1–2
-👩🏻‍🔧	kvinnelig mekaniker hudtype 1–2
-👩🏻‍🔬	kvinnelig forsker hudtype 1–2
-👩🏻‍🚀	kvinnelig astronaut hudtype 1–2
-👩🏻‍🚒	kvinnelig brannkonstabel hudtype 1–2
-👩🏻‍🤝‍👨🏼	mann og kvinne som leier hudtype 1–2 hudtype 3
-👩🏻‍🤝‍👨🏽	mann og kvinne som leier hudtype 1–2 hudtype 4
-👩🏻‍🤝‍👨🏾	mann og kvinne som leier hudtype 1–2 hudtype 5
-👩🏻‍🤝‍👨🏿	mann og kvinne som leier hudtype 1–2 hudtype 6
-👩🏻‍🤝‍👩🏼	kvinner som leier hudtype 1–2 hudtype 3
-👩🏻‍🤝‍👩🏽	kvinner som leier hudtype 1–2 hudtype 4
-👩🏻‍🤝‍👩🏾	kvinner som leier hudtype 1–2 hudtype 5
-👩🏻‍🤝‍👩🏿	kvinner som leier hudtype 1–2 hudtype 6
-👩🏻‍🦯	kvinne med blindestokk hudtype 1–2
-👩🏻‍🦯‍➡	kvinne med blindestokk hudtype 1–2 vendt mot høyre
-👩🏻‍🦰	kvinne hudtype 1–2 rødt hår
-👩🏻‍🦱	kvinne hudtype 1–2 kruset hår
-👩🏻‍🦲	kvinne hudtype 1–2 skallet
-👩🏻‍🦳	kvinne hudtype 1–2 grått hår
-👩🏻‍🦼	kvinne i motorisert rullestol hudtype 1–2
-👩🏻‍🦼‍➡	kvinne i motorisert rullestol hudtype 1–2 vendt mot høyre
-👩🏻‍🦽	kvinne i manuell rullestol hudtype 1–2
-👩🏻‍🦽‍➡	kvinne i manuell rullestol hudtype 1–2 vendt mot høyre
-👩🏻‍🫯‍👩🏼	kvinnelige brytere hudtype 1–2 hudtype 3
-👩🏻‍🫯‍👩🏽	kvinnelige brytere hudtype 1–2 hudtype 4
-👩🏻‍🫯‍👩🏾	kvinnelige brytere hudtype 1–2 hudtype 5
-👩🏻‍🫯‍👩🏿	kvinnelige brytere hudtype 1–2 hudtype 6
+👩🏻✈	kvinnelig pilot hudtype 1–2
+👩🏻❤👨🏻	par med hjerte kvinne mann hudtype 1–2
+👩🏻❤👨🏼	par med hjerte kvinne mann hudtype 1–2 hudtype 3
+👩🏻❤👨🏽	par med hjerte kvinne mann hudtype 1–2 hudtype 4
+👩🏻❤👨🏾	par med hjerte kvinne mann hudtype 1–2 hudtype 5
+👩🏻❤👨🏿	par med hjerte kvinne mann hudtype 1–2 hudtype 6
+👩🏻❤👩🏻	par med hjerte kvinne kvinne hudtype 1–2
+👩🏻❤👩🏼	par med hjerte kvinne kvinne hudtype 1–2 hudtype 3
+👩🏻❤👩🏽	par med hjerte kvinne kvinne hudtype 1–2 hudtype 4
+👩🏻❤👩🏾	par med hjerte kvinne kvinne hudtype 1–2 hudtype 5
+👩🏻❤👩🏿	par med hjerte kvinne kvinne hudtype 1–2 hudtype 6
+👩🏻❤💋👨🏻	kyss kvinne mann hudtype 1–2
+👩🏻❤💋👨🏼	kyss kvinne mann hudtype 1–2 hudtype 3
+👩🏻❤💋👨🏽	kyss kvinne mann hudtype 1–2 hudtype 4
+👩🏻❤💋👨🏾	kyss kvinne mann hudtype 1–2 hudtype 5
+👩🏻❤💋👨🏿	kyss kvinne mann hudtype 1–2 hudtype 6
+👩🏻❤💋👩🏻	kyss kvinne kvinne hudtype 1–2
+👩🏻❤💋👩🏼	kyss kvinne kvinne hudtype 1–2 hudtype 3
+👩🏻❤💋👩🏽	kyss kvinne kvinne hudtype 1–2 hudtype 4
+👩🏻❤💋👩🏾	kyss kvinne kvinne hudtype 1–2 hudtype 5
+👩🏻❤💋👩🏿	kyss kvinne kvinne hudtype 1–2 hudtype 6
+👩🏻⚕	kvinnelig helsearbeider hudtype 1–2
+👩🏻⚖	kvinnelig dommer hudtype 1–2
+👩🏻🌾	kvinnelig gårdbruker hudtype 1–2
+👩🏻🍳	kvinnelig kokk hudtype 1–2
+👩🏻🍼	kvinne som mater baby hudtype 1–2
+👩🏻🎓	kvinnelig student hudtype 1–2
+👩🏻🎤	kvinnelig artist hudtype 1–2
+👩🏻🎨	kvinnelig kunstner hudtype 1–2
+👩🏻🏫	kvinnelig lærer hudtype 1–2
+👩🏻🏭	kvinnelig industriarbeider hudtype 1–2
+👩🏻🐰👩🏼	kvinner med kaninører hudtype 1–2 hudtype 3
+👩🏻🐰👩🏽	kvinner med kaninører hudtype 1–2 hudtype 4
+👩🏻🐰👩🏾	kvinner med kaninører hudtype 1–2 hudtype 5
+👩🏻🐰👩🏿	kvinner med kaninører hudtype 1–2 hudtype 6
+👩🏻💻	kvinnelig IT-ekspert hudtype 1–2
+👩🏻💼	kvinnelig kontorarbeider hudtype 1–2
+👩🏻🔧	kvinnelig mekaniker hudtype 1–2
+👩🏻🔬	kvinnelig forsker hudtype 1–2
+👩🏻🚀	kvinnelig astronaut hudtype 1–2
+👩🏻🚒	kvinnelig brannkonstabel hudtype 1–2
+👩🏻🤝👨🏼	mann og kvinne som leier hudtype 1–2 hudtype 3
+👩🏻🤝👨🏽	mann og kvinne som leier hudtype 1–2 hudtype 4
+👩🏻🤝👨🏾	mann og kvinne som leier hudtype 1–2 hudtype 5
+👩🏻🤝👨🏿	mann og kvinne som leier hudtype 1–2 hudtype 6
+👩🏻🤝👩🏼	kvinner som leier hudtype 1–2 hudtype 3
+👩🏻🤝👩🏽	kvinner som leier hudtype 1–2 hudtype 4
+👩🏻🤝👩🏾	kvinner som leier hudtype 1–2 hudtype 5
+👩🏻🤝👩🏿	kvinner som leier hudtype 1–2 hudtype 6
+👩🏻🦯	kvinne med blindestokk hudtype 1–2
+👩🏻🦯➡	kvinne med blindestokk hudtype 1–2 vendt mot høyre
+👩🏻🦰	kvinne hudtype 1–2 rødt hår
+👩🏻🦱	kvinne hudtype 1–2 kruset hår
+👩🏻🦲	kvinne hudtype 1–2 skallet
+👩🏻🦳	kvinne hudtype 1–2 grått hår
+👩🏻🦼	kvinne i motorisert rullestol hudtype 1–2
+👩🏻🦼➡	kvinne i motorisert rullestol hudtype 1–2 vendt mot høyre
+👩🏻🦽	kvinne i manuell rullestol hudtype 1–2
+👩🏻🦽➡	kvinne i manuell rullestol hudtype 1–2 vendt mot høyre
+👩🏻🫯👩🏼	kvinnelige brytere hudtype 1–2 hudtype 3
+👩🏻🫯👩🏽	kvinnelige brytere hudtype 1–2 hudtype 4
+👩🏻🫯👩🏾	kvinnelige brytere hudtype 1–2 hudtype 5
+👩🏻🫯👩🏿	kvinnelige brytere hudtype 1–2 hudtype 6
 👩🏼	kvinne hudtype 3
-👩🏼‍✈	kvinnelig pilot hudtype 3
-👩🏼‍❤‍👨🏻	par med hjerte kvinne mann hudtype 3 hudtype 1–2
-👩🏼‍❤‍👨🏼	par med hjerte kvinne mann hudtype 3
-👩🏼‍❤‍👨🏽	par med hjerte kvinne mann hudtype 3 hudtype 4
-👩🏼‍❤‍👨🏾	par med hjerte kvinne mann hudtype 3 hudtype 5
-👩🏼‍❤‍👨🏿	par med hjerte kvinne mann hudtype 3 hudtype 6
-👩🏼‍❤‍👩🏻	par med hjerte kvinne kvinne hudtype 3 hudtype 1–2
-👩🏼‍❤‍👩🏼	par med hjerte kvinne kvinne hudtype 3
-👩🏼‍❤‍👩🏽	par med hjerte kvinne kvinne hudtype 3 hudtype 4
-👩🏼‍❤‍👩🏾	par med hjerte kvinne kvinne hudtype 3 hudtype 5
-👩🏼‍❤‍👩🏿	par med hjerte kvinne kvinne hudtype 3 hudtype 6
-👩🏼‍❤‍💋‍👨🏻	kyss kvinne mann hudtype 3 hudtype 1–2
-👩🏼‍❤‍💋‍👨🏼	kyss kvinne mann hudtype 3
-👩🏼‍❤‍💋‍👨🏽	kyss kvinne mann hudtype 3 hudtype 4
-👩🏼‍❤‍💋‍👨🏾	kyss kvinne mann hudtype 3 hudtype 5
-👩🏼‍❤‍💋‍👨🏿	kyss kvinne mann hudtype 3 hudtype 6
-👩🏼‍❤‍💋‍👩🏻	kyss kvinne kvinne hudtype 3 hudtype 1–2
-👩🏼‍❤‍💋‍👩🏼	kyss kvinne kvinne hudtype 3
-👩🏼‍❤‍💋‍👩🏽	kyss kvinne kvinne hudtype 3 hudtype 4
-👩🏼‍❤‍💋‍👩🏾	kyss kvinne kvinne hudtype 3 hudtype 5
-👩🏼‍❤‍💋‍👩🏿	kyss kvinne kvinne hudtype 3 hudtype 6
-👩🏼‍⚕	kvinnelig helsearbeider hudtype 3
-👩🏼‍⚖	kvinnelig dommer hudtype 3
-👩🏼‍🌾	kvinnelig gårdbruker hudtype 3
-👩🏼‍🍳	kvinnelig kokk hudtype 3
-👩🏼‍🍼	kvinne som mater baby hudtype 3
-👩🏼‍🎓	kvinnelig student hudtype 3
-👩🏼‍🎤	kvinnelig artist hudtype 3
-👩🏼‍🎨	kvinnelig kunstner hudtype 3
-👩🏼‍🏫	kvinnelig lærer hudtype 3
-👩🏼‍🏭	kvinnelig industriarbeider hudtype 3
-👩🏼‍🐰‍👩🏻	kvinner med kaninører hudtype 3 hudtype 1–2
-👩🏼‍🐰‍👩🏽	kvinner med kaninører hudtype 3 hudtype 4
-👩🏼‍🐰‍👩🏾	kvinner med kaninører hudtype 3 hudtype 5
-👩🏼‍🐰‍👩🏿	kvinner med kaninører hudtype 3 hudtype 6
-👩🏼‍💻	kvinnelig IT-ekspert hudtype 3
-👩🏼‍💼	kvinnelig kontorarbeider hudtype 3
-👩🏼‍🔧	kvinnelig mekaniker hudtype 3
-👩🏼‍🔬	kvinnelig forsker hudtype 3
-👩🏼‍🚀	kvinnelig astronaut hudtype 3
-👩🏼‍🚒	kvinnelig brannkonstabel hudtype 3
-👩🏼‍🤝‍👨🏻	mann og kvinne som leier hudtype 3 hudtype 1–2
-👩🏼‍🤝‍👨🏽	mann og kvinne som leier hudtype 3 hudtype 4
-👩🏼‍🤝‍👨🏾	mann og kvinne som leier hudtype 3 hudtype 5
-👩🏼‍🤝‍👨🏿	mann og kvinne som leier hudtype 3 hudtype 6
-👩🏼‍🤝‍👩🏻	kvinner som leier hudtype 3 hudtype 1–2
-👩🏼‍🤝‍👩🏽	kvinner som leier hudtype 3 hudtype 4
-👩🏼‍🤝‍👩🏾	kvinner som leier hudtype 3 hudtype 5
-👩🏼‍🤝‍👩🏿	kvinner som leier hudtype 3 hudtype 6
-👩🏼‍🦯	kvinne med blindestokk hudtype 3
-👩🏼‍🦯‍➡	kvinne med blindestokk hudtype 3 vendt mot høyre
-👩🏼‍🦰	kvinne hudtype 3 rødt hår
-👩🏼‍🦱	kvinne hudtype 3 kruset hår
-👩🏼‍🦲	kvinne hudtype 3 skallet
-👩🏼‍🦳	kvinne hudtype 3 grått hår
-👩🏼‍🦼	kvinne i motorisert rullestol hudtype 3
-👩🏼‍🦼‍➡	kvinne i motorisert rullestol hudtype 3 vendt mot høyre
-👩🏼‍🦽	kvinne i manuell rullestol hudtype 3
-👩🏼‍🦽‍➡	kvinne i manuell rullestol hudtype 3 vendt mot høyre
-👩🏼‍🫯‍👩🏻	kvinnelige brytere hudtype 3 hudtype 1–2
-👩🏼‍🫯‍👩🏽	kvinnelige brytere hudtype 3 hudtype 4
-👩🏼‍🫯‍👩🏾	kvinnelige brytere hudtype 3 hudtype 5
-👩🏼‍🫯‍👩🏿	kvinnelige brytere hudtype 3 hudtype 6
+👩🏼✈	kvinnelig pilot hudtype 3
+👩🏼❤👨🏻	par med hjerte kvinne mann hudtype 3 hudtype 1–2
+👩🏼❤👨🏼	par med hjerte kvinne mann hudtype 3
+👩🏼❤👨🏽	par med hjerte kvinne mann hudtype 3 hudtype 4
+👩🏼❤👨🏾	par med hjerte kvinne mann hudtype 3 hudtype 5
+👩🏼❤👨🏿	par med hjerte kvinne mann hudtype 3 hudtype 6
+👩🏼❤👩🏻	par med hjerte kvinne kvinne hudtype 3 hudtype 1–2
+👩🏼❤👩🏼	par med hjerte kvinne kvinne hudtype 3
+👩🏼❤👩🏽	par med hjerte kvinne kvinne hudtype 3 hudtype 4
+👩🏼❤👩🏾	par med hjerte kvinne kvinne hudtype 3 hudtype 5
+👩🏼❤👩🏿	par med hjerte kvinne kvinne hudtype 3 hudtype 6
+👩🏼❤💋👨🏻	kyss kvinne mann hudtype 3 hudtype 1–2
+👩🏼❤💋👨🏼	kyss kvinne mann hudtype 3
+👩🏼❤💋👨🏽	kyss kvinne mann hudtype 3 hudtype 4
+👩🏼❤💋👨🏾	kyss kvinne mann hudtype 3 hudtype 5
+👩🏼❤💋👨🏿	kyss kvinne mann hudtype 3 hudtype 6
+👩🏼❤💋👩🏻	kyss kvinne kvinne hudtype 3 hudtype 1–2
+👩🏼❤💋👩🏼	kyss kvinne kvinne hudtype 3
+👩🏼❤💋👩🏽	kyss kvinne kvinne hudtype 3 hudtype 4
+👩🏼❤💋👩🏾	kyss kvinne kvinne hudtype 3 hudtype 5
+👩🏼❤💋👩🏿	kyss kvinne kvinne hudtype 3 hudtype 6
+👩🏼⚕	kvinnelig helsearbeider hudtype 3
+👩🏼⚖	kvinnelig dommer hudtype 3
+👩🏼🌾	kvinnelig gårdbruker hudtype 3
+👩🏼🍳	kvinnelig kokk hudtype 3
+👩🏼🍼	kvinne som mater baby hudtype 3
+👩🏼🎓	kvinnelig student hudtype 3
+👩🏼🎤	kvinnelig artist hudtype 3
+👩🏼🎨	kvinnelig kunstner hudtype 3
+👩🏼🏫	kvinnelig lærer hudtype 3
+👩🏼🏭	kvinnelig industriarbeider hudtype 3
+👩🏼🐰👩🏻	kvinner med kaninører hudtype 3 hudtype 1–2
+👩🏼🐰👩🏽	kvinner med kaninører hudtype 3 hudtype 4
+👩🏼🐰👩🏾	kvinner med kaninører hudtype 3 hudtype 5
+👩🏼🐰👩🏿	kvinner med kaninører hudtype 3 hudtype 6
+👩🏼💻	kvinnelig IT-ekspert hudtype 3
+👩🏼💼	kvinnelig kontorarbeider hudtype 3
+👩🏼🔧	kvinnelig mekaniker hudtype 3
+👩🏼🔬	kvinnelig forsker hudtype 3
+👩🏼🚀	kvinnelig astronaut hudtype 3
+👩🏼🚒	kvinnelig brannkonstabel hudtype 3
+👩🏼🤝👨🏻	mann og kvinne som leier hudtype 3 hudtype 1–2
+👩🏼🤝👨🏽	mann og kvinne som leier hudtype 3 hudtype 4
+👩🏼🤝👨🏾	mann og kvinne som leier hudtype 3 hudtype 5
+👩🏼🤝👨🏿	mann og kvinne som leier hudtype 3 hudtype 6
+👩🏼🤝👩🏻	kvinner som leier hudtype 3 hudtype 1–2
+👩🏼🤝👩🏽	kvinner som leier hudtype 3 hudtype 4
+👩🏼🤝👩🏾	kvinner som leier hudtype 3 hudtype 5
+👩🏼🤝👩🏿	kvinner som leier hudtype 3 hudtype 6
+👩🏼🦯	kvinne med blindestokk hudtype 3
+👩🏼🦯➡	kvinne med blindestokk hudtype 3 vendt mot høyre
+👩🏼🦰	kvinne hudtype 3 rødt hår
+👩🏼🦱	kvinne hudtype 3 kruset hår
+👩🏼🦲	kvinne hudtype 3 skallet
+👩🏼🦳	kvinne hudtype 3 grått hår
+👩🏼🦼	kvinne i motorisert rullestol hudtype 3
+👩🏼🦼➡	kvinne i motorisert rullestol hudtype 3 vendt mot høyre
+👩🏼🦽	kvinne i manuell rullestol hudtype 3
+👩🏼🦽➡	kvinne i manuell rullestol hudtype 3 vendt mot høyre
+👩🏼🫯👩🏻	kvinnelige brytere hudtype 3 hudtype 1–2
+👩🏼🫯👩🏽	kvinnelige brytere hudtype 3 hudtype 4
+👩🏼🫯👩🏾	kvinnelige brytere hudtype 3 hudtype 5
+👩🏼🫯👩🏿	kvinnelige brytere hudtype 3 hudtype 6
 👩🏽	kvinne hudtype 4
-👩🏽‍✈	kvinnelig pilot hudtype 4
-👩🏽‍❤‍👨🏻	par med hjerte kvinne mann hudtype 4 hudtype 1–2
-👩🏽‍❤‍👨🏼	par med hjerte kvinne mann hudtype 4 hudtype 3
-👩🏽‍❤‍👨🏽	par med hjerte kvinne mann hudtype 4
-👩🏽‍❤‍👨🏾	par med hjerte kvinne mann hudtype 4 hudtype 5
-👩🏽‍❤‍👨🏿	par med hjerte kvinne mann hudtype 4 hudtype 6
-👩🏽‍❤‍👩🏻	par med hjerte kvinne kvinne hudtype 4 hudtype 1–2
-👩🏽‍❤‍👩🏼	par med hjerte kvinne kvinne hudtype 4 hudtype 3
-👩🏽‍❤‍👩🏽	par med hjerte kvinne kvinne hudtype 4
-👩🏽‍❤‍👩🏾	par med hjerte kvinne kvinne hudtype 4 hudtype 5
-👩🏽‍❤‍👩🏿	par med hjerte kvinne kvinne hudtype 4 hudtype 6
-👩🏽‍❤‍💋‍👨🏻	kyss kvinne mann hudtype 4 hudtype 1–2
-👩🏽‍❤‍💋‍👨🏼	kyss kvinne mann hudtype 4 hudtype 3
-👩🏽‍❤‍💋‍👨🏽	kyss kvinne mann hudtype 4
-👩🏽‍❤‍💋‍👨🏾	kyss kvinne mann hudtype 4 hudtype 5
-👩🏽‍❤‍💋‍👨🏿	kyss kvinne mann hudtype 4 hudtype 6
-👩🏽‍❤‍💋‍👩🏻	kyss kvinne kvinne hudtype 4 hudtype 1–2
-👩🏽‍❤‍💋‍👩🏼	kyss kvinne kvinne hudtype 4 hudtype 3
-👩🏽‍❤‍💋‍👩🏽	kyss kvinne kvinne hudtype 4
-👩🏽‍❤‍💋‍👩🏾	kyss kvinne kvinne hudtype 4 hudtype 5
-👩🏽‍❤‍💋‍👩🏿	kyss kvinne kvinne hudtype 4 hudtype 6
-👩🏽‍⚕	kvinnelig helsearbeider hudtype 4
-👩🏽‍⚖	kvinnelig dommer hudtype 4
-👩🏽‍🌾	kvinnelig gårdbruker hudtype 4
-👩🏽‍🍳	kvinnelig kokk hudtype 4
-👩🏽‍🍼	kvinne som mater baby hudtype 4
-👩🏽‍🎓	kvinnelig student hudtype 4
-👩🏽‍🎤	kvinnelig artist hudtype 4
-👩🏽‍🎨	kvinnelig kunstner hudtype 4
-👩🏽‍🏫	kvinnelig lærer hudtype 4
-👩🏽‍🏭	kvinnelig industriarbeider hudtype 4
-👩🏽‍🐰‍👩🏻	kvinner med kaninører hudtype 4 hudtype 1–2
-👩🏽‍🐰‍👩🏼	kvinner med kaninører hudtype 4 hudtype 3
-👩🏽‍🐰‍👩🏾	kvinner med kaninører hudtype 4 hudtype 5
-👩🏽‍🐰‍👩🏿	kvinner med kaninører hudtype 4 hudtype 6
-👩🏽‍💻	kvinnelig IT-ekspert hudtype 4
-👩🏽‍💼	kvinnelig kontorarbeider hudtype 4
-👩🏽‍🔧	kvinnelig mekaniker hudtype 4
-👩🏽‍🔬	kvinnelig forsker hudtype 4
-👩🏽‍🚀	kvinnelig astronaut hudtype 4
-👩🏽‍🚒	kvinnelig brannkonstabel hudtype 4
-👩🏽‍🤝‍👨🏻	mann og kvinne som leier hudtype 4 hudtype 1–2
-👩🏽‍🤝‍👨🏼	mann og kvinne som leier hudtype 4 hudtype 3
-👩🏽‍🤝‍👨🏾	mann og kvinne som leier hudtype 4 hudtype 5
-👩🏽‍🤝‍👨🏿	mann og kvinne som leier hudtype 4 hudtype 6
-👩🏽‍🤝‍👩🏻	kvinner som leier hudtype 4 hudtype 1–2
-👩🏽‍🤝‍👩🏼	kvinner som leier hudtype 4 hudtype 3
-👩🏽‍🤝‍👩🏾	kvinner som leier hudtype 4 hudtype 5
-👩🏽‍🤝‍👩🏿	kvinner som leier hudtype 4 hudtype 6
-👩🏽‍🦯	kvinne med blindestokk hudtype 4
-👩🏽‍🦯‍➡	kvinne med blindestokk hudtype 4 vendt mot høyre
-👩🏽‍🦰	kvinne hudtype 4 rødt hår
-👩🏽‍🦱	kvinne hudtype 4 kruset hår
-👩🏽‍🦲	kvinne hudtype 4 skallet
-👩🏽‍🦳	kvinne hudtype 4 grått hår
-👩🏽‍🦼	kvinne i motorisert rullestol hudtype 4
-👩🏽‍🦼‍➡	kvinne i motorisert rullestol hudtype 4 vendt mot høyre
-👩🏽‍🦽	kvinne i manuell rullestol hudtype 4
-👩🏽‍🦽‍➡	kvinne i manuell rullestol hudtype 4 vendt mot høyre
-👩🏽‍🫯‍👩🏻	kvinnelige brytere hudtype 4 hudtype 1–2
-👩🏽‍🫯‍👩🏼	kvinnelige brytere hudtype 4 hudtype 3
-👩🏽‍🫯‍👩🏾	kvinnelige brytere hudtype 4 hudtype 5
-👩🏽‍🫯‍👩🏿	kvinnelige brytere hudtype 4 hudtype 6
+👩🏽✈	kvinnelig pilot hudtype 4
+👩🏽❤👨🏻	par med hjerte kvinne mann hudtype 4 hudtype 1–2
+👩🏽❤👨🏼	par med hjerte kvinne mann hudtype 4 hudtype 3
+👩🏽❤👨🏽	par med hjerte kvinne mann hudtype 4
+👩🏽❤👨🏾	par med hjerte kvinne mann hudtype 4 hudtype 5
+👩🏽❤👨🏿	par med hjerte kvinne mann hudtype 4 hudtype 6
+👩🏽❤👩🏻	par med hjerte kvinne kvinne hudtype 4 hudtype 1–2
+👩🏽❤👩🏼	par med hjerte kvinne kvinne hudtype 4 hudtype 3
+👩🏽❤👩🏽	par med hjerte kvinne kvinne hudtype 4
+👩🏽❤👩🏾	par med hjerte kvinne kvinne hudtype 4 hudtype 5
+👩🏽❤👩🏿	par med hjerte kvinne kvinne hudtype 4 hudtype 6
+👩🏽❤💋👨🏻	kyss kvinne mann hudtype 4 hudtype 1–2
+👩🏽❤💋👨🏼	kyss kvinne mann hudtype 4 hudtype 3
+👩🏽❤💋👨🏽	kyss kvinne mann hudtype 4
+👩🏽❤💋👨🏾	kyss kvinne mann hudtype 4 hudtype 5
+👩🏽❤💋👨🏿	kyss kvinne mann hudtype 4 hudtype 6
+👩🏽❤💋👩🏻	kyss kvinne kvinne hudtype 4 hudtype 1–2
+👩🏽❤💋👩🏼	kyss kvinne kvinne hudtype 4 hudtype 3
+👩🏽❤💋👩🏽	kyss kvinne kvinne hudtype 4
+👩🏽❤💋👩🏾	kyss kvinne kvinne hudtype 4 hudtype 5
+👩🏽❤💋👩🏿	kyss kvinne kvinne hudtype 4 hudtype 6
+👩🏽⚕	kvinnelig helsearbeider hudtype 4
+👩🏽⚖	kvinnelig dommer hudtype 4
+👩🏽🌾	kvinnelig gårdbruker hudtype 4
+👩🏽🍳	kvinnelig kokk hudtype 4
+👩🏽🍼	kvinne som mater baby hudtype 4
+👩🏽🎓	kvinnelig student hudtype 4
+👩🏽🎤	kvinnelig artist hudtype 4
+👩🏽🎨	kvinnelig kunstner hudtype 4
+👩🏽🏫	kvinnelig lærer hudtype 4
+👩🏽🏭	kvinnelig industriarbeider hudtype 4
+👩🏽🐰👩🏻	kvinner med kaninører hudtype 4 hudtype 1–2
+👩🏽🐰👩🏼	kvinner med kaninører hudtype 4 hudtype 3
+👩🏽🐰👩🏾	kvinner med kaninører hudtype 4 hudtype 5
+👩🏽🐰👩🏿	kvinner med kaninører hudtype 4 hudtype 6
+👩🏽💻	kvinnelig IT-ekspert hudtype 4
+👩🏽💼	kvinnelig kontorarbeider hudtype 4
+👩🏽🔧	kvinnelig mekaniker hudtype 4
+👩🏽🔬	kvinnelig forsker hudtype 4
+👩🏽🚀	kvinnelig astronaut hudtype 4
+👩🏽🚒	kvinnelig brannkonstabel hudtype 4
+👩🏽🤝👨🏻	mann og kvinne som leier hudtype 4 hudtype 1–2
+👩🏽🤝👨🏼	mann og kvinne som leier hudtype 4 hudtype 3
+👩🏽🤝👨🏾	mann og kvinne som leier hudtype 4 hudtype 5
+👩🏽🤝👨🏿	mann og kvinne som leier hudtype 4 hudtype 6
+👩🏽🤝👩🏻	kvinner som leier hudtype 4 hudtype 1–2
+👩🏽🤝👩🏼	kvinner som leier hudtype 4 hudtype 3
+👩🏽🤝👩🏾	kvinner som leier hudtype 4 hudtype 5
+👩🏽🤝👩🏿	kvinner som leier hudtype 4 hudtype 6
+👩🏽🦯	kvinne med blindestokk hudtype 4
+👩🏽🦯➡	kvinne med blindestokk hudtype 4 vendt mot høyre
+👩🏽🦰	kvinne hudtype 4 rødt hår
+👩🏽🦱	kvinne hudtype 4 kruset hår
+👩🏽🦲	kvinne hudtype 4 skallet
+👩🏽🦳	kvinne hudtype 4 grått hår
+👩🏽🦼	kvinne i motorisert rullestol hudtype 4
+👩🏽🦼➡	kvinne i motorisert rullestol hudtype 4 vendt mot høyre
+👩🏽🦽	kvinne i manuell rullestol hudtype 4
+👩🏽🦽➡	kvinne i manuell rullestol hudtype 4 vendt mot høyre
+👩🏽🫯👩🏻	kvinnelige brytere hudtype 4 hudtype 1–2
+👩🏽🫯👩🏼	kvinnelige brytere hudtype 4 hudtype 3
+👩🏽🫯👩🏾	kvinnelige brytere hudtype 4 hudtype 5
+👩🏽🫯👩🏿	kvinnelige brytere hudtype 4 hudtype 6
 👩🏾	kvinne hudtype 5
-👩🏾‍✈	kvinnelig pilot hudtype 5
-👩🏾‍❤‍👨🏻	par med hjerte kvinne mann hudtype 5 hudtype 1–2
-👩🏾‍❤‍👨🏼	par med hjerte kvinne mann hudtype 5 hudtype 3
-👩🏾‍❤‍👨🏽	par med hjerte kvinne mann hudtype 5 hudtype 4
-👩🏾‍❤‍👨🏾	par med hjerte kvinne mann hudtype 5
-👩🏾‍❤‍👨🏿	par med hjerte kvinne mann hudtype 5 hudtype 6
-👩🏾‍❤‍👩🏻	par med hjerte kvinne kvinne hudtype 5 hudtype 1–2
-👩🏾‍❤‍👩🏼	par med hjerte kvinne kvinne hudtype 5 hudtype 3
-👩🏾‍❤‍👩🏽	par med hjerte kvinne kvinne hudtype 5 hudtype 4
-👩🏾‍❤‍👩🏾	par med hjerte kvinne kvinne hudtype 5
-👩🏾‍❤‍👩🏿	par med hjerte kvinne kvinne hudtype 5 hudtype 6
-👩🏾‍❤‍💋‍👨🏻	kyss kvinne mann hudtype 5 hudtype 1–2
-👩🏾‍❤‍💋‍👨🏼	kyss kvinne mann hudtype 5 hudtype 3
-👩🏾‍❤‍💋‍👨🏽	kyss kvinne mann hudtype 5 hudtype 4
-👩🏾‍❤‍💋‍👨🏾	kyss kvinne mann hudtype 5
-👩🏾‍❤‍💋‍👨🏿	kyss kvinne mann hudtype 5 hudtype 6
-👩🏾‍❤‍💋‍👩🏻	kyss kvinne kvinne hudtype 5 hudtype 1–2
-👩🏾‍❤‍💋‍👩🏼	kyss kvinne kvinne hudtype 5 hudtype 3
-👩🏾‍❤‍💋‍👩🏽	kyss kvinne kvinne hudtype 5 hudtype 4
-👩🏾‍❤‍💋‍👩🏾	kyss kvinne kvinne hudtype 5
-👩🏾‍❤‍💋‍👩🏿	kyss kvinne kvinne hudtype 5 hudtype 6
-👩🏾‍⚕	kvinnelig helsearbeider hudtype 5
-👩🏾‍⚖	kvinnelig dommer hudtype 5
-👩🏾‍🌾	kvinnelig gårdbruker hudtype 5
-👩🏾‍🍳	kvinnelig kokk hudtype 5
-👩🏾‍🍼	kvinne som mater baby hudtype 5
-👩🏾‍🎓	kvinnelig student hudtype 5
-👩🏾‍🎤	kvinnelig artist hudtype 5
-👩🏾‍🎨	kvinnelig kunstner hudtype 5
-👩🏾‍🏫	kvinnelig lærer hudtype 5
-👩🏾‍🏭	kvinnelig industriarbeider hudtype 5
-👩🏾‍🐰‍👩🏻	kvinner med kaninører hudtype 5 hudtype 1–2
-👩🏾‍🐰‍👩🏼	kvinner med kaninører hudtype 5 hudtype 3
-👩🏾‍🐰‍👩🏽	kvinner med kaninører hudtype 5 hudtype 4
-👩🏾‍🐰‍👩🏿	kvinner med kaninører hudtype 5 hudtype 6
-👩🏾‍💻	kvinnelig IT-ekspert hudtype 5
-👩🏾‍💼	kvinnelig kontorarbeider hudtype 5
-👩🏾‍🔧	kvinnelig mekaniker hudtype 5
-👩🏾‍🔬	kvinnelig forsker hudtype 5
-👩🏾‍🚀	kvinnelig astronaut hudtype 5
-👩🏾‍🚒	kvinnelig brannkonstabel hudtype 5
-👩🏾‍🤝‍👨🏻	mann og kvinne som leier hudtype 5 hudtype 1–2
-👩🏾‍🤝‍👨🏼	mann og kvinne som leier hudtype 5 hudtype 3
-👩🏾‍🤝‍👨🏽	mann og kvinne som leier hudtype 5 hudtype 4
-👩🏾‍🤝‍👨🏿	mann og kvinne som leier hudtype 5 hudtype 6
-👩🏾‍🤝‍👩🏻	kvinner som leier hudtype 5 hudtype 1–2
-👩🏾‍🤝‍👩🏼	kvinner som leier hudtype 5 hudtype 3
-👩🏾‍🤝‍👩🏽	kvinner som leier hudtype 5 hudtype 4
-👩🏾‍🤝‍👩🏿	kvinner som leier hudtype 5 hudtype 6
-👩🏾‍🦯	kvinne med blindestokk hudtype 5
-👩🏾‍🦯‍➡	kvinne med blindestokk hudtype 5 vendt mot høyre
-👩🏾‍🦰	kvinne hudtype 5 rødt hår
-👩🏾‍🦱	kvinne hudtype 5 kruset hår
-👩🏾‍🦲	kvinne hudtype 5 skallet
-👩🏾‍🦳	kvinne hudtype 5 grått hår
-👩🏾‍🦼	kvinne i motorisert rullestol hudtype 5
-👩🏾‍🦼‍➡	kvinne i motorisert rullestol hudtype 5 vendt mot høyre
-👩🏾‍🦽	kvinne i manuell rullestol hudtype 5
-👩🏾‍🦽‍➡	kvinne i manuell rullestol hudtype 5 vendt mot høyre
-👩🏾‍🫯‍👩🏻	kvinnelige brytere hudtype 5 hudtype 1–2
-👩🏾‍🫯‍👩🏼	kvinnelige brytere hudtype 5 hudtype 3
-👩🏾‍🫯‍👩🏽	kvinnelige brytere hudtype 5 hudtype 4
-👩🏾‍🫯‍👩🏿	kvinnelige brytere hudtype 5 hudtype 6
+👩🏾✈	kvinnelig pilot hudtype 5
+👩🏾❤👨🏻	par med hjerte kvinne mann hudtype 5 hudtype 1–2
+👩🏾❤👨🏼	par med hjerte kvinne mann hudtype 5 hudtype 3
+👩🏾❤👨🏽	par med hjerte kvinne mann hudtype 5 hudtype 4
+👩🏾❤👨🏾	par med hjerte kvinne mann hudtype 5
+👩🏾❤👨🏿	par med hjerte kvinne mann hudtype 5 hudtype 6
+👩🏾❤👩🏻	par med hjerte kvinne kvinne hudtype 5 hudtype 1–2
+👩🏾❤👩🏼	par med hjerte kvinne kvinne hudtype 5 hudtype 3
+👩🏾❤👩🏽	par med hjerte kvinne kvinne hudtype 5 hudtype 4
+👩🏾❤👩🏾	par med hjerte kvinne kvinne hudtype 5
+👩🏾❤👩🏿	par med hjerte kvinne kvinne hudtype 5 hudtype 6
+👩🏾❤💋👨🏻	kyss kvinne mann hudtype 5 hudtype 1–2
+👩🏾❤💋👨🏼	kyss kvinne mann hudtype 5 hudtype 3
+👩🏾❤💋👨🏽	kyss kvinne mann hudtype 5 hudtype 4
+👩🏾❤💋👨🏾	kyss kvinne mann hudtype 5
+👩🏾❤💋👨🏿	kyss kvinne mann hudtype 5 hudtype 6
+👩🏾❤💋👩🏻	kyss kvinne kvinne hudtype 5 hudtype 1–2
+👩🏾❤💋👩🏼	kyss kvinne kvinne hudtype 5 hudtype 3
+👩🏾❤💋👩🏽	kyss kvinne kvinne hudtype 5 hudtype 4
+👩🏾❤💋👩🏾	kyss kvinne kvinne hudtype 5
+👩🏾❤💋👩🏿	kyss kvinne kvinne hudtype 5 hudtype 6
+👩🏾⚕	kvinnelig helsearbeider hudtype 5
+👩🏾⚖	kvinnelig dommer hudtype 5
+👩🏾🌾	kvinnelig gårdbruker hudtype 5
+👩🏾🍳	kvinnelig kokk hudtype 5
+👩🏾🍼	kvinne som mater baby hudtype 5
+👩🏾🎓	kvinnelig student hudtype 5
+👩🏾🎤	kvinnelig artist hudtype 5
+👩🏾🎨	kvinnelig kunstner hudtype 5
+👩🏾🏫	kvinnelig lærer hudtype 5
+👩🏾🏭	kvinnelig industriarbeider hudtype 5
+👩🏾🐰👩🏻	kvinner med kaninører hudtype 5 hudtype 1–2
+👩🏾🐰👩🏼	kvinner med kaninører hudtype 5 hudtype 3
+👩🏾🐰👩🏽	kvinner med kaninører hudtype 5 hudtype 4
+👩🏾🐰👩🏿	kvinner med kaninører hudtype 5 hudtype 6
+👩🏾💻	kvinnelig IT-ekspert hudtype 5
+👩🏾💼	kvinnelig kontorarbeider hudtype 5
+👩🏾🔧	kvinnelig mekaniker hudtype 5
+👩🏾🔬	kvinnelig forsker hudtype 5
+👩🏾🚀	kvinnelig astronaut hudtype 5
+👩🏾🚒	kvinnelig brannkonstabel hudtype 5
+👩🏾🤝👨🏻	mann og kvinne som leier hudtype 5 hudtype 1–2
+👩🏾🤝👨🏼	mann og kvinne som leier hudtype 5 hudtype 3
+👩🏾🤝👨🏽	mann og kvinne som leier hudtype 5 hudtype 4
+👩🏾🤝👨🏿	mann og kvinne som leier hudtype 5 hudtype 6
+👩🏾🤝👩🏻	kvinner som leier hudtype 5 hudtype 1–2
+👩🏾🤝👩🏼	kvinner som leier hudtype 5 hudtype 3
+👩🏾🤝👩🏽	kvinner som leier hudtype 5 hudtype 4
+👩🏾🤝👩🏿	kvinner som leier hudtype 5 hudtype 6
+👩🏾🦯	kvinne med blindestokk hudtype 5
+👩🏾🦯➡	kvinne med blindestokk hudtype 5 vendt mot høyre
+👩🏾🦰	kvinne hudtype 5 rødt hår
+👩🏾🦱	kvinne hudtype 5 kruset hår
+👩🏾🦲	kvinne hudtype 5 skallet
+👩🏾🦳	kvinne hudtype 5 grått hår
+👩🏾🦼	kvinne i motorisert rullestol hudtype 5
+👩🏾🦼➡	kvinne i motorisert rullestol hudtype 5 vendt mot høyre
+👩🏾🦽	kvinne i manuell rullestol hudtype 5
+👩🏾🦽➡	kvinne i manuell rullestol hudtype 5 vendt mot høyre
+👩🏾🫯👩🏻	kvinnelige brytere hudtype 5 hudtype 1–2
+👩🏾🫯👩🏼	kvinnelige brytere hudtype 5 hudtype 3
+👩🏾🫯👩🏽	kvinnelige brytere hudtype 5 hudtype 4
+👩🏾🫯👩🏿	kvinnelige brytere hudtype 5 hudtype 6
 👩🏿	kvinne hudtype 6
-👩🏿‍✈	kvinnelig pilot hudtype 6
-👩🏿‍❤‍👨🏻	par med hjerte kvinne mann hudtype 6 hudtype 1–2
-👩🏿‍❤‍👨🏼	par med hjerte kvinne mann hudtype 6 hudtype 3
-👩🏿‍❤‍👨🏽	par med hjerte kvinne mann hudtype 6 hudtype 4
-👩🏿‍❤‍👨🏾	par med hjerte kvinne mann hudtype 6 hudtype 5
-👩🏿‍❤‍👨🏿	par med hjerte kvinne mann hudtype 6
-👩🏿‍❤‍👩🏻	par med hjerte kvinne kvinne hudtype 6 hudtype 1–2
-👩🏿‍❤‍👩🏼	par med hjerte kvinne kvinne hudtype 6 hudtype 3
-👩🏿‍❤‍👩🏽	par med hjerte kvinne kvinne hudtype 6 hudtype 4
-👩🏿‍❤‍👩🏾	par med hjerte kvinne kvinne hudtype 6 hudtype 5
-👩🏿‍❤‍👩🏿	par med hjerte kvinne kvinne hudtype 6
-👩🏿‍❤‍💋‍👨🏻	kyss kvinne mann hudtype 6 hudtype 1–2
-👩🏿‍❤‍💋‍👨🏼	kyss kvinne mann hudtype 6 hudtype 3
-👩🏿‍❤‍💋‍👨🏽	kyss kvinne mann hudtype 6 hudtype 4
-👩🏿‍❤‍💋‍👨🏾	kyss kvinne mann hudtype 6 hudtype 5
-👩🏿‍❤‍💋‍👨🏿	kyss kvinne mann hudtype 6
-👩🏿‍❤‍💋‍👩🏻	kyss kvinne kvinne hudtype 6 hudtype 1–2
-👩🏿‍❤‍💋‍👩🏼	kyss kvinne kvinne hudtype 6 hudtype 3
-👩🏿‍❤‍💋‍👩🏽	kyss kvinne kvinne hudtype 6 hudtype 4
-👩🏿‍❤‍💋‍👩🏾	kyss kvinne kvinne hudtype 6 hudtype 5
-👩🏿‍❤‍💋‍👩🏿	kyss kvinne kvinne hudtype 6
-👩🏿‍⚕	kvinnelig helsearbeider hudtype 6
-👩🏿‍⚖	kvinnelig dommer hudtype 6
-👩🏿‍🌾	kvinnelig gårdbruker hudtype 6
-👩🏿‍🍳	kvinnelig kokk hudtype 6
-👩🏿‍🍼	kvinne som mater baby hudtype 6
-👩🏿‍🎓	kvinnelig student hudtype 6
-👩🏿‍🎤	kvinnelig artist hudtype 6
-👩🏿‍🎨	kvinnelig kunstner hudtype 6
-👩🏿‍🏫	kvinnelig lærer hudtype 6
-👩🏿‍🏭	kvinnelig industriarbeider hudtype 6
-👩🏿‍🐰‍👩🏻	kvinner med kaninører hudtype 6 hudtype 1–2
-👩🏿‍🐰‍👩🏼	kvinner med kaninører hudtype 6 hudtype 3
-👩🏿‍🐰‍👩🏽	kvinner med kaninører hudtype 6 hudtype 4
-👩🏿‍🐰‍👩🏾	kvinner med kaninører hudtype 6 hudtype 5
-👩🏿‍💻	kvinnelig IT-ekspert hudtype 6
-👩🏿‍💼	kvinnelig kontorarbeider hudtype 6
-👩🏿‍🔧	kvinnelig mekaniker hudtype 6
-👩🏿‍🔬	kvinnelig forsker hudtype 6
-👩🏿‍🚀	kvinnelig astronaut hudtype 6
-👩🏿‍🚒	kvinnelig brannkonstabel hudtype 6
-👩🏿‍🤝‍👨🏻	mann og kvinne som leier hudtype 6 hudtype 1–2
-👩🏿‍🤝‍👨🏼	mann og kvinne som leier hudtype 6 hudtype 3
-👩🏿‍🤝‍👨🏽	mann og kvinne som leier hudtype 6 hudtype 4
-👩🏿‍🤝‍👨🏾	mann og kvinne som leier hudtype 6 hudtype 5
-👩🏿‍🤝‍👩🏻	kvinner som leier hudtype 6 hudtype 1–2
-👩🏿‍🤝‍👩🏼	kvinner som leier hudtype 6 hudtype 3
-👩🏿‍🤝‍👩🏽	kvinner som leier hudtype 6 hudtype 4
-👩🏿‍🤝‍👩🏾	kvinner som leier hudtype 6 hudtype 5
-👩🏿‍🦯	kvinne med blindestokk hudtype 6
-👩🏿‍🦯‍➡	kvinne med blindestokk hudtype 6 vendt mot høyre
-👩🏿‍🦰	kvinne hudtype 6 rødt hår
-👩🏿‍🦱	kvinne hudtype 6 kruset hår
-👩🏿‍🦲	kvinne hudtype 6 skallet
-👩🏿‍🦳	kvinne hudtype 6 grått hår
-👩🏿‍🦼	kvinne i motorisert rullestol hudtype 6
-👩🏿‍🦼‍➡	kvinne i motorisert rullestol hudtype 6 vendt mot høyre
-👩🏿‍🦽	kvinne i manuell rullestol hudtype 6
-👩🏿‍🦽‍➡	kvinne i manuell rullestol hudtype 6 vendt mot høyre
-👩🏿‍🫯‍👩🏻	kvinnelige brytere hudtype 6 hudtype 1–2
-👩🏿‍🫯‍👩🏼	kvinnelige brytere hudtype 6 hudtype 3
-👩🏿‍🫯‍👩🏽	kvinnelige brytere hudtype 6 hudtype 4
-👩🏿‍🫯‍👩🏾	kvinnelige brytere hudtype 6 hudtype 5
-👩‍👦	familie kvinne gutt
-👩‍👦‍👦	familie kvinne gutt gutt
-👩‍👧	familie kvinne jente
-👩‍👧‍👦	familie kvinne jente gutt
-👩‍👧‍👧	familie kvinne jente jente
-👩‍👩‍👦	familie kvinne kvinne gutt
-👩‍👩‍👦‍👦	familie kvinne kvinne gutt gutt
-👩‍👩‍👧	familie kvinne kvinne jente
-👩‍👩‍👧‍👦	familie kvinne kvinne jente gutt
-👩‍👩‍👧‍👧	familie kvinne kvinne jente jente
-👩‍💻	kvinnelig IT-ekspert
-👩‍💼	kvinnelig kontorarbeider
-👩‍🔧	kvinnelig mekaniker
-👩‍🔬	kvinnelig forsker
-👩‍🚀	kvinnelig astronaut
-👩‍🚒	kvinnelig brannkonstabel
-👩‍🦯	kvinne med blindestokk
-👩‍🦯‍➡	kvinne med blindestokk vendt mot høyre
-👩‍🦰	kvinne rødt hår
-👩‍🦱	kvinne kruset hår
-👩‍🦲	kvinne skallet
-👩‍🦳	kvinne grått hår
-👩‍🦼	kvinne i motorisert rullestol
-👩‍🦼‍➡	kvinne i motorisert rullestol vendt mot høyre
-👩‍🦽	kvinne i manuell rullestol
-👩‍🦽‍➡	kvinne i manuell rullestol vendt mot høyre
+👩🏿✈	kvinnelig pilot hudtype 6
+👩🏿❤👨🏻	par med hjerte kvinne mann hudtype 6 hudtype 1–2
+👩🏿❤👨🏼	par med hjerte kvinne mann hudtype 6 hudtype 3
+👩🏿❤👨🏽	par med hjerte kvinne mann hudtype 6 hudtype 4
+👩🏿❤👨🏾	par med hjerte kvinne mann hudtype 6 hudtype 5
+👩🏿❤👨🏿	par med hjerte kvinne mann hudtype 6
+👩🏿❤👩🏻	par med hjerte kvinne kvinne hudtype 6 hudtype 1–2
+👩🏿❤👩🏼	par med hjerte kvinne kvinne hudtype 6 hudtype 3
+👩🏿❤👩🏽	par med hjerte kvinne kvinne hudtype 6 hudtype 4
+👩🏿❤👩🏾	par med hjerte kvinne kvinne hudtype 6 hudtype 5
+👩🏿❤👩🏿	par med hjerte kvinne kvinne hudtype 6
+👩🏿❤💋👨🏻	kyss kvinne mann hudtype 6 hudtype 1–2
+👩🏿❤💋👨🏼	kyss kvinne mann hudtype 6 hudtype 3
+👩🏿❤💋👨🏽	kyss kvinne mann hudtype 6 hudtype 4
+👩🏿❤💋👨🏾	kyss kvinne mann hudtype 6 hudtype 5
+👩🏿❤💋👨🏿	kyss kvinne mann hudtype 6
+👩🏿❤💋👩🏻	kyss kvinne kvinne hudtype 6 hudtype 1–2
+👩🏿❤💋👩🏼	kyss kvinne kvinne hudtype 6 hudtype 3
+👩🏿❤💋👩🏽	kyss kvinne kvinne hudtype 6 hudtype 4
+👩🏿❤💋👩🏾	kyss kvinne kvinne hudtype 6 hudtype 5
+👩🏿❤💋👩🏿	kyss kvinne kvinne hudtype 6
+👩🏿⚕	kvinnelig helsearbeider hudtype 6
+👩🏿⚖	kvinnelig dommer hudtype 6
+👩🏿🌾	kvinnelig gårdbruker hudtype 6
+👩🏿🍳	kvinnelig kokk hudtype 6
+👩🏿🍼	kvinne som mater baby hudtype 6
+👩🏿🎓	kvinnelig student hudtype 6
+👩🏿🎤	kvinnelig artist hudtype 6
+👩🏿🎨	kvinnelig kunstner hudtype 6
+👩🏿🏫	kvinnelig lærer hudtype 6
+👩🏿🏭	kvinnelig industriarbeider hudtype 6
+👩🏿🐰👩🏻	kvinner med kaninører hudtype 6 hudtype 1–2
+👩🏿🐰👩🏼	kvinner med kaninører hudtype 6 hudtype 3
+👩🏿🐰👩🏽	kvinner med kaninører hudtype 6 hudtype 4
+👩🏿🐰👩🏾	kvinner med kaninører hudtype 6 hudtype 5
+👩🏿💻	kvinnelig IT-ekspert hudtype 6
+👩🏿💼	kvinnelig kontorarbeider hudtype 6
+👩🏿🔧	kvinnelig mekaniker hudtype 6
+👩🏿🔬	kvinnelig forsker hudtype 6
+👩🏿🚀	kvinnelig astronaut hudtype 6
+👩🏿🚒	kvinnelig brannkonstabel hudtype 6
+👩🏿🤝👨🏻	mann og kvinne som leier hudtype 6 hudtype 1–2
+👩🏿🤝👨🏼	mann og kvinne som leier hudtype 6 hudtype 3
+👩🏿🤝👨🏽	mann og kvinne som leier hudtype 6 hudtype 4
+👩🏿🤝👨🏾	mann og kvinne som leier hudtype 6 hudtype 5
+👩🏿🤝👩🏻	kvinner som leier hudtype 6 hudtype 1–2
+👩🏿🤝👩🏼	kvinner som leier hudtype 6 hudtype 3
+👩🏿🤝👩🏽	kvinner som leier hudtype 6 hudtype 4
+👩🏿🤝👩🏾	kvinner som leier hudtype 6 hudtype 5
+👩🏿🦯	kvinne med blindestokk hudtype 6
+👩🏿🦯➡	kvinne med blindestokk hudtype 6 vendt mot høyre
+👩🏿🦰	kvinne hudtype 6 rødt hår
+👩🏿🦱	kvinne hudtype 6 kruset hår
+👩🏿🦲	kvinne hudtype 6 skallet
+👩🏿🦳	kvinne hudtype 6 grått hår
+👩🏿🦼	kvinne i motorisert rullestol hudtype 6
+👩🏿🦼➡	kvinne i motorisert rullestol hudtype 6 vendt mot høyre
+👩🏿🦽	kvinne i manuell rullestol hudtype 6
+👩🏿🦽➡	kvinne i manuell rullestol hudtype 6 vendt mot høyre
+👩🏿🫯👩🏻	kvinnelige brytere hudtype 6 hudtype 1–2
+👩🏿🫯👩🏼	kvinnelige brytere hudtype 6 hudtype 3
+👩🏿🫯👩🏽	kvinnelige brytere hudtype 6 hudtype 4
+👩🏿🫯👩🏾	kvinnelige brytere hudtype 6 hudtype 5
+👩👦	familie kvinne gutt
+👩👦👦	familie kvinne gutt gutt
+👩👧	familie kvinne jente
+👩👧👦	familie kvinne jente gutt
+👩👧👧	familie kvinne jente jente
+👩👩👦	familie kvinne kvinne gutt
+👩👩👦👦	familie kvinne kvinne gutt gutt
+👩👩👧	familie kvinne kvinne jente
+👩👩👧👦	familie kvinne kvinne jente gutt
+👩👩👧👧	familie kvinne kvinne jente jente
+👩💻	kvinnelig IT-ekspert
+👩💼	kvinnelig kontorarbeider
+👩🔧	kvinnelig mekaniker
+👩🔬	kvinnelig forsker
+👩🚀	kvinnelig astronaut
+👩🚒	kvinnelig brannkonstabel
+👩🦯	kvinne med blindestokk
+👩🦯➡	kvinne med blindestokk vendt mot høyre
+👩🦰	kvinne rødt hår
+👩🦱	kvinne kruset hår
+👩🦲	kvinne skallet
+👩🦳	kvinne grått hår
+👩🦼	kvinne i motorisert rullestol
+👩🦼➡	kvinne i motorisert rullestol vendt mot høyre
+👩🦽	kvinne i manuell rullestol
+👩🦽➡	kvinne i manuell rullestol vendt mot høyre
 👪	familie
 👫	mann og kvinne som leier
 👫🏻	mann og kvinne som leier hudtype 1–2
@@ -2007,77 +2008,77 @@ $textwords
 👭🏾	kvinner som leier hudtype 5
 👭🏿	kvinner som leier hudtype 6
 👮	politibetjent
-👮‍♀	kvinnelig politibetjent
-👮‍♂	mannlig politibetjent
+👮♀	kvinnelig politibetjent
+👮♂	mannlig politibetjent
 👮🏻	politibetjent hudtype 1–2
-👮🏻‍♀	kvinnelig politibetjent hudtype 1–2
-👮🏻‍♂	mannlig politibetjent hudtype 1–2
+👮🏻♀	kvinnelig politibetjent hudtype 1–2
+👮🏻♂	mannlig politibetjent hudtype 1–2
 👮🏼	politibetjent hudtype 3
-👮🏼‍♀	kvinnelig politibetjent hudtype 3
-👮🏼‍♂	mannlig politibetjent hudtype 3
+👮🏼♀	kvinnelig politibetjent hudtype 3
+👮🏼♂	mannlig politibetjent hudtype 3
 👮🏽	politibetjent hudtype 4
-👮🏽‍♀	kvinnelig politibetjent hudtype 4
-👮🏽‍♂	mannlig politibetjent hudtype 4
+👮🏽♀	kvinnelig politibetjent hudtype 4
+👮🏽♂	mannlig politibetjent hudtype 4
 👮🏾	politibetjent hudtype 5
-👮🏾‍♀	kvinnelig politibetjent hudtype 5
-👮🏾‍♂	mannlig politibetjent hudtype 5
+👮🏾♀	kvinnelig politibetjent hudtype 5
+👮🏾♂	mannlig politibetjent hudtype 5
 👮🏿	politibetjent hudtype 6
-👮🏿‍♀	kvinnelig politibetjent hudtype 6
-👮🏿‍♂	mannlig politibetjent hudtype 6
+👮🏿♀	kvinnelig politibetjent hudtype 6
+👮🏿♂	mannlig politibetjent hudtype 6
 👯	personer med kaninører
-👯‍♀	kvinner med kaninører
-👯‍♂	menn med kaninører
+👯♀	kvinner med kaninører
+👯♂	menn med kaninører
 👯🏻	personer med kaninører hudtype 1–2
-👯🏻‍♀	kvinner med kaninører hudtype 1–2
-👯🏻‍♂	menn med kaninører hudtype 1–2
+👯🏻♀	kvinner med kaninører hudtype 1–2
+👯🏻♂	menn med kaninører hudtype 1–2
 👯🏼	personer med kaninører hudtype 3
-👯🏼‍♀	kvinner med kaninører hudtype 3
-👯🏼‍♂	menn med kaninører hudtype 3
+👯🏼♀	kvinner med kaninører hudtype 3
+👯🏼♂	menn med kaninører hudtype 3
 👯🏽	personer med kaninører hudtype 4
-👯🏽‍♀	kvinner med kaninører hudtype 4
-👯🏽‍♂	menn med kaninører hudtype 4
+👯🏽♀	kvinner med kaninører hudtype 4
+👯🏽♂	menn med kaninører hudtype 4
 👯🏾	personer med kaninører hudtype 5
-👯🏾‍♀	kvinner med kaninører hudtype 5
-👯🏾‍♂	menn med kaninører hudtype 5
+👯🏾♀	kvinner med kaninører hudtype 5
+👯🏾♂	menn med kaninører hudtype 5
 👯🏿	personer med kaninører hudtype 6
-👯🏿‍♀	kvinner med kaninører hudtype 6
-👯🏿‍♂	menn med kaninører hudtype 6
+👯🏿♀	kvinner med kaninører hudtype 6
+👯🏿♂	menn med kaninører hudtype 6
 👰	person med slør
-👰‍♀	kvinne med slør
-👰‍♂	mann med slør
+👰♀	kvinne med slør
+👰♂	mann med slør
 👰🏻	person med slør hudtype 1–2
-👰🏻‍♀	kvinne med slør hudtype 1–2
-👰🏻‍♂	mann med slør hudtype 1–2
+👰🏻♀	kvinne med slør hudtype 1–2
+👰🏻♂	mann med slør hudtype 1–2
 👰🏼	person med slør hudtype 3
-👰🏼‍♀	kvinne med slør hudtype 3
-👰🏼‍♂	mann med slør hudtype 3
+👰🏼♀	kvinne med slør hudtype 3
+👰🏼♂	mann med slør hudtype 3
 👰🏽	person med slør hudtype 4
-👰🏽‍♀	kvinne med slør hudtype 4
-👰🏽‍♂	mann med slør hudtype 4
+👰🏽♀	kvinne med slør hudtype 4
+👰🏽♂	mann med slør hudtype 4
 👰🏾	person med slør hudtype 5
-👰🏾‍♀	kvinne med slør hudtype 5
-👰🏾‍♂	mann med slør hudtype 5
+👰🏾♀	kvinne med slør hudtype 5
+👰🏾♂	mann med slør hudtype 5
 👰🏿	person med slør hudtype 6
-👰🏿‍♀	kvinne med slør hudtype 6
-👰🏿‍♂	mann med slør hudtype 6
+👰🏿♀	kvinne med slør hudtype 6
+👰🏿♂	mann med slør hudtype 6
 👱	Person blond
-👱‍♀	kvinne blond
-👱‍♂	mann blond
+👱♀	kvinne blond
+👱♂	mann blond
 👱🏻	Person hudtype 1–2 blond
-👱🏻‍♀	kvinne hudtype 1–2 blond
-👱🏻‍♂	mann hudtype 1–2 blond
+👱🏻♀	kvinne hudtype 1–2 blond
+👱🏻♂	mann hudtype 1–2 blond
 👱🏼	Person hudtype 3 blond
-👱🏼‍♀	kvinne hudtype 3 blond
-👱🏼‍♂	mann hudtype 3 blond
+👱🏼♀	kvinne hudtype 3 blond
+👱🏼♂	mann hudtype 3 blond
 👱🏽	Person hudtype 4 blond
-👱🏽‍♀	kvinne hudtype 4 blond
-👱🏽‍♂	mann hudtype 4 blond
+👱🏽♀	kvinne hudtype 4 blond
+👱🏽♂	mann hudtype 4 blond
 👱🏾	Person hudtype 5 blond
-👱🏾‍♀	kvinne hudtype 5 blond
-👱🏾‍♂	mann hudtype 5 blond
+👱🏾♀	kvinne hudtype 5 blond
+👱🏾♂	mann hudtype 5 blond
 👱🏿	Person hudtype 6 blond
-👱🏿‍♀	kvinne hudtype 6 blond
-👱🏿‍♂	mann hudtype 6 blond
+👱🏿♀	kvinne hudtype 6 blond
+👱🏿♂	mann hudtype 6 blond
 👲	mann med kinesisk lue
 👲🏻	mann med kinesisk lue hudtype 1–2
 👲🏼	mann med kinesisk lue hudtype 3
@@ -2085,23 +2086,23 @@ $textwords
 👲🏾	mann med kinesisk lue hudtype 5
 👲🏿	mann med kinesisk lue hudtype 6
 👳	turbankledd person
-👳‍♀	turbankledd kvinne
-👳‍♂	turbankledd mann
+👳♀	turbankledd kvinne
+👳♂	turbankledd mann
 👳🏻	turbankledd person hudtype 1–2
-👳🏻‍♀	turbankledd kvinne hudtype 1–2
-👳🏻‍♂	turbankledd mann hudtype 1–2
+👳🏻♀	turbankledd kvinne hudtype 1–2
+👳🏻♂	turbankledd mann hudtype 1–2
 👳🏼	turbankledd person hudtype 3
-👳🏼‍♀	turbankledd kvinne hudtype 3
-👳🏼‍♂	turbankledd mann hudtype 3
+👳🏼♀	turbankledd kvinne hudtype 3
+👳🏼♂	turbankledd mann hudtype 3
 👳🏽	turbankledd person hudtype 4
-👳🏽‍♀	turbankledd kvinne hudtype 4
-👳🏽‍♂	turbankledd mann hudtype 4
+👳🏽♀	turbankledd kvinne hudtype 4
+👳🏽♂	turbankledd mann hudtype 4
 👳🏾	turbankledd person hudtype 5
-👳🏾‍♀	turbankledd kvinne hudtype 5
-👳🏾‍♂	turbankledd mann hudtype 5
+👳🏾♀	turbankledd kvinne hudtype 5
+👳🏾♂	turbankledd mann hudtype 5
 👳🏿	turbankledd person hudtype 6
-👳🏿‍♀	turbankledd kvinne hudtype 6
-👳🏿‍♂	turbankledd mann hudtype 6
+👳🏿♀	turbankledd kvinne hudtype 6
+👳🏿♂	turbankledd mann hudtype 6
 👴	eldre mann
 👴🏻	eldre mann hudtype 1–2
 👴🏼	eldre mann hudtype 3
@@ -2121,23 +2122,23 @@ $textwords
 👶🏾	baby hudtype 5
 👶🏿	baby hudtype 6
 👷	anleggsarbeider
-👷‍♀	kvinnelig anleggsarbeider
-👷‍♂	mannlig anleggsarbeider
+👷♀	kvinnelig anleggsarbeider
+👷♂	mannlig anleggsarbeider
 👷🏻	anleggsarbeider hudtype 1–2
-👷🏻‍♀	kvinnelig anleggsarbeider hudtype 1–2
-👷🏻‍♂	mannlig anleggsarbeider hudtype 1–2
+👷🏻♀	kvinnelig anleggsarbeider hudtype 1–2
+👷🏻♂	mannlig anleggsarbeider hudtype 1–2
 👷🏼	anleggsarbeider hudtype 3
-👷🏼‍♀	kvinnelig anleggsarbeider hudtype 3
-👷🏼‍♂	mannlig anleggsarbeider hudtype 3
+👷🏼♀	kvinnelig anleggsarbeider hudtype 3
+👷🏼♂	mannlig anleggsarbeider hudtype 3
 👷🏽	anleggsarbeider hudtype 4
-👷🏽‍♀	kvinnelig anleggsarbeider hudtype 4
-👷🏽‍♂	mannlig anleggsarbeider hudtype 4
+👷🏽♀	kvinnelig anleggsarbeider hudtype 4
+👷🏽♂	mannlig anleggsarbeider hudtype 4
 👷🏾	anleggsarbeider hudtype 5
-👷🏾‍♀	kvinnelig anleggsarbeider hudtype 5
-👷🏾‍♂	mannlig anleggsarbeider hudtype 5
+👷🏾♀	kvinnelig anleggsarbeider hudtype 5
+👷🏾♂	mannlig anleggsarbeider hudtype 5
 👷🏿	anleggsarbeider hudtype 6
-👷🏿‍♀	kvinnelig anleggsarbeider hudtype 6
-👷🏿‍♂	mannlig anleggsarbeider hudtype 6
+👷🏿♀	kvinnelig anleggsarbeider hudtype 6
+👷🏿♂	mannlig anleggsarbeider hudtype 6
 👸	prinsesse
 👸🏻	prinsesse hudtype 1–2
 👸🏼	prinsesse hudtype 3
@@ -2158,41 +2159,41 @@ $textwords
 👿	sint djevel
 💀	hodeskalle
 💁	hjelpende person
-💁‍♀	hjelpende kvinne
-💁‍♂	hjelpende mann
+💁♀	hjelpende kvinne
+💁♂	hjelpende mann
 💁🏻	hjelpende person hudtype 1–2
-💁🏻‍♀	hjelpende kvinne hudtype 1–2
-💁🏻‍♂	hjelpende mann hudtype 1–2
+💁🏻♀	hjelpende kvinne hudtype 1–2
+💁🏻♂	hjelpende mann hudtype 1–2
 💁🏼	hjelpende person hudtype 3
-💁🏼‍♀	hjelpende kvinne hudtype 3
-💁🏼‍♂	hjelpende mann hudtype 3
+💁🏼♀	hjelpende kvinne hudtype 3
+💁🏼♂	hjelpende mann hudtype 3
 💁🏽	hjelpende person hudtype 4
-💁🏽‍♀	hjelpende kvinne hudtype 4
-💁🏽‍♂	hjelpende mann hudtype 4
+💁🏽♀	hjelpende kvinne hudtype 4
+💁🏽♂	hjelpende mann hudtype 4
 💁🏾	hjelpende person hudtype 5
-💁🏾‍♀	hjelpende kvinne hudtype 5
-💁🏾‍♂	hjelpende mann hudtype 5
+💁🏾♀	hjelpende kvinne hudtype 5
+💁🏾♂	hjelpende mann hudtype 5
 💁🏿	hjelpende person hudtype 6
-💁🏿‍♀	hjelpende kvinne hudtype 6
-💁🏿‍♂	hjelpende mann hudtype 6
+💁🏿♀	hjelpende kvinne hudtype 6
+💁🏿♂	hjelpende mann hudtype 6
 💂	gardist
-💂‍♀	kvinnelig gardist
-💂‍♂	mannlig gardist
+💂♀	kvinnelig gardist
+💂♂	mannlig gardist
 💂🏻	gardist hudtype 1–2
-💂🏻‍♀	kvinnelig gardist hudtype 1–2
-💂🏻‍♂	mannlig gardist hudtype 1–2
+💂🏻♀	kvinnelig gardist hudtype 1–2
+💂🏻♂	mannlig gardist hudtype 1–2
 💂🏼	gardist hudtype 3
-💂🏼‍♀	kvinnelig gardist hudtype 3
-💂🏼‍♂	mannlig gardist hudtype 3
+💂🏼♀	kvinnelig gardist hudtype 3
+💂🏼♂	mannlig gardist hudtype 3
 💂🏽	gardist hudtype 4
-💂🏽‍♀	kvinnelig gardist hudtype 4
-💂🏽‍♂	mannlig gardist hudtype 4
+💂🏽♀	kvinnelig gardist hudtype 4
+💂🏽♂	mannlig gardist hudtype 4
 💂🏾	gardist hudtype 5
-💂🏾‍♀	kvinnelig gardist hudtype 5
-💂🏾‍♂	mannlig gardist hudtype 5
+💂🏾♀	kvinnelig gardist hudtype 5
+💂🏾♂	mannlig gardist hudtype 5
 💂🏿	gardist hudtype 6
-💂🏿‍♀	kvinnelig gardist hudtype 6
-💂🏿‍♂	mannlig gardist hudtype 6
+💂🏿♀	kvinnelig gardist hudtype 6
+💂🏿♂	mannlig gardist hudtype 6
 💃	dansende kvinne
 💃🏻	dansende kvinne hudtype 1–2
 💃🏼	dansende kvinne hudtype 3
@@ -2207,41 +2208,41 @@ $textwords
 💅🏾	neglelakk hudtype 5
 💅🏿	neglelakk hudtype 6
 💆	ansiktsmassasje
-💆‍♀	kvinne som får ansiktsmassasje
-💆‍♂	mann som får ansiktsmassasje
+💆♀	kvinne som får ansiktsmassasje
+💆♂	mann som får ansiktsmassasje
 💆🏻	ansiktsmassasje hudtype 1–2
-💆🏻‍♀	kvinne som får ansiktsmassasje hudtype 1–2
-💆🏻‍♂	mann som får ansiktsmassasje hudtype 1–2
+💆🏻♀	kvinne som får ansiktsmassasje hudtype 1–2
+💆🏻♂	mann som får ansiktsmassasje hudtype 1–2
 💆🏼	ansiktsmassasje hudtype 3
-💆🏼‍♀	kvinne som får ansiktsmassasje hudtype 3
-💆🏼‍♂	mann som får ansiktsmassasje hudtype 3
+💆🏼♀	kvinne som får ansiktsmassasje hudtype 3
+💆🏼♂	mann som får ansiktsmassasje hudtype 3
 💆🏽	ansiktsmassasje hudtype 4
-💆🏽‍♀	kvinne som får ansiktsmassasje hudtype 4
-💆🏽‍♂	mann som får ansiktsmassasje hudtype 4
+💆🏽♀	kvinne som får ansiktsmassasje hudtype 4
+💆🏽♂	mann som får ansiktsmassasje hudtype 4
 💆🏾	ansiktsmassasje hudtype 5
-💆🏾‍♀	kvinne som får ansiktsmassasje hudtype 5
-💆🏾‍♂	mann som får ansiktsmassasje hudtype 5
+💆🏾♀	kvinne som får ansiktsmassasje hudtype 5
+💆🏾♂	mann som får ansiktsmassasje hudtype 5
 💆🏿	ansiktsmassasje hudtype 6
-💆🏿‍♀	kvinne som får ansiktsmassasje hudtype 6
-💆🏿‍♂	mann som får ansiktsmassasje hudtype 6
+💆🏿♀	kvinne som får ansiktsmassasje hudtype 6
+💆🏿♂	mann som får ansiktsmassasje hudtype 6
 💇	hårklipp
-💇‍♀	kvinne som får hårklipp
-💇‍♂	mann som får hårklipp
+💇♀	kvinne som får hårklipp
+💇♂	mann som får hårklipp
 💇🏻	hårklipp hudtype 1–2
-💇🏻‍♀	kvinne som får hårklipp hudtype 1–2
-💇🏻‍♂	mann som får hårklipp hudtype 1–2
+💇🏻♀	kvinne som får hårklipp hudtype 1–2
+💇🏻♂	mann som får hårklipp hudtype 1–2
 💇🏼	hårklipp hudtype 3
-💇🏼‍♀	kvinne som får hårklipp hudtype 3
-💇🏼‍♂	mann som får hårklipp hudtype 3
+💇🏼♀	kvinne som får hårklipp hudtype 3
+💇🏼♂	mann som får hårklipp hudtype 3
 💇🏽	hårklipp hudtype 4
-💇🏽‍♀	kvinne som får hårklipp hudtype 4
-💇🏽‍♂	mann som får hårklipp hudtype 4
+💇🏽♀	kvinne som får hårklipp hudtype 4
+💇🏽♂	mann som får hårklipp hudtype 4
 💇🏾	hårklipp hudtype 5
-💇🏾‍♀	kvinne som får hårklipp hudtype 5
-💇🏾‍♂	mann som får hårklipp hudtype 5
+💇🏾♀	kvinne som får hårklipp hudtype 5
+💇🏾♂	mann som får hårklipp hudtype 5
 💇🏿	hårklipp hudtype 6
-💇🏿‍♀	kvinne som får hårklipp hudtype 6
-💇🏿‍♂	mann som får hårklipp hudtype 6
+💇🏿♀	kvinne som får hårklipp hudtype 6
+💇🏿♂	mann som får hårklipp hudtype 6
 💈	barberskilt
 💉	sprøyte
 💊	pille
@@ -2478,23 +2479,23 @@ $textwords
 🕴🏾	svevende mann i dress hudtype 5
 🕴🏿	svevende mann i dress hudtype 6
 🕵	detektiv
-🕵‍♀	kvinnelig detektiv
-🕵‍♂	mannlig detektiv
+🕵♀	kvinnelig detektiv
+🕵♂	mannlig detektiv
 🕵🏻	detektiv hudtype 1–2
-🕵🏻‍♀	kvinnelig detektiv hudtype 1–2
-🕵🏻‍♂	mannlig detektiv hudtype 1–2
+🕵🏻♀	kvinnelig detektiv hudtype 1–2
+🕵🏻♂	mannlig detektiv hudtype 1–2
 🕵🏼	detektiv hudtype 3
-🕵🏼‍♀	kvinnelig detektiv hudtype 3
-🕵🏼‍♂	mannlig detektiv hudtype 3
+🕵🏼♀	kvinnelig detektiv hudtype 3
+🕵🏼♂	mannlig detektiv hudtype 3
 🕵🏽	detektiv hudtype 4
-🕵🏽‍♀	kvinnelig detektiv hudtype 4
-🕵🏽‍♂	mannlig detektiv hudtype 4
+🕵🏽♀	kvinnelig detektiv hudtype 4
+🕵🏽♂	mannlig detektiv hudtype 4
 🕵🏾	detektiv hudtype 5
-🕵🏾‍♀	kvinnelig detektiv hudtype 5
-🕵🏾‍♂	mannlig detektiv hudtype 5
+🕵🏾♀	kvinnelig detektiv hudtype 5
+🕵🏾♂	mannlig detektiv hudtype 5
 🕵🏿	detektiv hudtype 6
-🕵🏿‍♀	kvinnelig detektiv hudtype 6
-🕵🏿‍♂	mannlig detektiv hudtype 6
+🕵🏿♀	kvinnelig detektiv hudtype 6
+🕵🏿♂	mannlig detektiv hudtype 6
 🕶	solbriller
 🕷	edderkopp
 🕸	spindelvev
@@ -2601,7 +2602,7 @@ $textwords
 😬	grimase
 😭	strigråter
 😮	forbauset
-😮‍💨	puster ut
+😮💨	puster ut
 😯	overrasket
 😰	engstelig og svetter
 😱	livredd
@@ -2609,9 +2610,9 @@ $textwords
 😳	rødmer
 😴	sover
 😵	ør
-😵‍💫	fjes med spiraløyne
+😵💫	fjes med spiraløyne
 😶	uten munn
-😶‍🌫	fjes i skyer
+😶🌫	fjes i skyer
 😷	fjes med munnbind
 😸	flirende katt med smilende øyne
 😹	katt med gledestårer
@@ -2624,85 +2625,85 @@ $textwords
 🙀	sliten katt
 🙁	litt surt fjes
 🙂	smiler litt
-🙂‍↔	ristende hode
-🙂‍↕	nikkende hode
+🙂↔	ristende hode
+🙂↕	nikkende hode
 🙃	fjes som er opp-ned
 🙄	himler med øynene
 🙅	gestikulerer NEI
-🙅‍♀	kvinne som gestikulerer NEI
-🙅‍♂	mann som gestikulerer NEI
+🙅♀	kvinne som gestikulerer NEI
+🙅♂	mann som gestikulerer NEI
 🙅🏻	gestikulerer NEI hudtype 1–2
-🙅🏻‍♀	kvinne som gestikulerer NEI hudtype 1–2
-🙅🏻‍♂	mann som gestikulerer NEI hudtype 1–2
+🙅🏻♀	kvinne som gestikulerer NEI hudtype 1–2
+🙅🏻♂	mann som gestikulerer NEI hudtype 1–2
 🙅🏼	gestikulerer NEI hudtype 3
-🙅🏼‍♀	kvinne som gestikulerer NEI hudtype 3
-🙅🏼‍♂	mann som gestikulerer NEI hudtype 3
+🙅🏼♀	kvinne som gestikulerer NEI hudtype 3
+🙅🏼♂	mann som gestikulerer NEI hudtype 3
 🙅🏽	gestikulerer NEI hudtype 4
-🙅🏽‍♀	kvinne som gestikulerer NEI hudtype 4
-🙅🏽‍♂	mann som gestikulerer NEI hudtype 4
+🙅🏽♀	kvinne som gestikulerer NEI hudtype 4
+🙅🏽♂	mann som gestikulerer NEI hudtype 4
 🙅🏾	gestikulerer NEI hudtype 5
-🙅🏾‍♀	kvinne som gestikulerer NEI hudtype 5
-🙅🏾‍♂	mann som gestikulerer NEI hudtype 5
+🙅🏾♀	kvinne som gestikulerer NEI hudtype 5
+🙅🏾♂	mann som gestikulerer NEI hudtype 5
 🙅🏿	gestikulerer NEI hudtype 6
-🙅🏿‍♀	kvinne som gestikulerer NEI hudtype 6
-🙅🏿‍♂	mann som gestikulerer NEI hudtype 6
+🙅🏿♀	kvinne som gestikulerer NEI hudtype 6
+🙅🏿♂	mann som gestikulerer NEI hudtype 6
 🙆	gestikulerer OK
-🙆‍♀	kvinne som gestikulerer OK
-🙆‍♂	mann som gestikulerer OK
+🙆♀	kvinne som gestikulerer OK
+🙆♂	mann som gestikulerer OK
 🙆🏻	gestikulerer OK hudtype 1–2
-🙆🏻‍♀	kvinne som gestikulerer OK hudtype 1–2
-🙆🏻‍♂	mann som gestikulerer OK hudtype 1–2
+🙆🏻♀	kvinne som gestikulerer OK hudtype 1–2
+🙆🏻♂	mann som gestikulerer OK hudtype 1–2
 🙆🏼	gestikulerer OK hudtype 3
-🙆🏼‍♀	kvinne som gestikulerer OK hudtype 3
-🙆🏼‍♂	mann som gestikulerer OK hudtype 3
+🙆🏼♀	kvinne som gestikulerer OK hudtype 3
+🙆🏼♂	mann som gestikulerer OK hudtype 3
 🙆🏽	gestikulerer OK hudtype 4
-🙆🏽‍♀	kvinne som gestikulerer OK hudtype 4
-🙆🏽‍♂	mann som gestikulerer OK hudtype 4
+🙆🏽♀	kvinne som gestikulerer OK hudtype 4
+🙆🏽♂	mann som gestikulerer OK hudtype 4
 🙆🏾	gestikulerer OK hudtype 5
-🙆🏾‍♀	kvinne som gestikulerer OK hudtype 5
-🙆🏾‍♂	mann som gestikulerer OK hudtype 5
+🙆🏾♀	kvinne som gestikulerer OK hudtype 5
+🙆🏾♂	mann som gestikulerer OK hudtype 5
 🙆🏿	gestikulerer OK hudtype 6
-🙆🏿‍♀	kvinne som gestikulerer OK hudtype 6
-🙆🏿‍♂	mann som gestikulerer OK hudtype 6
+🙆🏿♀	kvinne som gestikulerer OK hudtype 6
+🙆🏿♂	mann som gestikulerer OK hudtype 6
 🙇	bukker
-🙇‍♀	bukkende kvinne
-🙇‍♂	bukkende mann
+🙇♀	bukkende kvinne
+🙇♂	bukkende mann
 🙇🏻	bukker hudtype 1–2
-🙇🏻‍♀	bukkende kvinne hudtype 1–2
-🙇🏻‍♂	bukkende mann hudtype 1–2
+🙇🏻♀	bukkende kvinne hudtype 1–2
+🙇🏻♂	bukkende mann hudtype 1–2
 🙇🏼	bukker hudtype 3
-🙇🏼‍♀	bukkende kvinne hudtype 3
-🙇🏼‍♂	bukkende mann hudtype 3
+🙇🏼♀	bukkende kvinne hudtype 3
+🙇🏼♂	bukkende mann hudtype 3
 🙇🏽	bukker hudtype 4
-🙇🏽‍♀	bukkende kvinne hudtype 4
-🙇🏽‍♂	bukkende mann hudtype 4
+🙇🏽♀	bukkende kvinne hudtype 4
+🙇🏽♂	bukkende mann hudtype 4
 🙇🏾	bukker hudtype 5
-🙇🏾‍♀	bukkende kvinne hudtype 5
-🙇🏾‍♂	bukkende mann hudtype 5
+🙇🏾♀	bukkende kvinne hudtype 5
+🙇🏾♂	bukkende mann hudtype 5
 🙇🏿	bukker hudtype 6
-🙇🏿‍♀	bukkende kvinne hudtype 6
-🙇🏿‍♂	bukkende mann hudtype 6
+🙇🏿♀	bukkende kvinne hudtype 6
+🙇🏿♂	bukkende mann hudtype 6
 🙈	ser ingenting ondt
 🙉	hører ingenting ondt
 🙊	sier ingenting ondt
 🙋	rekker opp hånden
-🙋‍♀	kvinne som rekker opp hånden
-🙋‍♂	mann som rekker opp hånden
+🙋♀	kvinne som rekker opp hånden
+🙋♂	mann som rekker opp hånden
 🙋🏻	rekker opp hånden hudtype 1–2
-🙋🏻‍♀	kvinne som rekker opp hånden hudtype 1–2
-🙋🏻‍♂	mann som rekker opp hånden hudtype 1–2
+🙋🏻♀	kvinne som rekker opp hånden hudtype 1–2
+🙋🏻♂	mann som rekker opp hånden hudtype 1–2
 🙋🏼	rekker opp hånden hudtype 3
-🙋🏼‍♀	kvinne som rekker opp hånden hudtype 3
-🙋🏼‍♂	mann som rekker opp hånden hudtype 3
+🙋🏼♀	kvinne som rekker opp hånden hudtype 3
+🙋🏼♂	mann som rekker opp hånden hudtype 3
 🙋🏽	rekker opp hånden hudtype 4
-🙋🏽‍♀	kvinne som rekker opp hånden hudtype 4
-🙋🏽‍♂	mann som rekker opp hånden hudtype 4
+🙋🏽♀	kvinne som rekker opp hånden hudtype 4
+🙋🏽♂	mann som rekker opp hånden hudtype 4
 🙋🏾	rekker opp hånden hudtype 5
-🙋🏾‍♀	kvinne som rekker opp hånden hudtype 5
-🙋🏾‍♂	mann som rekker opp hånden hudtype 5
+🙋🏾♀	kvinne som rekker opp hånden hudtype 5
+🙋🏾♂	mann som rekker opp hånden hudtype 5
 🙋🏿	rekker opp hånden hudtype 6
-🙋🏿‍♀	kvinne som rekker opp hånden hudtype 6
-🙋🏿‍♂	mann som rekker opp hånden hudtype 6
+🙋🏿♀	kvinne som rekker opp hånden hudtype 6
+🙋🏿♂	mann som rekker opp hånden hudtype 6
 🙌	hevede hender
 🙌🏻	hevede hender hudtype 1–2
 🙌🏼	hevede hender hudtype 3
@@ -2710,41 +2711,41 @@ $textwords
 🙌🏾	hevede hender hudtype 5
 🙌🏿	hevede hender hudtype 6
 🙍	rynker brynene
-🙍‍♀	kvinne som rynker brynene
-🙍‍♂	mann som rynker brynene
+🙍♀	kvinne som rynker brynene
+🙍♂	mann som rynker brynene
 🙍🏻	rynker brynene hudtype 1–2
-🙍🏻‍♀	kvinne som rynker brynene hudtype 1–2
-🙍🏻‍♂	mann som rynker brynene hudtype 1–2
+🙍🏻♀	kvinne som rynker brynene hudtype 1–2
+🙍🏻♂	mann som rynker brynene hudtype 1–2
 🙍🏼	rynker brynene hudtype 3
-🙍🏼‍♀	kvinne som rynker brynene hudtype 3
-🙍🏼‍♂	mann som rynker brynene hudtype 3
+🙍🏼♀	kvinne som rynker brynene hudtype 3
+🙍🏼♂	mann som rynker brynene hudtype 3
 🙍🏽	rynker brynene hudtype 4
-🙍🏽‍♀	kvinne som rynker brynene hudtype 4
-🙍🏽‍♂	mann som rynker brynene hudtype 4
+🙍🏽♀	kvinne som rynker brynene hudtype 4
+🙍🏽♂	mann som rynker brynene hudtype 4
 🙍🏾	rynker brynene hudtype 5
-🙍🏾‍♀	kvinne som rynker brynene hudtype 5
-🙍🏾‍♂	mann som rynker brynene hudtype 5
+🙍🏾♀	kvinne som rynker brynene hudtype 5
+🙍🏾♂	mann som rynker brynene hudtype 5
 🙍🏿	rynker brynene hudtype 6
-🙍🏿‍♀	kvinne som rynker brynene hudtype 6
-🙍🏿‍♂	mann som rynker brynene hudtype 6
+🙍🏿♀	kvinne som rynker brynene hudtype 6
+🙍🏿♂	mann som rynker brynene hudtype 6
 🙎	furter
-🙎‍♀	kvinne som furter
-🙎‍♂	mann som furter
+🙎♀	kvinne som furter
+🙎♂	mann som furter
 🙎🏻	furter hudtype 1–2
-🙎🏻‍♀	kvinne som furter hudtype 1–2
-🙎🏻‍♂	mann som furter hudtype 1–2
+🙎🏻♀	kvinne som furter hudtype 1–2
+🙎🏻♂	mann som furter hudtype 1–2
 🙎🏼	furter hudtype 3
-🙎🏼‍♀	kvinne som furter hudtype 3
-🙎🏼‍♂	mann som furter hudtype 3
+🙎🏼♀	kvinne som furter hudtype 3
+🙎🏼♂	mann som furter hudtype 3
 🙎🏽	furter hudtype 4
-🙎🏽‍♀	kvinne som furter hudtype 4
-🙎🏽‍♂	mann som furter hudtype 4
+🙎🏽♀	kvinne som furter hudtype 4
+🙎🏽♂	mann som furter hudtype 4
 🙎🏾	furter hudtype 5
-🙎🏾‍♀	kvinne som furter hudtype 5
-🙎🏾‍♂	mann som furter hudtype 5
+🙎🏾♀	kvinne som furter hudtype 5
+🙎🏾♂	mann som furter hudtype 5
 🙎🏿	furter hudtype 6
-🙎🏿‍♀	kvinne som furter hudtype 6
-🙎🏿‍♂	mann som furter hudtype 6
+🙎🏿♀	kvinne som furter hudtype 6
+🙎🏿♂	mann som furter hudtype 6
 🙏	foldede hender
 🙏🏻	foldede hender hudtype 1–2
 🙏🏼	foldede hender hudtype 3
@@ -2787,23 +2788,23 @@ $textwords
 🚡	taubane
 🚢	skip
 🚣	person i robåt
-🚣‍♀	kvinne i robåt
-🚣‍♂	mann i robåt
+🚣♀	kvinne i robåt
+🚣♂	mann i robåt
 🚣🏻	person i robåt hudtype 1–2
-🚣🏻‍♀	kvinne i robåt hudtype 1–2
-🚣🏻‍♂	mann i robåt hudtype 1–2
+🚣🏻♀	kvinne i robåt hudtype 1–2
+🚣🏻♂	mann i robåt hudtype 1–2
 🚣🏼	person i robåt hudtype 3
-🚣🏼‍♀	kvinne i robåt hudtype 3
-🚣🏼‍♂	mann i robåt hudtype 3
+🚣🏼♀	kvinne i robåt hudtype 3
+🚣🏼♂	mann i robåt hudtype 3
 🚣🏽	person i robåt hudtype 4
-🚣🏽‍♀	kvinne i robåt hudtype 4
-🚣🏽‍♂	mann i robåt hudtype 4
+🚣🏽♀	kvinne i robåt hudtype 4
+🚣🏽♂	mann i robåt hudtype 4
 🚣🏾	person i robåt hudtype 5
-🚣🏾‍♀	kvinne i robåt hudtype 5
-🚣🏾‍♂	mann i robåt hudtype 5
+🚣🏾♀	kvinne i robåt hudtype 5
+🚣🏾♂	mann i robåt hudtype 5
 🚣🏿	person i robåt hudtype 6
-🚣🏿‍♀	kvinne i robåt hudtype 6
-🚣🏿‍♂	mann i robåt hudtype 6
+🚣🏿♀	kvinne i robåt hudtype 6
+🚣🏿♂	mann i robåt hudtype 6
 🚤	speedbåt
 🚥	horisontale trafikklys
 🚦	vertikale trafiklys
@@ -2821,77 +2822,77 @@ $textwords
 🚲	sykkel
 🚳	sykler forbudt
 🚴	syklist
-🚴‍♀	kvinnelig syklist
-🚴‍♂	mannlig syklist
+🚴♀	kvinnelig syklist
+🚴♂	mannlig syklist
 🚴🏻	syklist hudtype 1–2
-🚴🏻‍♀	kvinnelig syklist hudtype 1–2
-🚴🏻‍♂	mannlig syklist hudtype 1–2
+🚴🏻♀	kvinnelig syklist hudtype 1–2
+🚴🏻♂	mannlig syklist hudtype 1–2
 🚴🏼	syklist hudtype 3
-🚴🏼‍♀	kvinnelig syklist hudtype 3
-🚴🏼‍♂	mannlig syklist hudtype 3
+🚴🏼♀	kvinnelig syklist hudtype 3
+🚴🏼♂	mannlig syklist hudtype 3
 🚴🏽	syklist hudtype 4
-🚴🏽‍♀	kvinnelig syklist hudtype 4
-🚴🏽‍♂	mannlig syklist hudtype 4
+🚴🏽♀	kvinnelig syklist hudtype 4
+🚴🏽♂	mannlig syklist hudtype 4
 🚴🏾	syklist hudtype 5
-🚴🏾‍♀	kvinnelig syklist hudtype 5
-🚴🏾‍♂	mannlig syklist hudtype 5
+🚴🏾♀	kvinnelig syklist hudtype 5
+🚴🏾♂	mannlig syklist hudtype 5
 🚴🏿	syklist hudtype 6
-🚴🏿‍♀	kvinnelig syklist hudtype 6
-🚴🏿‍♂	mannlig syklist hudtype 6
+🚴🏿♀	kvinnelig syklist hudtype 6
+🚴🏿♂	mannlig syklist hudtype 6
 🚵	terrengsyklist
-🚵‍♀	kvinne på terrengsykkel
-🚵‍♂	mann på terrengsykkel
+🚵♀	kvinne på terrengsykkel
+🚵♂	mann på terrengsykkel
 🚵🏻	terrengsyklist hudtype 1–2
-🚵🏻‍♀	kvinne på terrengsykkel hudtype 1–2
-🚵🏻‍♂	mann på terrengsykkel hudtype 1–2
+🚵🏻♀	kvinne på terrengsykkel hudtype 1–2
+🚵🏻♂	mann på terrengsykkel hudtype 1–2
 🚵🏼	terrengsyklist hudtype 3
-🚵🏼‍♀	kvinne på terrengsykkel hudtype 3
-🚵🏼‍♂	mann på terrengsykkel hudtype 3
+🚵🏼♀	kvinne på terrengsykkel hudtype 3
+🚵🏼♂	mann på terrengsykkel hudtype 3
 🚵🏽	terrengsyklist hudtype 4
-🚵🏽‍♀	kvinne på terrengsykkel hudtype 4
-🚵🏽‍♂	mann på terrengsykkel hudtype 4
+🚵🏽♀	kvinne på terrengsykkel hudtype 4
+🚵🏽♂	mann på terrengsykkel hudtype 4
 🚵🏾	terrengsyklist hudtype 5
-🚵🏾‍♀	kvinne på terrengsykkel hudtype 5
-🚵🏾‍♂	mann på terrengsykkel hudtype 5
+🚵🏾♀	kvinne på terrengsykkel hudtype 5
+🚵🏾♂	mann på terrengsykkel hudtype 5
 🚵🏿	terrengsyklist hudtype 6
-🚵🏿‍♀	kvinne på terrengsykkel hudtype 6
-🚵🏿‍♂	mann på terrengsykkel hudtype 6
+🚵🏿♀	kvinne på terrengsykkel hudtype 6
+🚵🏿♂	mann på terrengsykkel hudtype 6
 🚶	fotgjenger
-🚶‍➡	fotgjenger vendt mot høyre
-🚶‍♀	kvinnelig fotgjenger
-🚶‍♀‍➡	kvinnelig fotgjenger vendt mot høyre
-🚶‍♂	mannlig fotgjenger
-🚶‍♂‍➡	mannlig fotgjenger vendt mot høyre
+🚶➡	fotgjenger vendt mot høyre
+🚶♀	kvinnelig fotgjenger
+🚶♀➡	kvinnelig fotgjenger vendt mot høyre
+🚶♂	mannlig fotgjenger
+🚶♂➡	mannlig fotgjenger vendt mot høyre
 🚶🏻	fotgjenger hudtype 1–2
-🚶🏻‍➡	fotgjenger hudtype 1–2 vendt mot høyre
-🚶🏻‍♀	kvinnelig fotgjenger hudtype 1–2
-🚶🏻‍♀‍➡	kvinnelig fotgjenger hudtype 1–2 vendt mot høyre
-🚶🏻‍♂	mannlig fotgjenger hudtype 1–2
-🚶🏻‍♂‍➡	mannlig fotgjenger hudtype 1–2 vendt mot høyre
+🚶🏻➡	fotgjenger hudtype 1–2 vendt mot høyre
+🚶🏻♀	kvinnelig fotgjenger hudtype 1–2
+🚶🏻♀➡	kvinnelig fotgjenger hudtype 1–2 vendt mot høyre
+🚶🏻♂	mannlig fotgjenger hudtype 1–2
+🚶🏻♂➡	mannlig fotgjenger hudtype 1–2 vendt mot høyre
 🚶🏼	fotgjenger hudtype 3
-🚶🏼‍➡	fotgjenger hudtype 3 vendt mot høyre
-🚶🏼‍♀	kvinnelig fotgjenger hudtype 3
-🚶🏼‍♀‍➡	kvinnelig fotgjenger hudtype 3 vendt mot høyre
-🚶🏼‍♂	mannlig fotgjenger hudtype 3
-🚶🏼‍♂‍➡	mannlig fotgjenger hudtype 3 vendt mot høyre
+🚶🏼➡	fotgjenger hudtype 3 vendt mot høyre
+🚶🏼♀	kvinnelig fotgjenger hudtype 3
+🚶🏼♀➡	kvinnelig fotgjenger hudtype 3 vendt mot høyre
+🚶🏼♂	mannlig fotgjenger hudtype 3
+🚶🏼♂➡	mannlig fotgjenger hudtype 3 vendt mot høyre
 🚶🏽	fotgjenger hudtype 4
-🚶🏽‍➡	fotgjenger hudtype 4 vendt mot høyre
-🚶🏽‍♀	kvinnelig fotgjenger hudtype 4
-🚶🏽‍♀‍➡	kvinnelig fotgjenger hudtype 4 vendt mot høyre
-🚶🏽‍♂	mannlig fotgjenger hudtype 4
-🚶🏽‍♂‍➡	mannlig fotgjenger hudtype 4 vendt mot høyre
+🚶🏽➡	fotgjenger hudtype 4 vendt mot høyre
+🚶🏽♀	kvinnelig fotgjenger hudtype 4
+🚶🏽♀➡	kvinnelig fotgjenger hudtype 4 vendt mot høyre
+🚶🏽♂	mannlig fotgjenger hudtype 4
+🚶🏽♂➡	mannlig fotgjenger hudtype 4 vendt mot høyre
 🚶🏾	fotgjenger hudtype 5
-🚶🏾‍➡	fotgjenger hudtype 5 vendt mot høyre
-🚶🏾‍♀	kvinnelig fotgjenger hudtype 5
-🚶🏾‍♀‍➡	kvinnelig fotgjenger hudtype 5 vendt mot høyre
-🚶🏾‍♂	mannlig fotgjenger hudtype 5
-🚶🏾‍♂‍➡	mannlig fotgjenger hudtype 5 vendt mot høyre
+🚶🏾➡	fotgjenger hudtype 5 vendt mot høyre
+🚶🏾♀	kvinnelig fotgjenger hudtype 5
+🚶🏾♀➡	kvinnelig fotgjenger hudtype 5 vendt mot høyre
+🚶🏾♂	mannlig fotgjenger hudtype 5
+🚶🏾♂➡	mannlig fotgjenger hudtype 5 vendt mot høyre
 🚶🏿	fotgjenger hudtype 6
-🚶🏿‍➡	fotgjenger hudtype 6 vendt mot høyre
-🚶🏿‍♀	kvinnelig fotgjenger hudtype 6
-🚶🏿‍♀‍➡	kvinnelig fotgjenger hudtype 6 vendt mot høyre
-🚶🏿‍♂	mannlig fotgjenger hudtype 6
-🚶🏿‍♂‍➡	mannlig fotgjenger hudtype 6 vendt mot høyre
+🚶🏿➡	fotgjenger hudtype 6 vendt mot høyre
+🚶🏿♀	kvinnelig fotgjenger hudtype 6
+🚶🏿♀➡	kvinnelig fotgjenger hudtype 6 vendt mot høyre
+🚶🏿♂	mannlig fotgjenger hudtype 6
+🚶🏿♂➡	mannlig fotgjenger hudtype 6 vendt mot høyre
 🚷	fotgjengere forbudt
 🚸	barn krysser veien
 🚹	herretoalett
@@ -3044,23 +3045,23 @@ $textwords
 🤤	sikler
 🤥	lyver
 🤦	slår hånden mot pannen
-🤦‍♀	kvinne som slår hånden mot pannen
-🤦‍♂	mann som slår hånden mot pannen
+🤦♀	kvinne som slår hånden mot pannen
+🤦♂	mann som slår hånden mot pannen
 🤦🏻	slår hånden mot pannen hudtype 1–2
-🤦🏻‍♀	kvinne som slår hånden mot pannen hudtype 1–2
-🤦🏻‍♂	mann som slår hånden mot pannen hudtype 1–2
+🤦🏻♀	kvinne som slår hånden mot pannen hudtype 1–2
+🤦🏻♂	mann som slår hånden mot pannen hudtype 1–2
 🤦🏼	slår hånden mot pannen hudtype 3
-🤦🏼‍♀	kvinne som slår hånden mot pannen hudtype 3
-🤦🏼‍♂	mann som slår hånden mot pannen hudtype 3
+🤦🏼♀	kvinne som slår hånden mot pannen hudtype 3
+🤦🏼♂	mann som slår hånden mot pannen hudtype 3
 🤦🏽	slår hånden mot pannen hudtype 4
-🤦🏽‍♀	kvinne som slår hånden mot pannen hudtype 4
-🤦🏽‍♂	mann som slår hånden mot pannen hudtype 4
+🤦🏽♀	kvinne som slår hånden mot pannen hudtype 4
+🤦🏽♂	mann som slår hånden mot pannen hudtype 4
 🤦🏾	slår hånden mot pannen hudtype 5
-🤦🏾‍♀	kvinne som slår hånden mot pannen hudtype 5
-🤦🏾‍♂	mann som slår hånden mot pannen hudtype 5
+🤦🏾♀	kvinne som slår hånden mot pannen hudtype 5
+🤦🏾♂	mann som slår hånden mot pannen hudtype 5
 🤦🏿	slår hånden mot pannen hudtype 6
-🤦🏿‍♀	kvinne som slår hånden mot pannen hudtype 6
-🤦🏿‍♂	mann som slår hånden mot pannen hudtype 6
+🤦🏿♀	kvinne som slår hånden mot pannen hudtype 6
+🤦🏿♂	mann som slår hånden mot pannen hudtype 6
 🤧	nyser
 🤨	hevet øyenbryn
 🤩	stjerner i øynene
@@ -3101,23 +3102,23 @@ $textwords
 🤴🏾	prins hudtype 5
 🤴🏿	prins hudtype 6
 🤵	person i smoking
-🤵‍♀	kvinne i smoking
-🤵‍♂	mann i smoking
+🤵♀	kvinne i smoking
+🤵♂	mann i smoking
 🤵🏻	person i smoking hudtype 1–2
-🤵🏻‍♀	kvinne i smoking hudtype 1–2
-🤵🏻‍♂	mann i smoking hudtype 1–2
+🤵🏻♀	kvinne i smoking hudtype 1–2
+🤵🏻♂	mann i smoking hudtype 1–2
 🤵🏼	person i smoking hudtype 3
-🤵🏼‍♀	kvinne i smoking hudtype 3
-🤵🏼‍♂	mann i smoking hudtype 3
+🤵🏼♀	kvinne i smoking hudtype 3
+🤵🏼♂	mann i smoking hudtype 3
 🤵🏽	person i smoking hudtype 4
-🤵🏽‍♀	kvinne i smoking hudtype 4
-🤵🏽‍♂	mann i smoking hudtype 4
+🤵🏽♀	kvinne i smoking hudtype 4
+🤵🏽♂	mann i smoking hudtype 4
 🤵🏾	person i smoking hudtype 5
-🤵🏾‍♀	kvinne i smoking hudtype 5
-🤵🏾‍♂	mann i smoking hudtype 5
+🤵🏾♀	kvinne i smoking hudtype 5
+🤵🏾♂	mann i smoking hudtype 5
 🤵🏿	person i smoking hudtype 6
-🤵🏿‍♀	kvinne i smoking hudtype 6
-🤵🏿‍♂	mann i smoking hudtype 6
+🤵🏿♀	kvinne i smoking hudtype 6
+🤵🏿♂	mann i smoking hudtype 6
 🤶	julenissemor
 🤶🏻	julenissemor hudtype 1–2
 🤶🏼	julenissemor hudtype 3
@@ -3125,114 +3126,114 @@ $textwords
 🤶🏾	julenissemor hudtype 5
 🤶🏿	julenissemor hudtype 6
 🤷	trekker på skuldrene
-🤷‍♀	kvinne som trekker på skuldrene
-🤷‍♂	mann som trekker på skuldrene
+🤷♀	kvinne som trekker på skuldrene
+🤷♂	mann som trekker på skuldrene
 🤷🏻	trekker på skuldrene hudtype 1–2
-🤷🏻‍♀	kvinne som trekker på skuldrene hudtype 1–2
-🤷🏻‍♂	mann som trekker på skuldrene hudtype 1–2
+🤷🏻♀	kvinne som trekker på skuldrene hudtype 1–2
+🤷🏻♂	mann som trekker på skuldrene hudtype 1–2
 🤷🏼	trekker på skuldrene hudtype 3
-🤷🏼‍♀	kvinne som trekker på skuldrene hudtype 3
-🤷🏼‍♂	mann som trekker på skuldrene hudtype 3
+🤷🏼♀	kvinne som trekker på skuldrene hudtype 3
+🤷🏼♂	mann som trekker på skuldrene hudtype 3
 🤷🏽	trekker på skuldrene hudtype 4
-🤷🏽‍♀	kvinne som trekker på skuldrene hudtype 4
-🤷🏽‍♂	mann som trekker på skuldrene hudtype 4
+🤷🏽♀	kvinne som trekker på skuldrene hudtype 4
+🤷🏽♂	mann som trekker på skuldrene hudtype 4
 🤷🏾	trekker på skuldrene hudtype 5
-🤷🏾‍♀	kvinne som trekker på skuldrene hudtype 5
-🤷🏾‍♂	mann som trekker på skuldrene hudtype 5
+🤷🏾♀	kvinne som trekker på skuldrene hudtype 5
+🤷🏾♂	mann som trekker på skuldrene hudtype 5
 🤷🏿	trekker på skuldrene hudtype 6
-🤷🏿‍♀	kvinne som trekker på skuldrene hudtype 6
-🤷🏿‍♂	mann som trekker på skuldrene hudtype 6
+🤷🏿♀	kvinne som trekker på skuldrene hudtype 6
+🤷🏿♂	mann som trekker på skuldrene hudtype 6
 🤸	slå hjul
-🤸‍♀	kvinne som slår hjul
-🤸‍♂	mann som slår hjul
+🤸♀	kvinne som slår hjul
+🤸♂	mann som slår hjul
 🤸🏻	slå hjul hudtype 1–2
-🤸🏻‍♀	kvinne som slår hjul hudtype 1–2
-🤸🏻‍♂	mann som slår hjul hudtype 1–2
+🤸🏻♀	kvinne som slår hjul hudtype 1–2
+🤸🏻♂	mann som slår hjul hudtype 1–2
 🤸🏼	slå hjul hudtype 3
-🤸🏼‍♀	kvinne som slår hjul hudtype 3
-🤸🏼‍♂	mann som slår hjul hudtype 3
+🤸🏼♀	kvinne som slår hjul hudtype 3
+🤸🏼♂	mann som slår hjul hudtype 3
 🤸🏽	slå hjul hudtype 4
-🤸🏽‍♀	kvinne som slår hjul hudtype 4
-🤸🏽‍♂	mann som slår hjul hudtype 4
+🤸🏽♀	kvinne som slår hjul hudtype 4
+🤸🏽♂	mann som slår hjul hudtype 4
 🤸🏾	slå hjul hudtype 5
-🤸🏾‍♀	kvinne som slår hjul hudtype 5
-🤸🏾‍♂	mann som slår hjul hudtype 5
+🤸🏾♀	kvinne som slår hjul hudtype 5
+🤸🏾♂	mann som slår hjul hudtype 5
 🤸🏿	slå hjul hudtype 6
-🤸🏿‍♀	kvinne som slår hjul hudtype 6
-🤸🏿‍♂	mann som slår hjul hudtype 6
+🤸🏿♀	kvinne som slår hjul hudtype 6
+🤸🏿♂	mann som slår hjul hudtype 6
 🤹	sjonglering
-🤹‍♀	kvinnelig sjonglør
-🤹‍♂	mannlig sjonglør
+🤹♀	kvinnelig sjonglør
+🤹♂	mannlig sjonglør
 🤹🏻	sjonglering hudtype 1–2
-🤹🏻‍♀	kvinnelig sjonglør hudtype 1–2
-🤹🏻‍♂	mannlig sjonglør hudtype 1–2
+🤹🏻♀	kvinnelig sjonglør hudtype 1–2
+🤹🏻♂	mannlig sjonglør hudtype 1–2
 🤹🏼	sjonglering hudtype 3
-🤹🏼‍♀	kvinnelig sjonglør hudtype 3
-🤹🏼‍♂	mannlig sjonglør hudtype 3
+🤹🏼♀	kvinnelig sjonglør hudtype 3
+🤹🏼♂	mannlig sjonglør hudtype 3
 🤹🏽	sjonglering hudtype 4
-🤹🏽‍♀	kvinnelig sjonglør hudtype 4
-🤹🏽‍♂	mannlig sjonglør hudtype 4
+🤹🏽♀	kvinnelig sjonglør hudtype 4
+🤹🏽♂	mannlig sjonglør hudtype 4
 🤹🏾	sjonglering hudtype 5
-🤹🏾‍♀	kvinnelig sjonglør hudtype 5
-🤹🏾‍♂	mannlig sjonglør hudtype 5
+🤹🏾♀	kvinnelig sjonglør hudtype 5
+🤹🏾♂	mannlig sjonglør hudtype 5
 🤹🏿	sjonglering hudtype 6
-🤹🏿‍♀	kvinnelig sjonglør hudtype 6
-🤹🏿‍♂	mannlig sjonglør hudtype 6
+🤹🏿♀	kvinnelig sjonglør hudtype 6
+🤹🏿♂	mannlig sjonglør hudtype 6
 🤺	fekter
 🤼	brytere
-🤼‍♀	kvinnelige brytere
-🤼‍♂	mannlige brytere
+🤼♀	kvinnelige brytere
+🤼♂	mannlige brytere
 🤼🏻	brytere hudtype 1–2
-🤼🏻‍♀	kvinnelige brytere hudtype 1–2
-🤼🏻‍♂	mannlige brytere hudtype 1–2
+🤼🏻♀	kvinnelige brytere hudtype 1–2
+🤼🏻♂	mannlige brytere hudtype 1–2
 🤼🏼	brytere hudtype 3
-🤼🏼‍♀	kvinnelige brytere hudtype 3
-🤼🏼‍♂	mannlige brytere hudtype 3
+🤼🏼♀	kvinnelige brytere hudtype 3
+🤼🏼♂	mannlige brytere hudtype 3
 🤼🏽	brytere hudtype 4
-🤼🏽‍♀	kvinnelige brytere hudtype 4
-🤼🏽‍♂	mannlige brytere hudtype 4
+🤼🏽♀	kvinnelige brytere hudtype 4
+🤼🏽♂	mannlige brytere hudtype 4
 🤼🏾	brytere hudtype 5
-🤼🏾‍♀	kvinnelige brytere hudtype 5
-🤼🏾‍♂	mannlige brytere hudtype 5
+🤼🏾♀	kvinnelige brytere hudtype 5
+🤼🏾♂	mannlige brytere hudtype 5
 🤼🏿	brytere hudtype 6
-🤼🏿‍♀	kvinnelige brytere hudtype 6
-🤼🏿‍♂	mannlige brytere hudtype 6
+🤼🏿♀	kvinnelige brytere hudtype 6
+🤼🏿♂	mannlige brytere hudtype 6
 🤽	vannpolo
-🤽‍♀	kvinnelig vannpolospiller
-🤽‍♂	mannlig vannpolospiller
+🤽♀	kvinnelig vannpolospiller
+🤽♂	mannlig vannpolospiller
 🤽🏻	vannpolo hudtype 1–2
-🤽🏻‍♀	kvinnelig vannpolospiller hudtype 1–2
-🤽🏻‍♂	mannlig vannpolospiller hudtype 1–2
+🤽🏻♀	kvinnelig vannpolospiller hudtype 1–2
+🤽🏻♂	mannlig vannpolospiller hudtype 1–2
 🤽🏼	vannpolo hudtype 3
-🤽🏼‍♀	kvinnelig vannpolospiller hudtype 3
-🤽🏼‍♂	mannlig vannpolospiller hudtype 3
+🤽🏼♀	kvinnelig vannpolospiller hudtype 3
+🤽🏼♂	mannlig vannpolospiller hudtype 3
 🤽🏽	vannpolo hudtype 4
-🤽🏽‍♀	kvinnelig vannpolospiller hudtype 4
-🤽🏽‍♂	mannlig vannpolospiller hudtype 4
+🤽🏽♀	kvinnelig vannpolospiller hudtype 4
+🤽🏽♂	mannlig vannpolospiller hudtype 4
 🤽🏾	vannpolo hudtype 5
-🤽🏾‍♀	kvinnelig vannpolospiller hudtype 5
-🤽🏾‍♂	mannlig vannpolospiller hudtype 5
+🤽🏾♀	kvinnelig vannpolospiller hudtype 5
+🤽🏾♂	mannlig vannpolospiller hudtype 5
 🤽🏿	vannpolo hudtype 6
-🤽🏿‍♀	kvinnelig vannpolospiller hudtype 6
-🤽🏿‍♂	mannlig vannpolospiller hudtype 6
+🤽🏿♀	kvinnelig vannpolospiller hudtype 6
+🤽🏿♂	mannlig vannpolospiller hudtype 6
 🤾	håndball
-🤾‍♀	kvinnelig håndballspiller
-🤾‍♂	mannlig håndballspiller
+🤾♀	kvinnelig håndballspiller
+🤾♂	mannlig håndballspiller
 🤾🏻	håndball hudtype 1–2
-🤾🏻‍♀	kvinnelig håndballspiller hudtype 1–2
-🤾🏻‍♂	mannlig håndballspiller hudtype 1–2
+🤾🏻♀	kvinnelig håndballspiller hudtype 1–2
+🤾🏻♂	mannlig håndballspiller hudtype 1–2
 🤾🏼	håndball hudtype 3
-🤾🏼‍♀	kvinnelig håndballspiller hudtype 3
-🤾🏼‍♂	mannlig håndballspiller hudtype 3
+🤾🏼♀	kvinnelig håndballspiller hudtype 3
+🤾🏼♂	mannlig håndballspiller hudtype 3
 🤾🏽	håndball hudtype 4
-🤾🏽‍♀	kvinnelig håndballspiller hudtype 4
-🤾🏽‍♂	mannlig håndballspiller hudtype 4
+🤾🏽♀	kvinnelig håndballspiller hudtype 4
+🤾🏽♂	mannlig håndballspiller hudtype 4
 🤾🏾	håndball hudtype 5
-🤾🏾‍♀	kvinnelig håndballspiller hudtype 5
-🤾🏾‍♂	mannlig håndballspiller hudtype 5
+🤾🏾♀	kvinnelig håndballspiller hudtype 5
+🤾🏾♂	mannlig håndballspiller hudtype 5
 🤾🏿	håndball hudtype 6
-🤾🏿‍♀	kvinnelig håndballspiller hudtype 6
-🤾🏿‍♂	mannlig håndballspiller hudtype 6
+🤾🏿♀	kvinnelig håndballspiller hudtype 6
+🤾🏿♂	mannlig håndballspiller hudtype 6
 🤿	dykkermaske
 🥀	vissen blomst
 🥁	tromme
@@ -3369,41 +3370,41 @@ $textwords
 🦶🏿	fot hudtype 6
 🦷	tann
 🦸	superhelt
-🦸‍♀	kvinnelig superhelt
-🦸‍♂	mannlig superhelt
+🦸♀	kvinnelig superhelt
+🦸♂	mannlig superhelt
 🦸🏻	superhelt hudtype 1–2
-🦸🏻‍♀	kvinnelig superhelt hudtype 1–2
-🦸🏻‍♂	mannlig superhelt hudtype 1–2
+🦸🏻♀	kvinnelig superhelt hudtype 1–2
+🦸🏻♂	mannlig superhelt hudtype 1–2
 🦸🏼	superhelt hudtype 3
-🦸🏼‍♀	kvinnelig superhelt hudtype 3
-🦸🏼‍♂	mannlig superhelt hudtype 3
+🦸🏼♀	kvinnelig superhelt hudtype 3
+🦸🏼♂	mannlig superhelt hudtype 3
 🦸🏽	superhelt hudtype 4
-🦸🏽‍♀	kvinnelig superhelt hudtype 4
-🦸🏽‍♂	mannlig superhelt hudtype 4
+🦸🏽♀	kvinnelig superhelt hudtype 4
+🦸🏽♂	mannlig superhelt hudtype 4
 🦸🏾	superhelt hudtype 5
-🦸🏾‍♀	kvinnelig superhelt hudtype 5
-🦸🏾‍♂	mannlig superhelt hudtype 5
+🦸🏾♀	kvinnelig superhelt hudtype 5
+🦸🏾♂	mannlig superhelt hudtype 5
 🦸🏿	superhelt hudtype 6
-🦸🏿‍♀	kvinnelig superhelt hudtype 6
-🦸🏿‍♂	mannlig superhelt hudtype 6
+🦸🏿♀	kvinnelig superhelt hudtype 6
+🦸🏿♂	mannlig superhelt hudtype 6
 🦹	superskurk
-🦹‍♀	kvinnelig superskurk
-🦹‍♂	mannlig superskurk
+🦹♀	kvinnelig superskurk
+🦹♂	mannlig superskurk
 🦹🏻	superskurk hudtype 1–2
-🦹🏻‍♀	kvinnelig superskurk hudtype 1–2
-🦹🏻‍♂	mannlig superskurk hudtype 1–2
+🦹🏻♀	kvinnelig superskurk hudtype 1–2
+🦹🏻♂	mannlig superskurk hudtype 1–2
 🦹🏼	superskurk hudtype 3
-🦹🏼‍♀	kvinnelig superskurk hudtype 3
-🦹🏼‍♂	mannlig superskurk hudtype 3
+🦹🏼♀	kvinnelig superskurk hudtype 3
+🦹🏼♂	mannlig superskurk hudtype 3
 🦹🏽	superskurk hudtype 4
-🦹🏽‍♀	kvinnelig superskurk hudtype 4
-🦹🏽‍♂	mannlig superskurk hudtype 4
+🦹🏽♀	kvinnelig superskurk hudtype 4
+🦹🏽♂	mannlig superskurk hudtype 4
 🦹🏾	superskurk hudtype 5
-🦹🏾‍♀	kvinnelig superskurk hudtype 5
-🦹🏾‍♂	mannlig superskurk hudtype 5
+🦹🏾♀	kvinnelig superskurk hudtype 5
+🦹🏾♂	mannlig superskurk hudtype 5
 🦹🏿	superskurk hudtype 6
-🦹🏿‍♀	kvinnelig superskurk hudtype 6
-🦹🏿‍♂	mannlig superskurk hudtype 6
+🦹🏿♀	kvinnelig superskurk hudtype 6
+🦹🏿♂	mannlig superskurk hudtype 6
 🦺	refleksvest
 🦻	øre med høreapparat
 🦻🏻	øre med høreapparat hudtype 1–2
@@ -3429,368 +3430,368 @@ $textwords
 🧋	boble-te
 🧌	troll
 🧍	person som står
-🧍‍♀	kvinne som står
-🧍‍♂	mann som står
+🧍♀	kvinne som står
+🧍♂	mann som står
 🧍🏻	person som står hudtype 1–2
-🧍🏻‍♀	kvinne som står hudtype 1–2
-🧍🏻‍♂	mann som står hudtype 1–2
+🧍🏻♀	kvinne som står hudtype 1–2
+🧍🏻♂	mann som står hudtype 1–2
 🧍🏼	person som står hudtype 3
-🧍🏼‍♀	kvinne som står hudtype 3
-🧍🏼‍♂	mann som står hudtype 3
+🧍🏼♀	kvinne som står hudtype 3
+🧍🏼♂	mann som står hudtype 3
 🧍🏽	person som står hudtype 4
-🧍🏽‍♀	kvinne som står hudtype 4
-🧍🏽‍♂	mann som står hudtype 4
+🧍🏽♀	kvinne som står hudtype 4
+🧍🏽♂	mann som står hudtype 4
 🧍🏾	person som står hudtype 5
-🧍🏾‍♀	kvinne som står hudtype 5
-🧍🏾‍♂	mann som står hudtype 5
+🧍🏾♀	kvinne som står hudtype 5
+🧍🏾♂	mann som står hudtype 5
 🧍🏿	person som står hudtype 6
-🧍🏿‍♀	kvinne som står hudtype 6
-🧍🏿‍♂	mann som står hudtype 6
+🧍🏿♀	kvinne som står hudtype 6
+🧍🏿♂	mann som står hudtype 6
 🧎	person som kneler
-🧎‍➡	person som kneler vendt mot høyre
-🧎‍♀	kvinne som kneler
-🧎‍♀‍➡	kvinne som kneler vendt mot høyre
-🧎‍♂	mann som kneler
-🧎‍♂‍➡	mann som kneler vendt mot høyre
+🧎➡	person som kneler vendt mot høyre
+🧎♀	kvinne som kneler
+🧎♀➡	kvinne som kneler vendt mot høyre
+🧎♂	mann som kneler
+🧎♂➡	mann som kneler vendt mot høyre
 🧎🏻	person som kneler hudtype 1–2
-🧎🏻‍➡	person som kneler hudtype 1–2 vendt mot høyre
-🧎🏻‍♀	kvinne som kneler hudtype 1–2
-🧎🏻‍♀‍➡	kvinne som kneler hudtype 1–2 vendt mot høyre
-🧎🏻‍♂	mann som kneler hudtype 1–2
-🧎🏻‍♂‍➡	mann som kneler hudtype 1–2 vendt mot høyre
+🧎🏻➡	person som kneler hudtype 1–2 vendt mot høyre
+🧎🏻♀	kvinne som kneler hudtype 1–2
+🧎🏻♀➡	kvinne som kneler hudtype 1–2 vendt mot høyre
+🧎🏻♂	mann som kneler hudtype 1–2
+🧎🏻♂➡	mann som kneler hudtype 1–2 vendt mot høyre
 🧎🏼	person som kneler hudtype 3
-🧎🏼‍➡	person som kneler hudtype 3 vendt mot høyre
-🧎🏼‍♀	kvinne som kneler hudtype 3
-🧎🏼‍♀‍➡	kvinne som kneler hudtype 3 vendt mot høyre
-🧎🏼‍♂	mann som kneler hudtype 3
-🧎🏼‍♂‍➡	mann som kneler hudtype 3 vendt mot høyre
+🧎🏼➡	person som kneler hudtype 3 vendt mot høyre
+🧎🏼♀	kvinne som kneler hudtype 3
+🧎🏼♀➡	kvinne som kneler hudtype 3 vendt mot høyre
+🧎🏼♂	mann som kneler hudtype 3
+🧎🏼♂➡	mann som kneler hudtype 3 vendt mot høyre
 🧎🏽	person som kneler hudtype 4
-🧎🏽‍➡	person som kneler hudtype 4 vendt mot høyre
-🧎🏽‍♀	kvinne som kneler hudtype 4
-🧎🏽‍♀‍➡	kvinne som kneler hudtype 4 vendt mot høyre
-🧎🏽‍♂	mann som kneler hudtype 4
-🧎🏽‍♂‍➡	mann som kneler hudtype 4 vendt mot høyre
+🧎🏽➡	person som kneler hudtype 4 vendt mot høyre
+🧎🏽♀	kvinne som kneler hudtype 4
+🧎🏽♀➡	kvinne som kneler hudtype 4 vendt mot høyre
+🧎🏽♂	mann som kneler hudtype 4
+🧎🏽♂➡	mann som kneler hudtype 4 vendt mot høyre
 🧎🏾	person som kneler hudtype 5
-🧎🏾‍➡	person som kneler hudtype 5 vendt mot høyre
-🧎🏾‍♀	kvinne som kneler hudtype 5
-🧎🏾‍♀‍➡	kvinne som kneler hudtype 5 vendt mot høyre
-🧎🏾‍♂	mann som kneler hudtype 5
-🧎🏾‍♂‍➡	mann som kneler hudtype 5 vendt mot høyre
+🧎🏾➡	person som kneler hudtype 5 vendt mot høyre
+🧎🏾♀	kvinne som kneler hudtype 5
+🧎🏾♀➡	kvinne som kneler hudtype 5 vendt mot høyre
+🧎🏾♂	mann som kneler hudtype 5
+🧎🏾♂➡	mann som kneler hudtype 5 vendt mot høyre
 🧎🏿	person som kneler hudtype 6
-🧎🏿‍➡	person som kneler hudtype 6 vendt mot høyre
-🧎🏿‍♀	kvinne som kneler hudtype 6
-🧎🏿‍♀‍➡	kvinne som kneler hudtype 6 vendt mot høyre
-🧎🏿‍♂	mann som kneler hudtype 6
-🧎🏿‍♂‍➡	mann som kneler hudtype 6 vendt mot høyre
+🧎🏿➡	person som kneler hudtype 6 vendt mot høyre
+🧎🏿♀	kvinne som kneler hudtype 6
+🧎🏿♀➡	kvinne som kneler hudtype 6 vendt mot høyre
+🧎🏿♂	mann som kneler hudtype 6
+🧎🏿♂➡	mann som kneler hudtype 6 vendt mot høyre
 🧏	døv person
-🧏‍♀	døv kvinne
-🧏‍♂	døv mann
+🧏♀	døv kvinne
+🧏♂	døv mann
 🧏🏻	døv person hudtype 1–2
-🧏🏻‍♀	døv kvinne hudtype 1–2
-🧏🏻‍♂	døv mann hudtype 1–2
+🧏🏻♀	døv kvinne hudtype 1–2
+🧏🏻♂	døv mann hudtype 1–2
 🧏🏼	døv person hudtype 3
-🧏🏼‍♀	døv kvinne hudtype 3
-🧏🏼‍♂	døv mann hudtype 3
+🧏🏼♀	døv kvinne hudtype 3
+🧏🏼♂	døv mann hudtype 3
 🧏🏽	døv person hudtype 4
-🧏🏽‍♀	døv kvinne hudtype 4
-🧏🏽‍♂	døv mann hudtype 4
+🧏🏽♀	døv kvinne hudtype 4
+🧏🏽♂	døv mann hudtype 4
 🧏🏾	døv person hudtype 5
-🧏🏾‍♀	døv kvinne hudtype 5
-🧏🏾‍♂	døv mann hudtype 5
+🧏🏾♀	døv kvinne hudtype 5
+🧏🏾♂	døv mann hudtype 5
 🧏🏿	døv person hudtype 6
-🧏🏿‍♀	døv kvinne hudtype 6
-🧏🏿‍♂	døv mann hudtype 6
+🧏🏿♀	døv kvinne hudtype 6
+🧏🏿♂	døv mann hudtype 6
 🧐	fjes med monokkel
 🧑	voksen
-🧑‍✈	pilot
-🧑‍⚕	helsearbeider
-🧑‍⚖	dommer
-🧑‍🌾	gårdbruker
-🧑‍🍳	kokk
-🧑‍🍼	person som mater baby
-🧑‍🎄	julenisse
-🧑‍🎓	student
-🧑‍🎤	artist
-🧑‍🎨	kunstner
-🧑‍🏫	lærer
-🧑‍🏭	industriarbeider
+🧑✈	pilot
+🧑⚕	helsearbeider
+🧑⚖	dommer
+🧑🌾	gårdbruker
+🧑🍳	kokk
+🧑🍼	person som mater baby
+🧑🎄	julenisse
+🧑🎓	student
+🧑🎤	artist
+🧑🎨	kunstner
+🧑🏫	lærer
+🧑🏭	industriarbeider
 🧑🏻	voksen hudtype 1–2
-🧑🏻‍✈	pilot hudtype 1–2
-🧑🏻‍❤‍💋‍🧑🏼	kyss voksen voksen hudtype 1–2 hudtype 3
-🧑🏻‍❤‍💋‍🧑🏽	kyss voksen voksen hudtype 1–2 hudtype 4
-🧑🏻‍❤‍💋‍🧑🏾	kyss voksen voksen hudtype 1–2 hudtype 5
-🧑🏻‍❤‍💋‍🧑🏿	kyss voksen voksen hudtype 1–2 hudtype 6
-🧑🏻‍❤‍🧑🏼	par med hjerte voksen voksen hudtype 1–2 hudtype 3
-🧑🏻‍❤‍🧑🏽	par med hjerte voksen voksen hudtype 1–2 hudtype 4
-🧑🏻‍❤‍🧑🏾	par med hjerte voksen voksen hudtype 1–2 hudtype 5
-🧑🏻‍❤‍🧑🏿	par med hjerte voksen voksen hudtype 1–2 hudtype 6
-🧑🏻‍⚕	helsearbeider hudtype 1–2
-🧑🏻‍⚖	dommer hudtype 1–2
-🧑🏻‍🌾	gårdbruker hudtype 1–2
-🧑🏻‍🍳	kokk hudtype 1–2
-🧑🏻‍🍼	person som mater baby hudtype 1–2
-🧑🏻‍🎄	julenisse hudtype 1–2
-🧑🏻‍🎓	student hudtype 1–2
-🧑🏻‍🎤	artist hudtype 1–2
-🧑🏻‍🎨	kunstner hudtype 1–2
-🧑🏻‍🏫	lærer hudtype 1–2
-🧑🏻‍🏭	industriarbeider hudtype 1–2
-🧑🏻‍🐰‍🧑🏼	personer med kaninører hudtype 1–2 hudtype 3
-🧑🏻‍🐰‍🧑🏽	personer med kaninører hudtype 1–2 hudtype 4
-🧑🏻‍🐰‍🧑🏾	personer med kaninører hudtype 1–2 hudtype 5
-🧑🏻‍🐰‍🧑🏿	personer med kaninører hudtype 1–2 hudtype 6
-🧑🏻‍💻	IT-ekspert hudtype 1–2
-🧑🏻‍💼	kontorarbeider hudtype 1–2
-🧑🏻‍🔧	mekaniker hudtype 1–2
-🧑🏻‍🔬	forsker hudtype 1–2
-🧑🏻‍🚀	astronaut hudtype 1–2
-🧑🏻‍🚒	brannkonstabel hudtype 1–2
-🧑🏻‍🤝‍🧑🏻	personer som leier hudtype 1–2
-🧑🏻‍🤝‍🧑🏼	personer som leier hudtype 1–2 hudtype 3
-🧑🏻‍🤝‍🧑🏽	personer som leier hudtype 1–2 hudtype 4
-🧑🏻‍🤝‍🧑🏾	personer som leier hudtype 1–2 hudtype 5
-🧑🏻‍🤝‍🧑🏿	personer som leier hudtype 1–2 hudtype 6
-🧑🏻‍🦯	person med blindestokk hudtype 1–2
-🧑🏻‍🦯‍➡	person med blindestokk hudtype 1–2 vendt mot høyre
-🧑🏻‍🦰	voksen hudtype 1–2 rødt hår
-🧑🏻‍🦱	voksen hudtype 1–2 kruset hår
-🧑🏻‍🦲	voksen hudtype 1–2 skallet
-🧑🏻‍🦳	voksen hudtype 1–2 grått hår
-🧑🏻‍🦼	person i motorisert rullestol hudtype 1–2
-🧑🏻‍🦼‍➡	person i motorisert rullestol hudtype 1–2 vendt mot høyre
-🧑🏻‍🦽	person i manuell rullestol hudtype 1–2
-🧑🏻‍🦽‍➡	person i manuell rullestol hudtype 1–2 vendt mot høyre
-🧑🏻‍🩰	ballettdanser hudtype 1–2
-🧑🏻‍🫯‍🧑🏼	brytere hudtype 1–2 hudtype 3
-🧑🏻‍🫯‍🧑🏽	brytere hudtype 1–2 hudtype 4
-🧑🏻‍🫯‍🧑🏾	brytere hudtype 1–2 hudtype 5
-🧑🏻‍🫯‍🧑🏿	brytere hudtype 1–2 hudtype 6
+🧑🏻✈	pilot hudtype 1–2
+🧑🏻❤💋🧑🏼	kyss voksen voksen hudtype 1–2 hudtype 3
+🧑🏻❤💋🧑🏽	kyss voksen voksen hudtype 1–2 hudtype 4
+🧑🏻❤💋🧑🏾	kyss voksen voksen hudtype 1–2 hudtype 5
+🧑🏻❤💋🧑🏿	kyss voksen voksen hudtype 1–2 hudtype 6
+🧑🏻❤🧑🏼	par med hjerte voksen voksen hudtype 1–2 hudtype 3
+🧑🏻❤🧑🏽	par med hjerte voksen voksen hudtype 1–2 hudtype 4
+🧑🏻❤🧑🏾	par med hjerte voksen voksen hudtype 1–2 hudtype 5
+🧑🏻❤🧑🏿	par med hjerte voksen voksen hudtype 1–2 hudtype 6
+🧑🏻⚕	helsearbeider hudtype 1–2
+🧑🏻⚖	dommer hudtype 1–2
+🧑🏻🌾	gårdbruker hudtype 1–2
+🧑🏻🍳	kokk hudtype 1–2
+🧑🏻🍼	person som mater baby hudtype 1–2
+🧑🏻🎄	julenisse hudtype 1–2
+🧑🏻🎓	student hudtype 1–2
+🧑🏻🎤	artist hudtype 1–2
+🧑🏻🎨	kunstner hudtype 1–2
+🧑🏻🏫	lærer hudtype 1–2
+🧑🏻🏭	industriarbeider hudtype 1–2
+🧑🏻🐰🧑🏼	personer med kaninører hudtype 1–2 hudtype 3
+🧑🏻🐰🧑🏽	personer med kaninører hudtype 1–2 hudtype 4
+🧑🏻🐰🧑🏾	personer med kaninører hudtype 1–2 hudtype 5
+🧑🏻🐰🧑🏿	personer med kaninører hudtype 1–2 hudtype 6
+🧑🏻💻	IT-ekspert hudtype 1–2
+🧑🏻💼	kontorarbeider hudtype 1–2
+🧑🏻🔧	mekaniker hudtype 1–2
+🧑🏻🔬	forsker hudtype 1–2
+🧑🏻🚀	astronaut hudtype 1–2
+🧑🏻🚒	brannkonstabel hudtype 1–2
+🧑🏻🤝🧑🏻	personer som leier hudtype 1–2
+🧑🏻🤝🧑🏼	personer som leier hudtype 1–2 hudtype 3
+🧑🏻🤝🧑🏽	personer som leier hudtype 1–2 hudtype 4
+🧑🏻🤝🧑🏾	personer som leier hudtype 1–2 hudtype 5
+🧑🏻🤝🧑🏿	personer som leier hudtype 1–2 hudtype 6
+🧑🏻🦯	person med blindestokk hudtype 1–2
+🧑🏻🦯➡	person med blindestokk hudtype 1–2 vendt mot høyre
+🧑🏻🦰	voksen hudtype 1–2 rødt hår
+🧑🏻🦱	voksen hudtype 1–2 kruset hår
+🧑🏻🦲	voksen hudtype 1–2 skallet
+🧑🏻🦳	voksen hudtype 1–2 grått hår
+🧑🏻🦼	person i motorisert rullestol hudtype 1–2
+🧑🏻🦼➡	person i motorisert rullestol hudtype 1–2 vendt mot høyre
+🧑🏻🦽	person i manuell rullestol hudtype 1–2
+🧑🏻🦽➡	person i manuell rullestol hudtype 1–2 vendt mot høyre
+🧑🏻🩰	ballettdanser hudtype 1–2
+🧑🏻🫯🧑🏼	brytere hudtype 1–2 hudtype 3
+🧑🏻🫯🧑🏽	brytere hudtype 1–2 hudtype 4
+🧑🏻🫯🧑🏾	brytere hudtype 1–2 hudtype 5
+🧑🏻🫯🧑🏿	brytere hudtype 1–2 hudtype 6
 🧑🏼	voksen hudtype 3
-🧑🏼‍✈	pilot hudtype 3
-🧑🏼‍❤‍💋‍🧑🏻	kyss voksen voksen hudtype 3 hudtype 1–2
-🧑🏼‍❤‍💋‍🧑🏽	kyss voksen voksen hudtype 3 hudtype 4
-🧑🏼‍❤‍💋‍🧑🏾	kyss voksen voksen hudtype 3 hudtype 5
-🧑🏼‍❤‍💋‍🧑🏿	kyss voksen voksen hudtype 3 hudtype 6
-🧑🏼‍❤‍🧑🏻	par med hjerte voksen voksen hudtype 3 hudtype 1–2
-🧑🏼‍❤‍🧑🏽	par med hjerte voksen voksen hudtype 3 hudtype 4
-🧑🏼‍❤‍🧑🏾	par med hjerte voksen voksen hudtype 3 hudtype 5
-🧑🏼‍❤‍🧑🏿	par med hjerte voksen voksen hudtype 3 hudtype 6
-🧑🏼‍⚕	helsearbeider hudtype 3
-🧑🏼‍⚖	dommer hudtype 3
-🧑🏼‍🌾	gårdbruker hudtype 3
-🧑🏼‍🍳	kokk hudtype 3
-🧑🏼‍🍼	person som mater baby hudtype 3
-🧑🏼‍🎄	julenisse hudtype 3
-🧑🏼‍🎓	student hudtype 3
-🧑🏼‍🎤	artist hudtype 3
-🧑🏼‍🎨	kunstner hudtype 3
-🧑🏼‍🏫	lærer hudtype 3
-🧑🏼‍🏭	industriarbeider hudtype 3
-🧑🏼‍🐰‍🧑🏻	personer med kaninører hudtype 3 hudtype 1–2
-🧑🏼‍🐰‍🧑🏽	personer med kaninører hudtype 3 hudtype 4
-🧑🏼‍🐰‍🧑🏾	personer med kaninører hudtype 3 hudtype 5
-🧑🏼‍🐰‍🧑🏿	personer med kaninører hudtype 3 hudtype 6
-🧑🏼‍💻	IT-ekspert hudtype 3
-🧑🏼‍💼	kontorarbeider hudtype 3
-🧑🏼‍🔧	mekaniker hudtype 3
-🧑🏼‍🔬	forsker hudtype 3
-🧑🏼‍🚀	astronaut hudtype 3
-🧑🏼‍🚒	brannkonstabel hudtype 3
-🧑🏼‍🤝‍🧑🏻	personer som leier hudtype 3 hudtype 1–2
-🧑🏼‍🤝‍🧑🏼	personer som leier hudtype 3
-🧑🏼‍🤝‍🧑🏽	personer som leier hudtype 3 hudtype 4
-🧑🏼‍🤝‍🧑🏾	personer som leier hudtype 3 hudtype 5
-🧑🏼‍🤝‍🧑🏿	personer som leier hudtype 3 hudtype 6
-🧑🏼‍🦯	person med blindestokk hudtype 3
-🧑🏼‍🦯‍➡	person med blindestokk hudtype 3 vendt mot høyre
-🧑🏼‍🦰	voksen hudtype 3 rødt hår
-🧑🏼‍🦱	voksen hudtype 3 kruset hår
-🧑🏼‍🦲	voksen hudtype 3 skallet
-🧑🏼‍🦳	voksen hudtype 3 grått hår
-🧑🏼‍🦼	person i motorisert rullestol hudtype 3
-🧑🏼‍🦼‍➡	person i motorisert rullestol hudtype 3 vendt mot høyre
-🧑🏼‍🦽	person i manuell rullestol hudtype 3
-🧑🏼‍🦽‍➡	person i manuell rullestol hudtype 3 vendt mot høyre
-🧑🏼‍🩰	ballettdanser hudtype 3
-🧑🏼‍🫯‍🧑🏻	brytere hudtype 3 hudtype 1–2
-🧑🏼‍🫯‍🧑🏽	brytere hudtype 3 hudtype 4
-🧑🏼‍🫯‍🧑🏾	brytere hudtype 3 hudtype 5
-🧑🏼‍🫯‍🧑🏿	brytere hudtype 3 hudtype 6
+🧑🏼✈	pilot hudtype 3
+🧑🏼❤💋🧑🏻	kyss voksen voksen hudtype 3 hudtype 1–2
+🧑🏼❤💋🧑🏽	kyss voksen voksen hudtype 3 hudtype 4
+🧑🏼❤💋🧑🏾	kyss voksen voksen hudtype 3 hudtype 5
+🧑🏼❤💋🧑🏿	kyss voksen voksen hudtype 3 hudtype 6
+🧑🏼❤🧑🏻	par med hjerte voksen voksen hudtype 3 hudtype 1–2
+🧑🏼❤🧑🏽	par med hjerte voksen voksen hudtype 3 hudtype 4
+🧑🏼❤🧑🏾	par med hjerte voksen voksen hudtype 3 hudtype 5
+🧑🏼❤🧑🏿	par med hjerte voksen voksen hudtype 3 hudtype 6
+🧑🏼⚕	helsearbeider hudtype 3
+🧑🏼⚖	dommer hudtype 3
+🧑🏼🌾	gårdbruker hudtype 3
+🧑🏼🍳	kokk hudtype 3
+🧑🏼🍼	person som mater baby hudtype 3
+🧑🏼🎄	julenisse hudtype 3
+🧑🏼🎓	student hudtype 3
+🧑🏼🎤	artist hudtype 3
+🧑🏼🎨	kunstner hudtype 3
+🧑🏼🏫	lærer hudtype 3
+🧑🏼🏭	industriarbeider hudtype 3
+🧑🏼🐰🧑🏻	personer med kaninører hudtype 3 hudtype 1–2
+🧑🏼🐰🧑🏽	personer med kaninører hudtype 3 hudtype 4
+🧑🏼🐰🧑🏾	personer med kaninører hudtype 3 hudtype 5
+🧑🏼🐰🧑🏿	personer med kaninører hudtype 3 hudtype 6
+🧑🏼💻	IT-ekspert hudtype 3
+🧑🏼💼	kontorarbeider hudtype 3
+🧑🏼🔧	mekaniker hudtype 3
+🧑🏼🔬	forsker hudtype 3
+🧑🏼🚀	astronaut hudtype 3
+🧑🏼🚒	brannkonstabel hudtype 3
+🧑🏼🤝🧑🏻	personer som leier hudtype 3 hudtype 1–2
+🧑🏼🤝🧑🏼	personer som leier hudtype 3
+🧑🏼🤝🧑🏽	personer som leier hudtype 3 hudtype 4
+🧑🏼🤝🧑🏾	personer som leier hudtype 3 hudtype 5
+🧑🏼🤝🧑🏿	personer som leier hudtype 3 hudtype 6
+🧑🏼🦯	person med blindestokk hudtype 3
+🧑🏼🦯➡	person med blindestokk hudtype 3 vendt mot høyre
+🧑🏼🦰	voksen hudtype 3 rødt hår
+🧑🏼🦱	voksen hudtype 3 kruset hår
+🧑🏼🦲	voksen hudtype 3 skallet
+🧑🏼🦳	voksen hudtype 3 grått hår
+🧑🏼🦼	person i motorisert rullestol hudtype 3
+🧑🏼🦼➡	person i motorisert rullestol hudtype 3 vendt mot høyre
+🧑🏼🦽	person i manuell rullestol hudtype 3
+🧑🏼🦽➡	person i manuell rullestol hudtype 3 vendt mot høyre
+🧑🏼🩰	ballettdanser hudtype 3
+🧑🏼🫯🧑🏻	brytere hudtype 3 hudtype 1–2
+🧑🏼🫯🧑🏽	brytere hudtype 3 hudtype 4
+🧑🏼🫯🧑🏾	brytere hudtype 3 hudtype 5
+🧑🏼🫯🧑🏿	brytere hudtype 3 hudtype 6
 🧑🏽	voksen hudtype 4
-🧑🏽‍✈	pilot hudtype 4
-🧑🏽‍❤‍💋‍🧑🏻	kyss voksen voksen hudtype 4 hudtype 1–2
-🧑🏽‍❤‍💋‍🧑🏼	kyss voksen voksen hudtype 4 hudtype 3
-🧑🏽‍❤‍💋‍🧑🏾	kyss voksen voksen hudtype 4 hudtype 5
-🧑🏽‍❤‍💋‍🧑🏿	kyss voksen voksen hudtype 4 hudtype 6
-🧑🏽‍❤‍🧑🏻	par med hjerte voksen voksen hudtype 4 hudtype 1–2
-🧑🏽‍❤‍🧑🏼	par med hjerte voksen voksen hudtype 4 hudtype 3
-🧑🏽‍❤‍🧑🏾	par med hjerte voksen voksen hudtype 4 hudtype 5
-🧑🏽‍❤‍🧑🏿	par med hjerte voksen voksen hudtype 4 hudtype 6
-🧑🏽‍⚕	helsearbeider hudtype 4
-🧑🏽‍⚖	dommer hudtype 4
-🧑🏽‍🌾	gårdbruker hudtype 4
-🧑🏽‍🍳	kokk hudtype 4
-🧑🏽‍🍼	person som mater baby hudtype 4
-🧑🏽‍🎄	julenisse hudtype 4
-🧑🏽‍🎓	student hudtype 4
-🧑🏽‍🎤	artist hudtype 4
-🧑🏽‍🎨	kunstner hudtype 4
-🧑🏽‍🏫	lærer hudtype 4
-🧑🏽‍🏭	industriarbeider hudtype 4
-🧑🏽‍🐰‍🧑🏻	personer med kaninører hudtype 4 hudtype 1–2
-🧑🏽‍🐰‍🧑🏼	personer med kaninører hudtype 4 hudtype 3
-🧑🏽‍🐰‍🧑🏾	personer med kaninører hudtype 4 hudtype 5
-🧑🏽‍🐰‍🧑🏿	personer med kaninører hudtype 4 hudtype 6
-🧑🏽‍💻	IT-ekspert hudtype 4
-🧑🏽‍💼	kontorarbeider hudtype 4
-🧑🏽‍🔧	mekaniker hudtype 4
-🧑🏽‍🔬	forsker hudtype 4
-🧑🏽‍🚀	astronaut hudtype 4
-🧑🏽‍🚒	brannkonstabel hudtype 4
-🧑🏽‍🤝‍🧑🏻	personer som leier hudtype 4 hudtype 1–2
-🧑🏽‍🤝‍🧑🏼	personer som leier hudtype 4 hudtype 3
-🧑🏽‍🤝‍🧑🏽	personer som leier hudtype 4
-🧑🏽‍🤝‍🧑🏾	personer som leier hudtype 4 hudtype 5
-🧑🏽‍🤝‍🧑🏿	personer som leier hudtype 4 hudtype 6
-🧑🏽‍🦯	person med blindestokk hudtype 4
-🧑🏽‍🦯‍➡	person med blindestokk hudtype 4 vendt mot høyre
-🧑🏽‍🦰	voksen hudtype 4 rødt hår
-🧑🏽‍🦱	voksen hudtype 4 kruset hår
-🧑🏽‍🦲	voksen hudtype 4 skallet
-🧑🏽‍🦳	voksen hudtype 4 grått hår
-🧑🏽‍🦼	person i motorisert rullestol hudtype 4
-🧑🏽‍🦼‍➡	person i motorisert rullestol hudtype 4 vendt mot høyre
-🧑🏽‍🦽	person i manuell rullestol hudtype 4
-🧑🏽‍🦽‍➡	person i manuell rullestol hudtype 4 vendt mot høyre
-🧑🏽‍🩰	ballettdanser hudtype 4
-🧑🏽‍🫯‍🧑🏻	brytere hudtype 4 hudtype 1–2
-🧑🏽‍🫯‍🧑🏼	brytere hudtype 4 hudtype 3
-🧑🏽‍🫯‍🧑🏾	brytere hudtype 4 hudtype 5
-🧑🏽‍🫯‍🧑🏿	brytere hudtype 4 hudtype 6
+🧑🏽✈	pilot hudtype 4
+🧑🏽❤💋🧑🏻	kyss voksen voksen hudtype 4 hudtype 1–2
+🧑🏽❤💋🧑🏼	kyss voksen voksen hudtype 4 hudtype 3
+🧑🏽❤💋🧑🏾	kyss voksen voksen hudtype 4 hudtype 5
+🧑🏽❤💋🧑🏿	kyss voksen voksen hudtype 4 hudtype 6
+🧑🏽❤🧑🏻	par med hjerte voksen voksen hudtype 4 hudtype 1–2
+🧑🏽❤🧑🏼	par med hjerte voksen voksen hudtype 4 hudtype 3
+🧑🏽❤🧑🏾	par med hjerte voksen voksen hudtype 4 hudtype 5
+🧑🏽❤🧑🏿	par med hjerte voksen voksen hudtype 4 hudtype 6
+🧑🏽⚕	helsearbeider hudtype 4
+🧑🏽⚖	dommer hudtype 4
+🧑🏽🌾	gårdbruker hudtype 4
+🧑🏽🍳	kokk hudtype 4
+🧑🏽🍼	person som mater baby hudtype 4
+🧑🏽🎄	julenisse hudtype 4
+🧑🏽🎓	student hudtype 4
+🧑🏽🎤	artist hudtype 4
+🧑🏽🎨	kunstner hudtype 4
+🧑🏽🏫	lærer hudtype 4
+🧑🏽🏭	industriarbeider hudtype 4
+🧑🏽🐰🧑🏻	personer med kaninører hudtype 4 hudtype 1–2
+🧑🏽🐰🧑🏼	personer med kaninører hudtype 4 hudtype 3
+🧑🏽🐰🧑🏾	personer med kaninører hudtype 4 hudtype 5
+🧑🏽🐰🧑🏿	personer med kaninører hudtype 4 hudtype 6
+🧑🏽💻	IT-ekspert hudtype 4
+🧑🏽💼	kontorarbeider hudtype 4
+🧑🏽🔧	mekaniker hudtype 4
+🧑🏽🔬	forsker hudtype 4
+🧑🏽🚀	astronaut hudtype 4
+🧑🏽🚒	brannkonstabel hudtype 4
+🧑🏽🤝🧑🏻	personer som leier hudtype 4 hudtype 1–2
+🧑🏽🤝🧑🏼	personer som leier hudtype 4 hudtype 3
+🧑🏽🤝🧑🏽	personer som leier hudtype 4
+🧑🏽🤝🧑🏾	personer som leier hudtype 4 hudtype 5
+🧑🏽🤝🧑🏿	personer som leier hudtype 4 hudtype 6
+🧑🏽🦯	person med blindestokk hudtype 4
+🧑🏽🦯➡	person med blindestokk hudtype 4 vendt mot høyre
+🧑🏽🦰	voksen hudtype 4 rødt hår
+🧑🏽🦱	voksen hudtype 4 kruset hår
+🧑🏽🦲	voksen hudtype 4 skallet
+🧑🏽🦳	voksen hudtype 4 grått hår
+🧑🏽🦼	person i motorisert rullestol hudtype 4
+🧑🏽🦼➡	person i motorisert rullestol hudtype 4 vendt mot høyre
+🧑🏽🦽	person i manuell rullestol hudtype 4
+🧑🏽🦽➡	person i manuell rullestol hudtype 4 vendt mot høyre
+🧑🏽🩰	ballettdanser hudtype 4
+🧑🏽🫯🧑🏻	brytere hudtype 4 hudtype 1–2
+🧑🏽🫯🧑🏼	brytere hudtype 4 hudtype 3
+🧑🏽🫯🧑🏾	brytere hudtype 4 hudtype 5
+🧑🏽🫯🧑🏿	brytere hudtype 4 hudtype 6
 🧑🏾	voksen hudtype 5
-🧑🏾‍✈	pilot hudtype 5
-🧑🏾‍❤‍💋‍🧑🏻	kyss voksen voksen hudtype 5 hudtype 1–2
-🧑🏾‍❤‍💋‍🧑🏼	kyss voksen voksen hudtype 5 hudtype 3
-🧑🏾‍❤‍💋‍🧑🏽	kyss voksen voksen hudtype 5 hudtype 4
-🧑🏾‍❤‍💋‍🧑🏿	kyss voksen voksen hudtype 5 hudtype 6
-🧑🏾‍❤‍🧑🏻	par med hjerte voksen voksen hudtype 5 hudtype 1–2
-🧑🏾‍❤‍🧑🏼	par med hjerte voksen voksen hudtype 5 hudtype 3
-🧑🏾‍❤‍🧑🏽	par med hjerte voksen voksen hudtype 5 hudtype 4
-🧑🏾‍❤‍🧑🏿	par med hjerte voksen voksen hudtype 5 hudtype 6
-🧑🏾‍⚕	helsearbeider hudtype 5
-🧑🏾‍⚖	dommer hudtype 5
-🧑🏾‍🌾	gårdbruker hudtype 5
-🧑🏾‍🍳	kokk hudtype 5
-🧑🏾‍🍼	person som mater baby hudtype 5
-🧑🏾‍🎄	julenisse hudtype 5
-🧑🏾‍🎓	student hudtype 5
-🧑🏾‍🎤	artist hudtype 5
-🧑🏾‍🎨	kunstner hudtype 5
-🧑🏾‍🏫	lærer hudtype 5
-🧑🏾‍🏭	industriarbeider hudtype 5
-🧑🏾‍🐰‍🧑🏻	personer med kaninører hudtype 5 hudtype 1–2
-🧑🏾‍🐰‍🧑🏼	personer med kaninører hudtype 5 hudtype 3
-🧑🏾‍🐰‍🧑🏽	personer med kaninører hudtype 5 hudtype 4
-🧑🏾‍🐰‍🧑🏿	personer med kaninører hudtype 5 hudtype 6
-🧑🏾‍💻	IT-ekspert hudtype 5
-🧑🏾‍💼	kontorarbeider hudtype 5
-🧑🏾‍🔧	mekaniker hudtype 5
-🧑🏾‍🔬	forsker hudtype 5
-🧑🏾‍🚀	astronaut hudtype 5
-🧑🏾‍🚒	brannkonstabel hudtype 5
-🧑🏾‍🤝‍🧑🏻	personer som leier hudtype 5 hudtype 1–2
-🧑🏾‍🤝‍🧑🏼	personer som leier hudtype 5 hudtype 3
-🧑🏾‍🤝‍🧑🏽	personer som leier hudtype 5 hudtype 4
-🧑🏾‍🤝‍🧑🏾	personer som leier hudtype 5
-🧑🏾‍🤝‍🧑🏿	personer som leier hudtype 5 hudtype 6
-🧑🏾‍🦯	person med blindestokk hudtype 5
-🧑🏾‍🦯‍➡	person med blindestokk hudtype 5 vendt mot høyre
-🧑🏾‍🦰	voksen hudtype 5 rødt hår
-🧑🏾‍🦱	voksen hudtype 5 kruset hår
-🧑🏾‍🦲	voksen hudtype 5 skallet
-🧑🏾‍🦳	voksen hudtype 5 grått hår
-🧑🏾‍🦼	person i motorisert rullestol hudtype 5
-🧑🏾‍🦼‍➡	person i motorisert rullestol hudtype 5 vendt mot høyre
-🧑🏾‍🦽	person i manuell rullestol hudtype 5
-🧑🏾‍🦽‍➡	person i manuell rullestol hudtype 5 vendt mot høyre
-🧑🏾‍🩰	ballettdanser hudtype 5
-🧑🏾‍🫯‍🧑🏻	brytere hudtype 5 hudtype 1–2
-🧑🏾‍🫯‍🧑🏼	brytere hudtype 5 hudtype 3
-🧑🏾‍🫯‍🧑🏽	brytere hudtype 5 hudtype 4
-🧑🏾‍🫯‍🧑🏿	brytere hudtype 5 hudtype 6
+🧑🏾✈	pilot hudtype 5
+🧑🏾❤💋🧑🏻	kyss voksen voksen hudtype 5 hudtype 1–2
+🧑🏾❤💋🧑🏼	kyss voksen voksen hudtype 5 hudtype 3
+🧑🏾❤💋🧑🏽	kyss voksen voksen hudtype 5 hudtype 4
+🧑🏾❤💋🧑🏿	kyss voksen voksen hudtype 5 hudtype 6
+🧑🏾❤🧑🏻	par med hjerte voksen voksen hudtype 5 hudtype 1–2
+🧑🏾❤🧑🏼	par med hjerte voksen voksen hudtype 5 hudtype 3
+🧑🏾❤🧑🏽	par med hjerte voksen voksen hudtype 5 hudtype 4
+🧑🏾❤🧑🏿	par med hjerte voksen voksen hudtype 5 hudtype 6
+🧑🏾⚕	helsearbeider hudtype 5
+🧑🏾⚖	dommer hudtype 5
+🧑🏾🌾	gårdbruker hudtype 5
+🧑🏾🍳	kokk hudtype 5
+🧑🏾🍼	person som mater baby hudtype 5
+🧑🏾🎄	julenisse hudtype 5
+🧑🏾🎓	student hudtype 5
+🧑🏾🎤	artist hudtype 5
+🧑🏾🎨	kunstner hudtype 5
+🧑🏾🏫	lærer hudtype 5
+🧑🏾🏭	industriarbeider hudtype 5
+🧑🏾🐰🧑🏻	personer med kaninører hudtype 5 hudtype 1–2
+🧑🏾🐰🧑🏼	personer med kaninører hudtype 5 hudtype 3
+🧑🏾🐰🧑🏽	personer med kaninører hudtype 5 hudtype 4
+🧑🏾🐰🧑🏿	personer med kaninører hudtype 5 hudtype 6
+🧑🏾💻	IT-ekspert hudtype 5
+🧑🏾💼	kontorarbeider hudtype 5
+🧑🏾🔧	mekaniker hudtype 5
+🧑🏾🔬	forsker hudtype 5
+🧑🏾🚀	astronaut hudtype 5
+🧑🏾🚒	brannkonstabel hudtype 5
+🧑🏾🤝🧑🏻	personer som leier hudtype 5 hudtype 1–2
+🧑🏾🤝🧑🏼	personer som leier hudtype 5 hudtype 3
+🧑🏾🤝🧑🏽	personer som leier hudtype 5 hudtype 4
+🧑🏾🤝🧑🏾	personer som leier hudtype 5
+🧑🏾🤝🧑🏿	personer som leier hudtype 5 hudtype 6
+🧑🏾🦯	person med blindestokk hudtype 5
+🧑🏾🦯➡	person med blindestokk hudtype 5 vendt mot høyre
+🧑🏾🦰	voksen hudtype 5 rødt hår
+🧑🏾🦱	voksen hudtype 5 kruset hår
+🧑🏾🦲	voksen hudtype 5 skallet
+🧑🏾🦳	voksen hudtype 5 grått hår
+🧑🏾🦼	person i motorisert rullestol hudtype 5
+🧑🏾🦼➡	person i motorisert rullestol hudtype 5 vendt mot høyre
+🧑🏾🦽	person i manuell rullestol hudtype 5
+🧑🏾🦽➡	person i manuell rullestol hudtype 5 vendt mot høyre
+🧑🏾🩰	ballettdanser hudtype 5
+🧑🏾🫯🧑🏻	brytere hudtype 5 hudtype 1–2
+🧑🏾🫯🧑🏼	brytere hudtype 5 hudtype 3
+🧑🏾🫯🧑🏽	brytere hudtype 5 hudtype 4
+🧑🏾🫯🧑🏿	brytere hudtype 5 hudtype 6
 🧑🏿	voksen hudtype 6
-🧑🏿‍✈	pilot hudtype 6
-🧑🏿‍❤‍💋‍🧑🏻	kyss voksen voksen hudtype 6 hudtype 1–2
-🧑🏿‍❤‍💋‍🧑🏼	kyss voksen voksen hudtype 6 hudtype 3
-🧑🏿‍❤‍💋‍🧑🏽	kyss voksen voksen hudtype 6 hudtype 4
-🧑🏿‍❤‍💋‍🧑🏾	kyss voksen voksen hudtype 6 hudtype 5
-🧑🏿‍❤‍🧑🏻	par med hjerte voksen voksen hudtype 6 hudtype 1–2
-🧑🏿‍❤‍🧑🏼	par med hjerte voksen voksen hudtype 6 hudtype 3
-🧑🏿‍❤‍🧑🏽	par med hjerte voksen voksen hudtype 6 hudtype 4
-🧑🏿‍❤‍🧑🏾	par med hjerte voksen voksen hudtype 6 hudtype 5
-🧑🏿‍⚕	helsearbeider hudtype 6
-🧑🏿‍⚖	dommer hudtype 6
-🧑🏿‍🌾	gårdbruker hudtype 6
-🧑🏿‍🍳	kokk hudtype 6
-🧑🏿‍🍼	person som mater baby hudtype 6
-🧑🏿‍🎄	julenisse hudtype 6
-🧑🏿‍🎓	student hudtype 6
-🧑🏿‍🎤	artist hudtype 6
-🧑🏿‍🎨	kunstner hudtype 6
-🧑🏿‍🏫	lærer hudtype 6
-🧑🏿‍🏭	industriarbeider hudtype 6
-🧑🏿‍🐰‍🧑🏻	personer med kaninører hudtype 6 hudtype 1–2
-🧑🏿‍🐰‍🧑🏼	personer med kaninører hudtype 6 hudtype 3
-🧑🏿‍🐰‍🧑🏽	personer med kaninører hudtype 6 hudtype 4
-🧑🏿‍🐰‍🧑🏾	personer med kaninører hudtype 6 hudtype 5
-🧑🏿‍💻	IT-ekspert hudtype 6
-🧑🏿‍💼	kontorarbeider hudtype 6
-🧑🏿‍🔧	mekaniker hudtype 6
-🧑🏿‍🔬	forsker hudtype 6
-🧑🏿‍🚀	astronaut hudtype 6
-🧑🏿‍🚒	brannkonstabel hudtype 6
-🧑🏿‍🤝‍🧑🏻	personer som leier hudtype 6 hudtype 1–2
-🧑🏿‍🤝‍🧑🏼	personer som leier hudtype 6 hudtype 3
-🧑🏿‍🤝‍🧑🏽	personer som leier hudtype 6 hudtype 4
-🧑🏿‍🤝‍🧑🏾	personer som leier hudtype 6 hudtype 5
-🧑🏿‍🤝‍🧑🏿	personer som leier hudtype 6
-🧑🏿‍🦯	person med blindestokk hudtype 6
-🧑🏿‍🦯‍➡	person med blindestokk hudtype 6 vendt mot høyre
-🧑🏿‍🦰	voksen hudtype 6 rødt hår
-🧑🏿‍🦱	voksen hudtype 6 kruset hår
-🧑🏿‍🦲	voksen hudtype 6 skallet
-🧑🏿‍🦳	voksen hudtype 6 grått hår
-🧑🏿‍🦼	person i motorisert rullestol hudtype 6
-🧑🏿‍🦼‍➡	person i motorisert rullestol hudtype 6 vendt mot høyre
-🧑🏿‍🦽	person i manuell rullestol hudtype 6
-🧑🏿‍🦽‍➡	person i manuell rullestol hudtype 6 vendt mot høyre
-🧑🏿‍🩰	ballettdanser hudtype 6
-🧑🏿‍🫯‍🧑🏻	brytere hudtype 6 hudtype 1–2
-🧑🏿‍🫯‍🧑🏼	brytere hudtype 6 hudtype 3
-🧑🏿‍🫯‍🧑🏽	brytere hudtype 6 hudtype 4
-🧑🏿‍🫯‍🧑🏾	brytere hudtype 6 hudtype 5
-🧑‍💻	IT-ekspert
-🧑‍💼	kontorarbeider
-🧑‍🔧	mekaniker
-🧑‍🔬	forsker
-🧑‍🚀	astronaut
-🧑‍🚒	brannkonstabel
-🧑‍🤝‍🧑	personer som leier
-🧑‍🦯	person med blindestokk
-🧑‍🦯‍➡	person med blindestokk vendt mot høyre
-🧑‍🦰	voksen rødt hår
-🧑‍🦱	voksen kruset hår
-🧑‍🦲	voksen skallet
-🧑‍🦳	voksen grått hår
-🧑‍🦼	person i motorisert rullestol
-🧑‍🦼‍➡	person i motorisert rullestol vendt mot høyre
-🧑‍🦽	person i manuell rullestol
-🧑‍🦽‍➡	person i manuell rullestol vendt mot høyre
-🧑‍🧑‍🧒	familie voksen voksen barn
-🧑‍🧑‍🧒‍🧒	familie voksen voksen barn barn
-🧑‍🧒	familie voksen barn
-🧑‍🧒‍🧒	familie voksen barn barn
-🧑‍🩰	ballettdanser
+🧑🏿✈	pilot hudtype 6
+🧑🏿❤💋🧑🏻	kyss voksen voksen hudtype 6 hudtype 1–2
+🧑🏿❤💋🧑🏼	kyss voksen voksen hudtype 6 hudtype 3
+🧑🏿❤💋🧑🏽	kyss voksen voksen hudtype 6 hudtype 4
+🧑🏿❤💋🧑🏾	kyss voksen voksen hudtype 6 hudtype 5
+🧑🏿❤🧑🏻	par med hjerte voksen voksen hudtype 6 hudtype 1–2
+🧑🏿❤🧑🏼	par med hjerte voksen voksen hudtype 6 hudtype 3
+🧑🏿❤🧑🏽	par med hjerte voksen voksen hudtype 6 hudtype 4
+🧑🏿❤🧑🏾	par med hjerte voksen voksen hudtype 6 hudtype 5
+🧑🏿⚕	helsearbeider hudtype 6
+🧑🏿⚖	dommer hudtype 6
+🧑🏿🌾	gårdbruker hudtype 6
+🧑🏿🍳	kokk hudtype 6
+🧑🏿🍼	person som mater baby hudtype 6
+🧑🏿🎄	julenisse hudtype 6
+🧑🏿🎓	student hudtype 6
+🧑🏿🎤	artist hudtype 6
+🧑🏿🎨	kunstner hudtype 6
+🧑🏿🏫	lærer hudtype 6
+🧑🏿🏭	industriarbeider hudtype 6
+🧑🏿🐰🧑🏻	personer med kaninører hudtype 6 hudtype 1–2
+🧑🏿🐰🧑🏼	personer med kaninører hudtype 6 hudtype 3
+🧑🏿🐰🧑🏽	personer med kaninører hudtype 6 hudtype 4
+🧑🏿🐰🧑🏾	personer med kaninører hudtype 6 hudtype 5
+🧑🏿💻	IT-ekspert hudtype 6
+🧑🏿💼	kontorarbeider hudtype 6
+🧑🏿🔧	mekaniker hudtype 6
+🧑🏿🔬	forsker hudtype 6
+🧑🏿🚀	astronaut hudtype 6
+🧑🏿🚒	brannkonstabel hudtype 6
+🧑🏿🤝🧑🏻	personer som leier hudtype 6 hudtype 1–2
+🧑🏿🤝🧑🏼	personer som leier hudtype 6 hudtype 3
+🧑🏿🤝🧑🏽	personer som leier hudtype 6 hudtype 4
+🧑🏿🤝🧑🏾	personer som leier hudtype 6 hudtype 5
+🧑🏿🤝🧑🏿	personer som leier hudtype 6
+🧑🏿🦯	person med blindestokk hudtype 6
+🧑🏿🦯➡	person med blindestokk hudtype 6 vendt mot høyre
+🧑🏿🦰	voksen hudtype 6 rødt hår
+🧑🏿🦱	voksen hudtype 6 kruset hår
+🧑🏿🦲	voksen hudtype 6 skallet
+🧑🏿🦳	voksen hudtype 6 grått hår
+🧑🏿🦼	person i motorisert rullestol hudtype 6
+🧑🏿🦼➡	person i motorisert rullestol hudtype 6 vendt mot høyre
+🧑🏿🦽	person i manuell rullestol hudtype 6
+🧑🏿🦽➡	person i manuell rullestol hudtype 6 vendt mot høyre
+🧑🏿🩰	ballettdanser hudtype 6
+🧑🏿🫯🧑🏻	brytere hudtype 6 hudtype 1–2
+🧑🏿🫯🧑🏼	brytere hudtype 6 hudtype 3
+🧑🏿🫯🧑🏽	brytere hudtype 6 hudtype 4
+🧑🏿🫯🧑🏾	brytere hudtype 6 hudtype 5
+🧑💻	IT-ekspert
+🧑💼	kontorarbeider
+🧑🔧	mekaniker
+🧑🔬	forsker
+🧑🚀	astronaut
+🧑🚒	brannkonstabel
+🧑🤝🧑	personer som leier
+🧑🦯	person med blindestokk
+🧑🦯➡	person med blindestokk vendt mot høyre
+🧑🦰	voksen rødt hår
+🧑🦱	voksen kruset hår
+🧑🦲	voksen skallet
+🧑🦳	voksen grått hår
+🧑🦼	person i motorisert rullestol
+🧑🦼➡	person i motorisert rullestol vendt mot høyre
+🧑🦽	person i manuell rullestol
+🧑🦽➡	person i manuell rullestol vendt mot høyre
+🧑🧑🧒	familie voksen voksen barn
+🧑🧑🧒🧒	familie voksen voksen barn barn
+🧑🧒	familie voksen barn
+🧑🧒🧒	familie voksen barn barn
+🧑🩰	ballettdanser
 🧒	barn
 🧒🏻	barn hudtype 1–2
 🧒🏼	barn hudtype 3
@@ -3804,23 +3805,23 @@ $textwords
 🧓🏾	eldre voksen hudtype 5
 🧓🏿	eldre voksen hudtype 6
 🧔	person skjegg
-🧔‍♀	kvinne skjegg
-🧔‍♂	mann skjegg
+🧔♀	kvinne skjegg
+🧔♂	mann skjegg
 🧔🏻	person hudtype 1–2 skjegg
-🧔🏻‍♀	kvinne hudtype 1–2 skjegg
-🧔🏻‍♂	mann hudtype 1–2 skjegg
+🧔🏻♀	kvinne hudtype 1–2 skjegg
+🧔🏻♂	mann hudtype 1–2 skjegg
 🧔🏼	person hudtype 3 skjegg
-🧔🏼‍♀	kvinne hudtype 3 skjegg
-🧔🏼‍♂	mann hudtype 3 skjegg
+🧔🏼♀	kvinne hudtype 3 skjegg
+🧔🏼♂	mann hudtype 3 skjegg
 🧔🏽	person hudtype 4 skjegg
-🧔🏽‍♀	kvinne hudtype 4 skjegg
-🧔🏽‍♂	mann hudtype 4 skjegg
+🧔🏽♀	kvinne hudtype 4 skjegg
+🧔🏽♂	mann hudtype 4 skjegg
 🧔🏾	person hudtype 5 skjegg
-🧔🏾‍♀	kvinne hudtype 5 skjegg
-🧔🏾‍♂	mann hudtype 5 skjegg
+🧔🏾♀	kvinne hudtype 5 skjegg
+🧔🏾♂	mann hudtype 5 skjegg
 🧔🏿	person hudtype 6 skjegg
-🧔🏿‍♀	kvinne hudtype 6 skjegg
-🧔🏿‍♂	mann hudtype 6 skjegg
+🧔🏿♀	kvinne hudtype 6 skjegg
+🧔🏿♂	mann hudtype 6 skjegg
 🧕	kvinne med hodeslør
 🧕🏻	kvinne med hodeslør hudtype 1–2
 🧕🏼	kvinne med hodeslør hudtype 3
@@ -3828,155 +3829,155 @@ $textwords
 🧕🏾	kvinne med hodeslør hudtype 5
 🧕🏿	kvinne med hodeslør hudtype 6
 🧖	person i badstu
-🧖‍♀	kvinne i badstu
-🧖‍♂	mann i badstu
+🧖♀	kvinne i badstu
+🧖♂	mann i badstu
 🧖🏻	person i badstu hudtype 1–2
-🧖🏻‍♀	kvinne i badstu hudtype 1–2
-🧖🏻‍♂	mann i badstu hudtype 1–2
+🧖🏻♀	kvinne i badstu hudtype 1–2
+🧖🏻♂	mann i badstu hudtype 1–2
 🧖🏼	person i badstu hudtype 3
-🧖🏼‍♀	kvinne i badstu hudtype 3
-🧖🏼‍♂	mann i badstu hudtype 3
+🧖🏼♀	kvinne i badstu hudtype 3
+🧖🏼♂	mann i badstu hudtype 3
 🧖🏽	person i badstu hudtype 4
-🧖🏽‍♀	kvinne i badstu hudtype 4
-🧖🏽‍♂	mann i badstu hudtype 4
+🧖🏽♀	kvinne i badstu hudtype 4
+🧖🏽♂	mann i badstu hudtype 4
 🧖🏾	person i badstu hudtype 5
-🧖🏾‍♀	kvinne i badstu hudtype 5
-🧖🏾‍♂	mann i badstu hudtype 5
+🧖🏾♀	kvinne i badstu hudtype 5
+🧖🏾♂	mann i badstu hudtype 5
 🧖🏿	person i badstu hudtype 6
-🧖🏿‍♀	kvinne i badstu hudtype 6
-🧖🏿‍♂	mann i badstu hudtype 6
+🧖🏿♀	kvinne i badstu hudtype 6
+🧖🏿♂	mann i badstu hudtype 6
 🧗	klatrer
-🧗‍♀	kvinnelig klatrer
-🧗‍♂	mannlig klatrer
+🧗♀	kvinnelig klatrer
+🧗♂	mannlig klatrer
 🧗🏻	klatrer hudtype 1–2
-🧗🏻‍♀	kvinnelig klatrer hudtype 1–2
-🧗🏻‍♂	mannlig klatrer hudtype 1–2
+🧗🏻♀	kvinnelig klatrer hudtype 1–2
+🧗🏻♂	mannlig klatrer hudtype 1–2
 🧗🏼	klatrer hudtype 3
-🧗🏼‍♀	kvinnelig klatrer hudtype 3
-🧗🏼‍♂	mannlig klatrer hudtype 3
+🧗🏼♀	kvinnelig klatrer hudtype 3
+🧗🏼♂	mannlig klatrer hudtype 3
 🧗🏽	klatrer hudtype 4
-🧗🏽‍♀	kvinnelig klatrer hudtype 4
-🧗🏽‍♂	mannlig klatrer hudtype 4
+🧗🏽♀	kvinnelig klatrer hudtype 4
+🧗🏽♂	mannlig klatrer hudtype 4
 🧗🏾	klatrer hudtype 5
-🧗🏾‍♀	kvinnelig klatrer hudtype 5
-🧗🏾‍♂	mannlig klatrer hudtype 5
+🧗🏾♀	kvinnelig klatrer hudtype 5
+🧗🏾♂	mannlig klatrer hudtype 5
 🧗🏿	klatrer hudtype 6
-🧗🏿‍♀	kvinnelig klatrer hudtype 6
-🧗🏿‍♂	mannlig klatrer hudtype 6
+🧗🏿♀	kvinnelig klatrer hudtype 6
+🧗🏿♂	mannlig klatrer hudtype 6
 🧘	lotusstilling
-🧘‍♀	kvinne i lotusstilling
-🧘‍♂	mann i lotusstilling
+🧘♀	kvinne i lotusstilling
+🧘♂	mann i lotusstilling
 🧘🏻	lotusstilling hudtype 1–2
-🧘🏻‍♀	kvinne i lotusstilling hudtype 1–2
-🧘🏻‍♂	mann i lotusstilling hudtype 1–2
+🧘🏻♀	kvinne i lotusstilling hudtype 1–2
+🧘🏻♂	mann i lotusstilling hudtype 1–2
 🧘🏼	lotusstilling hudtype 3
-🧘🏼‍♀	kvinne i lotusstilling hudtype 3
-🧘🏼‍♂	mann i lotusstilling hudtype 3
+🧘🏼♀	kvinne i lotusstilling hudtype 3
+🧘🏼♂	mann i lotusstilling hudtype 3
 🧘🏽	lotusstilling hudtype 4
-🧘🏽‍♀	kvinne i lotusstilling hudtype 4
-🧘🏽‍♂	mann i lotusstilling hudtype 4
+🧘🏽♀	kvinne i lotusstilling hudtype 4
+🧘🏽♂	mann i lotusstilling hudtype 4
 🧘🏾	lotusstilling hudtype 5
-🧘🏾‍♀	kvinne i lotusstilling hudtype 5
-🧘🏾‍♂	mann i lotusstilling hudtype 5
+🧘🏾♀	kvinne i lotusstilling hudtype 5
+🧘🏾♂	mann i lotusstilling hudtype 5
 🧘🏿	lotusstilling hudtype 6
-🧘🏿‍♀	kvinne i lotusstilling hudtype 6
-🧘🏿‍♂	mann i lotusstilling hudtype 6
+🧘🏿♀	kvinne i lotusstilling hudtype 6
+🧘🏿♂	mann i lotusstilling hudtype 6
 🧙	trollperson
-🧙‍♀	trollkvinne
-🧙‍♂	trollmann
+🧙♀	trollkvinne
+🧙♂	trollmann
 🧙🏻	trollperson hudtype 1–2
-🧙🏻‍♀	trollkvinne hudtype 1–2
-🧙🏻‍♂	trollmann hudtype 1–2
+🧙🏻♀	trollkvinne hudtype 1–2
+🧙🏻♂	trollmann hudtype 1–2
 🧙🏼	trollperson hudtype 3
-🧙🏼‍♀	trollkvinne hudtype 3
-🧙🏼‍♂	trollmann hudtype 3
+🧙🏼♀	trollkvinne hudtype 3
+🧙🏼♂	trollmann hudtype 3
 🧙🏽	trollperson hudtype 4
-🧙🏽‍♀	trollkvinne hudtype 4
-🧙🏽‍♂	trollmann hudtype 4
+🧙🏽♀	trollkvinne hudtype 4
+🧙🏽♂	trollmann hudtype 4
 🧙🏾	trollperson hudtype 5
-🧙🏾‍♀	trollkvinne hudtype 5
-🧙🏾‍♂	trollmann hudtype 5
+🧙🏾♀	trollkvinne hudtype 5
+🧙🏾♂	trollmann hudtype 5
 🧙🏿	trollperson hudtype 6
-🧙🏿‍♀	trollkvinne hudtype 6
-🧙🏿‍♂	trollmann hudtype 6
+🧙🏿♀	trollkvinne hudtype 6
+🧙🏿♂	trollmann hudtype 6
 🧚	fe
-🧚‍♀	kvinnelig fe
-🧚‍♂	mannlig fe
+🧚♀	kvinnelig fe
+🧚♂	mannlig fe
 🧚🏻	fe hudtype 1–2
-🧚🏻‍♀	kvinnelig fe hudtype 1–2
-🧚🏻‍♂	mannlig fe hudtype 1–2
+🧚🏻♀	kvinnelig fe hudtype 1–2
+🧚🏻♂	mannlig fe hudtype 1–2
 🧚🏼	fe hudtype 3
-🧚🏼‍♀	kvinnelig fe hudtype 3
-🧚🏼‍♂	mannlig fe hudtype 3
+🧚🏼♀	kvinnelig fe hudtype 3
+🧚🏼♂	mannlig fe hudtype 3
 🧚🏽	fe hudtype 4
-🧚🏽‍♀	kvinnelig fe hudtype 4
-🧚🏽‍♂	mannlig fe hudtype 4
+🧚🏽♀	kvinnelig fe hudtype 4
+🧚🏽♂	mannlig fe hudtype 4
 🧚🏾	fe hudtype 5
-🧚🏾‍♀	kvinnelig fe hudtype 5
-🧚🏾‍♂	mannlig fe hudtype 5
+🧚🏾♀	kvinnelig fe hudtype 5
+🧚🏾♂	mannlig fe hudtype 5
 🧚🏿	fe hudtype 6
-🧚🏿‍♀	kvinnelig fe hudtype 6
-🧚🏿‍♂	mannlig fe hudtype 6
+🧚🏿♀	kvinnelig fe hudtype 6
+🧚🏿♂	mannlig fe hudtype 6
 🧛	vampyr
-🧛‍♀	kvinnelig vampyr
-🧛‍♂	mannlig vampyr
+🧛♀	kvinnelig vampyr
+🧛♂	mannlig vampyr
 🧛🏻	vampyr hudtype 1–2
-🧛🏻‍♀	kvinnelig vampyr hudtype 1–2
-🧛🏻‍♂	mannlig vampyr hudtype 1–2
+🧛🏻♀	kvinnelig vampyr hudtype 1–2
+🧛🏻♂	mannlig vampyr hudtype 1–2
 🧛🏼	vampyr hudtype 3
-🧛🏼‍♀	kvinnelig vampyr hudtype 3
-🧛🏼‍♂	mannlig vampyr hudtype 3
+🧛🏼♀	kvinnelig vampyr hudtype 3
+🧛🏼♂	mannlig vampyr hudtype 3
 🧛🏽	vampyr hudtype 4
-🧛🏽‍♀	kvinnelig vampyr hudtype 4
-🧛🏽‍♂	mannlig vampyr hudtype 4
+🧛🏽♀	kvinnelig vampyr hudtype 4
+🧛🏽♂	mannlig vampyr hudtype 4
 🧛🏾	vampyr hudtype 5
-🧛🏾‍♀	kvinnelig vampyr hudtype 5
-🧛🏾‍♂	mannlig vampyr hudtype 5
+🧛🏾♀	kvinnelig vampyr hudtype 5
+🧛🏾♂	mannlig vampyr hudtype 5
 🧛🏿	vampyr hudtype 6
-🧛🏿‍♀	kvinnelig vampyr hudtype 6
-🧛🏿‍♂	mannlig vampyr hudtype 6
+🧛🏿♀	kvinnelig vampyr hudtype 6
+🧛🏿♂	mannlig vampyr hudtype 6
 🧜	havperson
-🧜‍♀	havfrue
-🧜‍♂	havmann
+🧜♀	havfrue
+🧜♂	havmann
 🧜🏻	havperson hudtype 1–2
-🧜🏻‍♀	havfrue hudtype 1–2
-🧜🏻‍♂	havmann hudtype 1–2
+🧜🏻♀	havfrue hudtype 1–2
+🧜🏻♂	havmann hudtype 1–2
 🧜🏼	havperson hudtype 3
-🧜🏼‍♀	havfrue hudtype 3
-🧜🏼‍♂	havmann hudtype 3
+🧜🏼♀	havfrue hudtype 3
+🧜🏼♂	havmann hudtype 3
 🧜🏽	havperson hudtype 4
-🧜🏽‍♀	havfrue hudtype 4
-🧜🏽‍♂	havmann hudtype 4
+🧜🏽♀	havfrue hudtype 4
+🧜🏽♂	havmann hudtype 4
 🧜🏾	havperson hudtype 5
-🧜🏾‍♀	havfrue hudtype 5
-🧜🏾‍♂	havmann hudtype 5
+🧜🏾♀	havfrue hudtype 5
+🧜🏾♂	havmann hudtype 5
 🧜🏿	havperson hudtype 6
-🧜🏿‍♀	havfrue hudtype 6
-🧜🏿‍♂	havmann hudtype 6
+🧜🏿♀	havfrue hudtype 6
+🧜🏿♂	havmann hudtype 6
 🧝	alv
-🧝‍♀	kvinnelig alv
-🧝‍♂	mannlig alv
+🧝♀	kvinnelig alv
+🧝♂	mannlig alv
 🧝🏻	alv hudtype 1–2
-🧝🏻‍♀	kvinnelig alv hudtype 1–2
-🧝🏻‍♂	mannlig alv hudtype 1–2
+🧝🏻♀	kvinnelig alv hudtype 1–2
+🧝🏻♂	mannlig alv hudtype 1–2
 🧝🏼	alv hudtype 3
-🧝🏼‍♀	kvinnelig alv hudtype 3
-🧝🏼‍♂	mannlig alv hudtype 3
+🧝🏼♀	kvinnelig alv hudtype 3
+🧝🏼♂	mannlig alv hudtype 3
 🧝🏽	alv hudtype 4
-🧝🏽‍♀	kvinnelig alv hudtype 4
-🧝🏽‍♂	mannlig alv hudtype 4
+🧝🏽♀	kvinnelig alv hudtype 4
+🧝🏽♂	mannlig alv hudtype 4
 🧝🏾	alv hudtype 5
-🧝🏾‍♀	kvinnelig alv hudtype 5
-🧝🏾‍♂	mannlig alv hudtype 5
+🧝🏾♀	kvinnelig alv hudtype 5
+🧝🏾♂	mannlig alv hudtype 5
 🧝🏿	alv hudtype 6
-🧝🏿‍♀	kvinnelig alv hudtype 6
-🧝🏿‍♂	mannlig alv hudtype 6
+🧝🏿♀	kvinnelig alv hudtype 6
+🧝🏿♂	mannlig alv hudtype 6
 🧞	ånd
-🧞‍♀	kvinnelig ånd
-🧞‍♂	mannlig ånd
+🧞♀	kvinnelig ånd
+🧞♂	mannlig ånd
 🧟	zombie
-🧟‍♀	kvinnelig zombie
-🧟‍♂	mannlig zombie
+🧟♀	kvinnelig zombie
+🧟♂	mannlig zombie
 🧠	hjerne
 🧡	oransje hjerte
 🧢	caps
@@ -4149,30 +4150,30 @@ $textwords
 🫰🏿	hånd med pekefinger og tommel krysset hudtype 6
 🫱	hånd mot høyre
 🫱🏻	hånd mot høyre hudtype 1–2
-🫱🏻‍🫲🏼	håndhilse hudtype 1–2 hudtype 3
-🫱🏻‍🫲🏽	håndhilse hudtype 1–2 hudtype 4
-🫱🏻‍🫲🏾	håndhilse hudtype 1–2 hudtype 5
-🫱🏻‍🫲🏿	håndhilse hudtype 1–2 hudtype 6
+🫱🏻🫲🏼	håndhilse hudtype 1–2 hudtype 3
+🫱🏻🫲🏽	håndhilse hudtype 1–2 hudtype 4
+🫱🏻🫲🏾	håndhilse hudtype 1–2 hudtype 5
+🫱🏻🫲🏿	håndhilse hudtype 1–2 hudtype 6
 🫱🏼	hånd mot høyre hudtype 3
-🫱🏼‍🫲🏻	håndhilse hudtype 3 hudtype 1–2
-🫱🏼‍🫲🏽	håndhilse hudtype 3 hudtype 4
-🫱🏼‍🫲🏾	håndhilse hudtype 3 hudtype 5
-🫱🏼‍🫲🏿	håndhilse hudtype 3 hudtype 6
+🫱🏼🫲🏻	håndhilse hudtype 3 hudtype 1–2
+🫱🏼🫲🏽	håndhilse hudtype 3 hudtype 4
+🫱🏼🫲🏾	håndhilse hudtype 3 hudtype 5
+🫱🏼🫲🏿	håndhilse hudtype 3 hudtype 6
 🫱🏽	hånd mot høyre hudtype 4
-🫱🏽‍🫲🏻	håndhilse hudtype 4 hudtype 1–2
-🫱🏽‍🫲🏼	håndhilse hudtype 4 hudtype 3
-🫱🏽‍🫲🏾	håndhilse hudtype 4 hudtype 5
-🫱🏽‍🫲🏿	håndhilse hudtype 4 hudtype 6
+🫱🏽🫲🏻	håndhilse hudtype 4 hudtype 1–2
+🫱🏽🫲🏼	håndhilse hudtype 4 hudtype 3
+🫱🏽🫲🏾	håndhilse hudtype 4 hudtype 5
+🫱🏽🫲🏿	håndhilse hudtype 4 hudtype 6
 🫱🏾	hånd mot høyre hudtype 5
-🫱🏾‍🫲🏻	håndhilse hudtype 5 hudtype 1–2
-🫱🏾‍🫲🏼	håndhilse hudtype 5 hudtype 3
-🫱🏾‍🫲🏽	håndhilse hudtype 5 hudtype 4
-🫱🏾‍🫲🏿	håndhilse hudtype 5 hudtype 6
+🫱🏾🫲🏻	håndhilse hudtype 5 hudtype 1–2
+🫱🏾🫲🏼	håndhilse hudtype 5 hudtype 3
+🫱🏾🫲🏽	håndhilse hudtype 5 hudtype 4
+🫱🏾🫲🏿	håndhilse hudtype 5 hudtype 6
 🫱🏿	hånd mot høyre hudtype 6
-🫱🏿‍🫲🏻	håndhilse hudtype 6 hudtype 1–2
-🫱🏿‍🫲🏼	håndhilse hudtype 6 hudtype 3
-🫱🏿‍🫲🏽	håndhilse hudtype 6 hudtype 4
-🫱🏿‍🫲🏾	håndhilse hudtype 6 hudtype 5
+🫱🏿🫲🏻	håndhilse hudtype 6 hudtype 1–2
+🫱🏿🫲🏼	håndhilse hudtype 6 hudtype 3
+🫱🏿🫲🏽	håndhilse hudtype 6 hudtype 4
+🫱🏿🫲🏾	håndhilse hudtype 6 hudtype 5
 🫲	hånd mot venstre
 🫲🏻	hånd mot venstre hudtype 1–2
 🫲🏼	hånd mot venstre hudtype 3

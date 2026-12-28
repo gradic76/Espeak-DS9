@@ -391,8 +391,8 @@ $textwords
 ❗	červený vykřičník
 ❣	srdce jako vykřičník
 ❤	rudé srdce
-❤‍🔥	hořící srdce
-❤‍🩹	záplatované srdce
+❤🔥	hořící srdce
+❤🩹	záplatované srdce
 ℗	znak práv ke zvukovému záznamu
 ✅	tlačítko se značkou zaškrtnutí
 ✊	zvednutá pěst
@@ -460,24 +460,24 @@ $textwords
 ⛹	osoba driblující s míčem
 ⛺	stan
 ⛽	benzínová pumpa
-⛹‍♀	žena driblující s míčem
-⛹‍♂	muž driblující s míčem
+⛹♀	žena driblující s míčem
+⛹♂	muž driblující s míčem
 ⛹🏻	osoba driblující s míčem světlý odstín pleti
-⛹🏻‍♀	žena driblující s míčem světlý odstín pleti
-⛹🏻‍♂	muž driblující s míčem světlý odstín pleti
+⛹🏻♀	žena driblující s míčem světlý odstín pleti
+⛹🏻♂	muž driblující s míčem světlý odstín pleti
 ⛹🏼	osoba driblující s míčem středně světlý odstín pleti
-⛹🏼‍♀	žena driblující s míčem středně světlý odstín pleti
-⛹🏼‍♂	muž driblující s míčem středně světlý odstín pleti
+⛹🏼♀	žena driblující s míčem středně světlý odstín pleti
+⛹🏼♂	muž driblující s míčem středně světlý odstín pleti
 ⛹🏽	osoba driblující s míčem střední odstín pleti
-⛹🏽‍♀	žena driblující s míčem střední odstín pleti
-⛹🏽‍♂	muž driblující s míčem střední odstín pleti
+⛹🏽♀	žena driblující s míčem střední odstín pleti
+⛹🏽♂	muž driblující s míčem střední odstín pleti
 ⛹🏾	osoba driblující s míčem středně tmavý odstín pleti
-⛹🏾‍♀	žena driblující s míčem středně tmavý odstín pleti
-⛹🏾‍♂	muž driblující s míčem středně tmavý odstín pleti
+⛹🏾♀	žena driblující s míčem středně tmavý odstín pleti
+⛹🏾♂	muž driblující s míčem středně tmavý odstín pleti
 ⛹🏿	osoba driblující s míčem tmavý odstín pleti
-⛹🏿‍♀	žena driblující s míčem tmavý odstín pleti
-⛹🏿‍♂	muž driblující s míčem tmavý odstín pleti
-⛓‍💥	přetržený řetěz
+⛹🏿♀	žena driblující s míčem tmavý odstín pleti
+⛹🏿♂	muž driblující s míčem tmavý odstín pleti
+⛓💥	přetržený řetěz
 ⭐	bílá hvězda střední velikosti
 ⭕	červený kruh bez výplně
 ∞	znak nekonečna
@@ -841,7 +841,7 @@ $textwords
 🍂	spadlý list
 🍃	padající list ve větru
 🍄	houba
-🍄‍🟫	hnědá houba
+🍄🟫	hnědá houba
 🍅	rajče
 🍆	lilek
 🍇	hrozny
@@ -849,7 +849,7 @@ $textwords
 🍉	meloun
 🍊	mandarinka
 🍋	citron
-🍋‍🟩	limeta
+🍋🟩	limeta
 🍌	banán
 🍍	ananas
 🍎	červené jablko
@@ -975,59 +975,59 @@ $textwords
 🏂🏾	snowboardista středně tmavý odstín pleti
 🏂🏿	snowboardista tmavý odstín pleti
 🏃	běžící osoba
-🏃‍➡	běžící osoba – směr doprava
-🏃‍♀	běžící žena
-🏃‍♀‍➡	běžící žena – směr doprava
-🏃‍♂	běžící muž
-🏃‍♂‍➡	běžící muž – směr doprava
+🏃➡	běžící osoba – směr doprava
+🏃♀	běžící žena
+🏃♀➡	běžící žena – směr doprava
+🏃♂	běžící muž
+🏃♂➡	běžící muž – směr doprava
 🏃🏻	běžící osoba světlý odstín pleti
-🏃🏻‍➡	běžící osoba světlý odstín pleti – směr doprava
-🏃🏻‍♀	běžící žena světlý odstín pleti
-🏃🏻‍♀‍➡	běžící žena světlý odstín pleti – směr doprava
-🏃🏻‍♂	běžící muž světlý odstín pleti
-🏃🏻‍♂‍➡	běžící muž světlý odstín pleti – směr doprava
+🏃🏻➡	běžící osoba světlý odstín pleti – směr doprava
+🏃🏻♀	běžící žena světlý odstín pleti
+🏃🏻♀➡	běžící žena světlý odstín pleti – směr doprava
+🏃🏻♂	běžící muž světlý odstín pleti
+🏃🏻♂➡	běžící muž světlý odstín pleti – směr doprava
 🏃🏼	běžící osoba středně světlý odstín pleti
-🏃🏼‍➡	běžící osoba středně světlý odstín pleti – směr doprava
-🏃🏼‍♀	běžící žena středně světlý odstín pleti
-🏃🏼‍♀‍➡	běžící žena středně světlý odstín pleti – směr doprava
-🏃🏼‍♂	běžící muž středně světlý odstín pleti
-🏃🏼‍♂‍➡	běžící muž středně světlý odstín pleti – směr doprava
+🏃🏼➡	běžící osoba středně světlý odstín pleti – směr doprava
+🏃🏼♀	běžící žena středně světlý odstín pleti
+🏃🏼♀➡	běžící žena středně světlý odstín pleti – směr doprava
+🏃🏼♂	běžící muž středně světlý odstín pleti
+🏃🏼♂➡	běžící muž středně světlý odstín pleti – směr doprava
 🏃🏽	běžící osoba střední odstín pleti
-🏃🏽‍➡	běžící osoba střední odstín pleti – směr doprava
-🏃🏽‍♀	běžící žena střední odstín pleti
-🏃🏽‍♀‍➡	běžící žena střední odstín pleti – směr doprava
-🏃🏽‍♂	běžící muž střední odstín pleti
-🏃🏽‍♂‍➡	běžící muž střední odstín pleti – směr doprava
+🏃🏽➡	běžící osoba střední odstín pleti – směr doprava
+🏃🏽♀	běžící žena střední odstín pleti
+🏃🏽♀➡	běžící žena střední odstín pleti – směr doprava
+🏃🏽♂	běžící muž střední odstín pleti
+🏃🏽♂➡	běžící muž střední odstín pleti – směr doprava
 🏃🏾	běžící osoba středně tmavý odstín pleti
-🏃🏾‍➡	běžící osoba středně tmavý odstín pleti – směr doprava
-🏃🏾‍♀	běžící žena středně tmavý odstín pleti
-🏃🏾‍♀‍➡	běžící žena středně tmavý odstín pleti – směr doprava
-🏃🏾‍♂	běžící muž středně tmavý odstín pleti
-🏃🏾‍♂‍➡	běžící muž středně tmavý odstín pleti – směr doprava
+🏃🏾➡	běžící osoba středně tmavý odstín pleti – směr doprava
+🏃🏾♀	běžící žena středně tmavý odstín pleti
+🏃🏾♀➡	běžící žena středně tmavý odstín pleti – směr doprava
+🏃🏾♂	běžící muž středně tmavý odstín pleti
+🏃🏾♂➡	běžící muž středně tmavý odstín pleti – směr doprava
 🏃🏿	běžící osoba tmavý odstín pleti
-🏃🏿‍➡	běžící osoba tmavý odstín pleti – směr doprava
-🏃🏿‍♀	běžící žena tmavý odstín pleti
-🏃🏿‍♀‍➡	běžící žena tmavý odstín pleti – směr doprava
-🏃🏿‍♂	běžící muž tmavý odstín pleti
-🏃🏿‍♂‍➡	běžící muž tmavý odstín pleti – směr doprava
+🏃🏿➡	běžící osoba tmavý odstín pleti – směr doprava
+🏃🏿♀	běžící žena tmavý odstín pleti
+🏃🏿♀➡	běžící žena tmavý odstín pleti – směr doprava
+🏃🏿♂	běžící muž tmavý odstín pleti
+🏃🏿♂➡	běžící muž tmavý odstín pleti – směr doprava
 🏄	osoba na surfu
-🏄‍♀	surfařka
-🏄‍♂	surfař
+🏄♀	surfařka
+🏄♂	surfař
 🏄🏻	osoba na surfu světlý odstín pleti
-🏄🏻‍♀	surfařka světlý odstín pleti
-🏄🏻‍♂	surfař světlý odstín pleti
+🏄🏻♀	surfařka světlý odstín pleti
+🏄🏻♂	surfař světlý odstín pleti
 🏄🏼	osoba na surfu středně světlý odstín pleti
-🏄🏼‍♀	surfařka středně světlý odstín pleti
-🏄🏼‍♂	surfař středně světlý odstín pleti
+🏄🏼♀	surfařka středně světlý odstín pleti
+🏄🏼♂	surfař středně světlý odstín pleti
 🏄🏽	osoba na surfu střední odstín pleti
-🏄🏽‍♀	surfařka střední odstín pleti
-🏄🏽‍♂	surfař střední odstín pleti
+🏄🏽♀	surfařka střední odstín pleti
+🏄🏽♂	surfař střední odstín pleti
 🏄🏾	osoba na surfu středně tmavý odstín pleti
-🏄🏾‍♀	surfařka středně tmavý odstín pleti
-🏄🏾‍♂	surfař středně tmavý odstín pleti
+🏄🏾♀	surfařka středně tmavý odstín pleti
+🏄🏾♂	surfař středně tmavý odstín pleti
 🏄🏿	osoba na surfu tmavý odstín pleti
-🏄🏿‍♀	surfařka tmavý odstín pleti
-🏄🏿‍♂	surfař tmavý odstín pleti
+🏄🏿♀	surfařka tmavý odstín pleti
+🏄🏿♂	surfař tmavý odstín pleti
 🏅	medaile
 🏆	trofejní pohár
 🏇	žokej na koni
@@ -1039,59 +1039,59 @@ $textwords
 🏈	míč na americký fotbal
 🏉	míč na rugby
 🏊	plavající osoba
-🏊‍♀	plavkyně
-🏊‍♂	plavec
+🏊♀	plavkyně
+🏊♂	plavec
 🏊🏻	plavající osoba světlý odstín pleti
-🏊🏻‍♀	plavkyně světlý odstín pleti
-🏊🏻‍♂	plavec světlý odstín pleti
+🏊🏻♀	plavkyně světlý odstín pleti
+🏊🏻♂	plavec světlý odstín pleti
 🏊🏼	plavající osoba středně světlý odstín pleti
-🏊🏼‍♀	plavkyně středně světlý odstín pleti
-🏊🏼‍♂	plavec středně světlý odstín pleti
+🏊🏼♀	plavkyně středně světlý odstín pleti
+🏊🏼♂	plavec středně světlý odstín pleti
 🏊🏽	plavající osoba střední odstín pleti
-🏊🏽‍♀	plavkyně střední odstín pleti
-🏊🏽‍♂	plavec střední odstín pleti
+🏊🏽♀	plavkyně střední odstín pleti
+🏊🏽♂	plavec střední odstín pleti
 🏊🏾	plavající osoba středně tmavý odstín pleti
-🏊🏾‍♀	plavkyně středně tmavý odstín pleti
-🏊🏾‍♂	plavec středně tmavý odstín pleti
+🏊🏾♀	plavkyně středně tmavý odstín pleti
+🏊🏾♂	plavec středně tmavý odstín pleti
 🏊🏿	plavající osoba tmavý odstín pleti
-🏊🏿‍♀	plavkyně tmavý odstín pleti
-🏊🏿‍♂	plavec tmavý odstín pleti
+🏊🏿♀	plavkyně tmavý odstín pleti
+🏊🏿♂	plavec tmavý odstín pleti
 🏋	osoba vzpírající činku
-🏋‍♀	vzpěračka
-🏋‍♂	vzpěrač
+🏋♀	vzpěračka
+🏋♂	vzpěrač
 🏋🏻	osoba vzpírající činku světlý odstín pleti
-🏋🏻‍♀	vzpěračka světlý odstín pleti
-🏋🏻‍♂	vzpěrač světlý odstín pleti
+🏋🏻♀	vzpěračka světlý odstín pleti
+🏋🏻♂	vzpěrač světlý odstín pleti
 🏋🏼	osoba vzpírající činku středně světlý odstín pleti
-🏋🏼‍♀	vzpěračka středně světlý odstín pleti
-🏋🏼‍♂	vzpěrač středně světlý odstín pleti
+🏋🏼♀	vzpěračka středně světlý odstín pleti
+🏋🏼♂	vzpěrač středně světlý odstín pleti
 🏋🏽	osoba vzpírající činku střední odstín pleti
-🏋🏽‍♀	vzpěračka střední odstín pleti
-🏋🏽‍♂	vzpěrač střední odstín pleti
+🏋🏽♀	vzpěračka střední odstín pleti
+🏋🏽♂	vzpěrač střední odstín pleti
 🏋🏾	osoba vzpírající činku středně tmavý odstín pleti
-🏋🏾‍♀	vzpěračka středně tmavý odstín pleti
-🏋🏾‍♂	vzpěrač středně tmavý odstín pleti
+🏋🏾♀	vzpěračka středně tmavý odstín pleti
+🏋🏾♂	vzpěrač středně tmavý odstín pleti
 🏋🏿	osoba vzpírající činku tmavý odstín pleti
-🏋🏿‍♀	vzpěračka tmavý odstín pleti
-🏋🏿‍♂	vzpěrač tmavý odstín pleti
+🏋🏿♀	vzpěračka tmavý odstín pleti
+🏋🏿♂	vzpěrač tmavý odstín pleti
 🏌	osoba hrající golf
-🏌‍♀	golfistka
-🏌‍♂	golfista
+🏌♀	golfistka
+🏌♂	golfista
 🏌🏻	osoba hrající golf světlý odstín pleti
-🏌🏻‍♀	golfistka světlý odstín pleti
-🏌🏻‍♂	golfista světlý odstín pleti
+🏌🏻♀	golfistka světlý odstín pleti
+🏌🏻♂	golfista světlý odstín pleti
 🏌🏼	osoba hrající golf středně světlý odstín pleti
-🏌🏼‍♀	golfistka středně světlý odstín pleti
-🏌🏼‍♂	golfista středně světlý odstín pleti
+🏌🏼♀	golfistka středně světlý odstín pleti
+🏌🏼♂	golfista středně světlý odstín pleti
 🏌🏽	osoba hrající golf střední odstín pleti
-🏌🏽‍♀	golfistka střední odstín pleti
-🏌🏽‍♂	golfista střední odstín pleti
+🏌🏽♀	golfistka střední odstín pleti
+🏌🏽♂	golfista střední odstín pleti
 🏌🏾	osoba hrající golf středně tmavý odstín pleti
-🏌🏾‍♀	golfistka středně tmavý odstín pleti
-🏌🏾‍♂	golfista středně tmavý odstín pleti
+🏌🏾♀	golfistka středně tmavý odstín pleti
+🏌🏾♂	golfista středně tmavý odstín pleti
 🏌🏿	osoba hrající golf tmavý odstín pleti
-🏌🏿‍♀	golfistka tmavý odstín pleti
-🏌🏿‍♂	golfista tmavý odstín pleti
+🏌🏿♀	golfistka tmavý odstín pleti
+🏌🏿♂	golfista tmavý odstín pleti
 🏍	motorka
 🏎	formule
 🏏	kriket
@@ -1129,10 +1129,10 @@ $textwords
 🏯	japonský hrad
 🏰	hrad
 🏳	bílá vlajka
-🏳‍⚧	vlajka trans hrdosti
-🏳‍🌈	duhová vlajka
+🏳⚧	vlajka trans hrdosti
+🏳🌈	duhová vlajka
 🏴	černá vlajka
-🏴‍☠	pirátská vlajka
+🏴☠	pirátská vlajka
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	vlajka Anglie
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	vlajka Skotsko
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	vlajka Wales
@@ -1150,7 +1150,7 @@ $textwords
 🐆	leopard
 🐇	králík
 🐈	kočka
-🐈‍⬛	černá kočka
+🐈⬛	černá kočka
 🐉	drak
 🐊	krokodýl
 🐋	velryba
@@ -1164,7 +1164,7 @@ $textwords
 🐓	kohout
 🐔	slepice
 🐕	pes
-🐕‍🦺	služební pes
+🐕🦺	služební pes
 🐖	prase
 🐗	kanec
 🐘	slon
@@ -1182,8 +1182,8 @@ $textwords
 🐤	kuřátko
 🐥	kuřátko zepředu
 🐦	pták
-🐦‍⬛	černý pták
-🐦‍🔥	fénix
+🐦⬛	černý pták
+🐦🔥	fénix
 🐧	tučňák
 🐨	koala
 🐩	pudl
@@ -1205,14 +1205,14 @@ $textwords
 🐹	hlava křečka
 🐺	hlava vlka
 🐻	hlava medvěda
-🐻‍❄	hlava ledního medvěda
+🐻❄	hlava ledního medvěda
 🐼	hlava pandy
 🐽	prasečí rypák
 🐾	otisky tlap
 🐿	veverka
 👀	oči
 👁	oko
-👁‍🗨	oko v řečové bublině
+👁🗨	oko v řečové bublině
 👂	ucho
 👂🏻	ucho světlý odstín pleti
 👂🏼	ucho středně světlý odstín pleti
@@ -1327,662 +1327,662 @@ $textwords
 👧🏾	dívka středně tmavý odstín pleti
 👧🏿	dívka tmavý odstín pleti
 👨	muž
-👨‍✈	pilot
-👨‍❤‍👨	pár se srdcem muž muž
-👨‍❤‍💋‍👨	polibek muž muž
-👨‍⚕	zdravotník
-👨‍⚖	soudce
-👨‍🌾	farmář
-👨‍🍳	kuchař
-👨‍🍼	muž krmící dítě z lahve
-👨‍🎓	student
-👨‍🎤	zpěvák
-👨‍🎨	malíř
-👨‍🏫	učitel
-👨‍🏭	dělník v továrně
+👨✈	pilot
+👨❤👨	pár se srdcem muž muž
+👨❤💋👨	polibek muž muž
+👨⚕	zdravotník
+👨⚖	soudce
+👨🌾	farmář
+👨🍳	kuchař
+👨🍼	muž krmící dítě z lahve
+👨🎓	student
+👨🎤	zpěvák
+👨🎨	malíř
+👨🏫	učitel
+👨🏭	dělník v továrně
 👨🏻	muž světlý odstín pleti
-👨🏻‍✈	pilot světlý odstín pleti
-👨🏻‍❤‍👨🏻	pár se srdcem muž muž a světlý odstín pleti
-👨🏻‍❤‍👨🏼	pár se srdcem muž muž světlý odstín pleti a středně světlý odstín pleti
-👨🏻‍❤‍👨🏽	pár se srdcem muž muž světlý odstín pleti a střední odstín pleti
-👨🏻‍❤‍👨🏾	pár se srdcem muž muž světlý odstín pleti a středně tmavý odstín pleti
-👨🏻‍❤‍👨🏿	pár se srdcem muž muž světlý odstín pleti a tmavý odstín pleti
-👨🏻‍❤‍💋‍👨🏻	polibek muž muž a světlý odstín pleti
-👨🏻‍❤‍💋‍👨🏼	polibek muž muž světlý odstín pleti a středně světlý odstín pleti
-👨🏻‍❤‍💋‍👨🏽	polibek muž muž světlý odstín pleti a střední odstín pleti
-👨🏻‍❤‍💋‍👨🏾	polibek muž muž světlý odstín pleti a středně tmavý odstín pleti
-👨🏻‍❤‍💋‍👨🏿	polibek muž muž světlý odstín pleti a tmavý odstín pleti
-👨🏻‍⚕	zdravotník světlý odstín pleti
-👨🏻‍⚖	soudce světlý odstín pleti
-👨🏻‍🌾	farmář světlý odstín pleti
-👨🏻‍🍳	kuchař světlý odstín pleti
-👨🏻‍🍼	muž krmící dítě z lahve světlý odstín pleti
-👨🏻‍🎓	student světlý odstín pleti
-👨🏻‍🎤	zpěvák světlý odstín pleti
-👨🏻‍🎨	malíř světlý odstín pleti
-👨🏻‍🏫	učitel světlý odstín pleti
-👨🏻‍🏭	dělník v továrně světlý odstín pleti
-👨🏻‍🐰‍👨🏼	muži se zaječími oušky světlý odstín pleti středně světlý odstín pleti
-👨🏻‍🐰‍👨🏽	muži se zaječími oušky světlý odstín pleti střední odstín pleti
-👨🏻‍🐰‍👨🏾	muži se zaječími oušky světlý odstín pleti středně tmavý odstín pleti
-👨🏻‍🐰‍👨🏿	muži se zaječími oušky světlý odstín pleti tmavý odstín pleti
-👨🏻‍💻	programátor světlý odstín pleti
-👨🏻‍💼	manažer světlý odstín pleti
-👨🏻‍🔧	mechanik světlý odstín pleti
-👨🏻‍🔬	vědec světlý odstín pleti
-👨🏻‍🚀	kosmonaut světlý odstín pleti
-👨🏻‍🚒	hasič světlý odstín pleti
-👨🏻‍🤝‍👨🏼	dva muži držící se za ruce světlý odstín pleti středně světlý odstín pleti
-👨🏻‍🤝‍👨🏽	dva muži držící se za ruce světlý odstín pleti střední odstín pleti
-👨🏻‍🤝‍👨🏾	dva muži držící se za ruce světlý odstín pleti středně tmavý odstín pleti
-👨🏻‍🤝‍👨🏿	dva muži držící se za ruce světlý odstín pleti tmavý odstín pleti
-👨🏻‍🦯	muž se slepeckou holí světlý odstín pleti
-👨🏻‍🦯‍➡	muž se slepeckou holí světlý odstín pleti – směr doprava
-👨🏻‍🦰	muž světlý odstín pleti zrzavé vlasy
-👨🏻‍🦱	muž světlý odstín pleti kudrnaté vlasy
-👨🏻‍🦲	muž světlý odstín pleti bez vlasů
-👨🏻‍🦳	muž světlý odstín pleti bílé vlasy
-👨🏻‍🦼	muž na elektrickém invalidním vozíku světlý odstín pleti
-👨🏻‍🦼‍➡	muž na elektrickém invalidním vozíku světlý odstín pleti – směr doprava
-👨🏻‍🦽	muž na mechanickém invalidním vozíku světlý odstín pleti
-👨🏻‍🦽‍➡	muž na mechanickém invalidním vozíku světlý odstín pleti – směr doprava
-👨🏻‍🫯‍👨🏼	zápasící muži světlý odstín pleti středně světlý odstín pleti
-👨🏻‍🫯‍👨🏽	zápasící muži světlý odstín pleti střední odstín pleti
-👨🏻‍🫯‍👨🏾	zápasící muži světlý odstín pleti středně tmavý odstín pleti
-👨🏻‍🫯‍👨🏿	zápasící muži světlý odstín pleti tmavý odstín pleti
+👨🏻✈	pilot světlý odstín pleti
+👨🏻❤👨🏻	pár se srdcem muž muž a světlý odstín pleti
+👨🏻❤👨🏼	pár se srdcem muž muž světlý odstín pleti a středně světlý odstín pleti
+👨🏻❤👨🏽	pár se srdcem muž muž světlý odstín pleti a střední odstín pleti
+👨🏻❤👨🏾	pár se srdcem muž muž světlý odstín pleti a středně tmavý odstín pleti
+👨🏻❤👨🏿	pár se srdcem muž muž světlý odstín pleti a tmavý odstín pleti
+👨🏻❤💋👨🏻	polibek muž muž a světlý odstín pleti
+👨🏻❤💋👨🏼	polibek muž muž světlý odstín pleti a středně světlý odstín pleti
+👨🏻❤💋👨🏽	polibek muž muž světlý odstín pleti a střední odstín pleti
+👨🏻❤💋👨🏾	polibek muž muž světlý odstín pleti a středně tmavý odstín pleti
+👨🏻❤💋👨🏿	polibek muž muž světlý odstín pleti a tmavý odstín pleti
+👨🏻⚕	zdravotník světlý odstín pleti
+👨🏻⚖	soudce světlý odstín pleti
+👨🏻🌾	farmář světlý odstín pleti
+👨🏻🍳	kuchař světlý odstín pleti
+👨🏻🍼	muž krmící dítě z lahve světlý odstín pleti
+👨🏻🎓	student světlý odstín pleti
+👨🏻🎤	zpěvák světlý odstín pleti
+👨🏻🎨	malíř světlý odstín pleti
+👨🏻🏫	učitel světlý odstín pleti
+👨🏻🏭	dělník v továrně světlý odstín pleti
+👨🏻🐰👨🏼	muži se zaječími oušky světlý odstín pleti středně světlý odstín pleti
+👨🏻🐰👨🏽	muži se zaječími oušky světlý odstín pleti střední odstín pleti
+👨🏻🐰👨🏾	muži se zaječími oušky světlý odstín pleti středně tmavý odstín pleti
+👨🏻🐰👨🏿	muži se zaječími oušky světlý odstín pleti tmavý odstín pleti
+👨🏻💻	programátor světlý odstín pleti
+👨🏻💼	manažer světlý odstín pleti
+👨🏻🔧	mechanik světlý odstín pleti
+👨🏻🔬	vědec světlý odstín pleti
+👨🏻🚀	kosmonaut světlý odstín pleti
+👨🏻🚒	hasič světlý odstín pleti
+👨🏻🤝👨🏼	dva muži držící se za ruce světlý odstín pleti středně světlý odstín pleti
+👨🏻🤝👨🏽	dva muži držící se za ruce světlý odstín pleti střední odstín pleti
+👨🏻🤝👨🏾	dva muži držící se za ruce světlý odstín pleti středně tmavý odstín pleti
+👨🏻🤝👨🏿	dva muži držící se za ruce světlý odstín pleti tmavý odstín pleti
+👨🏻🦯	muž se slepeckou holí světlý odstín pleti
+👨🏻🦯➡	muž se slepeckou holí světlý odstín pleti – směr doprava
+👨🏻🦰	muž světlý odstín pleti zrzavé vlasy
+👨🏻🦱	muž světlý odstín pleti kudrnaté vlasy
+👨🏻🦲	muž světlý odstín pleti bez vlasů
+👨🏻🦳	muž světlý odstín pleti bílé vlasy
+👨🏻🦼	muž na elektrickém invalidním vozíku světlý odstín pleti
+👨🏻🦼➡	muž na elektrickém invalidním vozíku světlý odstín pleti – směr doprava
+👨🏻🦽	muž na mechanickém invalidním vozíku světlý odstín pleti
+👨🏻🦽➡	muž na mechanickém invalidním vozíku světlý odstín pleti – směr doprava
+👨🏻🫯👨🏼	zápasící muži světlý odstín pleti středně světlý odstín pleti
+👨🏻🫯👨🏽	zápasící muži světlý odstín pleti střední odstín pleti
+👨🏻🫯👨🏾	zápasící muži světlý odstín pleti středně tmavý odstín pleti
+👨🏻🫯👨🏿	zápasící muži světlý odstín pleti tmavý odstín pleti
 👨🏼	muž středně světlý odstín pleti
-👨🏼‍✈	pilot středně světlý odstín pleti
-👨🏼‍❤‍👨🏻	pár se srdcem muž muž středně světlý odstín pleti a světlý odstín pleti
-👨🏼‍❤‍👨🏼	pár se srdcem muž muž a středně světlý odstín pleti
-👨🏼‍❤‍👨🏽	pár se srdcem muž muž středně světlý odstín pleti a střední odstín pleti
-👨🏼‍❤‍👨🏾	pár se srdcem muž muž středně světlý odstín pleti a středně tmavý odstín pleti
-👨🏼‍❤‍👨🏿	pár se srdcem muž muž středně světlý odstín pleti a tmavý odstín pleti
-👨🏼‍❤‍💋‍👨🏻	polibek muž muž středně světlý odstín pleti a světlý odstín pleti
-👨🏼‍❤‍💋‍👨🏼	polibek muž muž a středně světlý odstín pleti
-👨🏼‍❤‍💋‍👨🏽	polibek muž muž středně světlý odstín pleti a střední odstín pleti
-👨🏼‍❤‍💋‍👨🏾	polibek muž muž středně světlý odstín pleti a středně tmavý odstín pleti
-👨🏼‍❤‍💋‍👨🏿	polibek muž muž středně světlý odstín pleti a tmavý odstín pleti
-👨🏼‍⚕	zdravotník středně světlý odstín pleti
-👨🏼‍⚖	soudce středně světlý odstín pleti
-👨🏼‍🌾	farmář středně světlý odstín pleti
-👨🏼‍🍳	kuchař středně světlý odstín pleti
-👨🏼‍🍼	muž krmící dítě z lahve středně světlý odstín pleti
-👨🏼‍🎓	student středně světlý odstín pleti
-👨🏼‍🎤	zpěvák středně světlý odstín pleti
-👨🏼‍🎨	malíř středně světlý odstín pleti
-👨🏼‍🏫	učitel středně světlý odstín pleti
-👨🏼‍🏭	dělník v továrně středně světlý odstín pleti
-👨🏼‍🐰‍👨🏻	muži se zaječími oušky středně světlý odstín pleti světlý odstín pleti
-👨🏼‍🐰‍👨🏽	muži se zaječími oušky středně světlý odstín pleti střední odstín pleti
-👨🏼‍🐰‍👨🏾	muži se zaječími oušky středně světlý odstín pleti středně tmavý odstín pleti
-👨🏼‍🐰‍👨🏿	muži se zaječími oušky středně světlý odstín pleti tmavý odstín pleti
-👨🏼‍💻	programátor středně světlý odstín pleti
-👨🏼‍💼	manažer středně světlý odstín pleti
-👨🏼‍🔧	mechanik středně světlý odstín pleti
-👨🏼‍🔬	vědec středně světlý odstín pleti
-👨🏼‍🚀	kosmonaut středně světlý odstín pleti
-👨🏼‍🚒	hasič středně světlý odstín pleti
-👨🏼‍🤝‍👨🏻	dva muži držící se za ruce středně světlý odstín pleti světlý odstín pleti
-👨🏼‍🤝‍👨🏽	dva muži držící se za ruce středně světlý odstín pleti střední odstín pleti
-👨🏼‍🤝‍👨🏾	dva muži držící se za ruce středně světlý odstín pleti středně tmavý odstín pleti
-👨🏼‍🤝‍👨🏿	dva muži držící se za ruce středně světlý odstín pleti tmavý odstín pleti
-👨🏼‍🦯	muž se slepeckou holí středně světlý odstín pleti
-👨🏼‍🦯‍➡	muž se slepeckou holí středně světlý odstín pleti – směr doprava
-👨🏼‍🦰	muž středně světlý odstín pleti zrzavé vlasy
-👨🏼‍🦱	muž středně světlý odstín pleti kudrnaté vlasy
-👨🏼‍🦲	muž středně světlý odstín pleti bez vlasů
-👨🏼‍🦳	muž středně světlý odstín pleti bílé vlasy
-👨🏼‍🦼	muž na elektrickém invalidním vozíku středně světlý odstín pleti
-👨🏼‍🦼‍➡	muž na elektrickém invalidním vozíku středně světlý odstín pleti – směr doprava
-👨🏼‍🦽	muž na mechanickém invalidním vozíku středně světlý odstín pleti
-👨🏼‍🦽‍➡	muž na mechanickém invalidním vozíku středně světlý odstín pleti – směr doprava
-👨🏼‍🫯‍👨🏻	zápasící muži středně světlý odstín pleti světlý odstín pleti
-👨🏼‍🫯‍👨🏽	zápasící muži středně světlý odstín pleti střední odstín pleti
-👨🏼‍🫯‍👨🏾	zápasící muži středně světlý odstín pleti středně tmavý odstín pleti
-👨🏼‍🫯‍👨🏿	zápasící muži středně světlý odstín pleti tmavý odstín pleti
+👨🏼✈	pilot středně světlý odstín pleti
+👨🏼❤👨🏻	pár se srdcem muž muž středně světlý odstín pleti a světlý odstín pleti
+👨🏼❤👨🏼	pár se srdcem muž muž a středně světlý odstín pleti
+👨🏼❤👨🏽	pár se srdcem muž muž středně světlý odstín pleti a střední odstín pleti
+👨🏼❤👨🏾	pár se srdcem muž muž středně světlý odstín pleti a středně tmavý odstín pleti
+👨🏼❤👨🏿	pár se srdcem muž muž středně světlý odstín pleti a tmavý odstín pleti
+👨🏼❤💋👨🏻	polibek muž muž středně světlý odstín pleti a světlý odstín pleti
+👨🏼❤💋👨🏼	polibek muž muž a středně světlý odstín pleti
+👨🏼❤💋👨🏽	polibek muž muž středně světlý odstín pleti a střední odstín pleti
+👨🏼❤💋👨🏾	polibek muž muž středně světlý odstín pleti a středně tmavý odstín pleti
+👨🏼❤💋👨🏿	polibek muž muž středně světlý odstín pleti a tmavý odstín pleti
+👨🏼⚕	zdravotník středně světlý odstín pleti
+👨🏼⚖	soudce středně světlý odstín pleti
+👨🏼🌾	farmář středně světlý odstín pleti
+👨🏼🍳	kuchař středně světlý odstín pleti
+👨🏼🍼	muž krmící dítě z lahve středně světlý odstín pleti
+👨🏼🎓	student středně světlý odstín pleti
+👨🏼🎤	zpěvák středně světlý odstín pleti
+👨🏼🎨	malíř středně světlý odstín pleti
+👨🏼🏫	učitel středně světlý odstín pleti
+👨🏼🏭	dělník v továrně středně světlý odstín pleti
+👨🏼🐰👨🏻	muži se zaječími oušky středně světlý odstín pleti světlý odstín pleti
+👨🏼🐰👨🏽	muži se zaječími oušky středně světlý odstín pleti střední odstín pleti
+👨🏼🐰👨🏾	muži se zaječími oušky středně světlý odstín pleti středně tmavý odstín pleti
+👨🏼🐰👨🏿	muži se zaječími oušky středně světlý odstín pleti tmavý odstín pleti
+👨🏼💻	programátor středně světlý odstín pleti
+👨🏼💼	manažer středně světlý odstín pleti
+👨🏼🔧	mechanik středně světlý odstín pleti
+👨🏼🔬	vědec středně světlý odstín pleti
+👨🏼🚀	kosmonaut středně světlý odstín pleti
+👨🏼🚒	hasič středně světlý odstín pleti
+👨🏼🤝👨🏻	dva muži držící se za ruce středně světlý odstín pleti světlý odstín pleti
+👨🏼🤝👨🏽	dva muži držící se za ruce středně světlý odstín pleti střední odstín pleti
+👨🏼🤝👨🏾	dva muži držící se za ruce středně světlý odstín pleti středně tmavý odstín pleti
+👨🏼🤝👨🏿	dva muži držící se za ruce středně světlý odstín pleti tmavý odstín pleti
+👨🏼🦯	muž se slepeckou holí středně světlý odstín pleti
+👨🏼🦯➡	muž se slepeckou holí středně světlý odstín pleti – směr doprava
+👨🏼🦰	muž středně světlý odstín pleti zrzavé vlasy
+👨🏼🦱	muž středně světlý odstín pleti kudrnaté vlasy
+👨🏼🦲	muž středně světlý odstín pleti bez vlasů
+👨🏼🦳	muž středně světlý odstín pleti bílé vlasy
+👨🏼🦼	muž na elektrickém invalidním vozíku středně světlý odstín pleti
+👨🏼🦼➡	muž na elektrickém invalidním vozíku středně světlý odstín pleti – směr doprava
+👨🏼🦽	muž na mechanickém invalidním vozíku středně světlý odstín pleti
+👨🏼🦽➡	muž na mechanickém invalidním vozíku středně světlý odstín pleti – směr doprava
+👨🏼🫯👨🏻	zápasící muži středně světlý odstín pleti světlý odstín pleti
+👨🏼🫯👨🏽	zápasící muži středně světlý odstín pleti střední odstín pleti
+👨🏼🫯👨🏾	zápasící muži středně světlý odstín pleti středně tmavý odstín pleti
+👨🏼🫯👨🏿	zápasící muži středně světlý odstín pleti tmavý odstín pleti
 👨🏽	muž střední odstín pleti
-👨🏽‍✈	pilot střední odstín pleti
-👨🏽‍❤‍👨🏻	pár se srdcem muž muž střední odstín pleti a světlý odstín pleti
-👨🏽‍❤‍👨🏼	pár se srdcem muž muž střední odstín pleti a středně světlý odstín pleti
-👨🏽‍❤‍👨🏽	pár se srdcem muž muž a střední odstín pleti
-👨🏽‍❤‍👨🏾	pár se srdcem muž muž střední odstín pleti a středně tmavý odstín pleti
-👨🏽‍❤‍👨🏿	pár se srdcem muž muž střední odstín pleti a tmavý odstín pleti
-👨🏽‍❤‍💋‍👨🏻	polibek muž muž střední odstín pleti a světlý odstín pleti
-👨🏽‍❤‍💋‍👨🏼	polibek muž muž střední odstín pleti a středně světlý odstín pleti
-👨🏽‍❤‍💋‍👨🏽	polibek muž muž a střední odstín pleti
-👨🏽‍❤‍💋‍👨🏾	polibek muž muž střední odstín pleti a středně tmavý odstín pleti
-👨🏽‍❤‍💋‍👨🏿	polibek muž muž střední odstín pleti a tmavý odstín pleti
-👨🏽‍⚕	zdravotník střední odstín pleti
-👨🏽‍⚖	soudce střední odstín pleti
-👨🏽‍🌾	farmář střední odstín pleti
-👨🏽‍🍳	kuchař střední odstín pleti
-👨🏽‍🍼	muž krmící dítě z lahve střední odstín pleti
-👨🏽‍🎓	student střední odstín pleti
-👨🏽‍🎤	zpěvák střední odstín pleti
-👨🏽‍🎨	malíř střední odstín pleti
-👨🏽‍🏫	učitel střední odstín pleti
-👨🏽‍🏭	dělník v továrně střední odstín pleti
-👨🏽‍🐰‍👨🏻	muži se zaječími oušky střední odstín pleti světlý odstín pleti
-👨🏽‍🐰‍👨🏼	muži se zaječími oušky střední odstín pleti středně světlý odstín pleti
-👨🏽‍🐰‍👨🏾	muži se zaječími oušky střední odstín pleti středně tmavý odstín pleti
-👨🏽‍🐰‍👨🏿	muži se zaječími oušky střední odstín pleti tmavý odstín pleti
-👨🏽‍💻	programátor střední odstín pleti
-👨🏽‍💼	manažer střední odstín pleti
-👨🏽‍🔧	mechanik střední odstín pleti
-👨🏽‍🔬	vědec střední odstín pleti
-👨🏽‍🚀	kosmonaut střední odstín pleti
-👨🏽‍🚒	hasič střední odstín pleti
-👨🏽‍🤝‍👨🏻	dva muži držící se za ruce střední odstín pleti světlý odstín pleti
-👨🏽‍🤝‍👨🏼	dva muži držící se za ruce střední odstín pleti středně světlý odstín pleti
-👨🏽‍🤝‍👨🏾	dva muži držící se za ruce střední odstín pleti středně tmavý odstín pleti
-👨🏽‍🤝‍👨🏿	dva muži držící se za ruce střední odstín pleti tmavý odstín pleti
-👨🏽‍🦯	muž se slepeckou holí střední odstín pleti
-👨🏽‍🦯‍➡	muž se slepeckou holí střední odstín pleti – směr doprava
-👨🏽‍🦰	muž střední odstín pleti zrzavé vlasy
-👨🏽‍🦱	muž střední odstín pleti kudrnaté vlasy
-👨🏽‍🦲	muž střední odstín pleti bez vlasů
-👨🏽‍🦳	muž střední odstín pleti bílé vlasy
-👨🏽‍🦼	muž na elektrickém invalidním vozíku střední odstín pleti
-👨🏽‍🦼‍➡	muž na elektrickém invalidním vozíku střední odstín pleti – směr doprava
-👨🏽‍🦽	muž na mechanickém invalidním vozíku střední odstín pleti
-👨🏽‍🦽‍➡	muž na mechanickém invalidním vozíku střední odstín pleti – směr doprava
-👨🏽‍🫯‍👨🏻	zápasící muži střední odstín pleti světlý odstín pleti
-👨🏽‍🫯‍👨🏼	zápasící muži střední odstín pleti středně světlý odstín pleti
-👨🏽‍🫯‍👨🏾	zápasící muži střední odstín pleti středně tmavý odstín pleti
-👨🏽‍🫯‍👨🏿	zápasící muži střední odstín pleti tmavý odstín pleti
+👨🏽✈	pilot střední odstín pleti
+👨🏽❤👨🏻	pár se srdcem muž muž střední odstín pleti a světlý odstín pleti
+👨🏽❤👨🏼	pár se srdcem muž muž střední odstín pleti a středně světlý odstín pleti
+👨🏽❤👨🏽	pár se srdcem muž muž a střední odstín pleti
+👨🏽❤👨🏾	pár se srdcem muž muž střední odstín pleti a středně tmavý odstín pleti
+👨🏽❤👨🏿	pár se srdcem muž muž střední odstín pleti a tmavý odstín pleti
+👨🏽❤💋👨🏻	polibek muž muž střední odstín pleti a světlý odstín pleti
+👨🏽❤💋👨🏼	polibek muž muž střední odstín pleti a středně světlý odstín pleti
+👨🏽❤💋👨🏽	polibek muž muž a střední odstín pleti
+👨🏽❤💋👨🏾	polibek muž muž střední odstín pleti a středně tmavý odstín pleti
+👨🏽❤💋👨🏿	polibek muž muž střední odstín pleti a tmavý odstín pleti
+👨🏽⚕	zdravotník střední odstín pleti
+👨🏽⚖	soudce střední odstín pleti
+👨🏽🌾	farmář střední odstín pleti
+👨🏽🍳	kuchař střední odstín pleti
+👨🏽🍼	muž krmící dítě z lahve střední odstín pleti
+👨🏽🎓	student střední odstín pleti
+👨🏽🎤	zpěvák střední odstín pleti
+👨🏽🎨	malíř střední odstín pleti
+👨🏽🏫	učitel střední odstín pleti
+👨🏽🏭	dělník v továrně střední odstín pleti
+👨🏽🐰👨🏻	muži se zaječími oušky střední odstín pleti světlý odstín pleti
+👨🏽🐰👨🏼	muži se zaječími oušky střední odstín pleti středně světlý odstín pleti
+👨🏽🐰👨🏾	muži se zaječími oušky střední odstín pleti středně tmavý odstín pleti
+👨🏽🐰👨🏿	muži se zaječími oušky střední odstín pleti tmavý odstín pleti
+👨🏽💻	programátor střední odstín pleti
+👨🏽💼	manažer střední odstín pleti
+👨🏽🔧	mechanik střední odstín pleti
+👨🏽🔬	vědec střední odstín pleti
+👨🏽🚀	kosmonaut střední odstín pleti
+👨🏽🚒	hasič střední odstín pleti
+👨🏽🤝👨🏻	dva muži držící se za ruce střední odstín pleti světlý odstín pleti
+👨🏽🤝👨🏼	dva muži držící se za ruce střední odstín pleti středně světlý odstín pleti
+👨🏽🤝👨🏾	dva muži držící se za ruce střední odstín pleti středně tmavý odstín pleti
+👨🏽🤝👨🏿	dva muži držící se za ruce střední odstín pleti tmavý odstín pleti
+👨🏽🦯	muž se slepeckou holí střední odstín pleti
+👨🏽🦯➡	muž se slepeckou holí střední odstín pleti – směr doprava
+👨🏽🦰	muž střední odstín pleti zrzavé vlasy
+👨🏽🦱	muž střední odstín pleti kudrnaté vlasy
+👨🏽🦲	muž střední odstín pleti bez vlasů
+👨🏽🦳	muž střední odstín pleti bílé vlasy
+👨🏽🦼	muž na elektrickém invalidním vozíku střední odstín pleti
+👨🏽🦼➡	muž na elektrickém invalidním vozíku střední odstín pleti – směr doprava
+👨🏽🦽	muž na mechanickém invalidním vozíku střední odstín pleti
+👨🏽🦽➡	muž na mechanickém invalidním vozíku střední odstín pleti – směr doprava
+👨🏽🫯👨🏻	zápasící muži střední odstín pleti světlý odstín pleti
+👨🏽🫯👨🏼	zápasící muži střední odstín pleti středně světlý odstín pleti
+👨🏽🫯👨🏾	zápasící muži střední odstín pleti středně tmavý odstín pleti
+👨🏽🫯👨🏿	zápasící muži střední odstín pleti tmavý odstín pleti
 👨🏾	muž středně tmavý odstín pleti
-👨🏾‍✈	pilot středně tmavý odstín pleti
-👨🏾‍❤‍👨🏻	pár se srdcem muž muž středně tmavý odstín pleti a světlý odstín pleti
-👨🏾‍❤‍👨🏼	pár se srdcem muž muž středně tmavý odstín pleti a středně světlý odstín pleti
-👨🏾‍❤‍👨🏽	pár se srdcem muž muž středně tmavý odstín pleti a střední odstín pleti
-👨🏾‍❤‍👨🏾	pár se srdcem muž muž a středně tmavý odstín pleti
-👨🏾‍❤‍👨🏿	pár se srdcem muž muž středně tmavý odstín pleti a tmavý odstín pleti
-👨🏾‍❤‍💋‍👨🏻	polibek muž muž středně tmavý odstín pleti a světlý odstín pleti
-👨🏾‍❤‍💋‍👨🏼	polibek muž muž středně tmavý odstín pleti a středně světlý odstín pleti
-👨🏾‍❤‍💋‍👨🏽	polibek muž muž středně tmavý odstín pleti a střední odstín pleti
-👨🏾‍❤‍💋‍👨🏾	polibek muž muž a středně tmavý odstín pleti
-👨🏾‍❤‍💋‍👨🏿	polibek muž muž středně tmavý odstín pleti a tmavý odstín pleti
-👨🏾‍⚕	zdravotník středně tmavý odstín pleti
-👨🏾‍⚖	soudce středně tmavý odstín pleti
-👨🏾‍🌾	farmář středně tmavý odstín pleti
-👨🏾‍🍳	kuchař středně tmavý odstín pleti
-👨🏾‍🍼	muž krmící dítě z lahve středně tmavý odstín pleti
-👨🏾‍🎓	student středně tmavý odstín pleti
-👨🏾‍🎤	zpěvák středně tmavý odstín pleti
-👨🏾‍🎨	malíř středně tmavý odstín pleti
-👨🏾‍🏫	učitel středně tmavý odstín pleti
-👨🏾‍🏭	dělník v továrně středně tmavý odstín pleti
-👨🏾‍🐰‍👨🏻	muži se zaječími oušky středně tmavý odstín pleti světlý odstín pleti
-👨🏾‍🐰‍👨🏼	muži se zaječími oušky středně tmavý odstín pleti středně světlý odstín pleti
-👨🏾‍🐰‍👨🏽	muži se zaječími oušky středně tmavý odstín pleti střední odstín pleti
-👨🏾‍🐰‍👨🏿	muži se zaječími oušky středně tmavý odstín pleti tmavý odstín pleti
-👨🏾‍💻	programátor středně tmavý odstín pleti
-👨🏾‍💼	manažer středně tmavý odstín pleti
-👨🏾‍🔧	mechanik středně tmavý odstín pleti
-👨🏾‍🔬	vědec středně tmavý odstín pleti
-👨🏾‍🚀	kosmonaut středně tmavý odstín pleti
-👨🏾‍🚒	hasič středně tmavý odstín pleti
-👨🏾‍🤝‍👨🏻	dva muži držící se za ruce středně tmavý odstín pleti světlý odstín pleti
-👨🏾‍🤝‍👨🏼	dva muži držící se za ruce středně tmavý odstín pleti středně světlý odstín pleti
-👨🏾‍🤝‍👨🏽	dva muži držící se za ruce středně tmavý odstín pleti střední odstín pleti
-👨🏾‍🤝‍👨🏿	dva muži držící se za ruce středně tmavý odstín pleti tmavý odstín pleti
-👨🏾‍🦯	muž se slepeckou holí středně tmavý odstín pleti
-👨🏾‍🦯‍➡	muž se slepeckou holí středně tmavý odstín pleti – směr doprava
-👨🏾‍🦰	muž středně tmavý odstín pleti zrzavé vlasy
-👨🏾‍🦱	muž středně tmavý odstín pleti kudrnaté vlasy
-👨🏾‍🦲	muž středně tmavý odstín pleti bez vlasů
-👨🏾‍🦳	muž středně tmavý odstín pleti bílé vlasy
-👨🏾‍🦼	muž na elektrickém invalidním vozíku středně tmavý odstín pleti
-👨🏾‍🦼‍➡	muž na elektrickém invalidním vozíku středně tmavý odstín pleti – směr doprava
-👨🏾‍🦽	muž na mechanickém invalidním vozíku středně tmavý odstín pleti
-👨🏾‍🦽‍➡	muž na mechanickém invalidním vozíku středně tmavý odstín pleti – směr doprava
-👨🏾‍🫯‍👨🏻	zápasící muži středně tmavý odstín pleti světlý odstín pleti
-👨🏾‍🫯‍👨🏼	zápasící muži středně tmavý odstín pleti středně světlý odstín pleti
-👨🏾‍🫯‍👨🏽	zápasící muži středně tmavý odstín pleti střední odstín pleti
-👨🏾‍🫯‍👨🏿	zápasící muži středně tmavý odstín pleti tmavý odstín pleti
+👨🏾✈	pilot středně tmavý odstín pleti
+👨🏾❤👨🏻	pár se srdcem muž muž středně tmavý odstín pleti a světlý odstín pleti
+👨🏾❤👨🏼	pár se srdcem muž muž středně tmavý odstín pleti a středně světlý odstín pleti
+👨🏾❤👨🏽	pár se srdcem muž muž středně tmavý odstín pleti a střední odstín pleti
+👨🏾❤👨🏾	pár se srdcem muž muž a středně tmavý odstín pleti
+👨🏾❤👨🏿	pár se srdcem muž muž středně tmavý odstín pleti a tmavý odstín pleti
+👨🏾❤💋👨🏻	polibek muž muž středně tmavý odstín pleti a světlý odstín pleti
+👨🏾❤💋👨🏼	polibek muž muž středně tmavý odstín pleti a středně světlý odstín pleti
+👨🏾❤💋👨🏽	polibek muž muž středně tmavý odstín pleti a střední odstín pleti
+👨🏾❤💋👨🏾	polibek muž muž a středně tmavý odstín pleti
+👨🏾❤💋👨🏿	polibek muž muž středně tmavý odstín pleti a tmavý odstín pleti
+👨🏾⚕	zdravotník středně tmavý odstín pleti
+👨🏾⚖	soudce středně tmavý odstín pleti
+👨🏾🌾	farmář středně tmavý odstín pleti
+👨🏾🍳	kuchař středně tmavý odstín pleti
+👨🏾🍼	muž krmící dítě z lahve středně tmavý odstín pleti
+👨🏾🎓	student středně tmavý odstín pleti
+👨🏾🎤	zpěvák středně tmavý odstín pleti
+👨🏾🎨	malíř středně tmavý odstín pleti
+👨🏾🏫	učitel středně tmavý odstín pleti
+👨🏾🏭	dělník v továrně středně tmavý odstín pleti
+👨🏾🐰👨🏻	muži se zaječími oušky středně tmavý odstín pleti světlý odstín pleti
+👨🏾🐰👨🏼	muži se zaječími oušky středně tmavý odstín pleti středně světlý odstín pleti
+👨🏾🐰👨🏽	muži se zaječími oušky středně tmavý odstín pleti střední odstín pleti
+👨🏾🐰👨🏿	muži se zaječími oušky středně tmavý odstín pleti tmavý odstín pleti
+👨🏾💻	programátor středně tmavý odstín pleti
+👨🏾💼	manažer středně tmavý odstín pleti
+👨🏾🔧	mechanik středně tmavý odstín pleti
+👨🏾🔬	vědec středně tmavý odstín pleti
+👨🏾🚀	kosmonaut středně tmavý odstín pleti
+👨🏾🚒	hasič středně tmavý odstín pleti
+👨🏾🤝👨🏻	dva muži držící se za ruce středně tmavý odstín pleti světlý odstín pleti
+👨🏾🤝👨🏼	dva muži držící se za ruce středně tmavý odstín pleti středně světlý odstín pleti
+👨🏾🤝👨🏽	dva muži držící se za ruce středně tmavý odstín pleti střední odstín pleti
+👨🏾🤝👨🏿	dva muži držící se za ruce středně tmavý odstín pleti tmavý odstín pleti
+👨🏾🦯	muž se slepeckou holí středně tmavý odstín pleti
+👨🏾🦯➡	muž se slepeckou holí středně tmavý odstín pleti – směr doprava
+👨🏾🦰	muž středně tmavý odstín pleti zrzavé vlasy
+👨🏾🦱	muž středně tmavý odstín pleti kudrnaté vlasy
+👨🏾🦲	muž středně tmavý odstín pleti bez vlasů
+👨🏾🦳	muž středně tmavý odstín pleti bílé vlasy
+👨🏾🦼	muž na elektrickém invalidním vozíku středně tmavý odstín pleti
+👨🏾🦼➡	muž na elektrickém invalidním vozíku středně tmavý odstín pleti – směr doprava
+👨🏾🦽	muž na mechanickém invalidním vozíku středně tmavý odstín pleti
+👨🏾🦽➡	muž na mechanickém invalidním vozíku středně tmavý odstín pleti – směr doprava
+👨🏾🫯👨🏻	zápasící muži středně tmavý odstín pleti světlý odstín pleti
+👨🏾🫯👨🏼	zápasící muži středně tmavý odstín pleti středně světlý odstín pleti
+👨🏾🫯👨🏽	zápasící muži středně tmavý odstín pleti střední odstín pleti
+👨🏾🫯👨🏿	zápasící muži středně tmavý odstín pleti tmavý odstín pleti
 👨🏿	muž tmavý odstín pleti
-👨🏿‍✈	pilot tmavý odstín pleti
-👨🏿‍❤‍👨🏻	pár se srdcem muž muž tmavý odstín pleti a světlý odstín pleti
-👨🏿‍❤‍👨🏼	pár se srdcem muž muž tmavý odstín pleti a středně světlý odstín pleti
-👨🏿‍❤‍👨🏽	pár se srdcem muž muž tmavý odstín pleti a střední odstín pleti
-👨🏿‍❤‍👨🏾	pár se srdcem muž muž tmavý odstín pleti a středně tmavý odstín pleti
-👨🏿‍❤‍👨🏿	pár se srdcem muž muž a tmavý odstín pleti
-👨🏿‍❤‍💋‍👨🏻	polibek muž muž tmavý odstín pleti a světlý odstín pleti
-👨🏿‍❤‍💋‍👨🏼	polibek muž muž tmavý odstín pleti a středně světlý odstín pleti
-👨🏿‍❤‍💋‍👨🏽	polibek muž muž tmavý odstín pleti a střední odstín pleti
-👨🏿‍❤‍💋‍👨🏾	polibek muž muž tmavý odstín pleti a středně tmavý odstín pleti
-👨🏿‍❤‍💋‍👨🏿	polibek muž muž a tmavý odstín pleti
-👨🏿‍⚕	zdravotník tmavý odstín pleti
-👨🏿‍⚖	soudce tmavý odstín pleti
-👨🏿‍🌾	farmář tmavý odstín pleti
-👨🏿‍🍳	kuchař tmavý odstín pleti
-👨🏿‍🍼	muž krmící dítě z lahve tmavý odstín pleti
-👨🏿‍🎓	student tmavý odstín pleti
-👨🏿‍🎤	zpěvák tmavý odstín pleti
-👨🏿‍🎨	malíř tmavý odstín pleti
-👨🏿‍🏫	učitel tmavý odstín pleti
-👨🏿‍🏭	dělník v továrně tmavý odstín pleti
-👨🏿‍🐰‍👨🏻	muži se zaječími oušky tmavý odstín pleti světlý odstín pleti
-👨🏿‍🐰‍👨🏼	muži se zaječími oušky tmavý odstín pleti středně světlý odstín pleti
-👨🏿‍🐰‍👨🏽	muži se zaječími oušky tmavý odstín pleti střední odstín pleti
-👨🏿‍🐰‍👨🏾	muži se zaječími oušky tmavý odstín pleti středně tmavý odstín pleti
-👨🏿‍💻	programátor tmavý odstín pleti
-👨🏿‍💼	manažer tmavý odstín pleti
-👨🏿‍🔧	mechanik tmavý odstín pleti
-👨🏿‍🔬	vědec tmavý odstín pleti
-👨🏿‍🚀	kosmonaut tmavý odstín pleti
-👨🏿‍🚒	hasič tmavý odstín pleti
-👨🏿‍🤝‍👨🏻	dva muži držící se za ruce tmavý odstín pleti světlý odstín pleti
-👨🏿‍🤝‍👨🏼	dva muži držící se za ruce tmavý odstín pleti středně světlý odstín pleti
-👨🏿‍🤝‍👨🏽	dva muži držící se za ruce tmavý odstín pleti střední odstín pleti
-👨🏿‍🤝‍👨🏾	dva muži držící se za ruce tmavý odstín pleti středně tmavý odstín pleti
-👨🏿‍🦯	muž se slepeckou holí tmavý odstín pleti
-👨🏿‍🦯‍➡	muž se slepeckou holí tmavý odstín pleti – směr doprava
-👨🏿‍🦰	muž tmavý odstín pleti zrzavé vlasy
-👨🏿‍🦱	muž tmavý odstín pleti kudrnaté vlasy
-👨🏿‍🦲	muž tmavý odstín pleti bez vlasů
-👨🏿‍🦳	muž tmavý odstín pleti bílé vlasy
-👨🏿‍🦼	muž na elektrickém invalidním vozíku tmavý odstín pleti
-👨🏿‍🦼‍➡	muž na elektrickém invalidním vozíku tmavý odstín pleti – směr doprava
-👨🏿‍🦽	muž na mechanickém invalidním vozíku tmavý odstín pleti
-👨🏿‍🦽‍➡	muž na mechanickém invalidním vozíku tmavý odstín pleti – směr doprava
-👨🏿‍🫯‍👨🏻	zápasící muži tmavý odstín pleti světlý odstín pleti
-👨🏿‍🫯‍👨🏼	zápasící muži tmavý odstín pleti středně světlý odstín pleti
-👨🏿‍🫯‍👨🏽	zápasící muži tmavý odstín pleti střední odstín pleti
-👨🏿‍🫯‍👨🏾	zápasící muži tmavý odstín pleti středně tmavý odstín pleti
-👨‍👦	rodina muž chlapec
-👨‍👦‍👦	rodina muž chlapec a chlapec
-👨‍👧	rodina muž dívka
-👨‍👧‍👦	rodina muž dívka a chlapec
-👨‍👧‍👧	rodina muž dívka a dívka
-👨‍👨‍👦	rodina muž muž a chlapec
-👨‍👨‍👦‍👦	rodina muž muž chlapec a chlapec
-👨‍👨‍👧	rodina muž muž a dívka
-👨‍👨‍👧‍👦	rodina muž muž dívka a chlapec
-👨‍👨‍👧‍👧	rodina muž muž dívka a dívka
-👨‍👩‍👦	rodina muž žena a chlapec
-👨‍👩‍👦‍👦	rodina muž žena chlapec a chlapec
-👨‍👩‍👧	rodina muž žena a dívka
-👨‍👩‍👧‍👦	rodina muž žena dívka a chlapec
-👨‍👩‍👧‍👧	rodina muž žena dívka a dívka
-👨‍💻	programátor
-👨‍💼	manažer
-👨‍🔧	mechanik
-👨‍🔬	vědec
-👨‍🚀	kosmonaut
-👨‍🚒	hasič
-👨‍🦯	muž se slepeckou holí
-👨‍🦯‍➡	muž se slepeckou holí – směr doprava
-👨‍🦰	muž zrzavé vlasy
-👨‍🦱	muž kudrnaté vlasy
-👨‍🦲	muž bez vlasů
-👨‍🦳	muž bílé vlasy
-👨‍🦼	muž na elektrickém invalidním vozíku
-👨‍🦼‍➡	muž na elektrickém invalidním vozíku – směr doprava
-👨‍🦽	muž na mechanickém invalidním vozíku
-👨‍🦽‍➡	muž na mechanickém invalidním vozíku – směr doprava
+👨🏿✈	pilot tmavý odstín pleti
+👨🏿❤👨🏻	pár se srdcem muž muž tmavý odstín pleti a světlý odstín pleti
+👨🏿❤👨🏼	pár se srdcem muž muž tmavý odstín pleti a středně světlý odstín pleti
+👨🏿❤👨🏽	pár se srdcem muž muž tmavý odstín pleti a střední odstín pleti
+👨🏿❤👨🏾	pár se srdcem muž muž tmavý odstín pleti a středně tmavý odstín pleti
+👨🏿❤👨🏿	pár se srdcem muž muž a tmavý odstín pleti
+👨🏿❤💋👨🏻	polibek muž muž tmavý odstín pleti a světlý odstín pleti
+👨🏿❤💋👨🏼	polibek muž muž tmavý odstín pleti a středně světlý odstín pleti
+👨🏿❤💋👨🏽	polibek muž muž tmavý odstín pleti a střední odstín pleti
+👨🏿❤💋👨🏾	polibek muž muž tmavý odstín pleti a středně tmavý odstín pleti
+👨🏿❤💋👨🏿	polibek muž muž a tmavý odstín pleti
+👨🏿⚕	zdravotník tmavý odstín pleti
+👨🏿⚖	soudce tmavý odstín pleti
+👨🏿🌾	farmář tmavý odstín pleti
+👨🏿🍳	kuchař tmavý odstín pleti
+👨🏿🍼	muž krmící dítě z lahve tmavý odstín pleti
+👨🏿🎓	student tmavý odstín pleti
+👨🏿🎤	zpěvák tmavý odstín pleti
+👨🏿🎨	malíř tmavý odstín pleti
+👨🏿🏫	učitel tmavý odstín pleti
+👨🏿🏭	dělník v továrně tmavý odstín pleti
+👨🏿🐰👨🏻	muži se zaječími oušky tmavý odstín pleti světlý odstín pleti
+👨🏿🐰👨🏼	muži se zaječími oušky tmavý odstín pleti středně světlý odstín pleti
+👨🏿🐰👨🏽	muži se zaječími oušky tmavý odstín pleti střední odstín pleti
+👨🏿🐰👨🏾	muži se zaječími oušky tmavý odstín pleti středně tmavý odstín pleti
+👨🏿💻	programátor tmavý odstín pleti
+👨🏿💼	manažer tmavý odstín pleti
+👨🏿🔧	mechanik tmavý odstín pleti
+👨🏿🔬	vědec tmavý odstín pleti
+👨🏿🚀	kosmonaut tmavý odstín pleti
+👨🏿🚒	hasič tmavý odstín pleti
+👨🏿🤝👨🏻	dva muži držící se za ruce tmavý odstín pleti světlý odstín pleti
+👨🏿🤝👨🏼	dva muži držící se za ruce tmavý odstín pleti středně světlý odstín pleti
+👨🏿🤝👨🏽	dva muži držící se za ruce tmavý odstín pleti střední odstín pleti
+👨🏿🤝👨🏾	dva muži držící se za ruce tmavý odstín pleti středně tmavý odstín pleti
+👨🏿🦯	muž se slepeckou holí tmavý odstín pleti
+👨🏿🦯➡	muž se slepeckou holí tmavý odstín pleti – směr doprava
+👨🏿🦰	muž tmavý odstín pleti zrzavé vlasy
+👨🏿🦱	muž tmavý odstín pleti kudrnaté vlasy
+👨🏿🦲	muž tmavý odstín pleti bez vlasů
+👨🏿🦳	muž tmavý odstín pleti bílé vlasy
+👨🏿🦼	muž na elektrickém invalidním vozíku tmavý odstín pleti
+👨🏿🦼➡	muž na elektrickém invalidním vozíku tmavý odstín pleti – směr doprava
+👨🏿🦽	muž na mechanickém invalidním vozíku tmavý odstín pleti
+👨🏿🦽➡	muž na mechanickém invalidním vozíku tmavý odstín pleti – směr doprava
+👨🏿🫯👨🏻	zápasící muži tmavý odstín pleti světlý odstín pleti
+👨🏿🫯👨🏼	zápasící muži tmavý odstín pleti středně světlý odstín pleti
+👨🏿🫯👨🏽	zápasící muži tmavý odstín pleti střední odstín pleti
+👨🏿🫯👨🏾	zápasící muži tmavý odstín pleti středně tmavý odstín pleti
+👨👦	rodina muž chlapec
+👨👦👦	rodina muž chlapec a chlapec
+👨👧	rodina muž dívka
+👨👧👦	rodina muž dívka a chlapec
+👨👧👧	rodina muž dívka a dívka
+👨👨👦	rodina muž muž a chlapec
+👨👨👦👦	rodina muž muž chlapec a chlapec
+👨👨👧	rodina muž muž a dívka
+👨👨👧👦	rodina muž muž dívka a chlapec
+👨👨👧👧	rodina muž muž dívka a dívka
+👨👩👦	rodina muž žena a chlapec
+👨👩👦👦	rodina muž žena chlapec a chlapec
+👨👩👧	rodina muž žena a dívka
+👨👩👧👦	rodina muž žena dívka a chlapec
+👨👩👧👧	rodina muž žena dívka a dívka
+👨💻	programátor
+👨💼	manažer
+👨🔧	mechanik
+👨🔬	vědec
+👨🚀	kosmonaut
+👨🚒	hasič
+👨🦯	muž se slepeckou holí
+👨🦯➡	muž se slepeckou holí – směr doprava
+👨🦰	muž zrzavé vlasy
+👨🦱	muž kudrnaté vlasy
+👨🦲	muž bez vlasů
+👨🦳	muž bílé vlasy
+👨🦼	muž na elektrickém invalidním vozíku
+👨🦼➡	muž na elektrickém invalidním vozíku – směr doprava
+👨🦽	muž na mechanickém invalidním vozíku
+👨🦽➡	muž na mechanickém invalidním vozíku – směr doprava
 👩	žena
-👩‍✈	pilotka
-👩‍❤‍👨	pár se srdcem žena muž
-👩‍❤‍👩	pár se srdcem žena žena
-👩‍❤‍💋‍👨	polibek žena muž
-👩‍❤‍💋‍👩	polibek žena žena
-👩‍⚕	zdravotnice
-👩‍⚖	soudkyně
-👩‍🌾	farmářka
-👩‍🍳	kuchařka
-👩‍🍼	žena krmící dítě z lahve
-👩‍🎓	studentka
-👩‍🎤	zpěvačka
-👩‍🎨	malířka
-👩‍🏫	učitelka
-👩‍🏭	dělnice v továrně
+👩✈	pilotka
+👩❤👨	pár se srdcem žena muž
+👩❤👩	pár se srdcem žena žena
+👩❤💋👨	polibek žena muž
+👩❤💋👩	polibek žena žena
+👩⚕	zdravotnice
+👩⚖	soudkyně
+👩🌾	farmářka
+👩🍳	kuchařka
+👩🍼	žena krmící dítě z lahve
+👩🎓	studentka
+👩🎤	zpěvačka
+👩🎨	malířka
+👩🏫	učitelka
+👩🏭	dělnice v továrně
 👩🏻	žena světlý odstín pleti
-👩🏻‍✈	pilotka světlý odstín pleti
-👩🏻‍❤‍👨🏻	pár se srdcem žena muž a světlý odstín pleti
-👩🏻‍❤‍👨🏼	pár se srdcem žena muž světlý odstín pleti a středně světlý odstín pleti
-👩🏻‍❤‍👨🏽	pár se srdcem žena muž světlý odstín pleti a střední odstín pleti
-👩🏻‍❤‍👨🏾	pár se srdcem žena muž světlý odstín pleti a středně tmavý odstín pleti
-👩🏻‍❤‍👨🏿	pár se srdcem žena muž světlý odstín pleti a tmavý odstín pleti
-👩🏻‍❤‍👩🏻	pár se srdcem žena žena a světlý odstín pleti
-👩🏻‍❤‍👩🏼	pár se srdcem žena žena světlý odstín pleti a středně světlý odstín pleti
-👩🏻‍❤‍👩🏽	pár se srdcem žena žena světlý odstín pleti a střední odstín pleti
-👩🏻‍❤‍👩🏾	pár se srdcem žena žena světlý odstín pleti a středně tmavý odstín pleti
-👩🏻‍❤‍👩🏿	pár se srdcem žena žena světlý odstín pleti a tmavý odstín pleti
-👩🏻‍❤‍💋‍👨🏻	polibek žena muž a světlý odstín pleti
-👩🏻‍❤‍💋‍👨🏼	polibek žena muž světlý odstín pleti a středně světlý odstín pleti
-👩🏻‍❤‍💋‍👨🏽	polibek žena muž světlý odstín pleti a střední odstín pleti
-👩🏻‍❤‍💋‍👨🏾	polibek žena muž světlý odstín pleti a středně tmavý odstín pleti
-👩🏻‍❤‍💋‍👨🏿	polibek žena muž světlý odstín pleti a tmavý odstín pleti
-👩🏻‍❤‍💋‍👩🏻	polibek žena žena a světlý odstín pleti
-👩🏻‍❤‍💋‍👩🏼	polibek žena žena světlý odstín pleti a středně světlý odstín pleti
-👩🏻‍❤‍💋‍👩🏽	polibek žena žena světlý odstín pleti a střední odstín pleti
-👩🏻‍❤‍💋‍👩🏾	polibek žena žena světlý odstín pleti a středně tmavý odstín pleti
-👩🏻‍❤‍💋‍👩🏿	polibek žena žena světlý odstín pleti a tmavý odstín pleti
-👩🏻‍⚕	zdravotnice světlý odstín pleti
-👩🏻‍⚖	soudkyně světlý odstín pleti
-👩🏻‍🌾	farmářka světlý odstín pleti
-👩🏻‍🍳	kuchařka světlý odstín pleti
-👩🏻‍🍼	žena krmící dítě z lahve světlý odstín pleti
-👩🏻‍🎓	studentka světlý odstín pleti
-👩🏻‍🎤	zpěvačka světlý odstín pleti
-👩🏻‍🎨	malířka světlý odstín pleti
-👩🏻‍🏫	učitelka světlý odstín pleti
-👩🏻‍🏭	dělnice v továrně světlý odstín pleti
-👩🏻‍🐰‍👩🏼	ženy se zaječími oušky světlý odstín pleti středně světlý odstín pleti
-👩🏻‍🐰‍👩🏽	ženy se zaječími oušky světlý odstín pleti střední odstín pleti
-👩🏻‍🐰‍👩🏾	ženy se zaječími oušky světlý odstín pleti středně tmavý odstín pleti
-👩🏻‍🐰‍👩🏿	ženy se zaječími oušky světlý odstín pleti tmavý odstín pleti
-👩🏻‍💻	programátorka světlý odstín pleti
-👩🏻‍💼	manažerka světlý odstín pleti
-👩🏻‍🔧	mechanička světlý odstín pleti
-👩🏻‍🔬	vědkyně světlý odstín pleti
-👩🏻‍🚀	kosmonautka světlý odstín pleti
-👩🏻‍🚒	hasička světlý odstín pleti
-👩🏻‍🤝‍👨🏼	muž a žena držící se za ruce světlý odstín pleti středně světlý odstín pleti
-👩🏻‍🤝‍👨🏽	muž a žena držící se za ruce světlý odstín pleti střední odstín pleti
-👩🏻‍🤝‍👨🏾	muž a žena držící se za ruce světlý odstín pleti středně tmavý odstín pleti
-👩🏻‍🤝‍👨🏿	muž a žena držící se za ruce světlý odstín pleti tmavý odstín pleti
-👩🏻‍🤝‍👩🏼	dvě ženy držící se za ruce světlý odstín pleti středně světlý odstín pleti
-👩🏻‍🤝‍👩🏽	dvě ženy držící se za ruce světlý odstín pleti střední odstín pleti
-👩🏻‍🤝‍👩🏾	dvě ženy držící se za ruce světlý odstín pleti středně tmavý odstín pleti
-👩🏻‍🤝‍👩🏿	dvě ženy držící se za ruce světlý odstín pleti tmavý odstín pleti
-👩🏻‍🦯	žena se slepeckou holí světlý odstín pleti
-👩🏻‍🦯‍➡	žena se slepeckou holí světlý odstín pleti – směr doprava
-👩🏻‍🦰	žena světlý odstín pleti zrzavé vlasy
-👩🏻‍🦱	žena světlý odstín pleti kudrnaté vlasy
-👩🏻‍🦲	žena světlý odstín pleti bez vlasů
-👩🏻‍🦳	žena světlý odstín pleti bílé vlasy
-👩🏻‍🦼	žena na elektrickém invalidním vozíku světlý odstín pleti
-👩🏻‍🦼‍➡	žena na elektrickém invalidním vozíku světlý odstín pleti – směr doprava
-👩🏻‍🦽	žena na mechanickém invalidním vozíku světlý odstín pleti
-👩🏻‍🦽‍➡	žena na mechanickém invalidním vozíku světlý odstín pleti – směr doprava
-👩🏻‍🫯‍👩🏼	zápasící ženy světlý odstín pleti středně světlý odstín pleti
-👩🏻‍🫯‍👩🏽	zápasící ženy světlý odstín pleti střední odstín pleti
-👩🏻‍🫯‍👩🏾	zápasící ženy světlý odstín pleti středně tmavý odstín pleti
-👩🏻‍🫯‍👩🏿	zápasící ženy světlý odstín pleti tmavý odstín pleti
+👩🏻✈	pilotka světlý odstín pleti
+👩🏻❤👨🏻	pár se srdcem žena muž a světlý odstín pleti
+👩🏻❤👨🏼	pár se srdcem žena muž světlý odstín pleti a středně světlý odstín pleti
+👩🏻❤👨🏽	pár se srdcem žena muž světlý odstín pleti a střední odstín pleti
+👩🏻❤👨🏾	pár se srdcem žena muž světlý odstín pleti a středně tmavý odstín pleti
+👩🏻❤👨🏿	pár se srdcem žena muž světlý odstín pleti a tmavý odstín pleti
+👩🏻❤👩🏻	pár se srdcem žena žena a světlý odstín pleti
+👩🏻❤👩🏼	pár se srdcem žena žena světlý odstín pleti a středně světlý odstín pleti
+👩🏻❤👩🏽	pár se srdcem žena žena světlý odstín pleti a střední odstín pleti
+👩🏻❤👩🏾	pár se srdcem žena žena světlý odstín pleti a středně tmavý odstín pleti
+👩🏻❤👩🏿	pár se srdcem žena žena světlý odstín pleti a tmavý odstín pleti
+👩🏻❤💋👨🏻	polibek žena muž a světlý odstín pleti
+👩🏻❤💋👨🏼	polibek žena muž světlý odstín pleti a středně světlý odstín pleti
+👩🏻❤💋👨🏽	polibek žena muž světlý odstín pleti a střední odstín pleti
+👩🏻❤💋👨🏾	polibek žena muž světlý odstín pleti a středně tmavý odstín pleti
+👩🏻❤💋👨🏿	polibek žena muž světlý odstín pleti a tmavý odstín pleti
+👩🏻❤💋👩🏻	polibek žena žena a světlý odstín pleti
+👩🏻❤💋👩🏼	polibek žena žena světlý odstín pleti a středně světlý odstín pleti
+👩🏻❤💋👩🏽	polibek žena žena světlý odstín pleti a střední odstín pleti
+👩🏻❤💋👩🏾	polibek žena žena světlý odstín pleti a středně tmavý odstín pleti
+👩🏻❤💋👩🏿	polibek žena žena světlý odstín pleti a tmavý odstín pleti
+👩🏻⚕	zdravotnice světlý odstín pleti
+👩🏻⚖	soudkyně světlý odstín pleti
+👩🏻🌾	farmářka světlý odstín pleti
+👩🏻🍳	kuchařka světlý odstín pleti
+👩🏻🍼	žena krmící dítě z lahve světlý odstín pleti
+👩🏻🎓	studentka světlý odstín pleti
+👩🏻🎤	zpěvačka světlý odstín pleti
+👩🏻🎨	malířka světlý odstín pleti
+👩🏻🏫	učitelka světlý odstín pleti
+👩🏻🏭	dělnice v továrně světlý odstín pleti
+👩🏻🐰👩🏼	ženy se zaječími oušky světlý odstín pleti středně světlý odstín pleti
+👩🏻🐰👩🏽	ženy se zaječími oušky světlý odstín pleti střední odstín pleti
+👩🏻🐰👩🏾	ženy se zaječími oušky světlý odstín pleti středně tmavý odstín pleti
+👩🏻🐰👩🏿	ženy se zaječími oušky světlý odstín pleti tmavý odstín pleti
+👩🏻💻	programátorka světlý odstín pleti
+👩🏻💼	manažerka světlý odstín pleti
+👩🏻🔧	mechanička světlý odstín pleti
+👩🏻🔬	vědkyně světlý odstín pleti
+👩🏻🚀	kosmonautka světlý odstín pleti
+👩🏻🚒	hasička světlý odstín pleti
+👩🏻🤝👨🏼	muž a žena držící se za ruce světlý odstín pleti středně světlý odstín pleti
+👩🏻🤝👨🏽	muž a žena držící se za ruce světlý odstín pleti střední odstín pleti
+👩🏻🤝👨🏾	muž a žena držící se za ruce světlý odstín pleti středně tmavý odstín pleti
+👩🏻🤝👨🏿	muž a žena držící se za ruce světlý odstín pleti tmavý odstín pleti
+👩🏻🤝👩🏼	dvě ženy držící se za ruce světlý odstín pleti středně světlý odstín pleti
+👩🏻🤝👩🏽	dvě ženy držící se za ruce světlý odstín pleti střední odstín pleti
+👩🏻🤝👩🏾	dvě ženy držící se za ruce světlý odstín pleti středně tmavý odstín pleti
+👩🏻🤝👩🏿	dvě ženy držící se za ruce světlý odstín pleti tmavý odstín pleti
+👩🏻🦯	žena se slepeckou holí světlý odstín pleti
+👩🏻🦯➡	žena se slepeckou holí světlý odstín pleti – směr doprava
+👩🏻🦰	žena světlý odstín pleti zrzavé vlasy
+👩🏻🦱	žena světlý odstín pleti kudrnaté vlasy
+👩🏻🦲	žena světlý odstín pleti bez vlasů
+👩🏻🦳	žena světlý odstín pleti bílé vlasy
+👩🏻🦼	žena na elektrickém invalidním vozíku světlý odstín pleti
+👩🏻🦼➡	žena na elektrickém invalidním vozíku světlý odstín pleti – směr doprava
+👩🏻🦽	žena na mechanickém invalidním vozíku světlý odstín pleti
+👩🏻🦽➡	žena na mechanickém invalidním vozíku světlý odstín pleti – směr doprava
+👩🏻🫯👩🏼	zápasící ženy světlý odstín pleti středně světlý odstín pleti
+👩🏻🫯👩🏽	zápasící ženy světlý odstín pleti střední odstín pleti
+👩🏻🫯👩🏾	zápasící ženy světlý odstín pleti středně tmavý odstín pleti
+👩🏻🫯👩🏿	zápasící ženy světlý odstín pleti tmavý odstín pleti
 👩🏼	žena středně světlý odstín pleti
-👩🏼‍✈	pilotka středně světlý odstín pleti
-👩🏼‍❤‍👨🏻	pár se srdcem žena muž středně světlý odstín pleti a světlý odstín pleti
-👩🏼‍❤‍👨🏼	pár se srdcem žena muž a středně světlý odstín pleti
-👩🏼‍❤‍👨🏽	pár se srdcem žena muž středně světlý odstín pleti a střední odstín pleti
-👩🏼‍❤‍👨🏾	pár se srdcem žena muž středně světlý odstín pleti a středně tmavý odstín pleti
-👩🏼‍❤‍👨🏿	pár se srdcem žena muž středně světlý odstín pleti a tmavý odstín pleti
-👩🏼‍❤‍👩🏻	pár se srdcem žena žena středně světlý odstín pleti a světlý odstín pleti
-👩🏼‍❤‍👩🏼	pár se srdcem žena žena a středně světlý odstín pleti
-👩🏼‍❤‍👩🏽	pár se srdcem žena žena středně světlý odstín pleti a střední odstín pleti
-👩🏼‍❤‍👩🏾	pár se srdcem žena žena středně světlý odstín pleti a středně tmavý odstín pleti
-👩🏼‍❤‍👩🏿	pár se srdcem žena žena středně světlý odstín pleti a tmavý odstín pleti
-👩🏼‍❤‍💋‍👨🏻	polibek žena muž středně světlý odstín pleti a světlý odstín pleti
-👩🏼‍❤‍💋‍👨🏼	polibek žena muž a středně světlý odstín pleti
-👩🏼‍❤‍💋‍👨🏽	polibek žena muž středně světlý odstín pleti a střední odstín pleti
-👩🏼‍❤‍💋‍👨🏾	polibek žena muž středně světlý odstín pleti a středně tmavý odstín pleti
-👩🏼‍❤‍💋‍👨🏿	polibek žena muž středně světlý odstín pleti a tmavý odstín pleti
-👩🏼‍❤‍💋‍👩🏻	polibek žena žena středně světlý odstín pleti a světlý odstín pleti
-👩🏼‍❤‍💋‍👩🏼	polibek žena žena a středně světlý odstín pleti
-👩🏼‍❤‍💋‍👩🏽	polibek žena žena středně světlý odstín pleti a střední odstín pleti
-👩🏼‍❤‍💋‍👩🏾	polibek žena žena středně světlý odstín pleti a středně tmavý odstín pleti
-👩🏼‍❤‍💋‍👩🏿	polibek žena žena středně světlý odstín pleti a tmavý odstín pleti
-👩🏼‍⚕	zdravotnice středně světlý odstín pleti
-👩🏼‍⚖	soudkyně středně světlý odstín pleti
-👩🏼‍🌾	farmářka středně světlý odstín pleti
-👩🏼‍🍳	kuchařka středně světlý odstín pleti
-👩🏼‍🍼	žena krmící dítě z lahve středně světlý odstín pleti
-👩🏼‍🎓	studentka středně světlý odstín pleti
-👩🏼‍🎤	zpěvačka středně světlý odstín pleti
-👩🏼‍🎨	malířka středně světlý odstín pleti
-👩🏼‍🏫	učitelka středně světlý odstín pleti
-👩🏼‍🏭	dělnice v továrně středně světlý odstín pleti
-👩🏼‍🐰‍👩🏻	ženy se zaječími oušky středně světlý odstín pleti světlý odstín pleti
-👩🏼‍🐰‍👩🏽	ženy se zaječími oušky středně světlý odstín pleti střední odstín pleti
-👩🏼‍🐰‍👩🏾	ženy se zaječími oušky středně světlý odstín pleti středně tmavý odstín pleti
-👩🏼‍🐰‍👩🏿	ženy se zaječími oušky středně světlý odstín pleti tmavý odstín pleti
-👩🏼‍💻	programátorka středně světlý odstín pleti
-👩🏼‍💼	manažerka středně světlý odstín pleti
-👩🏼‍🔧	mechanička středně světlý odstín pleti
-👩🏼‍🔬	vědkyně středně světlý odstín pleti
-👩🏼‍🚀	kosmonautka středně světlý odstín pleti
-👩🏼‍🚒	hasička středně světlý odstín pleti
-👩🏼‍🤝‍👨🏻	muž a žena držící se za ruce středně světlý odstín pleti světlý odstín pleti
-👩🏼‍🤝‍👨🏽	muž a žena držící se za ruce středně světlý odstín pleti střední odstín pleti
-👩🏼‍🤝‍👨🏾	muž a žena držící se za ruce středně světlý odstín pleti středně tmavý odstín pleti
-👩🏼‍🤝‍👨🏿	muž a žena držící se za ruce středně světlý odstín pleti tmavý odstín pleti
-👩🏼‍🤝‍👩🏻	dvě ženy držící se za ruce středně světlý odstín pleti světlý odstín pleti
-👩🏼‍🤝‍👩🏽	dvě ženy držící se za ruce středně světlý odstín pleti střední odstín pleti
-👩🏼‍🤝‍👩🏾	dvě ženy držící se za ruce středně světlý odstín pleti středně tmavý odstín pleti
-👩🏼‍🤝‍👩🏿	dvě ženy držící se za ruce středně světlý odstín pleti tmavý odstín pleti
-👩🏼‍🦯	žena se slepeckou holí středně světlý odstín pleti
-👩🏼‍🦯‍➡	žena se slepeckou holí středně světlý odstín pleti – směr doprava
-👩🏼‍🦰	žena středně světlý odstín pleti zrzavé vlasy
-👩🏼‍🦱	žena středně světlý odstín pleti kudrnaté vlasy
-👩🏼‍🦲	žena středně světlý odstín pleti bez vlasů
-👩🏼‍🦳	žena středně světlý odstín pleti bílé vlasy
-👩🏼‍🦼	žena na elektrickém invalidním vozíku středně světlý odstín pleti
-👩🏼‍🦼‍➡	žena na elektrickém invalidním vozíku středně světlý odstín pleti – směr doprava
-👩🏼‍🦽	žena na mechanickém invalidním vozíku středně světlý odstín pleti
-👩🏼‍🦽‍➡	žena na mechanickém invalidním vozíku středně světlý odstín pleti – směr doprava
-👩🏼‍🫯‍👩🏻	zápasící ženy středně světlý odstín pleti světlý odstín pleti
-👩🏼‍🫯‍👩🏽	zápasící ženy středně světlý odstín pleti střední odstín pleti
-👩🏼‍🫯‍👩🏾	zápasící ženy středně světlý odstín pleti středně tmavý odstín pleti
-👩🏼‍🫯‍👩🏿	zápasící ženy středně světlý odstín pleti tmavý odstín pleti
+👩🏼✈	pilotka středně světlý odstín pleti
+👩🏼❤👨🏻	pár se srdcem žena muž středně světlý odstín pleti a světlý odstín pleti
+👩🏼❤👨🏼	pár se srdcem žena muž a středně světlý odstín pleti
+👩🏼❤👨🏽	pár se srdcem žena muž středně světlý odstín pleti a střední odstín pleti
+👩🏼❤👨🏾	pár se srdcem žena muž středně světlý odstín pleti a středně tmavý odstín pleti
+👩🏼❤👨🏿	pár se srdcem žena muž středně světlý odstín pleti a tmavý odstín pleti
+👩🏼❤👩🏻	pár se srdcem žena žena středně světlý odstín pleti a světlý odstín pleti
+👩🏼❤👩🏼	pár se srdcem žena žena a středně světlý odstín pleti
+👩🏼❤👩🏽	pár se srdcem žena žena středně světlý odstín pleti a střední odstín pleti
+👩🏼❤👩🏾	pár se srdcem žena žena středně světlý odstín pleti a středně tmavý odstín pleti
+👩🏼❤👩🏿	pár se srdcem žena žena středně světlý odstín pleti a tmavý odstín pleti
+👩🏼❤💋👨🏻	polibek žena muž středně světlý odstín pleti a světlý odstín pleti
+👩🏼❤💋👨🏼	polibek žena muž a středně světlý odstín pleti
+👩🏼❤💋👨🏽	polibek žena muž středně světlý odstín pleti a střední odstín pleti
+👩🏼❤💋👨🏾	polibek žena muž středně světlý odstín pleti a středně tmavý odstín pleti
+👩🏼❤💋👨🏿	polibek žena muž středně světlý odstín pleti a tmavý odstín pleti
+👩🏼❤💋👩🏻	polibek žena žena středně světlý odstín pleti a světlý odstín pleti
+👩🏼❤💋👩🏼	polibek žena žena a středně světlý odstín pleti
+👩🏼❤💋👩🏽	polibek žena žena středně světlý odstín pleti a střední odstín pleti
+👩🏼❤💋👩🏾	polibek žena žena středně světlý odstín pleti a středně tmavý odstín pleti
+👩🏼❤💋👩🏿	polibek žena žena středně světlý odstín pleti a tmavý odstín pleti
+👩🏼⚕	zdravotnice středně světlý odstín pleti
+👩🏼⚖	soudkyně středně světlý odstín pleti
+👩🏼🌾	farmářka středně světlý odstín pleti
+👩🏼🍳	kuchařka středně světlý odstín pleti
+👩🏼🍼	žena krmící dítě z lahve středně světlý odstín pleti
+👩🏼🎓	studentka středně světlý odstín pleti
+👩🏼🎤	zpěvačka středně světlý odstín pleti
+👩🏼🎨	malířka středně světlý odstín pleti
+👩🏼🏫	učitelka středně světlý odstín pleti
+👩🏼🏭	dělnice v továrně středně světlý odstín pleti
+👩🏼🐰👩🏻	ženy se zaječími oušky středně světlý odstín pleti světlý odstín pleti
+👩🏼🐰👩🏽	ženy se zaječími oušky středně světlý odstín pleti střední odstín pleti
+👩🏼🐰👩🏾	ženy se zaječími oušky středně světlý odstín pleti středně tmavý odstín pleti
+👩🏼🐰👩🏿	ženy se zaječími oušky středně světlý odstín pleti tmavý odstín pleti
+👩🏼💻	programátorka středně světlý odstín pleti
+👩🏼💼	manažerka středně světlý odstín pleti
+👩🏼🔧	mechanička středně světlý odstín pleti
+👩🏼🔬	vědkyně středně světlý odstín pleti
+👩🏼🚀	kosmonautka středně světlý odstín pleti
+👩🏼🚒	hasička středně světlý odstín pleti
+👩🏼🤝👨🏻	muž a žena držící se za ruce středně světlý odstín pleti světlý odstín pleti
+👩🏼🤝👨🏽	muž a žena držící se za ruce středně světlý odstín pleti střední odstín pleti
+👩🏼🤝👨🏾	muž a žena držící se za ruce středně světlý odstín pleti středně tmavý odstín pleti
+👩🏼🤝👨🏿	muž a žena držící se za ruce středně světlý odstín pleti tmavý odstín pleti
+👩🏼🤝👩🏻	dvě ženy držící se za ruce středně světlý odstín pleti světlý odstín pleti
+👩🏼🤝👩🏽	dvě ženy držící se za ruce středně světlý odstín pleti střední odstín pleti
+👩🏼🤝👩🏾	dvě ženy držící se za ruce středně světlý odstín pleti středně tmavý odstín pleti
+👩🏼🤝👩🏿	dvě ženy držící se za ruce středně světlý odstín pleti tmavý odstín pleti
+👩🏼🦯	žena se slepeckou holí středně světlý odstín pleti
+👩🏼🦯➡	žena se slepeckou holí středně světlý odstín pleti – směr doprava
+👩🏼🦰	žena středně světlý odstín pleti zrzavé vlasy
+👩🏼🦱	žena středně světlý odstín pleti kudrnaté vlasy
+👩🏼🦲	žena středně světlý odstín pleti bez vlasů
+👩🏼🦳	žena středně světlý odstín pleti bílé vlasy
+👩🏼🦼	žena na elektrickém invalidním vozíku středně světlý odstín pleti
+👩🏼🦼➡	žena na elektrickém invalidním vozíku středně světlý odstín pleti – směr doprava
+👩🏼🦽	žena na mechanickém invalidním vozíku středně světlý odstín pleti
+👩🏼🦽➡	žena na mechanickém invalidním vozíku středně světlý odstín pleti – směr doprava
+👩🏼🫯👩🏻	zápasící ženy středně světlý odstín pleti světlý odstín pleti
+👩🏼🫯👩🏽	zápasící ženy středně světlý odstín pleti střední odstín pleti
+👩🏼🫯👩🏾	zápasící ženy středně světlý odstín pleti středně tmavý odstín pleti
+👩🏼🫯👩🏿	zápasící ženy středně světlý odstín pleti tmavý odstín pleti
 👩🏽	žena střední odstín pleti
-👩🏽‍✈	pilotka střední odstín pleti
-👩🏽‍❤‍👨🏻	pár se srdcem žena muž střední odstín pleti a světlý odstín pleti
-👩🏽‍❤‍👨🏼	pár se srdcem žena muž střední odstín pleti a středně světlý odstín pleti
-👩🏽‍❤‍👨🏽	pár se srdcem žena muž a střední odstín pleti
-👩🏽‍❤‍👨🏾	pár se srdcem žena muž střední odstín pleti a středně tmavý odstín pleti
-👩🏽‍❤‍👨🏿	pár se srdcem žena muž střední odstín pleti a tmavý odstín pleti
-👩🏽‍❤‍👩🏻	pár se srdcem žena žena střední odstín pleti a světlý odstín pleti
-👩🏽‍❤‍👩🏼	pár se srdcem žena žena střední odstín pleti a středně světlý odstín pleti
-👩🏽‍❤‍👩🏽	pár se srdcem žena žena a střední odstín pleti
-👩🏽‍❤‍👩🏾	pár se srdcem žena žena střední odstín pleti a středně tmavý odstín pleti
-👩🏽‍❤‍👩🏿	pár se srdcem žena žena střední odstín pleti a tmavý odstín pleti
-👩🏽‍❤‍💋‍👨🏻	polibek žena muž střední odstín pleti a světlý odstín pleti
-👩🏽‍❤‍💋‍👨🏼	polibek žena muž střední odstín pleti a středně světlý odstín pleti
-👩🏽‍❤‍💋‍👨🏽	polibek žena muž a střední odstín pleti
-👩🏽‍❤‍💋‍👨🏾	polibek žena muž střední odstín pleti a středně tmavý odstín pleti
-👩🏽‍❤‍💋‍👨🏿	polibek žena muž střední odstín pleti a tmavý odstín pleti
-👩🏽‍❤‍💋‍👩🏻	polibek žena žena střední odstín pleti a světlý odstín pleti
-👩🏽‍❤‍💋‍👩🏼	polibek žena žena střední odstín pleti a středně světlý odstín pleti
-👩🏽‍❤‍💋‍👩🏽	polibek žena žena a střední odstín pleti
-👩🏽‍❤‍💋‍👩🏾	polibek žena žena střední odstín pleti a středně tmavý odstín pleti
-👩🏽‍❤‍💋‍👩🏿	polibek žena žena střední odstín pleti a tmavý odstín pleti
-👩🏽‍⚕	zdravotnice střední odstín pleti
-👩🏽‍⚖	soudkyně střední odstín pleti
-👩🏽‍🌾	farmářka střední odstín pleti
-👩🏽‍🍳	kuchařka střední odstín pleti
-👩🏽‍🍼	žena krmící dítě z lahve střední odstín pleti
-👩🏽‍🎓	studentka střední odstín pleti
-👩🏽‍🎤	zpěvačka střední odstín pleti
-👩🏽‍🎨	malířka střední odstín pleti
-👩🏽‍🏫	učitelka střední odstín pleti
-👩🏽‍🏭	dělnice v továrně střední odstín pleti
-👩🏽‍🐰‍👩🏻	ženy se zaječími oušky střední odstín pleti světlý odstín pleti
-👩🏽‍🐰‍👩🏼	ženy se zaječími oušky střední odstín pleti středně světlý odstín pleti
-👩🏽‍🐰‍👩🏾	ženy se zaječími oušky střední odstín pleti středně tmavý odstín pleti
-👩🏽‍🐰‍👩🏿	ženy se zaječími oušky střední odstín pleti tmavý odstín pleti
-👩🏽‍💻	programátorka střední odstín pleti
-👩🏽‍💼	manažerka střední odstín pleti
-👩🏽‍🔧	mechanička střední odstín pleti
-👩🏽‍🔬	vědkyně střední odstín pleti
-👩🏽‍🚀	kosmonautka střední odstín pleti
-👩🏽‍🚒	hasička střední odstín pleti
-👩🏽‍🤝‍👨🏻	muž a žena držící se za ruce střední odstín pleti světlý odstín pleti
-👩🏽‍🤝‍👨🏼	muž a žena držící se za ruce střední odstín pleti středně světlý odstín pleti
-👩🏽‍🤝‍👨🏾	muž a žena držící se za ruce střední odstín pleti středně tmavý odstín pleti
-👩🏽‍🤝‍👨🏿	muž a žena držící se za ruce střední odstín pleti tmavý odstín pleti
-👩🏽‍🤝‍👩🏻	dvě ženy držící se za ruce střední odstín pleti světlý odstín pleti
-👩🏽‍🤝‍👩🏼	dvě ženy držící se za ruce střední odstín pleti středně světlý odstín pleti
-👩🏽‍🤝‍👩🏾	dvě ženy držící se za ruce střední odstín pleti středně tmavý odstín pleti
-👩🏽‍🤝‍👩🏿	dvě ženy držící se za ruce střední odstín pleti tmavý odstín pleti
-👩🏽‍🦯	žena se slepeckou holí střední odstín pleti
-👩🏽‍🦯‍➡	žena se slepeckou holí střední odstín pleti – směr doprava
-👩🏽‍🦰	žena střední odstín pleti zrzavé vlasy
-👩🏽‍🦱	žena střední odstín pleti kudrnaté vlasy
-👩🏽‍🦲	žena střední odstín pleti bez vlasů
-👩🏽‍🦳	žena střední odstín pleti bílé vlasy
-👩🏽‍🦼	žena na elektrickém invalidním vozíku střední odstín pleti
-👩🏽‍🦼‍➡	žena na elektrickém invalidním vozíku střední odstín pleti – směr doprava
-👩🏽‍🦽	žena na mechanickém invalidním vozíku střední odstín pleti
-👩🏽‍🦽‍➡	žena na mechanickém invalidním vozíku střední odstín pleti – směr doprava
-👩🏽‍🫯‍👩🏻	zápasící ženy střední odstín pleti světlý odstín pleti
-👩🏽‍🫯‍👩🏼	zápasící ženy střední odstín pleti středně světlý odstín pleti
-👩🏽‍🫯‍👩🏾	zápasící ženy střední odstín pleti středně tmavý odstín pleti
-👩🏽‍🫯‍👩🏿	zápasící ženy střední odstín pleti tmavý odstín pleti
+👩🏽✈	pilotka střední odstín pleti
+👩🏽❤👨🏻	pár se srdcem žena muž střední odstín pleti a světlý odstín pleti
+👩🏽❤👨🏼	pár se srdcem žena muž střední odstín pleti a středně světlý odstín pleti
+👩🏽❤👨🏽	pár se srdcem žena muž a střední odstín pleti
+👩🏽❤👨🏾	pár se srdcem žena muž střední odstín pleti a středně tmavý odstín pleti
+👩🏽❤👨🏿	pár se srdcem žena muž střední odstín pleti a tmavý odstín pleti
+👩🏽❤👩🏻	pár se srdcem žena žena střední odstín pleti a světlý odstín pleti
+👩🏽❤👩🏼	pár se srdcem žena žena střední odstín pleti a středně světlý odstín pleti
+👩🏽❤👩🏽	pár se srdcem žena žena a střední odstín pleti
+👩🏽❤👩🏾	pár se srdcem žena žena střední odstín pleti a středně tmavý odstín pleti
+👩🏽❤👩🏿	pár se srdcem žena žena střední odstín pleti a tmavý odstín pleti
+👩🏽❤💋👨🏻	polibek žena muž střední odstín pleti a světlý odstín pleti
+👩🏽❤💋👨🏼	polibek žena muž střední odstín pleti a středně světlý odstín pleti
+👩🏽❤💋👨🏽	polibek žena muž a střední odstín pleti
+👩🏽❤💋👨🏾	polibek žena muž střední odstín pleti a středně tmavý odstín pleti
+👩🏽❤💋👨🏿	polibek žena muž střední odstín pleti a tmavý odstín pleti
+👩🏽❤💋👩🏻	polibek žena žena střední odstín pleti a světlý odstín pleti
+👩🏽❤💋👩🏼	polibek žena žena střední odstín pleti a středně světlý odstín pleti
+👩🏽❤💋👩🏽	polibek žena žena a střední odstín pleti
+👩🏽❤💋👩🏾	polibek žena žena střední odstín pleti a středně tmavý odstín pleti
+👩🏽❤💋👩🏿	polibek žena žena střední odstín pleti a tmavý odstín pleti
+👩🏽⚕	zdravotnice střední odstín pleti
+👩🏽⚖	soudkyně střední odstín pleti
+👩🏽🌾	farmářka střední odstín pleti
+👩🏽🍳	kuchařka střední odstín pleti
+👩🏽🍼	žena krmící dítě z lahve střední odstín pleti
+👩🏽🎓	studentka střední odstín pleti
+👩🏽🎤	zpěvačka střední odstín pleti
+👩🏽🎨	malířka střední odstín pleti
+👩🏽🏫	učitelka střední odstín pleti
+👩🏽🏭	dělnice v továrně střední odstín pleti
+👩🏽🐰👩🏻	ženy se zaječími oušky střední odstín pleti světlý odstín pleti
+👩🏽🐰👩🏼	ženy se zaječími oušky střední odstín pleti středně světlý odstín pleti
+👩🏽🐰👩🏾	ženy se zaječími oušky střední odstín pleti středně tmavý odstín pleti
+👩🏽🐰👩🏿	ženy se zaječími oušky střední odstín pleti tmavý odstín pleti
+👩🏽💻	programátorka střední odstín pleti
+👩🏽💼	manažerka střední odstín pleti
+👩🏽🔧	mechanička střední odstín pleti
+👩🏽🔬	vědkyně střední odstín pleti
+👩🏽🚀	kosmonautka střední odstín pleti
+👩🏽🚒	hasička střední odstín pleti
+👩🏽🤝👨🏻	muž a žena držící se za ruce střední odstín pleti světlý odstín pleti
+👩🏽🤝👨🏼	muž a žena držící se za ruce střední odstín pleti středně světlý odstín pleti
+👩🏽🤝👨🏾	muž a žena držící se za ruce střední odstín pleti středně tmavý odstín pleti
+👩🏽🤝👨🏿	muž a žena držící se za ruce střední odstín pleti tmavý odstín pleti
+👩🏽🤝👩🏻	dvě ženy držící se za ruce střední odstín pleti světlý odstín pleti
+👩🏽🤝👩🏼	dvě ženy držící se za ruce střední odstín pleti středně světlý odstín pleti
+👩🏽🤝👩🏾	dvě ženy držící se za ruce střední odstín pleti středně tmavý odstín pleti
+👩🏽🤝👩🏿	dvě ženy držící se za ruce střední odstín pleti tmavý odstín pleti
+👩🏽🦯	žena se slepeckou holí střední odstín pleti
+👩🏽🦯➡	žena se slepeckou holí střední odstín pleti – směr doprava
+👩🏽🦰	žena střední odstín pleti zrzavé vlasy
+👩🏽🦱	žena střední odstín pleti kudrnaté vlasy
+👩🏽🦲	žena střední odstín pleti bez vlasů
+👩🏽🦳	žena střední odstín pleti bílé vlasy
+👩🏽🦼	žena na elektrickém invalidním vozíku střední odstín pleti
+👩🏽🦼➡	žena na elektrickém invalidním vozíku střední odstín pleti – směr doprava
+👩🏽🦽	žena na mechanickém invalidním vozíku střední odstín pleti
+👩🏽🦽➡	žena na mechanickém invalidním vozíku střední odstín pleti – směr doprava
+👩🏽🫯👩🏻	zápasící ženy střední odstín pleti světlý odstín pleti
+👩🏽🫯👩🏼	zápasící ženy střední odstín pleti středně světlý odstín pleti
+👩🏽🫯👩🏾	zápasící ženy střední odstín pleti středně tmavý odstín pleti
+👩🏽🫯👩🏿	zápasící ženy střední odstín pleti tmavý odstín pleti
 👩🏾	žena středně tmavý odstín pleti
-👩🏾‍✈	pilotka středně tmavý odstín pleti
-👩🏾‍❤‍👨🏻	pár se srdcem žena muž středně tmavý odstín pleti a světlý odstín pleti
-👩🏾‍❤‍👨🏼	pár se srdcem žena muž středně tmavý odstín pleti a středně světlý odstín pleti
-👩🏾‍❤‍👨🏽	pár se srdcem žena muž středně tmavý odstín pleti a střední odstín pleti
-👩🏾‍❤‍👨🏾	pár se srdcem žena muž a středně tmavý odstín pleti
-👩🏾‍❤‍👨🏿	pár se srdcem žena muž středně tmavý odstín pleti a tmavý odstín pleti
-👩🏾‍❤‍👩🏻	pár se srdcem žena žena středně tmavý odstín pleti a světlý odstín pleti
-👩🏾‍❤‍👩🏼	pár se srdcem žena žena středně tmavý odstín pleti a středně světlý odstín pleti
-👩🏾‍❤‍👩🏽	pár se srdcem žena žena středně tmavý odstín pleti a střední odstín pleti
-👩🏾‍❤‍👩🏾	pár se srdcem žena žena a středně tmavý odstín pleti
-👩🏾‍❤‍👩🏿	pár se srdcem žena žena středně tmavý odstín pleti a tmavý odstín pleti
-👩🏾‍❤‍💋‍👨🏻	polibek žena muž středně tmavý odstín pleti a světlý odstín pleti
-👩🏾‍❤‍💋‍👨🏼	polibek žena muž středně tmavý odstín pleti a středně světlý odstín pleti
-👩🏾‍❤‍💋‍👨🏽	polibek žena muž středně tmavý odstín pleti a střední odstín pleti
-👩🏾‍❤‍💋‍👨🏾	polibek žena muž a středně tmavý odstín pleti
-👩🏾‍❤‍💋‍👨🏿	polibek žena muž středně tmavý odstín pleti a tmavý odstín pleti
-👩🏾‍❤‍💋‍👩🏻	polibek žena žena středně tmavý odstín pleti a světlý odstín pleti
-👩🏾‍❤‍💋‍👩🏼	polibek žena žena středně tmavý odstín pleti a středně světlý odstín pleti
-👩🏾‍❤‍💋‍👩🏽	polibek žena žena středně tmavý odstín pleti a střední odstín pleti
-👩🏾‍❤‍💋‍👩🏾	polibek žena žena a středně tmavý odstín pleti
-👩🏾‍❤‍💋‍👩🏿	polibek žena žena středně tmavý odstín pleti a tmavý odstín pleti
-👩🏾‍⚕	zdravotnice středně tmavý odstín pleti
-👩🏾‍⚖	soudkyně středně tmavý odstín pleti
-👩🏾‍🌾	farmářka středně tmavý odstín pleti
-👩🏾‍🍳	kuchařka středně tmavý odstín pleti
-👩🏾‍🍼	žena krmící dítě z lahve středně tmavý odstín pleti
-👩🏾‍🎓	studentka středně tmavý odstín pleti
-👩🏾‍🎤	zpěvačka středně tmavý odstín pleti
-👩🏾‍🎨	malířka středně tmavý odstín pleti
-👩🏾‍🏫	učitelka středně tmavý odstín pleti
-👩🏾‍🏭	dělnice v továrně středně tmavý odstín pleti
-👩🏾‍🐰‍👩🏻	ženy se zaječími oušky středně tmavý odstín pleti světlý odstín pleti
-👩🏾‍🐰‍👩🏼	ženy se zaječími oušky středně tmavý odstín pleti středně světlý odstín pleti
-👩🏾‍🐰‍👩🏽	ženy se zaječími oušky středně tmavý odstín pleti střední odstín pleti
-👩🏾‍🐰‍👩🏿	ženy se zaječími oušky středně tmavý odstín pleti tmavý odstín pleti
-👩🏾‍💻	programátorka středně tmavý odstín pleti
-👩🏾‍💼	manažerka středně tmavý odstín pleti
-👩🏾‍🔧	mechanička středně tmavý odstín pleti
-👩🏾‍🔬	vědkyně středně tmavý odstín pleti
-👩🏾‍🚀	kosmonautka středně tmavý odstín pleti
-👩🏾‍🚒	hasička středně tmavý odstín pleti
-👩🏾‍🤝‍👨🏻	muž a žena držící se za ruce středně tmavý odstín pleti světlý odstín pleti
-👩🏾‍🤝‍👨🏼	muž a žena držící se za ruce středně tmavý odstín pleti středně světlý odstín pleti
-👩🏾‍🤝‍👨🏽	muž a žena držící se za ruce středně tmavý odstín pleti střední odstín pleti
-👩🏾‍🤝‍👨🏿	muž a žena držící se za ruce středně tmavý odstín pleti tmavý odstín pleti
-👩🏾‍🤝‍👩🏻	dvě ženy držící se za ruce středně tmavý odstín pleti světlý odstín pleti
-👩🏾‍🤝‍👩🏼	dvě ženy držící se za ruce středně tmavý odstín pleti středně světlý odstín pleti
-👩🏾‍🤝‍👩🏽	dvě ženy držící se za ruce středně tmavý odstín pleti střední odstín pleti
-👩🏾‍🤝‍👩🏿	dvě ženy držící se za ruce středně tmavý odstín pleti tmavý odstín pleti
-👩🏾‍🦯	žena se slepeckou holí středně tmavý odstín pleti
-👩🏾‍🦯‍➡	žena se slepeckou holí středně tmavý odstín pleti – směr doprava
-👩🏾‍🦰	žena středně tmavý odstín pleti zrzavé vlasy
-👩🏾‍🦱	žena středně tmavý odstín pleti kudrnaté vlasy
-👩🏾‍🦲	žena středně tmavý odstín pleti bez vlasů
-👩🏾‍🦳	žena středně tmavý odstín pleti bílé vlasy
-👩🏾‍🦼	žena na elektrickém invalidním vozíku středně tmavý odstín pleti
-👩🏾‍🦼‍➡	žena na elektrickém invalidním vozíku středně tmavý odstín pleti – směr doprava
-👩🏾‍🦽	žena na mechanickém invalidním vozíku středně tmavý odstín pleti
-👩🏾‍🦽‍➡	žena na mechanickém invalidním vozíku středně tmavý odstín pleti – směr doprava
-👩🏾‍🫯‍👩🏻	zápasící ženy středně tmavý odstín pleti světlý odstín pleti
-👩🏾‍🫯‍👩🏼	zápasící ženy středně tmavý odstín pleti středně světlý odstín pleti
-👩🏾‍🫯‍👩🏽	zápasící ženy středně tmavý odstín pleti střední odstín pleti
-👩🏾‍🫯‍👩🏿	zápasící ženy středně tmavý odstín pleti tmavý odstín pleti
+👩🏾✈	pilotka středně tmavý odstín pleti
+👩🏾❤👨🏻	pár se srdcem žena muž středně tmavý odstín pleti a světlý odstín pleti
+👩🏾❤👨🏼	pár se srdcem žena muž středně tmavý odstín pleti a středně světlý odstín pleti
+👩🏾❤👨🏽	pár se srdcem žena muž středně tmavý odstín pleti a střední odstín pleti
+👩🏾❤👨🏾	pár se srdcem žena muž a středně tmavý odstín pleti
+👩🏾❤👨🏿	pár se srdcem žena muž středně tmavý odstín pleti a tmavý odstín pleti
+👩🏾❤👩🏻	pár se srdcem žena žena středně tmavý odstín pleti a světlý odstín pleti
+👩🏾❤👩🏼	pár se srdcem žena žena středně tmavý odstín pleti a středně světlý odstín pleti
+👩🏾❤👩🏽	pár se srdcem žena žena středně tmavý odstín pleti a střední odstín pleti
+👩🏾❤👩🏾	pár se srdcem žena žena a středně tmavý odstín pleti
+👩🏾❤👩🏿	pár se srdcem žena žena středně tmavý odstín pleti a tmavý odstín pleti
+👩🏾❤💋👨🏻	polibek žena muž středně tmavý odstín pleti a světlý odstín pleti
+👩🏾❤💋👨🏼	polibek žena muž středně tmavý odstín pleti a středně světlý odstín pleti
+👩🏾❤💋👨🏽	polibek žena muž středně tmavý odstín pleti a střední odstín pleti
+👩🏾❤💋👨🏾	polibek žena muž a středně tmavý odstín pleti
+👩🏾❤💋👨🏿	polibek žena muž středně tmavý odstín pleti a tmavý odstín pleti
+👩🏾❤💋👩🏻	polibek žena žena středně tmavý odstín pleti a světlý odstín pleti
+👩🏾❤💋👩🏼	polibek žena žena středně tmavý odstín pleti a středně světlý odstín pleti
+👩🏾❤💋👩🏽	polibek žena žena středně tmavý odstín pleti a střední odstín pleti
+👩🏾❤💋👩🏾	polibek žena žena a středně tmavý odstín pleti
+👩🏾❤💋👩🏿	polibek žena žena středně tmavý odstín pleti a tmavý odstín pleti
+👩🏾⚕	zdravotnice středně tmavý odstín pleti
+👩🏾⚖	soudkyně středně tmavý odstín pleti
+👩🏾🌾	farmářka středně tmavý odstín pleti
+👩🏾🍳	kuchařka středně tmavý odstín pleti
+👩🏾🍼	žena krmící dítě z lahve středně tmavý odstín pleti
+👩🏾🎓	studentka středně tmavý odstín pleti
+👩🏾🎤	zpěvačka středně tmavý odstín pleti
+👩🏾🎨	malířka středně tmavý odstín pleti
+👩🏾🏫	učitelka středně tmavý odstín pleti
+👩🏾🏭	dělnice v továrně středně tmavý odstín pleti
+👩🏾🐰👩🏻	ženy se zaječími oušky středně tmavý odstín pleti světlý odstín pleti
+👩🏾🐰👩🏼	ženy se zaječími oušky středně tmavý odstín pleti středně světlý odstín pleti
+👩🏾🐰👩🏽	ženy se zaječími oušky středně tmavý odstín pleti střední odstín pleti
+👩🏾🐰👩🏿	ženy se zaječími oušky středně tmavý odstín pleti tmavý odstín pleti
+👩🏾💻	programátorka středně tmavý odstín pleti
+👩🏾💼	manažerka středně tmavý odstín pleti
+👩🏾🔧	mechanička středně tmavý odstín pleti
+👩🏾🔬	vědkyně středně tmavý odstín pleti
+👩🏾🚀	kosmonautka středně tmavý odstín pleti
+👩🏾🚒	hasička středně tmavý odstín pleti
+👩🏾🤝👨🏻	muž a žena držící se za ruce středně tmavý odstín pleti světlý odstín pleti
+👩🏾🤝👨🏼	muž a žena držící se za ruce středně tmavý odstín pleti středně světlý odstín pleti
+👩🏾🤝👨🏽	muž a žena držící se za ruce středně tmavý odstín pleti střední odstín pleti
+👩🏾🤝👨🏿	muž a žena držící se za ruce středně tmavý odstín pleti tmavý odstín pleti
+👩🏾🤝👩🏻	dvě ženy držící se za ruce středně tmavý odstín pleti světlý odstín pleti
+👩🏾🤝👩🏼	dvě ženy držící se za ruce středně tmavý odstín pleti středně světlý odstín pleti
+👩🏾🤝👩🏽	dvě ženy držící se za ruce středně tmavý odstín pleti střední odstín pleti
+👩🏾🤝👩🏿	dvě ženy držící se za ruce středně tmavý odstín pleti tmavý odstín pleti
+👩🏾🦯	žena se slepeckou holí středně tmavý odstín pleti
+👩🏾🦯➡	žena se slepeckou holí středně tmavý odstín pleti – směr doprava
+👩🏾🦰	žena středně tmavý odstín pleti zrzavé vlasy
+👩🏾🦱	žena středně tmavý odstín pleti kudrnaté vlasy
+👩🏾🦲	žena středně tmavý odstín pleti bez vlasů
+👩🏾🦳	žena středně tmavý odstín pleti bílé vlasy
+👩🏾🦼	žena na elektrickém invalidním vozíku středně tmavý odstín pleti
+👩🏾🦼➡	žena na elektrickém invalidním vozíku středně tmavý odstín pleti – směr doprava
+👩🏾🦽	žena na mechanickém invalidním vozíku středně tmavý odstín pleti
+👩🏾🦽➡	žena na mechanickém invalidním vozíku středně tmavý odstín pleti – směr doprava
+👩🏾🫯👩🏻	zápasící ženy středně tmavý odstín pleti světlý odstín pleti
+👩🏾🫯👩🏼	zápasící ženy středně tmavý odstín pleti středně světlý odstín pleti
+👩🏾🫯👩🏽	zápasící ženy středně tmavý odstín pleti střední odstín pleti
+👩🏾🫯👩🏿	zápasící ženy středně tmavý odstín pleti tmavý odstín pleti
 👩🏿	žena tmavý odstín pleti
-👩🏿‍✈	pilotka tmavý odstín pleti
-👩🏿‍❤‍👨🏻	pár se srdcem žena muž tmavý odstín pleti a světlý odstín pleti
-👩🏿‍❤‍👨🏼	pár se srdcem žena muž tmavý odstín pleti a středně světlý odstín pleti
-👩🏿‍❤‍👨🏽	pár se srdcem žena muž tmavý odstín pleti a střední odstín pleti
-👩🏿‍❤‍👨🏾	pár se srdcem žena muž tmavý odstín pleti a středně tmavý odstín pleti
-👩🏿‍❤‍👨🏿	pár se srdcem žena muž a tmavý odstín pleti
-👩🏿‍❤‍👩🏻	pár se srdcem žena žena tmavý odstín pleti a světlý odstín pleti
-👩🏿‍❤‍👩🏼	pár se srdcem žena žena tmavý odstín pleti a středně světlý odstín pleti
-👩🏿‍❤‍👩🏽	pár se srdcem žena žena tmavý odstín pleti a střední odstín pleti
-👩🏿‍❤‍👩🏾	pár se srdcem žena žena tmavý odstín pleti a středně tmavý odstín pleti
-👩🏿‍❤‍👩🏿	pár se srdcem žena žena a tmavý odstín pleti
-👩🏿‍❤‍💋‍👨🏻	polibek žena muž tmavý odstín pleti a světlý odstín pleti
-👩🏿‍❤‍💋‍👨🏼	polibek žena muž tmavý odstín pleti a středně světlý odstín pleti
-👩🏿‍❤‍💋‍👨🏽	polibek žena muž tmavý odstín pleti a střední odstín pleti
-👩🏿‍❤‍💋‍👨🏾	polibek žena muž tmavý odstín pleti a středně tmavý odstín pleti
-👩🏿‍❤‍💋‍👨🏿	polibek žena muž a tmavý odstín pleti
-👩🏿‍❤‍💋‍👩🏻	polibek žena žena tmavý odstín pleti a světlý odstín pleti
-👩🏿‍❤‍💋‍👩🏼	polibek žena žena tmavý odstín pleti a středně světlý odstín pleti
-👩🏿‍❤‍💋‍👩🏽	polibek žena žena tmavý odstín pleti a střední odstín pleti
-👩🏿‍❤‍💋‍👩🏾	polibek žena žena tmavý odstín pleti a středně tmavý odstín pleti
-👩🏿‍❤‍💋‍👩🏿	polibek žena žena a tmavý odstín pleti
-👩🏿‍⚕	zdravotnice tmavý odstín pleti
-👩🏿‍⚖	soudkyně tmavý odstín pleti
-👩🏿‍🌾	farmářka tmavý odstín pleti
-👩🏿‍🍳	kuchařka tmavý odstín pleti
-👩🏿‍🍼	žena krmící dítě z lahve tmavý odstín pleti
-👩🏿‍🎓	studentka tmavý odstín pleti
-👩🏿‍🎤	zpěvačka tmavý odstín pleti
-👩🏿‍🎨	malířka tmavý odstín pleti
-👩🏿‍🏫	učitelka tmavý odstín pleti
-👩🏿‍🏭	dělnice v továrně tmavý odstín pleti
-👩🏿‍🐰‍👩🏻	ženy se zaječími oušky tmavý odstín pleti světlý odstín pleti
-👩🏿‍🐰‍👩🏼	ženy se zaječími oušky tmavý odstín pleti středně světlý odstín pleti
-👩🏿‍🐰‍👩🏽	ženy se zaječími oušky tmavý odstín pleti střední odstín pleti
-👩🏿‍🐰‍👩🏾	ženy se zaječími oušky tmavý odstín pleti středně tmavý odstín pleti
-👩🏿‍💻	programátorka tmavý odstín pleti
-👩🏿‍💼	manažerka tmavý odstín pleti
-👩🏿‍🔧	mechanička tmavý odstín pleti
-👩🏿‍🔬	vědkyně tmavý odstín pleti
-👩🏿‍🚀	kosmonautka tmavý odstín pleti
-👩🏿‍🚒	hasička tmavý odstín pleti
-👩🏿‍🤝‍👨🏻	muž a žena držící se za ruce tmavý odstín pleti světlý odstín pleti
-👩🏿‍🤝‍👨🏼	muž a žena držící se za ruce tmavý odstín pleti středně světlý odstín pleti
-👩🏿‍🤝‍👨🏽	muž a žena držící se za ruce tmavý odstín pleti střední odstín pleti
-👩🏿‍🤝‍👨🏾	muž a žena držící se za ruce tmavý odstín pleti středně tmavý odstín pleti
-👩🏿‍🤝‍👩🏻	dvě ženy držící se za ruce tmavý odstín pleti světlý odstín pleti
-👩🏿‍🤝‍👩🏼	dvě ženy držící se za ruce tmavý odstín pleti středně světlý odstín pleti
-👩🏿‍🤝‍👩🏽	dvě ženy držící se za ruce tmavý odstín pleti střední odstín pleti
-👩🏿‍🤝‍👩🏾	dvě ženy držící se za ruce tmavý odstín pleti středně tmavý odstín pleti
-👩🏿‍🦯	žena se slepeckou holí tmavý odstín pleti
-👩🏿‍🦯‍➡	žena se slepeckou holí tmavý odstín pleti – směr doprava
-👩🏿‍🦰	žena tmavý odstín pleti zrzavé vlasy
-👩🏿‍🦱	žena tmavý odstín pleti kudrnaté vlasy
-👩🏿‍🦲	žena tmavý odstín pleti bez vlasů
-👩🏿‍🦳	žena tmavý odstín pleti bílé vlasy
-👩🏿‍🦼	žena na elektrickém invalidním vozíku tmavý odstín pleti
-👩🏿‍🦼‍➡	žena na elektrickém invalidním vozíku tmavý odstín pleti – směr doprava
-👩🏿‍🦽	žena na mechanickém invalidním vozíku tmavý odstín pleti
-👩🏿‍🦽‍➡	žena na mechanickém invalidním vozíku tmavý odstín pleti – směr doprava
-👩🏿‍🫯‍👩🏻	zápasící ženy tmavý odstín pleti světlý odstín pleti
-👩🏿‍🫯‍👩🏼	zápasící ženy tmavý odstín pleti středně světlý odstín pleti
-👩🏿‍🫯‍👩🏽	zápasící ženy tmavý odstín pleti střední odstín pleti
-👩🏿‍🫯‍👩🏾	zápasící ženy tmavý odstín pleti středně tmavý odstín pleti
-👩‍👦	rodina žena chlapec
-👩‍👦‍👦	rodina žena chlapec a chlapec
-👩‍👧	rodina žena dívka
-👩‍👧‍👦	rodina žena dívka a chlapec
-👩‍👧‍👧	rodina žena dívka a dívka
-👩‍👩‍👦	rodina žena žena a chlapec
-👩‍👩‍👦‍👦	rodina žena žena chlapec a chlapec
-👩‍👩‍👧	rodina žena žena a dívka
-👩‍👩‍👧‍👦	rodina žena žena dívka a chlapec
-👩‍👩‍👧‍👧	rodina žena žena dívka a dívka
-👩‍💻	programátorka
-👩‍💼	manažerka
-👩‍🔧	mechanička
-👩‍🔬	vědkyně
-👩‍🚀	kosmonautka
-👩‍🚒	hasička
-👩‍🦯	žena se slepeckou holí
-👩‍🦯‍➡	žena se slepeckou holí – směr doprava
-👩‍🦰	žena zrzavé vlasy
-👩‍🦱	žena kudrnaté vlasy
-👩‍🦲	žena bez vlasů
-👩‍🦳	žena bílé vlasy
-👩‍🦼	žena na elektrickém invalidním vozíku
-👩‍🦼‍➡	žena na elektrickém invalidním vozíku – směr doprava
-👩‍🦽	žena na mechanickém invalidním vozíku
-👩‍🦽‍➡	žena na mechanickém invalidním vozíku – směr doprava
+👩🏿✈	pilotka tmavý odstín pleti
+👩🏿❤👨🏻	pár se srdcem žena muž tmavý odstín pleti a světlý odstín pleti
+👩🏿❤👨🏼	pár se srdcem žena muž tmavý odstín pleti a středně světlý odstín pleti
+👩🏿❤👨🏽	pár se srdcem žena muž tmavý odstín pleti a střední odstín pleti
+👩🏿❤👨🏾	pár se srdcem žena muž tmavý odstín pleti a středně tmavý odstín pleti
+👩🏿❤👨🏿	pár se srdcem žena muž a tmavý odstín pleti
+👩🏿❤👩🏻	pár se srdcem žena žena tmavý odstín pleti a světlý odstín pleti
+👩🏿❤👩🏼	pár se srdcem žena žena tmavý odstín pleti a středně světlý odstín pleti
+👩🏿❤👩🏽	pár se srdcem žena žena tmavý odstín pleti a střední odstín pleti
+👩🏿❤👩🏾	pár se srdcem žena žena tmavý odstín pleti a středně tmavý odstín pleti
+👩🏿❤👩🏿	pár se srdcem žena žena a tmavý odstín pleti
+👩🏿❤💋👨🏻	polibek žena muž tmavý odstín pleti a světlý odstín pleti
+👩🏿❤💋👨🏼	polibek žena muž tmavý odstín pleti a středně světlý odstín pleti
+👩🏿❤💋👨🏽	polibek žena muž tmavý odstín pleti a střední odstín pleti
+👩🏿❤💋👨🏾	polibek žena muž tmavý odstín pleti a středně tmavý odstín pleti
+👩🏿❤💋👨🏿	polibek žena muž a tmavý odstín pleti
+👩🏿❤💋👩🏻	polibek žena žena tmavý odstín pleti a světlý odstín pleti
+👩🏿❤💋👩🏼	polibek žena žena tmavý odstín pleti a středně světlý odstín pleti
+👩🏿❤💋👩🏽	polibek žena žena tmavý odstín pleti a střední odstín pleti
+👩🏿❤💋👩🏾	polibek žena žena tmavý odstín pleti a středně tmavý odstín pleti
+👩🏿❤💋👩🏿	polibek žena žena a tmavý odstín pleti
+👩🏿⚕	zdravotnice tmavý odstín pleti
+👩🏿⚖	soudkyně tmavý odstín pleti
+👩🏿🌾	farmářka tmavý odstín pleti
+👩🏿🍳	kuchařka tmavý odstín pleti
+👩🏿🍼	žena krmící dítě z lahve tmavý odstín pleti
+👩🏿🎓	studentka tmavý odstín pleti
+👩🏿🎤	zpěvačka tmavý odstín pleti
+👩🏿🎨	malířka tmavý odstín pleti
+👩🏿🏫	učitelka tmavý odstín pleti
+👩🏿🏭	dělnice v továrně tmavý odstín pleti
+👩🏿🐰👩🏻	ženy se zaječími oušky tmavý odstín pleti světlý odstín pleti
+👩🏿🐰👩🏼	ženy se zaječími oušky tmavý odstín pleti středně světlý odstín pleti
+👩🏿🐰👩🏽	ženy se zaječími oušky tmavý odstín pleti střední odstín pleti
+👩🏿🐰👩🏾	ženy se zaječími oušky tmavý odstín pleti středně tmavý odstín pleti
+👩🏿💻	programátorka tmavý odstín pleti
+👩🏿💼	manažerka tmavý odstín pleti
+👩🏿🔧	mechanička tmavý odstín pleti
+👩🏿🔬	vědkyně tmavý odstín pleti
+👩🏿🚀	kosmonautka tmavý odstín pleti
+👩🏿🚒	hasička tmavý odstín pleti
+👩🏿🤝👨🏻	muž a žena držící se za ruce tmavý odstín pleti světlý odstín pleti
+👩🏿🤝👨🏼	muž a žena držící se za ruce tmavý odstín pleti středně světlý odstín pleti
+👩🏿🤝👨🏽	muž a žena držící se za ruce tmavý odstín pleti střední odstín pleti
+👩🏿🤝👨🏾	muž a žena držící se za ruce tmavý odstín pleti středně tmavý odstín pleti
+👩🏿🤝👩🏻	dvě ženy držící se za ruce tmavý odstín pleti světlý odstín pleti
+👩🏿🤝👩🏼	dvě ženy držící se za ruce tmavý odstín pleti středně světlý odstín pleti
+👩🏿🤝👩🏽	dvě ženy držící se za ruce tmavý odstín pleti střední odstín pleti
+👩🏿🤝👩🏾	dvě ženy držící se za ruce tmavý odstín pleti středně tmavý odstín pleti
+👩🏿🦯	žena se slepeckou holí tmavý odstín pleti
+👩🏿🦯➡	žena se slepeckou holí tmavý odstín pleti – směr doprava
+👩🏿🦰	žena tmavý odstín pleti zrzavé vlasy
+👩🏿🦱	žena tmavý odstín pleti kudrnaté vlasy
+👩🏿🦲	žena tmavý odstín pleti bez vlasů
+👩🏿🦳	žena tmavý odstín pleti bílé vlasy
+👩🏿🦼	žena na elektrickém invalidním vozíku tmavý odstín pleti
+👩🏿🦼➡	žena na elektrickém invalidním vozíku tmavý odstín pleti – směr doprava
+👩🏿🦽	žena na mechanickém invalidním vozíku tmavý odstín pleti
+👩🏿🦽➡	žena na mechanickém invalidním vozíku tmavý odstín pleti – směr doprava
+👩🏿🫯👩🏻	zápasící ženy tmavý odstín pleti světlý odstín pleti
+👩🏿🫯👩🏼	zápasící ženy tmavý odstín pleti středně světlý odstín pleti
+👩🏿🫯👩🏽	zápasící ženy tmavý odstín pleti střední odstín pleti
+👩🏿🫯👩🏾	zápasící ženy tmavý odstín pleti středně tmavý odstín pleti
+👩👦	rodina žena chlapec
+👩👦👦	rodina žena chlapec a chlapec
+👩👧	rodina žena dívka
+👩👧👦	rodina žena dívka a chlapec
+👩👧👧	rodina žena dívka a dívka
+👩👩👦	rodina žena žena a chlapec
+👩👩👦👦	rodina žena žena chlapec a chlapec
+👩👩👧	rodina žena žena a dívka
+👩👩👧👦	rodina žena žena dívka a chlapec
+👩👩👧👧	rodina žena žena dívka a dívka
+👩💻	programátorka
+👩💼	manažerka
+👩🔧	mechanička
+👩🔬	vědkyně
+👩🚀	kosmonautka
+👩🚒	hasička
+👩🦯	žena se slepeckou holí
+👩🦯➡	žena se slepeckou holí – směr doprava
+👩🦰	žena zrzavé vlasy
+👩🦱	žena kudrnaté vlasy
+👩🦲	žena bez vlasů
+👩🦳	žena bílé vlasy
+👩🦼	žena na elektrickém invalidním vozíku
+👩🦼➡	žena na elektrickém invalidním vozíku – směr doprava
+👩🦽	žena na mechanickém invalidním vozíku
+👩🦽➡	žena na mechanickém invalidním vozíku – směr doprava
 👪	rodina
 👫	muž a žena držící se za ruce
 👫🏻	muž a žena držící se za ruce světlý odstín pleti
@@ -2003,77 +2003,77 @@ $textwords
 👭🏾	dvě ženy držící se za ruce středně tmavý odstín pleti
 👭🏿	dvě ženy držící se za ruce tmavý odstín pleti
 👮	strážník
-👮‍♀	policistka
-👮‍♂	policista
+👮♀	policistka
+👮♂	policista
 👮🏻	strážník světlý odstín pleti
-👮🏻‍♀	policistka světlý odstín pleti
-👮🏻‍♂	policista světlý odstín pleti
+👮🏻♀	policistka světlý odstín pleti
+👮🏻♂	policista světlý odstín pleti
 👮🏼	strážník středně světlý odstín pleti
-👮🏼‍♀	policistka středně světlý odstín pleti
-👮🏼‍♂	policista středně světlý odstín pleti
+👮🏼♀	policistka středně světlý odstín pleti
+👮🏼♂	policista středně světlý odstín pleti
 👮🏽	strážník střední odstín pleti
-👮🏽‍♀	policistka střední odstín pleti
-👮🏽‍♂	policista střední odstín pleti
+👮🏽♀	policistka střední odstín pleti
+👮🏽♂	policista střední odstín pleti
 👮🏾	strážník středně tmavý odstín pleti
-👮🏾‍♀	policistka středně tmavý odstín pleti
-👮🏾‍♂	policista středně tmavý odstín pleti
+👮🏾♀	policistka středně tmavý odstín pleti
+👮🏾♂	policista středně tmavý odstín pleti
 👮🏿	strážník tmavý odstín pleti
-👮🏿‍♀	policistka tmavý odstín pleti
-👮🏿‍♂	policista tmavý odstín pleti
+👮🏿♀	policistka tmavý odstín pleti
+👮🏿♂	policista tmavý odstín pleti
 👯	osoby se zaječími oušky
-👯‍♀	ženy se zaječími oušky
-👯‍♂	muži se zaječími oušky
+👯♀	ženy se zaječími oušky
+👯♂	muži se zaječími oušky
 👯🏻	osoby se zaječími oušky světlý odstín pleti
-👯🏻‍♀	ženy se zaječími oušky světlý odstín pleti
-👯🏻‍♂	muži se zaječími oušky světlý odstín pleti
+👯🏻♀	ženy se zaječími oušky světlý odstín pleti
+👯🏻♂	muži se zaječími oušky světlý odstín pleti
 👯🏼	osoby se zaječími oušky středně světlý odstín pleti
-👯🏼‍♀	ženy se zaječími oušky středně světlý odstín pleti
-👯🏼‍♂	muži se zaječími oušky středně světlý odstín pleti
+👯🏼♀	ženy se zaječími oušky středně světlý odstín pleti
+👯🏼♂	muži se zaječími oušky středně světlý odstín pleti
 👯🏽	osoby se zaječími oušky střední odstín pleti
-👯🏽‍♀	ženy se zaječími oušky střední odstín pleti
-👯🏽‍♂	muži se zaječími oušky střední odstín pleti
+👯🏽♀	ženy se zaječími oušky střední odstín pleti
+👯🏽♂	muži se zaječími oušky střední odstín pleti
 👯🏾	osoby se zaječími oušky středně tmavý odstín pleti
-👯🏾‍♀	ženy se zaječími oušky středně tmavý odstín pleti
-👯🏾‍♂	muži se zaječími oušky středně tmavý odstín pleti
+👯🏾♀	ženy se zaječími oušky středně tmavý odstín pleti
+👯🏾♂	muži se zaječími oušky středně tmavý odstín pleti
 👯🏿	osoby se zaječími oušky tmavý odstín pleti
-👯🏿‍♀	ženy se zaječími oušky tmavý odstín pleti
-👯🏿‍♂	muži se zaječími oušky tmavý odstín pleti
+👯🏿♀	ženy se zaječími oušky tmavý odstín pleti
+👯🏿♂	muži se zaječími oušky tmavý odstín pleti
 👰	osoba se závojem
-👰‍♀	žena se závojem
-👰‍♂	muž se závojem
+👰♀	žena se závojem
+👰♂	muž se závojem
 👰🏻	osoba se závojem světlý odstín pleti
-👰🏻‍♀	žena se závojem světlý odstín pleti
-👰🏻‍♂	muž se závojem světlý odstín pleti
+👰🏻♀	žena se závojem světlý odstín pleti
+👰🏻♂	muž se závojem světlý odstín pleti
 👰🏼	osoba se závojem středně světlý odstín pleti
-👰🏼‍♀	žena se závojem středně světlý odstín pleti
-👰🏼‍♂	muž se závojem středně světlý odstín pleti
+👰🏼♀	žena se závojem středně světlý odstín pleti
+👰🏼♂	muž se závojem středně světlý odstín pleti
 👰🏽	osoba se závojem střední odstín pleti
-👰🏽‍♀	žena se závojem střední odstín pleti
-👰🏽‍♂	muž se závojem střední odstín pleti
+👰🏽♀	žena se závojem střední odstín pleti
+👰🏽♂	muž se závojem střední odstín pleti
 👰🏾	osoba se závojem středně tmavý odstín pleti
-👰🏾‍♀	žena se závojem středně tmavý odstín pleti
-👰🏾‍♂	muž se závojem středně tmavý odstín pleti
+👰🏾♀	žena se závojem středně tmavý odstín pleti
+👰🏾♂	muž se závojem středně tmavý odstín pleti
 👰🏿	osoba se závojem tmavý odstín pleti
-👰🏿‍♀	žena se závojem tmavý odstín pleti
-👰🏿‍♂	muž se závojem tmavý odstín pleti
+👰🏿♀	žena se závojem tmavý odstín pleti
+👰🏿♂	muž se závojem tmavý odstín pleti
 👱	člověk s blond vlasy
-👱‍♀	blondýna
-👱‍♂	blonďák
+👱♀	blondýna
+👱♂	blonďák
 👱🏻	člověk s blond vlasy světlý odstín pleti
-👱🏻‍♀	blondýna světlý odstín pleti
-👱🏻‍♂	blonďák světlý odstín pleti
+👱🏻♀	blondýna světlý odstín pleti
+👱🏻♂	blonďák světlý odstín pleti
 👱🏼	člověk s blond vlasy středně světlý odstín pleti
-👱🏼‍♀	blondýna středně světlý odstín pleti
-👱🏼‍♂	blonďák středně světlý odstín pleti
+👱🏼♀	blondýna středně světlý odstín pleti
+👱🏼♂	blonďák středně světlý odstín pleti
 👱🏽	člověk s blond vlasy střední odstín pleti
-👱🏽‍♀	blondýna střední odstín pleti
-👱🏽‍♂	blonďák střední odstín pleti
+👱🏽♀	blondýna střední odstín pleti
+👱🏽♂	blonďák střední odstín pleti
 👱🏾	člověk s blond vlasy středně tmavý odstín pleti
-👱🏾‍♀	blondýna středně tmavý odstín pleti
-👱🏾‍♂	blonďák středně tmavý odstín pleti
+👱🏾♀	blondýna středně tmavý odstín pleti
+👱🏾♂	blonďák středně tmavý odstín pleti
 👱🏿	člověk s blond vlasy tmavý odstín pleti
-👱🏿‍♀	blondýna tmavý odstín pleti
-👱🏿‍♂	blonďák tmavý odstín pleti
+👱🏿♀	blondýna tmavý odstín pleti
+👱🏿♂	blonďák tmavý odstín pleti
 👲	muž s čínskou čepicí
 👲🏻	muž s čínskou čepicí světlý odstín pleti
 👲🏼	muž s čínskou čepicí středně světlý odstín pleti
@@ -2081,23 +2081,23 @@ $textwords
 👲🏾	muž s čínskou čepicí středně tmavý odstín pleti
 👲🏿	muž s čínskou čepicí tmavý odstín pleti
 👳	člověk s turbanem
-👳‍♀	žena s turbanem
-👳‍♂	muž s turbanem
+👳♀	žena s turbanem
+👳♂	muž s turbanem
 👳🏻	člověk s turbanem světlý odstín pleti
-👳🏻‍♀	žena s turbanem světlý odstín pleti
-👳🏻‍♂	muž s turbanem světlý odstín pleti
+👳🏻♀	žena s turbanem světlý odstín pleti
+👳🏻♂	muž s turbanem světlý odstín pleti
 👳🏼	člověk s turbanem středně světlý odstín pleti
-👳🏼‍♀	žena s turbanem středně světlý odstín pleti
-👳🏼‍♂	muž s turbanem středně světlý odstín pleti
+👳🏼♀	žena s turbanem středně světlý odstín pleti
+👳🏼♂	muž s turbanem středně světlý odstín pleti
 👳🏽	člověk s turbanem střední odstín pleti
-👳🏽‍♀	žena s turbanem střední odstín pleti
-👳🏽‍♂	muž s turbanem střední odstín pleti
+👳🏽♀	žena s turbanem střední odstín pleti
+👳🏽♂	muž s turbanem střední odstín pleti
 👳🏾	člověk s turbanem středně tmavý odstín pleti
-👳🏾‍♀	žena s turbanem středně tmavý odstín pleti
-👳🏾‍♂	muž s turbanem středně tmavý odstín pleti
+👳🏾♀	žena s turbanem středně tmavý odstín pleti
+👳🏾♂	muž s turbanem středně tmavý odstín pleti
 👳🏿	člověk s turbanem tmavý odstín pleti
-👳🏿‍♀	žena s turbanem tmavý odstín pleti
-👳🏿‍♂	muž s turbanem tmavý odstín pleti
+👳🏿♀	žena s turbanem tmavý odstín pleti
+👳🏿♂	muž s turbanem tmavý odstín pleti
 👴	starý muž
 👴🏻	starý muž světlý odstín pleti
 👴🏼	starý muž středně světlý odstín pleti
@@ -2117,23 +2117,23 @@ $textwords
 👶🏾	nemluvně středně tmavý odstín pleti
 👶🏿	nemluvně tmavý odstín pleti
 👷	dělník na stavbě
-👷‍♀	stavební dělnice
-👷‍♂	stavební dělník
+👷♀	stavební dělnice
+👷♂	stavební dělník
 👷🏻	dělník na stavbě světlý odstín pleti
-👷🏻‍♀	stavební dělnice světlý odstín pleti
-👷🏻‍♂	stavební dělník světlý odstín pleti
+👷🏻♀	stavební dělnice světlý odstín pleti
+👷🏻♂	stavební dělník světlý odstín pleti
 👷🏼	dělník na stavbě středně světlý odstín pleti
-👷🏼‍♀	stavební dělnice středně světlý odstín pleti
-👷🏼‍♂	stavební dělník středně světlý odstín pleti
+👷🏼♀	stavební dělnice středně světlý odstín pleti
+👷🏼♂	stavební dělník středně světlý odstín pleti
 👷🏽	dělník na stavbě střední odstín pleti
-👷🏽‍♀	stavební dělnice střední odstín pleti
-👷🏽‍♂	stavební dělník střední odstín pleti
+👷🏽♀	stavební dělnice střední odstín pleti
+👷🏽♂	stavební dělník střední odstín pleti
 👷🏾	dělník na stavbě středně tmavý odstín pleti
-👷🏾‍♀	stavební dělnice středně tmavý odstín pleti
-👷🏾‍♂	stavební dělník středně tmavý odstín pleti
+👷🏾♀	stavební dělnice středně tmavý odstín pleti
+👷🏾♂	stavební dělník středně tmavý odstín pleti
 👷🏿	dělník na stavbě tmavý odstín pleti
-👷🏿‍♀	stavební dělnice tmavý odstín pleti
-👷🏿‍♂	stavební dělník tmavý odstín pleti
+👷🏿♀	stavební dělnice tmavý odstín pleti
+👷🏿♂	stavební dělník tmavý odstín pleti
 👸	princezna
 👸🏻	princezna světlý odstín pleti
 👸🏼	princezna středně světlý odstín pleti
@@ -2154,41 +2154,41 @@ $textwords
 👿	rozzlobený obličej s rohy
 💀	lebka
 💁	osoba s dlaní vzhůru
-💁‍♀	žena s dlaní vzhůru
-💁‍♂	muž s dlaní vzhůru
+💁♀	žena s dlaní vzhůru
+💁♂	muž s dlaní vzhůru
 💁🏻	osoba s dlaní vzhůru světlý odstín pleti
-💁🏻‍♀	žena s dlaní vzhůru světlý odstín pleti
-💁🏻‍♂	muž s dlaní vzhůru světlý odstín pleti
+💁🏻♀	žena s dlaní vzhůru světlý odstín pleti
+💁🏻♂	muž s dlaní vzhůru světlý odstín pleti
 💁🏼	osoba s dlaní vzhůru středně světlý odstín pleti
-💁🏼‍♀	žena s dlaní vzhůru středně světlý odstín pleti
-💁🏼‍♂	muž s dlaní vzhůru středně světlý odstín pleti
+💁🏼♀	žena s dlaní vzhůru středně světlý odstín pleti
+💁🏼♂	muž s dlaní vzhůru středně světlý odstín pleti
 💁🏽	osoba s dlaní vzhůru střední odstín pleti
-💁🏽‍♀	žena s dlaní vzhůru střední odstín pleti
-💁🏽‍♂	muž s dlaní vzhůru střední odstín pleti
+💁🏽♀	žena s dlaní vzhůru střední odstín pleti
+💁🏽♂	muž s dlaní vzhůru střední odstín pleti
 💁🏾	osoba s dlaní vzhůru středně tmavý odstín pleti
-💁🏾‍♀	žena s dlaní vzhůru středně tmavý odstín pleti
-💁🏾‍♂	muž s dlaní vzhůru středně tmavý odstín pleti
+💁🏾♀	žena s dlaní vzhůru středně tmavý odstín pleti
+💁🏾♂	muž s dlaní vzhůru středně tmavý odstín pleti
 💁🏿	osoba s dlaní vzhůru tmavý odstín pleti
-💁🏿‍♀	žena s dlaní vzhůru tmavý odstín pleti
-💁🏿‍♂	muž s dlaní vzhůru tmavý odstín pleti
+💁🏿♀	žena s dlaní vzhůru tmavý odstín pleti
+💁🏿♂	muž s dlaní vzhůru tmavý odstín pleti
 💂	gardista
-💂‍♀	strážkyně
-💂‍♂	strážce
+💂♀	strážkyně
+💂♂	strážce
 💂🏻	gardista světlý odstín pleti
-💂🏻‍♀	strážkyně světlý odstín pleti
-💂🏻‍♂	strážce světlý odstín pleti
+💂🏻♀	strážkyně světlý odstín pleti
+💂🏻♂	strážce světlý odstín pleti
 💂🏼	gardista středně světlý odstín pleti
-💂🏼‍♀	strážkyně středně světlý odstín pleti
-💂🏼‍♂	strážce středně světlý odstín pleti
+💂🏼♀	strážkyně středně světlý odstín pleti
+💂🏼♂	strážce středně světlý odstín pleti
 💂🏽	gardista střední odstín pleti
-💂🏽‍♀	strážkyně střední odstín pleti
-💂🏽‍♂	strážce střední odstín pleti
+💂🏽♀	strážkyně střední odstín pleti
+💂🏽♂	strážce střední odstín pleti
 💂🏾	gardista středně tmavý odstín pleti
-💂🏾‍♀	strážkyně středně tmavý odstín pleti
-💂🏾‍♂	strážce středně tmavý odstín pleti
+💂🏾♀	strážkyně středně tmavý odstín pleti
+💂🏾♂	strážce středně tmavý odstín pleti
 💂🏿	gardista tmavý odstín pleti
-💂🏿‍♀	strážkyně tmavý odstín pleti
-💂🏿‍♂	strážce tmavý odstín pleti
+💂🏿♀	strážkyně tmavý odstín pleti
+💂🏿♂	strážce tmavý odstín pleti
 💃	tanečnice
 💃🏻	tanečnice světlý odstín pleti
 💃🏼	tanečnice středně světlý odstín pleti
@@ -2203,41 +2203,41 @@ $textwords
 💅🏾	lak na nehty středně tmavý odstín pleti
 💅🏿	lak na nehty tmavý odstín pleti
 💆	osoba na masáži obličeje
-💆‍♀	žena na masáži obličeje
-💆‍♂	muž na masáži obličeje
+💆♀	žena na masáži obličeje
+💆♂	muž na masáži obličeje
 💆🏻	osoba na masáži obličeje světlý odstín pleti
-💆🏻‍♀	žena na masáži obličeje světlý odstín pleti
-💆🏻‍♂	muž na masáži obličeje světlý odstín pleti
+💆🏻♀	žena na masáži obličeje světlý odstín pleti
+💆🏻♂	muž na masáži obličeje světlý odstín pleti
 💆🏼	osoba na masáži obličeje středně světlý odstín pleti
-💆🏼‍♀	žena na masáži obličeje středně světlý odstín pleti
-💆🏼‍♂	muž na masáži obličeje středně světlý odstín pleti
+💆🏼♀	žena na masáži obličeje středně světlý odstín pleti
+💆🏼♂	muž na masáži obličeje středně světlý odstín pleti
 💆🏽	osoba na masáži obličeje střední odstín pleti
-💆🏽‍♀	žena na masáži obličeje střední odstín pleti
-💆🏽‍♂	muž na masáži obličeje střední odstín pleti
+💆🏽♀	žena na masáži obličeje střední odstín pleti
+💆🏽♂	muž na masáži obličeje střední odstín pleti
 💆🏾	osoba na masáži obličeje středně tmavý odstín pleti
-💆🏾‍♀	žena na masáži obličeje středně tmavý odstín pleti
-💆🏾‍♂	muž na masáži obličeje středně tmavý odstín pleti
+💆🏾♀	žena na masáži obličeje středně tmavý odstín pleti
+💆🏾♂	muž na masáži obličeje středně tmavý odstín pleti
 💆🏿	osoba na masáži obličeje tmavý odstín pleti
-💆🏿‍♀	žena na masáži obličeje tmavý odstín pleti
-💆🏿‍♂	muž na masáži obličeje tmavý odstín pleti
+💆🏿♀	žena na masáži obličeje tmavý odstín pleti
+💆🏿♂	muž na masáži obličeje tmavý odstín pleti
 💇	osoba u kadeřníka
-💇‍♀	žena u kadeřníka
-💇‍♂	muž u kadeřníka
+💇♀	žena u kadeřníka
+💇♂	muž u kadeřníka
 💇🏻	osoba u kadeřníka světlý odstín pleti
-💇🏻‍♀	žena u kadeřníka světlý odstín pleti
-💇🏻‍♂	muž u kadeřníka světlý odstín pleti
+💇🏻♀	žena u kadeřníka světlý odstín pleti
+💇🏻♂	muž u kadeřníka světlý odstín pleti
 💇🏼	osoba u kadeřníka středně světlý odstín pleti
-💇🏼‍♀	žena u kadeřníka středně světlý odstín pleti
-💇🏼‍♂	muž u kadeřníka středně světlý odstín pleti
+💇🏼♀	žena u kadeřníka středně světlý odstín pleti
+💇🏼♂	muž u kadeřníka středně světlý odstín pleti
 💇🏽	osoba u kadeřníka střední odstín pleti
-💇🏽‍♀	žena u kadeřníka střední odstín pleti
-💇🏽‍♂	muž u kadeřníka střední odstín pleti
+💇🏽♀	žena u kadeřníka střední odstín pleti
+💇🏽♂	muž u kadeřníka střední odstín pleti
 💇🏾	osoba u kadeřníka středně tmavý odstín pleti
-💇🏾‍♀	žena u kadeřníka středně tmavý odstín pleti
-💇🏾‍♂	muž u kadeřníka středně tmavý odstín pleti
+💇🏾♀	žena u kadeřníka středně tmavý odstín pleti
+💇🏾♂	muž u kadeřníka středně tmavý odstín pleti
 💇🏿	osoba u kadeřníka tmavý odstín pleti
-💇🏿‍♀	žena u kadeřníka tmavý odstín pleti
-💇🏿‍♂	muž u kadeřníka tmavý odstín pleti
+💇🏿♀	žena u kadeřníka tmavý odstín pleti
+💇🏿♂	muž u kadeřníka tmavý odstín pleti
 💈	značka holičství
 💉	injekční stříkačka
 💊	pilulka
@@ -2474,23 +2474,23 @@ $textwords
 🕴🏾	levitující byznysmen středně tmavý odstín pleti
 🕴🏿	levitující byznysmen tmavý odstín pleti
 🕵	detektiv
-🕵‍♀	kriminální inspektorka
-🕵‍♂	kriminální inspektor
+🕵♀	kriminální inspektorka
+🕵♂	kriminální inspektor
 🕵🏻	detektiv světlý odstín pleti
-🕵🏻‍♀	kriminální inspektorka světlý odstín pleti
-🕵🏻‍♂	kriminální inspektor světlý odstín pleti
+🕵🏻♀	kriminální inspektorka světlý odstín pleti
+🕵🏻♂	kriminální inspektor světlý odstín pleti
 🕵🏼	detektiv středně světlý odstín pleti
-🕵🏼‍♀	kriminální inspektorka středně světlý odstín pleti
-🕵🏼‍♂	kriminální inspektor středně světlý odstín pleti
+🕵🏼♀	kriminální inspektorka středně světlý odstín pleti
+🕵🏼♂	kriminální inspektor středně světlý odstín pleti
 🕵🏽	detektiv střední odstín pleti
-🕵🏽‍♀	kriminální inspektorka střední odstín pleti
-🕵🏽‍♂	kriminální inspektor střední odstín pleti
+🕵🏽♀	kriminální inspektorka střední odstín pleti
+🕵🏽♂	kriminální inspektor střední odstín pleti
 🕵🏾	detektiv středně tmavý odstín pleti
-🕵🏾‍♀	kriminální inspektorka středně tmavý odstín pleti
-🕵🏾‍♂	kriminální inspektor středně tmavý odstín pleti
+🕵🏾♀	kriminální inspektorka středně tmavý odstín pleti
+🕵🏾♂	kriminální inspektor středně tmavý odstín pleti
 🕵🏿	detektiv tmavý odstín pleti
-🕵🏿‍♀	kriminální inspektorka tmavý odstín pleti
-🕵🏿‍♂	kriminální inspektor tmavý odstín pleti
+🕵🏿♀	kriminální inspektorka tmavý odstín pleti
+🕵🏿♂	kriminální inspektor tmavý odstín pleti
 🕶	sluneční brýle
 🕷	pavouk
 🕸	pavučina
@@ -2597,7 +2597,7 @@ $textwords
 😬	grimasa s vyceněnými zuby
 😭	zoufale plačící obličej
 😮	obličej s otevřenou pusou
-😮‍💨	vydechující obličej
+😮💨	vydechující obličej
 😯	obličej se zaraženým výrazem
 😰	úzkostný obličej se studeným potem
 😱	obličej křičící hrůzou
@@ -2605,9 +2605,9 @@ $textwords
 😳	červenající se obličej
 😴	spící obličej
 😵	obličej s výrazem závrati
-😵‍💫	obličej se spirálami místo očí
+😵💫	obličej se spirálami místo očí
 😶	obličej bez úst
-😶‍🌫	obličej v oblacích
+😶🌫	obličej v oblacích
 😷	obličej s lékařskou rouškou
 😸	šklebící se kočka s usměvavýma očima
 😹	kočičí obličej slzící smíchy
@@ -2620,85 +2620,85 @@ $textwords
 🙀	vyčerpaný kočičí obličej
 🙁	mírně zamračený obličej
 🙂	obličej s mírným úsměvem
-🙂‍↔	kroucení hlavou ze strany na stranu
-🙂‍↕	kývání hlavou nahoru a dolů
+🙂↔	kroucení hlavou ze strany na stranu
+🙂↕	kývání hlavou nahoru a dolů
 🙃	převrácený obličej
 🙄	obličej s očima v sloup
 🙅	gesto nesouhlasu
-🙅‍♀	žena s gestem nesouhlasu
-🙅‍♂	muž s gestem nesouhlasu
+🙅♀	žena s gestem nesouhlasu
+🙅♂	muž s gestem nesouhlasu
 🙅🏻	gesto nesouhlasu světlý odstín pleti
-🙅🏻‍♀	žena s gestem nesouhlasu světlý odstín pleti
-🙅🏻‍♂	muž s gestem nesouhlasu světlý odstín pleti
+🙅🏻♀	žena s gestem nesouhlasu světlý odstín pleti
+🙅🏻♂	muž s gestem nesouhlasu světlý odstín pleti
 🙅🏼	gesto nesouhlasu středně světlý odstín pleti
-🙅🏼‍♀	žena s gestem nesouhlasu středně světlý odstín pleti
-🙅🏼‍♂	muž s gestem nesouhlasu středně světlý odstín pleti
+🙅🏼♀	žena s gestem nesouhlasu středně světlý odstín pleti
+🙅🏼♂	muž s gestem nesouhlasu středně světlý odstín pleti
 🙅🏽	gesto nesouhlasu střední odstín pleti
-🙅🏽‍♀	žena s gestem nesouhlasu střední odstín pleti
-🙅🏽‍♂	muž s gestem nesouhlasu střední odstín pleti
+🙅🏽♀	žena s gestem nesouhlasu střední odstín pleti
+🙅🏽♂	muž s gestem nesouhlasu střední odstín pleti
 🙅🏾	gesto nesouhlasu středně tmavý odstín pleti
-🙅🏾‍♀	žena s gestem nesouhlasu středně tmavý odstín pleti
-🙅🏾‍♂	muž s gestem nesouhlasu středně tmavý odstín pleti
+🙅🏾♀	žena s gestem nesouhlasu středně tmavý odstín pleti
+🙅🏾♂	muž s gestem nesouhlasu středně tmavý odstín pleti
 🙅🏿	gesto nesouhlasu tmavý odstín pleti
-🙅🏿‍♀	žena s gestem nesouhlasu tmavý odstín pleti
-🙅🏿‍♂	muž s gestem nesouhlasu tmavý odstín pleti
+🙅🏿♀	žena s gestem nesouhlasu tmavý odstín pleti
+🙅🏿♂	muž s gestem nesouhlasu tmavý odstín pleti
 🙆	gesto souhlasu
-🙆‍♀	žena s gestem souhlasu
-🙆‍♂	muž s gestem souhlasu
+🙆♀	žena s gestem souhlasu
+🙆♂	muž s gestem souhlasu
 🙆🏻	gesto souhlasu světlý odstín pleti
-🙆🏻‍♀	žena s gestem souhlasu světlý odstín pleti
-🙆🏻‍♂	muž s gestem souhlasu světlý odstín pleti
+🙆🏻♀	žena s gestem souhlasu světlý odstín pleti
+🙆🏻♂	muž s gestem souhlasu světlý odstín pleti
 🙆🏼	gesto souhlasu středně světlý odstín pleti
-🙆🏼‍♀	žena s gestem souhlasu středně světlý odstín pleti
-🙆🏼‍♂	muž s gestem souhlasu středně světlý odstín pleti
+🙆🏼♀	žena s gestem souhlasu středně světlý odstín pleti
+🙆🏼♂	muž s gestem souhlasu středně světlý odstín pleti
 🙆🏽	gesto souhlasu střední odstín pleti
-🙆🏽‍♀	žena s gestem souhlasu střední odstín pleti
-🙆🏽‍♂	muž s gestem souhlasu střední odstín pleti
+🙆🏽♀	žena s gestem souhlasu střední odstín pleti
+🙆🏽♂	muž s gestem souhlasu střední odstín pleti
 🙆🏾	gesto souhlasu středně tmavý odstín pleti
-🙆🏾‍♀	žena s gestem souhlasu středně tmavý odstín pleti
-🙆🏾‍♂	muž s gestem souhlasu středně tmavý odstín pleti
+🙆🏾♀	žena s gestem souhlasu středně tmavý odstín pleti
+🙆🏾♂	muž s gestem souhlasu středně tmavý odstín pleti
 🙆🏿	gesto souhlasu tmavý odstín pleti
-🙆🏿‍♀	žena s gestem souhlasu tmavý odstín pleti
-🙆🏿‍♂	muž s gestem souhlasu tmavý odstín pleti
+🙆🏿♀	žena s gestem souhlasu tmavý odstín pleti
+🙆🏿♂	muž s gestem souhlasu tmavý odstín pleti
 🙇	uklánějící se osoba
-🙇‍♀	uklánějící se žena
-🙇‍♂	uklánějící se muž
+🙇♀	uklánějící se žena
+🙇♂	uklánějící se muž
 🙇🏻	uklánějící se osoba světlý odstín pleti
-🙇🏻‍♀	uklánějící se žena světlý odstín pleti
-🙇🏻‍♂	uklánějící se muž světlý odstín pleti
+🙇🏻♀	uklánějící se žena světlý odstín pleti
+🙇🏻♂	uklánějící se muž světlý odstín pleti
 🙇🏼	uklánějící se osoba středně světlý odstín pleti
-🙇🏼‍♀	uklánějící se žena středně světlý odstín pleti
-🙇🏼‍♂	uklánějící se muž středně světlý odstín pleti
+🙇🏼♀	uklánějící se žena středně světlý odstín pleti
+🙇🏼♂	uklánějící se muž středně světlý odstín pleti
 🙇🏽	uklánějící se osoba střední odstín pleti
-🙇🏽‍♀	uklánějící se žena střední odstín pleti
-🙇🏽‍♂	uklánějící se muž střední odstín pleti
+🙇🏽♀	uklánějící se žena střední odstín pleti
+🙇🏽♂	uklánějící se muž střední odstín pleti
 🙇🏾	uklánějící se osoba středně tmavý odstín pleti
-🙇🏾‍♀	uklánějící se žena středně tmavý odstín pleti
-🙇🏾‍♂	uklánějící se muž středně tmavý odstín pleti
+🙇🏾♀	uklánějící se žena středně tmavý odstín pleti
+🙇🏾♂	uklánějící se muž středně tmavý odstín pleti
 🙇🏿	uklánějící se osoba tmavý odstín pleti
-🙇🏿‍♀	uklánějící se žena tmavý odstín pleti
-🙇🏿‍♂	uklánějící se muž tmavý odstín pleti
+🙇🏿♀	uklánějící se žena tmavý odstín pleti
+🙇🏿♂	uklánějící se muž tmavý odstín pleti
 🙈	opička „nic nevidím“
 🙉	opička „nic neslyším“
 🙊	opička „nic nepovím“
 🙋	osoba se zvednutou rukou
-🙋‍♀	žena se zvednutou rukou
-🙋‍♂	muž se zvednutou rukou
+🙋♀	žena se zvednutou rukou
+🙋♂	muž se zvednutou rukou
 🙋🏻	osoba se zvednutou rukou světlý odstín pleti
-🙋🏻‍♀	žena se zvednutou rukou světlý odstín pleti
-🙋🏻‍♂	muž se zvednutou rukou světlý odstín pleti
+🙋🏻♀	žena se zvednutou rukou světlý odstín pleti
+🙋🏻♂	muž se zvednutou rukou světlý odstín pleti
 🙋🏼	osoba se zvednutou rukou středně světlý odstín pleti
-🙋🏼‍♀	žena se zvednutou rukou středně světlý odstín pleti
-🙋🏼‍♂	muž se zvednutou rukou středně světlý odstín pleti
+🙋🏼♀	žena se zvednutou rukou středně světlý odstín pleti
+🙋🏼♂	muž se zvednutou rukou středně světlý odstín pleti
 🙋🏽	osoba se zvednutou rukou střední odstín pleti
-🙋🏽‍♀	žena se zvednutou rukou střední odstín pleti
-🙋🏽‍♂	muž se zvednutou rukou střední odstín pleti
+🙋🏽♀	žena se zvednutou rukou střední odstín pleti
+🙋🏽♂	muž se zvednutou rukou střední odstín pleti
 🙋🏾	osoba se zvednutou rukou středně tmavý odstín pleti
-🙋🏾‍♀	žena se zvednutou rukou středně tmavý odstín pleti
-🙋🏾‍♂	muž se zvednutou rukou středně tmavý odstín pleti
+🙋🏾♀	žena se zvednutou rukou středně tmavý odstín pleti
+🙋🏾♂	muž se zvednutou rukou středně tmavý odstín pleti
 🙋🏿	osoba se zvednutou rukou tmavý odstín pleti
-🙋🏿‍♀	žena se zvednutou rukou tmavý odstín pleti
-🙋🏿‍♂	muž se zvednutou rukou tmavý odstín pleti
+🙋🏿♀	žena se zvednutou rukou tmavý odstín pleti
+🙋🏿♂	muž se zvednutou rukou tmavý odstín pleti
 🙌	zvednuté ruce
 🙌🏻	zvednuté ruce světlý odstín pleti
 🙌🏼	zvednuté ruce středně světlý odstín pleti
@@ -2706,41 +2706,41 @@ $textwords
 🙌🏾	zvednuté ruce středně tmavý odstín pleti
 🙌🏿	zvednuté ruce tmavý odstín pleti
 🙍	zamračená osoba
-🙍‍♀	zamračená žena
-🙍‍♂	zamračený muž
+🙍♀	zamračená žena
+🙍♂	zamračený muž
 🙍🏻	zamračená osoba světlý odstín pleti
-🙍🏻‍♀	zamračená žena světlý odstín pleti
-🙍🏻‍♂	zamračený muž světlý odstín pleti
+🙍🏻♀	zamračená žena světlý odstín pleti
+🙍🏻♂	zamračený muž světlý odstín pleti
 🙍🏼	zamračená osoba středně světlý odstín pleti
-🙍🏼‍♀	zamračená žena středně světlý odstín pleti
-🙍🏼‍♂	zamračený muž středně světlý odstín pleti
+🙍🏼♀	zamračená žena středně světlý odstín pleti
+🙍🏼♂	zamračený muž středně světlý odstín pleti
 🙍🏽	zamračená osoba střední odstín pleti
-🙍🏽‍♀	zamračená žena střední odstín pleti
-🙍🏽‍♂	zamračený muž střední odstín pleti
+🙍🏽♀	zamračená žena střední odstín pleti
+🙍🏽♂	zamračený muž střední odstín pleti
 🙍🏾	zamračená osoba středně tmavý odstín pleti
-🙍🏾‍♀	zamračená žena středně tmavý odstín pleti
-🙍🏾‍♂	zamračený muž středně tmavý odstín pleti
+🙍🏾♀	zamračená žena středně tmavý odstín pleti
+🙍🏾♂	zamračený muž středně tmavý odstín pleti
 🙍🏿	zamračená osoba tmavý odstín pleti
-🙍🏿‍♀	zamračená žena tmavý odstín pleti
-🙍🏿‍♂	zamračený muž tmavý odstín pleti
+🙍🏿♀	zamračená žena tmavý odstín pleti
+🙍🏿♂	zamračený muž tmavý odstín pleti
 🙎	podrážděná osoba
-🙎‍♀	podrážděná žena
-🙎‍♂	podrážděný muž
+🙎♀	podrážděná žena
+🙎♂	podrážděný muž
 🙎🏻	podrážděná osoba světlý odstín pleti
-🙎🏻‍♀	podrážděná žena světlý odstín pleti
-🙎🏻‍♂	podrážděný muž světlý odstín pleti
+🙎🏻♀	podrážděná žena světlý odstín pleti
+🙎🏻♂	podrážděný muž světlý odstín pleti
 🙎🏼	podrážděná osoba středně světlý odstín pleti
-🙎🏼‍♀	podrážděná žena středně světlý odstín pleti
-🙎🏼‍♂	podrážděný muž středně světlý odstín pleti
+🙎🏼♀	podrážděná žena středně světlý odstín pleti
+🙎🏼♂	podrážděný muž středně světlý odstín pleti
 🙎🏽	podrážděná osoba střední odstín pleti
-🙎🏽‍♀	podrážděná žena střední odstín pleti
-🙎🏽‍♂	podrážděný muž střední odstín pleti
+🙎🏽♀	podrážděná žena střední odstín pleti
+🙎🏽♂	podrážděný muž střední odstín pleti
 🙎🏾	podrážděná osoba středně tmavý odstín pleti
-🙎🏾‍♀	podrážděná žena středně tmavý odstín pleti
-🙎🏾‍♂	podrážděný muž středně tmavý odstín pleti
+🙎🏾♀	podrážděná žena středně tmavý odstín pleti
+🙎🏾♂	podrážděný muž středně tmavý odstín pleti
 🙎🏿	podrážděná osoba tmavý odstín pleti
-🙎🏿‍♀	podrážděná žena tmavý odstín pleti
-🙎🏿‍♂	podrážděný muž tmavý odstín pleti
+🙎🏿♀	podrážděná žena tmavý odstín pleti
+🙎🏿♂	podrážděný muž tmavý odstín pleti
 🙏	sepjaté ruce
 🙏🏻	sepjaté ruce světlý odstín pleti
 🙏🏼	sepjaté ruce středně světlý odstín pleti
@@ -2783,23 +2783,23 @@ $textwords
 🚡	kabinová lanovka
 🚢	loď
 🚣	veslující osoba
-🚣‍♀	veslařka
-🚣‍♂	veslař
+🚣♀	veslařka
+🚣♂	veslař
 🚣🏻	veslující osoba světlý odstín pleti
-🚣🏻‍♀	veslařka světlý odstín pleti
-🚣🏻‍♂	veslař světlý odstín pleti
+🚣🏻♀	veslařka světlý odstín pleti
+🚣🏻♂	veslař světlý odstín pleti
 🚣🏼	veslující osoba středně světlý odstín pleti
-🚣🏼‍♀	veslařka středně světlý odstín pleti
-🚣🏼‍♂	veslař středně světlý odstín pleti
+🚣🏼♀	veslařka středně světlý odstín pleti
+🚣🏼♂	veslař středně světlý odstín pleti
 🚣🏽	veslující osoba střední odstín pleti
-🚣🏽‍♀	veslařka střední odstín pleti
-🚣🏽‍♂	veslař střední odstín pleti
+🚣🏽♀	veslařka střední odstín pleti
+🚣🏽♂	veslař střední odstín pleti
 🚣🏾	veslující osoba středně tmavý odstín pleti
-🚣🏾‍♀	veslařka středně tmavý odstín pleti
-🚣🏾‍♂	veslař středně tmavý odstín pleti
+🚣🏾♀	veslařka středně tmavý odstín pleti
+🚣🏾♂	veslař středně tmavý odstín pleti
 🚣🏿	veslující osoba tmavý odstín pleti
-🚣🏿‍♀	veslařka tmavý odstín pleti
-🚣🏿‍♂	veslař tmavý odstín pleti
+🚣🏿♀	veslařka tmavý odstín pleti
+🚣🏿♂	veslař tmavý odstín pleti
 🚤	motorový člun
 🚥	vodorovný semafor
 🚦	svislý semafor
@@ -2817,77 +2817,77 @@ $textwords
 🚲	jízdní kolo
 🚳	zákaz vjezdu cyklistů
 🚴	osoba na kole
-🚴‍♀	cyklistka
-🚴‍♂	cyklista
+🚴♀	cyklistka
+🚴♂	cyklista
 🚴🏻	osoba na kole světlý odstín pleti
-🚴🏻‍♀	cyklistka světlý odstín pleti
-🚴🏻‍♂	cyklista světlý odstín pleti
+🚴🏻♀	cyklistka světlý odstín pleti
+🚴🏻♂	cyklista světlý odstín pleti
 🚴🏼	osoba na kole středně světlý odstín pleti
-🚴🏼‍♀	cyklistka středně světlý odstín pleti
-🚴🏼‍♂	cyklista středně světlý odstín pleti
+🚴🏼♀	cyklistka středně světlý odstín pleti
+🚴🏼♂	cyklista středně světlý odstín pleti
 🚴🏽	osoba na kole střední odstín pleti
-🚴🏽‍♀	cyklistka střední odstín pleti
-🚴🏽‍♂	cyklista střední odstín pleti
+🚴🏽♀	cyklistka střední odstín pleti
+🚴🏽♂	cyklista střední odstín pleti
 🚴🏾	osoba na kole středně tmavý odstín pleti
-🚴🏾‍♀	cyklistka středně tmavý odstín pleti
-🚴🏾‍♂	cyklista středně tmavý odstín pleti
+🚴🏾♀	cyklistka středně tmavý odstín pleti
+🚴🏾♂	cyklista středně tmavý odstín pleti
 🚴🏿	osoba na kole tmavý odstín pleti
-🚴🏿‍♀	cyklistka tmavý odstín pleti
-🚴🏿‍♂	cyklista tmavý odstín pleti
+🚴🏿♀	cyklistka tmavý odstín pleti
+🚴🏿♂	cyklista tmavý odstín pleti
 🚵	osoba na horském kole
-🚵‍♀	horská cyklistka
-🚵‍♂	horský cyklista
+🚵♀	horská cyklistka
+🚵♂	horský cyklista
 🚵🏻	osoba na horském kole světlý odstín pleti
-🚵🏻‍♀	horská cyklistka světlý odstín pleti
-🚵🏻‍♂	horský cyklista světlý odstín pleti
+🚵🏻♀	horská cyklistka světlý odstín pleti
+🚵🏻♂	horský cyklista světlý odstín pleti
 🚵🏼	osoba na horském kole středně světlý odstín pleti
-🚵🏼‍♀	horská cyklistka středně světlý odstín pleti
-🚵🏼‍♂	horský cyklista středně světlý odstín pleti
+🚵🏼♀	horská cyklistka středně světlý odstín pleti
+🚵🏼♂	horský cyklista středně světlý odstín pleti
 🚵🏽	osoba na horském kole střední odstín pleti
-🚵🏽‍♀	horská cyklistka střední odstín pleti
-🚵🏽‍♂	horský cyklista střední odstín pleti
+🚵🏽♀	horská cyklistka střední odstín pleti
+🚵🏽♂	horský cyklista střední odstín pleti
 🚵🏾	osoba na horském kole středně tmavý odstín pleti
-🚵🏾‍♀	horská cyklistka středně tmavý odstín pleti
-🚵🏾‍♂	horský cyklista středně tmavý odstín pleti
+🚵🏾♀	horská cyklistka středně tmavý odstín pleti
+🚵🏾♂	horský cyklista středně tmavý odstín pleti
 🚵🏿	osoba na horském kole tmavý odstín pleti
-🚵🏿‍♀	horská cyklistka tmavý odstín pleti
-🚵🏿‍♂	horský cyklista tmavý odstín pleti
+🚵🏿♀	horská cyklistka tmavý odstín pleti
+🚵🏿♂	horský cyklista tmavý odstín pleti
 🚶	kráčející osoba
-🚶‍➡	kráčející osoba – směr doprava
-🚶‍♀	kráčející žena
-🚶‍♀‍➡	kráčející žena – směr doprava
-🚶‍♂	kráčející muž
-🚶‍♂‍➡	kráčející muž – směr doprava
+🚶➡	kráčející osoba – směr doprava
+🚶♀	kráčející žena
+🚶♀➡	kráčející žena – směr doprava
+🚶♂	kráčející muž
+🚶♂➡	kráčející muž – směr doprava
 🚶🏻	kráčející osoba světlý odstín pleti
-🚶🏻‍➡	kráčející osoba světlý odstín pleti – směr doprava
-🚶🏻‍♀	kráčející žena světlý odstín pleti
-🚶🏻‍♀‍➡	kráčející žena světlý odstín pleti – směr doprava
-🚶🏻‍♂	kráčející muž světlý odstín pleti
-🚶🏻‍♂‍➡	kráčející muž světlý odstín pleti – směr doprava
+🚶🏻➡	kráčející osoba světlý odstín pleti – směr doprava
+🚶🏻♀	kráčející žena světlý odstín pleti
+🚶🏻♀➡	kráčející žena světlý odstín pleti – směr doprava
+🚶🏻♂	kráčející muž světlý odstín pleti
+🚶🏻♂➡	kráčející muž světlý odstín pleti – směr doprava
 🚶🏼	kráčející osoba středně světlý odstín pleti
-🚶🏼‍➡	kráčející osoba středně světlý odstín pleti – směr doprava
-🚶🏼‍♀	kráčející žena středně světlý odstín pleti
-🚶🏼‍♀‍➡	kráčející žena středně světlý odstín pleti – směr doprava
-🚶🏼‍♂	kráčející muž středně světlý odstín pleti
-🚶🏼‍♂‍➡	kráčející muž středně světlý odstín pleti – směr doprava
+🚶🏼➡	kráčející osoba středně světlý odstín pleti – směr doprava
+🚶🏼♀	kráčející žena středně světlý odstín pleti
+🚶🏼♀➡	kráčející žena středně světlý odstín pleti – směr doprava
+🚶🏼♂	kráčející muž středně světlý odstín pleti
+🚶🏼♂➡	kráčející muž středně světlý odstín pleti – směr doprava
 🚶🏽	kráčející osoba střední odstín pleti
-🚶🏽‍➡	kráčející osoba střední odstín pleti – směr doprava
-🚶🏽‍♀	kráčející žena střední odstín pleti
-🚶🏽‍♀‍➡	kráčející žena střední odstín pleti – směr doprava
-🚶🏽‍♂	kráčející muž střední odstín pleti
-🚶🏽‍♂‍➡	kráčející muž střední odstín pleti – směr doprava
+🚶🏽➡	kráčející osoba střední odstín pleti – směr doprava
+🚶🏽♀	kráčející žena střední odstín pleti
+🚶🏽♀➡	kráčející žena střední odstín pleti – směr doprava
+🚶🏽♂	kráčející muž střední odstín pleti
+🚶🏽♂➡	kráčející muž střední odstín pleti – směr doprava
 🚶🏾	kráčející osoba středně tmavý odstín pleti
-🚶🏾‍➡	kráčející osoba středně tmavý odstín pleti – směr doprava
-🚶🏾‍♀	kráčející žena středně tmavý odstín pleti
-🚶🏾‍♀‍➡	kráčející žena středně tmavý odstín pleti – směr doprava
-🚶🏾‍♂	kráčející muž středně tmavý odstín pleti
-🚶🏾‍♂‍➡	kráčející muž středně tmavý odstín pleti – směr doprava
+🚶🏾➡	kráčející osoba středně tmavý odstín pleti – směr doprava
+🚶🏾♀	kráčející žena středně tmavý odstín pleti
+🚶🏾♀➡	kráčející žena středně tmavý odstín pleti – směr doprava
+🚶🏾♂	kráčející muž středně tmavý odstín pleti
+🚶🏾♂➡	kráčející muž středně tmavý odstín pleti – směr doprava
 🚶🏿	kráčející osoba tmavý odstín pleti
-🚶🏿‍➡	kráčející osoba tmavý odstín pleti – směr doprava
-🚶🏿‍♀	kráčející žena tmavý odstín pleti
-🚶🏿‍♀‍➡	kráčející žena tmavý odstín pleti – směr doprava
-🚶🏿‍♂	kráčející muž tmavý odstín pleti
-🚶🏿‍♂‍➡	kráčející muž tmavý odstín pleti – směr doprava
+🚶🏿➡	kráčející osoba tmavý odstín pleti – směr doprava
+🚶🏿♀	kráčející žena tmavý odstín pleti
+🚶🏿♀➡	kráčející žena tmavý odstín pleti – směr doprava
+🚶🏿♂	kráčející muž tmavý odstín pleti
+🚶🏿♂➡	kráčející muž tmavý odstín pleti – směr doprava
 🚷	zákaz vstupu chodců
 🚸	pozor děti
 🚹	pánské toalety
@@ -3040,23 +3040,23 @@ $textwords
 🤤	slintající obličej
 🤥	obličej lháře
 🤦	osoba chytající se za hlavu
-🤦‍♀	žena chytající se za hlavu
-🤦‍♂	muž chytající se za hlavu
+🤦♀	žena chytající se za hlavu
+🤦♂	muž chytající se za hlavu
 🤦🏻	osoba chytající se za hlavu světlý odstín pleti
-🤦🏻‍♀	žena chytající se za hlavu světlý odstín pleti
-🤦🏻‍♂	muž chytající se za hlavu světlý odstín pleti
+🤦🏻♀	žena chytající se za hlavu světlý odstín pleti
+🤦🏻♂	muž chytající se za hlavu světlý odstín pleti
 🤦🏼	osoba chytající se za hlavu středně světlý odstín pleti
-🤦🏼‍♀	žena chytající se za hlavu středně světlý odstín pleti
-🤦🏼‍♂	muž chytající se za hlavu středně světlý odstín pleti
+🤦🏼♀	žena chytající se za hlavu středně světlý odstín pleti
+🤦🏼♂	muž chytající se za hlavu středně světlý odstín pleti
 🤦🏽	osoba chytající se za hlavu střední odstín pleti
-🤦🏽‍♀	žena chytající se za hlavu střední odstín pleti
-🤦🏽‍♂	muž chytající se za hlavu střední odstín pleti
+🤦🏽♀	žena chytající se za hlavu střední odstín pleti
+🤦🏽♂	muž chytající se za hlavu střední odstín pleti
 🤦🏾	osoba chytající se za hlavu středně tmavý odstín pleti
-🤦🏾‍♀	žena chytající se za hlavu středně tmavý odstín pleti
-🤦🏾‍♂	muž chytající se za hlavu středně tmavý odstín pleti
+🤦🏾♀	žena chytající se za hlavu středně tmavý odstín pleti
+🤦🏾♂	muž chytající se za hlavu středně tmavý odstín pleti
 🤦🏿	osoba chytající se za hlavu tmavý odstín pleti
-🤦🏿‍♀	žena chytající se za hlavu tmavý odstín pleti
-🤦🏿‍♂	muž chytající se za hlavu tmavý odstín pleti
+🤦🏿♀	žena chytající se za hlavu tmavý odstín pleti
+🤦🏿♂	muž chytající se za hlavu tmavý odstín pleti
 🤧	kýchající obličej
 🤨	obličej se zvednutým obočím
 🤩	obličej s hvězdami v očích
@@ -3097,23 +3097,23 @@ $textwords
 🤴🏾	princ středně tmavý odstín pleti
 🤴🏿	princ tmavý odstín pleti
 🤵	osoba ve smokingu
-🤵‍♀	žena ve smokingu
-🤵‍♂	muž ve smokingu
+🤵♀	žena ve smokingu
+🤵♂	muž ve smokingu
 🤵🏻	osoba ve smokingu světlý odstín pleti
-🤵🏻‍♀	žena ve smokingu světlý odstín pleti
-🤵🏻‍♂	muž ve smokingu světlý odstín pleti
+🤵🏻♀	žena ve smokingu světlý odstín pleti
+🤵🏻♂	muž ve smokingu světlý odstín pleti
 🤵🏼	osoba ve smokingu středně světlý odstín pleti
-🤵🏼‍♀	žena ve smokingu středně světlý odstín pleti
-🤵🏼‍♂	muž ve smokingu středně světlý odstín pleti
+🤵🏼♀	žena ve smokingu středně světlý odstín pleti
+🤵🏼♂	muž ve smokingu středně světlý odstín pleti
 🤵🏽	osoba ve smokingu střední odstín pleti
-🤵🏽‍♀	žena ve smokingu střední odstín pleti
-🤵🏽‍♂	muž ve smokingu střední odstín pleti
+🤵🏽♀	žena ve smokingu střední odstín pleti
+🤵🏽♂	muž ve smokingu střední odstín pleti
 🤵🏾	osoba ve smokingu středně tmavý odstín pleti
-🤵🏾‍♀	žena ve smokingu středně tmavý odstín pleti
-🤵🏾‍♂	muž ve smokingu středně tmavý odstín pleti
+🤵🏾♀	žena ve smokingu středně tmavý odstín pleti
+🤵🏾♂	muž ve smokingu středně tmavý odstín pleti
 🤵🏿	osoba ve smokingu tmavý odstín pleti
-🤵🏿‍♀	žena ve smokingu tmavý odstín pleti
-🤵🏿‍♂	muž ve smokingu tmavý odstín pleti
+🤵🏿♀	žena ve smokingu tmavý odstín pleti
+🤵🏿♂	muž ve smokingu tmavý odstín pleti
 🤶	Santa Clausová
 🤶🏻	Santa Clausová světlý odstín pleti
 🤶🏼	Santa Clausová středně světlý odstín pleti
@@ -3121,114 +3121,114 @@ $textwords
 🤶🏾	Santa Clausová středně tmavý odstín pleti
 🤶🏿	Santa Clausová tmavý odstín pleti
 🤷	osoba krčící rameny
-🤷‍♀	žena krčící rameny
-🤷‍♂	muž krčící rameny
+🤷♀	žena krčící rameny
+🤷♂	muž krčící rameny
 🤷🏻	osoba krčící rameny světlý odstín pleti
-🤷🏻‍♀	žena krčící rameny světlý odstín pleti
-🤷🏻‍♂	muž krčící rameny světlý odstín pleti
+🤷🏻♀	žena krčící rameny světlý odstín pleti
+🤷🏻♂	muž krčící rameny světlý odstín pleti
 🤷🏼	osoba krčící rameny středně světlý odstín pleti
-🤷🏼‍♀	žena krčící rameny středně světlý odstín pleti
-🤷🏼‍♂	muž krčící rameny středně světlý odstín pleti
+🤷🏼♀	žena krčící rameny středně světlý odstín pleti
+🤷🏼♂	muž krčící rameny středně světlý odstín pleti
 🤷🏽	osoba krčící rameny střední odstín pleti
-🤷🏽‍♀	žena krčící rameny střední odstín pleti
-🤷🏽‍♂	muž krčící rameny střední odstín pleti
+🤷🏽♀	žena krčící rameny střední odstín pleti
+🤷🏽♂	muž krčící rameny střední odstín pleti
 🤷🏾	osoba krčící rameny středně tmavý odstín pleti
-🤷🏾‍♀	žena krčící rameny středně tmavý odstín pleti
-🤷🏾‍♂	muž krčící rameny středně tmavý odstín pleti
+🤷🏾♀	žena krčící rameny středně tmavý odstín pleti
+🤷🏾♂	muž krčící rameny středně tmavý odstín pleti
 🤷🏿	osoba krčící rameny tmavý odstín pleti
-🤷🏿‍♀	žena krčící rameny tmavý odstín pleti
-🤷🏿‍♂	muž krčící rameny tmavý odstín pleti
+🤷🏿♀	žena krčící rameny tmavý odstín pleti
+🤷🏿♂	muž krčící rameny tmavý odstín pleti
 🤸	osoba dělající přemet stranou
-🤸‍♀	žena dělající přemet stranou
-🤸‍♂	muž dělající přemet stranou
+🤸♀	žena dělající přemet stranou
+🤸♂	muž dělající přemet stranou
 🤸🏻	osoba dělající přemet stranou světlý odstín pleti
-🤸🏻‍♀	žena dělající přemet stranou světlý odstín pleti
-🤸🏻‍♂	muž dělající přemet stranou světlý odstín pleti
+🤸🏻♀	žena dělající přemet stranou světlý odstín pleti
+🤸🏻♂	muž dělající přemet stranou světlý odstín pleti
 🤸🏼	osoba dělající přemet stranou středně světlý odstín pleti
-🤸🏼‍♀	žena dělající přemet stranou středně světlý odstín pleti
-🤸🏼‍♂	muž dělající přemet stranou středně světlý odstín pleti
+🤸🏼♀	žena dělající přemet stranou středně světlý odstín pleti
+🤸🏼♂	muž dělající přemet stranou středně světlý odstín pleti
 🤸🏽	osoba dělající přemet stranou střední odstín pleti
-🤸🏽‍♀	žena dělající přemet stranou střední odstín pleti
-🤸🏽‍♂	muž dělající přemet stranou střední odstín pleti
+🤸🏽♀	žena dělající přemet stranou střední odstín pleti
+🤸🏽♂	muž dělající přemet stranou střední odstín pleti
 🤸🏾	osoba dělající přemet stranou středně tmavý odstín pleti
-🤸🏾‍♀	žena dělající přemet stranou středně tmavý odstín pleti
-🤸🏾‍♂	muž dělající přemet stranou středně tmavý odstín pleti
+🤸🏾♀	žena dělající přemet stranou středně tmavý odstín pleti
+🤸🏾♂	muž dělající přemet stranou středně tmavý odstín pleti
 🤸🏿	osoba dělající přemet stranou tmavý odstín pleti
-🤸🏿‍♀	žena dělající přemet stranou tmavý odstín pleti
-🤸🏿‍♂	muž dělající přemet stranou tmavý odstín pleti
+🤸🏿♀	žena dělající přemet stranou tmavý odstín pleti
+🤸🏿♂	muž dělající přemet stranou tmavý odstín pleti
 🤹	žonglující osoba
-🤹‍♀	žonglérka
-🤹‍♂	žonglér
+🤹♀	žonglérka
+🤹♂	žonglér
 🤹🏻	žonglující osoba světlý odstín pleti
-🤹🏻‍♀	žonglérka světlý odstín pleti
-🤹🏻‍♂	žonglér světlý odstín pleti
+🤹🏻♀	žonglérka světlý odstín pleti
+🤹🏻♂	žonglér světlý odstín pleti
 🤹🏼	žonglující osoba středně světlý odstín pleti
-🤹🏼‍♀	žonglérka středně světlý odstín pleti
-🤹🏼‍♂	žonglér středně světlý odstín pleti
+🤹🏼♀	žonglérka středně světlý odstín pleti
+🤹🏼♂	žonglér středně světlý odstín pleti
 🤹🏽	žonglující osoba střední odstín pleti
-🤹🏽‍♀	žonglérka střední odstín pleti
-🤹🏽‍♂	žonglér střední odstín pleti
+🤹🏽♀	žonglérka střední odstín pleti
+🤹🏽♂	žonglér střední odstín pleti
 🤹🏾	žonglující osoba středně tmavý odstín pleti
-🤹🏾‍♀	žonglérka středně tmavý odstín pleti
-🤹🏾‍♂	žonglér středně tmavý odstín pleti
+🤹🏾♀	žonglérka středně tmavý odstín pleti
+🤹🏾♂	žonglér středně tmavý odstín pleti
 🤹🏿	žonglující osoba tmavý odstín pleti
-🤹🏿‍♀	žonglérka tmavý odstín pleti
-🤹🏿‍♂	žonglér tmavý odstín pleti
+🤹🏿♀	žonglérka tmavý odstín pleti
+🤹🏿♂	žonglér tmavý odstín pleti
 🤺	šermíř
 🤼	zápasící dvojice
-🤼‍♀	zápasící ženy
-🤼‍♂	zápasící muži
+🤼♀	zápasící ženy
+🤼♂	zápasící muži
 🤼🏻	zápasící dvojice světlý odstín pleti
-🤼🏻‍♀	zápasící ženy světlý odstín pleti
-🤼🏻‍♂	zápasící muži světlý odstín pleti
+🤼🏻♀	zápasící ženy světlý odstín pleti
+🤼🏻♂	zápasící muži světlý odstín pleti
 🤼🏼	zápasící dvojice středně světlý odstín pleti
-🤼🏼‍♀	zápasící ženy středně světlý odstín pleti
-🤼🏼‍♂	zápasící muži středně světlý odstín pleti
+🤼🏼♀	zápasící ženy středně světlý odstín pleti
+🤼🏼♂	zápasící muži středně světlý odstín pleti
 🤼🏽	zápasící dvojice střední odstín pleti
-🤼🏽‍♀	zápasící ženy střední odstín pleti
-🤼🏽‍♂	zápasící muži střední odstín pleti
+🤼🏽♀	zápasící ženy střední odstín pleti
+🤼🏽♂	zápasící muži střední odstín pleti
 🤼🏾	zápasící dvojice středně tmavý odstín pleti
-🤼🏾‍♀	zápasící ženy středně tmavý odstín pleti
-🤼🏾‍♂	zápasící muži středně tmavý odstín pleti
+🤼🏾♀	zápasící ženy středně tmavý odstín pleti
+🤼🏾♂	zápasící muži středně tmavý odstín pleti
 🤼🏿	zápasící dvojice tmavý odstín pleti
-🤼🏿‍♀	zápasící ženy tmavý odstín pleti
-🤼🏿‍♂	zápasící muži tmavý odstín pleti
+🤼🏿♀	zápasící ženy tmavý odstín pleti
+🤼🏿♂	zápasící muži tmavý odstín pleti
 🤽	osoba hrající vodní pólo
-🤽‍♀	hráčka vodního póla
-🤽‍♂	hráč vodního póla
+🤽♀	hráčka vodního póla
+🤽♂	hráč vodního póla
 🤽🏻	osoba hrající vodní pólo světlý odstín pleti
-🤽🏻‍♀	hráčka vodního póla světlý odstín pleti
-🤽🏻‍♂	hráč vodního póla světlý odstín pleti
+🤽🏻♀	hráčka vodního póla světlý odstín pleti
+🤽🏻♂	hráč vodního póla světlý odstín pleti
 🤽🏼	osoba hrající vodní pólo středně světlý odstín pleti
-🤽🏼‍♀	hráčka vodního póla středně světlý odstín pleti
-🤽🏼‍♂	hráč vodního póla středně světlý odstín pleti
+🤽🏼♀	hráčka vodního póla středně světlý odstín pleti
+🤽🏼♂	hráč vodního póla středně světlý odstín pleti
 🤽🏽	osoba hrající vodní pólo střední odstín pleti
-🤽🏽‍♀	hráčka vodního póla střední odstín pleti
-🤽🏽‍♂	hráč vodního póla střední odstín pleti
+🤽🏽♀	hráčka vodního póla střední odstín pleti
+🤽🏽♂	hráč vodního póla střední odstín pleti
 🤽🏾	osoba hrající vodní pólo středně tmavý odstín pleti
-🤽🏾‍♀	hráčka vodního póla středně tmavý odstín pleti
-🤽🏾‍♂	hráč vodního póla středně tmavý odstín pleti
+🤽🏾♀	hráčka vodního póla středně tmavý odstín pleti
+🤽🏾♂	hráč vodního póla středně tmavý odstín pleti
 🤽🏿	osoba hrající vodní pólo tmavý odstín pleti
-🤽🏿‍♀	hráčka vodního póla tmavý odstín pleti
-🤽🏿‍♂	hráč vodního póla tmavý odstín pleti
+🤽🏿♀	hráčka vodního póla tmavý odstín pleti
+🤽🏿♂	hráč vodního póla tmavý odstín pleti
 🤾	osoba hrající házenou
-🤾‍♀	házenkářka
-🤾‍♂	házenkář
+🤾♀	házenkářka
+🤾♂	házenkář
 🤾🏻	osoba hrající házenou světlý odstín pleti
-🤾🏻‍♀	házenkářka světlý odstín pleti
-🤾🏻‍♂	házenkář světlý odstín pleti
+🤾🏻♀	házenkářka světlý odstín pleti
+🤾🏻♂	házenkář světlý odstín pleti
 🤾🏼	osoba hrající házenou středně světlý odstín pleti
-🤾🏼‍♀	házenkářka středně světlý odstín pleti
-🤾🏼‍♂	házenkář středně světlý odstín pleti
+🤾🏼♀	házenkářka středně světlý odstín pleti
+🤾🏼♂	házenkář středně světlý odstín pleti
 🤾🏽	osoba hrající házenou střední odstín pleti
-🤾🏽‍♀	házenkářka střední odstín pleti
-🤾🏽‍♂	házenkář střední odstín pleti
+🤾🏽♀	házenkářka střední odstín pleti
+🤾🏽♂	házenkář střední odstín pleti
 🤾🏾	osoba hrající házenou středně tmavý odstín pleti
-🤾🏾‍♀	házenkářka středně tmavý odstín pleti
-🤾🏾‍♂	házenkář středně tmavý odstín pleti
+🤾🏾♀	házenkářka středně tmavý odstín pleti
+🤾🏾♂	házenkář středně tmavý odstín pleti
 🤾🏿	osoba hrající házenou tmavý odstín pleti
-🤾🏿‍♀	házenkářka tmavý odstín pleti
-🤾🏿‍♂	házenkář tmavý odstín pleti
+🤾🏿♀	házenkářka tmavý odstín pleti
+🤾🏿♂	házenkář tmavý odstín pleti
 🤿	potápěčská maska
 🥀	zvadlá květina
 🥁	buben
@@ -3365,41 +3365,41 @@ $textwords
 🦶🏿	chodidlo tmavý odstín pleti
 🦷	zub
 🦸	superhrdinská postava
-🦸‍♀	superhrdinka
-🦸‍♂	superhrdina
+🦸♀	superhrdinka
+🦸♂	superhrdina
 🦸🏻	superhrdinská postava světlý odstín pleti
-🦸🏻‍♀	superhrdinka světlý odstín pleti
-🦸🏻‍♂	superhrdina světlý odstín pleti
+🦸🏻♀	superhrdinka světlý odstín pleti
+🦸🏻♂	superhrdina světlý odstín pleti
 🦸🏼	superhrdinská postava středně světlý odstín pleti
-🦸🏼‍♀	superhrdinka středně světlý odstín pleti
-🦸🏼‍♂	superhrdina středně světlý odstín pleti
+🦸🏼♀	superhrdinka středně světlý odstín pleti
+🦸🏼♂	superhrdina středně světlý odstín pleti
 🦸🏽	superhrdinská postava střední odstín pleti
-🦸🏽‍♀	superhrdinka střední odstín pleti
-🦸🏽‍♂	superhrdina střední odstín pleti
+🦸🏽♀	superhrdinka střední odstín pleti
+🦸🏽♂	superhrdina střední odstín pleti
 🦸🏾	superhrdinská postava středně tmavý odstín pleti
-🦸🏾‍♀	superhrdinka středně tmavý odstín pleti
-🦸🏾‍♂	superhrdina středně tmavý odstín pleti
+🦸🏾♀	superhrdinka středně tmavý odstín pleti
+🦸🏾♂	superhrdina středně tmavý odstín pleti
 🦸🏿	superhrdinská postava tmavý odstín pleti
-🦸🏿‍♀	superhrdinka tmavý odstín pleti
-🦸🏿‍♂	superhrdina tmavý odstín pleti
+🦸🏿♀	superhrdinka tmavý odstín pleti
+🦸🏿♂	superhrdina tmavý odstín pleti
 🦹	superzločinec
-🦹‍♀	superpadouška
-🦹‍♂	superpadouch
+🦹♀	superpadouška
+🦹♂	superpadouch
 🦹🏻	superzločinec světlý odstín pleti
-🦹🏻‍♀	superpadouška světlý odstín pleti
-🦹🏻‍♂	superpadouch světlý odstín pleti
+🦹🏻♀	superpadouška světlý odstín pleti
+🦹🏻♂	superpadouch světlý odstín pleti
 🦹🏼	superzločinec středně světlý odstín pleti
-🦹🏼‍♀	superpadouška středně světlý odstín pleti
-🦹🏼‍♂	superpadouch středně světlý odstín pleti
+🦹🏼♀	superpadouška středně světlý odstín pleti
+🦹🏼♂	superpadouch středně světlý odstín pleti
 🦹🏽	superzločinec střední odstín pleti
-🦹🏽‍♀	superpadouška střední odstín pleti
-🦹🏽‍♂	superpadouch střední odstín pleti
+🦹🏽♀	superpadouška střední odstín pleti
+🦹🏽♂	superpadouch střední odstín pleti
 🦹🏾	superzločinec středně tmavý odstín pleti
-🦹🏾‍♀	superpadouška středně tmavý odstín pleti
-🦹🏾‍♂	superpadouch středně tmavý odstín pleti
+🦹🏾♀	superpadouška středně tmavý odstín pleti
+🦹🏾♂	superpadouch středně tmavý odstín pleti
 🦹🏿	superzločinec tmavý odstín pleti
-🦹🏿‍♀	superpadouška tmavý odstín pleti
-🦹🏿‍♂	superpadouch tmavý odstín pleti
+🦹🏿♀	superpadouška tmavý odstín pleti
+🦹🏿♂	superpadouch tmavý odstín pleti
 🦺	bezpečnostní vesta
 🦻	ucho s naslouchátkem
 🦻🏻	ucho s naslouchátkem světlý odstín pleti
@@ -3425,368 +3425,368 @@ $textwords
 🧋	bublinkový čaj
 🧌	troll
 🧍	stojící osoba
-🧍‍♀	stojící žena
-🧍‍♂	stojící muž
+🧍♀	stojící žena
+🧍♂	stojící muž
 🧍🏻	stojící osoba světlý odstín pleti
-🧍🏻‍♀	stojící žena světlý odstín pleti
-🧍🏻‍♂	stojící muž světlý odstín pleti
+🧍🏻♀	stojící žena světlý odstín pleti
+🧍🏻♂	stojící muž světlý odstín pleti
 🧍🏼	stojící osoba středně světlý odstín pleti
-🧍🏼‍♀	stojící žena středně světlý odstín pleti
-🧍🏼‍♂	stojící muž středně světlý odstín pleti
+🧍🏼♀	stojící žena středně světlý odstín pleti
+🧍🏼♂	stojící muž středně světlý odstín pleti
 🧍🏽	stojící osoba střední odstín pleti
-🧍🏽‍♀	stojící žena střední odstín pleti
-🧍🏽‍♂	stojící muž střední odstín pleti
+🧍🏽♀	stojící žena střední odstín pleti
+🧍🏽♂	stojící muž střední odstín pleti
 🧍🏾	stojící osoba středně tmavý odstín pleti
-🧍🏾‍♀	stojící žena středně tmavý odstín pleti
-🧍🏾‍♂	stojící muž středně tmavý odstín pleti
+🧍🏾♀	stojící žena středně tmavý odstín pleti
+🧍🏾♂	stojící muž středně tmavý odstín pleti
 🧍🏿	stojící osoba tmavý odstín pleti
-🧍🏿‍♀	stojící žena tmavý odstín pleti
-🧍🏿‍♂	stojící muž tmavý odstín pleti
+🧍🏿♀	stojící žena tmavý odstín pleti
+🧍🏿♂	stojící muž tmavý odstín pleti
 🧎	klečící osoba
-🧎‍➡	klečící osoba – směr doprava
-🧎‍♀	klečící žena
-🧎‍♀‍➡	klečící žena – směr doprava
-🧎‍♂	klečící muž
-🧎‍♂‍➡	klečící muž – směr doprava
+🧎➡	klečící osoba – směr doprava
+🧎♀	klečící žena
+🧎♀➡	klečící žena – směr doprava
+🧎♂	klečící muž
+🧎♂➡	klečící muž – směr doprava
 🧎🏻	klečící osoba světlý odstín pleti
-🧎🏻‍➡	klečící osoba světlý odstín pleti – směr doprava
-🧎🏻‍♀	klečící žena světlý odstín pleti
-🧎🏻‍♀‍➡	klečící žena světlý odstín pleti – směr doprava
-🧎🏻‍♂	klečící muž světlý odstín pleti
-🧎🏻‍♂‍➡	klečící muž světlý odstín pleti – směr doprava
+🧎🏻➡	klečící osoba světlý odstín pleti – směr doprava
+🧎🏻♀	klečící žena světlý odstín pleti
+🧎🏻♀➡	klečící žena světlý odstín pleti – směr doprava
+🧎🏻♂	klečící muž světlý odstín pleti
+🧎🏻♂➡	klečící muž světlý odstín pleti – směr doprava
 🧎🏼	klečící osoba středně světlý odstín pleti
-🧎🏼‍➡	klečící osoba středně světlý odstín pleti – směr doprava
-🧎🏼‍♀	klečící žena středně světlý odstín pleti
-🧎🏼‍♀‍➡	klečící žena středně světlý odstín pleti – směr doprava
-🧎🏼‍♂	klečící muž středně světlý odstín pleti
-🧎🏼‍♂‍➡	klečící muž středně světlý odstín pleti – směr doprava
+🧎🏼➡	klečící osoba středně světlý odstín pleti – směr doprava
+🧎🏼♀	klečící žena středně světlý odstín pleti
+🧎🏼♀➡	klečící žena středně světlý odstín pleti – směr doprava
+🧎🏼♂	klečící muž středně světlý odstín pleti
+🧎🏼♂➡	klečící muž středně světlý odstín pleti – směr doprava
 🧎🏽	klečící osoba střední odstín pleti
-🧎🏽‍➡	klečící osoba střední odstín pleti – směr doprava
-🧎🏽‍♀	klečící žena střední odstín pleti
-🧎🏽‍♀‍➡	klečící žena střední odstín pleti – směr doprava
-🧎🏽‍♂	klečící muž střední odstín pleti
-🧎🏽‍♂‍➡	klečící muž střední odstín pleti – směr doprava
+🧎🏽➡	klečící osoba střední odstín pleti – směr doprava
+🧎🏽♀	klečící žena střední odstín pleti
+🧎🏽♀➡	klečící žena střední odstín pleti – směr doprava
+🧎🏽♂	klečící muž střední odstín pleti
+🧎🏽♂➡	klečící muž střední odstín pleti – směr doprava
 🧎🏾	klečící osoba středně tmavý odstín pleti
-🧎🏾‍➡	klečící osoba středně tmavý odstín pleti – směr doprava
-🧎🏾‍♀	klečící žena středně tmavý odstín pleti
-🧎🏾‍♀‍➡	klečící žena středně tmavý odstín pleti – směr doprava
-🧎🏾‍♂	klečící muž středně tmavý odstín pleti
-🧎🏾‍♂‍➡	klečící muž středně tmavý odstín pleti – směr doprava
+🧎🏾➡	klečící osoba středně tmavý odstín pleti – směr doprava
+🧎🏾♀	klečící žena středně tmavý odstín pleti
+🧎🏾♀➡	klečící žena středně tmavý odstín pleti – směr doprava
+🧎🏾♂	klečící muž středně tmavý odstín pleti
+🧎🏾♂➡	klečící muž středně tmavý odstín pleti – směr doprava
 🧎🏿	klečící osoba tmavý odstín pleti
-🧎🏿‍➡	klečící osoba tmavý odstín pleti – směr doprava
-🧎🏿‍♀	klečící žena tmavý odstín pleti
-🧎🏿‍♀‍➡	klečící žena tmavý odstín pleti – směr doprava
-🧎🏿‍♂	klečící muž tmavý odstín pleti
-🧎🏿‍♂‍➡	klečící muž tmavý odstín pleti – směr doprava
+🧎🏿➡	klečící osoba tmavý odstín pleti – směr doprava
+🧎🏿♀	klečící žena tmavý odstín pleti
+🧎🏿♀➡	klečící žena tmavý odstín pleti – směr doprava
+🧎🏿♂	klečící muž tmavý odstín pleti
+🧎🏿♂➡	klečící muž tmavý odstín pleti – směr doprava
 🧏	hluchá osoba
-🧏‍♀	hluchá žena
-🧏‍♂	hluchý muž
+🧏♀	hluchá žena
+🧏♂	hluchý muž
 🧏🏻	hluchá osoba světlý odstín pleti
-🧏🏻‍♀	hluchá žena světlý odstín pleti
-🧏🏻‍♂	hluchý muž světlý odstín pleti
+🧏🏻♀	hluchá žena světlý odstín pleti
+🧏🏻♂	hluchý muž světlý odstín pleti
 🧏🏼	hluchá osoba středně světlý odstín pleti
-🧏🏼‍♀	hluchá žena středně světlý odstín pleti
-🧏🏼‍♂	hluchý muž středně světlý odstín pleti
+🧏🏼♀	hluchá žena středně světlý odstín pleti
+🧏🏼♂	hluchý muž středně světlý odstín pleti
 🧏🏽	hluchá osoba střední odstín pleti
-🧏🏽‍♀	hluchá žena střední odstín pleti
-🧏🏽‍♂	hluchý muž střední odstín pleti
+🧏🏽♀	hluchá žena střední odstín pleti
+🧏🏽♂	hluchý muž střední odstín pleti
 🧏🏾	hluchá osoba středně tmavý odstín pleti
-🧏🏾‍♀	hluchá žena středně tmavý odstín pleti
-🧏🏾‍♂	hluchý muž středně tmavý odstín pleti
+🧏🏾♀	hluchá žena středně tmavý odstín pleti
+🧏🏾♂	hluchý muž středně tmavý odstín pleti
 🧏🏿	hluchá osoba tmavý odstín pleti
-🧏🏿‍♀	hluchá žena tmavý odstín pleti
-🧏🏿‍♂	hluchý muž tmavý odstín pleti
+🧏🏿♀	hluchá žena tmavý odstín pleti
+🧏🏿♂	hluchý muž tmavý odstín pleti
 🧐	obličej s brýlovým monoklem
 🧑	dospělý člověk
-🧑‍✈	pilot/pilotka
-🧑‍⚕	zdravotník/zdravotnice
-🧑‍⚖	soudce/soudkyně
-🧑‍🌾	farmář/farmářka
-🧑‍🍳	kuchař/kuchařka
-🧑‍🍼	osoba krmící dítě z lahve
-🧑‍🎄	Santa
-🧑‍🎓	studující
-🧑‍🎤	zpěvák/zpěvačka
-🧑‍🎨	malíř/malířka
-🧑‍🏫	vyučující
-🧑‍🏭	osoba pracující v továrně
+🧑✈	pilot/pilotka
+🧑⚕	zdravotník/zdravotnice
+🧑⚖	soudce/soudkyně
+🧑🌾	farmář/farmářka
+🧑🍳	kuchař/kuchařka
+🧑🍼	osoba krmící dítě z lahve
+🧑🎄	Santa
+🧑🎓	studující
+🧑🎤	zpěvák/zpěvačka
+🧑🎨	malíř/malířka
+🧑🏫	vyučující
+🧑🏭	osoba pracující v továrně
 🧑🏻	dospělý člověk světlý odstín pleti
-🧑🏻‍✈	pilot/pilotka světlý odstín pleti
-🧑🏻‍❤‍💋‍🧑🏼	polibek dospělý člověk dospělý člověk světlý odstín pleti a středně světlý odstín pleti
-🧑🏻‍❤‍💋‍🧑🏽	polibek dospělý člověk dospělý člověk světlý odstín pleti a střední odstín pleti
-🧑🏻‍❤‍💋‍🧑🏾	polibek dospělý člověk dospělý člověk světlý odstín pleti a středně tmavý odstín pleti
-🧑🏻‍❤‍💋‍🧑🏿	polibek dospělý člověk dospělý člověk světlý odstín pleti a tmavý odstín pleti
-🧑🏻‍❤‍🧑🏼	pár se srdcem dospělý člověk dospělý člověk světlý odstín pleti a středně světlý odstín pleti
-🧑🏻‍❤‍🧑🏽	pár se srdcem dospělý člověk dospělý člověk světlý odstín pleti a střední odstín pleti
-🧑🏻‍❤‍🧑🏾	pár se srdcem dospělý člověk dospělý člověk světlý odstín pleti a středně tmavý odstín pleti
-🧑🏻‍❤‍🧑🏿	pár se srdcem dospělý člověk dospělý člověk světlý odstín pleti a tmavý odstín pleti
-🧑🏻‍⚕	zdravotník/zdravotnice světlý odstín pleti
-🧑🏻‍⚖	soudce/soudkyně světlý odstín pleti
-🧑🏻‍🌾	farmář/farmářka světlý odstín pleti
-🧑🏻‍🍳	kuchař/kuchařka světlý odstín pleti
-🧑🏻‍🍼	osoba krmící dítě z lahve světlý odstín pleti
-🧑🏻‍🎄	Santa světlý odstín pleti
-🧑🏻‍🎓	studující světlý odstín pleti
-🧑🏻‍🎤	zpěvák/zpěvačka světlý odstín pleti
-🧑🏻‍🎨	malíř/malířka světlý odstín pleti
-🧑🏻‍🏫	vyučující světlý odstín pleti
-🧑🏻‍🏭	osoba pracující v továrně světlý odstín pleti
-🧑🏻‍🐰‍🧑🏼	osoby se zaječími oušky světlý odstín pleti středně světlý odstín pleti
-🧑🏻‍🐰‍🧑🏽	osoby se zaječími oušky světlý odstín pleti střední odstín pleti
-🧑🏻‍🐰‍🧑🏾	osoby se zaječími oušky světlý odstín pleti středně tmavý odstín pleti
-🧑🏻‍🐰‍🧑🏿	osoby se zaječími oušky světlý odstín pleti tmavý odstín pleti
-🧑🏻‍💻	programátor/programátorka světlý odstín pleti
-🧑🏻‍💼	manažer/manažerka světlý odstín pleti
-🧑🏻‍🔧	mechanik/mechanička světlý odstín pleti
-🧑🏻‍🔬	vědec/vědkyně světlý odstín pleti
-🧑🏻‍🚀	kosmonaut/kosmonautka světlý odstín pleti
-🧑🏻‍🚒	hasič/hasička světlý odstín pleti
-🧑🏻‍🤝‍🧑🏻	dva lidé držící se za ruce světlý odstín pleti
-🧑🏻‍🤝‍🧑🏼	dva lidé držící se za ruce světlý odstín pleti středně světlý odstín pleti
-🧑🏻‍🤝‍🧑🏽	dva lidé držící se za ruce světlý odstín pleti střední odstín pleti
-🧑🏻‍🤝‍🧑🏾	dva lidé držící se za ruce světlý odstín pleti středně tmavý odstín pleti
-🧑🏻‍🤝‍🧑🏿	dva lidé držící se za ruce světlý odstín pleti tmavý odstín pleti
-🧑🏻‍🦯	člověk se slepeckou holí světlý odstín pleti
-🧑🏻‍🦯‍➡	člověk se slepeckou holí světlý odstín pleti – směr doprava
-🧑🏻‍🦰	dospělý člověk světlý odstín pleti zrzavé vlasy
-🧑🏻‍🦱	dospělý člověk světlý odstín pleti kudrnaté vlasy
-🧑🏻‍🦲	dospělý člověk světlý odstín pleti bez vlasů
-🧑🏻‍🦳	dospělý člověk světlý odstín pleti bílé vlasy
-🧑🏻‍🦼	člověk na elektrickém invalidním vozíku světlý odstín pleti
-🧑🏻‍🦼‍➡	člověk na elektrickém invalidním vozíku světlý odstín pleti – směr doprava
-🧑🏻‍🦽	člověk na mechanickém invalidním vozíku světlý odstín pleti
-🧑🏻‍🦽‍➡	člověk na mechanickém invalidním vozíku světlý odstín pleti – směr doprava
-🧑🏻‍🩰	baletní tanečník světlý odstín pleti
-🧑🏻‍🫯‍🧑🏼	zápasící dvojice světlý odstín pleti středně světlý odstín pleti
-🧑🏻‍🫯‍🧑🏽	zápasící dvojice světlý odstín pleti střední odstín pleti
-🧑🏻‍🫯‍🧑🏾	zápasící dvojice světlý odstín pleti středně tmavý odstín pleti
-🧑🏻‍🫯‍🧑🏿	zápasící dvojice světlý odstín pleti tmavý odstín pleti
+🧑🏻✈	pilot/pilotka světlý odstín pleti
+🧑🏻❤💋🧑🏼	polibek dospělý člověk dospělý člověk světlý odstín pleti a středně světlý odstín pleti
+🧑🏻❤💋🧑🏽	polibek dospělý člověk dospělý člověk světlý odstín pleti a střední odstín pleti
+🧑🏻❤💋🧑🏾	polibek dospělý člověk dospělý člověk světlý odstín pleti a středně tmavý odstín pleti
+🧑🏻❤💋🧑🏿	polibek dospělý člověk dospělý člověk světlý odstín pleti a tmavý odstín pleti
+🧑🏻❤🧑🏼	pár se srdcem dospělý člověk dospělý člověk světlý odstín pleti a středně světlý odstín pleti
+🧑🏻❤🧑🏽	pár se srdcem dospělý člověk dospělý člověk světlý odstín pleti a střední odstín pleti
+🧑🏻❤🧑🏾	pár se srdcem dospělý člověk dospělý člověk světlý odstín pleti a středně tmavý odstín pleti
+🧑🏻❤🧑🏿	pár se srdcem dospělý člověk dospělý člověk světlý odstín pleti a tmavý odstín pleti
+🧑🏻⚕	zdravotník/zdravotnice světlý odstín pleti
+🧑🏻⚖	soudce/soudkyně světlý odstín pleti
+🧑🏻🌾	farmář/farmářka světlý odstín pleti
+🧑🏻🍳	kuchař/kuchařka světlý odstín pleti
+🧑🏻🍼	osoba krmící dítě z lahve světlý odstín pleti
+🧑🏻🎄	Santa světlý odstín pleti
+🧑🏻🎓	studující světlý odstín pleti
+🧑🏻🎤	zpěvák/zpěvačka světlý odstín pleti
+🧑🏻🎨	malíř/malířka světlý odstín pleti
+🧑🏻🏫	vyučující světlý odstín pleti
+🧑🏻🏭	osoba pracující v továrně světlý odstín pleti
+🧑🏻🐰🧑🏼	osoby se zaječími oušky světlý odstín pleti středně světlý odstín pleti
+🧑🏻🐰🧑🏽	osoby se zaječími oušky světlý odstín pleti střední odstín pleti
+🧑🏻🐰🧑🏾	osoby se zaječími oušky světlý odstín pleti středně tmavý odstín pleti
+🧑🏻🐰🧑🏿	osoby se zaječími oušky světlý odstín pleti tmavý odstín pleti
+🧑🏻💻	programátor/programátorka světlý odstín pleti
+🧑🏻💼	manažer/manažerka světlý odstín pleti
+🧑🏻🔧	mechanik/mechanička světlý odstín pleti
+🧑🏻🔬	vědec/vědkyně světlý odstín pleti
+🧑🏻🚀	kosmonaut/kosmonautka světlý odstín pleti
+🧑🏻🚒	hasič/hasička světlý odstín pleti
+🧑🏻🤝🧑🏻	dva lidé držící se za ruce světlý odstín pleti
+🧑🏻🤝🧑🏼	dva lidé držící se za ruce světlý odstín pleti středně světlý odstín pleti
+🧑🏻🤝🧑🏽	dva lidé držící se za ruce světlý odstín pleti střední odstín pleti
+🧑🏻🤝🧑🏾	dva lidé držící se za ruce světlý odstín pleti středně tmavý odstín pleti
+🧑🏻🤝🧑🏿	dva lidé držící se za ruce světlý odstín pleti tmavý odstín pleti
+🧑🏻🦯	člověk se slepeckou holí světlý odstín pleti
+🧑🏻🦯➡	člověk se slepeckou holí světlý odstín pleti – směr doprava
+🧑🏻🦰	dospělý člověk světlý odstín pleti zrzavé vlasy
+🧑🏻🦱	dospělý člověk světlý odstín pleti kudrnaté vlasy
+🧑🏻🦲	dospělý člověk světlý odstín pleti bez vlasů
+🧑🏻🦳	dospělý člověk světlý odstín pleti bílé vlasy
+🧑🏻🦼	člověk na elektrickém invalidním vozíku světlý odstín pleti
+🧑🏻🦼➡	člověk na elektrickém invalidním vozíku světlý odstín pleti – směr doprava
+🧑🏻🦽	člověk na mechanickém invalidním vozíku světlý odstín pleti
+🧑🏻🦽➡	člověk na mechanickém invalidním vozíku světlý odstín pleti – směr doprava
+🧑🏻🩰	baletní tanečník světlý odstín pleti
+🧑🏻🫯🧑🏼	zápasící dvojice světlý odstín pleti středně světlý odstín pleti
+🧑🏻🫯🧑🏽	zápasící dvojice světlý odstín pleti střední odstín pleti
+🧑🏻🫯🧑🏾	zápasící dvojice světlý odstín pleti středně tmavý odstín pleti
+🧑🏻🫯🧑🏿	zápasící dvojice světlý odstín pleti tmavý odstín pleti
 🧑🏼	dospělý člověk středně světlý odstín pleti
-🧑🏼‍✈	pilot/pilotka středně světlý odstín pleti
-🧑🏼‍❤‍💋‍🧑🏻	polibek dospělý člověk dospělý člověk středně světlý odstín pleti a světlý odstín pleti
-🧑🏼‍❤‍💋‍🧑🏽	polibek dospělý člověk dospělý člověk středně světlý odstín pleti a střední odstín pleti
-🧑🏼‍❤‍💋‍🧑🏾	polibek dospělý člověk dospělý člověk středně světlý odstín pleti a středně tmavý odstín pleti
-🧑🏼‍❤‍💋‍🧑🏿	polibek dospělý člověk dospělý člověk středně světlý odstín pleti a tmavý odstín pleti
-🧑🏼‍❤‍🧑🏻	pár se srdcem dospělý člověk dospělý člověk středně světlý odstín pleti a světlý odstín pleti
-🧑🏼‍❤‍🧑🏽	pár se srdcem dospělý člověk dospělý člověk středně světlý odstín pleti a střední odstín pleti
-🧑🏼‍❤‍🧑🏾	pár se srdcem dospělý člověk dospělý člověk středně světlý odstín pleti a středně tmavý odstín pleti
-🧑🏼‍❤‍🧑🏿	pár se srdcem dospělý člověk dospělý člověk středně světlý odstín pleti a tmavý odstín pleti
-🧑🏼‍⚕	zdravotník/zdravotnice středně světlý odstín pleti
-🧑🏼‍⚖	soudce/soudkyně středně světlý odstín pleti
-🧑🏼‍🌾	farmář/farmářka středně světlý odstín pleti
-🧑🏼‍🍳	kuchař/kuchařka středně světlý odstín pleti
-🧑🏼‍🍼	osoba krmící dítě z lahve středně světlý odstín pleti
-🧑🏼‍🎄	Santa středně světlý odstín pleti
-🧑🏼‍🎓	studující středně světlý odstín pleti
-🧑🏼‍🎤	zpěvák/zpěvačka středně světlý odstín pleti
-🧑🏼‍🎨	malíř/malířka středně světlý odstín pleti
-🧑🏼‍🏫	vyučující středně světlý odstín pleti
-🧑🏼‍🏭	osoba pracující v továrně středně světlý odstín pleti
-🧑🏼‍🐰‍🧑🏻	osoby se zaječími oušky středně světlý odstín pleti světlý odstín pleti
-🧑🏼‍🐰‍🧑🏽	osoby se zaječími oušky středně světlý odstín pleti střední odstín pleti
-🧑🏼‍🐰‍🧑🏾	osoby se zaječími oušky středně světlý odstín pleti středně tmavý odstín pleti
-🧑🏼‍🐰‍🧑🏿	osoby se zaječími oušky středně světlý odstín pleti tmavý odstín pleti
-🧑🏼‍💻	programátor/programátorka středně světlý odstín pleti
-🧑🏼‍💼	manažer/manažerka středně světlý odstín pleti
-🧑🏼‍🔧	mechanik/mechanička středně světlý odstín pleti
-🧑🏼‍🔬	vědec/vědkyně středně světlý odstín pleti
-🧑🏼‍🚀	kosmonaut/kosmonautka středně světlý odstín pleti
-🧑🏼‍🚒	hasič/hasička středně světlý odstín pleti
-🧑🏼‍🤝‍🧑🏻	dva lidé držící se za ruce středně světlý odstín pleti světlý odstín pleti
-🧑🏼‍🤝‍🧑🏼	dva lidé držící se za ruce středně světlý odstín pleti
-🧑🏼‍🤝‍🧑🏽	dva lidé držící se za ruce středně světlý odstín pleti střední odstín pleti
-🧑🏼‍🤝‍🧑🏾	dva lidé držící se za ruce středně světlý odstín pleti středně tmavý odstín pleti
-🧑🏼‍🤝‍🧑🏿	dva lidé držící se za ruce středně světlý odstín pleti tmavý odstín pleti
-🧑🏼‍🦯	člověk se slepeckou holí středně světlý odstín pleti
-🧑🏼‍🦯‍➡	člověk se slepeckou holí středně světlý odstín pleti – směr doprava
-🧑🏼‍🦰	dospělý člověk středně světlý odstín pleti zrzavé vlasy
-🧑🏼‍🦱	dospělý člověk středně světlý odstín pleti kudrnaté vlasy
-🧑🏼‍🦲	dospělý člověk středně světlý odstín pleti bez vlasů
-🧑🏼‍🦳	dospělý člověk středně světlý odstín pleti bílé vlasy
-🧑🏼‍🦼	člověk na elektrickém invalidním vozíku středně světlý odstín pleti
-🧑🏼‍🦼‍➡	člověk na elektrickém invalidním vozíku středně světlý odstín pleti – směr doprava
-🧑🏼‍🦽	člověk na mechanickém invalidním vozíku středně světlý odstín pleti
-🧑🏼‍🦽‍➡	člověk na mechanickém invalidním vozíku středně světlý odstín pleti – směr doprava
-🧑🏼‍🩰	baletní tanečník středně světlý odstín pleti
-🧑🏼‍🫯‍🧑🏻	zápasící dvojice středně světlý odstín pleti světlý odstín pleti
-🧑🏼‍🫯‍🧑🏽	zápasící dvojice středně světlý odstín pleti střední odstín pleti
-🧑🏼‍🫯‍🧑🏾	zápasící dvojice středně světlý odstín pleti středně tmavý odstín pleti
-🧑🏼‍🫯‍🧑🏿	zápasící dvojice středně světlý odstín pleti tmavý odstín pleti
+🧑🏼✈	pilot/pilotka středně světlý odstín pleti
+🧑🏼❤💋🧑🏻	polibek dospělý člověk dospělý člověk středně světlý odstín pleti a světlý odstín pleti
+🧑🏼❤💋🧑🏽	polibek dospělý člověk dospělý člověk středně světlý odstín pleti a střední odstín pleti
+🧑🏼❤💋🧑🏾	polibek dospělý člověk dospělý člověk středně světlý odstín pleti a středně tmavý odstín pleti
+🧑🏼❤💋🧑🏿	polibek dospělý člověk dospělý člověk středně světlý odstín pleti a tmavý odstín pleti
+🧑🏼❤🧑🏻	pár se srdcem dospělý člověk dospělý člověk středně světlý odstín pleti a světlý odstín pleti
+🧑🏼❤🧑🏽	pár se srdcem dospělý člověk dospělý člověk středně světlý odstín pleti a střední odstín pleti
+🧑🏼❤🧑🏾	pár se srdcem dospělý člověk dospělý člověk středně světlý odstín pleti a středně tmavý odstín pleti
+🧑🏼❤🧑🏿	pár se srdcem dospělý člověk dospělý člověk středně světlý odstín pleti a tmavý odstín pleti
+🧑🏼⚕	zdravotník/zdravotnice středně světlý odstín pleti
+🧑🏼⚖	soudce/soudkyně středně světlý odstín pleti
+🧑🏼🌾	farmář/farmářka středně světlý odstín pleti
+🧑🏼🍳	kuchař/kuchařka středně světlý odstín pleti
+🧑🏼🍼	osoba krmící dítě z lahve středně světlý odstín pleti
+🧑🏼🎄	Santa středně světlý odstín pleti
+🧑🏼🎓	studující středně světlý odstín pleti
+🧑🏼🎤	zpěvák/zpěvačka středně světlý odstín pleti
+🧑🏼🎨	malíř/malířka středně světlý odstín pleti
+🧑🏼🏫	vyučující středně světlý odstín pleti
+🧑🏼🏭	osoba pracující v továrně středně světlý odstín pleti
+🧑🏼🐰🧑🏻	osoby se zaječími oušky středně světlý odstín pleti světlý odstín pleti
+🧑🏼🐰🧑🏽	osoby se zaječími oušky středně světlý odstín pleti střední odstín pleti
+🧑🏼🐰🧑🏾	osoby se zaječími oušky středně světlý odstín pleti středně tmavý odstín pleti
+🧑🏼🐰🧑🏿	osoby se zaječími oušky středně světlý odstín pleti tmavý odstín pleti
+🧑🏼💻	programátor/programátorka středně světlý odstín pleti
+🧑🏼💼	manažer/manažerka středně světlý odstín pleti
+🧑🏼🔧	mechanik/mechanička středně světlý odstín pleti
+🧑🏼🔬	vědec/vědkyně středně světlý odstín pleti
+🧑🏼🚀	kosmonaut/kosmonautka středně světlý odstín pleti
+🧑🏼🚒	hasič/hasička středně světlý odstín pleti
+🧑🏼🤝🧑🏻	dva lidé držící se za ruce středně světlý odstín pleti světlý odstín pleti
+🧑🏼🤝🧑🏼	dva lidé držící se za ruce středně světlý odstín pleti
+🧑🏼🤝🧑🏽	dva lidé držící se za ruce středně světlý odstín pleti střední odstín pleti
+🧑🏼🤝🧑🏾	dva lidé držící se za ruce středně světlý odstín pleti středně tmavý odstín pleti
+🧑🏼🤝🧑🏿	dva lidé držící se za ruce středně světlý odstín pleti tmavý odstín pleti
+🧑🏼🦯	člověk se slepeckou holí středně světlý odstín pleti
+🧑🏼🦯➡	člověk se slepeckou holí středně světlý odstín pleti – směr doprava
+🧑🏼🦰	dospělý člověk středně světlý odstín pleti zrzavé vlasy
+🧑🏼🦱	dospělý člověk středně světlý odstín pleti kudrnaté vlasy
+🧑🏼🦲	dospělý člověk středně světlý odstín pleti bez vlasů
+🧑🏼🦳	dospělý člověk středně světlý odstín pleti bílé vlasy
+🧑🏼🦼	člověk na elektrickém invalidním vozíku středně světlý odstín pleti
+🧑🏼🦼➡	člověk na elektrickém invalidním vozíku středně světlý odstín pleti – směr doprava
+🧑🏼🦽	člověk na mechanickém invalidním vozíku středně světlý odstín pleti
+🧑🏼🦽➡	člověk na mechanickém invalidním vozíku středně světlý odstín pleti – směr doprava
+🧑🏼🩰	baletní tanečník středně světlý odstín pleti
+🧑🏼🫯🧑🏻	zápasící dvojice středně světlý odstín pleti světlý odstín pleti
+🧑🏼🫯🧑🏽	zápasící dvojice středně světlý odstín pleti střední odstín pleti
+🧑🏼🫯🧑🏾	zápasící dvojice středně světlý odstín pleti středně tmavý odstín pleti
+🧑🏼🫯🧑🏿	zápasící dvojice středně světlý odstín pleti tmavý odstín pleti
 🧑🏽	dospělý člověk střední odstín pleti
-🧑🏽‍✈	pilot/pilotka střední odstín pleti
-🧑🏽‍❤‍💋‍🧑🏻	polibek dospělý člověk dospělý člověk střední odstín pleti a světlý odstín pleti
-🧑🏽‍❤‍💋‍🧑🏼	polibek dospělý člověk dospělý člověk střední odstín pleti a středně světlý odstín pleti
-🧑🏽‍❤‍💋‍🧑🏾	polibek dospělý člověk dospělý člověk střední odstín pleti a středně tmavý odstín pleti
-🧑🏽‍❤‍💋‍🧑🏿	polibek dospělý člověk dospělý člověk střední odstín pleti a tmavý odstín pleti
-🧑🏽‍❤‍🧑🏻	pár se srdcem dospělý člověk dospělý člověk střední odstín pleti a světlý odstín pleti
-🧑🏽‍❤‍🧑🏼	pár se srdcem dospělý člověk dospělý člověk střední odstín pleti a středně světlý odstín pleti
-🧑🏽‍❤‍🧑🏾	pár se srdcem dospělý člověk dospělý člověk střední odstín pleti a středně tmavý odstín pleti
-🧑🏽‍❤‍🧑🏿	pár se srdcem dospělý člověk dospělý člověk střední odstín pleti a tmavý odstín pleti
-🧑🏽‍⚕	zdravotník/zdravotnice střední odstín pleti
-🧑🏽‍⚖	soudce/soudkyně střední odstín pleti
-🧑🏽‍🌾	farmář/farmářka střední odstín pleti
-🧑🏽‍🍳	kuchař/kuchařka střední odstín pleti
-🧑🏽‍🍼	osoba krmící dítě z lahve střední odstín pleti
-🧑🏽‍🎄	Santa střední odstín pleti
-🧑🏽‍🎓	studující střední odstín pleti
-🧑🏽‍🎤	zpěvák/zpěvačka střední odstín pleti
-🧑🏽‍🎨	malíř/malířka střední odstín pleti
-🧑🏽‍🏫	vyučující střední odstín pleti
-🧑🏽‍🏭	osoba pracující v továrně střední odstín pleti
-🧑🏽‍🐰‍🧑🏻	osoby se zaječími oušky střední odstín pleti světlý odstín pleti
-🧑🏽‍🐰‍🧑🏼	osoby se zaječími oušky střední odstín pleti středně světlý odstín pleti
-🧑🏽‍🐰‍🧑🏾	osoby se zaječími oušky střední odstín pleti středně tmavý odstín pleti
-🧑🏽‍🐰‍🧑🏿	osoby se zaječími oušky střední odstín pleti tmavý odstín pleti
-🧑🏽‍💻	programátor/programátorka střední odstín pleti
-🧑🏽‍💼	manažer/manažerka střední odstín pleti
-🧑🏽‍🔧	mechanik/mechanička střední odstín pleti
-🧑🏽‍🔬	vědec/vědkyně střední odstín pleti
-🧑🏽‍🚀	kosmonaut/kosmonautka střední odstín pleti
-🧑🏽‍🚒	hasič/hasička střední odstín pleti
-🧑🏽‍🤝‍🧑🏻	dva lidé držící se za ruce střední odstín pleti světlý odstín pleti
-🧑🏽‍🤝‍🧑🏼	dva lidé držící se za ruce střední odstín pleti středně světlý odstín pleti
-🧑🏽‍🤝‍🧑🏽	dva lidé držící se za ruce střední odstín pleti
-🧑🏽‍🤝‍🧑🏾	dva lidé držící se za ruce střední odstín pleti středně tmavý odstín pleti
-🧑🏽‍🤝‍🧑🏿	dva lidé držící se za ruce střední odstín pleti tmavý odstín pleti
-🧑🏽‍🦯	člověk se slepeckou holí střední odstín pleti
-🧑🏽‍🦯‍➡	člověk se slepeckou holí střední odstín pleti – směr doprava
-🧑🏽‍🦰	dospělý člověk střední odstín pleti zrzavé vlasy
-🧑🏽‍🦱	dospělý člověk střední odstín pleti kudrnaté vlasy
-🧑🏽‍🦲	dospělý člověk střední odstín pleti bez vlasů
-🧑🏽‍🦳	dospělý člověk střední odstín pleti bílé vlasy
-🧑🏽‍🦼	člověk na elektrickém invalidním vozíku střední odstín pleti
-🧑🏽‍🦼‍➡	člověk na elektrickém invalidním vozíku střední odstín pleti – směr doprava
-🧑🏽‍🦽	člověk na mechanickém invalidním vozíku střední odstín pleti
-🧑🏽‍🦽‍➡	člověk na mechanickém invalidním vozíku střední odstín pleti – směr doprava
-🧑🏽‍🩰	baletní tanečník střední odstín pleti
-🧑🏽‍🫯‍🧑🏻	zápasící dvojice střední odstín pleti světlý odstín pleti
-🧑🏽‍🫯‍🧑🏼	zápasící dvojice střední odstín pleti středně světlý odstín pleti
-🧑🏽‍🫯‍🧑🏾	zápasící dvojice střední odstín pleti středně tmavý odstín pleti
-🧑🏽‍🫯‍🧑🏿	zápasící dvojice střední odstín pleti tmavý odstín pleti
+🧑🏽✈	pilot/pilotka střední odstín pleti
+🧑🏽❤💋🧑🏻	polibek dospělý člověk dospělý člověk střední odstín pleti a světlý odstín pleti
+🧑🏽❤💋🧑🏼	polibek dospělý člověk dospělý člověk střední odstín pleti a středně světlý odstín pleti
+🧑🏽❤💋🧑🏾	polibek dospělý člověk dospělý člověk střední odstín pleti a středně tmavý odstín pleti
+🧑🏽❤💋🧑🏿	polibek dospělý člověk dospělý člověk střední odstín pleti a tmavý odstín pleti
+🧑🏽❤🧑🏻	pár se srdcem dospělý člověk dospělý člověk střední odstín pleti a světlý odstín pleti
+🧑🏽❤🧑🏼	pár se srdcem dospělý člověk dospělý člověk střední odstín pleti a středně světlý odstín pleti
+🧑🏽❤🧑🏾	pár se srdcem dospělý člověk dospělý člověk střední odstín pleti a středně tmavý odstín pleti
+🧑🏽❤🧑🏿	pár se srdcem dospělý člověk dospělý člověk střední odstín pleti a tmavý odstín pleti
+🧑🏽⚕	zdravotník/zdravotnice střední odstín pleti
+🧑🏽⚖	soudce/soudkyně střední odstín pleti
+🧑🏽🌾	farmář/farmářka střední odstín pleti
+🧑🏽🍳	kuchař/kuchařka střední odstín pleti
+🧑🏽🍼	osoba krmící dítě z lahve střední odstín pleti
+🧑🏽🎄	Santa střední odstín pleti
+🧑🏽🎓	studující střední odstín pleti
+🧑🏽🎤	zpěvák/zpěvačka střední odstín pleti
+🧑🏽🎨	malíř/malířka střední odstín pleti
+🧑🏽🏫	vyučující střední odstín pleti
+🧑🏽🏭	osoba pracující v továrně střední odstín pleti
+🧑🏽🐰🧑🏻	osoby se zaječími oušky střední odstín pleti světlý odstín pleti
+🧑🏽🐰🧑🏼	osoby se zaječími oušky střední odstín pleti středně světlý odstín pleti
+🧑🏽🐰🧑🏾	osoby se zaječími oušky střední odstín pleti středně tmavý odstín pleti
+🧑🏽🐰🧑🏿	osoby se zaječími oušky střední odstín pleti tmavý odstín pleti
+🧑🏽💻	programátor/programátorka střední odstín pleti
+🧑🏽💼	manažer/manažerka střední odstín pleti
+🧑🏽🔧	mechanik/mechanička střední odstín pleti
+🧑🏽🔬	vědec/vědkyně střední odstín pleti
+🧑🏽🚀	kosmonaut/kosmonautka střední odstín pleti
+🧑🏽🚒	hasič/hasička střední odstín pleti
+🧑🏽🤝🧑🏻	dva lidé držící se za ruce střední odstín pleti světlý odstín pleti
+🧑🏽🤝🧑🏼	dva lidé držící se za ruce střední odstín pleti středně světlý odstín pleti
+🧑🏽🤝🧑🏽	dva lidé držící se za ruce střední odstín pleti
+🧑🏽🤝🧑🏾	dva lidé držící se za ruce střední odstín pleti středně tmavý odstín pleti
+🧑🏽🤝🧑🏿	dva lidé držící se za ruce střední odstín pleti tmavý odstín pleti
+🧑🏽🦯	člověk se slepeckou holí střední odstín pleti
+🧑🏽🦯➡	člověk se slepeckou holí střední odstín pleti – směr doprava
+🧑🏽🦰	dospělý člověk střední odstín pleti zrzavé vlasy
+🧑🏽🦱	dospělý člověk střední odstín pleti kudrnaté vlasy
+🧑🏽🦲	dospělý člověk střední odstín pleti bez vlasů
+🧑🏽🦳	dospělý člověk střední odstín pleti bílé vlasy
+🧑🏽🦼	člověk na elektrickém invalidním vozíku střední odstín pleti
+🧑🏽🦼➡	člověk na elektrickém invalidním vozíku střední odstín pleti – směr doprava
+🧑🏽🦽	člověk na mechanickém invalidním vozíku střední odstín pleti
+🧑🏽🦽➡	člověk na mechanickém invalidním vozíku střední odstín pleti – směr doprava
+🧑🏽🩰	baletní tanečník střední odstín pleti
+🧑🏽🫯🧑🏻	zápasící dvojice střední odstín pleti světlý odstín pleti
+🧑🏽🫯🧑🏼	zápasící dvojice střední odstín pleti středně světlý odstín pleti
+🧑🏽🫯🧑🏾	zápasící dvojice střední odstín pleti středně tmavý odstín pleti
+🧑🏽🫯🧑🏿	zápasící dvojice střední odstín pleti tmavý odstín pleti
 🧑🏾	dospělý člověk středně tmavý odstín pleti
-🧑🏾‍✈	pilot/pilotka středně tmavý odstín pleti
-🧑🏾‍❤‍💋‍🧑🏻	polibek dospělý člověk dospělý člověk středně tmavý odstín pleti a světlý odstín pleti
-🧑🏾‍❤‍💋‍🧑🏼	polibek dospělý člověk dospělý člověk středně tmavý odstín pleti a středně světlý odstín pleti
-🧑🏾‍❤‍💋‍🧑🏽	polibek dospělý člověk dospělý člověk středně tmavý odstín pleti a střední odstín pleti
-🧑🏾‍❤‍💋‍🧑🏿	polibek dospělý člověk dospělý člověk středně tmavý odstín pleti a tmavý odstín pleti
-🧑🏾‍❤‍🧑🏻	pár se srdcem dospělý člověk dospělý člověk středně tmavý odstín pleti a světlý odstín pleti
-🧑🏾‍❤‍🧑🏼	pár se srdcem dospělý člověk dospělý člověk středně tmavý odstín pleti a středně světlý odstín pleti
-🧑🏾‍❤‍🧑🏽	pár se srdcem dospělý člověk dospělý člověk středně tmavý odstín pleti a střední odstín pleti
-🧑🏾‍❤‍🧑🏿	pár se srdcem dospělý člověk dospělý člověk středně tmavý odstín pleti a tmavý odstín pleti
-🧑🏾‍⚕	zdravotník/zdravotnice středně tmavý odstín pleti
-🧑🏾‍⚖	soudce/soudkyně středně tmavý odstín pleti
-🧑🏾‍🌾	farmář/farmářka středně tmavý odstín pleti
-🧑🏾‍🍳	kuchař/kuchařka středně tmavý odstín pleti
-🧑🏾‍🍼	osoba krmící dítě z lahve středně tmavý odstín pleti
-🧑🏾‍🎄	Santa středně tmavý odstín pleti
-🧑🏾‍🎓	studující středně tmavý odstín pleti
-🧑🏾‍🎤	zpěvák/zpěvačka středně tmavý odstín pleti
-🧑🏾‍🎨	malíř/malířka středně tmavý odstín pleti
-🧑🏾‍🏫	vyučující středně tmavý odstín pleti
-🧑🏾‍🏭	osoba pracující v továrně středně tmavý odstín pleti
-🧑🏾‍🐰‍🧑🏻	osoby se zaječími oušky středně tmavý odstín pleti světlý odstín pleti
-🧑🏾‍🐰‍🧑🏼	osoby se zaječími oušky středně tmavý odstín pleti středně světlý odstín pleti
-🧑🏾‍🐰‍🧑🏽	osoby se zaječími oušky středně tmavý odstín pleti střední odstín pleti
-🧑🏾‍🐰‍🧑🏿	osoby se zaječími oušky středně tmavý odstín pleti tmavý odstín pleti
-🧑🏾‍💻	programátor/programátorka středně tmavý odstín pleti
-🧑🏾‍💼	manažer/manažerka středně tmavý odstín pleti
-🧑🏾‍🔧	mechanik/mechanička středně tmavý odstín pleti
-🧑🏾‍🔬	vědec/vědkyně středně tmavý odstín pleti
-🧑🏾‍🚀	kosmonaut/kosmonautka středně tmavý odstín pleti
-🧑🏾‍🚒	hasič/hasička středně tmavý odstín pleti
-🧑🏾‍🤝‍🧑🏻	dva lidé držící se za ruce středně tmavý odstín pleti světlý odstín pleti
-🧑🏾‍🤝‍🧑🏼	dva lidé držící se za ruce středně tmavý odstín pleti středně světlý odstín pleti
-🧑🏾‍🤝‍🧑🏽	dva lidé držící se za ruce středně tmavý odstín pleti střední odstín pleti
-🧑🏾‍🤝‍🧑🏾	dva lidé držící se za ruce středně tmavý odstín pleti
-🧑🏾‍🤝‍🧑🏿	dva lidé držící se za ruce středně tmavý odstín pleti tmavý odstín pleti
-🧑🏾‍🦯	člověk se slepeckou holí středně tmavý odstín pleti
-🧑🏾‍🦯‍➡	člověk se slepeckou holí středně tmavý odstín pleti – směr doprava
-🧑🏾‍🦰	dospělý člověk středně tmavý odstín pleti zrzavé vlasy
-🧑🏾‍🦱	dospělý člověk středně tmavý odstín pleti kudrnaté vlasy
-🧑🏾‍🦲	dospělý člověk středně tmavý odstín pleti bez vlasů
-🧑🏾‍🦳	dospělý člověk středně tmavý odstín pleti bílé vlasy
-🧑🏾‍🦼	člověk na elektrickém invalidním vozíku středně tmavý odstín pleti
-🧑🏾‍🦼‍➡	člověk na elektrickém invalidním vozíku středně tmavý odstín pleti – směr doprava
-🧑🏾‍🦽	člověk na mechanickém invalidním vozíku středně tmavý odstín pleti
-🧑🏾‍🦽‍➡	člověk na mechanickém invalidním vozíku středně tmavý odstín pleti – směr doprava
-🧑🏾‍🩰	baletní tanečník středně tmavý odstín pleti
-🧑🏾‍🫯‍🧑🏻	zápasící dvojice středně tmavý odstín pleti světlý odstín pleti
-🧑🏾‍🫯‍🧑🏼	zápasící dvojice středně tmavý odstín pleti středně světlý odstín pleti
-🧑🏾‍🫯‍🧑🏽	zápasící dvojice středně tmavý odstín pleti střední odstín pleti
-🧑🏾‍🫯‍🧑🏿	zápasící dvojice středně tmavý odstín pleti tmavý odstín pleti
+🧑🏾✈	pilot/pilotka středně tmavý odstín pleti
+🧑🏾❤💋🧑🏻	polibek dospělý člověk dospělý člověk středně tmavý odstín pleti a světlý odstín pleti
+🧑🏾❤💋🧑🏼	polibek dospělý člověk dospělý člověk středně tmavý odstín pleti a středně světlý odstín pleti
+🧑🏾❤💋🧑🏽	polibek dospělý člověk dospělý člověk středně tmavý odstín pleti a střední odstín pleti
+🧑🏾❤💋🧑🏿	polibek dospělý člověk dospělý člověk středně tmavý odstín pleti a tmavý odstín pleti
+🧑🏾❤🧑🏻	pár se srdcem dospělý člověk dospělý člověk středně tmavý odstín pleti a světlý odstín pleti
+🧑🏾❤🧑🏼	pár se srdcem dospělý člověk dospělý člověk středně tmavý odstín pleti a středně světlý odstín pleti
+🧑🏾❤🧑🏽	pár se srdcem dospělý člověk dospělý člověk středně tmavý odstín pleti a střední odstín pleti
+🧑🏾❤🧑🏿	pár se srdcem dospělý člověk dospělý člověk středně tmavý odstín pleti a tmavý odstín pleti
+🧑🏾⚕	zdravotník/zdravotnice středně tmavý odstín pleti
+🧑🏾⚖	soudce/soudkyně středně tmavý odstín pleti
+🧑🏾🌾	farmář/farmářka středně tmavý odstín pleti
+🧑🏾🍳	kuchař/kuchařka středně tmavý odstín pleti
+🧑🏾🍼	osoba krmící dítě z lahve středně tmavý odstín pleti
+🧑🏾🎄	Santa středně tmavý odstín pleti
+🧑🏾🎓	studující středně tmavý odstín pleti
+🧑🏾🎤	zpěvák/zpěvačka středně tmavý odstín pleti
+🧑🏾🎨	malíř/malířka středně tmavý odstín pleti
+🧑🏾🏫	vyučující středně tmavý odstín pleti
+🧑🏾🏭	osoba pracující v továrně středně tmavý odstín pleti
+🧑🏾🐰🧑🏻	osoby se zaječími oušky středně tmavý odstín pleti světlý odstín pleti
+🧑🏾🐰🧑🏼	osoby se zaječími oušky středně tmavý odstín pleti středně světlý odstín pleti
+🧑🏾🐰🧑🏽	osoby se zaječími oušky středně tmavý odstín pleti střední odstín pleti
+🧑🏾🐰🧑🏿	osoby se zaječími oušky středně tmavý odstín pleti tmavý odstín pleti
+🧑🏾💻	programátor/programátorka středně tmavý odstín pleti
+🧑🏾💼	manažer/manažerka středně tmavý odstín pleti
+🧑🏾🔧	mechanik/mechanička středně tmavý odstín pleti
+🧑🏾🔬	vědec/vědkyně středně tmavý odstín pleti
+🧑🏾🚀	kosmonaut/kosmonautka středně tmavý odstín pleti
+🧑🏾🚒	hasič/hasička středně tmavý odstín pleti
+🧑🏾🤝🧑🏻	dva lidé držící se za ruce středně tmavý odstín pleti světlý odstín pleti
+🧑🏾🤝🧑🏼	dva lidé držící se za ruce středně tmavý odstín pleti středně světlý odstín pleti
+🧑🏾🤝🧑🏽	dva lidé držící se za ruce středně tmavý odstín pleti střední odstín pleti
+🧑🏾🤝🧑🏾	dva lidé držící se za ruce středně tmavý odstín pleti
+🧑🏾🤝🧑🏿	dva lidé držící se za ruce středně tmavý odstín pleti tmavý odstín pleti
+🧑🏾🦯	člověk se slepeckou holí středně tmavý odstín pleti
+🧑🏾🦯➡	člověk se slepeckou holí středně tmavý odstín pleti – směr doprava
+🧑🏾🦰	dospělý člověk středně tmavý odstín pleti zrzavé vlasy
+🧑🏾🦱	dospělý člověk středně tmavý odstín pleti kudrnaté vlasy
+🧑🏾🦲	dospělý člověk středně tmavý odstín pleti bez vlasů
+🧑🏾🦳	dospělý člověk středně tmavý odstín pleti bílé vlasy
+🧑🏾🦼	člověk na elektrickém invalidním vozíku středně tmavý odstín pleti
+🧑🏾🦼➡	člověk na elektrickém invalidním vozíku středně tmavý odstín pleti – směr doprava
+🧑🏾🦽	člověk na mechanickém invalidním vozíku středně tmavý odstín pleti
+🧑🏾🦽➡	člověk na mechanickém invalidním vozíku středně tmavý odstín pleti – směr doprava
+🧑🏾🩰	baletní tanečník středně tmavý odstín pleti
+🧑🏾🫯🧑🏻	zápasící dvojice středně tmavý odstín pleti světlý odstín pleti
+🧑🏾🫯🧑🏼	zápasící dvojice středně tmavý odstín pleti středně světlý odstín pleti
+🧑🏾🫯🧑🏽	zápasící dvojice středně tmavý odstín pleti střední odstín pleti
+🧑🏾🫯🧑🏿	zápasící dvojice středně tmavý odstín pleti tmavý odstín pleti
 🧑🏿	dospělý člověk tmavý odstín pleti
-🧑🏿‍✈	pilot/pilotka tmavý odstín pleti
-🧑🏿‍❤‍💋‍🧑🏻	polibek dospělý člověk dospělý člověk tmavý odstín pleti a světlý odstín pleti
-🧑🏿‍❤‍💋‍🧑🏼	polibek dospělý člověk dospělý člověk tmavý odstín pleti a středně světlý odstín pleti
-🧑🏿‍❤‍💋‍🧑🏽	polibek dospělý člověk dospělý člověk tmavý odstín pleti a střední odstín pleti
-🧑🏿‍❤‍💋‍🧑🏾	polibek dospělý člověk dospělý člověk tmavý odstín pleti a středně tmavý odstín pleti
-🧑🏿‍❤‍🧑🏻	pár se srdcem dospělý člověk dospělý člověk tmavý odstín pleti a světlý odstín pleti
-🧑🏿‍❤‍🧑🏼	pár se srdcem dospělý člověk dospělý člověk tmavý odstín pleti a středně světlý odstín pleti
-🧑🏿‍❤‍🧑🏽	pár se srdcem dospělý člověk dospělý člověk tmavý odstín pleti a střední odstín pleti
-🧑🏿‍❤‍🧑🏾	pár se srdcem dospělý člověk dospělý člověk tmavý odstín pleti a středně tmavý odstín pleti
-🧑🏿‍⚕	zdravotník/zdravotnice tmavý odstín pleti
-🧑🏿‍⚖	soudce/soudkyně tmavý odstín pleti
-🧑🏿‍🌾	farmář/farmářka tmavý odstín pleti
-🧑🏿‍🍳	kuchař/kuchařka tmavý odstín pleti
-🧑🏿‍🍼	osoba krmící dítě z lahve tmavý odstín pleti
-🧑🏿‍🎄	Santa tmavý odstín pleti
-🧑🏿‍🎓	studující tmavý odstín pleti
-🧑🏿‍🎤	zpěvák/zpěvačka tmavý odstín pleti
-🧑🏿‍🎨	malíř/malířka tmavý odstín pleti
-🧑🏿‍🏫	vyučující tmavý odstín pleti
-🧑🏿‍🏭	osoba pracující v továrně tmavý odstín pleti
-🧑🏿‍🐰‍🧑🏻	osoby se zaječími oušky tmavý odstín pleti světlý odstín pleti
-🧑🏿‍🐰‍🧑🏼	osoby se zaječími oušky tmavý odstín pleti středně světlý odstín pleti
-🧑🏿‍🐰‍🧑🏽	osoby se zaječími oušky tmavý odstín pleti střední odstín pleti
-🧑🏿‍🐰‍🧑🏾	osoby se zaječími oušky tmavý odstín pleti středně tmavý odstín pleti
-🧑🏿‍💻	programátor/programátorka tmavý odstín pleti
-🧑🏿‍💼	manažer/manažerka tmavý odstín pleti
-🧑🏿‍🔧	mechanik/mechanička tmavý odstín pleti
-🧑🏿‍🔬	vědec/vědkyně tmavý odstín pleti
-🧑🏿‍🚀	kosmonaut/kosmonautka tmavý odstín pleti
-🧑🏿‍🚒	hasič/hasička tmavý odstín pleti
-🧑🏿‍🤝‍🧑🏻	dva lidé držící se za ruce tmavý odstín pleti světlý odstín pleti
-🧑🏿‍🤝‍🧑🏼	dva lidé držící se za ruce tmavý odstín pleti středně světlý odstín pleti
-🧑🏿‍🤝‍🧑🏽	dva lidé držící se za ruce tmavý odstín pleti střední odstín pleti
-🧑🏿‍🤝‍🧑🏾	dva lidé držící se za ruce tmavý odstín pleti středně tmavý odstín pleti
-🧑🏿‍🤝‍🧑🏿	dva lidé držící se za ruce tmavý odstín pleti
-🧑🏿‍🦯	člověk se slepeckou holí tmavý odstín pleti
-🧑🏿‍🦯‍➡	člověk se slepeckou holí tmavý odstín pleti – směr doprava
-🧑🏿‍🦰	dospělý člověk tmavý odstín pleti zrzavé vlasy
-🧑🏿‍🦱	dospělý člověk tmavý odstín pleti kudrnaté vlasy
-🧑🏿‍🦲	dospělý člověk tmavý odstín pleti bez vlasů
-🧑🏿‍🦳	dospělý člověk tmavý odstín pleti bílé vlasy
-🧑🏿‍🦼	člověk na elektrickém invalidním vozíku tmavý odstín pleti
-🧑🏿‍🦼‍➡	člověk na elektrickém invalidním vozíku tmavý odstín pleti – směr doprava
-🧑🏿‍🦽	člověk na mechanickém invalidním vozíku tmavý odstín pleti
-🧑🏿‍🦽‍➡	člověk na mechanickém invalidním vozíku tmavý odstín pleti – směr doprava
-🧑🏿‍🩰	baletní tanečník tmavý odstín pleti
-🧑🏿‍🫯‍🧑🏻	zápasící dvojice tmavý odstín pleti světlý odstín pleti
-🧑🏿‍🫯‍🧑🏼	zápasící dvojice tmavý odstín pleti středně světlý odstín pleti
-🧑🏿‍🫯‍🧑🏽	zápasící dvojice tmavý odstín pleti střední odstín pleti
-🧑🏿‍🫯‍🧑🏾	zápasící dvojice tmavý odstín pleti středně tmavý odstín pleti
-🧑‍💻	programátor/programátorka
-🧑‍💼	manažer/manažerka
-🧑‍🔧	mechanik/mechanička
-🧑‍🔬	vědec/vědkyně
-🧑‍🚀	kosmonaut/kosmonautka
-🧑‍🚒	hasič/hasička
-🧑‍🤝‍🧑	dva lidé držící se za ruce
-🧑‍🦯	člověk se slepeckou holí
-🧑‍🦯‍➡	člověk se slepeckou holí – směr doprava
-🧑‍🦰	dospělý člověk zrzavé vlasy
-🧑‍🦱	dospělý člověk kudrnaté vlasy
-🧑‍🦲	dospělý člověk bez vlasů
-🧑‍🦳	dospělý člověk bílé vlasy
-🧑‍🦼	člověk na elektrickém invalidním vozíku
-🧑‍🦼‍➡	člověk na elektrickém invalidním vozíku – směr doprava
-🧑‍🦽	člověk na mechanickém invalidním vozíku
-🧑‍🦽‍➡	člověk na mechanickém invalidním vozíku – směr doprava
-🧑‍🧑‍🧒	rodina dospělý dospělý dítě
-🧑‍🧑‍🧒‍🧒	rodina dospělý dospělý dítě dítě
-🧑‍🧒	rodina dospělý dítě
-🧑‍🧒‍🧒	rodina dospělý dítě dítě
-🧑‍🩰	baletní tanečník
+🧑🏿✈	pilot/pilotka tmavý odstín pleti
+🧑🏿❤💋🧑🏻	polibek dospělý člověk dospělý člověk tmavý odstín pleti a světlý odstín pleti
+🧑🏿❤💋🧑🏼	polibek dospělý člověk dospělý člověk tmavý odstín pleti a středně světlý odstín pleti
+🧑🏿❤💋🧑🏽	polibek dospělý člověk dospělý člověk tmavý odstín pleti a střední odstín pleti
+🧑🏿❤💋🧑🏾	polibek dospělý člověk dospělý člověk tmavý odstín pleti a středně tmavý odstín pleti
+🧑🏿❤🧑🏻	pár se srdcem dospělý člověk dospělý člověk tmavý odstín pleti a světlý odstín pleti
+🧑🏿❤🧑🏼	pár se srdcem dospělý člověk dospělý člověk tmavý odstín pleti a středně světlý odstín pleti
+🧑🏿❤🧑🏽	pár se srdcem dospělý člověk dospělý člověk tmavý odstín pleti a střední odstín pleti
+🧑🏿❤🧑🏾	pár se srdcem dospělý člověk dospělý člověk tmavý odstín pleti a středně tmavý odstín pleti
+🧑🏿⚕	zdravotník/zdravotnice tmavý odstín pleti
+🧑🏿⚖	soudce/soudkyně tmavý odstín pleti
+🧑🏿🌾	farmář/farmářka tmavý odstín pleti
+🧑🏿🍳	kuchař/kuchařka tmavý odstín pleti
+🧑🏿🍼	osoba krmící dítě z lahve tmavý odstín pleti
+🧑🏿🎄	Santa tmavý odstín pleti
+🧑🏿🎓	studující tmavý odstín pleti
+🧑🏿🎤	zpěvák/zpěvačka tmavý odstín pleti
+🧑🏿🎨	malíř/malířka tmavý odstín pleti
+🧑🏿🏫	vyučující tmavý odstín pleti
+🧑🏿🏭	osoba pracující v továrně tmavý odstín pleti
+🧑🏿🐰🧑🏻	osoby se zaječími oušky tmavý odstín pleti světlý odstín pleti
+🧑🏿🐰🧑🏼	osoby se zaječími oušky tmavý odstín pleti středně světlý odstín pleti
+🧑🏿🐰🧑🏽	osoby se zaječími oušky tmavý odstín pleti střední odstín pleti
+🧑🏿🐰🧑🏾	osoby se zaječími oušky tmavý odstín pleti středně tmavý odstín pleti
+🧑🏿💻	programátor/programátorka tmavý odstín pleti
+🧑🏿💼	manažer/manažerka tmavý odstín pleti
+🧑🏿🔧	mechanik/mechanička tmavý odstín pleti
+🧑🏿🔬	vědec/vědkyně tmavý odstín pleti
+🧑🏿🚀	kosmonaut/kosmonautka tmavý odstín pleti
+🧑🏿🚒	hasič/hasička tmavý odstín pleti
+🧑🏿🤝🧑🏻	dva lidé držící se za ruce tmavý odstín pleti světlý odstín pleti
+🧑🏿🤝🧑🏼	dva lidé držící se za ruce tmavý odstín pleti středně světlý odstín pleti
+🧑🏿🤝🧑🏽	dva lidé držící se za ruce tmavý odstín pleti střední odstín pleti
+🧑🏿🤝🧑🏾	dva lidé držící se za ruce tmavý odstín pleti středně tmavý odstín pleti
+🧑🏿🤝🧑🏿	dva lidé držící se za ruce tmavý odstín pleti
+🧑🏿🦯	člověk se slepeckou holí tmavý odstín pleti
+🧑🏿🦯➡	člověk se slepeckou holí tmavý odstín pleti – směr doprava
+🧑🏿🦰	dospělý člověk tmavý odstín pleti zrzavé vlasy
+🧑🏿🦱	dospělý člověk tmavý odstín pleti kudrnaté vlasy
+🧑🏿🦲	dospělý člověk tmavý odstín pleti bez vlasů
+🧑🏿🦳	dospělý člověk tmavý odstín pleti bílé vlasy
+🧑🏿🦼	člověk na elektrickém invalidním vozíku tmavý odstín pleti
+🧑🏿🦼➡	člověk na elektrickém invalidním vozíku tmavý odstín pleti – směr doprava
+🧑🏿🦽	člověk na mechanickém invalidním vozíku tmavý odstín pleti
+🧑🏿🦽➡	člověk na mechanickém invalidním vozíku tmavý odstín pleti – směr doprava
+🧑🏿🩰	baletní tanečník tmavý odstín pleti
+🧑🏿🫯🧑🏻	zápasící dvojice tmavý odstín pleti světlý odstín pleti
+🧑🏿🫯🧑🏼	zápasící dvojice tmavý odstín pleti středně světlý odstín pleti
+🧑🏿🫯🧑🏽	zápasící dvojice tmavý odstín pleti střední odstín pleti
+🧑🏿🫯🧑🏾	zápasící dvojice tmavý odstín pleti středně tmavý odstín pleti
+🧑💻	programátor/programátorka
+🧑💼	manažer/manažerka
+🧑🔧	mechanik/mechanička
+🧑🔬	vědec/vědkyně
+🧑🚀	kosmonaut/kosmonautka
+🧑🚒	hasič/hasička
+🧑🤝🧑	dva lidé držící se za ruce
+🧑🦯	člověk se slepeckou holí
+🧑🦯➡	člověk se slepeckou holí – směr doprava
+🧑🦰	dospělý člověk zrzavé vlasy
+🧑🦱	dospělý člověk kudrnaté vlasy
+🧑🦲	dospělý člověk bez vlasů
+🧑🦳	dospělý člověk bílé vlasy
+🧑🦼	člověk na elektrickém invalidním vozíku
+🧑🦼➡	člověk na elektrickém invalidním vozíku – směr doprava
+🧑🦽	člověk na mechanickém invalidním vozíku
+🧑🦽➡	člověk na mechanickém invalidním vozíku – směr doprava
+🧑🧑🧒	rodina dospělý dospělý dítě
+🧑🧑🧒🧒	rodina dospělý dospělý dítě dítě
+🧑🧒	rodina dospělý dítě
+🧑🧒🧒	rodina dospělý dítě dítě
+🧑🩰	baletní tanečník
 🧒	dítě
 🧒🏻	dítě světlý odstín pleti
 🧒🏼	dítě středně světlý odstín pleti
@@ -3800,23 +3800,23 @@ $textwords
 🧓🏾	starší dospělý člověk středně tmavý odstín pleti
 🧓🏿	starší dospělý člověk tmavý odstín pleti
 🧔	osoba s plnovousem
-🧔‍♀	žena s plnovousem
-🧔‍♂	muž s plnovousem
+🧔♀	žena s plnovousem
+🧔♂	muž s plnovousem
 🧔🏻	osoba s plnovousem světlý odstín pleti
-🧔🏻‍♀	žena s plnovousem světlý odstín pleti
-🧔🏻‍♂	muž s plnovousem světlý odstín pleti
+🧔🏻♀	žena s plnovousem světlý odstín pleti
+🧔🏻♂	muž s plnovousem světlý odstín pleti
 🧔🏼	osoba s plnovousem středně světlý odstín pleti
-🧔🏼‍♀	žena s plnovousem středně světlý odstín pleti
-🧔🏼‍♂	muž s plnovousem středně světlý odstín pleti
+🧔🏼♀	žena s plnovousem středně světlý odstín pleti
+🧔🏼♂	muž s plnovousem středně světlý odstín pleti
 🧔🏽	osoba s plnovousem střední odstín pleti
-🧔🏽‍♀	žena s plnovousem střední odstín pleti
-🧔🏽‍♂	muž s plnovousem střední odstín pleti
+🧔🏽♀	žena s plnovousem střední odstín pleti
+🧔🏽♂	muž s plnovousem střední odstín pleti
 🧔🏾	osoba s plnovousem středně tmavý odstín pleti
-🧔🏾‍♀	žena s plnovousem středně tmavý odstín pleti
-🧔🏾‍♂	muž s plnovousem středně tmavý odstín pleti
+🧔🏾♀	žena s plnovousem středně tmavý odstín pleti
+🧔🏾♂	muž s plnovousem středně tmavý odstín pleti
 🧔🏿	osoba s plnovousem tmavý odstín pleti
-🧔🏿‍♀	žena s plnovousem tmavý odstín pleti
-🧔🏿‍♂	muž s plnovousem tmavý odstín pleti
+🧔🏿♀	žena s plnovousem tmavý odstín pleti
+🧔🏿♂	muž s plnovousem tmavý odstín pleti
 🧕	žena v šátku
 🧕🏻	žena v šátku světlý odstín pleti
 🧕🏼	žena v šátku středně světlý odstín pleti
@@ -3824,155 +3824,155 @@ $textwords
 🧕🏾	žena v šátku středně tmavý odstín pleti
 🧕🏿	žena v šátku tmavý odstín pleti
 🧖	osoba v sauně
-🧖‍♀	žena v sauně
-🧖‍♂	muž v sauně
+🧖♀	žena v sauně
+🧖♂	muž v sauně
 🧖🏻	osoba v sauně světlý odstín pleti
-🧖🏻‍♀	žena v sauně světlý odstín pleti
-🧖🏻‍♂	muž v sauně světlý odstín pleti
+🧖🏻♀	žena v sauně světlý odstín pleti
+🧖🏻♂	muž v sauně světlý odstín pleti
 🧖🏼	osoba v sauně středně světlý odstín pleti
-🧖🏼‍♀	žena v sauně středně světlý odstín pleti
-🧖🏼‍♂	muž v sauně středně světlý odstín pleti
+🧖🏼♀	žena v sauně středně světlý odstín pleti
+🧖🏼♂	muž v sauně středně světlý odstín pleti
 🧖🏽	osoba v sauně střední odstín pleti
-🧖🏽‍♀	žena v sauně střední odstín pleti
-🧖🏽‍♂	muž v sauně střední odstín pleti
+🧖🏽♀	žena v sauně střední odstín pleti
+🧖🏽♂	muž v sauně střední odstín pleti
 🧖🏾	osoba v sauně středně tmavý odstín pleti
-🧖🏾‍♀	žena v sauně středně tmavý odstín pleti
-🧖🏾‍♂	muž v sauně středně tmavý odstín pleti
+🧖🏾♀	žena v sauně středně tmavý odstín pleti
+🧖🏾♂	muž v sauně středně tmavý odstín pleti
 🧖🏿	osoba v sauně tmavý odstín pleti
-🧖🏿‍♀	žena v sauně tmavý odstín pleti
-🧖🏿‍♂	muž v sauně tmavý odstín pleti
+🧖🏿♀	žena v sauně tmavý odstín pleti
+🧖🏿♂	muž v sauně tmavý odstín pleti
 🧗	lezec
-🧗‍♀	horolezkyně
-🧗‍♂	horolezec
+🧗♀	horolezkyně
+🧗♂	horolezec
 🧗🏻	lezec světlý odstín pleti
-🧗🏻‍♀	horolezkyně světlý odstín pleti
-🧗🏻‍♂	horolezec světlý odstín pleti
+🧗🏻♀	horolezkyně světlý odstín pleti
+🧗🏻♂	horolezec světlý odstín pleti
 🧗🏼	lezec středně světlý odstín pleti
-🧗🏼‍♀	horolezkyně středně světlý odstín pleti
-🧗🏼‍♂	horolezec středně světlý odstín pleti
+🧗🏼♀	horolezkyně středně světlý odstín pleti
+🧗🏼♂	horolezec středně světlý odstín pleti
 🧗🏽	lezec střední odstín pleti
-🧗🏽‍♀	horolezkyně střední odstín pleti
-🧗🏽‍♂	horolezec střední odstín pleti
+🧗🏽♀	horolezkyně střední odstín pleti
+🧗🏽♂	horolezec střední odstín pleti
 🧗🏾	lezec středně tmavý odstín pleti
-🧗🏾‍♀	horolezkyně středně tmavý odstín pleti
-🧗🏾‍♂	horolezec středně tmavý odstín pleti
+🧗🏾♀	horolezkyně středně tmavý odstín pleti
+🧗🏾♂	horolezec středně tmavý odstín pleti
 🧗🏿	lezec tmavý odstín pleti
-🧗🏿‍♀	horolezkyně tmavý odstín pleti
-🧗🏿‍♂	horolezec tmavý odstín pleti
+🧗🏿♀	horolezkyně tmavý odstín pleti
+🧗🏿♂	horolezec tmavý odstín pleti
 🧘	osoba v lotosovém sedu
-🧘‍♀	žena v lotosovém sedu
-🧘‍♂	muž v lotosovém sedu
+🧘♀	žena v lotosovém sedu
+🧘♂	muž v lotosovém sedu
 🧘🏻	osoba v lotosovém sedu světlý odstín pleti
-🧘🏻‍♀	žena v lotosovém sedu světlý odstín pleti
-🧘🏻‍♂	muž v lotosovém sedu světlý odstín pleti
+🧘🏻♀	žena v lotosovém sedu světlý odstín pleti
+🧘🏻♂	muž v lotosovém sedu světlý odstín pleti
 🧘🏼	osoba v lotosovém sedu středně světlý odstín pleti
-🧘🏼‍♀	žena v lotosovém sedu středně světlý odstín pleti
-🧘🏼‍♂	muž v lotosovém sedu středně světlý odstín pleti
+🧘🏼♀	žena v lotosovém sedu středně světlý odstín pleti
+🧘🏼♂	muž v lotosovém sedu středně světlý odstín pleti
 🧘🏽	osoba v lotosovém sedu střední odstín pleti
-🧘🏽‍♀	žena v lotosovém sedu střední odstín pleti
-🧘🏽‍♂	muž v lotosovém sedu střední odstín pleti
+🧘🏽♀	žena v lotosovém sedu střední odstín pleti
+🧘🏽♂	muž v lotosovém sedu střední odstín pleti
 🧘🏾	osoba v lotosovém sedu středně tmavý odstín pleti
-🧘🏾‍♀	žena v lotosovém sedu středně tmavý odstín pleti
-🧘🏾‍♂	muž v lotosovém sedu středně tmavý odstín pleti
+🧘🏾♀	žena v lotosovém sedu středně tmavý odstín pleti
+🧘🏾♂	muž v lotosovém sedu středně tmavý odstín pleti
 🧘🏿	osoba v lotosovém sedu tmavý odstín pleti
-🧘🏿‍♀	žena v lotosovém sedu tmavý odstín pleti
-🧘🏿‍♂	muž v lotosovém sedu tmavý odstín pleti
+🧘🏿♀	žena v lotosovém sedu tmavý odstín pleti
+🧘🏿♂	muž v lotosovém sedu tmavý odstín pleti
 🧙	mág
-🧙‍♀	čarodějka
-🧙‍♂	čaroděj
+🧙♀	čarodějka
+🧙♂	čaroděj
 🧙🏻	mág světlý odstín pleti
-🧙🏻‍♀	čarodějka světlý odstín pleti
-🧙🏻‍♂	čaroděj světlý odstín pleti
+🧙🏻♀	čarodějka světlý odstín pleti
+🧙🏻♂	čaroděj světlý odstín pleti
 🧙🏼	mág středně světlý odstín pleti
-🧙🏼‍♀	čarodějka středně světlý odstín pleti
-🧙🏼‍♂	čaroděj středně světlý odstín pleti
+🧙🏼♀	čarodějka středně světlý odstín pleti
+🧙🏼♂	čaroděj středně světlý odstín pleti
 🧙🏽	mág střední odstín pleti
-🧙🏽‍♀	čarodějka střední odstín pleti
-🧙🏽‍♂	čaroděj střední odstín pleti
+🧙🏽♀	čarodějka střední odstín pleti
+🧙🏽♂	čaroděj střední odstín pleti
 🧙🏾	mág středně tmavý odstín pleti
-🧙🏾‍♀	čarodějka středně tmavý odstín pleti
-🧙🏾‍♂	čaroděj středně tmavý odstín pleti
+🧙🏾♀	čarodějka středně tmavý odstín pleti
+🧙🏾♂	čaroděj středně tmavý odstín pleti
 🧙🏿	mág tmavý odstín pleti
-🧙🏿‍♀	čarodějka tmavý odstín pleti
-🧙🏿‍♂	čaroděj tmavý odstín pleti
+🧙🏿♀	čarodějka tmavý odstín pleti
+🧙🏿♂	čaroděj tmavý odstín pleti
 🧚	víla
-🧚‍♀	okřídlená víla
-🧚‍♂	okřídlený skřítek
+🧚♀	okřídlená víla
+🧚♂	okřídlený skřítek
 🧚🏻	víla světlý odstín pleti
-🧚🏻‍♀	okřídlená víla světlý odstín pleti
-🧚🏻‍♂	okřídlený skřítek světlý odstín pleti
+🧚🏻♀	okřídlená víla světlý odstín pleti
+🧚🏻♂	okřídlený skřítek světlý odstín pleti
 🧚🏼	víla středně světlý odstín pleti
-🧚🏼‍♀	okřídlená víla středně světlý odstín pleti
-🧚🏼‍♂	okřídlený skřítek středně světlý odstín pleti
+🧚🏼♀	okřídlená víla středně světlý odstín pleti
+🧚🏼♂	okřídlený skřítek středně světlý odstín pleti
 🧚🏽	víla střední odstín pleti
-🧚🏽‍♀	okřídlená víla střední odstín pleti
-🧚🏽‍♂	okřídlený skřítek střední odstín pleti
+🧚🏽♀	okřídlená víla střední odstín pleti
+🧚🏽♂	okřídlený skřítek střední odstín pleti
 🧚🏾	víla středně tmavý odstín pleti
-🧚🏾‍♀	okřídlená víla středně tmavý odstín pleti
-🧚🏾‍♂	okřídlený skřítek středně tmavý odstín pleti
+🧚🏾♀	okřídlená víla středně tmavý odstín pleti
+🧚🏾♂	okřídlený skřítek středně tmavý odstín pleti
 🧚🏿	víla tmavý odstín pleti
-🧚🏿‍♀	okřídlená víla tmavý odstín pleti
-🧚🏿‍♂	okřídlený skřítek tmavý odstín pleti
+🧚🏿♀	okřídlená víla tmavý odstín pleti
+🧚🏿♂	okřídlený skřítek tmavý odstín pleti
 🧛	obličej upíra
-🧛‍♀	upírka
-🧛‍♂	upír
+🧛♀	upírka
+🧛♂	upír
 🧛🏻	obličej upíra světlý odstín pleti
-🧛🏻‍♀	upírka světlý odstín pleti
-🧛🏻‍♂	upír světlý odstín pleti
+🧛🏻♀	upírka světlý odstín pleti
+🧛🏻♂	upír světlý odstín pleti
 🧛🏼	obličej upíra středně světlý odstín pleti
-🧛🏼‍♀	upírka středně světlý odstín pleti
-🧛🏼‍♂	upír středně světlý odstín pleti
+🧛🏼♀	upírka středně světlý odstín pleti
+🧛🏼♂	upír středně světlý odstín pleti
 🧛🏽	obličej upíra střední odstín pleti
-🧛🏽‍♀	upírka střední odstín pleti
-🧛🏽‍♂	upír střední odstín pleti
+🧛🏽♀	upírka střední odstín pleti
+🧛🏽♂	upír střední odstín pleti
 🧛🏾	obličej upíra středně tmavý odstín pleti
-🧛🏾‍♀	upírka středně tmavý odstín pleti
-🧛🏾‍♂	upír středně tmavý odstín pleti
+🧛🏾♀	upírka středně tmavý odstín pleti
+🧛🏾♂	upír středně tmavý odstín pleti
 🧛🏿	obličej upíra tmavý odstín pleti
-🧛🏿‍♀	upírka tmavý odstín pleti
-🧛🏿‍♂	upír tmavý odstín pleti
+🧛🏿♀	upírka tmavý odstín pleti
+🧛🏿♂	upír tmavý odstín pleti
 🧜	mořská bytost
-🧜‍♀	mořská panna
-🧜‍♂	mořský muž
+🧜♀	mořská panna
+🧜♂	mořský muž
 🧜🏻	mořská bytost světlý odstín pleti
-🧜🏻‍♀	mořská panna světlý odstín pleti
-🧜🏻‍♂	mořský muž světlý odstín pleti
+🧜🏻♀	mořská panna světlý odstín pleti
+🧜🏻♂	mořský muž světlý odstín pleti
 🧜🏼	mořská bytost středně světlý odstín pleti
-🧜🏼‍♀	mořská panna středně světlý odstín pleti
-🧜🏼‍♂	mořský muž středně světlý odstín pleti
+🧜🏼♀	mořská panna středně světlý odstín pleti
+🧜🏼♂	mořský muž středně světlý odstín pleti
 🧜🏽	mořská bytost střední odstín pleti
-🧜🏽‍♀	mořská panna střední odstín pleti
-🧜🏽‍♂	mořský muž střední odstín pleti
+🧜🏽♀	mořská panna střední odstín pleti
+🧜🏽♂	mořský muž střední odstín pleti
 🧜🏾	mořská bytost středně tmavý odstín pleti
-🧜🏾‍♀	mořská panna středně tmavý odstín pleti
-🧜🏾‍♂	mořský muž středně tmavý odstín pleti
+🧜🏾♀	mořská panna středně tmavý odstín pleti
+🧜🏾♂	mořský muž středně tmavý odstín pleti
 🧜🏿	mořská bytost tmavý odstín pleti
-🧜🏿‍♀	mořská panna tmavý odstín pleti
-🧜🏿‍♂	mořský muž tmavý odstín pleti
+🧜🏿♀	mořská panna tmavý odstín pleti
+🧜🏿♂	mořský muž tmavý odstín pleti
 🧝	obličej elfa
-🧝‍♀	elfka
-🧝‍♂	elf
+🧝♀	elfka
+🧝♂	elf
 🧝🏻	obličej elfa světlý odstín pleti
-🧝🏻‍♀	elfka světlý odstín pleti
-🧝🏻‍♂	elf světlý odstín pleti
+🧝🏻♀	elfka světlý odstín pleti
+🧝🏻♂	elf světlý odstín pleti
 🧝🏼	obličej elfa středně světlý odstín pleti
-🧝🏼‍♀	elfka středně světlý odstín pleti
-🧝🏼‍♂	elf středně světlý odstín pleti
+🧝🏼♀	elfka středně světlý odstín pleti
+🧝🏼♂	elf středně světlý odstín pleti
 🧝🏽	obličej elfa střední odstín pleti
-🧝🏽‍♀	elfka střední odstín pleti
-🧝🏽‍♂	elf střední odstín pleti
+🧝🏽♀	elfka střední odstín pleti
+🧝🏽♂	elf střední odstín pleti
 🧝🏾	obličej elfa středně tmavý odstín pleti
-🧝🏾‍♀	elfka středně tmavý odstín pleti
-🧝🏾‍♂	elf středně tmavý odstín pleti
+🧝🏾♀	elfka středně tmavý odstín pleti
+🧝🏾♂	elf středně tmavý odstín pleti
 🧝🏿	obličej elfa tmavý odstín pleti
-🧝🏿‍♀	elfka tmavý odstín pleti
-🧝🏿‍♂	elf tmavý odstín pleti
+🧝🏿♀	elfka tmavý odstín pleti
+🧝🏿♂	elf tmavý odstín pleti
 🧞	duch z lahve
-🧞‍♀	džinka
-🧞‍♂	džin
+🧞♀	džinka
+🧞♂	džin
 🧟	zombie
-🧟‍♀	nemrtvá žena
-🧟‍♂	nemrtvý muž
+🧟♀	nemrtvá žena
+🧟♂	nemrtvý muž
 🧠	mozek
 🧡	oranžové srdce
 🧢	kšiltovka
@@ -4145,30 +4145,30 @@ $textwords
 🫰🏿	ruka se zkříženým palcem a ukazováčkem tmavý odstín pleti
 🫱	ruka otočená doprava
 🫱🏻	ruka otočená doprava světlý odstín pleti
-🫱🏻‍🫲🏼	stisk rukou světlý odstín pleti středně světlý odstín pleti
-🫱🏻‍🫲🏽	stisk rukou světlý odstín pleti střední odstín pleti
-🫱🏻‍🫲🏾	stisk rukou světlý odstín pleti středně tmavý odstín pleti
-🫱🏻‍🫲🏿	stisk rukou světlý odstín pleti tmavý odstín pleti
+🫱🏻🫲🏼	stisk rukou světlý odstín pleti středně světlý odstín pleti
+🫱🏻🫲🏽	stisk rukou světlý odstín pleti střední odstín pleti
+🫱🏻🫲🏾	stisk rukou světlý odstín pleti středně tmavý odstín pleti
+🫱🏻🫲🏿	stisk rukou světlý odstín pleti tmavý odstín pleti
 🫱🏼	ruka otočená doprava středně světlý odstín pleti
-🫱🏼‍🫲🏻	stisk rukou středně světlý odstín pleti světlý odstín pleti
-🫱🏼‍🫲🏽	stisk rukou středně světlý odstín pleti střední odstín pleti
-🫱🏼‍🫲🏾	stisk rukou středně světlý odstín pleti středně tmavý odstín pleti
-🫱🏼‍🫲🏿	stisk rukou středně světlý odstín pleti tmavý odstín pleti
+🫱🏼🫲🏻	stisk rukou středně světlý odstín pleti světlý odstín pleti
+🫱🏼🫲🏽	stisk rukou středně světlý odstín pleti střední odstín pleti
+🫱🏼🫲🏾	stisk rukou středně světlý odstín pleti středně tmavý odstín pleti
+🫱🏼🫲🏿	stisk rukou středně světlý odstín pleti tmavý odstín pleti
 🫱🏽	ruka otočená doprava střední odstín pleti
-🫱🏽‍🫲🏻	stisk rukou střední odstín pleti světlý odstín pleti
-🫱🏽‍🫲🏼	stisk rukou střední odstín pleti středně světlý odstín pleti
-🫱🏽‍🫲🏾	stisk rukou střední odstín pleti středně tmavý odstín pleti
-🫱🏽‍🫲🏿	stisk rukou střední odstín pleti tmavý odstín pleti
+🫱🏽🫲🏻	stisk rukou střední odstín pleti světlý odstín pleti
+🫱🏽🫲🏼	stisk rukou střední odstín pleti středně světlý odstín pleti
+🫱🏽🫲🏾	stisk rukou střední odstín pleti středně tmavý odstín pleti
+🫱🏽🫲🏿	stisk rukou střední odstín pleti tmavý odstín pleti
 🫱🏾	ruka otočená doprava středně tmavý odstín pleti
-🫱🏾‍🫲🏻	stisk rukou středně tmavý odstín pleti světlý odstín pleti
-🫱🏾‍🫲🏼	stisk rukou středně tmavý odstín pleti středně světlý odstín pleti
-🫱🏾‍🫲🏽	stisk rukou středně tmavý odstín pleti střední odstín pleti
-🫱🏾‍🫲🏿	stisk rukou středně tmavý odstín pleti tmavý odstín pleti
+🫱🏾🫲🏻	stisk rukou středně tmavý odstín pleti světlý odstín pleti
+🫱🏾🫲🏼	stisk rukou středně tmavý odstín pleti středně světlý odstín pleti
+🫱🏾🫲🏽	stisk rukou středně tmavý odstín pleti střední odstín pleti
+🫱🏾🫲🏿	stisk rukou středně tmavý odstín pleti tmavý odstín pleti
 🫱🏿	ruka otočená doprava tmavý odstín pleti
-🫱🏿‍🫲🏻	stisk rukou tmavý odstín pleti světlý odstín pleti
-🫱🏿‍🫲🏼	stisk rukou tmavý odstín pleti středně světlý odstín pleti
-🫱🏿‍🫲🏽	stisk rukou tmavý odstín pleti střední odstín pleti
-🫱🏿‍🫲🏾	stisk rukou tmavý odstín pleti středně tmavý odstín pleti
+🫱🏿🫲🏻	stisk rukou tmavý odstín pleti světlý odstín pleti
+🫱🏿🫲🏼	stisk rukou tmavý odstín pleti středně světlý odstín pleti
+🫱🏿🫲🏽	stisk rukou tmavý odstín pleti střední odstín pleti
+🫱🏿🫲🏾	stisk rukou tmavý odstín pleti středně tmavý odstín pleti
 🫲	ruka otočená doleva
 🫲🏻	ruka otočená doleva světlý odstín pleti
 🫲🏼	ruka otočená doleva středně světlý odstín pleti

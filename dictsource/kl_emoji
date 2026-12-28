@@ -374,19 +374,19 @@ $textwords
 🏁	ternet flag
 🏂	snowboarder
 🏃	løber
-🏃‍♀	kvinde løber
-🏃‍♂	mand løber
+🏃♀	kvinde løber
+🏃♂	mand løber
 🏄	surfing
-🏄‍♀	kvindelig surfer
-🏄‍♂	surfer
+🏄♀	kvindelig surfer
+🏄♂	surfer
 🏅	sportsmedalje
 🏆	pokal
 🏇	hestevæddeløb
 🏈	amerikansk fodbold
 🏉	rugbybold
 🏊	svømmer
-🏊‍♀	kvindelig svømmer
-🏊‍♂	mandlig svømmer
+🏊♀	kvindelig svømmer
+🏊♂	mandlig svømmer
 🏋	vægtløfter
 🏌	golfspiller
 🏍	motorcykel
@@ -426,7 +426,7 @@ $textwords
 🏯	japansk slot
 🏰	slot
 🏳	hvidt flag
-🏳‍🌈	regnbueflag
+🏳🌈	regnbueflag
 🏴	sort flag
 🏵	roset
 🏷	label
@@ -499,7 +499,7 @@ $textwords
 🐿	jordegern
 👀	øjne
 👁	øje
-👁‍🗨	øje i taleboble
+👁🗨	øje i taleboble
 👂	øre
 👃	næse
 👄	mund
@@ -539,93 +539,93 @@ $textwords
 👦	dreng
 👧	pige
 👨	mand
-👨‍✈	pilot
-👨‍❤‍👨	par med hjerte mand mand
-👨‍❤‍💋‍👨	kys mand mand
-👨‍⚕	mandlig sundhedsperson
-👨‍⚖	dommer
-👨‍🌾	landmand
-👨‍🍳	kok
-👨‍🎓	studerende
-👨‍🎤	sanger
-👨‍🎨	kunstner
-👨‍🏫	lærer
-👨‍🏭	fabriksarbejder
-👨‍👦	familie mand dreng
-👨‍👦‍👦	familie mand dreng dreng
-👨‍👧	familie mand pige
-👨‍👧‍👦	familie mand pige dreng
-👨‍👧‍👧	familie mand pige pige
-👨‍👨‍👦	familie mand mand dreng
-👨‍👨‍👦‍👦	familie mand mand dreng dreng
-👨‍👨‍👧	familie mand mand pige
-👨‍👨‍👧‍👦	familie mand mand pige dreng
-👨‍👨‍👧‍👧	familie mand mand pige pige
-👨‍👩‍👦	familie mand kvinde dreng
-👨‍👩‍👦‍👦	familie mand kvinde dreng dreng
-👨‍👩‍👧	familie mand kvinde pige
-👨‍👩‍👧‍👦	familie mand kvinde pige dreng
-👨‍👩‍👧‍👧	familie mand kvinde pige pige
-👨‍💻	IT-medarbejder
-👨‍💼	kontoransat
-👨‍🔧	mekaniker
-👨‍🔬	forsker
-👨‍🚀	astronaut
-👨‍🚒	brandmand
+👨✈	pilot
+👨❤👨	par med hjerte mand mand
+👨❤💋👨	kys mand mand
+👨⚕	mandlig sundhedsperson
+👨⚖	dommer
+👨🌾	landmand
+👨🍳	kok
+👨🎓	studerende
+👨🎤	sanger
+👨🎨	kunstner
+👨🏫	lærer
+👨🏭	fabriksarbejder
+👨👦	familie mand dreng
+👨👦👦	familie mand dreng dreng
+👨👧	familie mand pige
+👨👧👦	familie mand pige dreng
+👨👧👧	familie mand pige pige
+👨👨👦	familie mand mand dreng
+👨👨👦👦	familie mand mand dreng dreng
+👨👨👧	familie mand mand pige
+👨👨👧👦	familie mand mand pige dreng
+👨👨👧👧	familie mand mand pige pige
+👨👩👦	familie mand kvinde dreng
+👨👩👦👦	familie mand kvinde dreng dreng
+👨👩👧	familie mand kvinde pige
+👨👩👧👦	familie mand kvinde pige dreng
+👨👩👧👧	familie mand kvinde pige pige
+👨💻	IT-medarbejder
+👨💼	kontoransat
+👨🔧	mekaniker
+👨🔬	forsker
+👨🚀	astronaut
+👨🚒	brandmand
 👩	kvinde
-👩‍✈	kvindelig pilot
-👩‍❤‍👨	par med hjerte kvinde mand
-👩‍❤‍👩	par med hjerte kvinde kvinde
-👩‍❤‍💋‍👨	kys kvinde mand
-👩‍❤‍💋‍👩	kys kvinde kvinde
-👩‍⚕	kvindelig sundhedsperson
-👩‍⚖	kvindelig dommer
-👩‍🌾	kvindelig landmand
-👩‍🍳	kvindelig kok
-👩‍🎓	kvindelig studerende
-👩‍🎤	sangerinde
-👩‍🎨	kvindelig kunstner
-👩‍🏫	kvindelig lærer
-👩‍🏭	kvindelig fabriksarbejder
-👩‍👦	familie kvinde dreng
-👩‍👦‍👦	familie kvinde dreng dreng
-👩‍👧	familie kvinde pige
-👩‍👧‍👦	familie kvinde pige dreng
-👩‍👧‍👧	familie kvinde pige pige
-👩‍👩‍👦	familie kvinde kvinde dreng
-👩‍👩‍👦‍👦	familie kvinde kvinde dreng dreng
-👩‍👩‍👧	familie kvinde kvinde pige
-👩‍👩‍👧‍👦	familie kvinde kvinde pige dreng
-👩‍👩‍👧‍👧	familie kvinde kvinde pige pige
-👩‍💻	kvindelig IT-medarbejder
-👩‍💼	kvindelig kontoransat
-👩‍🔧	kvindelig mekaniker
-👩‍🔬	kvindelig forsker
-👩‍🚀	kvindelig astronaut
-👩‍🚒	kvindelig brandmand
+👩✈	kvindelig pilot
+👩❤👨	par med hjerte kvinde mand
+👩❤👩	par med hjerte kvinde kvinde
+👩❤💋👨	kys kvinde mand
+👩❤💋👩	kys kvinde kvinde
+👩⚕	kvindelig sundhedsperson
+👩⚖	kvindelig dommer
+👩🌾	kvindelig landmand
+👩🍳	kvindelig kok
+👩🎓	kvindelig studerende
+👩🎤	sangerinde
+👩🎨	kvindelig kunstner
+👩🏫	kvindelig lærer
+👩🏭	kvindelig fabriksarbejder
+👩👦	familie kvinde dreng
+👩👦👦	familie kvinde dreng dreng
+👩👧	familie kvinde pige
+👩👧👦	familie kvinde pige dreng
+👩👧👧	familie kvinde pige pige
+👩👩👦	familie kvinde kvinde dreng
+👩👩👦👦	familie kvinde kvinde dreng dreng
+👩👩👧	familie kvinde kvinde pige
+👩👩👧👦	familie kvinde kvinde pige dreng
+👩👩👧👧	familie kvinde kvinde pige pige
+👩💻	kvindelig IT-medarbejder
+👩💼	kvindelig kontoransat
+👩🔧	kvindelig mekaniker
+👩🔬	kvindelig forsker
+👩🚀	kvindelig astronaut
+👩🚒	kvindelig brandmand
 👪	familie
 👫	man og kvinde
 👬	to mænd
 👭	to kvinder
 👮	politibetjent
-👮‍♀	kvindelig politibetjent
-👮‍♂	mandlig politibetjent
+👮♀	kvindelig politibetjent
+👮♂	mandlig politibetjent
 👯	kvinder med kaninører
-👯‍♀	kvinder fester
-👯‍♂	mænd fester
+👯♀	kvinder fester
+👯♂	mænd fester
 👰	brud
 👱	person
-👱‍♀	blond kvinde
-👱‍♂	blond mand
+👱♀	blond kvinde
+👱♂	blond mand
 👲	mand med kinesisk hat
-👳‍♀	kvinde med turban
-👳‍♂	mand med turban
+👳♀	kvinde med turban
+👳♂	mand med turban
 👴	gammel mand
 👵	gammel kvinde
 👶	baby
 👷	byggearbejder
-👷‍♀	kvindelig bygningsarbejder
-👷‍♂	bygningsarbejder
+👷♀	kvindelig bygningsarbejder
+👷♂	bygningsarbejder
 👸	prinsesse
 👹	trold
 👺	ånd
@@ -636,20 +636,20 @@ $textwords
 👿	lilla djævel
 💀	kranium
 💁	information
-💁‍♀	kvinde vender håndfladen op
-💁‍♂	mand vender håndfladen op
+💁♀	kvinde vender håndfladen op
+💁♂	mand vender håndfladen op
 💂	garder
-💂‍♀	kvindelig garder
-💂‍♂	mandlig garder
+💂♀	kvindelig garder
+💂♂	mandlig garder
 💃	danser
 💄	læbestift
 💅	neglelak
 💆	ansigtsmassage
-💆‍♀	kvinde får ansigtsmassage
-💆‍♂	mand får ansigtsmassage
+💆♀	kvinde får ansigtsmassage
+💆♂	mand får ansigtsmassage
 💇	frisør
-💇‍♀	kvinde bliver klippet
-💇‍♂	mand bliver klippet
+💇♀	kvinde bliver klippet
+💇♂	mand bliver klippet
 💈	barber
 💉	sprøjte
 💊	pille
@@ -973,26 +973,26 @@ $textwords
 🙃	omvendt ansigt
 🙄	ansigt med rullende øjne
 🙅	signalerer nej
-🙅‍♀	kvinde signalerer nej
-🙅‍♂	mand signalerer nej
+🙅♀	kvinde signalerer nej
+🙅♂	mand signalerer nej
 🙆	signalerer ok
-🙆‍♀	kvinde signalerer ok
-🙆‍♂	mand signalerer ok
-🙇‍♀	kvinde bukker dybt
-🙇‍♂	mand bukker dybt
+🙆♀	kvinde signalerer ok
+🙆♂	mand signalerer ok
+🙇♀	kvinde bukker dybt
+🙇♂	mand bukker dybt
 🙈	ikke se
 🙉	ikke høre
 🙊	ikke tale
 🙋	glad person
-🙋‍♀	kvinde med løftet hånd
-🙋‍♂	mand med løftet hånd
+🙋♀	kvinde med løftet hånd
+🙋♂	mand med løftet hånd
 🙌	hurra
 🙍	rynkede bryn
-🙍‍♀	kvinde rynker panden
-🙍‍♂	mand rynker panden
+🙍♀	kvinde rynker panden
+🙍♂	mand rynker panden
 🙎	surmulende person
-🙎‍♀	kvinde surmuler
-🙎‍♂	mand surmuler
+🙎♀	kvinde surmuler
+🙎♂	mand surmuler
 🙏	foldede hænder
 🚀	raket
 🚁	helikopter
@@ -1030,8 +1030,8 @@ $textwords
 🚡	svævebane
 🚢	skib
 🚣	robåd
-🚣‍♀	kvinde i robåd
-🚣‍♂	mand i robåd
+🚣♀	kvinde i robåd
+🚣♂	mand i robåd
 🚤	speedbåd
 🚥	liggende trafiklys
 🚦	trafiklys
@@ -1049,14 +1049,14 @@ $textwords
 🚲	cykel
 🚳	cykler forbudt
 🚴	cyklist
-🚴‍♀	kvindelig cyklist
-🚴‍♂	mandlig cyklist
+🚴♀	kvindelig cyklist
+🚴♂	mandlig cyklist
 🚵	mountainbikerytter
-🚵‍♀	kvinde på mountainbike
-🚵‍♂	mand på mountainbike
+🚵♀	kvinde på mountainbike
+🚵♂	mand på mountainbike
 🚶	fodgænger
-🚶‍♀	kvinde går
-🚶‍♂	mand går
+🚶♀	kvinde går
+🚶♂	mand går
 🚷	ingen fodgængere
 🚸	børn krydser vej
 🚹	mænd
@@ -1116,8 +1116,8 @@ $textwords
 🤤	savlende ansigt
 🤥	løgneransigt
 🤦	facepalm
-🤦‍♀	kvinde slår sig for panden
-🤦‍♂	mand slår sig for panden
+🤦♀	kvinde slår sig for panden
+🤦♂	mand slår sig for panden
 🤧	nysende ansigt
 🤰	gravid kvinde
 🤳	selfie
@@ -1125,24 +1125,24 @@ $textwords
 🤵	mand i smoking
 🤶	juledame
 🤷	trækker på skuldrene
-🤷‍♀	kvinde trækker på skuldrene
-🤷‍♂	mand trækker på skuldrene
+🤷♀	kvinde trækker på skuldrene
+🤷♂	mand trækker på skuldrene
 🤸	vejrmølle
-🤸‍♀	kvinde slår vejrmøller
-🤸‍♂	mand slår vejrmøller
+🤸♀	kvinde slår vejrmøller
+🤸♂	mand slår vejrmøller
 🤹	jonglerer
-🤹‍♀	kvindelig jonglør
-🤹‍♂	jonglør
+🤹♀	kvindelig jonglør
+🤹♂	jonglør
 🤺	fægter
 🤼	brydere
-🤼‍♀	kvindelige brydere
-🤼‍♂	mandlige brydere
+🤼♀	kvindelige brydere
+🤼♂	mandlige brydere
 🤽	vandpolo
-🤽‍♀	kvindelig vandpolospiller
-🤽‍♂	vandpolospiller
+🤽♀	kvindelig vandpolospiller
+🤽♂	vandpolospiller
 🤾	håndbold
-🤾‍♀	kvindelig håndboldspiller
-🤾‍♂	håndboldspiller
+🤾♀	kvindelig håndboldspiller
+🤾♂	håndboldspiller
 🥀	vissen blomst
 🥁	tromme
 🥂	skål

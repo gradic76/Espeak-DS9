@@ -16,6 +16,7 @@ $textwords
 ₩	won
 ₰	peni ya ujerumani
 ₮	Tugrik ya Mongolia
+€	yuro
 ฿	Baht ya Tailandi
 ៛	Riel ya Kambodia
 ؋	Afghani ya Afghanistan
@@ -394,8 +395,8 @@ $textwords
 ❗	alama nyekundu ya mshangao
 ❣	umbo la moyo lenye alama ya mshangao
 ❤	moyo mwekundu
-❤‍🔥	moyo unaochomeka
-❤‍🩹	kurekebisha moyo
+❤🔥	moyo unaochomeka
+❤🩹	kurekebisha moyo
 ℗	hakimiliki ya rekodi ya sauti
 ✅	alama nyeupe ya tiki
 ✊	ngumi iliyoinuliwa
@@ -463,24 +464,24 @@ $textwords
 ⛹	mtu na mpira
 ⛺	hema
 ⛽	pampu ya mafuta
-⛹‍♀	mwanamke aliye na mpira
-⛹‍♂	mwanaume aliye na mpira
+⛹♀	mwanamke aliye na mpira
+⛹♂	mwanaume aliye na mpira
 ⛹🏻	mtu na mpira ngozi nyeupe
-⛹🏻‍♀	mwanamke aliye na mpira ngozi nyeupe
-⛹🏻‍♂	mwanaume aliye na mpira ngozi nyeupe
+⛹🏻♀	mwanamke aliye na mpira ngozi nyeupe
+⛹🏻♂	mwanaume aliye na mpira ngozi nyeupe
 ⛹🏼	mtu na mpira ngozi nyeupe kiasi
-⛹🏼‍♀	mwanamke aliye na mpira ngozi nyeupe kiasi
-⛹🏼‍♂	mwanaume aliye na mpira ngozi nyeupe kiasi
+⛹🏼♀	mwanamke aliye na mpira ngozi nyeupe kiasi
+⛹🏼♂	mwanaume aliye na mpira ngozi nyeupe kiasi
 ⛹🏽	mtu na mpira ngozi ya kahawia
-⛹🏽‍♀	mwanamke aliye na mpira ngozi ya kahawia
-⛹🏽‍♂	mwanaume aliye na mpira ngozi ya kahawia
+⛹🏽♀	mwanamke aliye na mpira ngozi ya kahawia
+⛹🏽♂	mwanaume aliye na mpira ngozi ya kahawia
 ⛹🏾	mtu na mpira ngozi nyeusi kiasi
-⛹🏾‍♀	mwanamke aliye na mpira ngozi nyeusi kiasi
-⛹🏾‍♂	mwanaume aliye na mpira ngozi nyeusi kiasi
+⛹🏾♀	mwanamke aliye na mpira ngozi nyeusi kiasi
+⛹🏾♂	mwanaume aliye na mpira ngozi nyeusi kiasi
 ⛹🏿	mtu na mpira ngozi nyeusi
-⛹🏿‍♀	mwanamke aliye na mpira ngozi nyeusi
-⛹🏿‍♂	mwanaume aliye na mpira ngozi nyeusi
-⛓‍💥	myororo uliokatika
+⛹🏿♀	mwanamke aliye na mpira ngozi nyeusi
+⛹🏿♂	mwanaume aliye na mpira ngozi nyeusi
+⛓💥	myororo uliokatika
 ⭐	nyota nyeupe ya wastani
 ⭕	mduara mwekundu wenye shimo
 ∞	alama ya isiyokoma
@@ -844,7 +845,7 @@ $textwords
 🍂	jani lililoanguka
 🍃	jani linalopepea kwenye upepo
 🍄	uyoga
-🍄‍🟫	uyoga kahawia
+🍄🟫	uyoga kahawia
 🍅	nyanya
 🍆	biringanya
 🍇	zabibu
@@ -852,7 +853,7 @@ $textwords
 🍉	tikitimaji
 🍊	chenza
 🍋	limau
-🍋‍🟩	ndimu
+🍋🟩	ndimu
 🍌	ndizi
 🍍	nanasi
 🍎	tufaha jekundu
@@ -978,59 +979,59 @@ $textwords
 🏂🏾	mtu anayeteleza kwenye theluji ngozi nyeusi kiasi
 🏂🏿	mtu anayeteleza kwenye theluji ngozi nyeusi
 🏃	mkimbiaji
-🏃‍➡	mkimbiaji inayoangalia kulia
-🏃‍♀	mwanamke anayekimbia
-🏃‍♀‍➡	mwanamke anayekimbia inayoangalia kulia
-🏃‍♂	mwanamume anayekimbia
-🏃‍♂‍➡	mwanamume anayekimbia inayoangalia kulia
+🏃➡	mkimbiaji inayoangalia kulia
+🏃♀	mwanamke anayekimbia
+🏃♀➡	mwanamke anayekimbia inayoangalia kulia
+🏃♂	mwanamume anayekimbia
+🏃♂➡	mwanamume anayekimbia inayoangalia kulia
 🏃🏻	mkimbiaji ngozi nyeupe
-🏃🏻‍➡	mkimbiaji ngozi nyeupe na inayoangalia kulia
-🏃🏻‍♀	mwanamke anayekimbia ngozi nyeupe
-🏃🏻‍♀‍➡	mwanamke anayekimbia ngozi nyeupe na inayoangalia kulia
-🏃🏻‍♂	mwanamume anayekimbia ngozi nyeupe
-🏃🏻‍♂‍➡	mwanamume anayekimbia ngozi nyeupe na inayoangalia kulia
+🏃🏻➡	mkimbiaji ngozi nyeupe na inayoangalia kulia
+🏃🏻♀	mwanamke anayekimbia ngozi nyeupe
+🏃🏻♀➡	mwanamke anayekimbia ngozi nyeupe na inayoangalia kulia
+🏃🏻♂	mwanamume anayekimbia ngozi nyeupe
+🏃🏻♂➡	mwanamume anayekimbia ngozi nyeupe na inayoangalia kulia
 🏃🏼	mkimbiaji ngozi nyeupe kiasi
-🏃🏼‍➡	mkimbiaji ngozi nyeupe kiasi na inayoangalia kulia
-🏃🏼‍♀	mwanamke anayekimbia ngozi nyeupe kiasi
-🏃🏼‍♀‍➡	mwanamke anayekimbia ngozi nyeupe kiasi na inayoangalia kulia
-🏃🏼‍♂	mwanamume anayekimbia ngozi nyeupe kiasi
-🏃🏼‍♂‍➡	mwanamume anayekimbia ngozi nyeupe kiasi na inayoangalia kulia
+🏃🏼➡	mkimbiaji ngozi nyeupe kiasi na inayoangalia kulia
+🏃🏼♀	mwanamke anayekimbia ngozi nyeupe kiasi
+🏃🏼♀➡	mwanamke anayekimbia ngozi nyeupe kiasi na inayoangalia kulia
+🏃🏼♂	mwanamume anayekimbia ngozi nyeupe kiasi
+🏃🏼♂➡	mwanamume anayekimbia ngozi nyeupe kiasi na inayoangalia kulia
 🏃🏽	mkimbiaji ngozi ya kahawia
-🏃🏽‍➡	mkimbiaji ngozi ya kahawia na inayoangalia kulia
-🏃🏽‍♀	mwanamke anayekimbia ngozi ya kahawia
-🏃🏽‍♀‍➡	mwanamke anayekimbia ngozi ya kahawia na inayoangalia kulia
-🏃🏽‍♂	mwanamume anayekimbia ngozi ya kahawia
-🏃🏽‍♂‍➡	mwanamume anayekimbia ngozi ya kahawia na inayoangalia kulia
+🏃🏽➡	mkimbiaji ngozi ya kahawia na inayoangalia kulia
+🏃🏽♀	mwanamke anayekimbia ngozi ya kahawia
+🏃🏽♀➡	mwanamke anayekimbia ngozi ya kahawia na inayoangalia kulia
+🏃🏽♂	mwanamume anayekimbia ngozi ya kahawia
+🏃🏽♂➡	mwanamume anayekimbia ngozi ya kahawia na inayoangalia kulia
 🏃🏾	mkimbiaji ngozi nyeusi kiasi
-🏃🏾‍➡	mkimbiaji ngozi nyeusi kiasi na inayoangalia kulia
-🏃🏾‍♀	mwanamke anayekimbia ngozi nyeusi kiasi
-🏃🏾‍♀‍➡	mwanamke anayekimbia ngozi nyeusi kiasi na inayoangalia kulia
-🏃🏾‍♂	mwanamume anayekimbia ngozi nyeusi kiasi
-🏃🏾‍♂‍➡	mwanamume anayekimbia ngozi nyeusi kiasi na inayoangalia kulia
+🏃🏾➡	mkimbiaji ngozi nyeusi kiasi na inayoangalia kulia
+🏃🏾♀	mwanamke anayekimbia ngozi nyeusi kiasi
+🏃🏾♀➡	mwanamke anayekimbia ngozi nyeusi kiasi na inayoangalia kulia
+🏃🏾♂	mwanamume anayekimbia ngozi nyeusi kiasi
+🏃🏾♂➡	mwanamume anayekimbia ngozi nyeusi kiasi na inayoangalia kulia
 🏃🏿	mkimbiaji ngozi nyeusi
-🏃🏿‍➡	mkimbiaji ngozi nyeusi na inayoangalia kulia
-🏃🏿‍♀	mwanamke anayekimbia ngozi nyeusi
-🏃🏿‍♀‍➡	mwanamke anayekimbia ngozi nyeusi na inayoangalia kulia
-🏃🏿‍♂	mwanamume anayekimbia ngozi nyeusi
-🏃🏿‍♂‍➡	mwanamume anayekimbia ngozi nyeusi na inayoangalia kulia
+🏃🏿➡	mkimbiaji ngozi nyeusi na inayoangalia kulia
+🏃🏿♀	mwanamke anayekimbia ngozi nyeusi
+🏃🏿♀➡	mwanamke anayekimbia ngozi nyeusi na inayoangalia kulia
+🏃🏿♂	mwanamume anayekimbia ngozi nyeusi
+🏃🏿♂➡	mwanamume anayekimbia ngozi nyeusi na inayoangalia kulia
 🏄	mtu anayeteleza kwenye mawimbi
-🏄‍♀	mwanamke anayeteleza kwenye mawimbi
-🏄‍♂	mwanamume anayeteleza kwenye mawimbi
+🏄♀	mwanamke anayeteleza kwenye mawimbi
+🏄♂	mwanamume anayeteleza kwenye mawimbi
 🏄🏻	mtu anayeteleza kwenye mawimbi ngozi nyeupe
-🏄🏻‍♀	mwanamke anayeteleza kwenye mawimbi ngozi nyeupe
-🏄🏻‍♂	mwanamume anayeteleza kwenye mawimbi ngozi nyeupe
+🏄🏻♀	mwanamke anayeteleza kwenye mawimbi ngozi nyeupe
+🏄🏻♂	mwanamume anayeteleza kwenye mawimbi ngozi nyeupe
 🏄🏼	mtu anayeteleza kwenye mawimbi ngozi nyeupe kiasi
-🏄🏼‍♀	mwanamke anayeteleza kwenye mawimbi ngozi nyeupe kiasi
-🏄🏼‍♂	mwanamume anayeteleza kwenye mawimbi ngozi nyeupe kiasi
+🏄🏼♀	mwanamke anayeteleza kwenye mawimbi ngozi nyeupe kiasi
+🏄🏼♂	mwanamume anayeteleza kwenye mawimbi ngozi nyeupe kiasi
 🏄🏽	mtu anayeteleza kwenye mawimbi ngozi ya kahawia
-🏄🏽‍♀	mwanamke anayeteleza kwenye mawimbi ngozi ya kahawia
-🏄🏽‍♂	mwanamume anayeteleza kwenye mawimbi ngozi ya kahawia
+🏄🏽♀	mwanamke anayeteleza kwenye mawimbi ngozi ya kahawia
+🏄🏽♂	mwanamume anayeteleza kwenye mawimbi ngozi ya kahawia
 🏄🏾	mtu anayeteleza kwenye mawimbi ngozi nyeusi kiasi
-🏄🏾‍♀	mwanamke anayeteleza kwenye mawimbi ngozi nyeusi kiasi
-🏄🏾‍♂	mwanamume anayeteleza kwenye mawimbi ngozi nyeusi kiasi
+🏄🏾♀	mwanamke anayeteleza kwenye mawimbi ngozi nyeusi kiasi
+🏄🏾♂	mwanamume anayeteleza kwenye mawimbi ngozi nyeusi kiasi
 🏄🏿	mtu anayeteleza kwenye mawimbi ngozi nyeusi
-🏄🏿‍♀	mwanamke anayeteleza kwenye mawimbi ngozi nyeusi
-🏄🏿‍♂	mwanamume anayeteleza kwenye mawimbi ngozi nyeusi
+🏄🏿♀	mwanamke anayeteleza kwenye mawimbi ngozi nyeusi
+🏄🏿♂	mwanamume anayeteleza kwenye mawimbi ngozi nyeusi
 🏅	medali ya michezo
 🏆	kikombe
 🏇	mbio za farasi
@@ -1042,59 +1043,59 @@ $textwords
 🏈	mpira wa marekani
 🏉	mpira wa raga
 🏊	mwogeleaji
-🏊‍♀	mwanamke anayeogelea
-🏊‍♂	mwanaume anayeogelea
+🏊♀	mwanamke anayeogelea
+🏊♂	mwanaume anayeogelea
 🏊🏻	mwogeleaji ngozi nyeupe
-🏊🏻‍♀	mwanamke anayeogelea ngozi nyeupe
-🏊🏻‍♂	mwanaume anayeogelea ngozi nyeupe
+🏊🏻♀	mwanamke anayeogelea ngozi nyeupe
+🏊🏻♂	mwanaume anayeogelea ngozi nyeupe
 🏊🏼	mwogeleaji ngozi nyeupe kiasi
-🏊🏼‍♀	mwanamke anayeogelea ngozi nyeupe kiasi
-🏊🏼‍♂	mwanaume anayeogelea ngozi nyeupe kiasi
+🏊🏼♀	mwanamke anayeogelea ngozi nyeupe kiasi
+🏊🏼♂	mwanaume anayeogelea ngozi nyeupe kiasi
 🏊🏽	mwogeleaji ngozi ya kahawia
-🏊🏽‍♀	mwanamke anayeogelea ngozi ya kahawia
-🏊🏽‍♂	mwanaume anayeogelea ngozi ya kahawia
+🏊🏽♀	mwanamke anayeogelea ngozi ya kahawia
+🏊🏽♂	mwanaume anayeogelea ngozi ya kahawia
 🏊🏾	mwogeleaji ngozi nyeusi kiasi
-🏊🏾‍♀	mwanamke anayeogelea ngozi nyeusi kiasi
-🏊🏾‍♂	mwanaume anayeogelea ngozi nyeusi kiasi
+🏊🏾♀	mwanamke anayeogelea ngozi nyeusi kiasi
+🏊🏾♂	mwanaume anayeogelea ngozi nyeusi kiasi
 🏊🏿	mwogeleaji ngozi nyeusi
-🏊🏿‍♀	mwanamke anayeogelea ngozi nyeusi
-🏊🏿‍♂	mwanaume anayeogelea ngozi nyeusi
+🏊🏿♀	mwanamke anayeogelea ngozi nyeusi
+🏊🏿♂	mwanaume anayeogelea ngozi nyeusi
 🏋	mbeba vyuma vizito
-🏋‍♀	mwanamke anayebeba vyuma vizito
-🏋‍♂	mwanamume anayebeba vyuma vizito
+🏋♀	mwanamke anayebeba vyuma vizito
+🏋♂	mwanamume anayebeba vyuma vizito
 🏋🏻	mbeba vyuma vizito ngozi nyeupe
-🏋🏻‍♀	mwanamke anayebeba vyuma vizito ngozi nyeupe
-🏋🏻‍♂	mwanamume anayebeba vyuma vizito ngozi nyeupe
+🏋🏻♀	mwanamke anayebeba vyuma vizito ngozi nyeupe
+🏋🏻♂	mwanamume anayebeba vyuma vizito ngozi nyeupe
 🏋🏼	mbeba vyuma vizito ngozi nyeupe kiasi
-🏋🏼‍♀	mwanamke anayebeba vyuma vizito ngozi nyeupe kiasi
-🏋🏼‍♂	mwanamume anayebeba vyuma vizito ngozi nyeupe kiasi
+🏋🏼♀	mwanamke anayebeba vyuma vizito ngozi nyeupe kiasi
+🏋🏼♂	mwanamume anayebeba vyuma vizito ngozi nyeupe kiasi
 🏋🏽	mbeba vyuma vizito ngozi ya kahawia
-🏋🏽‍♀	mwanamke anayebeba vyuma vizito ngozi ya kahawia
-🏋🏽‍♂	mwanamume anayebeba vyuma vizito ngozi ya kahawia
+🏋🏽♀	mwanamke anayebeba vyuma vizito ngozi ya kahawia
+🏋🏽♂	mwanamume anayebeba vyuma vizito ngozi ya kahawia
 🏋🏾	mbeba vyuma vizito ngozi nyeusi kiasi
-🏋🏾‍♀	mwanamke anayebeba vyuma vizito ngozi nyeusi kiasi
-🏋🏾‍♂	mwanamume anayebeba vyuma vizito ngozi nyeusi kiasi
+🏋🏾♀	mwanamke anayebeba vyuma vizito ngozi nyeusi kiasi
+🏋🏾♂	mwanamume anayebeba vyuma vizito ngozi nyeusi kiasi
 🏋🏿	mbeba vyuma vizito ngozi nyeusi
-🏋🏿‍♀	mwanamke anayebeba vyuma vizito ngozi nyeusi
-🏋🏿‍♂	mwanamume anayebeba vyuma vizito ngozi nyeusi
+🏋🏿♀	mwanamke anayebeba vyuma vizito ngozi nyeusi
+🏋🏿♂	mwanamume anayebeba vyuma vizito ngozi nyeusi
 🏌	mcheza gofu
-🏌‍♀	mwanamke anayecheza gofu
-🏌‍♂	mwanamume anayecheza gofu
+🏌♀	mwanamke anayecheza gofu
+🏌♂	mwanamume anayecheza gofu
 🏌🏻	mcheza gofu ngozi nyeupe
-🏌🏻‍♀	mwanamke anayecheza gofu ngozi nyeupe
-🏌🏻‍♂	mwanamume anayecheza gofu ngozi nyeupe
+🏌🏻♀	mwanamke anayecheza gofu ngozi nyeupe
+🏌🏻♂	mwanamume anayecheza gofu ngozi nyeupe
 🏌🏼	mcheza gofu ngozi nyeupe kiasi
-🏌🏼‍♀	mwanamke anayecheza gofu ngozi nyeupe kiasi
-🏌🏼‍♂	mwanamume anayecheza gofu ngozi nyeupe kiasi
+🏌🏼♀	mwanamke anayecheza gofu ngozi nyeupe kiasi
+🏌🏼♂	mwanamume anayecheza gofu ngozi nyeupe kiasi
 🏌🏽	mcheza gofu ngozi ya kahawia
-🏌🏽‍♀	mwanamke anayecheza gofu ngozi ya kahawia
-🏌🏽‍♂	mwanamume anayecheza gofu ngozi ya kahawia
+🏌🏽♀	mwanamke anayecheza gofu ngozi ya kahawia
+🏌🏽♂	mwanamume anayecheza gofu ngozi ya kahawia
 🏌🏾	mcheza gofu ngozi nyeusi kiasi
-🏌🏾‍♀	mwanamke anayecheza gofu ngozi nyeusi kiasi
-🏌🏾‍♂	mwanamume anayecheza gofu ngozi nyeusi kiasi
+🏌🏾♀	mwanamke anayecheza gofu ngozi nyeusi kiasi
+🏌🏾♂	mwanamume anayecheza gofu ngozi nyeusi kiasi
 🏌🏿	mcheza gofu ngozi nyeusi
-🏌🏿‍♀	mwanamke anayecheza gofu ngozi nyeusi
-🏌🏿‍♂	mwanamume anayecheza gofu ngozi nyeusi
+🏌🏿♀	mwanamke anayecheza gofu ngozi nyeusi
+🏌🏿♂	mwanamume anayecheza gofu ngozi nyeusi
 🏍	pikipiki
 🏎	gari la mashindano
 🏏	kriketi
@@ -1132,10 +1133,10 @@ $textwords
 🏯	kasri la kijapani
 🏰	kasri
 🏳	kupeperusha bendera nyeupe
-🏳‍⚧	bendera ya wageuza jinsia
-🏳‍🌈	bendera ya upinde wa mvua
+🏳⚧	bendera ya wageuza jinsia
+🏳🌈	bendera ya upinde wa mvua
 🏴	kupeperusha bendera nyeusi
-🏴‍☠	bendera ya maharamia
+🏴☠	bendera ya maharamia
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	bendera Uingereza
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	bendera Uskoti
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	bendera Welisi
@@ -1153,7 +1154,7 @@ $textwords
 🐆	chui
 🐇	sungura
 🐈	paka
-🐈‍⬛	paka mweusi
+🐈⬛	paka mweusi
 🐉	dragoni
 🐊	mamba
 🐋	nyangumi
@@ -1167,7 +1168,7 @@ $textwords
 🐓	jogoo
 🐔	kuku
 🐕	mbwa
-🐕‍🦺	mbwa msaidizi
+🐕🦺	mbwa msaidizi
 🐖	nguruwe
 🐗	uso wa nguruwe dume
 🐘	ndovu
@@ -1185,8 +1186,8 @@ $textwords
 🐤	kifaranga
 🐥	kifaranga kinachotazama mbele
 🐦	ndege
-🐦‍⬛	ndege mweusi
-🐦‍🔥	finiksi
+🐦⬛	ndege mweusi
+🐦🔥	finiksi
 🐧	pengwini
 🐨	koala
 🐩	kijibwa
@@ -1208,14 +1209,14 @@ $textwords
 🐹	uso wa buku
 🐺	mbwa mwitu
 🐻	dubu
-🐻‍❄	dubu barafu
+🐻❄	dubu barafu
 🐼	panda
 🐽	pua la nguruwe
 🐾	nyayo za mnyama
 🐿	kindimilia
 👀	macho
 👁	jicho
-👁‍🗨	jicho ndani ya puto la usemi unaoelekea kulia
+👁🗨	jicho ndani ya puto la usemi unaoelekea kulia
 👂	sikio
 👂🏻	sikio ngozi nyeupe
 👂🏼	sikio ngozi nyeupe kiasi
@@ -1330,662 +1331,662 @@ $textwords
 👧🏾	msichana ngozi nyeusi kiasi
 👧🏿	msichana ngozi nyeusi
 👨	mwanamume
-👨‍✈	rubani wa kiume
-👨‍❤‍👨	mume na mke na ishara ya moyo mwanamume na mwanamume
-👨‍❤‍💋‍👨	busu mwanamume na mwanamume
-👨‍⚕	mhudumu wa afya wa kiume
-👨‍⚖	jaji wa kiume
-👨‍🌾	mkulima wa kiume
-👨‍🍳	mpishi wa kiume
-👨‍🍼	mwanamume anayemlisha mtoto
-👨‍🎓	mwanafunzi na kofia ya kufuzu
-👨‍🎤	mwimbaji wa kiume
-👨‍🎨	mchoraji wa kiume
-👨‍🏫	mwalimu na ubao
-👨‍🏭	mwanamume na gesi ya kuchoma
+👨✈	rubani wa kiume
+👨❤👨	mume na mke na ishara ya moyo mwanamume na mwanamume
+👨❤💋👨	busu mwanamume na mwanamume
+👨⚕	mhudumu wa afya wa kiume
+👨⚖	jaji wa kiume
+👨🌾	mkulima wa kiume
+👨🍳	mpishi wa kiume
+👨🍼	mwanamume anayemlisha mtoto
+👨🎓	mwanafunzi na kofia ya kufuzu
+👨🎤	mwimbaji wa kiume
+👨🎨	mchoraji wa kiume
+👨🏫	mwalimu na ubao
+👨🏭	mwanamume na gesi ya kuchoma
 👨🏻	mwanamume ngozi nyeupe
-👨🏻‍✈	rubani wa kiume ngozi nyeupe
-👨🏻‍❤‍👨🏻	mume na mke na ishara ya moyo mwanamume mwanamume na ngozi nyeupe
-👨🏻‍❤‍👨🏼	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe na ngozi nyeupe kiasi
-👨🏻‍❤‍👨🏽	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe na ngozi ya kahawia
-👨🏻‍❤‍👨🏾	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe na ngozi nyeusi kiasi
-👨🏻‍❤‍👨🏿	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe na ngozi nyeusi
-👨🏻‍❤‍💋‍👨🏻	busu mwanamume mwanamume na ngozi nyeupe
-👨🏻‍❤‍💋‍👨🏼	busu mwanamume mwanamume ngozi nyeupe na ngozi nyeupe kiasi
-👨🏻‍❤‍💋‍👨🏽	busu mwanamume mwanamume ngozi nyeupe na ngozi ya kahawia
-👨🏻‍❤‍💋‍👨🏾	busu mwanamume mwanamume ngozi nyeupe na ngozi nyeusi kiasi
-👨🏻‍❤‍💋‍👨🏿	busu mwanamume mwanamume ngozi nyeupe na ngozi nyeusi
-👨🏻‍⚕	mhudumu wa afya wa kiume ngozi nyeupe
-👨🏻‍⚖	jaji wa kiume ngozi nyeupe
-👨🏻‍🌾	mkulima wa kiume ngozi nyeupe
-👨🏻‍🍳	mpishi wa kiume ngozi nyeupe
-👨🏻‍🍼	mwanamume anayemlisha mtoto ngozi nyeupe
-👨🏻‍🎓	mwanafunzi na kofia ya kufuzu ngozi nyeupe
-👨🏻‍🎤	mwimbaji wa kiume ngozi nyeupe
-👨🏻‍🎨	mchoraji wa kiume ngozi nyeupe
-👨🏻‍🏫	mwalimu na ubao ngozi nyeupe
-👨🏻‍🏭	mwanamume na gesi ya kuchoma ngozi nyeupe
-👨🏻‍🐰‍👨🏼	wanaume wanaosherehekea ngozi nyeupe na ngozi nyeupe kiasi
-👨🏻‍🐰‍👨🏽	wanaume wanaosherehekea ngozi nyeupe na ngozi ya kahawia
-👨🏻‍🐰‍👨🏾	wanaume wanaosherehekea ngozi nyeupe na ngozi nyeusi kiasi
-👨🏻‍🐰‍👨🏿	wanaume wanaosherehekea ngozi nyeupe na ngozi nyeusi
-👨🏻‍💻	mwanateknolojia wa kiume ngozi nyeupe
-👨🏻‍💼	mwanamume aliyevaa nadhifu ngozi nyeupe
-👨🏻‍🔧	fundi mitambo wa kiume ngozi nyeupe
-👨🏻‍🔬	mwanasayansi wa kiume ngozi nyeupe
-👨🏻‍🚀	mwanaanga wa kiume ngozi nyeupe
-👨🏻‍🚒	mzimamoto wa kiume ngozi nyeupe
-👨🏻‍🤝‍👨🏼	wanaume walioshikana mikono ngozi nyeupe na ngozi nyeupe kiasi
-👨🏻‍🤝‍👨🏽	wanaume walioshikana mikono ngozi nyeupe na ngozi ya kahawia
-👨🏻‍🤝‍👨🏾	wanaume walioshikana mikono ngozi nyeupe na ngozi nyeusi kiasi
-👨🏻‍🤝‍👨🏿	wanaume walioshikana mikono ngozi nyeupe na ngozi nyeusi
-👨🏻‍🦯	mwanamume anayetembea kwa mkongojo ngozi nyeupe
-👨🏻‍🦯‍➡	mwanamume anayetembea kwa mkongojo ngozi nyeupe na inayoangalia kulia
-👨🏻‍🦰	mwanamume ngozi nyeupe na nywele nyekundu
-👨🏻‍🦱	mwanamume ngozi nyeupe na nywele yenye mawimbi
-👨🏻‍🦲	mwanamume ngozi nyeupe na upara
-👨🏻‍🦳	mwanamume ngozi nyeupe na nywele nyeupe
-👨🏻‍🦼	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeupe
-👨🏻‍🦼‍➡	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeupe na inayoangalia kulia
-👨🏻‍🦽	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeupe
-👨🏻‍🦽‍➡	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeupe na inayoangalia kulia
-👨🏻‍🫯‍👨🏼	wanaume wanaomenyana miereka ngozi nyeupe na ngozi nyeupe kiasi
-👨🏻‍🫯‍👨🏽	wanaume wanaomenyana miereka ngozi nyeupe na ngozi ya kahawia
-👨🏻‍🫯‍👨🏾	wanaume wanaomenyana miereka ngozi nyeupe na ngozi nyeusi kiasi
-👨🏻‍🫯‍👨🏿	wanaume wanaomenyana miereka ngozi nyeupe na ngozi nyeusi
+👨🏻✈	rubani wa kiume ngozi nyeupe
+👨🏻❤👨🏻	mume na mke na ishara ya moyo mwanamume mwanamume na ngozi nyeupe
+👨🏻❤👨🏼	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe na ngozi nyeupe kiasi
+👨🏻❤👨🏽	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe na ngozi ya kahawia
+👨🏻❤👨🏾	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe na ngozi nyeusi kiasi
+👨🏻❤👨🏿	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe na ngozi nyeusi
+👨🏻❤💋👨🏻	busu mwanamume mwanamume na ngozi nyeupe
+👨🏻❤💋👨🏼	busu mwanamume mwanamume ngozi nyeupe na ngozi nyeupe kiasi
+👨🏻❤💋👨🏽	busu mwanamume mwanamume ngozi nyeupe na ngozi ya kahawia
+👨🏻❤💋👨🏾	busu mwanamume mwanamume ngozi nyeupe na ngozi nyeusi kiasi
+👨🏻❤💋👨🏿	busu mwanamume mwanamume ngozi nyeupe na ngozi nyeusi
+👨🏻⚕	mhudumu wa afya wa kiume ngozi nyeupe
+👨🏻⚖	jaji wa kiume ngozi nyeupe
+👨🏻🌾	mkulima wa kiume ngozi nyeupe
+👨🏻🍳	mpishi wa kiume ngozi nyeupe
+👨🏻🍼	mwanamume anayemlisha mtoto ngozi nyeupe
+👨🏻🎓	mwanafunzi na kofia ya kufuzu ngozi nyeupe
+👨🏻🎤	mwimbaji wa kiume ngozi nyeupe
+👨🏻🎨	mchoraji wa kiume ngozi nyeupe
+👨🏻🏫	mwalimu na ubao ngozi nyeupe
+👨🏻🏭	mwanamume na gesi ya kuchoma ngozi nyeupe
+👨🏻🐰👨🏼	wanaume wanaosherehekea ngozi nyeupe na ngozi nyeupe kiasi
+👨🏻🐰👨🏽	wanaume wanaosherehekea ngozi nyeupe na ngozi ya kahawia
+👨🏻🐰👨🏾	wanaume wanaosherehekea ngozi nyeupe na ngozi nyeusi kiasi
+👨🏻🐰👨🏿	wanaume wanaosherehekea ngozi nyeupe na ngozi nyeusi
+👨🏻💻	mwanateknolojia wa kiume ngozi nyeupe
+👨🏻💼	mwanamume aliyevaa nadhifu ngozi nyeupe
+👨🏻🔧	fundi mitambo wa kiume ngozi nyeupe
+👨🏻🔬	mwanasayansi wa kiume ngozi nyeupe
+👨🏻🚀	mwanaanga wa kiume ngozi nyeupe
+👨🏻🚒	mzimamoto wa kiume ngozi nyeupe
+👨🏻🤝👨🏼	wanaume walioshikana mikono ngozi nyeupe na ngozi nyeupe kiasi
+👨🏻🤝👨🏽	wanaume walioshikana mikono ngozi nyeupe na ngozi ya kahawia
+👨🏻🤝👨🏾	wanaume walioshikana mikono ngozi nyeupe na ngozi nyeusi kiasi
+👨🏻🤝👨🏿	wanaume walioshikana mikono ngozi nyeupe na ngozi nyeusi
+👨🏻🦯	mwanamume anayetembea kwa mkongojo ngozi nyeupe
+👨🏻🦯➡	mwanamume anayetembea kwa mkongojo ngozi nyeupe na inayoangalia kulia
+👨🏻🦰	mwanamume ngozi nyeupe na nywele nyekundu
+👨🏻🦱	mwanamume ngozi nyeupe na nywele yenye mawimbi
+👨🏻🦲	mwanamume ngozi nyeupe na upara
+👨🏻🦳	mwanamume ngozi nyeupe na nywele nyeupe
+👨🏻🦼	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeupe
+👨🏻🦼➡	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeupe na inayoangalia kulia
+👨🏻🦽	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeupe
+👨🏻🦽➡	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeupe na inayoangalia kulia
+👨🏻🫯👨🏼	wanaume wanaomenyana miereka ngozi nyeupe na ngozi nyeupe kiasi
+👨🏻🫯👨🏽	wanaume wanaomenyana miereka ngozi nyeupe na ngozi ya kahawia
+👨🏻🫯👨🏾	wanaume wanaomenyana miereka ngozi nyeupe na ngozi nyeusi kiasi
+👨🏻🫯👨🏿	wanaume wanaomenyana miereka ngozi nyeupe na ngozi nyeusi
 👨🏼	mwanamume ngozi nyeupe kiasi
-👨🏼‍✈	rubani wa kiume ngozi nyeupe kiasi
-👨🏼‍❤‍👨🏻	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe kiasi na ngozi nyeupe
-👨🏼‍❤‍👨🏼	mume na mke na ishara ya moyo mwanamume mwanamume na ngozi nyeupe kiasi
-👨🏼‍❤‍👨🏽	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe kiasi na ngozi ya kahawia
-👨🏼‍❤‍👨🏾	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe kiasi na ngozi nyeusi kiasi
-👨🏼‍❤‍👨🏿	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe kiasi na ngozi nyeusi
-👨🏼‍❤‍💋‍👨🏻	busu mwanamume mwanamume ngozi nyeupe kiasi na ngozi nyeupe
-👨🏼‍❤‍💋‍👨🏼	busu mwanamume mwanamume na ngozi nyeupe kiasi
-👨🏼‍❤‍💋‍👨🏽	busu mwanamume mwanamume ngozi nyeupe kiasi na ngozi ya kahawia
-👨🏼‍❤‍💋‍👨🏾	busu mwanamume mwanamume ngozi nyeupe kiasi na ngozi nyeusi kiasi
-👨🏼‍❤‍💋‍👨🏿	busu mwanamume mwanamume ngozi nyeupe kiasi na ngozi nyeusi
-👨🏼‍⚕	mhudumu wa afya wa kiume ngozi nyeupe kiasi
-👨🏼‍⚖	jaji wa kiume ngozi nyeupe kiasi
-👨🏼‍🌾	mkulima wa kiume ngozi nyeupe kiasi
-👨🏼‍🍳	mpishi wa kiume ngozi nyeupe kiasi
-👨🏼‍🍼	mwanamume anayemlisha mtoto ngozi nyeupe kiasi
-👨🏼‍🎓	mwanafunzi na kofia ya kufuzu ngozi nyeupe kiasi
-👨🏼‍🎤	mwimbaji wa kiume ngozi nyeupe kiasi
-👨🏼‍🎨	mchoraji wa kiume ngozi nyeupe kiasi
-👨🏼‍🏫	mwalimu na ubao ngozi nyeupe kiasi
-👨🏼‍🏭	mwanamume na gesi ya kuchoma ngozi nyeupe kiasi
-👨🏼‍🐰‍👨🏻	wanaume wanaosherehekea ngozi nyeupe kiasi na ngozi nyeupe
-👨🏼‍🐰‍👨🏽	wanaume wanaosherehekea ngozi nyeupe kiasi na ngozi ya kahawia
-👨🏼‍🐰‍👨🏾	wanaume wanaosherehekea ngozi nyeupe kiasi na ngozi nyeusi kiasi
-👨🏼‍🐰‍👨🏿	wanaume wanaosherehekea ngozi nyeupe kiasi na ngozi nyeusi
-👨🏼‍💻	mwanateknolojia wa kiume ngozi nyeupe kiasi
-👨🏼‍💼	mwanamume aliyevaa nadhifu ngozi nyeupe kiasi
-👨🏼‍🔧	fundi mitambo wa kiume ngozi nyeupe kiasi
-👨🏼‍🔬	mwanasayansi wa kiume ngozi nyeupe kiasi
-👨🏼‍🚀	mwanaanga wa kiume ngozi nyeupe kiasi
-👨🏼‍🚒	mzimamoto wa kiume ngozi nyeupe kiasi
-👨🏼‍🤝‍👨🏻	wanaume walioshikana mikono ngozi nyeupe kiasi na ngozi nyeupe
-👨🏼‍🤝‍👨🏽	wanaume walioshikana mikono ngozi nyeupe kiasi na ngozi ya kahawia
-👨🏼‍🤝‍👨🏾	wanaume walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi kiasi
-👨🏼‍🤝‍👨🏿	wanaume walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi
-👨🏼‍🦯	mwanamume anayetembea kwa mkongojo ngozi nyeupe kiasi
-👨🏼‍🦯‍➡	mwanamume anayetembea kwa mkongojo ngozi nyeupe kiasi na inayoangalia kulia
-👨🏼‍🦰	mwanamume ngozi nyeupe kiasi na nywele nyekundu
-👨🏼‍🦱	mwanamume ngozi nyeupe kiasi na nywele yenye mawimbi
-👨🏼‍🦲	mwanamume ngozi nyeupe kiasi na upara
-👨🏼‍🦳	mwanamume ngozi nyeupe kiasi na nywele nyeupe
-👨🏼‍🦼	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeupe kiasi
-👨🏼‍🦼‍➡	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeupe kiasi na inayoangalia kulia
-👨🏼‍🦽	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeupe kiasi
-👨🏼‍🦽‍➡	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeupe kiasi na inayoangalia kulia
-👨🏼‍🫯‍👨🏻	wanaume wanaomenyana miereka ngozi nyeupe kiasi na ngozi nyeupe
-👨🏼‍🫯‍👨🏽	wanaume wanaomenyana miereka ngozi nyeupe kiasi na ngozi ya kahawia
-👨🏼‍🫯‍👨🏾	wanaume wanaomenyana miereka ngozi nyeupe kiasi na ngozi nyeusi kiasi
-👨🏼‍🫯‍👨🏿	wanaume wanaomenyana miereka ngozi nyeupe kiasi na ngozi nyeusi
+👨🏼✈	rubani wa kiume ngozi nyeupe kiasi
+👨🏼❤👨🏻	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe kiasi na ngozi nyeupe
+👨🏼❤👨🏼	mume na mke na ishara ya moyo mwanamume mwanamume na ngozi nyeupe kiasi
+👨🏼❤👨🏽	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe kiasi na ngozi ya kahawia
+👨🏼❤👨🏾	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe kiasi na ngozi nyeusi kiasi
+👨🏼❤👨🏿	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeupe kiasi na ngozi nyeusi
+👨🏼❤💋👨🏻	busu mwanamume mwanamume ngozi nyeupe kiasi na ngozi nyeupe
+👨🏼❤💋👨🏼	busu mwanamume mwanamume na ngozi nyeupe kiasi
+👨🏼❤💋👨🏽	busu mwanamume mwanamume ngozi nyeupe kiasi na ngozi ya kahawia
+👨🏼❤💋👨🏾	busu mwanamume mwanamume ngozi nyeupe kiasi na ngozi nyeusi kiasi
+👨🏼❤💋👨🏿	busu mwanamume mwanamume ngozi nyeupe kiasi na ngozi nyeusi
+👨🏼⚕	mhudumu wa afya wa kiume ngozi nyeupe kiasi
+👨🏼⚖	jaji wa kiume ngozi nyeupe kiasi
+👨🏼🌾	mkulima wa kiume ngozi nyeupe kiasi
+👨🏼🍳	mpishi wa kiume ngozi nyeupe kiasi
+👨🏼🍼	mwanamume anayemlisha mtoto ngozi nyeupe kiasi
+👨🏼🎓	mwanafunzi na kofia ya kufuzu ngozi nyeupe kiasi
+👨🏼🎤	mwimbaji wa kiume ngozi nyeupe kiasi
+👨🏼🎨	mchoraji wa kiume ngozi nyeupe kiasi
+👨🏼🏫	mwalimu na ubao ngozi nyeupe kiasi
+👨🏼🏭	mwanamume na gesi ya kuchoma ngozi nyeupe kiasi
+👨🏼🐰👨🏻	wanaume wanaosherehekea ngozi nyeupe kiasi na ngozi nyeupe
+👨🏼🐰👨🏽	wanaume wanaosherehekea ngozi nyeupe kiasi na ngozi ya kahawia
+👨🏼🐰👨🏾	wanaume wanaosherehekea ngozi nyeupe kiasi na ngozi nyeusi kiasi
+👨🏼🐰👨🏿	wanaume wanaosherehekea ngozi nyeupe kiasi na ngozi nyeusi
+👨🏼💻	mwanateknolojia wa kiume ngozi nyeupe kiasi
+👨🏼💼	mwanamume aliyevaa nadhifu ngozi nyeupe kiasi
+👨🏼🔧	fundi mitambo wa kiume ngozi nyeupe kiasi
+👨🏼🔬	mwanasayansi wa kiume ngozi nyeupe kiasi
+👨🏼🚀	mwanaanga wa kiume ngozi nyeupe kiasi
+👨🏼🚒	mzimamoto wa kiume ngozi nyeupe kiasi
+👨🏼🤝👨🏻	wanaume walioshikana mikono ngozi nyeupe kiasi na ngozi nyeupe
+👨🏼🤝👨🏽	wanaume walioshikana mikono ngozi nyeupe kiasi na ngozi ya kahawia
+👨🏼🤝👨🏾	wanaume walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi kiasi
+👨🏼🤝👨🏿	wanaume walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi
+👨🏼🦯	mwanamume anayetembea kwa mkongojo ngozi nyeupe kiasi
+👨🏼🦯➡	mwanamume anayetembea kwa mkongojo ngozi nyeupe kiasi na inayoangalia kulia
+👨🏼🦰	mwanamume ngozi nyeupe kiasi na nywele nyekundu
+👨🏼🦱	mwanamume ngozi nyeupe kiasi na nywele yenye mawimbi
+👨🏼🦲	mwanamume ngozi nyeupe kiasi na upara
+👨🏼🦳	mwanamume ngozi nyeupe kiasi na nywele nyeupe
+👨🏼🦼	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeupe kiasi
+👨🏼🦼➡	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeupe kiasi na inayoangalia kulia
+👨🏼🦽	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeupe kiasi
+👨🏼🦽➡	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeupe kiasi na inayoangalia kulia
+👨🏼🫯👨🏻	wanaume wanaomenyana miereka ngozi nyeupe kiasi na ngozi nyeupe
+👨🏼🫯👨🏽	wanaume wanaomenyana miereka ngozi nyeupe kiasi na ngozi ya kahawia
+👨🏼🫯👨🏾	wanaume wanaomenyana miereka ngozi nyeupe kiasi na ngozi nyeusi kiasi
+👨🏼🫯👨🏿	wanaume wanaomenyana miereka ngozi nyeupe kiasi na ngozi nyeusi
 👨🏽	mwanamume ngozi ya kahawia
-👨🏽‍✈	rubani wa kiume ngozi ya kahawia
-👨🏽‍❤‍👨🏻	mume na mke na ishara ya moyo mwanamume mwanamume ngozi ya kahawia na ngozi nyeupe
-👨🏽‍❤‍👨🏼	mume na mke na ishara ya moyo mwanamume mwanamume ngozi ya kahawia na ngozi nyeupe kiasi
-👨🏽‍❤‍👨🏽	mume na mke na ishara ya moyo mwanamume mwanamume na ngozi ya kahawia
-👨🏽‍❤‍👨🏾	mume na mke na ishara ya moyo mwanamume mwanamume ngozi ya kahawia na ngozi nyeusi kiasi
-👨🏽‍❤‍👨🏿	mume na mke na ishara ya moyo mwanamume mwanamume ngozi ya kahawia na ngozi nyeusi
-👨🏽‍❤‍💋‍👨🏻	busu mwanamume mwanamume ngozi ya kahawia na ngozi nyeupe
-👨🏽‍❤‍💋‍👨🏼	busu mwanamume mwanamume ngozi ya kahawia na ngozi nyeupe kiasi
-👨🏽‍❤‍💋‍👨🏽	busu mwanamume mwanamume na ngozi ya kahawia
-👨🏽‍❤‍💋‍👨🏾	busu mwanamume mwanamume ngozi ya kahawia na ngozi nyeusi kiasi
-👨🏽‍❤‍💋‍👨🏿	busu mwanamume mwanamume ngozi ya kahawia na ngozi nyeusi
-👨🏽‍⚕	mhudumu wa afya wa kiume ngozi ya kahawia
-👨🏽‍⚖	jaji wa kiume ngozi ya kahawia
-👨🏽‍🌾	mkulima wa kiume ngozi ya kahawia
-👨🏽‍🍳	mpishi wa kiume ngozi ya kahawia
-👨🏽‍🍼	mwanamume anayemlisha mtoto ngozi ya kahawia
-👨🏽‍🎓	mwanafunzi na kofia ya kufuzu ngozi ya kahawia
-👨🏽‍🎤	mwimbaji wa kiume ngozi ya kahawia
-👨🏽‍🎨	mchoraji wa kiume ngozi ya kahawia
-👨🏽‍🏫	mwalimu na ubao ngozi ya kahawia
-👨🏽‍🏭	mwanamume na gesi ya kuchoma ngozi ya kahawia
-👨🏽‍🐰‍👨🏻	wanaume wanaosherehekea ngozi ya kahawia na ngozi nyeupe
-👨🏽‍🐰‍👨🏼	wanaume wanaosherehekea ngozi ya kahawia na ngozi nyeupe kiasi
-👨🏽‍🐰‍👨🏾	wanaume wanaosherehekea ngozi ya kahawia na ngozi nyeusi kiasi
-👨🏽‍🐰‍👨🏿	wanaume wanaosherehekea ngozi ya kahawia na ngozi nyeusi
-👨🏽‍💻	mwanateknolojia wa kiume ngozi ya kahawia
-👨🏽‍💼	mwanamume aliyevaa nadhifu ngozi ya kahawia
-👨🏽‍🔧	fundi mitambo wa kiume ngozi ya kahawia
-👨🏽‍🔬	mwanasayansi wa kiume ngozi ya kahawia
-👨🏽‍🚀	mwanaanga wa kiume ngozi ya kahawia
-👨🏽‍🚒	mzimamoto wa kiume ngozi ya kahawia
-👨🏽‍🤝‍👨🏻	wanaume walioshikana mikono ngozi ya kahawia na ngozi nyeupe
-👨🏽‍🤝‍👨🏼	wanaume walioshikana mikono ngozi ya kahawia na ngozi nyeupe kiasi
-👨🏽‍🤝‍👨🏾	wanaume walioshikana mikono ngozi ya kahawia na ngozi nyeusi kiasi
-👨🏽‍🤝‍👨🏿	wanaume walioshikana mikono ngozi ya kahawia na ngozi nyeusi
-👨🏽‍🦯	mwanamume anayetembea kwa mkongojo ngozi ya kahawia
-👨🏽‍🦯‍➡	mwanamume anayetembea kwa mkongojo ngozi ya kahawia na inayoangalia kulia
-👨🏽‍🦰	mwanamume ngozi ya kahawia na nywele nyekundu
-👨🏽‍🦱	mwanamume ngozi ya kahawia na nywele yenye mawimbi
-👨🏽‍🦲	mwanamume ngozi ya kahawia na upara
-👨🏽‍🦳	mwanamume ngozi ya kahawia na nywele nyeupe
-👨🏽‍🦼	Mtu aliyeketi kwenye kiti cha magurudumu ngozi ya kahawia
-👨🏽‍🦼‍➡	Mtu aliyeketi kwenye kiti cha magurudumu ngozi ya kahawia na inayoangalia kulia
-👨🏽‍🦽	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi ya kahawia
-👨🏽‍🦽‍➡	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi ya kahawia na inayoangalia kulia
-👨🏽‍🫯‍👨🏻	wanaume wanaomenyana miereka ngozi ya kahawia na ngozi nyeupe
-👨🏽‍🫯‍👨🏼	wanaume wanaomenyana miereka ngozi ya kahawia na ngozi nyeupe kiasi
-👨🏽‍🫯‍👨🏾	wanaume wanaomenyana miereka ngozi ya kahawia na ngozi nyeusi kiasi
-👨🏽‍🫯‍👨🏿	wanaume wanaomenyana miereka ngozi ya kahawia na ngozi nyeusi
+👨🏽✈	rubani wa kiume ngozi ya kahawia
+👨🏽❤👨🏻	mume na mke na ishara ya moyo mwanamume mwanamume ngozi ya kahawia na ngozi nyeupe
+👨🏽❤👨🏼	mume na mke na ishara ya moyo mwanamume mwanamume ngozi ya kahawia na ngozi nyeupe kiasi
+👨🏽❤👨🏽	mume na mke na ishara ya moyo mwanamume mwanamume na ngozi ya kahawia
+👨🏽❤👨🏾	mume na mke na ishara ya moyo mwanamume mwanamume ngozi ya kahawia na ngozi nyeusi kiasi
+👨🏽❤👨🏿	mume na mke na ishara ya moyo mwanamume mwanamume ngozi ya kahawia na ngozi nyeusi
+👨🏽❤💋👨🏻	busu mwanamume mwanamume ngozi ya kahawia na ngozi nyeupe
+👨🏽❤💋👨🏼	busu mwanamume mwanamume ngozi ya kahawia na ngozi nyeupe kiasi
+👨🏽❤💋👨🏽	busu mwanamume mwanamume na ngozi ya kahawia
+👨🏽❤💋👨🏾	busu mwanamume mwanamume ngozi ya kahawia na ngozi nyeusi kiasi
+👨🏽❤💋👨🏿	busu mwanamume mwanamume ngozi ya kahawia na ngozi nyeusi
+👨🏽⚕	mhudumu wa afya wa kiume ngozi ya kahawia
+👨🏽⚖	jaji wa kiume ngozi ya kahawia
+👨🏽🌾	mkulima wa kiume ngozi ya kahawia
+👨🏽🍳	mpishi wa kiume ngozi ya kahawia
+👨🏽🍼	mwanamume anayemlisha mtoto ngozi ya kahawia
+👨🏽🎓	mwanafunzi na kofia ya kufuzu ngozi ya kahawia
+👨🏽🎤	mwimbaji wa kiume ngozi ya kahawia
+👨🏽🎨	mchoraji wa kiume ngozi ya kahawia
+👨🏽🏫	mwalimu na ubao ngozi ya kahawia
+👨🏽🏭	mwanamume na gesi ya kuchoma ngozi ya kahawia
+👨🏽🐰👨🏻	wanaume wanaosherehekea ngozi ya kahawia na ngozi nyeupe
+👨🏽🐰👨🏼	wanaume wanaosherehekea ngozi ya kahawia na ngozi nyeupe kiasi
+👨🏽🐰👨🏾	wanaume wanaosherehekea ngozi ya kahawia na ngozi nyeusi kiasi
+👨🏽🐰👨🏿	wanaume wanaosherehekea ngozi ya kahawia na ngozi nyeusi
+👨🏽💻	mwanateknolojia wa kiume ngozi ya kahawia
+👨🏽💼	mwanamume aliyevaa nadhifu ngozi ya kahawia
+👨🏽🔧	fundi mitambo wa kiume ngozi ya kahawia
+👨🏽🔬	mwanasayansi wa kiume ngozi ya kahawia
+👨🏽🚀	mwanaanga wa kiume ngozi ya kahawia
+👨🏽🚒	mzimamoto wa kiume ngozi ya kahawia
+👨🏽🤝👨🏻	wanaume walioshikana mikono ngozi ya kahawia na ngozi nyeupe
+👨🏽🤝👨🏼	wanaume walioshikana mikono ngozi ya kahawia na ngozi nyeupe kiasi
+👨🏽🤝👨🏾	wanaume walioshikana mikono ngozi ya kahawia na ngozi nyeusi kiasi
+👨🏽🤝👨🏿	wanaume walioshikana mikono ngozi ya kahawia na ngozi nyeusi
+👨🏽🦯	mwanamume anayetembea kwa mkongojo ngozi ya kahawia
+👨🏽🦯➡	mwanamume anayetembea kwa mkongojo ngozi ya kahawia na inayoangalia kulia
+👨🏽🦰	mwanamume ngozi ya kahawia na nywele nyekundu
+👨🏽🦱	mwanamume ngozi ya kahawia na nywele yenye mawimbi
+👨🏽🦲	mwanamume ngozi ya kahawia na upara
+👨🏽🦳	mwanamume ngozi ya kahawia na nywele nyeupe
+👨🏽🦼	Mtu aliyeketi kwenye kiti cha magurudumu ngozi ya kahawia
+👨🏽🦼➡	Mtu aliyeketi kwenye kiti cha magurudumu ngozi ya kahawia na inayoangalia kulia
+👨🏽🦽	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi ya kahawia
+👨🏽🦽➡	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi ya kahawia na inayoangalia kulia
+👨🏽🫯👨🏻	wanaume wanaomenyana miereka ngozi ya kahawia na ngozi nyeupe
+👨🏽🫯👨🏼	wanaume wanaomenyana miereka ngozi ya kahawia na ngozi nyeupe kiasi
+👨🏽🫯👨🏾	wanaume wanaomenyana miereka ngozi ya kahawia na ngozi nyeusi kiasi
+👨🏽🫯👨🏿	wanaume wanaomenyana miereka ngozi ya kahawia na ngozi nyeusi
 👨🏾	mwanamume ngozi nyeusi kiasi
-👨🏾‍✈	rubani wa kiume ngozi nyeusi kiasi
-👨🏾‍❤‍👨🏻	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi kiasi na ngozi nyeupe
-👨🏾‍❤‍👨🏼	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi kiasi na ngozi nyeupe kiasi
-👨🏾‍❤‍👨🏽	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi kiasi na ngozi ya kahawia
-👨🏾‍❤‍👨🏾	mume na mke na ishara ya moyo mwanamume mwanamume na ngozi nyeusi kiasi
-👨🏾‍❤‍👨🏿	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi kiasi na ngozi nyeusi
-👨🏾‍❤‍💋‍👨🏻	busu mwanamume mwanamume ngozi nyeusi kiasi na ngozi nyeupe
-👨🏾‍❤‍💋‍👨🏼	busu mwanamume mwanamume ngozi nyeusi kiasi na ngozi nyeupe kiasi
-👨🏾‍❤‍💋‍👨🏽	busu mwanamume mwanamume ngozi nyeusi kiasi na ngozi ya kahawia
-👨🏾‍❤‍💋‍👨🏾	busu mwanamume mwanamume na ngozi nyeusi kiasi
-👨🏾‍❤‍💋‍👨🏿	busu mwanamume mwanamume ngozi nyeusi kiasi na ngozi nyeusi
-👨🏾‍⚕	mhudumu wa afya wa kiume ngozi nyeusi kiasi
-👨🏾‍⚖	jaji wa kiume ngozi nyeusi kiasi
-👨🏾‍🌾	mkulima wa kiume ngozi nyeusi kiasi
-👨🏾‍🍳	mpishi wa kiume ngozi nyeusi kiasi
-👨🏾‍🍼	mwanamume anayemlisha mtoto ngozi nyeusi kiasi
-👨🏾‍🎓	mwanafunzi na kofia ya kufuzu ngozi nyeusi kiasi
-👨🏾‍🎤	mwimbaji wa kiume ngozi nyeusi kiasi
-👨🏾‍🎨	mchoraji wa kiume ngozi nyeusi kiasi
-👨🏾‍🏫	mwalimu na ubao ngozi nyeusi kiasi
-👨🏾‍🏭	mwanamume na gesi ya kuchoma ngozi nyeusi kiasi
-👨🏾‍🐰‍👨🏻	wanaume wanaosherehekea ngozi nyeusi kiasi na ngozi nyeupe
-👨🏾‍🐰‍👨🏼	wanaume wanaosherehekea ngozi nyeusi kiasi na ngozi nyeupe kiasi
-👨🏾‍🐰‍👨🏽	wanaume wanaosherehekea ngozi nyeusi kiasi na ngozi ya kahawia
-👨🏾‍🐰‍👨🏿	wanaume wanaosherehekea ngozi nyeusi kiasi na ngozi nyeusi
-👨🏾‍💻	mwanateknolojia wa kiume ngozi nyeusi kiasi
-👨🏾‍💼	mwanamume aliyevaa nadhifu ngozi nyeusi kiasi
-👨🏾‍🔧	fundi mitambo wa kiume ngozi nyeusi kiasi
-👨🏾‍🔬	mwanasayansi wa kiume ngozi nyeusi kiasi
-👨🏾‍🚀	mwanaanga wa kiume ngozi nyeusi kiasi
-👨🏾‍🚒	mzimamoto wa kiume ngozi nyeusi kiasi
-👨🏾‍🤝‍👨🏻	wanaume walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe
-👨🏾‍🤝‍👨🏼	wanaume walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe kiasi
-👨🏾‍🤝‍👨🏽	wanaume walioshikana mikono ngozi nyeusi kiasi na ngozi ya kahawia
-👨🏾‍🤝‍👨🏿	wanaume walioshikana mikono ngozi nyeusi kiasi na ngozi nyeusi
-👨🏾‍🦯	mwanamume anayetembea kwa mkongojo ngozi nyeusi kiasi
-👨🏾‍🦯‍➡	mwanamume anayetembea kwa mkongojo ngozi nyeusi kiasi na inayoangalia kulia
-👨🏾‍🦰	mwanamume ngozi nyeusi kiasi na nywele nyekundu
-👨🏾‍🦱	mwanamume ngozi nyeusi kiasi na nywele yenye mawimbi
-👨🏾‍🦲	mwanamume ngozi nyeusi kiasi na upara
-👨🏾‍🦳	mwanamume ngozi nyeusi kiasi na nywele nyeupe
-👨🏾‍🦼	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeusi kiasi
-👨🏾‍🦼‍➡	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeusi kiasi na inayoangalia kulia
-👨🏾‍🦽	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeusi kiasi
-👨🏾‍🦽‍➡	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeusi kiasi na inayoangalia kulia
-👨🏾‍🫯‍👨🏻	wanaume wanaomenyana miereka ngozi nyeusi kiasi na ngozi nyeupe
-👨🏾‍🫯‍👨🏼	wanaume wanaomenyana miereka ngozi nyeusi kiasi na ngozi nyeupe kiasi
-👨🏾‍🫯‍👨🏽	wanaume wanaomenyana miereka ngozi nyeusi kiasi na ngozi ya kahawia
-👨🏾‍🫯‍👨🏿	wanaume wanaomenyana miereka ngozi nyeusi kiasi na ngozi nyeusi
+👨🏾✈	rubani wa kiume ngozi nyeusi kiasi
+👨🏾❤👨🏻	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi kiasi na ngozi nyeupe
+👨🏾❤👨🏼	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi kiasi na ngozi nyeupe kiasi
+👨🏾❤👨🏽	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi kiasi na ngozi ya kahawia
+👨🏾❤👨🏾	mume na mke na ishara ya moyo mwanamume mwanamume na ngozi nyeusi kiasi
+👨🏾❤👨🏿	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi kiasi na ngozi nyeusi
+👨🏾❤💋👨🏻	busu mwanamume mwanamume ngozi nyeusi kiasi na ngozi nyeupe
+👨🏾❤💋👨🏼	busu mwanamume mwanamume ngozi nyeusi kiasi na ngozi nyeupe kiasi
+👨🏾❤💋👨🏽	busu mwanamume mwanamume ngozi nyeusi kiasi na ngozi ya kahawia
+👨🏾❤💋👨🏾	busu mwanamume mwanamume na ngozi nyeusi kiasi
+👨🏾❤💋👨🏿	busu mwanamume mwanamume ngozi nyeusi kiasi na ngozi nyeusi
+👨🏾⚕	mhudumu wa afya wa kiume ngozi nyeusi kiasi
+👨🏾⚖	jaji wa kiume ngozi nyeusi kiasi
+👨🏾🌾	mkulima wa kiume ngozi nyeusi kiasi
+👨🏾🍳	mpishi wa kiume ngozi nyeusi kiasi
+👨🏾🍼	mwanamume anayemlisha mtoto ngozi nyeusi kiasi
+👨🏾🎓	mwanafunzi na kofia ya kufuzu ngozi nyeusi kiasi
+👨🏾🎤	mwimbaji wa kiume ngozi nyeusi kiasi
+👨🏾🎨	mchoraji wa kiume ngozi nyeusi kiasi
+👨🏾🏫	mwalimu na ubao ngozi nyeusi kiasi
+👨🏾🏭	mwanamume na gesi ya kuchoma ngozi nyeusi kiasi
+👨🏾🐰👨🏻	wanaume wanaosherehekea ngozi nyeusi kiasi na ngozi nyeupe
+👨🏾🐰👨🏼	wanaume wanaosherehekea ngozi nyeusi kiasi na ngozi nyeupe kiasi
+👨🏾🐰👨🏽	wanaume wanaosherehekea ngozi nyeusi kiasi na ngozi ya kahawia
+👨🏾🐰👨🏿	wanaume wanaosherehekea ngozi nyeusi kiasi na ngozi nyeusi
+👨🏾💻	mwanateknolojia wa kiume ngozi nyeusi kiasi
+👨🏾💼	mwanamume aliyevaa nadhifu ngozi nyeusi kiasi
+👨🏾🔧	fundi mitambo wa kiume ngozi nyeusi kiasi
+👨🏾🔬	mwanasayansi wa kiume ngozi nyeusi kiasi
+👨🏾🚀	mwanaanga wa kiume ngozi nyeusi kiasi
+👨🏾🚒	mzimamoto wa kiume ngozi nyeusi kiasi
+👨🏾🤝👨🏻	wanaume walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe
+👨🏾🤝👨🏼	wanaume walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe kiasi
+👨🏾🤝👨🏽	wanaume walioshikana mikono ngozi nyeusi kiasi na ngozi ya kahawia
+👨🏾🤝👨🏿	wanaume walioshikana mikono ngozi nyeusi kiasi na ngozi nyeusi
+👨🏾🦯	mwanamume anayetembea kwa mkongojo ngozi nyeusi kiasi
+👨🏾🦯➡	mwanamume anayetembea kwa mkongojo ngozi nyeusi kiasi na inayoangalia kulia
+👨🏾🦰	mwanamume ngozi nyeusi kiasi na nywele nyekundu
+👨🏾🦱	mwanamume ngozi nyeusi kiasi na nywele yenye mawimbi
+👨🏾🦲	mwanamume ngozi nyeusi kiasi na upara
+👨🏾🦳	mwanamume ngozi nyeusi kiasi na nywele nyeupe
+👨🏾🦼	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeusi kiasi
+👨🏾🦼➡	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeusi kiasi na inayoangalia kulia
+👨🏾🦽	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeusi kiasi
+👨🏾🦽➡	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeusi kiasi na inayoangalia kulia
+👨🏾🫯👨🏻	wanaume wanaomenyana miereka ngozi nyeusi kiasi na ngozi nyeupe
+👨🏾🫯👨🏼	wanaume wanaomenyana miereka ngozi nyeusi kiasi na ngozi nyeupe kiasi
+👨🏾🫯👨🏽	wanaume wanaomenyana miereka ngozi nyeusi kiasi na ngozi ya kahawia
+👨🏾🫯👨🏿	wanaume wanaomenyana miereka ngozi nyeusi kiasi na ngozi nyeusi
 👨🏿	mwanamume ngozi nyeusi
-👨🏿‍✈	rubani wa kiume ngozi nyeusi
-👨🏿‍❤‍👨🏻	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi na ngozi nyeupe
-👨🏿‍❤‍👨🏼	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi na ngozi nyeupe kiasi
-👨🏿‍❤‍👨🏽	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi na ngozi ya kahawia
-👨🏿‍❤‍👨🏾	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi na ngozi nyeusi kiasi
-👨🏿‍❤‍👨🏿	mume na mke na ishara ya moyo mwanamume mwanamume na ngozi nyeusi
-👨🏿‍❤‍💋‍👨🏻	busu mwanamume mwanamume ngozi nyeusi na ngozi nyeupe
-👨🏿‍❤‍💋‍👨🏼	busu mwanamume mwanamume ngozi nyeusi na ngozi nyeupe kiasi
-👨🏿‍❤‍💋‍👨🏽	busu mwanamume mwanamume ngozi nyeusi na ngozi ya kahawia
-👨🏿‍❤‍💋‍👨🏾	busu mwanamume mwanamume ngozi nyeusi na ngozi nyeusi kiasi
-👨🏿‍❤‍💋‍👨🏿	busu mwanamume mwanamume na ngozi nyeusi
-👨🏿‍⚕	mhudumu wa afya wa kiume ngozi nyeusi
-👨🏿‍⚖	jaji wa kiume ngozi nyeusi
-👨🏿‍🌾	mkulima wa kiume ngozi nyeusi
-👨🏿‍🍳	mpishi wa kiume ngozi nyeusi
-👨🏿‍🍼	mwanamume anayemlisha mtoto ngozi nyeusi
-👨🏿‍🎓	mwanafunzi na kofia ya kufuzu ngozi nyeusi
-👨🏿‍🎤	mwimbaji wa kiume ngozi nyeusi
-👨🏿‍🎨	mchoraji wa kiume ngozi nyeusi
-👨🏿‍🏫	mwalimu na ubao ngozi nyeusi
-👨🏿‍🏭	mwanamume na gesi ya kuchoma ngozi nyeusi
-👨🏿‍🐰‍👨🏻	wanaume wanaosherehekea ngozi nyeusi na ngozi nyeupe
-👨🏿‍🐰‍👨🏼	wanaume wanaosherehekea ngozi nyeusi na ngozi nyeupe kiasi
-👨🏿‍🐰‍👨🏽	wanaume wanaosherehekea ngozi nyeusi na ngozi ya kahawia
-👨🏿‍🐰‍👨🏾	wanaume wanaosherehekea ngozi nyeusi na ngozi nyeusi kiasi
-👨🏿‍💻	mwanateknolojia wa kiume ngozi nyeusi
-👨🏿‍💼	mwanamume aliyevaa nadhifu ngozi nyeusi
-👨🏿‍🔧	fundi mitambo wa kiume ngozi nyeusi
-👨🏿‍🔬	mwanasayansi wa kiume ngozi nyeusi
-👨🏿‍🚀	mwanaanga wa kiume ngozi nyeusi
-👨🏿‍🚒	mzimamoto wa kiume ngozi nyeusi
-👨🏿‍🤝‍👨🏻	wanaume walioshikana mikono ngozi nyeusi na ngozi nyeupe
-👨🏿‍🤝‍👨🏼	wanaume walioshikana mikono ngozi nyeusi na ngozi nyeupe kiasi
-👨🏿‍🤝‍👨🏽	wanaume walioshikana mikono ngozi nyeusi na ngozi ya kahawia
-👨🏿‍🤝‍👨🏾	wanaume walioshikana mikono ngozi nyeusi na ngozi nyeusi kiasi
-👨🏿‍🦯	mwanamume anayetembea kwa mkongojo ngozi nyeusi
-👨🏿‍🦯‍➡	mwanamume anayetembea kwa mkongojo ngozi nyeusi na inayoangalia kulia
-👨🏿‍🦰	mwanamume ngozi nyeusi na nywele nyekundu
-👨🏿‍🦱	mwanamume ngozi nyeusi na nywele yenye mawimbi
-👨🏿‍🦲	mwanamume ngozi nyeusi na upara
-👨🏿‍🦳	mwanamume ngozi nyeusi na nywele nyeupe
-👨🏿‍🦼	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeusi
-👨🏿‍🦼‍➡	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeusi na inayoangalia kulia
-👨🏿‍🦽	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeusi
-👨🏿‍🦽‍➡	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeusi na inayoangalia kulia
-👨🏿‍🫯‍👨🏻	wanaume wanaomenyana miereka ngozi nyeusi na ngozi nyeupe
-👨🏿‍🫯‍👨🏼	wanaume wanaomenyana miereka ngozi nyeusi na ngozi nyeupe kiasi
-👨🏿‍🫯‍👨🏽	wanaume wanaomenyana miereka ngozi nyeusi na ngozi ya kahawia
-👨🏿‍🫯‍👨🏾	wanaume wanaomenyana miereka ngozi nyeusi na ngozi nyeusi kiasi
-👨‍👦	familia mwanamume na mvulana
-👨‍👦‍👦	familia mwanamume mvulana na mvulana
-👨‍👧	familia mwanamume na msichana
-👨‍👧‍👦	familia mwanamume msichana na mvulana
-👨‍👧‍👧	familia mwanamume msichana na msichana
-👨‍👨‍👦	familia mwanamume mwanamume na mvulana
-👨‍👨‍👦‍👦	familia mwanamume mwanamume mvulana na mvulana
-👨‍👨‍👧	familia mwanamume mwanamume na msichana
-👨‍👨‍👧‍👦	familia mwanamume mwanamume msichana na mvulana
-👨‍👨‍👧‍👧	familia mwanamume mwanamume msichana na msichana
-👨‍👩‍👦	familia mwanamume mwanamke na mvulana
-👨‍👩‍👦‍👦	familia mwanamume mwanamke mvulana na mvulana
-👨‍👩‍👧	familia mwanamume mwanamke na msichana
-👨‍👩‍👧‍👦	familia mwanamume mwanamke msichana na mvulana
-👨‍👩‍👧‍👧	familia mwanamume mwanamke msichana na msichana
-👨‍💻	mwanateknolojia wa kiume
-👨‍💼	mwanamume aliyevaa nadhifu
-👨‍🔧	fundi mitambo wa kiume
-👨‍🔬	mwanasayansi wa kiume
-👨‍🚀	mwanaanga wa kiume
-👨‍🚒	mzimamoto wa kiume
-👨‍🦯	mwanamume anayetembea kwa mkongojo
-👨‍🦯‍➡	mwanamume anayetembea kwa mkongojo inayoangalia kulia
-👨‍🦰	mwanamume nywele nyekundu
-👨‍🦱	mwanamume nywele yenye mawimbi
-👨‍🦲	mwanamume upara
-👨‍🦳	mwanamume nywele nyeupe
-👨‍🦼	Mtu aliyeketi kwenye kiti cha magurudumu
-👨‍🦼‍➡	Mtu aliyeketi kwenye kiti cha magurudumu inayoangalia kulia
-👨‍🦽	mwanamume anayejiendesha kwa kiti cha magurudumu
-👨‍🦽‍➡	mwanamume anayejiendesha kwa kiti cha magurudumu inayoangalia kulia
+👨🏿✈	rubani wa kiume ngozi nyeusi
+👨🏿❤👨🏻	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi na ngozi nyeupe
+👨🏿❤👨🏼	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi na ngozi nyeupe kiasi
+👨🏿❤👨🏽	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi na ngozi ya kahawia
+👨🏿❤👨🏾	mume na mke na ishara ya moyo mwanamume mwanamume ngozi nyeusi na ngozi nyeusi kiasi
+👨🏿❤👨🏿	mume na mke na ishara ya moyo mwanamume mwanamume na ngozi nyeusi
+👨🏿❤💋👨🏻	busu mwanamume mwanamume ngozi nyeusi na ngozi nyeupe
+👨🏿❤💋👨🏼	busu mwanamume mwanamume ngozi nyeusi na ngozi nyeupe kiasi
+👨🏿❤💋👨🏽	busu mwanamume mwanamume ngozi nyeusi na ngozi ya kahawia
+👨🏿❤💋👨🏾	busu mwanamume mwanamume ngozi nyeusi na ngozi nyeusi kiasi
+👨🏿❤💋👨🏿	busu mwanamume mwanamume na ngozi nyeusi
+👨🏿⚕	mhudumu wa afya wa kiume ngozi nyeusi
+👨🏿⚖	jaji wa kiume ngozi nyeusi
+👨🏿🌾	mkulima wa kiume ngozi nyeusi
+👨🏿🍳	mpishi wa kiume ngozi nyeusi
+👨🏿🍼	mwanamume anayemlisha mtoto ngozi nyeusi
+👨🏿🎓	mwanafunzi na kofia ya kufuzu ngozi nyeusi
+👨🏿🎤	mwimbaji wa kiume ngozi nyeusi
+👨🏿🎨	mchoraji wa kiume ngozi nyeusi
+👨🏿🏫	mwalimu na ubao ngozi nyeusi
+👨🏿🏭	mwanamume na gesi ya kuchoma ngozi nyeusi
+👨🏿🐰👨🏻	wanaume wanaosherehekea ngozi nyeusi na ngozi nyeupe
+👨🏿🐰👨🏼	wanaume wanaosherehekea ngozi nyeusi na ngozi nyeupe kiasi
+👨🏿🐰👨🏽	wanaume wanaosherehekea ngozi nyeusi na ngozi ya kahawia
+👨🏿🐰👨🏾	wanaume wanaosherehekea ngozi nyeusi na ngozi nyeusi kiasi
+👨🏿💻	mwanateknolojia wa kiume ngozi nyeusi
+👨🏿💼	mwanamume aliyevaa nadhifu ngozi nyeusi
+👨🏿🔧	fundi mitambo wa kiume ngozi nyeusi
+👨🏿🔬	mwanasayansi wa kiume ngozi nyeusi
+👨🏿🚀	mwanaanga wa kiume ngozi nyeusi
+👨🏿🚒	mzimamoto wa kiume ngozi nyeusi
+👨🏿🤝👨🏻	wanaume walioshikana mikono ngozi nyeusi na ngozi nyeupe
+👨🏿🤝👨🏼	wanaume walioshikana mikono ngozi nyeusi na ngozi nyeupe kiasi
+👨🏿🤝👨🏽	wanaume walioshikana mikono ngozi nyeusi na ngozi ya kahawia
+👨🏿🤝👨🏾	wanaume walioshikana mikono ngozi nyeusi na ngozi nyeusi kiasi
+👨🏿🦯	mwanamume anayetembea kwa mkongojo ngozi nyeusi
+👨🏿🦯➡	mwanamume anayetembea kwa mkongojo ngozi nyeusi na inayoangalia kulia
+👨🏿🦰	mwanamume ngozi nyeusi na nywele nyekundu
+👨🏿🦱	mwanamume ngozi nyeusi na nywele yenye mawimbi
+👨🏿🦲	mwanamume ngozi nyeusi na upara
+👨🏿🦳	mwanamume ngozi nyeusi na nywele nyeupe
+👨🏿🦼	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeusi
+👨🏿🦼➡	Mtu aliyeketi kwenye kiti cha magurudumu ngozi nyeusi na inayoangalia kulia
+👨🏿🦽	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeusi
+👨🏿🦽➡	mwanamume anayejiendesha kwa kiti cha magurudumu ngozi nyeusi na inayoangalia kulia
+👨🏿🫯👨🏻	wanaume wanaomenyana miereka ngozi nyeusi na ngozi nyeupe
+👨🏿🫯👨🏼	wanaume wanaomenyana miereka ngozi nyeusi na ngozi nyeupe kiasi
+👨🏿🫯👨🏽	wanaume wanaomenyana miereka ngozi nyeusi na ngozi ya kahawia
+👨🏿🫯👨🏾	wanaume wanaomenyana miereka ngozi nyeusi na ngozi nyeusi kiasi
+👨👦	familia mwanamume na mvulana
+👨👦👦	familia mwanamume mvulana na mvulana
+👨👧	familia mwanamume na msichana
+👨👧👦	familia mwanamume msichana na mvulana
+👨👧👧	familia mwanamume msichana na msichana
+👨👨👦	familia mwanamume mwanamume na mvulana
+👨👨👦👦	familia mwanamume mwanamume mvulana na mvulana
+👨👨👧	familia mwanamume mwanamume na msichana
+👨👨👧👦	familia mwanamume mwanamume msichana na mvulana
+👨👨👧👧	familia mwanamume mwanamume msichana na msichana
+👨👩👦	familia mwanamume mwanamke na mvulana
+👨👩👦👦	familia mwanamume mwanamke mvulana na mvulana
+👨👩👧	familia mwanamume mwanamke na msichana
+👨👩👧👦	familia mwanamume mwanamke msichana na mvulana
+👨👩👧👧	familia mwanamume mwanamke msichana na msichana
+👨💻	mwanateknolojia wa kiume
+👨💼	mwanamume aliyevaa nadhifu
+👨🔧	fundi mitambo wa kiume
+👨🔬	mwanasayansi wa kiume
+👨🚀	mwanaanga wa kiume
+👨🚒	mzimamoto wa kiume
+👨🦯	mwanamume anayetembea kwa mkongojo
+👨🦯➡	mwanamume anayetembea kwa mkongojo inayoangalia kulia
+👨🦰	mwanamume nywele nyekundu
+👨🦱	mwanamume nywele yenye mawimbi
+👨🦲	mwanamume upara
+👨🦳	mwanamume nywele nyeupe
+👨🦼	Mtu aliyeketi kwenye kiti cha magurudumu
+👨🦼➡	Mtu aliyeketi kwenye kiti cha magurudumu inayoangalia kulia
+👨🦽	mwanamume anayejiendesha kwa kiti cha magurudumu
+👨🦽➡	mwanamume anayejiendesha kwa kiti cha magurudumu inayoangalia kulia
 👩	mwanamke
-👩‍✈	rubani wa kike
-👩‍❤‍👨	mume na mke na ishara ya moyo mwanamke na mwanamume
-👩‍❤‍👩	mume na mke na ishara ya moyo mwanamke na mwanamke
-👩‍❤‍💋‍👨	busu mwanamke na mwanamume
-👩‍❤‍💋‍👩	busu mwanamke na mwanamke
-👩‍⚕	mhudumu wa afya wa kike
-👩‍⚖	jaji wa kike
-👩‍🌾	mkulima wa kike
-👩‍🍳	mpishi wa kike
-👩‍🍼	mwanamke anayemlisha mtoto
-👩‍🎓	mwanafunzi wa kike na kofia ya kufuzu
-👩‍🎤	mwimbaji wa kike
-👩‍🎨	mchoraji wa kike
-👩‍🏫	mwalimu wa kike na ubao
-👩‍🏭	mwanamke na gesi ya kuchoma
+👩✈	rubani wa kike
+👩❤👨	mume na mke na ishara ya moyo mwanamke na mwanamume
+👩❤👩	mume na mke na ishara ya moyo mwanamke na mwanamke
+👩❤💋👨	busu mwanamke na mwanamume
+👩❤💋👩	busu mwanamke na mwanamke
+👩⚕	mhudumu wa afya wa kike
+👩⚖	jaji wa kike
+👩🌾	mkulima wa kike
+👩🍳	mpishi wa kike
+👩🍼	mwanamke anayemlisha mtoto
+👩🎓	mwanafunzi wa kike na kofia ya kufuzu
+👩🎤	mwimbaji wa kike
+👩🎨	mchoraji wa kike
+👩🏫	mwalimu wa kike na ubao
+👩🏭	mwanamke na gesi ya kuchoma
 👩🏻	mwanamke ngozi nyeupe
-👩🏻‍✈	rubani wa kike ngozi nyeupe
-👩🏻‍❤‍👨🏻	mume na mke na ishara ya moyo mwanamke mwanamume na ngozi nyeupe
-👩🏻‍❤‍👨🏼	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe na ngozi nyeupe kiasi
-👩🏻‍❤‍👨🏽	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe na ngozi ya kahawia
-👩🏻‍❤‍👨🏾	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe na ngozi nyeusi kiasi
-👩🏻‍❤‍👨🏿	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe na ngozi nyeusi
-👩🏻‍❤‍👩🏻	mume na mke na ishara ya moyo mwanamke mwanamke na ngozi nyeupe
-👩🏻‍❤‍👩🏼	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe na ngozi nyeupe kiasi
-👩🏻‍❤‍👩🏽	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe na ngozi ya kahawia
-👩🏻‍❤‍👩🏾	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe na ngozi nyeusi kiasi
-👩🏻‍❤‍👩🏿	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe na ngozi nyeusi
-👩🏻‍❤‍💋‍👨🏻	busu mwanamke mwanamume na ngozi nyeupe
-👩🏻‍❤‍💋‍👨🏼	busu mwanamke mwanamume ngozi nyeupe na ngozi nyeupe kiasi
-👩🏻‍❤‍💋‍👨🏽	busu mwanamke mwanamume ngozi nyeupe na ngozi ya kahawia
-👩🏻‍❤‍💋‍👨🏾	busu mwanamke mwanamume ngozi nyeupe na ngozi nyeusi kiasi
-👩🏻‍❤‍💋‍👨🏿	busu mwanamke mwanamume ngozi nyeupe na ngozi nyeusi
-👩🏻‍❤‍💋‍👩🏻	busu mwanamke mwanamke na ngozi nyeupe
-👩🏻‍❤‍💋‍👩🏼	busu mwanamke mwanamke ngozi nyeupe na ngozi nyeupe kiasi
-👩🏻‍❤‍💋‍👩🏽	busu mwanamke mwanamke ngozi nyeupe na ngozi ya kahawia
-👩🏻‍❤‍💋‍👩🏾	busu mwanamke mwanamke ngozi nyeupe na ngozi nyeusi kiasi
-👩🏻‍❤‍💋‍👩🏿	busu mwanamke mwanamke ngozi nyeupe na ngozi nyeusi
-👩🏻‍⚕	mhudumu wa afya wa kike ngozi nyeupe
-👩🏻‍⚖	jaji wa kike ngozi nyeupe
-👩🏻‍🌾	mkulima wa kike ngozi nyeupe
-👩🏻‍🍳	mpishi wa kike ngozi nyeupe
-👩🏻‍🍼	mwanamke anayemlisha mtoto ngozi nyeupe
-👩🏻‍🎓	mwanafunzi wa kike na kofia ya kufuzu ngozi nyeupe
-👩🏻‍🎤	mwimbaji wa kike ngozi nyeupe
-👩🏻‍🎨	mchoraji wa kike ngozi nyeupe
-👩🏻‍🏫	mwalimu wa kike na ubao ngozi nyeupe
-👩🏻‍🏭	mwanamke na gesi ya kuchoma ngozi nyeupe
-👩🏻‍🐰‍👩🏼	wanawake wanaosherehekea ngozi nyeupe na ngozi nyeupe kiasi
-👩🏻‍🐰‍👩🏽	wanawake wanaosherehekea ngozi nyeupe na ngozi ya kahawia
-👩🏻‍🐰‍👩🏾	wanawake wanaosherehekea ngozi nyeupe na ngozi nyeusi kiasi
-👩🏻‍🐰‍👩🏿	wanawake wanaosherehekea ngozi nyeupe na ngozi nyeusi
-👩🏻‍💻	mwanateknolojia wa kike ngozi nyeupe
-👩🏻‍💼	mwanamke aliyevaa nadhifu ngozi nyeupe
-👩🏻‍🔧	fundi mitambo wa kike ngozi nyeupe
-👩🏻‍🔬	mwanasayansi wa kike ngozi nyeupe
-👩🏻‍🚀	mwanaanga wa kike ngozi nyeupe
-👩🏻‍🚒	mzimamoto wa kike ngozi nyeupe
-👩🏻‍🤝‍👨🏼	mwanamke na mwanamume walioshikana mikono ngozi nyeupe na ngozi nyeupe kiasi
-👩🏻‍🤝‍👨🏽	mwanamke na mwanamume walioshikana mikono ngozi nyeupe na ngozi ya kahawia
-👩🏻‍🤝‍👨🏾	mwanamke na mwanamume walioshikana mikono ngozi nyeupe na ngozi nyeusi kiasi
-👩🏻‍🤝‍👨🏿	mwanamke na mwanamume walioshikana mikono ngozi nyeupe na ngozi nyeusi
-👩🏻‍🤝‍👩🏼	wanawake walioshikana mikono ngozi nyeupe na ngozi nyeupe kiasi
-👩🏻‍🤝‍👩🏽	wanawake walioshikana mikono ngozi nyeupe na ngozi ya kahawia
-👩🏻‍🤝‍👩🏾	wanawake walioshikana mikono ngozi nyeupe na ngozi nyeusi kiasi
-👩🏻‍🤝‍👩🏿	wanawake walioshikana mikono ngozi nyeupe na ngozi nyeusi
-👩🏻‍🦯	mwanamke anayetembea kwa mkongojo ngozi nyeupe
-👩🏻‍🦯‍➡	mwanamke anayetembea kwa mkongojo ngozi nyeupe na inayoangalia kulia
-👩🏻‍🦰	mwanamke ngozi nyeupe na nywele nyekundu
-👩🏻‍🦱	mwanamke ngozi nyeupe na nywele yenye mawimbi
-👩🏻‍🦲	mwanamke ngozi nyeupe na upara
-👩🏻‍🦳	mwanamke ngozi nyeupe na nywele nyeupe
-👩🏻‍🦼	mwanamke aliyeketia kiti cha magurudumu ngozi nyeupe
-👩🏻‍🦼‍➡	mwanamke aliyeketia kiti cha magurudumu ngozi nyeupe na inayoangalia kulia
-👩🏻‍🦽	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeupe
-👩🏻‍🦽‍➡	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeupe na inayoangalia kulia
-👩🏻‍🫯‍👩🏼	wanawake wanaomenyana miereka ngozi nyeupe na ngozi nyeupe kiasi
-👩🏻‍🫯‍👩🏽	wanawake wanaomenyana miereka ngozi nyeupe na ngozi ya kahawia
-👩🏻‍🫯‍👩🏾	wanawake wanaomenyana miereka ngozi nyeupe na ngozi nyeusi kiasi
-👩🏻‍🫯‍👩🏿	wanawake wanaomenyana miereka ngozi nyeupe na ngozi nyeusi
+👩🏻✈	rubani wa kike ngozi nyeupe
+👩🏻❤👨🏻	mume na mke na ishara ya moyo mwanamke mwanamume na ngozi nyeupe
+👩🏻❤👨🏼	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe na ngozi nyeupe kiasi
+👩🏻❤👨🏽	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe na ngozi ya kahawia
+👩🏻❤👨🏾	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe na ngozi nyeusi kiasi
+👩🏻❤👨🏿	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe na ngozi nyeusi
+👩🏻❤👩🏻	mume na mke na ishara ya moyo mwanamke mwanamke na ngozi nyeupe
+👩🏻❤👩🏼	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe na ngozi nyeupe kiasi
+👩🏻❤👩🏽	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe na ngozi ya kahawia
+👩🏻❤👩🏾	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe na ngozi nyeusi kiasi
+👩🏻❤👩🏿	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe na ngozi nyeusi
+👩🏻❤💋👨🏻	busu mwanamke mwanamume na ngozi nyeupe
+👩🏻❤💋👨🏼	busu mwanamke mwanamume ngozi nyeupe na ngozi nyeupe kiasi
+👩🏻❤💋👨🏽	busu mwanamke mwanamume ngozi nyeupe na ngozi ya kahawia
+👩🏻❤💋👨🏾	busu mwanamke mwanamume ngozi nyeupe na ngozi nyeusi kiasi
+👩🏻❤💋👨🏿	busu mwanamke mwanamume ngozi nyeupe na ngozi nyeusi
+👩🏻❤💋👩🏻	busu mwanamke mwanamke na ngozi nyeupe
+👩🏻❤💋👩🏼	busu mwanamke mwanamke ngozi nyeupe na ngozi nyeupe kiasi
+👩🏻❤💋👩🏽	busu mwanamke mwanamke ngozi nyeupe na ngozi ya kahawia
+👩🏻❤💋👩🏾	busu mwanamke mwanamke ngozi nyeupe na ngozi nyeusi kiasi
+👩🏻❤💋👩🏿	busu mwanamke mwanamke ngozi nyeupe na ngozi nyeusi
+👩🏻⚕	mhudumu wa afya wa kike ngozi nyeupe
+👩🏻⚖	jaji wa kike ngozi nyeupe
+👩🏻🌾	mkulima wa kike ngozi nyeupe
+👩🏻🍳	mpishi wa kike ngozi nyeupe
+👩🏻🍼	mwanamke anayemlisha mtoto ngozi nyeupe
+👩🏻🎓	mwanafunzi wa kike na kofia ya kufuzu ngozi nyeupe
+👩🏻🎤	mwimbaji wa kike ngozi nyeupe
+👩🏻🎨	mchoraji wa kike ngozi nyeupe
+👩🏻🏫	mwalimu wa kike na ubao ngozi nyeupe
+👩🏻🏭	mwanamke na gesi ya kuchoma ngozi nyeupe
+👩🏻🐰👩🏼	wanawake wanaosherehekea ngozi nyeupe na ngozi nyeupe kiasi
+👩🏻🐰👩🏽	wanawake wanaosherehekea ngozi nyeupe na ngozi ya kahawia
+👩🏻🐰👩🏾	wanawake wanaosherehekea ngozi nyeupe na ngozi nyeusi kiasi
+👩🏻🐰👩🏿	wanawake wanaosherehekea ngozi nyeupe na ngozi nyeusi
+👩🏻💻	mwanateknolojia wa kike ngozi nyeupe
+👩🏻💼	mwanamke aliyevaa nadhifu ngozi nyeupe
+👩🏻🔧	fundi mitambo wa kike ngozi nyeupe
+👩🏻🔬	mwanasayansi wa kike ngozi nyeupe
+👩🏻🚀	mwanaanga wa kike ngozi nyeupe
+👩🏻🚒	mzimamoto wa kike ngozi nyeupe
+👩🏻🤝👨🏼	mwanamke na mwanamume walioshikana mikono ngozi nyeupe na ngozi nyeupe kiasi
+👩🏻🤝👨🏽	mwanamke na mwanamume walioshikana mikono ngozi nyeupe na ngozi ya kahawia
+👩🏻🤝👨🏾	mwanamke na mwanamume walioshikana mikono ngozi nyeupe na ngozi nyeusi kiasi
+👩🏻🤝👨🏿	mwanamke na mwanamume walioshikana mikono ngozi nyeupe na ngozi nyeusi
+👩🏻🤝👩🏼	wanawake walioshikana mikono ngozi nyeupe na ngozi nyeupe kiasi
+👩🏻🤝👩🏽	wanawake walioshikana mikono ngozi nyeupe na ngozi ya kahawia
+👩🏻🤝👩🏾	wanawake walioshikana mikono ngozi nyeupe na ngozi nyeusi kiasi
+👩🏻🤝👩🏿	wanawake walioshikana mikono ngozi nyeupe na ngozi nyeusi
+👩🏻🦯	mwanamke anayetembea kwa mkongojo ngozi nyeupe
+👩🏻🦯➡	mwanamke anayetembea kwa mkongojo ngozi nyeupe na inayoangalia kulia
+👩🏻🦰	mwanamke ngozi nyeupe na nywele nyekundu
+👩🏻🦱	mwanamke ngozi nyeupe na nywele yenye mawimbi
+👩🏻🦲	mwanamke ngozi nyeupe na upara
+👩🏻🦳	mwanamke ngozi nyeupe na nywele nyeupe
+👩🏻🦼	mwanamke aliyeketia kiti cha magurudumu ngozi nyeupe
+👩🏻🦼➡	mwanamke aliyeketia kiti cha magurudumu ngozi nyeupe na inayoangalia kulia
+👩🏻🦽	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeupe
+👩🏻🦽➡	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeupe na inayoangalia kulia
+👩🏻🫯👩🏼	wanawake wanaomenyana miereka ngozi nyeupe na ngozi nyeupe kiasi
+👩🏻🫯👩🏽	wanawake wanaomenyana miereka ngozi nyeupe na ngozi ya kahawia
+👩🏻🫯👩🏾	wanawake wanaomenyana miereka ngozi nyeupe na ngozi nyeusi kiasi
+👩🏻🫯👩🏿	wanawake wanaomenyana miereka ngozi nyeupe na ngozi nyeusi
 👩🏼	mwanamke ngozi nyeupe kiasi
-👩🏼‍✈	rubani wa kike ngozi nyeupe kiasi
-👩🏼‍❤‍👨🏻	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe kiasi na ngozi nyeupe
-👩🏼‍❤‍👨🏼	mume na mke na ishara ya moyo mwanamke mwanamume na ngozi nyeupe kiasi
-👩🏼‍❤‍👨🏽	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe kiasi na ngozi ya kahawia
-👩🏼‍❤‍👨🏾	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe kiasi na ngozi nyeusi kiasi
-👩🏼‍❤‍👨🏿	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe kiasi na ngozi nyeusi
-👩🏼‍❤‍👩🏻	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe kiasi na ngozi nyeupe
-👩🏼‍❤‍👩🏼	mume na mke na ishara ya moyo mwanamke mwanamke na ngozi nyeupe kiasi
-👩🏼‍❤‍👩🏽	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe kiasi na ngozi ya kahawia
-👩🏼‍❤‍👩🏾	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe kiasi na ngozi nyeusi kiasi
-👩🏼‍❤‍👩🏿	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe kiasi na ngozi nyeusi
-👩🏼‍❤‍💋‍👨🏻	busu mwanamke mwanamume ngozi nyeupe kiasi na ngozi nyeupe
-👩🏼‍❤‍💋‍👨🏼	busu mwanamke mwanamume na ngozi nyeupe kiasi
-👩🏼‍❤‍💋‍👨🏽	busu mwanamke mwanamume ngozi nyeupe kiasi na ngozi ya kahawia
-👩🏼‍❤‍💋‍👨🏾	busu mwanamke mwanamume ngozi nyeupe kiasi na ngozi nyeusi kiasi
-👩🏼‍❤‍💋‍👨🏿	busu mwanamke mwanamume ngozi nyeupe kiasi na ngozi nyeusi
-👩🏼‍❤‍💋‍👩🏻	busu mwanamke mwanamke ngozi nyeupe kiasi na ngozi nyeupe
-👩🏼‍❤‍💋‍👩🏼	busu mwanamke mwanamke na ngozi nyeupe kiasi
-👩🏼‍❤‍💋‍👩🏽	busu mwanamke mwanamke ngozi nyeupe kiasi na ngozi ya kahawia
-👩🏼‍❤‍💋‍👩🏾	busu mwanamke mwanamke ngozi nyeupe kiasi na ngozi nyeusi kiasi
-👩🏼‍❤‍💋‍👩🏿	busu mwanamke mwanamke ngozi nyeupe kiasi na ngozi nyeusi
-👩🏼‍⚕	mhudumu wa afya wa kike ngozi nyeupe kiasi
-👩🏼‍⚖	jaji wa kike ngozi nyeupe kiasi
-👩🏼‍🌾	mkulima wa kike ngozi nyeupe kiasi
-👩🏼‍🍳	mpishi wa kike ngozi nyeupe kiasi
-👩🏼‍🍼	mwanamke anayemlisha mtoto ngozi nyeupe kiasi
-👩🏼‍🎓	mwanafunzi wa kike na kofia ya kufuzu ngozi nyeupe kiasi
-👩🏼‍🎤	mwimbaji wa kike ngozi nyeupe kiasi
-👩🏼‍🎨	mchoraji wa kike ngozi nyeupe kiasi
-👩🏼‍🏫	mwalimu wa kike na ubao ngozi nyeupe kiasi
-👩🏼‍🏭	mwanamke na gesi ya kuchoma ngozi nyeupe kiasi
-👩🏼‍🐰‍👩🏻	wanawake wanaosherehekea ngozi nyeupe kiasi na ngozi nyeupe
-👩🏼‍🐰‍👩🏽	wanawake wanaosherehekea ngozi nyeupe kiasi na ngozi ya kahawia
-👩🏼‍🐰‍👩🏾	wanawake wanaosherehekea ngozi nyeupe kiasi na ngozi nyeusi kiasi
-👩🏼‍🐰‍👩🏿	wanawake wanaosherehekea ngozi nyeupe kiasi na ngozi nyeusi
-👩🏼‍💻	mwanateknolojia wa kike ngozi nyeupe kiasi
-👩🏼‍💼	mwanamke aliyevaa nadhifu ngozi nyeupe kiasi
-👩🏼‍🔧	fundi mitambo wa kike ngozi nyeupe kiasi
-👩🏼‍🔬	mwanasayansi wa kike ngozi nyeupe kiasi
-👩🏼‍🚀	mwanaanga wa kike ngozi nyeupe kiasi
-👩🏼‍🚒	mzimamoto wa kike ngozi nyeupe kiasi
-👩🏼‍🤝‍👨🏻	mwanamke na mwanamume walioshikana mikono ngozi nyeupe kiasi na ngozi nyeupe
-👩🏼‍🤝‍👨🏽	mwanamke na mwanamume walioshikana mikono ngozi nyeupe kiasi na ngozi ya kahawia
-👩🏼‍🤝‍👨🏾	mwanamke na mwanamume walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi kiasi
-👩🏼‍🤝‍👨🏿	mwanamke na mwanamume walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi
-👩🏼‍🤝‍👩🏻	wanawake walioshikana mikono ngozi nyeupe kiasi na ngozi nyeupe
-👩🏼‍🤝‍👩🏽	wanawake walioshikana mikono ngozi nyeupe kiasi na ngozi ya kahawia
-👩🏼‍🤝‍👩🏾	wanawake walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi kiasi
-👩🏼‍🤝‍👩🏿	wanawake walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi
-👩🏼‍🦯	mwanamke anayetembea kwa mkongojo ngozi nyeupe kiasi
-👩🏼‍🦯‍➡	mwanamke anayetembea kwa mkongojo ngozi nyeupe kiasi na inayoangalia kulia
-👩🏼‍🦰	mwanamke ngozi nyeupe kiasi na nywele nyekundu
-👩🏼‍🦱	mwanamke ngozi nyeupe kiasi na nywele yenye mawimbi
-👩🏼‍🦲	mwanamke ngozi nyeupe kiasi na upara
-👩🏼‍🦳	mwanamke ngozi nyeupe kiasi na nywele nyeupe
-👩🏼‍🦼	mwanamke aliyeketia kiti cha magurudumu ngozi nyeupe kiasi
-👩🏼‍🦼‍➡	mwanamke aliyeketia kiti cha magurudumu ngozi nyeupe kiasi na inayoangalia kulia
-👩🏼‍🦽	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeupe kiasi
-👩🏼‍🦽‍➡	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeupe kiasi na inayoangalia kulia
-👩🏼‍🫯‍👩🏻	wanawake wanaomenyana miereka ngozi nyeupe kiasi na ngozi nyeupe
-👩🏼‍🫯‍👩🏽	wanawake wanaomenyana miereka ngozi nyeupe kiasi na ngozi ya kahawia
-👩🏼‍🫯‍👩🏾	wanawake wanaomenyana miereka ngozi nyeupe kiasi na ngozi nyeusi kiasi
-👩🏼‍🫯‍👩🏿	wanawake wanaomenyana miereka ngozi nyeupe kiasi na ngozi nyeusi
+👩🏼✈	rubani wa kike ngozi nyeupe kiasi
+👩🏼❤👨🏻	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe kiasi na ngozi nyeupe
+👩🏼❤👨🏼	mume na mke na ishara ya moyo mwanamke mwanamume na ngozi nyeupe kiasi
+👩🏼❤👨🏽	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe kiasi na ngozi ya kahawia
+👩🏼❤👨🏾	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe kiasi na ngozi nyeusi kiasi
+👩🏼❤👨🏿	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeupe kiasi na ngozi nyeusi
+👩🏼❤👩🏻	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe kiasi na ngozi nyeupe
+👩🏼❤👩🏼	mume na mke na ishara ya moyo mwanamke mwanamke na ngozi nyeupe kiasi
+👩🏼❤👩🏽	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe kiasi na ngozi ya kahawia
+👩🏼❤👩🏾	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe kiasi na ngozi nyeusi kiasi
+👩🏼❤👩🏿	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeupe kiasi na ngozi nyeusi
+👩🏼❤💋👨🏻	busu mwanamke mwanamume ngozi nyeupe kiasi na ngozi nyeupe
+👩🏼❤💋👨🏼	busu mwanamke mwanamume na ngozi nyeupe kiasi
+👩🏼❤💋👨🏽	busu mwanamke mwanamume ngozi nyeupe kiasi na ngozi ya kahawia
+👩🏼❤💋👨🏾	busu mwanamke mwanamume ngozi nyeupe kiasi na ngozi nyeusi kiasi
+👩🏼❤💋👨🏿	busu mwanamke mwanamume ngozi nyeupe kiasi na ngozi nyeusi
+👩🏼❤💋👩🏻	busu mwanamke mwanamke ngozi nyeupe kiasi na ngozi nyeupe
+👩🏼❤💋👩🏼	busu mwanamke mwanamke na ngozi nyeupe kiasi
+👩🏼❤💋👩🏽	busu mwanamke mwanamke ngozi nyeupe kiasi na ngozi ya kahawia
+👩🏼❤💋👩🏾	busu mwanamke mwanamke ngozi nyeupe kiasi na ngozi nyeusi kiasi
+👩🏼❤💋👩🏿	busu mwanamke mwanamke ngozi nyeupe kiasi na ngozi nyeusi
+👩🏼⚕	mhudumu wa afya wa kike ngozi nyeupe kiasi
+👩🏼⚖	jaji wa kike ngozi nyeupe kiasi
+👩🏼🌾	mkulima wa kike ngozi nyeupe kiasi
+👩🏼🍳	mpishi wa kike ngozi nyeupe kiasi
+👩🏼🍼	mwanamke anayemlisha mtoto ngozi nyeupe kiasi
+👩🏼🎓	mwanafunzi wa kike na kofia ya kufuzu ngozi nyeupe kiasi
+👩🏼🎤	mwimbaji wa kike ngozi nyeupe kiasi
+👩🏼🎨	mchoraji wa kike ngozi nyeupe kiasi
+👩🏼🏫	mwalimu wa kike na ubao ngozi nyeupe kiasi
+👩🏼🏭	mwanamke na gesi ya kuchoma ngozi nyeupe kiasi
+👩🏼🐰👩🏻	wanawake wanaosherehekea ngozi nyeupe kiasi na ngozi nyeupe
+👩🏼🐰👩🏽	wanawake wanaosherehekea ngozi nyeupe kiasi na ngozi ya kahawia
+👩🏼🐰👩🏾	wanawake wanaosherehekea ngozi nyeupe kiasi na ngozi nyeusi kiasi
+👩🏼🐰👩🏿	wanawake wanaosherehekea ngozi nyeupe kiasi na ngozi nyeusi
+👩🏼💻	mwanateknolojia wa kike ngozi nyeupe kiasi
+👩🏼💼	mwanamke aliyevaa nadhifu ngozi nyeupe kiasi
+👩🏼🔧	fundi mitambo wa kike ngozi nyeupe kiasi
+👩🏼🔬	mwanasayansi wa kike ngozi nyeupe kiasi
+👩🏼🚀	mwanaanga wa kike ngozi nyeupe kiasi
+👩🏼🚒	mzimamoto wa kike ngozi nyeupe kiasi
+👩🏼🤝👨🏻	mwanamke na mwanamume walioshikana mikono ngozi nyeupe kiasi na ngozi nyeupe
+👩🏼🤝👨🏽	mwanamke na mwanamume walioshikana mikono ngozi nyeupe kiasi na ngozi ya kahawia
+👩🏼🤝👨🏾	mwanamke na mwanamume walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi kiasi
+👩🏼🤝👨🏿	mwanamke na mwanamume walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi
+👩🏼🤝👩🏻	wanawake walioshikana mikono ngozi nyeupe kiasi na ngozi nyeupe
+👩🏼🤝👩🏽	wanawake walioshikana mikono ngozi nyeupe kiasi na ngozi ya kahawia
+👩🏼🤝👩🏾	wanawake walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi kiasi
+👩🏼🤝👩🏿	wanawake walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi
+👩🏼🦯	mwanamke anayetembea kwa mkongojo ngozi nyeupe kiasi
+👩🏼🦯➡	mwanamke anayetembea kwa mkongojo ngozi nyeupe kiasi na inayoangalia kulia
+👩🏼🦰	mwanamke ngozi nyeupe kiasi na nywele nyekundu
+👩🏼🦱	mwanamke ngozi nyeupe kiasi na nywele yenye mawimbi
+👩🏼🦲	mwanamke ngozi nyeupe kiasi na upara
+👩🏼🦳	mwanamke ngozi nyeupe kiasi na nywele nyeupe
+👩🏼🦼	mwanamke aliyeketia kiti cha magurudumu ngozi nyeupe kiasi
+👩🏼🦼➡	mwanamke aliyeketia kiti cha magurudumu ngozi nyeupe kiasi na inayoangalia kulia
+👩🏼🦽	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeupe kiasi
+👩🏼🦽➡	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeupe kiasi na inayoangalia kulia
+👩🏼🫯👩🏻	wanawake wanaomenyana miereka ngozi nyeupe kiasi na ngozi nyeupe
+👩🏼🫯👩🏽	wanawake wanaomenyana miereka ngozi nyeupe kiasi na ngozi ya kahawia
+👩🏼🫯👩🏾	wanawake wanaomenyana miereka ngozi nyeupe kiasi na ngozi nyeusi kiasi
+👩🏼🫯👩🏿	wanawake wanaomenyana miereka ngozi nyeupe kiasi na ngozi nyeusi
 👩🏽	mwanamke ngozi ya kahawia
-👩🏽‍✈	rubani wa kike ngozi ya kahawia
-👩🏽‍❤‍👨🏻	mume na mke na ishara ya moyo mwanamke mwanamume ngozi ya kahawia na ngozi nyeupe
-👩🏽‍❤‍👨🏼	mume na mke na ishara ya moyo mwanamke mwanamume ngozi ya kahawia na ngozi nyeupe kiasi
-👩🏽‍❤‍👨🏽	mume na mke na ishara ya moyo mwanamke mwanamume na ngozi ya kahawia
-👩🏽‍❤‍👨🏾	mume na mke na ishara ya moyo mwanamke mwanamume ngozi ya kahawia na ngozi nyeusi kiasi
-👩🏽‍❤‍👨🏿	mume na mke na ishara ya moyo mwanamke mwanamume ngozi ya kahawia na ngozi nyeusi
-👩🏽‍❤‍👩🏻	mume na mke na ishara ya moyo mwanamke mwanamke ngozi ya kahawia na ngozi nyeupe
-👩🏽‍❤‍👩🏼	mume na mke na ishara ya moyo mwanamke mwanamke ngozi ya kahawia na ngozi nyeupe kiasi
-👩🏽‍❤‍👩🏽	mume na mke na ishara ya moyo mwanamke mwanamke na ngozi ya kahawia
-👩🏽‍❤‍👩🏾	mume na mke na ishara ya moyo mwanamke mwanamke ngozi ya kahawia na ngozi nyeusi kiasi
-👩🏽‍❤‍👩🏿	mume na mke na ishara ya moyo mwanamke mwanamke ngozi ya kahawia na ngozi nyeusi
-👩🏽‍❤‍💋‍👨🏻	busu mwanamke mwanamume ngozi ya kahawia na ngozi nyeupe
-👩🏽‍❤‍💋‍👨🏼	busu mwanamke mwanamume ngozi ya kahawia na ngozi nyeupe kiasi
-👩🏽‍❤‍💋‍👨🏽	busu mwanamke mwanamume na ngozi ya kahawia
-👩🏽‍❤‍💋‍👨🏾	busu mwanamke mwanamume ngozi ya kahawia na ngozi nyeusi kiasi
-👩🏽‍❤‍💋‍👨🏿	busu mwanamke mwanamume ngozi ya kahawia na ngozi nyeusi
-👩🏽‍❤‍💋‍👩🏻	busu mwanamke mwanamke ngozi ya kahawia na ngozi nyeupe
-👩🏽‍❤‍💋‍👩🏼	busu mwanamke mwanamke ngozi ya kahawia na ngozi nyeupe kiasi
-👩🏽‍❤‍💋‍👩🏽	busu mwanamke mwanamke na ngozi ya kahawia
-👩🏽‍❤‍💋‍👩🏾	busu mwanamke mwanamke ngozi ya kahawia na ngozi nyeusi kiasi
-👩🏽‍❤‍💋‍👩🏿	busu mwanamke mwanamke ngozi ya kahawia na ngozi nyeusi
-👩🏽‍⚕	mhudumu wa afya wa kike ngozi ya kahawia
-👩🏽‍⚖	jaji wa kike ngozi ya kahawia
-👩🏽‍🌾	mkulima wa kike ngozi ya kahawia
-👩🏽‍🍳	mpishi wa kike ngozi ya kahawia
-👩🏽‍🍼	mwanamke anayemlisha mtoto ngozi ya kahawia
-👩🏽‍🎓	mwanafunzi wa kike na kofia ya kufuzu ngozi ya kahawia
-👩🏽‍🎤	mwimbaji wa kike ngozi ya kahawia
-👩🏽‍🎨	mchoraji wa kike ngozi ya kahawia
-👩🏽‍🏫	mwalimu wa kike na ubao ngozi ya kahawia
-👩🏽‍🏭	mwanamke na gesi ya kuchoma ngozi ya kahawia
-👩🏽‍🐰‍👩🏻	wanawake wanaosherehekea ngozi ya kahawia na ngozi nyeupe
-👩🏽‍🐰‍👩🏼	wanawake wanaosherehekea ngozi ya kahawia na ngozi nyeupe kiasi
-👩🏽‍🐰‍👩🏾	wanawake wanaosherehekea ngozi ya kahawia na ngozi nyeusi kiasi
-👩🏽‍🐰‍👩🏿	wanawake wanaosherehekea ngozi ya kahawia na ngozi nyeusi
-👩🏽‍💻	mwanateknolojia wa kike ngozi ya kahawia
-👩🏽‍💼	mwanamke aliyevaa nadhifu ngozi ya kahawia
-👩🏽‍🔧	fundi mitambo wa kike ngozi ya kahawia
-👩🏽‍🔬	mwanasayansi wa kike ngozi ya kahawia
-👩🏽‍🚀	mwanaanga wa kike ngozi ya kahawia
-👩🏽‍🚒	mzimamoto wa kike ngozi ya kahawia
-👩🏽‍🤝‍👨🏻	mwanamke na mwanamume walioshikana mikono ngozi ya kahawia na ngozi nyeupe
-👩🏽‍🤝‍👨🏼	mwanamke na mwanamume walioshikana mikono ngozi ya kahawia na ngozi nyeupe kiasi
-👩🏽‍🤝‍👨🏾	mwanamke na mwanamume walioshikana mikono ngozi ya kahawia na ngozi nyeusi kiasi
-👩🏽‍🤝‍👨🏿	mwanamke na mwanamume walioshikana mikono ngozi ya kahawia na ngozi nyeusi
-👩🏽‍🤝‍👩🏻	wanawake walioshikana mikono ngozi ya kahawia na ngozi nyeupe
-👩🏽‍🤝‍👩🏼	wanawake walioshikana mikono ngozi ya kahawia na ngozi nyeupe kiasi
-👩🏽‍🤝‍👩🏾	wanawake walioshikana mikono ngozi ya kahawia na ngozi nyeusi kiasi
-👩🏽‍🤝‍👩🏿	wanawake walioshikana mikono ngozi ya kahawia na ngozi nyeusi
-👩🏽‍🦯	mwanamke anayetembea kwa mkongojo ngozi ya kahawia
-👩🏽‍🦯‍➡	mwanamke anayetembea kwa mkongojo ngozi ya kahawia na inayoangalia kulia
-👩🏽‍🦰	mwanamke ngozi ya kahawia na nywele nyekundu
-👩🏽‍🦱	mwanamke ngozi ya kahawia na nywele yenye mawimbi
-👩🏽‍🦲	mwanamke ngozi ya kahawia na upara
-👩🏽‍🦳	mwanamke ngozi ya kahawia na nywele nyeupe
-👩🏽‍🦼	mwanamke aliyeketia kiti cha magurudumu ngozi ya kahawia
-👩🏽‍🦼‍➡	mwanamke aliyeketia kiti cha magurudumu ngozi ya kahawia na inayoangalia kulia
-👩🏽‍🦽	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi ya kahawia
-👩🏽‍🦽‍➡	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi ya kahawia na inayoangalia kulia
-👩🏽‍🫯‍👩🏻	wanawake wanaomenyana miereka ngozi ya kahawia na ngozi nyeupe
-👩🏽‍🫯‍👩🏼	wanawake wanaomenyana miereka ngozi ya kahawia na ngozi nyeupe kiasi
-👩🏽‍🫯‍👩🏾	wanawake wanaomenyana miereka ngozi ya kahawia na ngozi nyeusi kiasi
-👩🏽‍🫯‍👩🏿	wanawake wanaomenyana miereka ngozi ya kahawia na ngozi nyeusi
+👩🏽✈	rubani wa kike ngozi ya kahawia
+👩🏽❤👨🏻	mume na mke na ishara ya moyo mwanamke mwanamume ngozi ya kahawia na ngozi nyeupe
+👩🏽❤👨🏼	mume na mke na ishara ya moyo mwanamke mwanamume ngozi ya kahawia na ngozi nyeupe kiasi
+👩🏽❤👨🏽	mume na mke na ishara ya moyo mwanamke mwanamume na ngozi ya kahawia
+👩🏽❤👨🏾	mume na mke na ishara ya moyo mwanamke mwanamume ngozi ya kahawia na ngozi nyeusi kiasi
+👩🏽❤👨🏿	mume na mke na ishara ya moyo mwanamke mwanamume ngozi ya kahawia na ngozi nyeusi
+👩🏽❤👩🏻	mume na mke na ishara ya moyo mwanamke mwanamke ngozi ya kahawia na ngozi nyeupe
+👩🏽❤👩🏼	mume na mke na ishara ya moyo mwanamke mwanamke ngozi ya kahawia na ngozi nyeupe kiasi
+👩🏽❤👩🏽	mume na mke na ishara ya moyo mwanamke mwanamke na ngozi ya kahawia
+👩🏽❤👩🏾	mume na mke na ishara ya moyo mwanamke mwanamke ngozi ya kahawia na ngozi nyeusi kiasi
+👩🏽❤👩🏿	mume na mke na ishara ya moyo mwanamke mwanamke ngozi ya kahawia na ngozi nyeusi
+👩🏽❤💋👨🏻	busu mwanamke mwanamume ngozi ya kahawia na ngozi nyeupe
+👩🏽❤💋👨🏼	busu mwanamke mwanamume ngozi ya kahawia na ngozi nyeupe kiasi
+👩🏽❤💋👨🏽	busu mwanamke mwanamume na ngozi ya kahawia
+👩🏽❤💋👨🏾	busu mwanamke mwanamume ngozi ya kahawia na ngozi nyeusi kiasi
+👩🏽❤💋👨🏿	busu mwanamke mwanamume ngozi ya kahawia na ngozi nyeusi
+👩🏽❤💋👩🏻	busu mwanamke mwanamke ngozi ya kahawia na ngozi nyeupe
+👩🏽❤💋👩🏼	busu mwanamke mwanamke ngozi ya kahawia na ngozi nyeupe kiasi
+👩🏽❤💋👩🏽	busu mwanamke mwanamke na ngozi ya kahawia
+👩🏽❤💋👩🏾	busu mwanamke mwanamke ngozi ya kahawia na ngozi nyeusi kiasi
+👩🏽❤💋👩🏿	busu mwanamke mwanamke ngozi ya kahawia na ngozi nyeusi
+👩🏽⚕	mhudumu wa afya wa kike ngozi ya kahawia
+👩🏽⚖	jaji wa kike ngozi ya kahawia
+👩🏽🌾	mkulima wa kike ngozi ya kahawia
+👩🏽🍳	mpishi wa kike ngozi ya kahawia
+👩🏽🍼	mwanamke anayemlisha mtoto ngozi ya kahawia
+👩🏽🎓	mwanafunzi wa kike na kofia ya kufuzu ngozi ya kahawia
+👩🏽🎤	mwimbaji wa kike ngozi ya kahawia
+👩🏽🎨	mchoraji wa kike ngozi ya kahawia
+👩🏽🏫	mwalimu wa kike na ubao ngozi ya kahawia
+👩🏽🏭	mwanamke na gesi ya kuchoma ngozi ya kahawia
+👩🏽🐰👩🏻	wanawake wanaosherehekea ngozi ya kahawia na ngozi nyeupe
+👩🏽🐰👩🏼	wanawake wanaosherehekea ngozi ya kahawia na ngozi nyeupe kiasi
+👩🏽🐰👩🏾	wanawake wanaosherehekea ngozi ya kahawia na ngozi nyeusi kiasi
+👩🏽🐰👩🏿	wanawake wanaosherehekea ngozi ya kahawia na ngozi nyeusi
+👩🏽💻	mwanateknolojia wa kike ngozi ya kahawia
+👩🏽💼	mwanamke aliyevaa nadhifu ngozi ya kahawia
+👩🏽🔧	fundi mitambo wa kike ngozi ya kahawia
+👩🏽🔬	mwanasayansi wa kike ngozi ya kahawia
+👩🏽🚀	mwanaanga wa kike ngozi ya kahawia
+👩🏽🚒	mzimamoto wa kike ngozi ya kahawia
+👩🏽🤝👨🏻	mwanamke na mwanamume walioshikana mikono ngozi ya kahawia na ngozi nyeupe
+👩🏽🤝👨🏼	mwanamke na mwanamume walioshikana mikono ngozi ya kahawia na ngozi nyeupe kiasi
+👩🏽🤝👨🏾	mwanamke na mwanamume walioshikana mikono ngozi ya kahawia na ngozi nyeusi kiasi
+👩🏽🤝👨🏿	mwanamke na mwanamume walioshikana mikono ngozi ya kahawia na ngozi nyeusi
+👩🏽🤝👩🏻	wanawake walioshikana mikono ngozi ya kahawia na ngozi nyeupe
+👩🏽🤝👩🏼	wanawake walioshikana mikono ngozi ya kahawia na ngozi nyeupe kiasi
+👩🏽🤝👩🏾	wanawake walioshikana mikono ngozi ya kahawia na ngozi nyeusi kiasi
+👩🏽🤝👩🏿	wanawake walioshikana mikono ngozi ya kahawia na ngozi nyeusi
+👩🏽🦯	mwanamke anayetembea kwa mkongojo ngozi ya kahawia
+👩🏽🦯➡	mwanamke anayetembea kwa mkongojo ngozi ya kahawia na inayoangalia kulia
+👩🏽🦰	mwanamke ngozi ya kahawia na nywele nyekundu
+👩🏽🦱	mwanamke ngozi ya kahawia na nywele yenye mawimbi
+👩🏽🦲	mwanamke ngozi ya kahawia na upara
+👩🏽🦳	mwanamke ngozi ya kahawia na nywele nyeupe
+👩🏽🦼	mwanamke aliyeketia kiti cha magurudumu ngozi ya kahawia
+👩🏽🦼➡	mwanamke aliyeketia kiti cha magurudumu ngozi ya kahawia na inayoangalia kulia
+👩🏽🦽	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi ya kahawia
+👩🏽🦽➡	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi ya kahawia na inayoangalia kulia
+👩🏽🫯👩🏻	wanawake wanaomenyana miereka ngozi ya kahawia na ngozi nyeupe
+👩🏽🫯👩🏼	wanawake wanaomenyana miereka ngozi ya kahawia na ngozi nyeupe kiasi
+👩🏽🫯👩🏾	wanawake wanaomenyana miereka ngozi ya kahawia na ngozi nyeusi kiasi
+👩🏽🫯👩🏿	wanawake wanaomenyana miereka ngozi ya kahawia na ngozi nyeusi
 👩🏾	mwanamke ngozi nyeusi kiasi
-👩🏾‍✈	rubani wa kike ngozi nyeusi kiasi
-👩🏾‍❤‍👨🏻	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi kiasi na ngozi nyeupe
-👩🏾‍❤‍👨🏼	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi kiasi na ngozi nyeupe kiasi
-👩🏾‍❤‍👨🏽	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi kiasi na ngozi ya kahawia
-👩🏾‍❤‍👨🏾	mume na mke na ishara ya moyo mwanamke mwanamume na ngozi nyeusi kiasi
-👩🏾‍❤‍👨🏿	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi kiasi na ngozi nyeusi
-👩🏾‍❤‍👩🏻	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi kiasi na ngozi nyeupe
-👩🏾‍❤‍👩🏼	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi kiasi na ngozi nyeupe kiasi
-👩🏾‍❤‍👩🏽	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi kiasi na ngozi ya kahawia
-👩🏾‍❤‍👩🏾	mume na mke na ishara ya moyo mwanamke mwanamke na ngozi nyeusi kiasi
-👩🏾‍❤‍👩🏿	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi kiasi na ngozi nyeusi
-👩🏾‍❤‍💋‍👨🏻	busu mwanamke mwanamume ngozi nyeusi kiasi na ngozi nyeupe
-👩🏾‍❤‍💋‍👨🏼	busu mwanamke mwanamume ngozi nyeusi kiasi na ngozi nyeupe kiasi
-👩🏾‍❤‍💋‍👨🏽	busu mwanamke mwanamume ngozi nyeusi kiasi na ngozi ya kahawia
-👩🏾‍❤‍💋‍👨🏾	busu mwanamke mwanamume na ngozi nyeusi kiasi
-👩🏾‍❤‍💋‍👨🏿	busu mwanamke mwanamume ngozi nyeusi kiasi na ngozi nyeusi
-👩🏾‍❤‍💋‍👩🏻	busu mwanamke mwanamke ngozi nyeusi kiasi na ngozi nyeupe
-👩🏾‍❤‍💋‍👩🏼	busu mwanamke mwanamke ngozi nyeusi kiasi na ngozi nyeupe kiasi
-👩🏾‍❤‍💋‍👩🏽	busu mwanamke mwanamke ngozi nyeusi kiasi na ngozi ya kahawia
-👩🏾‍❤‍💋‍👩🏾	busu mwanamke mwanamke na ngozi nyeusi kiasi
-👩🏾‍❤‍💋‍👩🏿	busu mwanamke mwanamke ngozi nyeusi kiasi na ngozi nyeusi
-👩🏾‍⚕	mhudumu wa afya wa kike ngozi nyeusi kiasi
-👩🏾‍⚖	jaji wa kike ngozi nyeusi kiasi
-👩🏾‍🌾	mkulima wa kike ngozi nyeusi kiasi
-👩🏾‍🍳	mpishi wa kike ngozi nyeusi kiasi
-👩🏾‍🍼	mwanamke anayemlisha mtoto ngozi nyeusi kiasi
-👩🏾‍🎓	mwanafunzi wa kike na kofia ya kufuzu ngozi nyeusi kiasi
-👩🏾‍🎤	mwimbaji wa kike ngozi nyeusi kiasi
-👩🏾‍🎨	mchoraji wa kike ngozi nyeusi kiasi
-👩🏾‍🏫	mwalimu wa kike na ubao ngozi nyeusi kiasi
-👩🏾‍🏭	mwanamke na gesi ya kuchoma ngozi nyeusi kiasi
-👩🏾‍🐰‍👩🏻	wanawake wanaosherehekea ngozi nyeusi kiasi na ngozi nyeupe
-👩🏾‍🐰‍👩🏼	wanawake wanaosherehekea ngozi nyeusi kiasi na ngozi nyeupe kiasi
-👩🏾‍🐰‍👩🏽	wanawake wanaosherehekea ngozi nyeusi kiasi na ngozi ya kahawia
-👩🏾‍🐰‍👩🏿	wanawake wanaosherehekea ngozi nyeusi kiasi na ngozi nyeusi
-👩🏾‍💻	mwanateknolojia wa kike ngozi nyeusi kiasi
-👩🏾‍💼	mwanamke aliyevaa nadhifu ngozi nyeusi kiasi
-👩🏾‍🔧	fundi mitambo wa kike ngozi nyeusi kiasi
-👩🏾‍🔬	mwanasayansi wa kike ngozi nyeusi kiasi
-👩🏾‍🚀	mwanaanga wa kike ngozi nyeusi kiasi
-👩🏾‍🚒	mzimamoto wa kike ngozi nyeusi kiasi
-👩🏾‍🤝‍👨🏻	mwanamke na mwanamume walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe
-👩🏾‍🤝‍👨🏼	mwanamke na mwanamume walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe kiasi
-👩🏾‍🤝‍👨🏽	mwanamke na mwanamume walioshikana mikono ngozi nyeusi kiasi na ngozi ya kahawia
-👩🏾‍🤝‍👨🏿	mwanamke na mwanamume walioshikana mikono ngozi nyeusi kiasi na ngozi nyeusi
-👩🏾‍🤝‍👩🏻	wanawake walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe
-👩🏾‍🤝‍👩🏼	wanawake walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe kiasi
-👩🏾‍🤝‍👩🏽	wanawake walioshikana mikono ngozi nyeusi kiasi na ngozi ya kahawia
-👩🏾‍🤝‍👩🏿	wanawake walioshikana mikono ngozi nyeusi kiasi na ngozi nyeusi
-👩🏾‍🦯	mwanamke anayetembea kwa mkongojo ngozi nyeusi kiasi
-👩🏾‍🦯‍➡	mwanamke anayetembea kwa mkongojo ngozi nyeusi kiasi na inayoangalia kulia
-👩🏾‍🦰	mwanamke ngozi nyeusi kiasi na nywele nyekundu
-👩🏾‍🦱	mwanamke ngozi nyeusi kiasi na nywele yenye mawimbi
-👩🏾‍🦲	mwanamke ngozi nyeusi kiasi na upara
-👩🏾‍🦳	mwanamke ngozi nyeusi kiasi na nywele nyeupe
-👩🏾‍🦼	mwanamke aliyeketia kiti cha magurudumu ngozi nyeusi kiasi
-👩🏾‍🦼‍➡	mwanamke aliyeketia kiti cha magurudumu ngozi nyeusi kiasi na inayoangalia kulia
-👩🏾‍🦽	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeusi kiasi
-👩🏾‍🦽‍➡	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeusi kiasi na inayoangalia kulia
-👩🏾‍🫯‍👩🏻	wanawake wanaomenyana miereka ngozi nyeusi kiasi na ngozi nyeupe
-👩🏾‍🫯‍👩🏼	wanawake wanaomenyana miereka ngozi nyeusi kiasi na ngozi nyeupe kiasi
-👩🏾‍🫯‍👩🏽	wanawake wanaomenyana miereka ngozi nyeusi kiasi na ngozi ya kahawia
-👩🏾‍🫯‍👩🏿	wanawake wanaomenyana miereka ngozi nyeusi kiasi na ngozi nyeusi
+👩🏾✈	rubani wa kike ngozi nyeusi kiasi
+👩🏾❤👨🏻	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi kiasi na ngozi nyeupe
+👩🏾❤👨🏼	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi kiasi na ngozi nyeupe kiasi
+👩🏾❤👨🏽	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi kiasi na ngozi ya kahawia
+👩🏾❤👨🏾	mume na mke na ishara ya moyo mwanamke mwanamume na ngozi nyeusi kiasi
+👩🏾❤👨🏿	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi kiasi na ngozi nyeusi
+👩🏾❤👩🏻	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi kiasi na ngozi nyeupe
+👩🏾❤👩🏼	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi kiasi na ngozi nyeupe kiasi
+👩🏾❤👩🏽	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi kiasi na ngozi ya kahawia
+👩🏾❤👩🏾	mume na mke na ishara ya moyo mwanamke mwanamke na ngozi nyeusi kiasi
+👩🏾❤👩🏿	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi kiasi na ngozi nyeusi
+👩🏾❤💋👨🏻	busu mwanamke mwanamume ngozi nyeusi kiasi na ngozi nyeupe
+👩🏾❤💋👨🏼	busu mwanamke mwanamume ngozi nyeusi kiasi na ngozi nyeupe kiasi
+👩🏾❤💋👨🏽	busu mwanamke mwanamume ngozi nyeusi kiasi na ngozi ya kahawia
+👩🏾❤💋👨🏾	busu mwanamke mwanamume na ngozi nyeusi kiasi
+👩🏾❤💋👨🏿	busu mwanamke mwanamume ngozi nyeusi kiasi na ngozi nyeusi
+👩🏾❤💋👩🏻	busu mwanamke mwanamke ngozi nyeusi kiasi na ngozi nyeupe
+👩🏾❤💋👩🏼	busu mwanamke mwanamke ngozi nyeusi kiasi na ngozi nyeupe kiasi
+👩🏾❤💋👩🏽	busu mwanamke mwanamke ngozi nyeusi kiasi na ngozi ya kahawia
+👩🏾❤💋👩🏾	busu mwanamke mwanamke na ngozi nyeusi kiasi
+👩🏾❤💋👩🏿	busu mwanamke mwanamke ngozi nyeusi kiasi na ngozi nyeusi
+👩🏾⚕	mhudumu wa afya wa kike ngozi nyeusi kiasi
+👩🏾⚖	jaji wa kike ngozi nyeusi kiasi
+👩🏾🌾	mkulima wa kike ngozi nyeusi kiasi
+👩🏾🍳	mpishi wa kike ngozi nyeusi kiasi
+👩🏾🍼	mwanamke anayemlisha mtoto ngozi nyeusi kiasi
+👩🏾🎓	mwanafunzi wa kike na kofia ya kufuzu ngozi nyeusi kiasi
+👩🏾🎤	mwimbaji wa kike ngozi nyeusi kiasi
+👩🏾🎨	mchoraji wa kike ngozi nyeusi kiasi
+👩🏾🏫	mwalimu wa kike na ubao ngozi nyeusi kiasi
+👩🏾🏭	mwanamke na gesi ya kuchoma ngozi nyeusi kiasi
+👩🏾🐰👩🏻	wanawake wanaosherehekea ngozi nyeusi kiasi na ngozi nyeupe
+👩🏾🐰👩🏼	wanawake wanaosherehekea ngozi nyeusi kiasi na ngozi nyeupe kiasi
+👩🏾🐰👩🏽	wanawake wanaosherehekea ngozi nyeusi kiasi na ngozi ya kahawia
+👩🏾🐰👩🏿	wanawake wanaosherehekea ngozi nyeusi kiasi na ngozi nyeusi
+👩🏾💻	mwanateknolojia wa kike ngozi nyeusi kiasi
+👩🏾💼	mwanamke aliyevaa nadhifu ngozi nyeusi kiasi
+👩🏾🔧	fundi mitambo wa kike ngozi nyeusi kiasi
+👩🏾🔬	mwanasayansi wa kike ngozi nyeusi kiasi
+👩🏾🚀	mwanaanga wa kike ngozi nyeusi kiasi
+👩🏾🚒	mzimamoto wa kike ngozi nyeusi kiasi
+👩🏾🤝👨🏻	mwanamke na mwanamume walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe
+👩🏾🤝👨🏼	mwanamke na mwanamume walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe kiasi
+👩🏾🤝👨🏽	mwanamke na mwanamume walioshikana mikono ngozi nyeusi kiasi na ngozi ya kahawia
+👩🏾🤝👨🏿	mwanamke na mwanamume walioshikana mikono ngozi nyeusi kiasi na ngozi nyeusi
+👩🏾🤝👩🏻	wanawake walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe
+👩🏾🤝👩🏼	wanawake walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe kiasi
+👩🏾🤝👩🏽	wanawake walioshikana mikono ngozi nyeusi kiasi na ngozi ya kahawia
+👩🏾🤝👩🏿	wanawake walioshikana mikono ngozi nyeusi kiasi na ngozi nyeusi
+👩🏾🦯	mwanamke anayetembea kwa mkongojo ngozi nyeusi kiasi
+👩🏾🦯➡	mwanamke anayetembea kwa mkongojo ngozi nyeusi kiasi na inayoangalia kulia
+👩🏾🦰	mwanamke ngozi nyeusi kiasi na nywele nyekundu
+👩🏾🦱	mwanamke ngozi nyeusi kiasi na nywele yenye mawimbi
+👩🏾🦲	mwanamke ngozi nyeusi kiasi na upara
+👩🏾🦳	mwanamke ngozi nyeusi kiasi na nywele nyeupe
+👩🏾🦼	mwanamke aliyeketia kiti cha magurudumu ngozi nyeusi kiasi
+👩🏾🦼➡	mwanamke aliyeketia kiti cha magurudumu ngozi nyeusi kiasi na inayoangalia kulia
+👩🏾🦽	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeusi kiasi
+👩🏾🦽➡	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeusi kiasi na inayoangalia kulia
+👩🏾🫯👩🏻	wanawake wanaomenyana miereka ngozi nyeusi kiasi na ngozi nyeupe
+👩🏾🫯👩🏼	wanawake wanaomenyana miereka ngozi nyeusi kiasi na ngozi nyeupe kiasi
+👩🏾🫯👩🏽	wanawake wanaomenyana miereka ngozi nyeusi kiasi na ngozi ya kahawia
+👩🏾🫯👩🏿	wanawake wanaomenyana miereka ngozi nyeusi kiasi na ngozi nyeusi
 👩🏿	mwanamke ngozi nyeusi
-👩🏿‍✈	rubani wa kike ngozi nyeusi
-👩🏿‍❤‍👨🏻	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi na ngozi nyeupe
-👩🏿‍❤‍👨🏼	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi na ngozi nyeupe kiasi
-👩🏿‍❤‍👨🏽	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi na ngozi ya kahawia
-👩🏿‍❤‍👨🏾	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi na ngozi nyeusi kiasi
-👩🏿‍❤‍👨🏿	mume na mke na ishara ya moyo mwanamke mwanamume na ngozi nyeusi
-👩🏿‍❤‍👩🏻	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi na ngozi nyeupe
-👩🏿‍❤‍👩🏼	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi na ngozi nyeupe kiasi
-👩🏿‍❤‍👩🏽	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi na ngozi ya kahawia
-👩🏿‍❤‍👩🏾	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi na ngozi nyeusi kiasi
-👩🏿‍❤‍👩🏿	mume na mke na ishara ya moyo mwanamke mwanamke na ngozi nyeusi
-👩🏿‍❤‍💋‍👨🏻	busu mwanamke mwanamume ngozi nyeusi na ngozi nyeupe
-👩🏿‍❤‍💋‍👨🏼	busu mwanamke mwanamume ngozi nyeusi na ngozi nyeupe kiasi
-👩🏿‍❤‍💋‍👨🏽	busu mwanamke mwanamume ngozi nyeusi na ngozi ya kahawia
-👩🏿‍❤‍💋‍👨🏾	busu mwanamke mwanamume ngozi nyeusi na ngozi nyeusi kiasi
-👩🏿‍❤‍💋‍👨🏿	busu mwanamke mwanamume na ngozi nyeusi
-👩🏿‍❤‍💋‍👩🏻	busu mwanamke mwanamke ngozi nyeusi na ngozi nyeupe
-👩🏿‍❤‍💋‍👩🏼	busu mwanamke mwanamke ngozi nyeusi na ngozi nyeupe kiasi
-👩🏿‍❤‍💋‍👩🏽	busu mwanamke mwanamke ngozi nyeusi na ngozi ya kahawia
-👩🏿‍❤‍💋‍👩🏾	busu mwanamke mwanamke ngozi nyeusi na ngozi nyeusi kiasi
-👩🏿‍❤‍💋‍👩🏿	busu mwanamke mwanamke na ngozi nyeusi
-👩🏿‍⚕	mhudumu wa afya wa kike ngozi nyeusi
-👩🏿‍⚖	jaji wa kike ngozi nyeusi
-👩🏿‍🌾	mkulima wa kike ngozi nyeusi
-👩🏿‍🍳	mpishi wa kike ngozi nyeusi
-👩🏿‍🍼	mwanamke anayemlisha mtoto ngozi nyeusi
-👩🏿‍🎓	mwanafunzi wa kike na kofia ya kufuzu ngozi nyeusi
-👩🏿‍🎤	mwimbaji wa kike ngozi nyeusi
-👩🏿‍🎨	mchoraji wa kike ngozi nyeusi
-👩🏿‍🏫	mwalimu wa kike na ubao ngozi nyeusi
-👩🏿‍🏭	mwanamke na gesi ya kuchoma ngozi nyeusi
-👩🏿‍🐰‍👩🏻	wanawake wanaosherehekea ngozi nyeusi na ngozi nyeupe
-👩🏿‍🐰‍👩🏼	wanawake wanaosherehekea ngozi nyeusi na ngozi nyeupe kiasi
-👩🏿‍🐰‍👩🏽	wanawake wanaosherehekea ngozi nyeusi na ngozi ya kahawia
-👩🏿‍🐰‍👩🏾	wanawake wanaosherehekea ngozi nyeusi na ngozi nyeusi kiasi
-👩🏿‍💻	mwanateknolojia wa kike ngozi nyeusi
-👩🏿‍💼	mwanamke aliyevaa nadhifu ngozi nyeusi
-👩🏿‍🔧	fundi mitambo wa kike ngozi nyeusi
-👩🏿‍🔬	mwanasayansi wa kike ngozi nyeusi
-👩🏿‍🚀	mwanaanga wa kike ngozi nyeusi
-👩🏿‍🚒	mzimamoto wa kike ngozi nyeusi
-👩🏿‍🤝‍👨🏻	mwanamke na mwanamume walioshikana mikono ngozi nyeusi na ngozi nyeupe
-👩🏿‍🤝‍👨🏼	mwanamke na mwanamume walioshikana mikono ngozi nyeusi na ngozi nyeupe kiasi
-👩🏿‍🤝‍👨🏽	mwanamke na mwanamume walioshikana mikono ngozi nyeusi na ngozi ya kahawia
-👩🏿‍🤝‍👨🏾	mwanamke na mwanamume walioshikana mikono ngozi nyeusi na ngozi nyeusi kiasi
-👩🏿‍🤝‍👩🏻	wanawake walioshikana mikono ngozi nyeusi na ngozi nyeupe
-👩🏿‍🤝‍👩🏼	wanawake walioshikana mikono ngozi nyeusi na ngozi nyeupe kiasi
-👩🏿‍🤝‍👩🏽	wanawake walioshikana mikono ngozi nyeusi na ngozi ya kahawia
-👩🏿‍🤝‍👩🏾	wanawake walioshikana mikono ngozi nyeusi na ngozi nyeusi kiasi
-👩🏿‍🦯	mwanamke anayetembea kwa mkongojo ngozi nyeusi
-👩🏿‍🦯‍➡	mwanamke anayetembea kwa mkongojo ngozi nyeusi na inayoangalia kulia
-👩🏿‍🦰	mwanamke ngozi nyeusi na nywele nyekundu
-👩🏿‍🦱	mwanamke ngozi nyeusi na nywele yenye mawimbi
-👩🏿‍🦲	mwanamke ngozi nyeusi na upara
-👩🏿‍🦳	mwanamke ngozi nyeusi na nywele nyeupe
-👩🏿‍🦼	mwanamke aliyeketia kiti cha magurudumu ngozi nyeusi
-👩🏿‍🦼‍➡	mwanamke aliyeketia kiti cha magurudumu ngozi nyeusi na inayoangalia kulia
-👩🏿‍🦽	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeusi
-👩🏿‍🦽‍➡	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeusi na inayoangalia kulia
-👩🏿‍🫯‍👩🏻	wanawake wanaomenyana miereka ngozi nyeusi na ngozi nyeupe
-👩🏿‍🫯‍👩🏼	wanawake wanaomenyana miereka ngozi nyeusi na ngozi nyeupe kiasi
-👩🏿‍🫯‍👩🏽	wanawake wanaomenyana miereka ngozi nyeusi na ngozi ya kahawia
-👩🏿‍🫯‍👩🏾	wanawake wanaomenyana miereka ngozi nyeusi na ngozi nyeusi kiasi
-👩‍👦	familia mwanamke na mvulana
-👩‍👦‍👦	familia mwanamke mvulana na mvulana
-👩‍👧	familia mwanamke na msichana
-👩‍👧‍👦	familia mwanamke msichana na mvulana
-👩‍👧‍👧	familia mwanamke msichana na msichana
-👩‍👩‍👦	familia mwanamke mwanamke na mvulana
-👩‍👩‍👦‍👦	familia mwanamke mwanamke mvulana na mvulana
-👩‍👩‍👧	familia mwanamke mwanamke na msichana
-👩‍👩‍👧‍👦	familia mwanamke mwanamke msichana na mvulana
-👩‍👩‍👧‍👧	familia mwanamke mwanamke msichana na msichana
-👩‍💻	mwanateknolojia wa kike
-👩‍💼	mwanamke aliyevaa nadhifu
-👩‍🔧	fundi mitambo wa kike
-👩‍🔬	mwanasayansi wa kike
-👩‍🚀	mwanaanga wa kike
-👩‍🚒	mzimamoto wa kike
-👩‍🦯	mwanamke anayetembea kwa mkongojo
-👩‍🦯‍➡	mwanamke anayetembea kwa mkongojo inayoangalia kulia
-👩‍🦰	mwanamke nywele nyekundu
-👩‍🦱	mwanamke nywele yenye mawimbi
-👩‍🦲	mwanamke upara
-👩‍🦳	mwanamke nywele nyeupe
-👩‍🦼	mwanamke aliyeketia kiti cha magurudumu
-👩‍🦼‍➡	mwanamke aliyeketia kiti cha magurudumu inayoangalia kulia
-👩‍🦽	mwanamke anayejiendesha kwa kiti cha magurudumu
-👩‍🦽‍➡	mwanamke anayejiendesha kwa kiti cha magurudumu inayoangalia kulia
+👩🏿✈	rubani wa kike ngozi nyeusi
+👩🏿❤👨🏻	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi na ngozi nyeupe
+👩🏿❤👨🏼	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi na ngozi nyeupe kiasi
+👩🏿❤👨🏽	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi na ngozi ya kahawia
+👩🏿❤👨🏾	mume na mke na ishara ya moyo mwanamke mwanamume ngozi nyeusi na ngozi nyeusi kiasi
+👩🏿❤👨🏿	mume na mke na ishara ya moyo mwanamke mwanamume na ngozi nyeusi
+👩🏿❤👩🏻	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi na ngozi nyeupe
+👩🏿❤👩🏼	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi na ngozi nyeupe kiasi
+👩🏿❤👩🏽	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi na ngozi ya kahawia
+👩🏿❤👩🏾	mume na mke na ishara ya moyo mwanamke mwanamke ngozi nyeusi na ngozi nyeusi kiasi
+👩🏿❤👩🏿	mume na mke na ishara ya moyo mwanamke mwanamke na ngozi nyeusi
+👩🏿❤💋👨🏻	busu mwanamke mwanamume ngozi nyeusi na ngozi nyeupe
+👩🏿❤💋👨🏼	busu mwanamke mwanamume ngozi nyeusi na ngozi nyeupe kiasi
+👩🏿❤💋👨🏽	busu mwanamke mwanamume ngozi nyeusi na ngozi ya kahawia
+👩🏿❤💋👨🏾	busu mwanamke mwanamume ngozi nyeusi na ngozi nyeusi kiasi
+👩🏿❤💋👨🏿	busu mwanamke mwanamume na ngozi nyeusi
+👩🏿❤💋👩🏻	busu mwanamke mwanamke ngozi nyeusi na ngozi nyeupe
+👩🏿❤💋👩🏼	busu mwanamke mwanamke ngozi nyeusi na ngozi nyeupe kiasi
+👩🏿❤💋👩🏽	busu mwanamke mwanamke ngozi nyeusi na ngozi ya kahawia
+👩🏿❤💋👩🏾	busu mwanamke mwanamke ngozi nyeusi na ngozi nyeusi kiasi
+👩🏿❤💋👩🏿	busu mwanamke mwanamke na ngozi nyeusi
+👩🏿⚕	mhudumu wa afya wa kike ngozi nyeusi
+👩🏿⚖	jaji wa kike ngozi nyeusi
+👩🏿🌾	mkulima wa kike ngozi nyeusi
+👩🏿🍳	mpishi wa kike ngozi nyeusi
+👩🏿🍼	mwanamke anayemlisha mtoto ngozi nyeusi
+👩🏿🎓	mwanafunzi wa kike na kofia ya kufuzu ngozi nyeusi
+👩🏿🎤	mwimbaji wa kike ngozi nyeusi
+👩🏿🎨	mchoraji wa kike ngozi nyeusi
+👩🏿🏫	mwalimu wa kike na ubao ngozi nyeusi
+👩🏿🏭	mwanamke na gesi ya kuchoma ngozi nyeusi
+👩🏿🐰👩🏻	wanawake wanaosherehekea ngozi nyeusi na ngozi nyeupe
+👩🏿🐰👩🏼	wanawake wanaosherehekea ngozi nyeusi na ngozi nyeupe kiasi
+👩🏿🐰👩🏽	wanawake wanaosherehekea ngozi nyeusi na ngozi ya kahawia
+👩🏿🐰👩🏾	wanawake wanaosherehekea ngozi nyeusi na ngozi nyeusi kiasi
+👩🏿💻	mwanateknolojia wa kike ngozi nyeusi
+👩🏿💼	mwanamke aliyevaa nadhifu ngozi nyeusi
+👩🏿🔧	fundi mitambo wa kike ngozi nyeusi
+👩🏿🔬	mwanasayansi wa kike ngozi nyeusi
+👩🏿🚀	mwanaanga wa kike ngozi nyeusi
+👩🏿🚒	mzimamoto wa kike ngozi nyeusi
+👩🏿🤝👨🏻	mwanamke na mwanamume walioshikana mikono ngozi nyeusi na ngozi nyeupe
+👩🏿🤝👨🏼	mwanamke na mwanamume walioshikana mikono ngozi nyeusi na ngozi nyeupe kiasi
+👩🏿🤝👨🏽	mwanamke na mwanamume walioshikana mikono ngozi nyeusi na ngozi ya kahawia
+👩🏿🤝👨🏾	mwanamke na mwanamume walioshikana mikono ngozi nyeusi na ngozi nyeusi kiasi
+👩🏿🤝👩🏻	wanawake walioshikana mikono ngozi nyeusi na ngozi nyeupe
+👩🏿🤝👩🏼	wanawake walioshikana mikono ngozi nyeusi na ngozi nyeupe kiasi
+👩🏿🤝👩🏽	wanawake walioshikana mikono ngozi nyeusi na ngozi ya kahawia
+👩🏿🤝👩🏾	wanawake walioshikana mikono ngozi nyeusi na ngozi nyeusi kiasi
+👩🏿🦯	mwanamke anayetembea kwa mkongojo ngozi nyeusi
+👩🏿🦯➡	mwanamke anayetembea kwa mkongojo ngozi nyeusi na inayoangalia kulia
+👩🏿🦰	mwanamke ngozi nyeusi na nywele nyekundu
+👩🏿🦱	mwanamke ngozi nyeusi na nywele yenye mawimbi
+👩🏿🦲	mwanamke ngozi nyeusi na upara
+👩🏿🦳	mwanamke ngozi nyeusi na nywele nyeupe
+👩🏿🦼	mwanamke aliyeketia kiti cha magurudumu ngozi nyeusi
+👩🏿🦼➡	mwanamke aliyeketia kiti cha magurudumu ngozi nyeusi na inayoangalia kulia
+👩🏿🦽	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeusi
+👩🏿🦽➡	mwanamke anayejiendesha kwa kiti cha magurudumu ngozi nyeusi na inayoangalia kulia
+👩🏿🫯👩🏻	wanawake wanaomenyana miereka ngozi nyeusi na ngozi nyeupe
+👩🏿🫯👩🏼	wanawake wanaomenyana miereka ngozi nyeusi na ngozi nyeupe kiasi
+👩🏿🫯👩🏽	wanawake wanaomenyana miereka ngozi nyeusi na ngozi ya kahawia
+👩🏿🫯👩🏾	wanawake wanaomenyana miereka ngozi nyeusi na ngozi nyeusi kiasi
+👩👦	familia mwanamke na mvulana
+👩👦👦	familia mwanamke mvulana na mvulana
+👩👧	familia mwanamke na msichana
+👩👧👦	familia mwanamke msichana na mvulana
+👩👧👧	familia mwanamke msichana na msichana
+👩👩👦	familia mwanamke mwanamke na mvulana
+👩👩👦👦	familia mwanamke mwanamke mvulana na mvulana
+👩👩👧	familia mwanamke mwanamke na msichana
+👩👩👧👦	familia mwanamke mwanamke msichana na mvulana
+👩👩👧👧	familia mwanamke mwanamke msichana na msichana
+👩💻	mwanateknolojia wa kike
+👩💼	mwanamke aliyevaa nadhifu
+👩🔧	fundi mitambo wa kike
+👩🔬	mwanasayansi wa kike
+👩🚀	mwanaanga wa kike
+👩🚒	mzimamoto wa kike
+👩🦯	mwanamke anayetembea kwa mkongojo
+👩🦯➡	mwanamke anayetembea kwa mkongojo inayoangalia kulia
+👩🦰	mwanamke nywele nyekundu
+👩🦱	mwanamke nywele yenye mawimbi
+👩🦲	mwanamke upara
+👩🦳	mwanamke nywele nyeupe
+👩🦼	mwanamke aliyeketia kiti cha magurudumu
+👩🦼➡	mwanamke aliyeketia kiti cha magurudumu inayoangalia kulia
+👩🦽	mwanamke anayejiendesha kwa kiti cha magurudumu
+👩🦽➡	mwanamke anayejiendesha kwa kiti cha magurudumu inayoangalia kulia
 👪	familia
 👫	mwanamke na mwanamume walioshikana mikono
 👫🏻	mwanamke na mwanamume walioshikana mikono ngozi nyeupe
@@ -2006,77 +2007,77 @@ $textwords
 👭🏾	wanawake walioshikana mikono ngozi nyeusi kiasi
 👭🏿	wanawake walioshikana mikono ngozi nyeusi
 👮	askari polisi
-👮‍♀	polisi wa kike
-👮‍♂	polisi wa kiume
+👮♀	polisi wa kike
+👮♂	polisi wa kiume
 👮🏻	askari polisi ngozi nyeupe
-👮🏻‍♀	polisi wa kike ngozi nyeupe
-👮🏻‍♂	polisi wa kiume ngozi nyeupe
+👮🏻♀	polisi wa kike ngozi nyeupe
+👮🏻♂	polisi wa kiume ngozi nyeupe
 👮🏼	askari polisi ngozi nyeupe kiasi
-👮🏼‍♀	polisi wa kike ngozi nyeupe kiasi
-👮🏼‍♂	polisi wa kiume ngozi nyeupe kiasi
+👮🏼♀	polisi wa kike ngozi nyeupe kiasi
+👮🏼♂	polisi wa kiume ngozi nyeupe kiasi
 👮🏽	askari polisi ngozi ya kahawia
-👮🏽‍♀	polisi wa kike ngozi ya kahawia
-👮🏽‍♂	polisi wa kiume ngozi ya kahawia
+👮🏽♀	polisi wa kike ngozi ya kahawia
+👮🏽♂	polisi wa kiume ngozi ya kahawia
 👮🏾	askari polisi ngozi nyeusi kiasi
-👮🏾‍♀	polisi wa kike ngozi nyeusi kiasi
-👮🏾‍♂	polisi wa kiume ngozi nyeusi kiasi
+👮🏾♀	polisi wa kike ngozi nyeusi kiasi
+👮🏾♂	polisi wa kiume ngozi nyeusi kiasi
 👮🏿	askari polisi ngozi nyeusi
-👮🏿‍♀	polisi wa kike ngozi nyeusi
-👮🏿‍♂	polisi wa kiume ngozi nyeusi
+👮🏿♀	polisi wa kike ngozi nyeusi
+👮🏿♂	polisi wa kiume ngozi nyeusi
 👯	watu wanaosherehekea
-👯‍♀	wanawake wanaosherehekea
-👯‍♂	wanaume wanaosherehekea
+👯♀	wanawake wanaosherehekea
+👯♂	wanaume wanaosherehekea
 👯🏻	watu wanaosherehekea ngozi nyeupe
-👯🏻‍♀	wanawake wanaosherehekea ngozi nyeupe
-👯🏻‍♂	wanaume wanaosherehekea ngozi nyeupe
+👯🏻♀	wanawake wanaosherehekea ngozi nyeupe
+👯🏻♂	wanaume wanaosherehekea ngozi nyeupe
 👯🏼	watu wanaosherehekea ngozi nyeupe kiasi
-👯🏼‍♀	wanawake wanaosherehekea ngozi nyeupe kiasi
-👯🏼‍♂	wanaume wanaosherehekea ngozi nyeupe kiasi
+👯🏼♀	wanawake wanaosherehekea ngozi nyeupe kiasi
+👯🏼♂	wanaume wanaosherehekea ngozi nyeupe kiasi
 👯🏽	watu wanaosherehekea ngozi ya kahawia
-👯🏽‍♀	wanawake wanaosherehekea ngozi ya kahawia
-👯🏽‍♂	wanaume wanaosherehekea ngozi ya kahawia
+👯🏽♀	wanawake wanaosherehekea ngozi ya kahawia
+👯🏽♂	wanaume wanaosherehekea ngozi ya kahawia
 👯🏾	watu wanaosherehekea ngozi nyeusi kiasi
-👯🏾‍♀	wanawake wanaosherehekea ngozi nyeusi kiasi
-👯🏾‍♂	wanaume wanaosherehekea ngozi nyeusi kiasi
+👯🏾♀	wanawake wanaosherehekea ngozi nyeusi kiasi
+👯🏾♂	wanaume wanaosherehekea ngozi nyeusi kiasi
 👯🏿	watu wanaosherehekea ngozi nyeusi
-👯🏿‍♀	wanawake wanaosherehekea ngozi nyeusi
-👯🏿‍♂	wanaume wanaosherehekea ngozi nyeusi
+👯🏿♀	wanawake wanaosherehekea ngozi nyeusi
+👯🏿♂	wanaume wanaosherehekea ngozi nyeusi
 👰	mtu aliyevaa shela
-👰‍♀	mwanamke aliyevalia shela
-👰‍♂	mwanamume aliyevalia shela
+👰♀	mwanamke aliyevalia shela
+👰♂	mwanamume aliyevalia shela
 👰🏻	mtu aliyevaa shela ngozi nyeupe
-👰🏻‍♀	mwanamke aliyevalia shela ngozi nyeupe
-👰🏻‍♂	mwanamume aliyevalia shela ngozi nyeupe
+👰🏻♀	mwanamke aliyevalia shela ngozi nyeupe
+👰🏻♂	mwanamume aliyevalia shela ngozi nyeupe
 👰🏼	mtu aliyevaa shela ngozi nyeupe kiasi
-👰🏼‍♀	mwanamke aliyevalia shela ngozi nyeupe kiasi
-👰🏼‍♂	mwanamume aliyevalia shela ngozi nyeupe kiasi
+👰🏼♀	mwanamke aliyevalia shela ngozi nyeupe kiasi
+👰🏼♂	mwanamume aliyevalia shela ngozi nyeupe kiasi
 👰🏽	mtu aliyevaa shela ngozi ya kahawia
-👰🏽‍♀	mwanamke aliyevalia shela ngozi ya kahawia
-👰🏽‍♂	mwanamume aliyevalia shela ngozi ya kahawia
+👰🏽♀	mwanamke aliyevalia shela ngozi ya kahawia
+👰🏽♂	mwanamume aliyevalia shela ngozi ya kahawia
 👰🏾	mtu aliyevaa shela ngozi nyeusi kiasi
-👰🏾‍♀	mwanamke aliyevalia shela ngozi nyeusi kiasi
-👰🏾‍♂	mwanamume aliyevalia shela ngozi nyeusi kiasi
+👰🏾♀	mwanamke aliyevalia shela ngozi nyeusi kiasi
+👰🏾♂	mwanamume aliyevalia shela ngozi nyeusi kiasi
 👰🏿	mtu aliyevaa shela ngozi nyeusi
-👰🏿‍♀	mwanamke aliyevalia shela ngozi nyeusi
-👰🏿‍♂	mwanamume aliyevalia shela ngozi nyeusi
+👰🏿♀	mwanamke aliyevalia shela ngozi nyeusi
+👰🏿♂	mwanamume aliyevalia shela ngozi nyeusi
 👱	mtu mwenye nywele za shaba
-👱‍♀	mwanamke mwenye nywele ya kimanjano
-👱‍♂	mwanamume mwenye nywele ya kimanjano
+👱♀	mwanamke mwenye nywele ya kimanjano
+👱♂	mwanamume mwenye nywele ya kimanjano
 👱🏻	mtu mwenye nywele za shaba ngozi nyeupe
-👱🏻‍♀	mwanamke mwenye nywele ya kimanjano ngozi nyeupe
-👱🏻‍♂	mwanamume mwenye nywele ya kimanjano ngozi nyeupe
+👱🏻♀	mwanamke mwenye nywele ya kimanjano ngozi nyeupe
+👱🏻♂	mwanamume mwenye nywele ya kimanjano ngozi nyeupe
 👱🏼	mtu mwenye nywele za shaba ngozi nyeupe kiasi
-👱🏼‍♀	mwanamke mwenye nywele ya kimanjano ngozi nyeupe kiasi
-👱🏼‍♂	mwanamume mwenye nywele ya kimanjano ngozi nyeupe kiasi
+👱🏼♀	mwanamke mwenye nywele ya kimanjano ngozi nyeupe kiasi
+👱🏼♂	mwanamume mwenye nywele ya kimanjano ngozi nyeupe kiasi
 👱🏽	mtu mwenye nywele za shaba ngozi ya kahawia
-👱🏽‍♀	mwanamke mwenye nywele ya kimanjano ngozi ya kahawia
-👱🏽‍♂	mwanamume mwenye nywele ya kimanjano ngozi ya kahawia
+👱🏽♀	mwanamke mwenye nywele ya kimanjano ngozi ya kahawia
+👱🏽♂	mwanamume mwenye nywele ya kimanjano ngozi ya kahawia
 👱🏾	mtu mwenye nywele za shaba ngozi nyeusi kiasi
-👱🏾‍♀	mwanamke mwenye nywele ya kimanjano ngozi nyeusi kiasi
-👱🏾‍♂	mwanamume mwenye nywele ya kimanjano ngozi nyeusi kiasi
+👱🏾♀	mwanamke mwenye nywele ya kimanjano ngozi nyeusi kiasi
+👱🏾♂	mwanamume mwenye nywele ya kimanjano ngozi nyeusi kiasi
 👱🏿	mtu mwenye nywele za shaba ngozi nyeusi
-👱🏿‍♀	mwanamke mwenye nywele ya kimanjano ngozi nyeusi
-👱🏿‍♂	mwanamume mwenye nywele ya kimanjano ngozi nyeusi
+👱🏿♀	mwanamke mwenye nywele ya kimanjano ngozi nyeusi
+👱🏿♂	mwanamume mwenye nywele ya kimanjano ngozi nyeusi
 👲	mwanamume aliyevaa kofia ya kichina
 👲🏻	mwanamume aliyevaa kofia ya kichina ngozi nyeupe
 👲🏼	mwanamume aliyevaa kofia ya kichina ngozi nyeupe kiasi
@@ -2084,23 +2085,23 @@ $textwords
 👲🏾	mwanamume aliyevaa kofia ya kichina ngozi nyeusi kiasi
 👲🏿	mwanamume aliyevaa kofia ya kichina ngozi nyeusi
 👳	mwanaume aliyefunga kilemba
-👳‍♀	mwanamke aliyefunga kilemba
-👳‍♂	mwanamume aliyefunga kilemba
+👳♀	mwanamke aliyefunga kilemba
+👳♂	mwanamume aliyefunga kilemba
 👳🏻	mwanaume aliyefunga kilemba ngozi nyeupe
-👳🏻‍♀	mwanamke aliyefunga kilemba ngozi nyeupe
-👳🏻‍♂	mwanamume aliyefunga kilemba ngozi nyeupe
+👳🏻♀	mwanamke aliyefunga kilemba ngozi nyeupe
+👳🏻♂	mwanamume aliyefunga kilemba ngozi nyeupe
 👳🏼	mwanaume aliyefunga kilemba ngozi nyeupe kiasi
-👳🏼‍♀	mwanamke aliyefunga kilemba ngozi nyeupe kiasi
-👳🏼‍♂	mwanamume aliyefunga kilemba ngozi nyeupe kiasi
+👳🏼♀	mwanamke aliyefunga kilemba ngozi nyeupe kiasi
+👳🏼♂	mwanamume aliyefunga kilemba ngozi nyeupe kiasi
 👳🏽	mwanaume aliyefunga kilemba ngozi ya kahawia
-👳🏽‍♀	mwanamke aliyefunga kilemba ngozi ya kahawia
-👳🏽‍♂	mwanamume aliyefunga kilemba ngozi ya kahawia
+👳🏽♀	mwanamke aliyefunga kilemba ngozi ya kahawia
+👳🏽♂	mwanamume aliyefunga kilemba ngozi ya kahawia
 👳🏾	mwanaume aliyefunga kilemba ngozi nyeusi kiasi
-👳🏾‍♀	mwanamke aliyefunga kilemba ngozi nyeusi kiasi
-👳🏾‍♂	mwanamume aliyefunga kilemba ngozi nyeusi kiasi
+👳🏾♀	mwanamke aliyefunga kilemba ngozi nyeusi kiasi
+👳🏾♂	mwanamume aliyefunga kilemba ngozi nyeusi kiasi
 👳🏿	mwanaume aliyefunga kilemba ngozi nyeusi
-👳🏿‍♀	mwanamke aliyefunga kilemba ngozi nyeusi
-👳🏿‍♂	mwanamume aliyefunga kilemba ngozi nyeusi
+👳🏿♀	mwanamke aliyefunga kilemba ngozi nyeusi
+👳🏿♂	mwanamume aliyefunga kilemba ngozi nyeusi
 👴	babu
 👴🏻	babu ngozi nyeupe
 👴🏼	babu ngozi nyeupe kiasi
@@ -2120,23 +2121,23 @@ $textwords
 👶🏾	mtoto ngozi nyeusi kiasi
 👶🏿	mtoto ngozi nyeusi
 👷	mfanyakazi wa ujenzi
-👷‍♀	mjenzi wa kike
-👷‍♂	mjenzi mwanamume
+👷♀	mjenzi wa kike
+👷♂	mjenzi mwanamume
 👷🏻	mfanyakazi wa ujenzi ngozi nyeupe
-👷🏻‍♀	mjenzi wa kike ngozi nyeupe
-👷🏻‍♂	mjenzi mwanamume ngozi nyeupe
+👷🏻♀	mjenzi wa kike ngozi nyeupe
+👷🏻♂	mjenzi mwanamume ngozi nyeupe
 👷🏼	mfanyakazi wa ujenzi ngozi nyeupe kiasi
-👷🏼‍♀	mjenzi wa kike ngozi nyeupe kiasi
-👷🏼‍♂	mjenzi mwanamume ngozi nyeupe kiasi
+👷🏼♀	mjenzi wa kike ngozi nyeupe kiasi
+👷🏼♂	mjenzi mwanamume ngozi nyeupe kiasi
 👷🏽	mfanyakazi wa ujenzi ngozi ya kahawia
-👷🏽‍♀	mjenzi wa kike ngozi ya kahawia
-👷🏽‍♂	mjenzi mwanamume ngozi ya kahawia
+👷🏽♀	mjenzi wa kike ngozi ya kahawia
+👷🏽♂	mjenzi mwanamume ngozi ya kahawia
 👷🏾	mfanyakazi wa ujenzi ngozi nyeusi kiasi
-👷🏾‍♀	mjenzi wa kike ngozi nyeusi kiasi
-👷🏾‍♂	mjenzi mwanamume ngozi nyeusi kiasi
+👷🏾♀	mjenzi wa kike ngozi nyeusi kiasi
+👷🏾♂	mjenzi mwanamume ngozi nyeusi kiasi
 👷🏿	mfanyakazi wa ujenzi ngozi nyeusi
-👷🏿‍♀	mjenzi wa kike ngozi nyeusi
-👷🏿‍♂	mjenzi mwanamume ngozi nyeusi
+👷🏿♀	mjenzi wa kike ngozi nyeusi
+👷🏿♂	mjenzi mwanamume ngozi nyeusi
 👸	binti mfalme
 👸🏻	binti mfalme ngozi nyeupe
 👸🏼	binti mfalme ngozi nyeupe kiasi
@@ -2157,41 +2158,41 @@ $textwords
 👿	kishetani
 💀	fuvu
 💁	mhudumu anayetoa maelezo
-💁‍♀	mwanamke anayetoa maelezo
-💁‍♂	mwanamume anayetoa maelezo
+💁♀	mwanamke anayetoa maelezo
+💁♂	mwanamume anayetoa maelezo
 💁🏻	mhudumu anayetoa maelezo ngozi nyeupe
-💁🏻‍♀	mwanamke anayetoa maelezo ngozi nyeupe
-💁🏻‍♂	mwanamume anayetoa maelezo ngozi nyeupe
+💁🏻♀	mwanamke anayetoa maelezo ngozi nyeupe
+💁🏻♂	mwanamume anayetoa maelezo ngozi nyeupe
 💁🏼	mhudumu anayetoa maelezo ngozi nyeupe kiasi
-💁🏼‍♀	mwanamke anayetoa maelezo ngozi nyeupe kiasi
-💁🏼‍♂	mwanamume anayetoa maelezo ngozi nyeupe kiasi
+💁🏼♀	mwanamke anayetoa maelezo ngozi nyeupe kiasi
+💁🏼♂	mwanamume anayetoa maelezo ngozi nyeupe kiasi
 💁🏽	mhudumu anayetoa maelezo ngozi ya kahawia
-💁🏽‍♀	mwanamke anayetoa maelezo ngozi ya kahawia
-💁🏽‍♂	mwanamume anayetoa maelezo ngozi ya kahawia
+💁🏽♀	mwanamke anayetoa maelezo ngozi ya kahawia
+💁🏽♂	mwanamume anayetoa maelezo ngozi ya kahawia
 💁🏾	mhudumu anayetoa maelezo ngozi nyeusi kiasi
-💁🏾‍♀	mwanamke anayetoa maelezo ngozi nyeusi kiasi
-💁🏾‍♂	mwanamume anayetoa maelezo ngozi nyeusi kiasi
+💁🏾♀	mwanamke anayetoa maelezo ngozi nyeusi kiasi
+💁🏾♂	mwanamume anayetoa maelezo ngozi nyeusi kiasi
 💁🏿	mhudumu anayetoa maelezo ngozi nyeusi
-💁🏿‍♀	mwanamke anayetoa maelezo ngozi nyeusi
-💁🏿‍♂	mwanamume anayetoa maelezo ngozi nyeusi
+💁🏿♀	mwanamke anayetoa maelezo ngozi nyeusi
+💁🏿♂	mwanamume anayetoa maelezo ngozi nyeusi
 💂	mlinzi
-💂‍♀	mlinzi wa kike
-💂‍♂	mlinzi mwanamume
+💂♀	mlinzi wa kike
+💂♂	mlinzi mwanamume
 💂🏻	mlinzi ngozi nyeupe
-💂🏻‍♀	mlinzi wa kike ngozi nyeupe
-💂🏻‍♂	mlinzi mwanamume ngozi nyeupe
+💂🏻♀	mlinzi wa kike ngozi nyeupe
+💂🏻♂	mlinzi mwanamume ngozi nyeupe
 💂🏼	mlinzi ngozi nyeupe kiasi
-💂🏼‍♀	mlinzi wa kike ngozi nyeupe kiasi
-💂🏼‍♂	mlinzi mwanamume ngozi nyeupe kiasi
+💂🏼♀	mlinzi wa kike ngozi nyeupe kiasi
+💂🏼♂	mlinzi mwanamume ngozi nyeupe kiasi
 💂🏽	mlinzi ngozi ya kahawia
-💂🏽‍♀	mlinzi wa kike ngozi ya kahawia
-💂🏽‍♂	mlinzi mwanamume ngozi ya kahawia
+💂🏽♀	mlinzi wa kike ngozi ya kahawia
+💂🏽♂	mlinzi mwanamume ngozi ya kahawia
 💂🏾	mlinzi ngozi nyeusi kiasi
-💂🏾‍♀	mlinzi wa kike ngozi nyeusi kiasi
-💂🏾‍♂	mlinzi mwanamume ngozi nyeusi kiasi
+💂🏾♀	mlinzi wa kike ngozi nyeusi kiasi
+💂🏾♂	mlinzi mwanamume ngozi nyeusi kiasi
 💂🏿	mlinzi ngozi nyeusi
-💂🏿‍♀	mlinzi wa kike ngozi nyeusi
-💂🏿‍♂	mlinzi mwanamume ngozi nyeusi
+💂🏿♀	mlinzi wa kike ngozi nyeusi
+💂🏿♂	mlinzi mwanamume ngozi nyeusi
 💃	mwanamke anayecheza
 💃🏻	mwanamke anayecheza ngozi nyeupe
 💃🏼	mwanamke anayecheza ngozi nyeupe kiasi
@@ -2206,41 +2207,41 @@ $textwords
 💅🏾	rangi ya kupaka kwenye kucha ngozi nyeusi kiasi
 💅🏿	rangi ya kupaka kwenye kucha ngozi nyeusi
 💆	kukanda uso
-💆‍♀	mwanamke anayekandwa uso
-💆‍♂	mwanamume anayekandwa uso
+💆♀	mwanamke anayekandwa uso
+💆♂	mwanamume anayekandwa uso
 💆🏻	kukanda uso ngozi nyeupe
-💆🏻‍♀	mwanamke anayekandwa uso ngozi nyeupe
-💆🏻‍♂	mwanamume anayekandwa uso ngozi nyeupe
+💆🏻♀	mwanamke anayekandwa uso ngozi nyeupe
+💆🏻♂	mwanamume anayekandwa uso ngozi nyeupe
 💆🏼	kukanda uso ngozi nyeupe kiasi
-💆🏼‍♀	mwanamke anayekandwa uso ngozi nyeupe kiasi
-💆🏼‍♂	mwanamume anayekandwa uso ngozi nyeupe kiasi
+💆🏼♀	mwanamke anayekandwa uso ngozi nyeupe kiasi
+💆🏼♂	mwanamume anayekandwa uso ngozi nyeupe kiasi
 💆🏽	kukanda uso ngozi ya kahawia
-💆🏽‍♀	mwanamke anayekandwa uso ngozi ya kahawia
-💆🏽‍♂	mwanamume anayekandwa uso ngozi ya kahawia
+💆🏽♀	mwanamke anayekandwa uso ngozi ya kahawia
+💆🏽♂	mwanamume anayekandwa uso ngozi ya kahawia
 💆🏾	kukanda uso ngozi nyeusi kiasi
-💆🏾‍♀	mwanamke anayekandwa uso ngozi nyeusi kiasi
-💆🏾‍♂	mwanamume anayekandwa uso ngozi nyeusi kiasi
+💆🏾♀	mwanamke anayekandwa uso ngozi nyeusi kiasi
+💆🏾♂	mwanamume anayekandwa uso ngozi nyeusi kiasi
 💆🏿	kukanda uso ngozi nyeusi
-💆🏿‍♀	mwanamke anayekandwa uso ngozi nyeusi
-💆🏿‍♂	mwanamume anayekandwa uso ngozi nyeusi
+💆🏿♀	mwanamke anayekandwa uso ngozi nyeusi
+💆🏿♂	mwanamume anayekandwa uso ngozi nyeusi
 💇	kukata nywele
-💇‍♀	mwanamke anayenyolewa nywele
-💇‍♂	mwanamume anayenyolewa nywele
+💇♀	mwanamke anayenyolewa nywele
+💇♂	mwanamume anayenyolewa nywele
 💇🏻	kukata nywele ngozi nyeupe
-💇🏻‍♀	mwanamke anayenyolewa nywele ngozi nyeupe
-💇🏻‍♂	mwanamume anayenyolewa nywele ngozi nyeupe
+💇🏻♀	mwanamke anayenyolewa nywele ngozi nyeupe
+💇🏻♂	mwanamume anayenyolewa nywele ngozi nyeupe
 💇🏼	kukata nywele ngozi nyeupe kiasi
-💇🏼‍♀	mwanamke anayenyolewa nywele ngozi nyeupe kiasi
-💇🏼‍♂	mwanamume anayenyolewa nywele ngozi nyeupe kiasi
+💇🏼♀	mwanamke anayenyolewa nywele ngozi nyeupe kiasi
+💇🏼♂	mwanamume anayenyolewa nywele ngozi nyeupe kiasi
 💇🏽	kukata nywele ngozi ya kahawia
-💇🏽‍♀	mwanamke anayenyolewa nywele ngozi ya kahawia
-💇🏽‍♂	mwanamume anayenyolewa nywele ngozi ya kahawia
+💇🏽♀	mwanamke anayenyolewa nywele ngozi ya kahawia
+💇🏽♂	mwanamume anayenyolewa nywele ngozi ya kahawia
 💇🏾	kukata nywele ngozi nyeusi kiasi
-💇🏾‍♀	mwanamke anayenyolewa nywele ngozi nyeusi kiasi
-💇🏾‍♂	mwanamume anayenyolewa nywele ngozi nyeusi kiasi
+💇🏾♀	mwanamke anayenyolewa nywele ngozi nyeusi kiasi
+💇🏾♂	mwanamume anayenyolewa nywele ngozi nyeusi kiasi
 💇🏿	kukata nywele ngozi nyeusi
-💇🏿‍♀	mwanamke anayenyolewa nywele ngozi nyeusi
-💇🏿‍♂	mwanamume anayenyolewa nywele ngozi nyeusi
+💇🏿♀	mwanamke anayenyolewa nywele ngozi nyeusi
+💇🏿♂	mwanamume anayenyolewa nywele ngozi nyeusi
 💈	nguzo ya kinyozi
 💉	bomba la sindano
 💊	kidonge
@@ -2477,23 +2478,23 @@ $textwords
 🕴🏾	mwanaume aliyevaa suti anayeelea hewani ngozi nyeusi kiasi
 🕴🏿	mwanaume aliyevaa suti anayeelea hewani ngozi nyeusi
 🕵	mpelelezi
-🕵‍♀	jasusi mwanamke
-🕵‍♂	jasusi mwanamume
+🕵♀	jasusi mwanamke
+🕵♂	jasusi mwanamume
 🕵🏻	mpelelezi ngozi nyeupe
-🕵🏻‍♀	jasusi mwanamke ngozi nyeupe
-🕵🏻‍♂	jasusi mwanamume ngozi nyeupe
+🕵🏻♀	jasusi mwanamke ngozi nyeupe
+🕵🏻♂	jasusi mwanamume ngozi nyeupe
 🕵🏼	mpelelezi ngozi nyeupe kiasi
-🕵🏼‍♀	jasusi mwanamke ngozi nyeupe kiasi
-🕵🏼‍♂	jasusi mwanamume ngozi nyeupe kiasi
+🕵🏼♀	jasusi mwanamke ngozi nyeupe kiasi
+🕵🏼♂	jasusi mwanamume ngozi nyeupe kiasi
 🕵🏽	mpelelezi ngozi ya kahawia
-🕵🏽‍♀	jasusi mwanamke ngozi ya kahawia
-🕵🏽‍♂	jasusi mwanamume ngozi ya kahawia
+🕵🏽♀	jasusi mwanamke ngozi ya kahawia
+🕵🏽♂	jasusi mwanamume ngozi ya kahawia
 🕵🏾	mpelelezi ngozi nyeusi kiasi
-🕵🏾‍♀	jasusi mwanamke ngozi nyeusi kiasi
-🕵🏾‍♂	jasusi mwanamume ngozi nyeusi kiasi
+🕵🏾♀	jasusi mwanamke ngozi nyeusi kiasi
+🕵🏾♂	jasusi mwanamume ngozi nyeusi kiasi
 🕵🏿	mpelelezi ngozi nyeusi
-🕵🏿‍♀	jasusi mwanamke ngozi nyeusi
-🕵🏿‍♂	jasusi mwanamume ngozi nyeusi
+🕵🏿♀	jasusi mwanamke ngozi nyeusi
+🕵🏿♂	jasusi mwanamume ngozi nyeusi
 🕶	miwani ya jua
 🕷	buibui
 🕸	tandabui
@@ -2600,7 +2601,7 @@ $textwords
 😬	uso uliokunjwa
 😭	uso unaolia kwa sauti
 😮	uso wenye mdomo ulio wazi
-😮‍💨	uso unaopumua
+😮💨	uso unaopumua
 😯	uso ulionyamaa
 😰	uso wenye wasiwasi unaotokwa na jasho
 😱	uso unaopiga mayowe ya hofu
@@ -2608,9 +2609,9 @@ $textwords
 😳	uso uliojawa msisimko
 😴	uso unaoonyesha usingizi
 😵	uso unaoonyesha kuwa na kizunguzungu
-😵‍💫	uso wenye macho yanayozunguka
+😵💫	uso wenye macho yanayozunguka
 😶	uso bila mdomo
-😶‍🌫	uso kwenye mawingu
+😶🌫	uso kwenye mawingu
 😷	uso uliovaa barakoa ya matibabu
 😸	uso wa paka mwenye tabasamu wenye macho ya tabasamu
 😹	paka mwenye machozi ya furaha
@@ -2623,85 +2624,85 @@ $textwords
 🙀	uso wa paka uliochoka
 🙁	uso ulionuna kiasi
 🙂	uso unaotabasamu kwa mbali
-🙂‍↔	kutikisa kichwa kimlalo
-🙂‍↕	kutikisa kichwa juu chini
+🙂↔	kutikisa kichwa kimlalo
+🙂↕	kutikisa kichwa juu chini
 🙃	uso uliogeuzwa juu chini
 🙄	usio wenye macho yanayorembua
 🙅	mtu anayeonyesha ishara ya kukataa
-🙅‍♀	mwanamke anayeonyesha ishara ya kukataa
-🙅‍♂	Mtu anayeonyesha ishara ya HAPANA
+🙅♀	mwanamke anayeonyesha ishara ya kukataa
+🙅♂	Mtu anayeonyesha ishara ya HAPANA
 🙅🏻	mtu anayeonyesha ishara ya kukataa ngozi nyeupe
-🙅🏻‍♀	mwanamke anayeonyesha ishara ya kukataa ngozi nyeupe
-🙅🏻‍♂	Mtu anayeonyesha ishara ya HAPANA ngozi nyeupe
+🙅🏻♀	mwanamke anayeonyesha ishara ya kukataa ngozi nyeupe
+🙅🏻♂	Mtu anayeonyesha ishara ya HAPANA ngozi nyeupe
 🙅🏼	mtu anayeonyesha ishara ya kukataa ngozi nyeupe kiasi
-🙅🏼‍♀	mwanamke anayeonyesha ishara ya kukataa ngozi nyeupe kiasi
-🙅🏼‍♂	Mtu anayeonyesha ishara ya HAPANA ngozi nyeupe kiasi
+🙅🏼♀	mwanamke anayeonyesha ishara ya kukataa ngozi nyeupe kiasi
+🙅🏼♂	Mtu anayeonyesha ishara ya HAPANA ngozi nyeupe kiasi
 🙅🏽	mtu anayeonyesha ishara ya kukataa ngozi ya kahawia
-🙅🏽‍♀	mwanamke anayeonyesha ishara ya kukataa ngozi ya kahawia
-🙅🏽‍♂	Mtu anayeonyesha ishara ya HAPANA ngozi ya kahawia
+🙅🏽♀	mwanamke anayeonyesha ishara ya kukataa ngozi ya kahawia
+🙅🏽♂	Mtu anayeonyesha ishara ya HAPANA ngozi ya kahawia
 🙅🏾	mtu anayeonyesha ishara ya kukataa ngozi nyeusi kiasi
-🙅🏾‍♀	mwanamke anayeonyesha ishara ya kukataa ngozi nyeusi kiasi
-🙅🏾‍♂	Mtu anayeonyesha ishara ya HAPANA ngozi nyeusi kiasi
+🙅🏾♀	mwanamke anayeonyesha ishara ya kukataa ngozi nyeusi kiasi
+🙅🏾♂	Mtu anayeonyesha ishara ya HAPANA ngozi nyeusi kiasi
 🙅🏿	mtu anayeonyesha ishara ya kukataa ngozi nyeusi
-🙅🏿‍♀	mwanamke anayeonyesha ishara ya kukataa ngozi nyeusi
-🙅🏿‍♂	Mtu anayeonyesha ishara ya HAPANA ngozi nyeusi
+🙅🏿♀	mwanamke anayeonyesha ishara ya kukataa ngozi nyeusi
+🙅🏿♂	Mtu anayeonyesha ishara ya HAPANA ngozi nyeusi
 🙆	mtu anayeonyesha ishara ya kukubali
-🙆‍♀	mwanamke anayeonyesha ishara ya kukubali
-🙆‍♂	Mtu anayeonyesha ishara ya NDIO
+🙆♀	mwanamke anayeonyesha ishara ya kukubali
+🙆♂	Mtu anayeonyesha ishara ya NDIO
 🙆🏻	mtu anayeonyesha ishara ya kukubali ngozi nyeupe
-🙆🏻‍♀	mwanamke anayeonyesha ishara ya kukubali ngozi nyeupe
-🙆🏻‍♂	Mtu anayeonyesha ishara ya NDIO ngozi nyeupe
+🙆🏻♀	mwanamke anayeonyesha ishara ya kukubali ngozi nyeupe
+🙆🏻♂	Mtu anayeonyesha ishara ya NDIO ngozi nyeupe
 🙆🏼	mtu anayeonyesha ishara ya kukubali ngozi nyeupe kiasi
-🙆🏼‍♀	mwanamke anayeonyesha ishara ya kukubali ngozi nyeupe kiasi
-🙆🏼‍♂	Mtu anayeonyesha ishara ya NDIO ngozi nyeupe kiasi
+🙆🏼♀	mwanamke anayeonyesha ishara ya kukubali ngozi nyeupe kiasi
+🙆🏼♂	Mtu anayeonyesha ishara ya NDIO ngozi nyeupe kiasi
 🙆🏽	mtu anayeonyesha ishara ya kukubali ngozi ya kahawia
-🙆🏽‍♀	mwanamke anayeonyesha ishara ya kukubali ngozi ya kahawia
-🙆🏽‍♂	Mtu anayeonyesha ishara ya NDIO ngozi ya kahawia
+🙆🏽♀	mwanamke anayeonyesha ishara ya kukubali ngozi ya kahawia
+🙆🏽♂	Mtu anayeonyesha ishara ya NDIO ngozi ya kahawia
 🙆🏾	mtu anayeonyesha ishara ya kukubali ngozi nyeusi kiasi
-🙆🏾‍♀	mwanamke anayeonyesha ishara ya kukubali ngozi nyeusi kiasi
-🙆🏾‍♂	Mtu anayeonyesha ishara ya NDIO ngozi nyeusi kiasi
+🙆🏾♀	mwanamke anayeonyesha ishara ya kukubali ngozi nyeusi kiasi
+🙆🏾♂	Mtu anayeonyesha ishara ya NDIO ngozi nyeusi kiasi
 🙆🏿	mtu anayeonyesha ishara ya kukubali ngozi nyeusi
-🙆🏿‍♀	mwanamke anayeonyesha ishara ya kukubali ngozi nyeusi
-🙆🏿‍♂	Mtu anayeonyesha ishara ya NDIO ngozi nyeusi
+🙆🏿♀	mwanamke anayeonyesha ishara ya kukubali ngozi nyeusi
+🙆🏿♂	Mtu anayeonyesha ishara ya NDIO ngozi nyeusi
 🙇	mtu aliyeinama
-🙇‍♀	mwanamke aliyeinama
-🙇‍♂	mwanamume aliyeinama
+🙇♀	mwanamke aliyeinama
+🙇♂	mwanamume aliyeinama
 🙇🏻	mtu aliyeinama ngozi nyeupe
-🙇🏻‍♀	mwanamke aliyeinama ngozi nyeupe
-🙇🏻‍♂	mwanamume aliyeinama ngozi nyeupe
+🙇🏻♀	mwanamke aliyeinama ngozi nyeupe
+🙇🏻♂	mwanamume aliyeinama ngozi nyeupe
 🙇🏼	mtu aliyeinama ngozi nyeupe kiasi
-🙇🏼‍♀	mwanamke aliyeinama ngozi nyeupe kiasi
-🙇🏼‍♂	mwanamume aliyeinama ngozi nyeupe kiasi
+🙇🏼♀	mwanamke aliyeinama ngozi nyeupe kiasi
+🙇🏼♂	mwanamume aliyeinama ngozi nyeupe kiasi
 🙇🏽	mtu aliyeinama ngozi ya kahawia
-🙇🏽‍♀	mwanamke aliyeinama ngozi ya kahawia
-🙇🏽‍♂	mwanamume aliyeinama ngozi ya kahawia
+🙇🏽♀	mwanamke aliyeinama ngozi ya kahawia
+🙇🏽♂	mwanamume aliyeinama ngozi ya kahawia
 🙇🏾	mtu aliyeinama ngozi nyeusi kiasi
-🙇🏾‍♀	mwanamke aliyeinama ngozi nyeusi kiasi
-🙇🏾‍♂	mwanamume aliyeinama ngozi nyeusi kiasi
+🙇🏾♀	mwanamke aliyeinama ngozi nyeusi kiasi
+🙇🏾♂	mwanamume aliyeinama ngozi nyeusi kiasi
 🙇🏿	mtu aliyeinama ngozi nyeusi
-🙇🏿‍♀	mwanamke aliyeinama ngozi nyeusi
-🙇🏿‍♂	mwanamume aliyeinama ngozi nyeusi
+🙇🏿♀	mwanamke aliyeinama ngozi nyeusi
+🙇🏿♂	mwanamume aliyeinama ngozi nyeusi
 🙈	nyani aliyefumba macho kwa mikono
 🙉	nyani aliyefunika masikio kwa mikono
 🙊	nyani aliyefunika mdomo kwa mikono
 🙋	mtu mwenye furaha aliyeinua mkono
-🙋‍♀	mwanamke mwenye furaha aliyeinua mnoko
-🙋‍♂	mtu aliyeinua mkono
+🙋♀	mwanamke mwenye furaha aliyeinua mnoko
+🙋♂	mtu aliyeinua mkono
 🙋🏻	mtu mwenye furaha aliyeinua mkono ngozi nyeupe
-🙋🏻‍♀	mwanamke mwenye furaha aliyeinua mnoko ngozi nyeupe
-🙋🏻‍♂	mtu aliyeinua mkono ngozi nyeupe
+🙋🏻♀	mwanamke mwenye furaha aliyeinua mnoko ngozi nyeupe
+🙋🏻♂	mtu aliyeinua mkono ngozi nyeupe
 🙋🏼	mtu mwenye furaha aliyeinua mkono ngozi nyeupe kiasi
-🙋🏼‍♀	mwanamke mwenye furaha aliyeinua mnoko ngozi nyeupe kiasi
-🙋🏼‍♂	mtu aliyeinua mkono ngozi nyeupe kiasi
+🙋🏼♀	mwanamke mwenye furaha aliyeinua mnoko ngozi nyeupe kiasi
+🙋🏼♂	mtu aliyeinua mkono ngozi nyeupe kiasi
 🙋🏽	mtu mwenye furaha aliyeinua mkono ngozi ya kahawia
-🙋🏽‍♀	mwanamke mwenye furaha aliyeinua mnoko ngozi ya kahawia
-🙋🏽‍♂	mtu aliyeinua mkono ngozi ya kahawia
+🙋🏽♀	mwanamke mwenye furaha aliyeinua mnoko ngozi ya kahawia
+🙋🏽♂	mtu aliyeinua mkono ngozi ya kahawia
 🙋🏾	mtu mwenye furaha aliyeinua mkono ngozi nyeusi kiasi
-🙋🏾‍♀	mwanamke mwenye furaha aliyeinua mnoko ngozi nyeusi kiasi
-🙋🏾‍♂	mtu aliyeinua mkono ngozi nyeusi kiasi
+🙋🏾♀	mwanamke mwenye furaha aliyeinua mnoko ngozi nyeusi kiasi
+🙋🏾♂	mtu aliyeinua mkono ngozi nyeusi kiasi
 🙋🏿	mtu mwenye furaha aliyeinua mkono ngozi nyeusi
-🙋🏿‍♀	mwanamke mwenye furaha aliyeinua mnoko ngozi nyeusi
-🙋🏿‍♂	mtu aliyeinua mkono ngozi nyeusi
+🙋🏿♀	mwanamke mwenye furaha aliyeinua mnoko ngozi nyeusi
+🙋🏿♂	mtu aliyeinua mkono ngozi nyeusi
 🙌	mikono iliyoinuliwa
 🙌🏻	mikono iliyoinuliwa ngozi nyeupe
 🙌🏼	mikono iliyoinuliwa ngozi nyeupe kiasi
@@ -2709,41 +2710,41 @@ $textwords
 🙌🏾	mikono iliyoinuliwa ngozi nyeusi kiasi
 🙌🏿	mikono iliyoinuliwa ngozi nyeusi
 🙍	mtu anayekunja kipaji cha uso
-🙍‍♀	mwanamke anayekunja kipaji cha uso
-🙍‍♂	mwanamume anayekunja kipaji cha uso
+🙍♀	mwanamke anayekunja kipaji cha uso
+🙍♂	mwanamume anayekunja kipaji cha uso
 🙍🏻	mtu anayekunja kipaji cha uso ngozi nyeupe
-🙍🏻‍♀	mwanamke anayekunja kipaji cha uso ngozi nyeupe
-🙍🏻‍♂	mwanamume anayekunja kipaji cha uso ngozi nyeupe
+🙍🏻♀	mwanamke anayekunja kipaji cha uso ngozi nyeupe
+🙍🏻♂	mwanamume anayekunja kipaji cha uso ngozi nyeupe
 🙍🏼	mtu anayekunja kipaji cha uso ngozi nyeupe kiasi
-🙍🏼‍♀	mwanamke anayekunja kipaji cha uso ngozi nyeupe kiasi
-🙍🏼‍♂	mwanamume anayekunja kipaji cha uso ngozi nyeupe kiasi
+🙍🏼♀	mwanamke anayekunja kipaji cha uso ngozi nyeupe kiasi
+🙍🏼♂	mwanamume anayekunja kipaji cha uso ngozi nyeupe kiasi
 🙍🏽	mtu anayekunja kipaji cha uso ngozi ya kahawia
-🙍🏽‍♀	mwanamke anayekunja kipaji cha uso ngozi ya kahawia
-🙍🏽‍♂	mwanamume anayekunja kipaji cha uso ngozi ya kahawia
+🙍🏽♀	mwanamke anayekunja kipaji cha uso ngozi ya kahawia
+🙍🏽♂	mwanamume anayekunja kipaji cha uso ngozi ya kahawia
 🙍🏾	mtu anayekunja kipaji cha uso ngozi nyeusi kiasi
-🙍🏾‍♀	mwanamke anayekunja kipaji cha uso ngozi nyeusi kiasi
-🙍🏾‍♂	mwanamume anayekunja kipaji cha uso ngozi nyeusi kiasi
+🙍🏾♀	mwanamke anayekunja kipaji cha uso ngozi nyeusi kiasi
+🙍🏾♂	mwanamume anayekunja kipaji cha uso ngozi nyeusi kiasi
 🙍🏿	mtu anayekunja kipaji cha uso ngozi nyeusi
-🙍🏿‍♀	mwanamke anayekunja kipaji cha uso ngozi nyeusi
-🙍🏿‍♂	mwanamume anayekunja kipaji cha uso ngozi nyeusi
+🙍🏿♀	mwanamke anayekunja kipaji cha uso ngozi nyeusi
+🙍🏿♂	mwanamume anayekunja kipaji cha uso ngozi nyeusi
 🙎	mtu aliyebibidua midomo
-🙎‍♀	mwanamke anayebibidua midomo
-🙎‍♂	mwanamume anayebibidua midomo
+🙎♀	mwanamke anayebibidua midomo
+🙎♂	mwanamume anayebibidua midomo
 🙎🏻	mtu aliyebibidua midomo ngozi nyeupe
-🙎🏻‍♀	mwanamke anayebibidua midomo ngozi nyeupe
-🙎🏻‍♂	mwanamume anayebibidua midomo ngozi nyeupe
+🙎🏻♀	mwanamke anayebibidua midomo ngozi nyeupe
+🙎🏻♂	mwanamume anayebibidua midomo ngozi nyeupe
 🙎🏼	mtu aliyebibidua midomo ngozi nyeupe kiasi
-🙎🏼‍♀	mwanamke anayebibidua midomo ngozi nyeupe kiasi
-🙎🏼‍♂	mwanamume anayebibidua midomo ngozi nyeupe kiasi
+🙎🏼♀	mwanamke anayebibidua midomo ngozi nyeupe kiasi
+🙎🏼♂	mwanamume anayebibidua midomo ngozi nyeupe kiasi
 🙎🏽	mtu aliyebibidua midomo ngozi ya kahawia
-🙎🏽‍♀	mwanamke anayebibidua midomo ngozi ya kahawia
-🙎🏽‍♂	mwanamume anayebibidua midomo ngozi ya kahawia
+🙎🏽♀	mwanamke anayebibidua midomo ngozi ya kahawia
+🙎🏽♂	mwanamume anayebibidua midomo ngozi ya kahawia
 🙎🏾	mtu aliyebibidua midomo ngozi nyeusi kiasi
-🙎🏾‍♀	mwanamke anayebibidua midomo ngozi nyeusi kiasi
-🙎🏾‍♂	mwanamume anayebibidua midomo ngozi nyeusi kiasi
+🙎🏾♀	mwanamke anayebibidua midomo ngozi nyeusi kiasi
+🙎🏾♂	mwanamume anayebibidua midomo ngozi nyeusi kiasi
 🙎🏿	mtu aliyebibidua midomo ngozi nyeusi
-🙎🏿‍♀	mwanamke anayebibidua midomo ngozi nyeusi
-🙎🏿‍♂	mwanamume anayebibidua midomo ngozi nyeusi
+🙎🏿♀	mwanamke anayebibidua midomo ngozi nyeusi
+🙎🏿♂	mwanamume anayebibidua midomo ngozi nyeusi
 🙏	mikono iliyokunjwa
 🙏🏻	mikono iliyokunjwa ngozi nyeupe
 🙏🏼	mikono iliyokunjwa ngozi nyeupe kiasi
@@ -2786,23 +2787,23 @@ $textwords
 🚡	tramu inayosafiri angani kwa kamba
 🚢	meli
 🚣	ngalawa
-🚣‍♀	mwanamke anayeendesha ngalawa
-🚣‍♂	mwanamume anayeendesha ngalawa
+🚣♀	mwanamke anayeendesha ngalawa
+🚣♂	mwanamume anayeendesha ngalawa
 🚣🏻	ngalawa ngozi nyeupe
-🚣🏻‍♀	mwanamke anayeendesha ngalawa ngozi nyeupe
-🚣🏻‍♂	mwanamume anayeendesha ngalawa ngozi nyeupe
+🚣🏻♀	mwanamke anayeendesha ngalawa ngozi nyeupe
+🚣🏻♂	mwanamume anayeendesha ngalawa ngozi nyeupe
 🚣🏼	ngalawa ngozi nyeupe kiasi
-🚣🏼‍♀	mwanamke anayeendesha ngalawa ngozi nyeupe kiasi
-🚣🏼‍♂	mwanamume anayeendesha ngalawa ngozi nyeupe kiasi
+🚣🏼♀	mwanamke anayeendesha ngalawa ngozi nyeupe kiasi
+🚣🏼♂	mwanamume anayeendesha ngalawa ngozi nyeupe kiasi
 🚣🏽	ngalawa ngozi ya kahawia
-🚣🏽‍♀	mwanamke anayeendesha ngalawa ngozi ya kahawia
-🚣🏽‍♂	mwanamume anayeendesha ngalawa ngozi ya kahawia
+🚣🏽♀	mwanamke anayeendesha ngalawa ngozi ya kahawia
+🚣🏽♂	mwanamume anayeendesha ngalawa ngozi ya kahawia
 🚣🏾	ngalawa ngozi nyeusi kiasi
-🚣🏾‍♀	mwanamke anayeendesha ngalawa ngozi nyeusi kiasi
-🚣🏾‍♂	mwanamume anayeendesha ngalawa ngozi nyeusi kiasi
+🚣🏾♀	mwanamke anayeendesha ngalawa ngozi nyeusi kiasi
+🚣🏾♂	mwanamume anayeendesha ngalawa ngozi nyeusi kiasi
 🚣🏿	ngalawa ngozi nyeusi
-🚣🏿‍♀	mwanamke anayeendesha ngalawa ngozi nyeusi
-🚣🏿‍♂	mwanamume anayeendesha ngalawa ngozi nyeusi
+🚣🏿♀	mwanamke anayeendesha ngalawa ngozi nyeusi
+🚣🏿♂	mwanamume anayeendesha ngalawa ngozi nyeusi
 🚤	mashua ya kasi
 🚥	taa mlalo ya trafiki
 🚦	taa wima ya trafiki
@@ -2820,77 +2821,77 @@ $textwords
 🚲	baisikeli
 🚳	baisikeli haziruhusiwi
 🚴	mwendesha baisikeli
-🚴‍♀	mwanamke anayeendesha baisikeli
-🚴‍♂	mwanaume anayeendesha baisikeli
+🚴♀	mwanamke anayeendesha baisikeli
+🚴♂	mwanaume anayeendesha baisikeli
 🚴🏻	mwendesha baisikeli ngozi nyeupe
-🚴🏻‍♀	mwanamke anayeendesha baisikeli ngozi nyeupe
-🚴🏻‍♂	mwanaume anayeendesha baisikeli ngozi nyeupe
+🚴🏻♀	mwanamke anayeendesha baisikeli ngozi nyeupe
+🚴🏻♂	mwanaume anayeendesha baisikeli ngozi nyeupe
 🚴🏼	mwendesha baisikeli ngozi nyeupe kiasi
-🚴🏼‍♀	mwanamke anayeendesha baisikeli ngozi nyeupe kiasi
-🚴🏼‍♂	mwanaume anayeendesha baisikeli ngozi nyeupe kiasi
+🚴🏼♀	mwanamke anayeendesha baisikeli ngozi nyeupe kiasi
+🚴🏼♂	mwanaume anayeendesha baisikeli ngozi nyeupe kiasi
 🚴🏽	mwendesha baisikeli ngozi ya kahawia
-🚴🏽‍♀	mwanamke anayeendesha baisikeli ngozi ya kahawia
-🚴🏽‍♂	mwanaume anayeendesha baisikeli ngozi ya kahawia
+🚴🏽♀	mwanamke anayeendesha baisikeli ngozi ya kahawia
+🚴🏽♂	mwanaume anayeendesha baisikeli ngozi ya kahawia
 🚴🏾	mwendesha baisikeli ngozi nyeusi kiasi
-🚴🏾‍♀	mwanamke anayeendesha baisikeli ngozi nyeusi kiasi
-🚴🏾‍♂	mwanaume anayeendesha baisikeli ngozi nyeusi kiasi
+🚴🏾♀	mwanamke anayeendesha baisikeli ngozi nyeusi kiasi
+🚴🏾♂	mwanaume anayeendesha baisikeli ngozi nyeusi kiasi
 🚴🏿	mwendesha baisikeli ngozi nyeusi
-🚴🏿‍♀	mwanamke anayeendesha baisikeli ngozi nyeusi
-🚴🏿‍♂	mwanaume anayeendesha baisikeli ngozi nyeusi
+🚴🏿♀	mwanamke anayeendesha baisikeli ngozi nyeusi
+🚴🏿♂	mwanaume anayeendesha baisikeli ngozi nyeusi
 🚵	mtu anayeendesha baisikeli mlimani
-🚵‍♀	mwanamke anayeendesha baiskeli mlimani
-🚵‍♂	Mtu anayeendesha baiskeli mlimani
+🚵♀	mwanamke anayeendesha baiskeli mlimani
+🚵♂	Mtu anayeendesha baiskeli mlimani
 🚵🏻	mtu anayeendesha baisikeli mlimani ngozi nyeupe
-🚵🏻‍♀	mwanamke anayeendesha baiskeli mlimani ngozi nyeupe
-🚵🏻‍♂	Mtu anayeendesha baiskeli mlimani ngozi nyeupe
+🚵🏻♀	mwanamke anayeendesha baiskeli mlimani ngozi nyeupe
+🚵🏻♂	Mtu anayeendesha baiskeli mlimani ngozi nyeupe
 🚵🏼	mtu anayeendesha baisikeli mlimani ngozi nyeupe kiasi
-🚵🏼‍♀	mwanamke anayeendesha baiskeli mlimani ngozi nyeupe kiasi
-🚵🏼‍♂	Mtu anayeendesha baiskeli mlimani ngozi nyeupe kiasi
+🚵🏼♀	mwanamke anayeendesha baiskeli mlimani ngozi nyeupe kiasi
+🚵🏼♂	Mtu anayeendesha baiskeli mlimani ngozi nyeupe kiasi
 🚵🏽	mtu anayeendesha baisikeli mlimani ngozi ya kahawia
-🚵🏽‍♀	mwanamke anayeendesha baiskeli mlimani ngozi ya kahawia
-🚵🏽‍♂	Mtu anayeendesha baiskeli mlimani ngozi ya kahawia
+🚵🏽♀	mwanamke anayeendesha baiskeli mlimani ngozi ya kahawia
+🚵🏽♂	Mtu anayeendesha baiskeli mlimani ngozi ya kahawia
 🚵🏾	mtu anayeendesha baisikeli mlimani ngozi nyeusi kiasi
-🚵🏾‍♀	mwanamke anayeendesha baiskeli mlimani ngozi nyeusi kiasi
-🚵🏾‍♂	Mtu anayeendesha baiskeli mlimani ngozi nyeusi kiasi
+🚵🏾♀	mwanamke anayeendesha baiskeli mlimani ngozi nyeusi kiasi
+🚵🏾♂	Mtu anayeendesha baiskeli mlimani ngozi nyeusi kiasi
 🚵🏿	mtu anayeendesha baisikeli mlimani ngozi nyeusi
-🚵🏿‍♀	mwanamke anayeendesha baiskeli mlimani ngozi nyeusi
-🚵🏿‍♂	Mtu anayeendesha baiskeli mlimani ngozi nyeusi
+🚵🏿♀	mwanamke anayeendesha baiskeli mlimani ngozi nyeusi
+🚵🏿♂	Mtu anayeendesha baiskeli mlimani ngozi nyeusi
 🚶	mtu anayetembea
-🚶‍➡	mtu anayetembea inayoangalia kulia
-🚶‍♀	mwanamke anayetembea
-🚶‍♀‍➡	mwanamke anayetembea inayoangalia kulia
-🚶‍♂	mwanamume anayetembea
-🚶‍♂‍➡	mwanamume anayetembea inayoangalia kulia
+🚶➡	mtu anayetembea inayoangalia kulia
+🚶♀	mwanamke anayetembea
+🚶♀➡	mwanamke anayetembea inayoangalia kulia
+🚶♂	mwanamume anayetembea
+🚶♂➡	mwanamume anayetembea inayoangalia kulia
 🚶🏻	mtu anayetembea ngozi nyeupe
-🚶🏻‍➡	mtu anayetembea ngozi nyeupe na inayoangalia kulia
-🚶🏻‍♀	mwanamke anayetembea ngozi nyeupe
-🚶🏻‍♀‍➡	mwanamke anayetembea ngozi nyeupe na inayoangalia kulia
-🚶🏻‍♂	mwanamume anayetembea ngozi nyeupe
-🚶🏻‍♂‍➡	mwanamume anayetembea ngozi nyeupe na inayoangalia kulia
+🚶🏻➡	mtu anayetembea ngozi nyeupe na inayoangalia kulia
+🚶🏻♀	mwanamke anayetembea ngozi nyeupe
+🚶🏻♀➡	mwanamke anayetembea ngozi nyeupe na inayoangalia kulia
+🚶🏻♂	mwanamume anayetembea ngozi nyeupe
+🚶🏻♂➡	mwanamume anayetembea ngozi nyeupe na inayoangalia kulia
 🚶🏼	mtu anayetembea ngozi nyeupe kiasi
-🚶🏼‍➡	mtu anayetembea ngozi nyeupe kiasi na inayoangalia kulia
-🚶🏼‍♀	mwanamke anayetembea ngozi nyeupe kiasi
-🚶🏼‍♀‍➡	mwanamke anayetembea ngozi nyeupe kiasi na inayoangalia kulia
-🚶🏼‍♂	mwanamume anayetembea ngozi nyeupe kiasi
-🚶🏼‍♂‍➡	mwanamume anayetembea ngozi nyeupe kiasi na inayoangalia kulia
+🚶🏼➡	mtu anayetembea ngozi nyeupe kiasi na inayoangalia kulia
+🚶🏼♀	mwanamke anayetembea ngozi nyeupe kiasi
+🚶🏼♀➡	mwanamke anayetembea ngozi nyeupe kiasi na inayoangalia kulia
+🚶🏼♂	mwanamume anayetembea ngozi nyeupe kiasi
+🚶🏼♂➡	mwanamume anayetembea ngozi nyeupe kiasi na inayoangalia kulia
 🚶🏽	mtu anayetembea ngozi ya kahawia
-🚶🏽‍➡	mtu anayetembea ngozi ya kahawia na inayoangalia kulia
-🚶🏽‍♀	mwanamke anayetembea ngozi ya kahawia
-🚶🏽‍♀‍➡	mwanamke anayetembea ngozi ya kahawia na inayoangalia kulia
-🚶🏽‍♂	mwanamume anayetembea ngozi ya kahawia
-🚶🏽‍♂‍➡	mwanamume anayetembea ngozi ya kahawia na inayoangalia kulia
+🚶🏽➡	mtu anayetembea ngozi ya kahawia na inayoangalia kulia
+🚶🏽♀	mwanamke anayetembea ngozi ya kahawia
+🚶🏽♀➡	mwanamke anayetembea ngozi ya kahawia na inayoangalia kulia
+🚶🏽♂	mwanamume anayetembea ngozi ya kahawia
+🚶🏽♂➡	mwanamume anayetembea ngozi ya kahawia na inayoangalia kulia
 🚶🏾	mtu anayetembea ngozi nyeusi kiasi
-🚶🏾‍➡	mtu anayetembea ngozi nyeusi kiasi na inayoangalia kulia
-🚶🏾‍♀	mwanamke anayetembea ngozi nyeusi kiasi
-🚶🏾‍♀‍➡	mwanamke anayetembea ngozi nyeusi kiasi na inayoangalia kulia
-🚶🏾‍♂	mwanamume anayetembea ngozi nyeusi kiasi
-🚶🏾‍♂‍➡	mwanamume anayetembea ngozi nyeusi kiasi na inayoangalia kulia
+🚶🏾➡	mtu anayetembea ngozi nyeusi kiasi na inayoangalia kulia
+🚶🏾♀	mwanamke anayetembea ngozi nyeusi kiasi
+🚶🏾♀➡	mwanamke anayetembea ngozi nyeusi kiasi na inayoangalia kulia
+🚶🏾♂	mwanamume anayetembea ngozi nyeusi kiasi
+🚶🏾♂➡	mwanamume anayetembea ngozi nyeusi kiasi na inayoangalia kulia
 🚶🏿	mtu anayetembea ngozi nyeusi
-🚶🏿‍➡	mtu anayetembea ngozi nyeusi na inayoangalia kulia
-🚶🏿‍♀	mwanamke anayetembea ngozi nyeusi
-🚶🏿‍♀‍➡	mwanamke anayetembea ngozi nyeusi na inayoangalia kulia
-🚶🏿‍♂	mwanamume anayetembea ngozi nyeusi
-🚶🏿‍♂‍➡	mwanamume anayetembea ngozi nyeusi na inayoangalia kulia
+🚶🏿➡	mtu anayetembea ngozi nyeusi na inayoangalia kulia
+🚶🏿♀	mwanamke anayetembea ngozi nyeusi
+🚶🏿♀➡	mwanamke anayetembea ngozi nyeusi na inayoangalia kulia
+🚶🏿♂	mwanamume anayetembea ngozi nyeusi
+🚶🏿♂➡	mwanamume anayetembea ngozi nyeusi na inayoangalia kulia
 🚷	watembea kwa miguu hawaruhusiwi
 🚸	watoto wanavuka barabara
 🚹	maliwato ya wanaume
@@ -3043,23 +3044,23 @@ $textwords
 🤤	kutema mate
 🤥	uso unaodanganya
 🤦	ishara ya kutoamini
-🤦‍♀	mwanamke anayueashiria kutoamini
-🤦‍♂	mwanamume anayeashiria kutoamini
+🤦♀	mwanamke anayueashiria kutoamini
+🤦♂	mwanamume anayeashiria kutoamini
 🤦🏻	ishara ya kutoamini ngozi nyeupe
-🤦🏻‍♀	mwanamke anayueashiria kutoamini ngozi nyeupe
-🤦🏻‍♂	mwanamume anayeashiria kutoamini ngozi nyeupe
+🤦🏻♀	mwanamke anayueashiria kutoamini ngozi nyeupe
+🤦🏻♂	mwanamume anayeashiria kutoamini ngozi nyeupe
 🤦🏼	ishara ya kutoamini ngozi nyeupe kiasi
-🤦🏼‍♀	mwanamke anayueashiria kutoamini ngozi nyeupe kiasi
-🤦🏼‍♂	mwanamume anayeashiria kutoamini ngozi nyeupe kiasi
+🤦🏼♀	mwanamke anayueashiria kutoamini ngozi nyeupe kiasi
+🤦🏼♂	mwanamume anayeashiria kutoamini ngozi nyeupe kiasi
 🤦🏽	ishara ya kutoamini ngozi ya kahawia
-🤦🏽‍♀	mwanamke anayueashiria kutoamini ngozi ya kahawia
-🤦🏽‍♂	mwanamume anayeashiria kutoamini ngozi ya kahawia
+🤦🏽♀	mwanamke anayueashiria kutoamini ngozi ya kahawia
+🤦🏽♂	mwanamume anayeashiria kutoamini ngozi ya kahawia
 🤦🏾	ishara ya kutoamini ngozi nyeusi kiasi
-🤦🏾‍♀	mwanamke anayueashiria kutoamini ngozi nyeusi kiasi
-🤦🏾‍♂	mwanamume anayeashiria kutoamini ngozi nyeusi kiasi
+🤦🏾♀	mwanamke anayueashiria kutoamini ngozi nyeusi kiasi
+🤦🏾♂	mwanamume anayeashiria kutoamini ngozi nyeusi kiasi
 🤦🏿	ishara ya kutoamini ngozi nyeusi
-🤦🏿‍♀	mwanamke anayueashiria kutoamini ngozi nyeusi
-🤦🏿‍♂	mwanamume anayeashiria kutoamini ngozi nyeusi
+🤦🏿♀	mwanamke anayueashiria kutoamini ngozi nyeusi
+🤦🏿♂	mwanamume anayeashiria kutoamini ngozi nyeusi
 🤧	kupiga chafya
 🤨	uso wenye nyusi zilizoinuka
 🤩	uso wenye macho ya nyota
@@ -3100,23 +3101,23 @@ $textwords
 🤴🏾	mwana wa mfalme ngozi nyeusi kiasi
 🤴🏿	mwana wa mfalme ngozi nyeusi
 🤵	mtu aliyevaa tuxedo
-🤵‍♀	mwanamke aliyevalia tuxedo
-🤵‍♂	mwanamume aliyevalia tuxedo
+🤵♀	mwanamke aliyevalia tuxedo
+🤵♂	mwanamume aliyevalia tuxedo
 🤵🏻	mtu aliyevaa tuxedo ngozi nyeupe
-🤵🏻‍♀	mwanamke aliyevalia tuxedo ngozi nyeupe
-🤵🏻‍♂	mwanamume aliyevalia tuxedo ngozi nyeupe
+🤵🏻♀	mwanamke aliyevalia tuxedo ngozi nyeupe
+🤵🏻♂	mwanamume aliyevalia tuxedo ngozi nyeupe
 🤵🏼	mtu aliyevaa tuxedo ngozi nyeupe kiasi
-🤵🏼‍♀	mwanamke aliyevalia tuxedo ngozi nyeupe kiasi
-🤵🏼‍♂	mwanamume aliyevalia tuxedo ngozi nyeupe kiasi
+🤵🏼♀	mwanamke aliyevalia tuxedo ngozi nyeupe kiasi
+🤵🏼♂	mwanamume aliyevalia tuxedo ngozi nyeupe kiasi
 🤵🏽	mtu aliyevaa tuxedo ngozi ya kahawia
-🤵🏽‍♀	mwanamke aliyevalia tuxedo ngozi ya kahawia
-🤵🏽‍♂	mwanamume aliyevalia tuxedo ngozi ya kahawia
+🤵🏽♀	mwanamke aliyevalia tuxedo ngozi ya kahawia
+🤵🏽♂	mwanamume aliyevalia tuxedo ngozi ya kahawia
 🤵🏾	mtu aliyevaa tuxedo ngozi nyeusi kiasi
-🤵🏾‍♀	mwanamke aliyevalia tuxedo ngozi nyeusi kiasi
-🤵🏾‍♂	mwanamume aliyevalia tuxedo ngozi nyeusi kiasi
+🤵🏾♀	mwanamke aliyevalia tuxedo ngozi nyeusi kiasi
+🤵🏾♂	mwanamume aliyevalia tuxedo ngozi nyeusi kiasi
 🤵🏿	mtu aliyevaa tuxedo ngozi nyeusi
-🤵🏿‍♀	mwanamke aliyevalia tuxedo ngozi nyeusi
-🤵🏿‍♂	mwanamume aliyevalia tuxedo ngozi nyeusi
+🤵🏿♀	mwanamke aliyevalia tuxedo ngozi nyeusi
+🤵🏿♂	mwanamume aliyevalia tuxedo ngozi nyeusi
 🤶	mkongwe
 🤶🏻	mkongwe ngozi nyeupe
 🤶🏼	mkongwe ngozi nyeupe kiasi
@@ -3124,114 +3125,114 @@ $textwords
 🤶🏾	mkongwe ngozi nyeusi kiasi
 🤶🏿	mkongwe ngozi nyeusi
 🤷	ishara ya kutojali
-🤷‍♀	mwanamke anayeashiria kutojali
-🤷‍♂	mwanamume anayeashiria kutojali
+🤷♀	mwanamke anayeashiria kutojali
+🤷♂	mwanamume anayeashiria kutojali
 🤷🏻	ishara ya kutojali ngozi nyeupe
-🤷🏻‍♀	mwanamke anayeashiria kutojali ngozi nyeupe
-🤷🏻‍♂	mwanamume anayeashiria kutojali ngozi nyeupe
+🤷🏻♀	mwanamke anayeashiria kutojali ngozi nyeupe
+🤷🏻♂	mwanamume anayeashiria kutojali ngozi nyeupe
 🤷🏼	ishara ya kutojali ngozi nyeupe kiasi
-🤷🏼‍♀	mwanamke anayeashiria kutojali ngozi nyeupe kiasi
-🤷🏼‍♂	mwanamume anayeashiria kutojali ngozi nyeupe kiasi
+🤷🏼♀	mwanamke anayeashiria kutojali ngozi nyeupe kiasi
+🤷🏼♂	mwanamume anayeashiria kutojali ngozi nyeupe kiasi
 🤷🏽	ishara ya kutojali ngozi ya kahawia
-🤷🏽‍♀	mwanamke anayeashiria kutojali ngozi ya kahawia
-🤷🏽‍♂	mwanamume anayeashiria kutojali ngozi ya kahawia
+🤷🏽♀	mwanamke anayeashiria kutojali ngozi ya kahawia
+🤷🏽♂	mwanamume anayeashiria kutojali ngozi ya kahawia
 🤷🏾	ishara ya kutojali ngozi nyeusi kiasi
-🤷🏾‍♀	mwanamke anayeashiria kutojali ngozi nyeusi kiasi
-🤷🏾‍♂	mwanamume anayeashiria kutojali ngozi nyeusi kiasi
+🤷🏾♀	mwanamke anayeashiria kutojali ngozi nyeusi kiasi
+🤷🏾♂	mwanamume anayeashiria kutojali ngozi nyeusi kiasi
 🤷🏿	ishara ya kutojali ngozi nyeusi
-🤷🏿‍♀	mwanamke anayeashiria kutojali ngozi nyeusi
-🤷🏿‍♂	mwanamume anayeashiria kutojali ngozi nyeusi
+🤷🏿♀	mwanamke anayeashiria kutojali ngozi nyeusi
+🤷🏿♂	mwanamume anayeashiria kutojali ngozi nyeusi
 🤸	sarakasi
-🤸‍♀	mwanamke anayefanya sarakasi
-🤸‍♂	mwanamume anayefanya sarakasi
+🤸♀	mwanamke anayefanya sarakasi
+🤸♂	mwanamume anayefanya sarakasi
 🤸🏻	sarakasi ngozi nyeupe
-🤸🏻‍♀	mwanamke anayefanya sarakasi ngozi nyeupe
-🤸🏻‍♂	mwanamume anayefanya sarakasi ngozi nyeupe
+🤸🏻♀	mwanamke anayefanya sarakasi ngozi nyeupe
+🤸🏻♂	mwanamume anayefanya sarakasi ngozi nyeupe
 🤸🏼	sarakasi ngozi nyeupe kiasi
-🤸🏼‍♀	mwanamke anayefanya sarakasi ngozi nyeupe kiasi
-🤸🏼‍♂	mwanamume anayefanya sarakasi ngozi nyeupe kiasi
+🤸🏼♀	mwanamke anayefanya sarakasi ngozi nyeupe kiasi
+🤸🏼♂	mwanamume anayefanya sarakasi ngozi nyeupe kiasi
 🤸🏽	sarakasi ngozi ya kahawia
-🤸🏽‍♀	mwanamke anayefanya sarakasi ngozi ya kahawia
-🤸🏽‍♂	mwanamume anayefanya sarakasi ngozi ya kahawia
+🤸🏽♀	mwanamke anayefanya sarakasi ngozi ya kahawia
+🤸🏽♂	mwanamume anayefanya sarakasi ngozi ya kahawia
 🤸🏾	sarakasi ngozi nyeusi kiasi
-🤸🏾‍♀	mwanamke anayefanya sarakasi ngozi nyeusi kiasi
-🤸🏾‍♂	mwanamume anayefanya sarakasi ngozi nyeusi kiasi
+🤸🏾♀	mwanamke anayefanya sarakasi ngozi nyeusi kiasi
+🤸🏾♂	mwanamume anayefanya sarakasi ngozi nyeusi kiasi
 🤸🏿	sarakasi ngozi nyeusi
-🤸🏿‍♀	mwanamke anayefanya sarakasi ngozi nyeusi
-🤸🏿‍♂	mwanamume anayefanya sarakasi ngozi nyeusi
+🤸🏿♀	mwanamke anayefanya sarakasi ngozi nyeusi
+🤸🏿♂	mwanamume anayefanya sarakasi ngozi nyeusi
 🤹	shughuli nyingi
-🤹‍♀	Mtu anayecheza mipira mingi mikononi
-🤹‍♂	Mtu anayecheza mipira mingi mkononi
+🤹♀	Mtu anayecheza mipira mingi mikononi
+🤹♂	Mtu anayecheza mipira mingi mkononi
 🤹🏻	shughuli nyingi ngozi nyeupe
-🤹🏻‍♀	Mtu anayecheza mipira mingi mikononi ngozi nyeupe
-🤹🏻‍♂	Mtu anayecheza mipira mingi mkononi ngozi nyeupe
+🤹🏻♀	Mtu anayecheza mipira mingi mikononi ngozi nyeupe
+🤹🏻♂	Mtu anayecheza mipira mingi mkononi ngozi nyeupe
 🤹🏼	shughuli nyingi ngozi nyeupe kiasi
-🤹🏼‍♀	Mtu anayecheza mipira mingi mikononi ngozi nyeupe kiasi
-🤹🏼‍♂	Mtu anayecheza mipira mingi mkononi ngozi nyeupe kiasi
+🤹🏼♀	Mtu anayecheza mipira mingi mikononi ngozi nyeupe kiasi
+🤹🏼♂	Mtu anayecheza mipira mingi mkononi ngozi nyeupe kiasi
 🤹🏽	shughuli nyingi ngozi ya kahawia
-🤹🏽‍♀	Mtu anayecheza mipira mingi mikononi ngozi ya kahawia
-🤹🏽‍♂	Mtu anayecheza mipira mingi mkononi ngozi ya kahawia
+🤹🏽♀	Mtu anayecheza mipira mingi mikononi ngozi ya kahawia
+🤹🏽♂	Mtu anayecheza mipira mingi mkononi ngozi ya kahawia
 🤹🏾	shughuli nyingi ngozi nyeusi kiasi
-🤹🏾‍♀	Mtu anayecheza mipira mingi mikononi ngozi nyeusi kiasi
-🤹🏾‍♂	Mtu anayecheza mipira mingi mkononi ngozi nyeusi kiasi
+🤹🏾♀	Mtu anayecheza mipira mingi mikononi ngozi nyeusi kiasi
+🤹🏾♂	Mtu anayecheza mipira mingi mkononi ngozi nyeusi kiasi
 🤹🏿	shughuli nyingi ngozi nyeusi
-🤹🏿‍♀	Mtu anayecheza mipira mingi mikononi ngozi nyeusi
-🤹🏿‍♂	Mtu anayecheza mipira mingi mkononi ngozi nyeusi
+🤹🏿♀	Mtu anayecheza mipira mingi mikononi ngozi nyeusi
+🤹🏿♂	Mtu anayecheza mipira mingi mkononi ngozi nyeusi
 🤺	mtu aliyeshika upanga
 🤼	wanandondi
-🤼‍♀	wanawake wanaomenyana miereka
-🤼‍♂	wanaume wanaomenyana miereka
+🤼♀	wanawake wanaomenyana miereka
+🤼♂	wanaume wanaomenyana miereka
 🤼🏻	wanandondi ngozi nyeupe
-🤼🏻‍♀	wanawake wanaomenyana miereka ngozi nyeupe
-🤼🏻‍♂	wanaume wanaomenyana miereka ngozi nyeupe
+🤼🏻♀	wanawake wanaomenyana miereka ngozi nyeupe
+🤼🏻♂	wanaume wanaomenyana miereka ngozi nyeupe
 🤼🏼	wanandondi ngozi nyeupe kiasi
-🤼🏼‍♀	wanawake wanaomenyana miereka ngozi nyeupe kiasi
-🤼🏼‍♂	wanaume wanaomenyana miereka ngozi nyeupe kiasi
+🤼🏼♀	wanawake wanaomenyana miereka ngozi nyeupe kiasi
+🤼🏼♂	wanaume wanaomenyana miereka ngozi nyeupe kiasi
 🤼🏽	wanandondi ngozi ya kahawia
-🤼🏽‍♀	wanawake wanaomenyana miereka ngozi ya kahawia
-🤼🏽‍♂	wanaume wanaomenyana miereka ngozi ya kahawia
+🤼🏽♀	wanawake wanaomenyana miereka ngozi ya kahawia
+🤼🏽♂	wanaume wanaomenyana miereka ngozi ya kahawia
 🤼🏾	wanandondi ngozi nyeusi kiasi
-🤼🏾‍♀	wanawake wanaomenyana miereka ngozi nyeusi kiasi
-🤼🏾‍♂	wanaume wanaomenyana miereka ngozi nyeusi kiasi
+🤼🏾♀	wanawake wanaomenyana miereka ngozi nyeusi kiasi
+🤼🏾♂	wanaume wanaomenyana miereka ngozi nyeusi kiasi
 🤼🏿	wanandondi ngozi nyeusi
-🤼🏿‍♀	wanawake wanaomenyana miereka ngozi nyeusi
-🤼🏿‍♂	wanaume wanaomenyana miereka ngozi nyeusi
+🤼🏿♀	wanawake wanaomenyana miereka ngozi nyeusi
+🤼🏿♂	wanaume wanaomenyana miereka ngozi nyeusi
 🤽	michezo kwenye bwawa la kuogelea
-🤽‍♀	Mtu anayecheza mpira wa mikono majini
-🤽‍♂	mwanamume anayecheza mpira wa mikono majini
+🤽♀	Mtu anayecheza mpira wa mikono majini
+🤽♂	mwanamume anayecheza mpira wa mikono majini
 🤽🏻	michezo kwenye bwawa la kuogelea ngozi nyeupe
-🤽🏻‍♀	Mtu anayecheza mpira wa mikono majini ngozi nyeupe
-🤽🏻‍♂	mwanamume anayecheza mpira wa mikono majini ngozi nyeupe
+🤽🏻♀	Mtu anayecheza mpira wa mikono majini ngozi nyeupe
+🤽🏻♂	mwanamume anayecheza mpira wa mikono majini ngozi nyeupe
 🤽🏼	michezo kwenye bwawa la kuogelea ngozi nyeupe kiasi
-🤽🏼‍♀	Mtu anayecheza mpira wa mikono majini ngozi nyeupe kiasi
-🤽🏼‍♂	mwanamume anayecheza mpira wa mikono majini ngozi nyeupe kiasi
+🤽🏼♀	Mtu anayecheza mpira wa mikono majini ngozi nyeupe kiasi
+🤽🏼♂	mwanamume anayecheza mpira wa mikono majini ngozi nyeupe kiasi
 🤽🏽	michezo kwenye bwawa la kuogelea ngozi ya kahawia
-🤽🏽‍♀	Mtu anayecheza mpira wa mikono majini ngozi ya kahawia
-🤽🏽‍♂	mwanamume anayecheza mpira wa mikono majini ngozi ya kahawia
+🤽🏽♀	Mtu anayecheza mpira wa mikono majini ngozi ya kahawia
+🤽🏽♂	mwanamume anayecheza mpira wa mikono majini ngozi ya kahawia
 🤽🏾	michezo kwenye bwawa la kuogelea ngozi nyeusi kiasi
-🤽🏾‍♀	Mtu anayecheza mpira wa mikono majini ngozi nyeusi kiasi
-🤽🏾‍♂	mwanamume anayecheza mpira wa mikono majini ngozi nyeusi kiasi
+🤽🏾♀	Mtu anayecheza mpira wa mikono majini ngozi nyeusi kiasi
+🤽🏾♂	mwanamume anayecheza mpira wa mikono majini ngozi nyeusi kiasi
 🤽🏿	michezo kwenye bwawa la kuogelea ngozi nyeusi
-🤽🏿‍♀	Mtu anayecheza mpira wa mikono majini ngozi nyeusi
-🤽🏿‍♂	mwanamume anayecheza mpira wa mikono majini ngozi nyeusi
+🤽🏿♀	Mtu anayecheza mpira wa mikono majini ngozi nyeusi
+🤽🏿♂	mwanamume anayecheza mpira wa mikono majini ngozi nyeusi
 🤾	mpira wa mikono
-🤾‍♀	mwanamke anayecheza mpira wa mikono
-🤾‍♂	mwanamume anayecheza mpira wa mikono
+🤾♀	mwanamke anayecheza mpira wa mikono
+🤾♂	mwanamume anayecheza mpira wa mikono
 🤾🏻	mpira wa mikono ngozi nyeupe
-🤾🏻‍♀	mwanamke anayecheza mpira wa mikono ngozi nyeupe
-🤾🏻‍♂	mwanamume anayecheza mpira wa mikono ngozi nyeupe
+🤾🏻♀	mwanamke anayecheza mpira wa mikono ngozi nyeupe
+🤾🏻♂	mwanamume anayecheza mpira wa mikono ngozi nyeupe
 🤾🏼	mpira wa mikono ngozi nyeupe kiasi
-🤾🏼‍♀	mwanamke anayecheza mpira wa mikono ngozi nyeupe kiasi
-🤾🏼‍♂	mwanamume anayecheza mpira wa mikono ngozi nyeupe kiasi
+🤾🏼♀	mwanamke anayecheza mpira wa mikono ngozi nyeupe kiasi
+🤾🏼♂	mwanamume anayecheza mpira wa mikono ngozi nyeupe kiasi
 🤾🏽	mpira wa mikono ngozi ya kahawia
-🤾🏽‍♀	mwanamke anayecheza mpira wa mikono ngozi ya kahawia
-🤾🏽‍♂	mwanamume anayecheza mpira wa mikono ngozi ya kahawia
+🤾🏽♀	mwanamke anayecheza mpira wa mikono ngozi ya kahawia
+🤾🏽♂	mwanamume anayecheza mpira wa mikono ngozi ya kahawia
 🤾🏾	mpira wa mikono ngozi nyeusi kiasi
-🤾🏾‍♀	mwanamke anayecheza mpira wa mikono ngozi nyeusi kiasi
-🤾🏾‍♂	mwanamume anayecheza mpira wa mikono ngozi nyeusi kiasi
+🤾🏾♀	mwanamke anayecheza mpira wa mikono ngozi nyeusi kiasi
+🤾🏾♂	mwanamume anayecheza mpira wa mikono ngozi nyeusi kiasi
 🤾🏿	mpira wa mikono ngozi nyeusi
-🤾🏿‍♀	mwanamke anayecheza mpira wa mikono ngozi nyeusi
-🤾🏿‍♂	mwanamume anayecheza mpira wa mikono ngozi nyeusi
+🤾🏿♀	mwanamke anayecheza mpira wa mikono ngozi nyeusi
+🤾🏿♂	mwanamume anayecheza mpira wa mikono ngozi nyeusi
 🤿	barakoa ya kupiga mbizi
 🥀	ua lililonyauka
 🥁	ngoma
@@ -3368,41 +3369,41 @@ $textwords
 🦶🏿	wayo ngozi nyeusi
 🦷	jino
 🦸	shujaa
-🦸‍♀	shujaa wa kike
-🦸‍♂	shujaa wa kiume
+🦸♀	shujaa wa kike
+🦸♂	shujaa wa kiume
 🦸🏻	shujaa ngozi nyeupe
-🦸🏻‍♀	shujaa wa kike ngozi nyeupe
-🦸🏻‍♂	shujaa wa kiume ngozi nyeupe
+🦸🏻♀	shujaa wa kike ngozi nyeupe
+🦸🏻♂	shujaa wa kiume ngozi nyeupe
 🦸🏼	shujaa ngozi nyeupe kiasi
-🦸🏼‍♀	shujaa wa kike ngozi nyeupe kiasi
-🦸🏼‍♂	shujaa wa kiume ngozi nyeupe kiasi
+🦸🏼♀	shujaa wa kike ngozi nyeupe kiasi
+🦸🏼♂	shujaa wa kiume ngozi nyeupe kiasi
 🦸🏽	shujaa ngozi ya kahawia
-🦸🏽‍♀	shujaa wa kike ngozi ya kahawia
-🦸🏽‍♂	shujaa wa kiume ngozi ya kahawia
+🦸🏽♀	shujaa wa kike ngozi ya kahawia
+🦸🏽♂	shujaa wa kiume ngozi ya kahawia
 🦸🏾	shujaa ngozi nyeusi kiasi
-🦸🏾‍♀	shujaa wa kike ngozi nyeusi kiasi
-🦸🏾‍♂	shujaa wa kiume ngozi nyeusi kiasi
+🦸🏾♀	shujaa wa kike ngozi nyeusi kiasi
+🦸🏾♂	shujaa wa kiume ngozi nyeusi kiasi
 🦸🏿	shujaa ngozi nyeusi
-🦸🏿‍♀	shujaa wa kike ngozi nyeusi
-🦸🏿‍♂	shujaa wa kiume ngozi nyeusi
+🦸🏿♀	shujaa wa kike ngozi nyeusi
+🦸🏿♂	shujaa wa kiume ngozi nyeusi
 🦹	jambazi sugu
-🦹‍♀	jambazi wa kike
-🦹‍♂	jambazi wa kiume
+🦹♀	jambazi wa kike
+🦹♂	jambazi wa kiume
 🦹🏻	jambazi sugu ngozi nyeupe
-🦹🏻‍♀	jambazi wa kike ngozi nyeupe
-🦹🏻‍♂	jambazi wa kiume ngozi nyeupe
+🦹🏻♀	jambazi wa kike ngozi nyeupe
+🦹🏻♂	jambazi wa kiume ngozi nyeupe
 🦹🏼	jambazi sugu ngozi nyeupe kiasi
-🦹🏼‍♀	jambazi wa kike ngozi nyeupe kiasi
-🦹🏼‍♂	jambazi wa kiume ngozi nyeupe kiasi
+🦹🏼♀	jambazi wa kike ngozi nyeupe kiasi
+🦹🏼♂	jambazi wa kiume ngozi nyeupe kiasi
 🦹🏽	jambazi sugu ngozi ya kahawia
-🦹🏽‍♀	jambazi wa kike ngozi ya kahawia
-🦹🏽‍♂	jambazi wa kiume ngozi ya kahawia
+🦹🏽♀	jambazi wa kike ngozi ya kahawia
+🦹🏽♂	jambazi wa kiume ngozi ya kahawia
 🦹🏾	jambazi sugu ngozi nyeusi kiasi
-🦹🏾‍♀	jambazi wa kike ngozi nyeusi kiasi
-🦹🏾‍♂	jambazi wa kiume ngozi nyeusi kiasi
+🦹🏾♀	jambazi wa kike ngozi nyeusi kiasi
+🦹🏾♂	jambazi wa kiume ngozi nyeusi kiasi
 🦹🏿	jambazi sugu ngozi nyeusi
-🦹🏿‍♀	jambazi wa kike ngozi nyeusi
-🦹🏿‍♂	jambazi wa kiume ngozi nyeusi
+🦹🏿♀	jambazi wa kike ngozi nyeusi
+🦹🏿♂	jambazi wa kiume ngozi nyeusi
 🦺	jaketi la usalama
 🦻	sikio lenye kifaa cha kusikia
 🦻🏻	sikio lenye kifaa cha kusikia ngozi nyeupe
@@ -3428,368 +3429,368 @@ $textwords
 🧋	chai ya maziwa ya boba
 🧌	jitu
 🧍	mtu aliyesimama
-🧍‍♀	mwanamke aliyesimama
-🧍‍♂	mwanamume aliyesimama
+🧍♀	mwanamke aliyesimama
+🧍♂	mwanamume aliyesimama
 🧍🏻	mtu aliyesimama ngozi nyeupe
-🧍🏻‍♀	mwanamke aliyesimama ngozi nyeupe
-🧍🏻‍♂	mwanamume aliyesimama ngozi nyeupe
+🧍🏻♀	mwanamke aliyesimama ngozi nyeupe
+🧍🏻♂	mwanamume aliyesimama ngozi nyeupe
 🧍🏼	mtu aliyesimama ngozi nyeupe kiasi
-🧍🏼‍♀	mwanamke aliyesimama ngozi nyeupe kiasi
-🧍🏼‍♂	mwanamume aliyesimama ngozi nyeupe kiasi
+🧍🏼♀	mwanamke aliyesimama ngozi nyeupe kiasi
+🧍🏼♂	mwanamume aliyesimama ngozi nyeupe kiasi
 🧍🏽	mtu aliyesimama ngozi ya kahawia
-🧍🏽‍♀	mwanamke aliyesimama ngozi ya kahawia
-🧍🏽‍♂	mwanamume aliyesimama ngozi ya kahawia
+🧍🏽♀	mwanamke aliyesimama ngozi ya kahawia
+🧍🏽♂	mwanamume aliyesimama ngozi ya kahawia
 🧍🏾	mtu aliyesimama ngozi nyeusi kiasi
-🧍🏾‍♀	mwanamke aliyesimama ngozi nyeusi kiasi
-🧍🏾‍♂	mwanamume aliyesimama ngozi nyeusi kiasi
+🧍🏾♀	mwanamke aliyesimama ngozi nyeusi kiasi
+🧍🏾♂	mwanamume aliyesimama ngozi nyeusi kiasi
 🧍🏿	mtu aliyesimama ngozi nyeusi
-🧍🏿‍♀	mwanamke aliyesimama ngozi nyeusi
-🧍🏿‍♂	mwanamume aliyesimama ngozi nyeusi
+🧍🏿♀	mwanamke aliyesimama ngozi nyeusi
+🧍🏿♂	mwanamume aliyesimama ngozi nyeusi
 🧎	mtu aliyepiga magoti
-🧎‍➡	mtu aliyepiga magoti inayoangalia kulia
-🧎‍♀	mwanamke aliyepiga magoti
-🧎‍♀‍➡	mwanamke aliyepiga magoti inayoangalia kulia
-🧎‍♂	mwanamume aliyepiga magoti
-🧎‍♂‍➡	mwanamume aliyepiga magoti inayoangalia kulia
+🧎➡	mtu aliyepiga magoti inayoangalia kulia
+🧎♀	mwanamke aliyepiga magoti
+🧎♀➡	mwanamke aliyepiga magoti inayoangalia kulia
+🧎♂	mwanamume aliyepiga magoti
+🧎♂➡	mwanamume aliyepiga magoti inayoangalia kulia
 🧎🏻	mtu aliyepiga magoti ngozi nyeupe
-🧎🏻‍➡	mtu aliyepiga magoti ngozi nyeupe na inayoangalia kulia
-🧎🏻‍♀	mwanamke aliyepiga magoti ngozi nyeupe
-🧎🏻‍♀‍➡	mwanamke aliyepiga magoti ngozi nyeupe na inayoangalia kulia
-🧎🏻‍♂	mwanamume aliyepiga magoti ngozi nyeupe
-🧎🏻‍♂‍➡	mwanamume aliyepiga magoti ngozi nyeupe na inayoangalia kulia
+🧎🏻➡	mtu aliyepiga magoti ngozi nyeupe na inayoangalia kulia
+🧎🏻♀	mwanamke aliyepiga magoti ngozi nyeupe
+🧎🏻♀➡	mwanamke aliyepiga magoti ngozi nyeupe na inayoangalia kulia
+🧎🏻♂	mwanamume aliyepiga magoti ngozi nyeupe
+🧎🏻♂➡	mwanamume aliyepiga magoti ngozi nyeupe na inayoangalia kulia
 🧎🏼	mtu aliyepiga magoti ngozi nyeupe kiasi
-🧎🏼‍➡	mtu aliyepiga magoti ngozi nyeupe kiasi na inayoangalia kulia
-🧎🏼‍♀	mwanamke aliyepiga magoti ngozi nyeupe kiasi
-🧎🏼‍♀‍➡	mwanamke aliyepiga magoti ngozi nyeupe kiasi na inayoangalia kulia
-🧎🏼‍♂	mwanamume aliyepiga magoti ngozi nyeupe kiasi
-🧎🏼‍♂‍➡	mwanamume aliyepiga magoti ngozi nyeupe kiasi na inayoangalia kulia
+🧎🏼➡	mtu aliyepiga magoti ngozi nyeupe kiasi na inayoangalia kulia
+🧎🏼♀	mwanamke aliyepiga magoti ngozi nyeupe kiasi
+🧎🏼♀➡	mwanamke aliyepiga magoti ngozi nyeupe kiasi na inayoangalia kulia
+🧎🏼♂	mwanamume aliyepiga magoti ngozi nyeupe kiasi
+🧎🏼♂➡	mwanamume aliyepiga magoti ngozi nyeupe kiasi na inayoangalia kulia
 🧎🏽	mtu aliyepiga magoti ngozi ya kahawia
-🧎🏽‍➡	mtu aliyepiga magoti ngozi ya kahawia na inayoangalia kulia
-🧎🏽‍♀	mwanamke aliyepiga magoti ngozi ya kahawia
-🧎🏽‍♀‍➡	mwanamke aliyepiga magoti ngozi ya kahawia na inayoangalia kulia
-🧎🏽‍♂	mwanamume aliyepiga magoti ngozi ya kahawia
-🧎🏽‍♂‍➡	mwanamume aliyepiga magoti ngozi ya kahawia na inayoangalia kulia
+🧎🏽➡	mtu aliyepiga magoti ngozi ya kahawia na inayoangalia kulia
+🧎🏽♀	mwanamke aliyepiga magoti ngozi ya kahawia
+🧎🏽♀➡	mwanamke aliyepiga magoti ngozi ya kahawia na inayoangalia kulia
+🧎🏽♂	mwanamume aliyepiga magoti ngozi ya kahawia
+🧎🏽♂➡	mwanamume aliyepiga magoti ngozi ya kahawia na inayoangalia kulia
 🧎🏾	mtu aliyepiga magoti ngozi nyeusi kiasi
-🧎🏾‍➡	mtu aliyepiga magoti ngozi nyeusi kiasi na inayoangalia kulia
-🧎🏾‍♀	mwanamke aliyepiga magoti ngozi nyeusi kiasi
-🧎🏾‍♀‍➡	mwanamke aliyepiga magoti ngozi nyeusi kiasi na inayoangalia kulia
-🧎🏾‍♂	mwanamume aliyepiga magoti ngozi nyeusi kiasi
-🧎🏾‍♂‍➡	mwanamume aliyepiga magoti ngozi nyeusi kiasi na inayoangalia kulia
+🧎🏾➡	mtu aliyepiga magoti ngozi nyeusi kiasi na inayoangalia kulia
+🧎🏾♀	mwanamke aliyepiga magoti ngozi nyeusi kiasi
+🧎🏾♀➡	mwanamke aliyepiga magoti ngozi nyeusi kiasi na inayoangalia kulia
+🧎🏾♂	mwanamume aliyepiga magoti ngozi nyeusi kiasi
+🧎🏾♂➡	mwanamume aliyepiga magoti ngozi nyeusi kiasi na inayoangalia kulia
 🧎🏿	mtu aliyepiga magoti ngozi nyeusi
-🧎🏿‍➡	mtu aliyepiga magoti ngozi nyeusi na inayoangalia kulia
-🧎🏿‍♀	mwanamke aliyepiga magoti ngozi nyeusi
-🧎🏿‍♀‍➡	mwanamke aliyepiga magoti ngozi nyeusi na inayoangalia kulia
-🧎🏿‍♂	mwanamume aliyepiga magoti ngozi nyeusi
-🧎🏿‍♂‍➡	mwanamume aliyepiga magoti ngozi nyeusi na inayoangalia kulia
+🧎🏿➡	mtu aliyepiga magoti ngozi nyeusi na inayoangalia kulia
+🧎🏿♀	mwanamke aliyepiga magoti ngozi nyeusi
+🧎🏿♀➡	mwanamke aliyepiga magoti ngozi nyeusi na inayoangalia kulia
+🧎🏿♂	mwanamume aliyepiga magoti ngozi nyeusi
+🧎🏿♂➡	mwanamume aliyepiga magoti ngozi nyeusi na inayoangalia kulia
 🧏	kiziwi
-🧏‍♀	mwanamke kiziwi
-🧏‍♂	mwanamume kiziwi
+🧏♀	mwanamke kiziwi
+🧏♂	mwanamume kiziwi
 🧏🏻	kiziwi ngozi nyeupe
-🧏🏻‍♀	mwanamke kiziwi ngozi nyeupe
-🧏🏻‍♂	mwanamume kiziwi ngozi nyeupe
+🧏🏻♀	mwanamke kiziwi ngozi nyeupe
+🧏🏻♂	mwanamume kiziwi ngozi nyeupe
 🧏🏼	kiziwi ngozi nyeupe kiasi
-🧏🏼‍♀	mwanamke kiziwi ngozi nyeupe kiasi
-🧏🏼‍♂	mwanamume kiziwi ngozi nyeupe kiasi
+🧏🏼♀	mwanamke kiziwi ngozi nyeupe kiasi
+🧏🏼♂	mwanamume kiziwi ngozi nyeupe kiasi
 🧏🏽	kiziwi ngozi ya kahawia
-🧏🏽‍♀	mwanamke kiziwi ngozi ya kahawia
-🧏🏽‍♂	mwanamume kiziwi ngozi ya kahawia
+🧏🏽♀	mwanamke kiziwi ngozi ya kahawia
+🧏🏽♂	mwanamume kiziwi ngozi ya kahawia
 🧏🏾	kiziwi ngozi nyeusi kiasi
-🧏🏾‍♀	mwanamke kiziwi ngozi nyeusi kiasi
-🧏🏾‍♂	mwanamume kiziwi ngozi nyeusi kiasi
+🧏🏾♀	mwanamke kiziwi ngozi nyeusi kiasi
+🧏🏾♂	mwanamume kiziwi ngozi nyeusi kiasi
 🧏🏿	kiziwi ngozi nyeusi
-🧏🏿‍♀	mwanamke kiziwi ngozi nyeusi
-🧏🏿‍♂	mwanamume kiziwi ngozi nyeusi
+🧏🏿♀	mwanamke kiziwi ngozi nyeusi
+🧏🏿♂	mwanamume kiziwi ngozi nyeusi
 🧐	uso wenye miwani kwenye jicho moja
 🧑	mtu mzima
-🧑‍✈	rubani
-🧑‍⚕	mhudumu wa afya
-🧑‍⚖	hakimu
-🧑‍🌾	mkulima
-🧑‍🍳	mpishi
-🧑‍🍼	mtu anamyelisha mtoto
-🧑‍🎄	kichimbakazi yeyote
-🧑‍🎓	mwanafunzi
-🧑‍🎤	mwimbaji
-🧑‍🎨	mchoraji
-🧑‍🏫	mwalimu
-🧑‍🏭	mfanyakazi wa kiwanda
+🧑✈	rubani
+🧑⚕	mhudumu wa afya
+🧑⚖	hakimu
+🧑🌾	mkulima
+🧑🍳	mpishi
+🧑🍼	mtu anamyelisha mtoto
+🧑🎄	kichimbakazi yeyote
+🧑🎓	mwanafunzi
+🧑🎤	mwimbaji
+🧑🎨	mchoraji
+🧑🏫	mwalimu
+🧑🏭	mfanyakazi wa kiwanda
 🧑🏻	mtu mzima ngozi nyeupe
-🧑🏻‍✈	rubani ngozi nyeupe
-🧑🏻‍❤‍💋‍🧑🏼	busu mtu mzima mtu mzima ngozi nyeupe na ngozi nyeupe kiasi
-🧑🏻‍❤‍💋‍🧑🏽	busu mtu mzima mtu mzima ngozi nyeupe na ngozi ya kahawia
-🧑🏻‍❤‍💋‍🧑🏾	busu mtu mzima mtu mzima ngozi nyeupe na ngozi nyeusi kiasi
-🧑🏻‍❤‍💋‍🧑🏿	busu mtu mzima mtu mzima ngozi nyeupe na ngozi nyeusi
-🧑🏻‍❤‍🧑🏼	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe na ngozi nyeupe kiasi
-🧑🏻‍❤‍🧑🏽	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe na ngozi ya kahawia
-🧑🏻‍❤‍🧑🏾	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe na ngozi nyeusi kiasi
-🧑🏻‍❤‍🧑🏿	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe na ngozi nyeusi
-🧑🏻‍⚕	mhudumu wa afya ngozi nyeupe
-🧑🏻‍⚖	hakimu ngozi nyeupe
-🧑🏻‍🌾	mkulima ngozi nyeupe
-🧑🏻‍🍳	mpishi ngozi nyeupe
-🧑🏻‍🍼	mtu anamyelisha mtoto ngozi nyeupe
-🧑🏻‍🎄	kichimbakazi yeyote ngozi nyeupe
-🧑🏻‍🎓	mwanafunzi ngozi nyeupe
-🧑🏻‍🎤	mwimbaji ngozi nyeupe
-🧑🏻‍🎨	mchoraji ngozi nyeupe
-🧑🏻‍🏫	mwalimu ngozi nyeupe
-🧑🏻‍🏭	mfanyakazi wa kiwanda ngozi nyeupe
-🧑🏻‍🐰‍🧑🏼	watu wanaosherehekea ngozi nyeupe na ngozi nyeupe kiasi
-🧑🏻‍🐰‍🧑🏽	watu wanaosherehekea ngozi nyeupe na ngozi ya kahawia
-🧑🏻‍🐰‍🧑🏾	watu wanaosherehekea ngozi nyeupe na ngozi nyeusi kiasi
-🧑🏻‍🐰‍🧑🏿	watu wanaosherehekea ngozi nyeupe na ngozi nyeusi
-🧑🏻‍💻	mwanateknolojia ngozi nyeupe
-🧑🏻‍💼	mfanyakazi wa ofisi ngozi nyeupe
-🧑🏻‍🔧	makanika ngozi nyeupe
-🧑🏻‍🔬	mwanasayansi ngozi nyeupe
-🧑🏻‍🚀	mwanaanga ngozi nyeupe
-🧑🏻‍🚒	mzimamoto ngozi nyeupe
-🧑🏻‍🤝‍🧑🏻	watu walioshikana mikono ngozi nyeupe
-🧑🏻‍🤝‍🧑🏼	watu walioshikana mikono ngozi nyeupe na ngozi nyeupe kiasi
-🧑🏻‍🤝‍🧑🏽	watu walioshikana mikono ngozi nyeupe na ngozi ya kahawia
-🧑🏻‍🤝‍🧑🏾	watu walioshikana mikono ngozi nyeupe na ngozi nyeusi kiasi
-🧑🏻‍🤝‍🧑🏿	watu walioshikana mikono ngozi nyeupe na ngozi nyeusi
-🧑🏻‍🦯	mtu anayetembea kwa mkongojo ngozi nyeupe
-🧑🏻‍🦯‍➡	mtu anayetembea kwa mkongojo ngozi nyeupe na inayoangalia kulia
-🧑🏻‍🦰	mtu mzima ngozi nyeupe na nywele nyekundu
-🧑🏻‍🦱	mtu mzima ngozi nyeupe na nywele yenye mawimbi
-🧑🏻‍🦲	mtu mzima ngozi nyeupe na upara
-🧑🏻‍🦳	mtu mzima ngozi nyeupe na nywele nyeupe
-🧑🏻‍🦼	mtu aliyeketia kiti cha magurudumu ngozi nyeupe
-🧑🏻‍🦼‍➡	mtu aliyeketia kiti cha magurudumu ngozi nyeupe na inayoangalia kulia
-🧑🏻‍🦽	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeupe
-🧑🏻‍🦽‍➡	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeupe na inayoangalia kulia
-🧑🏻‍🩰	mcheza bale ngozi nyeupe
-🧑🏻‍🫯‍🧑🏼	wanandondi ngozi nyeupe na ngozi nyeupe kiasi
-🧑🏻‍🫯‍🧑🏽	wanandondi ngozi nyeupe na ngozi ya kahawia
-🧑🏻‍🫯‍🧑🏾	wanandondi ngozi nyeupe na ngozi nyeusi kiasi
-🧑🏻‍🫯‍🧑🏿	wanandondi ngozi nyeupe na ngozi nyeusi
+🧑🏻✈	rubani ngozi nyeupe
+🧑🏻❤💋🧑🏼	busu mtu mzima mtu mzima ngozi nyeupe na ngozi nyeupe kiasi
+🧑🏻❤💋🧑🏽	busu mtu mzima mtu mzima ngozi nyeupe na ngozi ya kahawia
+🧑🏻❤💋🧑🏾	busu mtu mzima mtu mzima ngozi nyeupe na ngozi nyeusi kiasi
+🧑🏻❤💋🧑🏿	busu mtu mzima mtu mzima ngozi nyeupe na ngozi nyeusi
+🧑🏻❤🧑🏼	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe na ngozi nyeupe kiasi
+🧑🏻❤🧑🏽	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe na ngozi ya kahawia
+🧑🏻❤🧑🏾	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe na ngozi nyeusi kiasi
+🧑🏻❤🧑🏿	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe na ngozi nyeusi
+🧑🏻⚕	mhudumu wa afya ngozi nyeupe
+🧑🏻⚖	hakimu ngozi nyeupe
+🧑🏻🌾	mkulima ngozi nyeupe
+🧑🏻🍳	mpishi ngozi nyeupe
+🧑🏻🍼	mtu anamyelisha mtoto ngozi nyeupe
+🧑🏻🎄	kichimbakazi yeyote ngozi nyeupe
+🧑🏻🎓	mwanafunzi ngozi nyeupe
+🧑🏻🎤	mwimbaji ngozi nyeupe
+🧑🏻🎨	mchoraji ngozi nyeupe
+🧑🏻🏫	mwalimu ngozi nyeupe
+🧑🏻🏭	mfanyakazi wa kiwanda ngozi nyeupe
+🧑🏻🐰🧑🏼	watu wanaosherehekea ngozi nyeupe na ngozi nyeupe kiasi
+🧑🏻🐰🧑🏽	watu wanaosherehekea ngozi nyeupe na ngozi ya kahawia
+🧑🏻🐰🧑🏾	watu wanaosherehekea ngozi nyeupe na ngozi nyeusi kiasi
+🧑🏻🐰🧑🏿	watu wanaosherehekea ngozi nyeupe na ngozi nyeusi
+🧑🏻💻	mwanateknolojia ngozi nyeupe
+🧑🏻💼	mfanyakazi wa ofisi ngozi nyeupe
+🧑🏻🔧	makanika ngozi nyeupe
+🧑🏻🔬	mwanasayansi ngozi nyeupe
+🧑🏻🚀	mwanaanga ngozi nyeupe
+🧑🏻🚒	mzimamoto ngozi nyeupe
+🧑🏻🤝🧑🏻	watu walioshikana mikono ngozi nyeupe
+🧑🏻🤝🧑🏼	watu walioshikana mikono ngozi nyeupe na ngozi nyeupe kiasi
+🧑🏻🤝🧑🏽	watu walioshikana mikono ngozi nyeupe na ngozi ya kahawia
+🧑🏻🤝🧑🏾	watu walioshikana mikono ngozi nyeupe na ngozi nyeusi kiasi
+🧑🏻🤝🧑🏿	watu walioshikana mikono ngozi nyeupe na ngozi nyeusi
+🧑🏻🦯	mtu anayetembea kwa mkongojo ngozi nyeupe
+🧑🏻🦯➡	mtu anayetembea kwa mkongojo ngozi nyeupe na inayoangalia kulia
+🧑🏻🦰	mtu mzima ngozi nyeupe na nywele nyekundu
+🧑🏻🦱	mtu mzima ngozi nyeupe na nywele yenye mawimbi
+🧑🏻🦲	mtu mzima ngozi nyeupe na upara
+🧑🏻🦳	mtu mzima ngozi nyeupe na nywele nyeupe
+🧑🏻🦼	mtu aliyeketia kiti cha magurudumu ngozi nyeupe
+🧑🏻🦼➡	mtu aliyeketia kiti cha magurudumu ngozi nyeupe na inayoangalia kulia
+🧑🏻🦽	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeupe
+🧑🏻🦽➡	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeupe na inayoangalia kulia
+🧑🏻🩰	mcheza bale ngozi nyeupe
+🧑🏻🫯🧑🏼	wanandondi ngozi nyeupe na ngozi nyeupe kiasi
+🧑🏻🫯🧑🏽	wanandondi ngozi nyeupe na ngozi ya kahawia
+🧑🏻🫯🧑🏾	wanandondi ngozi nyeupe na ngozi nyeusi kiasi
+🧑🏻🫯🧑🏿	wanandondi ngozi nyeupe na ngozi nyeusi
 🧑🏼	mtu mzima ngozi nyeupe kiasi
-🧑🏼‍✈	rubani ngozi nyeupe kiasi
-🧑🏼‍❤‍💋‍🧑🏻	busu mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi nyeupe
-🧑🏼‍❤‍💋‍🧑🏽	busu mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi ya kahawia
-🧑🏼‍❤‍💋‍🧑🏾	busu mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi nyeusi kiasi
-🧑🏼‍❤‍💋‍🧑🏿	busu mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi nyeusi
-🧑🏼‍❤‍🧑🏻	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi nyeupe
-🧑🏼‍❤‍🧑🏽	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi ya kahawia
-🧑🏼‍❤‍🧑🏾	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi nyeusi kiasi
-🧑🏼‍❤‍🧑🏿	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi nyeusi
-🧑🏼‍⚕	mhudumu wa afya ngozi nyeupe kiasi
-🧑🏼‍⚖	hakimu ngozi nyeupe kiasi
-🧑🏼‍🌾	mkulima ngozi nyeupe kiasi
-🧑🏼‍🍳	mpishi ngozi nyeupe kiasi
-🧑🏼‍🍼	mtu anamyelisha mtoto ngozi nyeupe kiasi
-🧑🏼‍🎄	kichimbakazi yeyote ngozi nyeupe kiasi
-🧑🏼‍🎓	mwanafunzi ngozi nyeupe kiasi
-🧑🏼‍🎤	mwimbaji ngozi nyeupe kiasi
-🧑🏼‍🎨	mchoraji ngozi nyeupe kiasi
-🧑🏼‍🏫	mwalimu ngozi nyeupe kiasi
-🧑🏼‍🏭	mfanyakazi wa kiwanda ngozi nyeupe kiasi
-🧑🏼‍🐰‍🧑🏻	watu wanaosherehekea ngozi nyeupe kiasi na ngozi nyeupe
-🧑🏼‍🐰‍🧑🏽	watu wanaosherehekea ngozi nyeupe kiasi na ngozi ya kahawia
-🧑🏼‍🐰‍🧑🏾	watu wanaosherehekea ngozi nyeupe kiasi na ngozi nyeusi kiasi
-🧑🏼‍🐰‍🧑🏿	watu wanaosherehekea ngozi nyeupe kiasi na ngozi nyeusi
-🧑🏼‍💻	mwanateknolojia ngozi nyeupe kiasi
-🧑🏼‍💼	mfanyakazi wa ofisi ngozi nyeupe kiasi
-🧑🏼‍🔧	makanika ngozi nyeupe kiasi
-🧑🏼‍🔬	mwanasayansi ngozi nyeupe kiasi
-🧑🏼‍🚀	mwanaanga ngozi nyeupe kiasi
-🧑🏼‍🚒	mzimamoto ngozi nyeupe kiasi
-🧑🏼‍🤝‍🧑🏻	watu walioshikana mikono ngozi nyeupe kiasi na ngozi nyeupe
-🧑🏼‍🤝‍🧑🏼	watu walioshikana mikono ngozi nyeupe kiasi
-🧑🏼‍🤝‍🧑🏽	watu walioshikana mikono ngozi nyeupe kiasi na ngozi ya kahawia
-🧑🏼‍🤝‍🧑🏾	watu walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi kiasi
-🧑🏼‍🤝‍🧑🏿	watu walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi
-🧑🏼‍🦯	mtu anayetembea kwa mkongojo ngozi nyeupe kiasi
-🧑🏼‍🦯‍➡	mtu anayetembea kwa mkongojo ngozi nyeupe kiasi na inayoangalia kulia
-🧑🏼‍🦰	mtu mzima ngozi nyeupe kiasi na nywele nyekundu
-🧑🏼‍🦱	mtu mzima ngozi nyeupe kiasi na nywele yenye mawimbi
-🧑🏼‍🦲	mtu mzima ngozi nyeupe kiasi na upara
-🧑🏼‍🦳	mtu mzima ngozi nyeupe kiasi na nywele nyeupe
-🧑🏼‍🦼	mtu aliyeketia kiti cha magurudumu ngozi nyeupe kiasi
-🧑🏼‍🦼‍➡	mtu aliyeketia kiti cha magurudumu ngozi nyeupe kiasi na inayoangalia kulia
-🧑🏼‍🦽	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeupe kiasi
-🧑🏼‍🦽‍➡	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeupe kiasi na inayoangalia kulia
-🧑🏼‍🩰	mcheza bale ngozi nyeupe kiasi
-🧑🏼‍🫯‍🧑🏻	wanandondi ngozi nyeupe kiasi na ngozi nyeupe
-🧑🏼‍🫯‍🧑🏽	wanandondi ngozi nyeupe kiasi na ngozi ya kahawia
-🧑🏼‍🫯‍🧑🏾	wanandondi ngozi nyeupe kiasi na ngozi nyeusi kiasi
-🧑🏼‍🫯‍🧑🏿	wanandondi ngozi nyeupe kiasi na ngozi nyeusi
+🧑🏼✈	rubani ngozi nyeupe kiasi
+🧑🏼❤💋🧑🏻	busu mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi nyeupe
+🧑🏼❤💋🧑🏽	busu mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi ya kahawia
+🧑🏼❤💋🧑🏾	busu mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi nyeusi kiasi
+🧑🏼❤💋🧑🏿	busu mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi nyeusi
+🧑🏼❤🧑🏻	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi nyeupe
+🧑🏼❤🧑🏽	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi ya kahawia
+🧑🏼❤🧑🏾	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi nyeusi kiasi
+🧑🏼❤🧑🏿	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeupe kiasi na ngozi nyeusi
+🧑🏼⚕	mhudumu wa afya ngozi nyeupe kiasi
+🧑🏼⚖	hakimu ngozi nyeupe kiasi
+🧑🏼🌾	mkulima ngozi nyeupe kiasi
+🧑🏼🍳	mpishi ngozi nyeupe kiasi
+🧑🏼🍼	mtu anamyelisha mtoto ngozi nyeupe kiasi
+🧑🏼🎄	kichimbakazi yeyote ngozi nyeupe kiasi
+🧑🏼🎓	mwanafunzi ngozi nyeupe kiasi
+🧑🏼🎤	mwimbaji ngozi nyeupe kiasi
+🧑🏼🎨	mchoraji ngozi nyeupe kiasi
+🧑🏼🏫	mwalimu ngozi nyeupe kiasi
+🧑🏼🏭	mfanyakazi wa kiwanda ngozi nyeupe kiasi
+🧑🏼🐰🧑🏻	watu wanaosherehekea ngozi nyeupe kiasi na ngozi nyeupe
+🧑🏼🐰🧑🏽	watu wanaosherehekea ngozi nyeupe kiasi na ngozi ya kahawia
+🧑🏼🐰🧑🏾	watu wanaosherehekea ngozi nyeupe kiasi na ngozi nyeusi kiasi
+🧑🏼🐰🧑🏿	watu wanaosherehekea ngozi nyeupe kiasi na ngozi nyeusi
+🧑🏼💻	mwanateknolojia ngozi nyeupe kiasi
+🧑🏼💼	mfanyakazi wa ofisi ngozi nyeupe kiasi
+🧑🏼🔧	makanika ngozi nyeupe kiasi
+🧑🏼🔬	mwanasayansi ngozi nyeupe kiasi
+🧑🏼🚀	mwanaanga ngozi nyeupe kiasi
+🧑🏼🚒	mzimamoto ngozi nyeupe kiasi
+🧑🏼🤝🧑🏻	watu walioshikana mikono ngozi nyeupe kiasi na ngozi nyeupe
+🧑🏼🤝🧑🏼	watu walioshikana mikono ngozi nyeupe kiasi
+🧑🏼🤝🧑🏽	watu walioshikana mikono ngozi nyeupe kiasi na ngozi ya kahawia
+🧑🏼🤝🧑🏾	watu walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi kiasi
+🧑🏼🤝🧑🏿	watu walioshikana mikono ngozi nyeupe kiasi na ngozi nyeusi
+🧑🏼🦯	mtu anayetembea kwa mkongojo ngozi nyeupe kiasi
+🧑🏼🦯➡	mtu anayetembea kwa mkongojo ngozi nyeupe kiasi na inayoangalia kulia
+🧑🏼🦰	mtu mzima ngozi nyeupe kiasi na nywele nyekundu
+🧑🏼🦱	mtu mzima ngozi nyeupe kiasi na nywele yenye mawimbi
+🧑🏼🦲	mtu mzima ngozi nyeupe kiasi na upara
+🧑🏼🦳	mtu mzima ngozi nyeupe kiasi na nywele nyeupe
+🧑🏼🦼	mtu aliyeketia kiti cha magurudumu ngozi nyeupe kiasi
+🧑🏼🦼➡	mtu aliyeketia kiti cha magurudumu ngozi nyeupe kiasi na inayoangalia kulia
+🧑🏼🦽	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeupe kiasi
+🧑🏼🦽➡	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeupe kiasi na inayoangalia kulia
+🧑🏼🩰	mcheza bale ngozi nyeupe kiasi
+🧑🏼🫯🧑🏻	wanandondi ngozi nyeupe kiasi na ngozi nyeupe
+🧑🏼🫯🧑🏽	wanandondi ngozi nyeupe kiasi na ngozi ya kahawia
+🧑🏼🫯🧑🏾	wanandondi ngozi nyeupe kiasi na ngozi nyeusi kiasi
+🧑🏼🫯🧑🏿	wanandondi ngozi nyeupe kiasi na ngozi nyeusi
 🧑🏽	mtu mzima ngozi ya kahawia
-🧑🏽‍✈	rubani ngozi ya kahawia
-🧑🏽‍❤‍💋‍🧑🏻	busu mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeupe
-🧑🏽‍❤‍💋‍🧑🏼	busu mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeupe kiasi
-🧑🏽‍❤‍💋‍🧑🏾	busu mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeusi kiasi
-🧑🏽‍❤‍💋‍🧑🏿	busu mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeusi
-🧑🏽‍❤‍🧑🏻	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeupe
-🧑🏽‍❤‍🧑🏼	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeupe kiasi
-🧑🏽‍❤‍🧑🏾	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeusi kiasi
-🧑🏽‍❤‍🧑🏿	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeusi
-🧑🏽‍⚕	mhudumu wa afya ngozi ya kahawia
-🧑🏽‍⚖	hakimu ngozi ya kahawia
-🧑🏽‍🌾	mkulima ngozi ya kahawia
-🧑🏽‍🍳	mpishi ngozi ya kahawia
-🧑🏽‍🍼	mtu anamyelisha mtoto ngozi ya kahawia
-🧑🏽‍🎄	kichimbakazi yeyote ngozi ya kahawia
-🧑🏽‍🎓	mwanafunzi ngozi ya kahawia
-🧑🏽‍🎤	mwimbaji ngozi ya kahawia
-🧑🏽‍🎨	mchoraji ngozi ya kahawia
-🧑🏽‍🏫	mwalimu ngozi ya kahawia
-🧑🏽‍🏭	mfanyakazi wa kiwanda ngozi ya kahawia
-🧑🏽‍🐰‍🧑🏻	watu wanaosherehekea ngozi ya kahawia na ngozi nyeupe
-🧑🏽‍🐰‍🧑🏼	watu wanaosherehekea ngozi ya kahawia na ngozi nyeupe kiasi
-🧑🏽‍🐰‍🧑🏾	watu wanaosherehekea ngozi ya kahawia na ngozi nyeusi kiasi
-🧑🏽‍🐰‍🧑🏿	watu wanaosherehekea ngozi ya kahawia na ngozi nyeusi
-🧑🏽‍💻	mwanateknolojia ngozi ya kahawia
-🧑🏽‍💼	mfanyakazi wa ofisi ngozi ya kahawia
-🧑🏽‍🔧	makanika ngozi ya kahawia
-🧑🏽‍🔬	mwanasayansi ngozi ya kahawia
-🧑🏽‍🚀	mwanaanga ngozi ya kahawia
-🧑🏽‍🚒	mzimamoto ngozi ya kahawia
-🧑🏽‍🤝‍🧑🏻	watu walioshikana mikono ngozi ya kahawia na ngozi nyeupe
-🧑🏽‍🤝‍🧑🏼	watu walioshikana mikono ngozi ya kahawia na ngozi nyeupe kiasi
-🧑🏽‍🤝‍🧑🏽	watu walioshikana mikono ngozi ya kahawia
-🧑🏽‍🤝‍🧑🏾	watu walioshikana mikono ngozi ya kahawia na ngozi nyeusi kiasi
-🧑🏽‍🤝‍🧑🏿	watu walioshikana mikono ngozi ya kahawia na ngozi nyeusi
-🧑🏽‍🦯	mtu anayetembea kwa mkongojo ngozi ya kahawia
-🧑🏽‍🦯‍➡	mtu anayetembea kwa mkongojo ngozi ya kahawia na inayoangalia kulia
-🧑🏽‍🦰	mtu mzima ngozi ya kahawia na nywele nyekundu
-🧑🏽‍🦱	mtu mzima ngozi ya kahawia na nywele yenye mawimbi
-🧑🏽‍🦲	mtu mzima ngozi ya kahawia na upara
-🧑🏽‍🦳	mtu mzima ngozi ya kahawia na nywele nyeupe
-🧑🏽‍🦼	mtu aliyeketia kiti cha magurudumu ngozi ya kahawia
-🧑🏽‍🦼‍➡	mtu aliyeketia kiti cha magurudumu ngozi ya kahawia na inayoangalia kulia
-🧑🏽‍🦽	mtu anayejiendesha kwa kiti cha magurudumu ngozi ya kahawia
-🧑🏽‍🦽‍➡	mtu anayejiendesha kwa kiti cha magurudumu ngozi ya kahawia na inayoangalia kulia
-🧑🏽‍🩰	mcheza bale ngozi ya kahawia
-🧑🏽‍🫯‍🧑🏻	wanandondi ngozi ya kahawia na ngozi nyeupe
-🧑🏽‍🫯‍🧑🏼	wanandondi ngozi ya kahawia na ngozi nyeupe kiasi
-🧑🏽‍🫯‍🧑🏾	wanandondi ngozi ya kahawia na ngozi nyeusi kiasi
-🧑🏽‍🫯‍🧑🏿	wanandondi ngozi ya kahawia na ngozi nyeusi
+🧑🏽✈	rubani ngozi ya kahawia
+🧑🏽❤💋🧑🏻	busu mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeupe
+🧑🏽❤💋🧑🏼	busu mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeupe kiasi
+🧑🏽❤💋🧑🏾	busu mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeusi kiasi
+🧑🏽❤💋🧑🏿	busu mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeusi
+🧑🏽❤🧑🏻	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeupe
+🧑🏽❤🧑🏼	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeupe kiasi
+🧑🏽❤🧑🏾	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeusi kiasi
+🧑🏽❤🧑🏿	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi ya kahawia na ngozi nyeusi
+🧑🏽⚕	mhudumu wa afya ngozi ya kahawia
+🧑🏽⚖	hakimu ngozi ya kahawia
+🧑🏽🌾	mkulima ngozi ya kahawia
+🧑🏽🍳	mpishi ngozi ya kahawia
+🧑🏽🍼	mtu anamyelisha mtoto ngozi ya kahawia
+🧑🏽🎄	kichimbakazi yeyote ngozi ya kahawia
+🧑🏽🎓	mwanafunzi ngozi ya kahawia
+🧑🏽🎤	mwimbaji ngozi ya kahawia
+🧑🏽🎨	mchoraji ngozi ya kahawia
+🧑🏽🏫	mwalimu ngozi ya kahawia
+🧑🏽🏭	mfanyakazi wa kiwanda ngozi ya kahawia
+🧑🏽🐰🧑🏻	watu wanaosherehekea ngozi ya kahawia na ngozi nyeupe
+🧑🏽🐰🧑🏼	watu wanaosherehekea ngozi ya kahawia na ngozi nyeupe kiasi
+🧑🏽🐰🧑🏾	watu wanaosherehekea ngozi ya kahawia na ngozi nyeusi kiasi
+🧑🏽🐰🧑🏿	watu wanaosherehekea ngozi ya kahawia na ngozi nyeusi
+🧑🏽💻	mwanateknolojia ngozi ya kahawia
+🧑🏽💼	mfanyakazi wa ofisi ngozi ya kahawia
+🧑🏽🔧	makanika ngozi ya kahawia
+🧑🏽🔬	mwanasayansi ngozi ya kahawia
+🧑🏽🚀	mwanaanga ngozi ya kahawia
+🧑🏽🚒	mzimamoto ngozi ya kahawia
+🧑🏽🤝🧑🏻	watu walioshikana mikono ngozi ya kahawia na ngozi nyeupe
+🧑🏽🤝🧑🏼	watu walioshikana mikono ngozi ya kahawia na ngozi nyeupe kiasi
+🧑🏽🤝🧑🏽	watu walioshikana mikono ngozi ya kahawia
+🧑🏽🤝🧑🏾	watu walioshikana mikono ngozi ya kahawia na ngozi nyeusi kiasi
+🧑🏽🤝🧑🏿	watu walioshikana mikono ngozi ya kahawia na ngozi nyeusi
+🧑🏽🦯	mtu anayetembea kwa mkongojo ngozi ya kahawia
+🧑🏽🦯➡	mtu anayetembea kwa mkongojo ngozi ya kahawia na inayoangalia kulia
+🧑🏽🦰	mtu mzima ngozi ya kahawia na nywele nyekundu
+🧑🏽🦱	mtu mzima ngozi ya kahawia na nywele yenye mawimbi
+🧑🏽🦲	mtu mzima ngozi ya kahawia na upara
+🧑🏽🦳	mtu mzima ngozi ya kahawia na nywele nyeupe
+🧑🏽🦼	mtu aliyeketia kiti cha magurudumu ngozi ya kahawia
+🧑🏽🦼➡	mtu aliyeketia kiti cha magurudumu ngozi ya kahawia na inayoangalia kulia
+🧑🏽🦽	mtu anayejiendesha kwa kiti cha magurudumu ngozi ya kahawia
+🧑🏽🦽➡	mtu anayejiendesha kwa kiti cha magurudumu ngozi ya kahawia na inayoangalia kulia
+🧑🏽🩰	mcheza bale ngozi ya kahawia
+🧑🏽🫯🧑🏻	wanandondi ngozi ya kahawia na ngozi nyeupe
+🧑🏽🫯🧑🏼	wanandondi ngozi ya kahawia na ngozi nyeupe kiasi
+🧑🏽🫯🧑🏾	wanandondi ngozi ya kahawia na ngozi nyeusi kiasi
+🧑🏽🫯🧑🏿	wanandondi ngozi ya kahawia na ngozi nyeusi
 🧑🏾	mtu mzima ngozi nyeusi kiasi
-🧑🏾‍✈	rubani ngozi nyeusi kiasi
-🧑🏾‍❤‍💋‍🧑🏻	busu mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi nyeupe
-🧑🏾‍❤‍💋‍🧑🏼	busu mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi nyeupe kiasi
-🧑🏾‍❤‍💋‍🧑🏽	busu mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi ya kahawia
-🧑🏾‍❤‍💋‍🧑🏿	busu mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi nyeusi
-🧑🏾‍❤‍🧑🏻	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi nyeupe
-🧑🏾‍❤‍🧑🏼	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi nyeupe kiasi
-🧑🏾‍❤‍🧑🏽	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi ya kahawia
-🧑🏾‍❤‍🧑🏿	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi nyeusi
-🧑🏾‍⚕	mhudumu wa afya ngozi nyeusi kiasi
-🧑🏾‍⚖	hakimu ngozi nyeusi kiasi
-🧑🏾‍🌾	mkulima ngozi nyeusi kiasi
-🧑🏾‍🍳	mpishi ngozi nyeusi kiasi
-🧑🏾‍🍼	mtu anamyelisha mtoto ngozi nyeusi kiasi
-🧑🏾‍🎄	kichimbakazi yeyote ngozi nyeusi kiasi
-🧑🏾‍🎓	mwanafunzi ngozi nyeusi kiasi
-🧑🏾‍🎤	mwimbaji ngozi nyeusi kiasi
-🧑🏾‍🎨	mchoraji ngozi nyeusi kiasi
-🧑🏾‍🏫	mwalimu ngozi nyeusi kiasi
-🧑🏾‍🏭	mfanyakazi wa kiwanda ngozi nyeusi kiasi
-🧑🏾‍🐰‍🧑🏻	watu wanaosherehekea ngozi nyeusi kiasi na ngozi nyeupe
-🧑🏾‍🐰‍🧑🏼	watu wanaosherehekea ngozi nyeusi kiasi na ngozi nyeupe kiasi
-🧑🏾‍🐰‍🧑🏽	watu wanaosherehekea ngozi nyeusi kiasi na ngozi ya kahawia
-🧑🏾‍🐰‍🧑🏿	watu wanaosherehekea ngozi nyeusi kiasi na ngozi nyeusi
-🧑🏾‍💻	mwanateknolojia ngozi nyeusi kiasi
-🧑🏾‍💼	mfanyakazi wa ofisi ngozi nyeusi kiasi
-🧑🏾‍🔧	makanika ngozi nyeusi kiasi
-🧑🏾‍🔬	mwanasayansi ngozi nyeusi kiasi
-🧑🏾‍🚀	mwanaanga ngozi nyeusi kiasi
-🧑🏾‍🚒	mzimamoto ngozi nyeusi kiasi
-🧑🏾‍🤝‍🧑🏻	watu walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe
-🧑🏾‍🤝‍🧑🏼	watu walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe kiasi
-🧑🏾‍🤝‍🧑🏽	watu walioshikana mikono ngozi nyeusi kiasi na ngozi ya kahawia
-🧑🏾‍🤝‍🧑🏾	watu walioshikana mikono ngozi nyeusi kiasi
-🧑🏾‍🤝‍🧑🏿	watu walioshikana mikono ngozi nyeusi kiasi na ngozi nyeusi
-🧑🏾‍🦯	mtu anayetembea kwa mkongojo ngozi nyeusi kiasi
-🧑🏾‍🦯‍➡	mtu anayetembea kwa mkongojo ngozi nyeusi kiasi na inayoangalia kulia
-🧑🏾‍🦰	mtu mzima ngozi nyeusi kiasi na nywele nyekundu
-🧑🏾‍🦱	mtu mzima ngozi nyeusi kiasi na nywele yenye mawimbi
-🧑🏾‍🦲	mtu mzima ngozi nyeusi kiasi na upara
-🧑🏾‍🦳	mtu mzima ngozi nyeusi kiasi na nywele nyeupe
-🧑🏾‍🦼	mtu aliyeketia kiti cha magurudumu ngozi nyeusi kiasi
-🧑🏾‍🦼‍➡	mtu aliyeketia kiti cha magurudumu ngozi nyeusi kiasi na inayoangalia kulia
-🧑🏾‍🦽	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeusi kiasi
-🧑🏾‍🦽‍➡	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeusi kiasi na inayoangalia kulia
-🧑🏾‍🩰	mcheza bale ngozi nyeusi kiasi
-🧑🏾‍🫯‍🧑🏻	wanandondi ngozi nyeusi kiasi na ngozi nyeupe
-🧑🏾‍🫯‍🧑🏼	wanandondi ngozi nyeusi kiasi na ngozi nyeupe kiasi
-🧑🏾‍🫯‍🧑🏽	wanandondi ngozi nyeusi kiasi na ngozi ya kahawia
-🧑🏾‍🫯‍🧑🏿	wanandondi ngozi nyeusi kiasi na ngozi nyeusi
+🧑🏾✈	rubani ngozi nyeusi kiasi
+🧑🏾❤💋🧑🏻	busu mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi nyeupe
+🧑🏾❤💋🧑🏼	busu mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi nyeupe kiasi
+🧑🏾❤💋🧑🏽	busu mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi ya kahawia
+🧑🏾❤💋🧑🏿	busu mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi nyeusi
+🧑🏾❤🧑🏻	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi nyeupe
+🧑🏾❤🧑🏼	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi nyeupe kiasi
+🧑🏾❤🧑🏽	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi ya kahawia
+🧑🏾❤🧑🏿	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi kiasi na ngozi nyeusi
+🧑🏾⚕	mhudumu wa afya ngozi nyeusi kiasi
+🧑🏾⚖	hakimu ngozi nyeusi kiasi
+🧑🏾🌾	mkulima ngozi nyeusi kiasi
+🧑🏾🍳	mpishi ngozi nyeusi kiasi
+🧑🏾🍼	mtu anamyelisha mtoto ngozi nyeusi kiasi
+🧑🏾🎄	kichimbakazi yeyote ngozi nyeusi kiasi
+🧑🏾🎓	mwanafunzi ngozi nyeusi kiasi
+🧑🏾🎤	mwimbaji ngozi nyeusi kiasi
+🧑🏾🎨	mchoraji ngozi nyeusi kiasi
+🧑🏾🏫	mwalimu ngozi nyeusi kiasi
+🧑🏾🏭	mfanyakazi wa kiwanda ngozi nyeusi kiasi
+🧑🏾🐰🧑🏻	watu wanaosherehekea ngozi nyeusi kiasi na ngozi nyeupe
+🧑🏾🐰🧑🏼	watu wanaosherehekea ngozi nyeusi kiasi na ngozi nyeupe kiasi
+🧑🏾🐰🧑🏽	watu wanaosherehekea ngozi nyeusi kiasi na ngozi ya kahawia
+🧑🏾🐰🧑🏿	watu wanaosherehekea ngozi nyeusi kiasi na ngozi nyeusi
+🧑🏾💻	mwanateknolojia ngozi nyeusi kiasi
+🧑🏾💼	mfanyakazi wa ofisi ngozi nyeusi kiasi
+🧑🏾🔧	makanika ngozi nyeusi kiasi
+🧑🏾🔬	mwanasayansi ngozi nyeusi kiasi
+🧑🏾🚀	mwanaanga ngozi nyeusi kiasi
+🧑🏾🚒	mzimamoto ngozi nyeusi kiasi
+🧑🏾🤝🧑🏻	watu walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe
+🧑🏾🤝🧑🏼	watu walioshikana mikono ngozi nyeusi kiasi na ngozi nyeupe kiasi
+🧑🏾🤝🧑🏽	watu walioshikana mikono ngozi nyeusi kiasi na ngozi ya kahawia
+🧑🏾🤝🧑🏾	watu walioshikana mikono ngozi nyeusi kiasi
+🧑🏾🤝🧑🏿	watu walioshikana mikono ngozi nyeusi kiasi na ngozi nyeusi
+🧑🏾🦯	mtu anayetembea kwa mkongojo ngozi nyeusi kiasi
+🧑🏾🦯➡	mtu anayetembea kwa mkongojo ngozi nyeusi kiasi na inayoangalia kulia
+🧑🏾🦰	mtu mzima ngozi nyeusi kiasi na nywele nyekundu
+🧑🏾🦱	mtu mzima ngozi nyeusi kiasi na nywele yenye mawimbi
+🧑🏾🦲	mtu mzima ngozi nyeusi kiasi na upara
+🧑🏾🦳	mtu mzima ngozi nyeusi kiasi na nywele nyeupe
+🧑🏾🦼	mtu aliyeketia kiti cha magurudumu ngozi nyeusi kiasi
+🧑🏾🦼➡	mtu aliyeketia kiti cha magurudumu ngozi nyeusi kiasi na inayoangalia kulia
+🧑🏾🦽	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeusi kiasi
+🧑🏾🦽➡	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeusi kiasi na inayoangalia kulia
+🧑🏾🩰	mcheza bale ngozi nyeusi kiasi
+🧑🏾🫯🧑🏻	wanandondi ngozi nyeusi kiasi na ngozi nyeupe
+🧑🏾🫯🧑🏼	wanandondi ngozi nyeusi kiasi na ngozi nyeupe kiasi
+🧑🏾🫯🧑🏽	wanandondi ngozi nyeusi kiasi na ngozi ya kahawia
+🧑🏾🫯🧑🏿	wanandondi ngozi nyeusi kiasi na ngozi nyeusi
 🧑🏿	mtu mzima ngozi nyeusi
-🧑🏿‍✈	rubani ngozi nyeusi
-🧑🏿‍❤‍💋‍🧑🏻	busu mtu mzima mtu mzima ngozi nyeusi na ngozi nyeupe
-🧑🏿‍❤‍💋‍🧑🏼	busu mtu mzima mtu mzima ngozi nyeusi na ngozi nyeupe kiasi
-🧑🏿‍❤‍💋‍🧑🏽	busu mtu mzima mtu mzima ngozi nyeusi na ngozi ya kahawia
-🧑🏿‍❤‍💋‍🧑🏾	busu mtu mzima mtu mzima ngozi nyeusi na ngozi nyeusi kiasi
-🧑🏿‍❤‍🧑🏻	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi na ngozi nyeupe
-🧑🏿‍❤‍🧑🏼	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi na ngozi nyeupe kiasi
-🧑🏿‍❤‍🧑🏽	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi na ngozi ya kahawia
-🧑🏿‍❤‍🧑🏾	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi na ngozi nyeusi kiasi
-🧑🏿‍⚕	mhudumu wa afya ngozi nyeusi
-🧑🏿‍⚖	hakimu ngozi nyeusi
-🧑🏿‍🌾	mkulima ngozi nyeusi
-🧑🏿‍🍳	mpishi ngozi nyeusi
-🧑🏿‍🍼	mtu anamyelisha mtoto ngozi nyeusi
-🧑🏿‍🎄	kichimbakazi yeyote ngozi nyeusi
-🧑🏿‍🎓	mwanafunzi ngozi nyeusi
-🧑🏿‍🎤	mwimbaji ngozi nyeusi
-🧑🏿‍🎨	mchoraji ngozi nyeusi
-🧑🏿‍🏫	mwalimu ngozi nyeusi
-🧑🏿‍🏭	mfanyakazi wa kiwanda ngozi nyeusi
-🧑🏿‍🐰‍🧑🏻	watu wanaosherehekea ngozi nyeusi na ngozi nyeupe
-🧑🏿‍🐰‍🧑🏼	watu wanaosherehekea ngozi nyeusi na ngozi nyeupe kiasi
-🧑🏿‍🐰‍🧑🏽	watu wanaosherehekea ngozi nyeusi na ngozi ya kahawia
-🧑🏿‍🐰‍🧑🏾	watu wanaosherehekea ngozi nyeusi na ngozi nyeusi kiasi
-🧑🏿‍💻	mwanateknolojia ngozi nyeusi
-🧑🏿‍💼	mfanyakazi wa ofisi ngozi nyeusi
-🧑🏿‍🔧	makanika ngozi nyeusi
-🧑🏿‍🔬	mwanasayansi ngozi nyeusi
-🧑🏿‍🚀	mwanaanga ngozi nyeusi
-🧑🏿‍🚒	mzimamoto ngozi nyeusi
-🧑🏿‍🤝‍🧑🏻	watu walioshikana mikono ngozi nyeusi na ngozi nyeupe
-🧑🏿‍🤝‍🧑🏼	watu walioshikana mikono ngozi nyeusi na ngozi nyeupe kiasi
-🧑🏿‍🤝‍🧑🏽	watu walioshikana mikono ngozi nyeusi na ngozi ya kahawia
-🧑🏿‍🤝‍🧑🏾	watu walioshikana mikono ngozi nyeusi na ngozi nyeusi kiasi
-🧑🏿‍🤝‍🧑🏿	watu walioshikana mikono ngozi nyeusi
-🧑🏿‍🦯	mtu anayetembea kwa mkongojo ngozi nyeusi
-🧑🏿‍🦯‍➡	mtu anayetembea kwa mkongojo ngozi nyeusi na inayoangalia kulia
-🧑🏿‍🦰	mtu mzima ngozi nyeusi na nywele nyekundu
-🧑🏿‍🦱	mtu mzima ngozi nyeusi na nywele yenye mawimbi
-🧑🏿‍🦲	mtu mzima ngozi nyeusi na upara
-🧑🏿‍🦳	mtu mzima ngozi nyeusi na nywele nyeupe
-🧑🏿‍🦼	mtu aliyeketia kiti cha magurudumu ngozi nyeusi
-🧑🏿‍🦼‍➡	mtu aliyeketia kiti cha magurudumu ngozi nyeusi na inayoangalia kulia
-🧑🏿‍🦽	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeusi
-🧑🏿‍🦽‍➡	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeusi na inayoangalia kulia
-🧑🏿‍🩰	mcheza bale ngozi nyeusi
-🧑🏿‍🫯‍🧑🏻	wanandondi ngozi nyeusi na ngozi nyeupe
-🧑🏿‍🫯‍🧑🏼	wanandondi ngozi nyeusi na ngozi nyeupe kiasi
-🧑🏿‍🫯‍🧑🏽	wanandondi ngozi nyeusi na ngozi ya kahawia
-🧑🏿‍🫯‍🧑🏾	wanandondi ngozi nyeusi na ngozi nyeusi kiasi
-🧑‍💻	mwanateknolojia
-🧑‍💼	mfanyakazi wa ofisi
-🧑‍🔧	makanika
-🧑‍🔬	mwanasayansi
-🧑‍🚀	mwanaanga
-🧑‍🚒	mzimamoto
-🧑‍🤝‍🧑	watu walioshikana mikono
-🧑‍🦯	mtu anayetembea kwa mkongojo
-🧑‍🦯‍➡	mtu anayetembea kwa mkongojo inayoangalia kulia
-🧑‍🦰	mtu mzima nywele nyekundu
-🧑‍🦱	mtu mzima nywele yenye mawimbi
-🧑‍🦲	mtu mzima upara
-🧑‍🦳	mtu mzima nywele nyeupe
-🧑‍🦼	mtu aliyeketia kiti cha magurudumu
-🧑‍🦼‍➡	mtu aliyeketia kiti cha magurudumu inayoangalia kulia
-🧑‍🦽	mtu anayejiendesha kwa kiti cha magurudumu
-🧑‍🦽‍➡	mtu anayejiendesha kwa kiti cha magurudumu inayoangalia kulia
-🧑‍🧑‍🧒	familia mtu mzima mtu mzima mtoto
-🧑‍🧑‍🧒‍🧒	familia mtu mzima mtu mzima mtoto mtoto
-🧑‍🧒	familia mtu mzima mtoto
-🧑‍🧒‍🧒	familia mtu mzima mtoto mtoto
-🧑‍🩰	mcheza bale
+🧑🏿✈	rubani ngozi nyeusi
+🧑🏿❤💋🧑🏻	busu mtu mzima mtu mzima ngozi nyeusi na ngozi nyeupe
+🧑🏿❤💋🧑🏼	busu mtu mzima mtu mzima ngozi nyeusi na ngozi nyeupe kiasi
+🧑🏿❤💋🧑🏽	busu mtu mzima mtu mzima ngozi nyeusi na ngozi ya kahawia
+🧑🏿❤💋🧑🏾	busu mtu mzima mtu mzima ngozi nyeusi na ngozi nyeusi kiasi
+🧑🏿❤🧑🏻	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi na ngozi nyeupe
+🧑🏿❤🧑🏼	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi na ngozi nyeupe kiasi
+🧑🏿❤🧑🏽	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi na ngozi ya kahawia
+🧑🏿❤🧑🏾	mume na mke na ishara ya moyo mtu mzima mtu mzima ngozi nyeusi na ngozi nyeusi kiasi
+🧑🏿⚕	mhudumu wa afya ngozi nyeusi
+🧑🏿⚖	hakimu ngozi nyeusi
+🧑🏿🌾	mkulima ngozi nyeusi
+🧑🏿🍳	mpishi ngozi nyeusi
+🧑🏿🍼	mtu anamyelisha mtoto ngozi nyeusi
+🧑🏿🎄	kichimbakazi yeyote ngozi nyeusi
+🧑🏿🎓	mwanafunzi ngozi nyeusi
+🧑🏿🎤	mwimbaji ngozi nyeusi
+🧑🏿🎨	mchoraji ngozi nyeusi
+🧑🏿🏫	mwalimu ngozi nyeusi
+🧑🏿🏭	mfanyakazi wa kiwanda ngozi nyeusi
+🧑🏿🐰🧑🏻	watu wanaosherehekea ngozi nyeusi na ngozi nyeupe
+🧑🏿🐰🧑🏼	watu wanaosherehekea ngozi nyeusi na ngozi nyeupe kiasi
+🧑🏿🐰🧑🏽	watu wanaosherehekea ngozi nyeusi na ngozi ya kahawia
+🧑🏿🐰🧑🏾	watu wanaosherehekea ngozi nyeusi na ngozi nyeusi kiasi
+🧑🏿💻	mwanateknolojia ngozi nyeusi
+🧑🏿💼	mfanyakazi wa ofisi ngozi nyeusi
+🧑🏿🔧	makanika ngozi nyeusi
+🧑🏿🔬	mwanasayansi ngozi nyeusi
+🧑🏿🚀	mwanaanga ngozi nyeusi
+🧑🏿🚒	mzimamoto ngozi nyeusi
+🧑🏿🤝🧑🏻	watu walioshikana mikono ngozi nyeusi na ngozi nyeupe
+🧑🏿🤝🧑🏼	watu walioshikana mikono ngozi nyeusi na ngozi nyeupe kiasi
+🧑🏿🤝🧑🏽	watu walioshikana mikono ngozi nyeusi na ngozi ya kahawia
+🧑🏿🤝🧑🏾	watu walioshikana mikono ngozi nyeusi na ngozi nyeusi kiasi
+🧑🏿🤝🧑🏿	watu walioshikana mikono ngozi nyeusi
+🧑🏿🦯	mtu anayetembea kwa mkongojo ngozi nyeusi
+🧑🏿🦯➡	mtu anayetembea kwa mkongojo ngozi nyeusi na inayoangalia kulia
+🧑🏿🦰	mtu mzima ngozi nyeusi na nywele nyekundu
+🧑🏿🦱	mtu mzima ngozi nyeusi na nywele yenye mawimbi
+🧑🏿🦲	mtu mzima ngozi nyeusi na upara
+🧑🏿🦳	mtu mzima ngozi nyeusi na nywele nyeupe
+🧑🏿🦼	mtu aliyeketia kiti cha magurudumu ngozi nyeusi
+🧑🏿🦼➡	mtu aliyeketia kiti cha magurudumu ngozi nyeusi na inayoangalia kulia
+🧑🏿🦽	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeusi
+🧑🏿🦽➡	mtu anayejiendesha kwa kiti cha magurudumu ngozi nyeusi na inayoangalia kulia
+🧑🏿🩰	mcheza bale ngozi nyeusi
+🧑🏿🫯🧑🏻	wanandondi ngozi nyeusi na ngozi nyeupe
+🧑🏿🫯🧑🏼	wanandondi ngozi nyeusi na ngozi nyeupe kiasi
+🧑🏿🫯🧑🏽	wanandondi ngozi nyeusi na ngozi ya kahawia
+🧑🏿🫯🧑🏾	wanandondi ngozi nyeusi na ngozi nyeusi kiasi
+🧑💻	mwanateknolojia
+🧑💼	mfanyakazi wa ofisi
+🧑🔧	makanika
+🧑🔬	mwanasayansi
+🧑🚀	mwanaanga
+🧑🚒	mzimamoto
+🧑🤝🧑	watu walioshikana mikono
+🧑🦯	mtu anayetembea kwa mkongojo
+🧑🦯➡	mtu anayetembea kwa mkongojo inayoangalia kulia
+🧑🦰	mtu mzima nywele nyekundu
+🧑🦱	mtu mzima nywele yenye mawimbi
+🧑🦲	mtu mzima upara
+🧑🦳	mtu mzima nywele nyeupe
+🧑🦼	mtu aliyeketia kiti cha magurudumu
+🧑🦼➡	mtu aliyeketia kiti cha magurudumu inayoangalia kulia
+🧑🦽	mtu anayejiendesha kwa kiti cha magurudumu
+🧑🦽➡	mtu anayejiendesha kwa kiti cha magurudumu inayoangalia kulia
+🧑🧑🧒	familia mtu mzima mtu mzima mtoto
+🧑🧑🧒🧒	familia mtu mzima mtu mzima mtoto mtoto
+🧑🧒	familia mtu mzima mtoto
+🧑🧒🧒	familia mtu mzima mtoto mtoto
+🧑🩰	mcheza bale
 🧒	kijana
 🧒🏻	kijana ngozi nyeupe
 🧒🏼	kijana ngozi nyeupe kiasi
@@ -3803,23 +3804,23 @@ $textwords
 🧓🏾	mzee ngozi nyeusi kiasi
 🧓🏿	mzee ngozi nyeusi
 🧔	mtu mwenye ndevu
-🧔‍♀	mwanamke ndevu
-🧔‍♂	mwanamume ndevu
+🧔♀	mwanamke ndevu
+🧔♂	mwanamume ndevu
 🧔🏻	mtu mwenye ndevu ngozi nyeupe
-🧔🏻‍♀	mwanamke ngozi nyeupe na ndevu
-🧔🏻‍♂	mwanamume ngozi nyeupe na ndevu
+🧔🏻♀	mwanamke ngozi nyeupe na ndevu
+🧔🏻♂	mwanamume ngozi nyeupe na ndevu
 🧔🏼	mtu mwenye ndevu ngozi nyeupe kiasi
-🧔🏼‍♀	mwanamke ngozi nyeupe kiasi na ndevu
-🧔🏼‍♂	mwanamume ngozi nyeupe kiasi na ndevu
+🧔🏼♀	mwanamke ngozi nyeupe kiasi na ndevu
+🧔🏼♂	mwanamume ngozi nyeupe kiasi na ndevu
 🧔🏽	mtu mwenye ndevu ngozi ya kahawia
-🧔🏽‍♀	mwanamke ngozi ya kahawia na ndevu
-🧔🏽‍♂	mwanamume ngozi ya kahawia na ndevu
+🧔🏽♀	mwanamke ngozi ya kahawia na ndevu
+🧔🏽♂	mwanamume ngozi ya kahawia na ndevu
 🧔🏾	mtu mwenye ndevu ngozi nyeusi kiasi
-🧔🏾‍♀	mwanamke ngozi nyeusi kiasi na ndevu
-🧔🏾‍♂	mwanamume ngozi nyeusi kiasi na ndevu
+🧔🏾♀	mwanamke ngozi nyeusi kiasi na ndevu
+🧔🏾♂	mwanamume ngozi nyeusi kiasi na ndevu
 🧔🏿	mtu mwenye ndevu ngozi nyeusi
-🧔🏿‍♀	mwanamke ngozi nyeusi na ndevu
-🧔🏿‍♂	mwanamume ngozi nyeusi na ndevu
+🧔🏿♀	mwanamke ngozi nyeusi na ndevu
+🧔🏿♂	mwanamume ngozi nyeusi na ndevu
 🧕	mwanamke aliyejifunga kitambaa kichwani
 🧕🏻	mwanamke aliyejifunga kitambaa kichwani ngozi nyeupe
 🧕🏼	mwanamke aliyejifunga kitambaa kichwani ngozi nyeupe kiasi
@@ -3827,155 +3828,155 @@ $textwords
 🧕🏾	mwanamke aliyejifunga kitambaa kichwani ngozi nyeusi kiasi
 🧕🏿	mwanamke aliyejifunga kitambaa kichwani ngozi nyeusi
 🧖	mtu katika bafu la mvuke
-🧖‍♀	mwanamke katika bafu la mvuke
-🧖‍♂	mwanamume katika bafu la mvuke
+🧖♀	mwanamke katika bafu la mvuke
+🧖♂	mwanamume katika bafu la mvuke
 🧖🏻	mtu katika bafu la mvuke ngozi nyeupe
-🧖🏻‍♀	mwanamke katika bafu la mvuke ngozi nyeupe
-🧖🏻‍♂	mwanamume katika bafu la mvuke ngozi nyeupe
+🧖🏻♀	mwanamke katika bafu la mvuke ngozi nyeupe
+🧖🏻♂	mwanamume katika bafu la mvuke ngozi nyeupe
 🧖🏼	mtu katika bafu la mvuke ngozi nyeupe kiasi
-🧖🏼‍♀	mwanamke katika bafu la mvuke ngozi nyeupe kiasi
-🧖🏼‍♂	mwanamume katika bafu la mvuke ngozi nyeupe kiasi
+🧖🏼♀	mwanamke katika bafu la mvuke ngozi nyeupe kiasi
+🧖🏼♂	mwanamume katika bafu la mvuke ngozi nyeupe kiasi
 🧖🏽	mtu katika bafu la mvuke ngozi ya kahawia
-🧖🏽‍♀	mwanamke katika bafu la mvuke ngozi ya kahawia
-🧖🏽‍♂	mwanamume katika bafu la mvuke ngozi ya kahawia
+🧖🏽♀	mwanamke katika bafu la mvuke ngozi ya kahawia
+🧖🏽♂	mwanamume katika bafu la mvuke ngozi ya kahawia
 🧖🏾	mtu katika bafu la mvuke ngozi nyeusi kiasi
-🧖🏾‍♀	mwanamke katika bafu la mvuke ngozi nyeusi kiasi
-🧖🏾‍♂	mwanamume katika bafu la mvuke ngozi nyeusi kiasi
+🧖🏾♀	mwanamke katika bafu la mvuke ngozi nyeusi kiasi
+🧖🏾♂	mwanamume katika bafu la mvuke ngozi nyeusi kiasi
 🧖🏿	mtu katika bafu la mvuke ngozi nyeusi
-🧖🏿‍♀	mwanamke katika bafu la mvuke ngozi nyeusi
-🧖🏿‍♂	mwanamume katika bafu la mvuke ngozi nyeusi
+🧖🏿♀	mwanamke katika bafu la mvuke ngozi nyeusi
+🧖🏿♂	mwanamume katika bafu la mvuke ngozi nyeusi
 🧗	mtu anayekwea
-🧗‍♀	mwanamke anayekwea
-🧗‍♂	mwanamume anayekwea
+🧗♀	mwanamke anayekwea
+🧗♂	mwanamume anayekwea
 🧗🏻	mtu anayekwea ngozi nyeupe
-🧗🏻‍♀	mwanamke anayekwea ngozi nyeupe
-🧗🏻‍♂	mwanamume anayekwea ngozi nyeupe
+🧗🏻♀	mwanamke anayekwea ngozi nyeupe
+🧗🏻♂	mwanamume anayekwea ngozi nyeupe
 🧗🏼	mtu anayekwea ngozi nyeupe kiasi
-🧗🏼‍♀	mwanamke anayekwea ngozi nyeupe kiasi
-🧗🏼‍♂	mwanamume anayekwea ngozi nyeupe kiasi
+🧗🏼♀	mwanamke anayekwea ngozi nyeupe kiasi
+🧗🏼♂	mwanamume anayekwea ngozi nyeupe kiasi
 🧗🏽	mtu anayekwea ngozi ya kahawia
-🧗🏽‍♀	mwanamke anayekwea ngozi ya kahawia
-🧗🏽‍♂	mwanamume anayekwea ngozi ya kahawia
+🧗🏽♀	mwanamke anayekwea ngozi ya kahawia
+🧗🏽♂	mwanamume anayekwea ngozi ya kahawia
 🧗🏾	mtu anayekwea ngozi nyeusi kiasi
-🧗🏾‍♀	mwanamke anayekwea ngozi nyeusi kiasi
-🧗🏾‍♂	mwanamume anayekwea ngozi nyeusi kiasi
+🧗🏾♀	mwanamke anayekwea ngozi nyeusi kiasi
+🧗🏾♂	mwanamume anayekwea ngozi nyeusi kiasi
 🧗🏿	mtu anayekwea ngozi nyeusi
-🧗🏿‍♀	mwanamke anayekwea ngozi nyeusi
-🧗🏿‍♂	mwanamume anayekwea ngozi nyeusi
+🧗🏿♀	mwanamke anayekwea ngozi nyeusi
+🧗🏿♂	mwanamume anayekwea ngozi nyeusi
 🧘	mtu anayetaamali
-🧘‍♀	mwanamke anayetaamali
-🧘‍♂	mwanamume anayetaamali
+🧘♀	mwanamke anayetaamali
+🧘♂	mwanamume anayetaamali
 🧘🏻	mtu anayetaamali ngozi nyeupe
-🧘🏻‍♀	mwanamke anayetaamali ngozi nyeupe
-🧘🏻‍♂	mwanamume anayetaamali ngozi nyeupe
+🧘🏻♀	mwanamke anayetaamali ngozi nyeupe
+🧘🏻♂	mwanamume anayetaamali ngozi nyeupe
 🧘🏼	mtu anayetaamali ngozi nyeupe kiasi
-🧘🏼‍♀	mwanamke anayetaamali ngozi nyeupe kiasi
-🧘🏼‍♂	mwanamume anayetaamali ngozi nyeupe kiasi
+🧘🏼♀	mwanamke anayetaamali ngozi nyeupe kiasi
+🧘🏼♂	mwanamume anayetaamali ngozi nyeupe kiasi
 🧘🏽	mtu anayetaamali ngozi ya kahawia
-🧘🏽‍♀	mwanamke anayetaamali ngozi ya kahawia
-🧘🏽‍♂	mwanamume anayetaamali ngozi ya kahawia
+🧘🏽♀	mwanamke anayetaamali ngozi ya kahawia
+🧘🏽♂	mwanamume anayetaamali ngozi ya kahawia
 🧘🏾	mtu anayetaamali ngozi nyeusi kiasi
-🧘🏾‍♀	mwanamke anayetaamali ngozi nyeusi kiasi
-🧘🏾‍♂	mwanamume anayetaamali ngozi nyeusi kiasi
+🧘🏾♀	mwanamke anayetaamali ngozi nyeusi kiasi
+🧘🏾♂	mwanamume anayetaamali ngozi nyeusi kiasi
 🧘🏿	mtu anayetaamali ngozi nyeusi
-🧘🏿‍♀	mwanamke anayetaamali ngozi nyeusi
-🧘🏿‍♂	mwanamume anayetaamali ngozi nyeusi
+🧘🏿♀	mwanamke anayetaamali ngozi nyeusi
+🧘🏿♂	mwanamume anayetaamali ngozi nyeusi
 🧙	mlozi
-🧙‍♀	mlozi wa kike
-🧙‍♂	mchawi wa kiume
+🧙♀	mlozi wa kike
+🧙♂	mchawi wa kiume
 🧙🏻	mlozi ngozi nyeupe
-🧙🏻‍♀	mlozi wa kike ngozi nyeupe
-🧙🏻‍♂	mchawi wa kiume ngozi nyeupe
+🧙🏻♀	mlozi wa kike ngozi nyeupe
+🧙🏻♂	mchawi wa kiume ngozi nyeupe
 🧙🏼	mlozi ngozi nyeupe kiasi
-🧙🏼‍♀	mlozi wa kike ngozi nyeupe kiasi
-🧙🏼‍♂	mchawi wa kiume ngozi nyeupe kiasi
+🧙🏼♀	mlozi wa kike ngozi nyeupe kiasi
+🧙🏼♂	mchawi wa kiume ngozi nyeupe kiasi
 🧙🏽	mlozi ngozi ya kahawia
-🧙🏽‍♀	mlozi wa kike ngozi ya kahawia
-🧙🏽‍♂	mchawi wa kiume ngozi ya kahawia
+🧙🏽♀	mlozi wa kike ngozi ya kahawia
+🧙🏽♂	mchawi wa kiume ngozi ya kahawia
 🧙🏾	mlozi ngozi nyeusi kiasi
-🧙🏾‍♀	mlozi wa kike ngozi nyeusi kiasi
-🧙🏾‍♂	mchawi wa kiume ngozi nyeusi kiasi
+🧙🏾♀	mlozi wa kike ngozi nyeusi kiasi
+🧙🏾♂	mchawi wa kiume ngozi nyeusi kiasi
 🧙🏿	mlozi ngozi nyeusi
-🧙🏿‍♀	mlozi wa kike ngozi nyeusi
-🧙🏿‍♂	mchawi wa kiume ngozi nyeusi
+🧙🏿♀	mlozi wa kike ngozi nyeusi
+🧙🏿♂	mchawi wa kiume ngozi nyeusi
 🧚	kichimbakazi
-🧚‍♀	kichimbakazi wa kike
-🧚‍♂	kichimbakazi wa kiume
+🧚♀	kichimbakazi wa kike
+🧚♂	kichimbakazi wa kiume
 🧚🏻	kichimbakazi ngozi nyeupe
-🧚🏻‍♀	kichimbakazi wa kike ngozi nyeupe
-🧚🏻‍♂	kichimbakazi wa kiume ngozi nyeupe
+🧚🏻♀	kichimbakazi wa kike ngozi nyeupe
+🧚🏻♂	kichimbakazi wa kiume ngozi nyeupe
 🧚🏼	kichimbakazi ngozi nyeupe kiasi
-🧚🏼‍♀	kichimbakazi wa kike ngozi nyeupe kiasi
-🧚🏼‍♂	kichimbakazi wa kiume ngozi nyeupe kiasi
+🧚🏼♀	kichimbakazi wa kike ngozi nyeupe kiasi
+🧚🏼♂	kichimbakazi wa kiume ngozi nyeupe kiasi
 🧚🏽	kichimbakazi ngozi ya kahawia
-🧚🏽‍♀	kichimbakazi wa kike ngozi ya kahawia
-🧚🏽‍♂	kichimbakazi wa kiume ngozi ya kahawia
+🧚🏽♀	kichimbakazi wa kike ngozi ya kahawia
+🧚🏽♂	kichimbakazi wa kiume ngozi ya kahawia
 🧚🏾	kichimbakazi ngozi nyeusi kiasi
-🧚🏾‍♀	kichimbakazi wa kike ngozi nyeusi kiasi
-🧚🏾‍♂	kichimbakazi wa kiume ngozi nyeusi kiasi
+🧚🏾♀	kichimbakazi wa kike ngozi nyeusi kiasi
+🧚🏾♂	kichimbakazi wa kiume ngozi nyeusi kiasi
 🧚🏿	kichimbakazi ngozi nyeusi
-🧚🏿‍♀	kichimbakazi wa kike ngozi nyeusi
-🧚🏿‍♂	kichimbakazi wa kiume ngozi nyeusi
+🧚🏿♀	kichimbakazi wa kike ngozi nyeusi
+🧚🏿♂	kichimbakazi wa kiume ngozi nyeusi
 🧛	mnyonya damu
-🧛‍♀	mnyonya damu wa kike
-🧛‍♂	mnyonya damu wa kiume
+🧛♀	mnyonya damu wa kike
+🧛♂	mnyonya damu wa kiume
 🧛🏻	mnyonya damu ngozi nyeupe
-🧛🏻‍♀	mnyonya damu wa kike ngozi nyeupe
-🧛🏻‍♂	mnyonya damu wa kiume ngozi nyeupe
+🧛🏻♀	mnyonya damu wa kike ngozi nyeupe
+🧛🏻♂	mnyonya damu wa kiume ngozi nyeupe
 🧛🏼	mnyonya damu ngozi nyeupe kiasi
-🧛🏼‍♀	mnyonya damu wa kike ngozi nyeupe kiasi
-🧛🏼‍♂	mnyonya damu wa kiume ngozi nyeupe kiasi
+🧛🏼♀	mnyonya damu wa kike ngozi nyeupe kiasi
+🧛🏼♂	mnyonya damu wa kiume ngozi nyeupe kiasi
 🧛🏽	mnyonya damu ngozi ya kahawia
-🧛🏽‍♀	mnyonya damu wa kike ngozi ya kahawia
-🧛🏽‍♂	mnyonya damu wa kiume ngozi ya kahawia
+🧛🏽♀	mnyonya damu wa kike ngozi ya kahawia
+🧛🏽♂	mnyonya damu wa kiume ngozi ya kahawia
 🧛🏾	mnyonya damu ngozi nyeusi kiasi
-🧛🏾‍♀	mnyonya damu wa kike ngozi nyeusi kiasi
-🧛🏾‍♂	mnyonya damu wa kiume ngozi nyeusi kiasi
+🧛🏾♀	mnyonya damu wa kike ngozi nyeusi kiasi
+🧛🏾♂	mnyonya damu wa kiume ngozi nyeusi kiasi
 🧛🏿	mnyonya damu ngozi nyeusi
-🧛🏿‍♀	mnyonya damu wa kike ngozi nyeusi
-🧛🏿‍♂	mnyonya damu wa kiume ngozi nyeusi
+🧛🏿♀	mnyonya damu wa kike ngozi nyeusi
+🧛🏿♂	mnyonya damu wa kiume ngozi nyeusi
 🧜	nguva mtu
-🧜‍♀	nguva
-🧜‍♂	nguva dume
+🧜♀	nguva
+🧜♂	nguva dume
 🧜🏻	nguva mtu ngozi nyeupe
-🧜🏻‍♀	nguva ngozi nyeupe
-🧜🏻‍♂	nguva dume ngozi nyeupe
+🧜🏻♀	nguva ngozi nyeupe
+🧜🏻♂	nguva dume ngozi nyeupe
 🧜🏼	nguva mtu ngozi nyeupe kiasi
-🧜🏼‍♀	nguva ngozi nyeupe kiasi
-🧜🏼‍♂	nguva dume ngozi nyeupe kiasi
+🧜🏼♀	nguva ngozi nyeupe kiasi
+🧜🏼♂	nguva dume ngozi nyeupe kiasi
 🧜🏽	nguva mtu ngozi ya kahawia
-🧜🏽‍♀	nguva ngozi ya kahawia
-🧜🏽‍♂	nguva dume ngozi ya kahawia
+🧜🏽♀	nguva ngozi ya kahawia
+🧜🏽♂	nguva dume ngozi ya kahawia
 🧜🏾	nguva mtu ngozi nyeusi kiasi
-🧜🏾‍♀	nguva ngozi nyeusi kiasi
-🧜🏾‍♂	nguva dume ngozi nyeusi kiasi
+🧜🏾♀	nguva ngozi nyeusi kiasi
+🧜🏾♂	nguva dume ngozi nyeusi kiasi
 🧜🏿	nguva mtu ngozi nyeusi
-🧜🏿‍♀	nguva ngozi nyeusi
-🧜🏿‍♂	nguva dume ngozi nyeusi
+🧜🏿♀	nguva ngozi nyeusi
+🧜🏿♂	nguva dume ngozi nyeusi
 🧝	kibwengo
-🧝‍♀	kibwengo cha kike
-🧝‍♂	kibwengo dume
+🧝♀	kibwengo cha kike
+🧝♂	kibwengo dume
 🧝🏻	kibwengo ngozi nyeupe
-🧝🏻‍♀	kibwengo cha kike ngozi nyeupe
-🧝🏻‍♂	kibwengo dume ngozi nyeupe
+🧝🏻♀	kibwengo cha kike ngozi nyeupe
+🧝🏻♂	kibwengo dume ngozi nyeupe
 🧝🏼	kibwengo ngozi nyeupe kiasi
-🧝🏼‍♀	kibwengo cha kike ngozi nyeupe kiasi
-🧝🏼‍♂	kibwengo dume ngozi nyeupe kiasi
+🧝🏼♀	kibwengo cha kike ngozi nyeupe kiasi
+🧝🏼♂	kibwengo dume ngozi nyeupe kiasi
 🧝🏽	kibwengo ngozi ya kahawia
-🧝🏽‍♀	kibwengo cha kike ngozi ya kahawia
-🧝🏽‍♂	kibwengo dume ngozi ya kahawia
+🧝🏽♀	kibwengo cha kike ngozi ya kahawia
+🧝🏽♂	kibwengo dume ngozi ya kahawia
 🧝🏾	kibwengo ngozi nyeusi kiasi
-🧝🏾‍♀	kibwengo cha kike ngozi nyeusi kiasi
-🧝🏾‍♂	kibwengo dume ngozi nyeusi kiasi
+🧝🏾♀	kibwengo cha kike ngozi nyeusi kiasi
+🧝🏾♂	kibwengo dume ngozi nyeusi kiasi
 🧝🏿	kibwengo ngozi nyeusi
-🧝🏿‍♀	kibwengo cha kike ngozi nyeusi
-🧝🏿‍♂	kibwengo dume ngozi nyeusi
+🧝🏿♀	kibwengo cha kike ngozi nyeusi
+🧝🏿♂	kibwengo dume ngozi nyeusi
 🧞	jini
-🧞‍♀	jini la kike
-🧞‍♂	jini dume
+🧞♀	jini la kike
+🧞♂	jini dume
 🧟	dubwana
-🧟‍♀	dubwana jike
-🧟‍♂	dubwana dume
+🧟♀	dubwana jike
+🧟♂	dubwana dume
 🧠	ubongo
 🧡	moyo wa rangi ya chungwa
 🧢	chepeo
@@ -4148,30 +4149,30 @@ $textwords
 🫰🏿	vidole vya shahada na gumba vinavyopitana ngozi nyeusi
 🫱	mkono unaoelekea kulia
 🫱🏻	mkono unaoelekea kulia ngozi nyeupe
-🫱🏻‍🫲🏼	kusalimiana ngozi nyeupe na ngozi nyeupe kiasi
-🫱🏻‍🫲🏽	kusalimiana ngozi nyeupe na ngozi ya kahawia
-🫱🏻‍🫲🏾	kusalimiana ngozi nyeupe na ngozi nyeusi kiasi
-🫱🏻‍🫲🏿	kusalimiana ngozi nyeupe na ngozi nyeusi
+🫱🏻🫲🏼	kusalimiana ngozi nyeupe na ngozi nyeupe kiasi
+🫱🏻🫲🏽	kusalimiana ngozi nyeupe na ngozi ya kahawia
+🫱🏻🫲🏾	kusalimiana ngozi nyeupe na ngozi nyeusi kiasi
+🫱🏻🫲🏿	kusalimiana ngozi nyeupe na ngozi nyeusi
 🫱🏼	mkono unaoelekea kulia ngozi nyeupe kiasi
-🫱🏼‍🫲🏻	kusalimiana ngozi nyeupe kiasi na ngozi nyeupe
-🫱🏼‍🫲🏽	kusalimiana ngozi nyeupe kiasi na ngozi ya kahawia
-🫱🏼‍🫲🏾	kusalimiana ngozi nyeupe kiasi na ngozi nyeusi kiasi
-🫱🏼‍🫲🏿	kusalimiana ngozi nyeupe kiasi na ngozi nyeusi
+🫱🏼🫲🏻	kusalimiana ngozi nyeupe kiasi na ngozi nyeupe
+🫱🏼🫲🏽	kusalimiana ngozi nyeupe kiasi na ngozi ya kahawia
+🫱🏼🫲🏾	kusalimiana ngozi nyeupe kiasi na ngozi nyeusi kiasi
+🫱🏼🫲🏿	kusalimiana ngozi nyeupe kiasi na ngozi nyeusi
 🫱🏽	mkono unaoelekea kulia ngozi ya kahawia
-🫱🏽‍🫲🏻	kusalimiana ngozi ya kahawia na ngozi nyeupe
-🫱🏽‍🫲🏼	kusalimiana ngozi ya kahawia na ngozi nyeupe kiasi
-🫱🏽‍🫲🏾	kusalimiana ngozi ya kahawia na ngozi nyeusi kiasi
-🫱🏽‍🫲🏿	kusalimiana ngozi ya kahawia na ngozi nyeusi
+🫱🏽🫲🏻	kusalimiana ngozi ya kahawia na ngozi nyeupe
+🫱🏽🫲🏼	kusalimiana ngozi ya kahawia na ngozi nyeupe kiasi
+🫱🏽🫲🏾	kusalimiana ngozi ya kahawia na ngozi nyeusi kiasi
+🫱🏽🫲🏿	kusalimiana ngozi ya kahawia na ngozi nyeusi
 🫱🏾	mkono unaoelekea kulia ngozi nyeusi kiasi
-🫱🏾‍🫲🏻	kusalimiana ngozi nyeusi kiasi na ngozi nyeupe
-🫱🏾‍🫲🏼	kusalimiana ngozi nyeusi kiasi na ngozi nyeupe kiasi
-🫱🏾‍🫲🏽	kusalimiana ngozi nyeusi kiasi na ngozi ya kahawia
-🫱🏾‍🫲🏿	kusalimiana ngozi nyeusi kiasi na ngozi nyeusi
+🫱🏾🫲🏻	kusalimiana ngozi nyeusi kiasi na ngozi nyeupe
+🫱🏾🫲🏼	kusalimiana ngozi nyeusi kiasi na ngozi nyeupe kiasi
+🫱🏾🫲🏽	kusalimiana ngozi nyeusi kiasi na ngozi ya kahawia
+🫱🏾🫲🏿	kusalimiana ngozi nyeusi kiasi na ngozi nyeusi
 🫱🏿	mkono unaoelekea kulia ngozi nyeusi
-🫱🏿‍🫲🏻	kusalimiana ngozi nyeusi na ngozi nyeupe
-🫱🏿‍🫲🏼	kusalimiana ngozi nyeusi na ngozi nyeupe kiasi
-🫱🏿‍🫲🏽	kusalimiana ngozi nyeusi na ngozi ya kahawia
-🫱🏿‍🫲🏾	kusalimiana ngozi nyeusi na ngozi nyeusi kiasi
+🫱🏿🫲🏻	kusalimiana ngozi nyeusi na ngozi nyeupe
+🫱🏿🫲🏼	kusalimiana ngozi nyeusi na ngozi nyeupe kiasi
+🫱🏿🫲🏽	kusalimiana ngozi nyeusi na ngozi ya kahawia
+🫱🏿🫲🏾	kusalimiana ngozi nyeusi na ngozi nyeusi kiasi
 🫲	mkono unaoelekea kushoto
 🫲🏻	mkono unaoelekea kushoto ngozi nyeupe
 🫲🏼	mkono unaoelekea kushoto ngozi nyeupe kiasi

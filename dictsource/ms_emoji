@@ -15,6 +15,7 @@ $textwords
 ₩	won
 ₰	peni jerman
 ₮	Tugrik Mongolia
+€	euro
 ฿	Baht Thai
 ៛	Riel Kemboja
 ؋	Afghani Afghanistan
@@ -393,8 +394,8 @@ $textwords
 ❗	tanda seru merah
 ❣	tanda seru hati
 ❤	hati merah
-❤‍🔥	hati membara
-❤‍🩹	hati sembuh
+❤🔥	hati membara
+❤🩹	hati sembuh
 ℗	hak cipta rakaman bunyi
 ✅	butang tanda rait
 ✊	angkat penumbuk
@@ -462,24 +463,24 @@ $textwords
 ⛹	orang melantun bola
 ⛺	khemah
 ⛽	pam minyak
-⛹‍♀	wanita melantun bola
-⛹‍♂	lelaki melantun bola
+⛹♀	wanita melantun bola
+⛹♂	lelaki melantun bola
 ⛹🏻	orang melantun bola ton kulit cerah
-⛹🏻‍♀	wanita melantun bola ton kulit cerah
-⛹🏻‍♂	lelaki melantun bola ton kulit cerah
+⛹🏻♀	wanita melantun bola ton kulit cerah
+⛹🏻♂	lelaki melantun bola ton kulit cerah
 ⛹🏼	orang melantun bola ton kulit sederhana cerah
-⛹🏼‍♀	wanita melantun bola ton kulit sederhana cerah
-⛹🏼‍♂	lelaki melantun bola ton kulit sederhana cerah
+⛹🏼♀	wanita melantun bola ton kulit sederhana cerah
+⛹🏼♂	lelaki melantun bola ton kulit sederhana cerah
 ⛹🏽	orang melantun bola ton kulit sederhana
-⛹🏽‍♀	wanita melantun bola ton kulit sederhana
-⛹🏽‍♂	lelaki melantun bola ton kulit sederhana
+⛹🏽♀	wanita melantun bola ton kulit sederhana
+⛹🏽♂	lelaki melantun bola ton kulit sederhana
 ⛹🏾	orang melantun bola ton kulit sederhana gelap
-⛹🏾‍♀	wanita melantun bola ton kulit sederhana gelap
-⛹🏾‍♂	lelaki melantun bola ton kulit sederhana gelap
+⛹🏾♀	wanita melantun bola ton kulit sederhana gelap
+⛹🏾♂	lelaki melantun bola ton kulit sederhana gelap
 ⛹🏿	orang melantun bola ton kulit gelap
-⛹🏿‍♀	wanita melantun bola ton kulit gelap
-⛹🏿‍♂	lelaki melantun bola ton kulit gelap
-⛓‍💥	rantai terputus
+⛹🏿♀	wanita melantun bola ton kulit gelap
+⛹🏿♂	lelaki melantun bola ton kulit gelap
+⛓💥	rantai terputus
 ⭐	bintang sederhana putih
 ⭕	lohong bulatan besar
 ∞	simbol infiniti
@@ -843,7 +844,7 @@ $textwords
 🍂	daun luruh
 🍃	daun melayang ditiup angin
 🍄	cendawan
-🍄‍🟫	cendawan perang
+🍄🟫	cendawan perang
 🍅	tomato
 🍆	terung
 🍇	anggur
@@ -851,7 +852,7 @@ $textwords
 🍉	tembikai
 🍊	limau tangerin
 🍋	lemon
-🍋‍🟩	limau nipis
+🍋🟩	limau nipis
 🍌	pisang
 🍍	nanas
 🍎	epal merah
@@ -977,59 +978,59 @@ $textwords
 🏂🏾	peluncur papan salji ton kulit sederhana gelap
 🏂🏿	peluncur papan salji ton kulit gelap
 🏃	pelari
-🏃‍➡	pelari menghadap kanan
-🏃‍♀	perempuan berlari
-🏃‍♀‍➡	perempuan berlari menghadap kanan
-🏃‍♂	lelaki berlari
-🏃‍♂‍➡	lelaki berlari menghadap kanan
+🏃➡	pelari menghadap kanan
+🏃♀	perempuan berlari
+🏃♀➡	perempuan berlari menghadap kanan
+🏃♂	lelaki berlari
+🏃♂➡	lelaki berlari menghadap kanan
 🏃🏻	pelari ton kulit cerah
-🏃🏻‍➡	pelari ton kulit cerah dan menghadap kanan
-🏃🏻‍♀	perempuan berlari ton kulit cerah
-🏃🏻‍♀‍➡	perempuan berlari ton kulit cerah dan menghadap kanan
-🏃🏻‍♂	lelaki berlari ton kulit cerah
-🏃🏻‍♂‍➡	lelaki berlari ton kulit cerah dan menghadap kanan
+🏃🏻➡	pelari ton kulit cerah dan menghadap kanan
+🏃🏻♀	perempuan berlari ton kulit cerah
+🏃🏻♀➡	perempuan berlari ton kulit cerah dan menghadap kanan
+🏃🏻♂	lelaki berlari ton kulit cerah
+🏃🏻♂➡	lelaki berlari ton kulit cerah dan menghadap kanan
 🏃🏼	pelari ton kulit sederhana cerah
-🏃🏼‍➡	pelari ton kulit sederhana cerah dan menghadap kanan
-🏃🏼‍♀	perempuan berlari ton kulit sederhana cerah
-🏃🏼‍♀‍➡	perempuan berlari ton kulit sederhana cerah dan menghadap kanan
-🏃🏼‍♂	lelaki berlari ton kulit sederhana cerah
-🏃🏼‍♂‍➡	lelaki berlari ton kulit sederhana cerah dan menghadap kanan
+🏃🏼➡	pelari ton kulit sederhana cerah dan menghadap kanan
+🏃🏼♀	perempuan berlari ton kulit sederhana cerah
+🏃🏼♀➡	perempuan berlari ton kulit sederhana cerah dan menghadap kanan
+🏃🏼♂	lelaki berlari ton kulit sederhana cerah
+🏃🏼♂➡	lelaki berlari ton kulit sederhana cerah dan menghadap kanan
 🏃🏽	pelari ton kulit sederhana
-🏃🏽‍➡	pelari ton kulit sederhana dan menghadap kanan
-🏃🏽‍♀	perempuan berlari ton kulit sederhana
-🏃🏽‍♀‍➡	perempuan berlari ton kulit sederhana dan menghadap kanan
-🏃🏽‍♂	lelaki berlari ton kulit sederhana
-🏃🏽‍♂‍➡	lelaki berlari ton kulit sederhana dan menghadap kanan
+🏃🏽➡	pelari ton kulit sederhana dan menghadap kanan
+🏃🏽♀	perempuan berlari ton kulit sederhana
+🏃🏽♀➡	perempuan berlari ton kulit sederhana dan menghadap kanan
+🏃🏽♂	lelaki berlari ton kulit sederhana
+🏃🏽♂➡	lelaki berlari ton kulit sederhana dan menghadap kanan
 🏃🏾	pelari ton kulit sederhana gelap
-🏃🏾‍➡	pelari ton kulit sederhana gelap dan menghadap kanan
-🏃🏾‍♀	perempuan berlari ton kulit sederhana gelap
-🏃🏾‍♀‍➡	perempuan berlari ton kulit sederhana gelap dan menghadap kanan
-🏃🏾‍♂	lelaki berlari ton kulit sederhana gelap
-🏃🏾‍♂‍➡	lelaki berlari ton kulit sederhana gelap dan menghadap kanan
+🏃🏾➡	pelari ton kulit sederhana gelap dan menghadap kanan
+🏃🏾♀	perempuan berlari ton kulit sederhana gelap
+🏃🏾♀➡	perempuan berlari ton kulit sederhana gelap dan menghadap kanan
+🏃🏾♂	lelaki berlari ton kulit sederhana gelap
+🏃🏾♂➡	lelaki berlari ton kulit sederhana gelap dan menghadap kanan
 🏃🏿	pelari ton kulit gelap
-🏃🏿‍➡	pelari ton kulit gelap dan menghadap kanan
-🏃🏿‍♀	perempuan berlari ton kulit gelap
-🏃🏿‍♀‍➡	perempuan berlari ton kulit gelap dan menghadap kanan
-🏃🏿‍♂	lelaki berlari ton kulit gelap
-🏃🏿‍♂‍➡	lelaki berlari ton kulit gelap dan menghadap kanan
+🏃🏿➡	pelari ton kulit gelap dan menghadap kanan
+🏃🏿♀	perempuan berlari ton kulit gelap
+🏃🏿♀➡	perempuan berlari ton kulit gelap dan menghadap kanan
+🏃🏿♂	lelaki berlari ton kulit gelap
+🏃🏿♂➡	lelaki berlari ton kulit gelap dan menghadap kanan
 🏄	peluncur air
-🏄‍♀	wanita meluncur air
-🏄‍♂	lelaki meluncur air
+🏄♀	wanita meluncur air
+🏄♂	lelaki meluncur air
 🏄🏻	peluncur air ton kulit cerah
-🏄🏻‍♀	wanita meluncur air ton kulit cerah
-🏄🏻‍♂	lelaki meluncur air ton kulit cerah
+🏄🏻♀	wanita meluncur air ton kulit cerah
+🏄🏻♂	lelaki meluncur air ton kulit cerah
 🏄🏼	peluncur air ton kulit sederhana cerah
-🏄🏼‍♀	wanita meluncur air ton kulit sederhana cerah
-🏄🏼‍♂	lelaki meluncur air ton kulit sederhana cerah
+🏄🏼♀	wanita meluncur air ton kulit sederhana cerah
+🏄🏼♂	lelaki meluncur air ton kulit sederhana cerah
 🏄🏽	peluncur air ton kulit sederhana
-🏄🏽‍♀	wanita meluncur air ton kulit sederhana
-🏄🏽‍♂	lelaki meluncur air ton kulit sederhana
+🏄🏽♀	wanita meluncur air ton kulit sederhana
+🏄🏽♂	lelaki meluncur air ton kulit sederhana
 🏄🏾	peluncur air ton kulit sederhana gelap
-🏄🏾‍♀	wanita meluncur air ton kulit sederhana gelap
-🏄🏾‍♂	lelaki meluncur air ton kulit sederhana gelap
+🏄🏾♀	wanita meluncur air ton kulit sederhana gelap
+🏄🏾♂	lelaki meluncur air ton kulit sederhana gelap
 🏄🏿	peluncur air ton kulit gelap
-🏄🏿‍♀	wanita meluncur air ton kulit gelap
-🏄🏿‍♂	lelaki meluncur air ton kulit gelap
+🏄🏿♀	wanita meluncur air ton kulit gelap
+🏄🏿♂	lelaki meluncur air ton kulit gelap
 🏅	pingat sukan
 🏆	piala
 🏇	lumba kuda
@@ -1041,59 +1042,59 @@ $textwords
 🏈	bola sepak amerika
 🏉	bola sepak ragbi
 🏊	perenang
-🏊‍♀	wanita berenang
-🏊‍♂	lelaki berenang
+🏊♀	wanita berenang
+🏊♂	lelaki berenang
 🏊🏻	perenang ton kulit cerah
-🏊🏻‍♀	wanita berenang ton kulit cerah
-🏊🏻‍♂	lelaki berenang ton kulit cerah
+🏊🏻♀	wanita berenang ton kulit cerah
+🏊🏻♂	lelaki berenang ton kulit cerah
 🏊🏼	perenang ton kulit sederhana cerah
-🏊🏼‍♀	wanita berenang ton kulit sederhana cerah
-🏊🏼‍♂	lelaki berenang ton kulit sederhana cerah
+🏊🏼♀	wanita berenang ton kulit sederhana cerah
+🏊🏼♂	lelaki berenang ton kulit sederhana cerah
 🏊🏽	perenang ton kulit sederhana
-🏊🏽‍♀	wanita berenang ton kulit sederhana
-🏊🏽‍♂	lelaki berenang ton kulit sederhana
+🏊🏽♀	wanita berenang ton kulit sederhana
+🏊🏽♂	lelaki berenang ton kulit sederhana
 🏊🏾	perenang ton kulit sederhana gelap
-🏊🏾‍♀	wanita berenang ton kulit sederhana gelap
-🏊🏾‍♂	lelaki berenang ton kulit sederhana gelap
+🏊🏾♀	wanita berenang ton kulit sederhana gelap
+🏊🏾♂	lelaki berenang ton kulit sederhana gelap
 🏊🏿	perenang ton kulit gelap
-🏊🏿‍♀	wanita berenang ton kulit gelap
-🏊🏿‍♂	lelaki berenang ton kulit gelap
+🏊🏿♀	wanita berenang ton kulit gelap
+🏊🏿♂	lelaki berenang ton kulit gelap
 🏋	ahli angkat berat
-🏋‍♀	wanita mengangkat berat
-🏋‍♂	lelaki mengangkat berat
+🏋♀	wanita mengangkat berat
+🏋♂	lelaki mengangkat berat
 🏋🏻	ahli angkat berat ton kulit cerah
-🏋🏻‍♀	wanita mengangkat berat ton kulit cerah
-🏋🏻‍♂	lelaki mengangkat berat ton kulit cerah
+🏋🏻♀	wanita mengangkat berat ton kulit cerah
+🏋🏻♂	lelaki mengangkat berat ton kulit cerah
 🏋🏼	ahli angkat berat ton kulit sederhana cerah
-🏋🏼‍♀	wanita mengangkat berat ton kulit sederhana cerah
-🏋🏼‍♂	lelaki mengangkat berat ton kulit sederhana cerah
+🏋🏼♀	wanita mengangkat berat ton kulit sederhana cerah
+🏋🏼♂	lelaki mengangkat berat ton kulit sederhana cerah
 🏋🏽	ahli angkat berat ton kulit sederhana
-🏋🏽‍♀	wanita mengangkat berat ton kulit sederhana
-🏋🏽‍♂	lelaki mengangkat berat ton kulit sederhana
+🏋🏽♀	wanita mengangkat berat ton kulit sederhana
+🏋🏽♂	lelaki mengangkat berat ton kulit sederhana
 🏋🏾	ahli angkat berat ton kulit sederhana gelap
-🏋🏾‍♀	wanita mengangkat berat ton kulit sederhana gelap
-🏋🏾‍♂	lelaki mengangkat berat ton kulit sederhana gelap
+🏋🏾♀	wanita mengangkat berat ton kulit sederhana gelap
+🏋🏾♂	lelaki mengangkat berat ton kulit sederhana gelap
 🏋🏿	ahli angkat berat ton kulit gelap
-🏋🏿‍♀	wanita mengangkat berat ton kulit gelap
-🏋🏿‍♂	lelaki mengangkat berat ton kulit gelap
+🏋🏿♀	wanita mengangkat berat ton kulit gelap
+🏋🏿♂	lelaki mengangkat berat ton kulit gelap
 🏌	pemain golf
-🏌‍♀	wanita bermain golf
-🏌‍♂	lelaki bermain golf
+🏌♀	wanita bermain golf
+🏌♂	lelaki bermain golf
 🏌🏻	pemain golf ton kulit cerah
-🏌🏻‍♀	wanita bermain golf ton kulit cerah
-🏌🏻‍♂	lelaki bermain golf ton kulit cerah
+🏌🏻♀	wanita bermain golf ton kulit cerah
+🏌🏻♂	lelaki bermain golf ton kulit cerah
 🏌🏼	pemain golf ton kulit sederhana cerah
-🏌🏼‍♀	wanita bermain golf ton kulit sederhana cerah
-🏌🏼‍♂	lelaki bermain golf ton kulit sederhana cerah
+🏌🏼♀	wanita bermain golf ton kulit sederhana cerah
+🏌🏼♂	lelaki bermain golf ton kulit sederhana cerah
 🏌🏽	pemain golf ton kulit sederhana
-🏌🏽‍♀	wanita bermain golf ton kulit sederhana
-🏌🏽‍♂	lelaki bermain golf ton kulit sederhana
+🏌🏽♀	wanita bermain golf ton kulit sederhana
+🏌🏽♂	lelaki bermain golf ton kulit sederhana
 🏌🏾	pemain golf ton kulit sederhana gelap
-🏌🏾‍♀	wanita bermain golf ton kulit sederhana gelap
-🏌🏾‍♂	lelaki bermain golf ton kulit sederhana gelap
+🏌🏾♀	wanita bermain golf ton kulit sederhana gelap
+🏌🏾♂	lelaki bermain golf ton kulit sederhana gelap
 🏌🏿	pemain golf ton kulit gelap
-🏌🏿‍♀	wanita bermain golf ton kulit gelap
-🏌🏿‍♂	lelaki bermain golf ton kulit gelap
+🏌🏿♀	wanita bermain golf ton kulit gelap
+🏌🏿♂	lelaki bermain golf ton kulit gelap
 🏍	motosikal
 🏎	kereta lumba
 🏏	kriket
@@ -1131,10 +1132,10 @@ $textwords
 🏯	istana Jepun
 🏰	istana
 🏳	bendera putih
-🏳‍⚧	bendera biru merah jambu dan putih
-🏳‍🌈	bendera pelangi
+🏳⚧	bendera biru merah jambu dan putih
+🏳🌈	bendera pelangi
 🏴	bendera hitam
-🏴‍☠	bendera lanun
+🏴☠	bendera lanun
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	bendera England
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	bendera Scotland
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	bendera Wales
@@ -1152,7 +1153,7 @@ $textwords
 🐆	harimau bintang
 🐇	arnab
 🐈	kucing
-🐈‍⬛	kucing hitam
+🐈⬛	kucing hitam
 🐉	naga
 🐊	buaya
 🐋	ikan paus
@@ -1166,7 +1167,7 @@ $textwords
 🐓	ayam jantan
 🐔	ayam
 🐕	anjing
-🐕‍🦺	anjing khidmat
+🐕🦺	anjing khidmat
 🐖	khinzir
 🐗	babi hutan
 🐘	gajah
@@ -1184,8 +1185,8 @@ $textwords
 🐤	anak ayam
 🐥	anak ayam menghadap depan
 🐦	burung
-🐦‍⬛	burung hitam
-🐦‍🔥	burung phoenix
+🐦⬛	burung hitam
+🐦🔥	burung phoenix
 🐧	penguin
 🐨	koala
 🐩	anjing poodle
@@ -1207,14 +1208,14 @@ $textwords
 🐹	hamster
 🐺	serigala
 🐻	beruang
-🐻‍❄	beruang kutub
+🐻❄	beruang kutub
 🐼	panda
 🐽	hidung khinzir
 🐾	tapak kaki haiwan
 🐿	tupai tanah
 👀	sepasang mata
 👁	mata
-👁‍🗨	mata dalam gelembung pertuturan
+👁🗨	mata dalam gelembung pertuturan
 👂	telinga
 👂🏻	telinga ton kulit cerah
 👂🏼	telinga ton kulit sederhana cerah
@@ -1329,662 +1330,662 @@ $textwords
 👧🏾	budak perempuan ton kulit sederhana gelap
 👧🏿	budak perempuan ton kulit gelap
 👨	lelaki
-👨‍✈	juruterbang lelaki
-👨‍❤‍👨	pasangan dengan simbol hati lelaki dan lelaki
-👨‍❤‍💋‍👨	cium lelaki dan lelaki
-👨‍⚕	pekerja kesihatan lelaki
-👨‍⚖	hakim lelaki
-👨‍🌾	petani lelaki
-👨‍🍳	tukang masak lelaki
-👨‍🍼	lelaki menyusui bayi
-👨‍🎓	pelajar lelaki
-👨‍🎤	penyanyi lelaki
-👨‍🎨	pelukis lelaki
-👨‍🏫	guru lelaki
-👨‍🏭	pekerja kilang lelaki
+👨✈	juruterbang lelaki
+👨❤👨	pasangan dengan simbol hati lelaki dan lelaki
+👨❤💋👨	cium lelaki dan lelaki
+👨⚕	pekerja kesihatan lelaki
+👨⚖	hakim lelaki
+👨🌾	petani lelaki
+👨🍳	tukang masak lelaki
+👨🍼	lelaki menyusui bayi
+👨🎓	pelajar lelaki
+👨🎤	penyanyi lelaki
+👨🎨	pelukis lelaki
+👨🏫	guru lelaki
+👨🏭	pekerja kilang lelaki
 👨🏻	lelaki ton kulit cerah
-👨🏻‍✈	juruterbang lelaki ton kulit cerah
-👨🏻‍❤‍👨🏻	pasangan dengan simbol hati lelaki lelaki dan ton kulit cerah
-👨🏻‍❤‍👨🏼	pasangan dengan simbol hati lelaki lelaki ton kulit cerah dan ton kulit sederhana cerah
-👨🏻‍❤‍👨🏽	pasangan dengan simbol hati lelaki lelaki ton kulit cerah dan ton kulit sederhana
-👨🏻‍❤‍👨🏾	pasangan dengan simbol hati lelaki lelaki ton kulit cerah dan ton kulit sederhana gelap
-👨🏻‍❤‍👨🏿	pasangan dengan simbol hati lelaki lelaki ton kulit cerah dan ton kulit gelap
-👨🏻‍❤‍💋‍👨🏻	cium lelaki lelaki dan ton kulit cerah
-👨🏻‍❤‍💋‍👨🏼	cium lelaki lelaki ton kulit cerah dan ton kulit sederhana cerah
-👨🏻‍❤‍💋‍👨🏽	cium lelaki lelaki ton kulit cerah dan ton kulit sederhana
-👨🏻‍❤‍💋‍👨🏾	cium lelaki lelaki ton kulit cerah dan ton kulit sederhana gelap
-👨🏻‍❤‍💋‍👨🏿	cium lelaki lelaki ton kulit cerah dan ton kulit gelap
-👨🏻‍⚕	pekerja kesihatan lelaki ton kulit cerah
-👨🏻‍⚖	hakim lelaki ton kulit cerah
-👨🏻‍🌾	petani lelaki ton kulit cerah
-👨🏻‍🍳	tukang masak lelaki ton kulit cerah
-👨🏻‍🍼	lelaki menyusui bayi ton kulit cerah
-👨🏻‍🎓	pelajar lelaki ton kulit cerah
-👨🏻‍🎤	penyanyi lelaki ton kulit cerah
-👨🏻‍🎨	pelukis lelaki ton kulit cerah
-👨🏻‍🏫	guru lelaki ton kulit cerah
-👨🏻‍🏭	pekerja kilang lelaki ton kulit cerah
-👨🏻‍🐰‍👨🏼	lelaki berpesta ton kulit cerah dan ton kulit sederhana cerah
-👨🏻‍🐰‍👨🏽	lelaki berpesta ton kulit cerah dan ton kulit sederhana
-👨🏻‍🐰‍👨🏾	lelaki berpesta ton kulit cerah dan ton kulit sederhana gelap
-👨🏻‍🐰‍👨🏿	lelaki berpesta ton kulit cerah dan ton kulit gelap
-👨🏻‍💻	ahli teknologi lelaki ton kulit cerah
-👨🏻‍💼	pekerja pejabat lelaki ton kulit cerah
-👨🏻‍🔧	mekanik lelaki ton kulit cerah
-👨🏻‍🔬	saintis lelaki ton kulit cerah
-👨🏻‍🚀	angkasawan lelaki ton kulit cerah
-👨🏻‍🚒	ahli bomba lelaki ton kulit cerah
-👨🏻‍🤝‍👨🏼	dua lelaki berpegangan tangan ton kulit cerah dan ton kulit sederhana cerah
-👨🏻‍🤝‍👨🏽	dua lelaki berpegangan tangan ton kulit cerah dan ton kulit sederhana
-👨🏻‍🤝‍👨🏾	dua lelaki berpegangan tangan ton kulit cerah dan ton kulit sederhana gelap
-👨🏻‍🤝‍👨🏿	dua lelaki berpegangan tangan ton kulit cerah dan ton kulit gelap
-👨🏻‍🦯	lelaki dengan tongkat putih ton kulit cerah
-👨🏻‍🦯‍➡	lelaki dengan tongkat putih ton kulit cerah dan menghadap kanan
-👨🏻‍🦰	lelaki ton kulit cerah dan rambut merah
-👨🏻‍🦱	lelaki ton kulit cerah dan rambut kerinting
-👨🏻‍🦲	lelaki ton kulit cerah dan botak
-👨🏻‍🦳	lelaki ton kulit cerah dan rambut putih
-👨🏻‍🦼	lelaki dalam kerusi roda bermotor ton kulit cerah
-👨🏻‍🦼‍➡	lelaki dalam kerusi roda bermotor ton kulit cerah dan menghadap kanan
-👨🏻‍🦽	lelaki dalam kerusi roda manual ton kulit cerah
-👨🏻‍🦽‍➡	lelaki dalam kerusi roda manual ton kulit cerah dan menghadap kanan
-👨🏻‍🫯‍👨🏼	lelaki bergusti ton kulit cerah dan ton kulit sederhana cerah
-👨🏻‍🫯‍👨🏽	lelaki bergusti ton kulit cerah dan ton kulit sederhana
-👨🏻‍🫯‍👨🏾	lelaki bergusti ton kulit cerah dan ton kulit sederhana gelap
-👨🏻‍🫯‍👨🏿	lelaki bergusti ton kulit cerah dan ton kulit gelap
+👨🏻✈	juruterbang lelaki ton kulit cerah
+👨🏻❤👨🏻	pasangan dengan simbol hati lelaki lelaki dan ton kulit cerah
+👨🏻❤👨🏼	pasangan dengan simbol hati lelaki lelaki ton kulit cerah dan ton kulit sederhana cerah
+👨🏻❤👨🏽	pasangan dengan simbol hati lelaki lelaki ton kulit cerah dan ton kulit sederhana
+👨🏻❤👨🏾	pasangan dengan simbol hati lelaki lelaki ton kulit cerah dan ton kulit sederhana gelap
+👨🏻❤👨🏿	pasangan dengan simbol hati lelaki lelaki ton kulit cerah dan ton kulit gelap
+👨🏻❤💋👨🏻	cium lelaki lelaki dan ton kulit cerah
+👨🏻❤💋👨🏼	cium lelaki lelaki ton kulit cerah dan ton kulit sederhana cerah
+👨🏻❤💋👨🏽	cium lelaki lelaki ton kulit cerah dan ton kulit sederhana
+👨🏻❤💋👨🏾	cium lelaki lelaki ton kulit cerah dan ton kulit sederhana gelap
+👨🏻❤💋👨🏿	cium lelaki lelaki ton kulit cerah dan ton kulit gelap
+👨🏻⚕	pekerja kesihatan lelaki ton kulit cerah
+👨🏻⚖	hakim lelaki ton kulit cerah
+👨🏻🌾	petani lelaki ton kulit cerah
+👨🏻🍳	tukang masak lelaki ton kulit cerah
+👨🏻🍼	lelaki menyusui bayi ton kulit cerah
+👨🏻🎓	pelajar lelaki ton kulit cerah
+👨🏻🎤	penyanyi lelaki ton kulit cerah
+👨🏻🎨	pelukis lelaki ton kulit cerah
+👨🏻🏫	guru lelaki ton kulit cerah
+👨🏻🏭	pekerja kilang lelaki ton kulit cerah
+👨🏻🐰👨🏼	lelaki berpesta ton kulit cerah dan ton kulit sederhana cerah
+👨🏻🐰👨🏽	lelaki berpesta ton kulit cerah dan ton kulit sederhana
+👨🏻🐰👨🏾	lelaki berpesta ton kulit cerah dan ton kulit sederhana gelap
+👨🏻🐰👨🏿	lelaki berpesta ton kulit cerah dan ton kulit gelap
+👨🏻💻	ahli teknologi lelaki ton kulit cerah
+👨🏻💼	pekerja pejabat lelaki ton kulit cerah
+👨🏻🔧	mekanik lelaki ton kulit cerah
+👨🏻🔬	saintis lelaki ton kulit cerah
+👨🏻🚀	angkasawan lelaki ton kulit cerah
+👨🏻🚒	ahli bomba lelaki ton kulit cerah
+👨🏻🤝👨🏼	dua lelaki berpegangan tangan ton kulit cerah dan ton kulit sederhana cerah
+👨🏻🤝👨🏽	dua lelaki berpegangan tangan ton kulit cerah dan ton kulit sederhana
+👨🏻🤝👨🏾	dua lelaki berpegangan tangan ton kulit cerah dan ton kulit sederhana gelap
+👨🏻🤝👨🏿	dua lelaki berpegangan tangan ton kulit cerah dan ton kulit gelap
+👨🏻🦯	lelaki dengan tongkat putih ton kulit cerah
+👨🏻🦯➡	lelaki dengan tongkat putih ton kulit cerah dan menghadap kanan
+👨🏻🦰	lelaki ton kulit cerah dan rambut merah
+👨🏻🦱	lelaki ton kulit cerah dan rambut kerinting
+👨🏻🦲	lelaki ton kulit cerah dan botak
+👨🏻🦳	lelaki ton kulit cerah dan rambut putih
+👨🏻🦼	lelaki dalam kerusi roda bermotor ton kulit cerah
+👨🏻🦼➡	lelaki dalam kerusi roda bermotor ton kulit cerah dan menghadap kanan
+👨🏻🦽	lelaki dalam kerusi roda manual ton kulit cerah
+👨🏻🦽➡	lelaki dalam kerusi roda manual ton kulit cerah dan menghadap kanan
+👨🏻🫯👨🏼	lelaki bergusti ton kulit cerah dan ton kulit sederhana cerah
+👨🏻🫯👨🏽	lelaki bergusti ton kulit cerah dan ton kulit sederhana
+👨🏻🫯👨🏾	lelaki bergusti ton kulit cerah dan ton kulit sederhana gelap
+👨🏻🫯👨🏿	lelaki bergusti ton kulit cerah dan ton kulit gelap
 👨🏼	lelaki ton kulit sederhana cerah
-👨🏼‍✈	juruterbang lelaki ton kulit sederhana cerah
-👨🏼‍❤‍👨🏻	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana cerah dan ton kulit cerah
-👨🏼‍❤‍👨🏼	pasangan dengan simbol hati lelaki lelaki dan ton kulit sederhana cerah
-👨🏼‍❤‍👨🏽	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana cerah dan ton kulit sederhana
-👨🏼‍❤‍👨🏾	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana cerah dan ton kulit sederhana gelap
-👨🏼‍❤‍👨🏿	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana cerah dan ton kulit gelap
-👨🏼‍❤‍💋‍👨🏻	cium lelaki lelaki ton kulit sederhana cerah dan ton kulit cerah
-👨🏼‍❤‍💋‍👨🏼	cium lelaki lelaki dan ton kulit sederhana cerah
-👨🏼‍❤‍💋‍👨🏽	cium lelaki lelaki ton kulit sederhana cerah dan ton kulit sederhana
-👨🏼‍❤‍💋‍👨🏾	cium lelaki lelaki ton kulit sederhana cerah dan ton kulit sederhana gelap
-👨🏼‍❤‍💋‍👨🏿	cium lelaki lelaki ton kulit sederhana cerah dan ton kulit gelap
-👨🏼‍⚕	pekerja kesihatan lelaki ton kulit sederhana cerah
-👨🏼‍⚖	hakim lelaki ton kulit sederhana cerah
-👨🏼‍🌾	petani lelaki ton kulit sederhana cerah
-👨🏼‍🍳	tukang masak lelaki ton kulit sederhana cerah
-👨🏼‍🍼	lelaki menyusui bayi ton kulit sederhana cerah
-👨🏼‍🎓	pelajar lelaki ton kulit sederhana cerah
-👨🏼‍🎤	penyanyi lelaki ton kulit sederhana cerah
-👨🏼‍🎨	pelukis lelaki ton kulit sederhana cerah
-👨🏼‍🏫	guru lelaki ton kulit sederhana cerah
-👨🏼‍🏭	pekerja kilang lelaki ton kulit sederhana cerah
-👨🏼‍🐰‍👨🏻	lelaki berpesta ton kulit sederhana cerah dan ton kulit cerah
-👨🏼‍🐰‍👨🏽	lelaki berpesta ton kulit sederhana cerah dan ton kulit sederhana
-👨🏼‍🐰‍👨🏾	lelaki berpesta ton kulit sederhana cerah dan ton kulit sederhana gelap
-👨🏼‍🐰‍👨🏿	lelaki berpesta ton kulit sederhana cerah dan ton kulit gelap
-👨🏼‍💻	ahli teknologi lelaki ton kulit sederhana cerah
-👨🏼‍💼	pekerja pejabat lelaki ton kulit sederhana cerah
-👨🏼‍🔧	mekanik lelaki ton kulit sederhana cerah
-👨🏼‍🔬	saintis lelaki ton kulit sederhana cerah
-👨🏼‍🚀	angkasawan lelaki ton kulit sederhana cerah
-👨🏼‍🚒	ahli bomba lelaki ton kulit sederhana cerah
-👨🏼‍🤝‍👨🏻	dua lelaki berpegangan tangan ton kulit sederhana cerah dan ton kulit cerah
-👨🏼‍🤝‍👨🏽	dua lelaki berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana
-👨🏼‍🤝‍👨🏾	dua lelaki berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana gelap
-👨🏼‍🤝‍👨🏿	dua lelaki berpegangan tangan ton kulit sederhana cerah dan ton kulit gelap
-👨🏼‍🦯	lelaki dengan tongkat putih ton kulit sederhana cerah
-👨🏼‍🦯‍➡	lelaki dengan tongkat putih ton kulit sederhana cerah dan menghadap kanan
-👨🏼‍🦰	lelaki ton kulit sederhana cerah dan rambut merah
-👨🏼‍🦱	lelaki ton kulit sederhana cerah dan rambut kerinting
-👨🏼‍🦲	lelaki ton kulit sederhana cerah dan botak
-👨🏼‍🦳	lelaki ton kulit sederhana cerah dan rambut putih
-👨🏼‍🦼	lelaki dalam kerusi roda bermotor ton kulit sederhana cerah
-👨🏼‍🦼‍➡	lelaki dalam kerusi roda bermotor ton kulit sederhana cerah dan menghadap kanan
-👨🏼‍🦽	lelaki dalam kerusi roda manual ton kulit sederhana cerah
-👨🏼‍🦽‍➡	lelaki dalam kerusi roda manual ton kulit sederhana cerah dan menghadap kanan
-👨🏼‍🫯‍👨🏻	lelaki bergusti ton kulit sederhana cerah dan ton kulit cerah
-👨🏼‍🫯‍👨🏽	lelaki bergusti ton kulit sederhana cerah dan ton kulit sederhana
-👨🏼‍🫯‍👨🏾	lelaki bergusti ton kulit sederhana cerah dan ton kulit sederhana gelap
-👨🏼‍🫯‍👨🏿	lelaki bergusti ton kulit sederhana cerah dan ton kulit gelap
+👨🏼✈	juruterbang lelaki ton kulit sederhana cerah
+👨🏼❤👨🏻	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana cerah dan ton kulit cerah
+👨🏼❤👨🏼	pasangan dengan simbol hati lelaki lelaki dan ton kulit sederhana cerah
+👨🏼❤👨🏽	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana cerah dan ton kulit sederhana
+👨🏼❤👨🏾	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana cerah dan ton kulit sederhana gelap
+👨🏼❤👨🏿	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana cerah dan ton kulit gelap
+👨🏼❤💋👨🏻	cium lelaki lelaki ton kulit sederhana cerah dan ton kulit cerah
+👨🏼❤💋👨🏼	cium lelaki lelaki dan ton kulit sederhana cerah
+👨🏼❤💋👨🏽	cium lelaki lelaki ton kulit sederhana cerah dan ton kulit sederhana
+👨🏼❤💋👨🏾	cium lelaki lelaki ton kulit sederhana cerah dan ton kulit sederhana gelap
+👨🏼❤💋👨🏿	cium lelaki lelaki ton kulit sederhana cerah dan ton kulit gelap
+👨🏼⚕	pekerja kesihatan lelaki ton kulit sederhana cerah
+👨🏼⚖	hakim lelaki ton kulit sederhana cerah
+👨🏼🌾	petani lelaki ton kulit sederhana cerah
+👨🏼🍳	tukang masak lelaki ton kulit sederhana cerah
+👨🏼🍼	lelaki menyusui bayi ton kulit sederhana cerah
+👨🏼🎓	pelajar lelaki ton kulit sederhana cerah
+👨🏼🎤	penyanyi lelaki ton kulit sederhana cerah
+👨🏼🎨	pelukis lelaki ton kulit sederhana cerah
+👨🏼🏫	guru lelaki ton kulit sederhana cerah
+👨🏼🏭	pekerja kilang lelaki ton kulit sederhana cerah
+👨🏼🐰👨🏻	lelaki berpesta ton kulit sederhana cerah dan ton kulit cerah
+👨🏼🐰👨🏽	lelaki berpesta ton kulit sederhana cerah dan ton kulit sederhana
+👨🏼🐰👨🏾	lelaki berpesta ton kulit sederhana cerah dan ton kulit sederhana gelap
+👨🏼🐰👨🏿	lelaki berpesta ton kulit sederhana cerah dan ton kulit gelap
+👨🏼💻	ahli teknologi lelaki ton kulit sederhana cerah
+👨🏼💼	pekerja pejabat lelaki ton kulit sederhana cerah
+👨🏼🔧	mekanik lelaki ton kulit sederhana cerah
+👨🏼🔬	saintis lelaki ton kulit sederhana cerah
+👨🏼🚀	angkasawan lelaki ton kulit sederhana cerah
+👨🏼🚒	ahli bomba lelaki ton kulit sederhana cerah
+👨🏼🤝👨🏻	dua lelaki berpegangan tangan ton kulit sederhana cerah dan ton kulit cerah
+👨🏼🤝👨🏽	dua lelaki berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana
+👨🏼🤝👨🏾	dua lelaki berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana gelap
+👨🏼🤝👨🏿	dua lelaki berpegangan tangan ton kulit sederhana cerah dan ton kulit gelap
+👨🏼🦯	lelaki dengan tongkat putih ton kulit sederhana cerah
+👨🏼🦯➡	lelaki dengan tongkat putih ton kulit sederhana cerah dan menghadap kanan
+👨🏼🦰	lelaki ton kulit sederhana cerah dan rambut merah
+👨🏼🦱	lelaki ton kulit sederhana cerah dan rambut kerinting
+👨🏼🦲	lelaki ton kulit sederhana cerah dan botak
+👨🏼🦳	lelaki ton kulit sederhana cerah dan rambut putih
+👨🏼🦼	lelaki dalam kerusi roda bermotor ton kulit sederhana cerah
+👨🏼🦼➡	lelaki dalam kerusi roda bermotor ton kulit sederhana cerah dan menghadap kanan
+👨🏼🦽	lelaki dalam kerusi roda manual ton kulit sederhana cerah
+👨🏼🦽➡	lelaki dalam kerusi roda manual ton kulit sederhana cerah dan menghadap kanan
+👨🏼🫯👨🏻	lelaki bergusti ton kulit sederhana cerah dan ton kulit cerah
+👨🏼🫯👨🏽	lelaki bergusti ton kulit sederhana cerah dan ton kulit sederhana
+👨🏼🫯👨🏾	lelaki bergusti ton kulit sederhana cerah dan ton kulit sederhana gelap
+👨🏼🫯👨🏿	lelaki bergusti ton kulit sederhana cerah dan ton kulit gelap
 👨🏽	lelaki ton kulit sederhana
-👨🏽‍✈	juruterbang lelaki ton kulit sederhana
-👨🏽‍❤‍👨🏻	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana dan ton kulit cerah
-👨🏽‍❤‍👨🏼	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana dan ton kulit sederhana cerah
-👨🏽‍❤‍👨🏽	pasangan dengan simbol hati lelaki lelaki dan ton kulit sederhana
-👨🏽‍❤‍👨🏾	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana dan ton kulit sederhana gelap
-👨🏽‍❤‍👨🏿	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana dan ton kulit gelap
-👨🏽‍❤‍💋‍👨🏻	cium lelaki lelaki ton kulit sederhana dan ton kulit cerah
-👨🏽‍❤‍💋‍👨🏼	cium lelaki lelaki ton kulit sederhana dan ton kulit sederhana cerah
-👨🏽‍❤‍💋‍👨🏽	cium lelaki lelaki dan ton kulit sederhana
-👨🏽‍❤‍💋‍👨🏾	cium lelaki lelaki ton kulit sederhana dan ton kulit sederhana gelap
-👨🏽‍❤‍💋‍👨🏿	cium lelaki lelaki ton kulit sederhana dan ton kulit gelap
-👨🏽‍⚕	pekerja kesihatan lelaki ton kulit sederhana
-👨🏽‍⚖	hakim lelaki ton kulit sederhana
-👨🏽‍🌾	petani lelaki ton kulit sederhana
-👨🏽‍🍳	tukang masak lelaki ton kulit sederhana
-👨🏽‍🍼	lelaki menyusui bayi ton kulit sederhana
-👨🏽‍🎓	pelajar lelaki ton kulit sederhana
-👨🏽‍🎤	penyanyi lelaki ton kulit sederhana
-👨🏽‍🎨	pelukis lelaki ton kulit sederhana
-👨🏽‍🏫	guru lelaki ton kulit sederhana
-👨🏽‍🏭	pekerja kilang lelaki ton kulit sederhana
-👨🏽‍🐰‍👨🏻	lelaki berpesta ton kulit sederhana dan ton kulit cerah
-👨🏽‍🐰‍👨🏼	lelaki berpesta ton kulit sederhana dan ton kulit sederhana cerah
-👨🏽‍🐰‍👨🏾	lelaki berpesta ton kulit sederhana dan ton kulit sederhana gelap
-👨🏽‍🐰‍👨🏿	lelaki berpesta ton kulit sederhana dan ton kulit gelap
-👨🏽‍💻	ahli teknologi lelaki ton kulit sederhana
-👨🏽‍💼	pekerja pejabat lelaki ton kulit sederhana
-👨🏽‍🔧	mekanik lelaki ton kulit sederhana
-👨🏽‍🔬	saintis lelaki ton kulit sederhana
-👨🏽‍🚀	angkasawan lelaki ton kulit sederhana
-👨🏽‍🚒	ahli bomba lelaki ton kulit sederhana
-👨🏽‍🤝‍👨🏻	dua lelaki berpegangan tangan ton kulit sederhana dan ton kulit cerah
-👨🏽‍🤝‍👨🏼	dua lelaki berpegangan tangan ton kulit sederhana dan ton kulit sederhana cerah
-👨🏽‍🤝‍👨🏾	dua lelaki berpegangan tangan ton kulit sederhana dan ton kulit sederhana gelap
-👨🏽‍🤝‍👨🏿	dua lelaki berpegangan tangan ton kulit sederhana dan ton kulit gelap
-👨🏽‍🦯	lelaki dengan tongkat putih ton kulit sederhana
-👨🏽‍🦯‍➡	lelaki dengan tongkat putih ton kulit sederhana dan menghadap kanan
-👨🏽‍🦰	lelaki ton kulit sederhana dan rambut merah
-👨🏽‍🦱	lelaki ton kulit sederhana dan rambut kerinting
-👨🏽‍🦲	lelaki ton kulit sederhana dan botak
-👨🏽‍🦳	lelaki ton kulit sederhana dan rambut putih
-👨🏽‍🦼	lelaki dalam kerusi roda bermotor ton kulit sederhana
-👨🏽‍🦼‍➡	lelaki dalam kerusi roda bermotor ton kulit sederhana dan menghadap kanan
-👨🏽‍🦽	lelaki dalam kerusi roda manual ton kulit sederhana
-👨🏽‍🦽‍➡	lelaki dalam kerusi roda manual ton kulit sederhana dan menghadap kanan
-👨🏽‍🫯‍👨🏻	lelaki bergusti ton kulit sederhana dan ton kulit cerah
-👨🏽‍🫯‍👨🏼	lelaki bergusti ton kulit sederhana dan ton kulit sederhana cerah
-👨🏽‍🫯‍👨🏾	lelaki bergusti ton kulit sederhana dan ton kulit sederhana gelap
-👨🏽‍🫯‍👨🏿	lelaki bergusti ton kulit sederhana dan ton kulit gelap
+👨🏽✈	juruterbang lelaki ton kulit sederhana
+👨🏽❤👨🏻	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana dan ton kulit cerah
+👨🏽❤👨🏼	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana dan ton kulit sederhana cerah
+👨🏽❤👨🏽	pasangan dengan simbol hati lelaki lelaki dan ton kulit sederhana
+👨🏽❤👨🏾	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana dan ton kulit sederhana gelap
+👨🏽❤👨🏿	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana dan ton kulit gelap
+👨🏽❤💋👨🏻	cium lelaki lelaki ton kulit sederhana dan ton kulit cerah
+👨🏽❤💋👨🏼	cium lelaki lelaki ton kulit sederhana dan ton kulit sederhana cerah
+👨🏽❤💋👨🏽	cium lelaki lelaki dan ton kulit sederhana
+👨🏽❤💋👨🏾	cium lelaki lelaki ton kulit sederhana dan ton kulit sederhana gelap
+👨🏽❤💋👨🏿	cium lelaki lelaki ton kulit sederhana dan ton kulit gelap
+👨🏽⚕	pekerja kesihatan lelaki ton kulit sederhana
+👨🏽⚖	hakim lelaki ton kulit sederhana
+👨🏽🌾	petani lelaki ton kulit sederhana
+👨🏽🍳	tukang masak lelaki ton kulit sederhana
+👨🏽🍼	lelaki menyusui bayi ton kulit sederhana
+👨🏽🎓	pelajar lelaki ton kulit sederhana
+👨🏽🎤	penyanyi lelaki ton kulit sederhana
+👨🏽🎨	pelukis lelaki ton kulit sederhana
+👨🏽🏫	guru lelaki ton kulit sederhana
+👨🏽🏭	pekerja kilang lelaki ton kulit sederhana
+👨🏽🐰👨🏻	lelaki berpesta ton kulit sederhana dan ton kulit cerah
+👨🏽🐰👨🏼	lelaki berpesta ton kulit sederhana dan ton kulit sederhana cerah
+👨🏽🐰👨🏾	lelaki berpesta ton kulit sederhana dan ton kulit sederhana gelap
+👨🏽🐰👨🏿	lelaki berpesta ton kulit sederhana dan ton kulit gelap
+👨🏽💻	ahli teknologi lelaki ton kulit sederhana
+👨🏽💼	pekerja pejabat lelaki ton kulit sederhana
+👨🏽🔧	mekanik lelaki ton kulit sederhana
+👨🏽🔬	saintis lelaki ton kulit sederhana
+👨🏽🚀	angkasawan lelaki ton kulit sederhana
+👨🏽🚒	ahli bomba lelaki ton kulit sederhana
+👨🏽🤝👨🏻	dua lelaki berpegangan tangan ton kulit sederhana dan ton kulit cerah
+👨🏽🤝👨🏼	dua lelaki berpegangan tangan ton kulit sederhana dan ton kulit sederhana cerah
+👨🏽🤝👨🏾	dua lelaki berpegangan tangan ton kulit sederhana dan ton kulit sederhana gelap
+👨🏽🤝👨🏿	dua lelaki berpegangan tangan ton kulit sederhana dan ton kulit gelap
+👨🏽🦯	lelaki dengan tongkat putih ton kulit sederhana
+👨🏽🦯➡	lelaki dengan tongkat putih ton kulit sederhana dan menghadap kanan
+👨🏽🦰	lelaki ton kulit sederhana dan rambut merah
+👨🏽🦱	lelaki ton kulit sederhana dan rambut kerinting
+👨🏽🦲	lelaki ton kulit sederhana dan botak
+👨🏽🦳	lelaki ton kulit sederhana dan rambut putih
+👨🏽🦼	lelaki dalam kerusi roda bermotor ton kulit sederhana
+👨🏽🦼➡	lelaki dalam kerusi roda bermotor ton kulit sederhana dan menghadap kanan
+👨🏽🦽	lelaki dalam kerusi roda manual ton kulit sederhana
+👨🏽🦽➡	lelaki dalam kerusi roda manual ton kulit sederhana dan menghadap kanan
+👨🏽🫯👨🏻	lelaki bergusti ton kulit sederhana dan ton kulit cerah
+👨🏽🫯👨🏼	lelaki bergusti ton kulit sederhana dan ton kulit sederhana cerah
+👨🏽🫯👨🏾	lelaki bergusti ton kulit sederhana dan ton kulit sederhana gelap
+👨🏽🫯👨🏿	lelaki bergusti ton kulit sederhana dan ton kulit gelap
 👨🏾	lelaki ton kulit sederhana gelap
-👨🏾‍✈	juruterbang lelaki ton kulit sederhana gelap
-👨🏾‍❤‍👨🏻	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana gelap dan ton kulit cerah
-👨🏾‍❤‍👨🏼	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana gelap dan ton kulit sederhana cerah
-👨🏾‍❤‍👨🏽	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana gelap dan ton kulit sederhana
-👨🏾‍❤‍👨🏾	pasangan dengan simbol hati lelaki lelaki dan ton kulit sederhana gelap
-👨🏾‍❤‍👨🏿	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana gelap dan ton kulit gelap
-👨🏾‍❤‍💋‍👨🏻	cium lelaki lelaki ton kulit sederhana gelap dan ton kulit cerah
-👨🏾‍❤‍💋‍👨🏼	cium lelaki lelaki ton kulit sederhana gelap dan ton kulit sederhana cerah
-👨🏾‍❤‍💋‍👨🏽	cium lelaki lelaki ton kulit sederhana gelap dan ton kulit sederhana
-👨🏾‍❤‍💋‍👨🏾	cium lelaki lelaki dan ton kulit sederhana gelap
-👨🏾‍❤‍💋‍👨🏿	cium lelaki lelaki ton kulit sederhana gelap dan ton kulit gelap
-👨🏾‍⚕	pekerja kesihatan lelaki ton kulit sederhana gelap
-👨🏾‍⚖	hakim lelaki ton kulit sederhana gelap
-👨🏾‍🌾	petani lelaki ton kulit sederhana gelap
-👨🏾‍🍳	tukang masak lelaki ton kulit sederhana gelap
-👨🏾‍🍼	lelaki menyusui bayi ton kulit sederhana gelap
-👨🏾‍🎓	pelajar lelaki ton kulit sederhana gelap
-👨🏾‍🎤	penyanyi lelaki ton kulit sederhana gelap
-👨🏾‍🎨	pelukis lelaki ton kulit sederhana gelap
-👨🏾‍🏫	guru lelaki ton kulit sederhana gelap
-👨🏾‍🏭	pekerja kilang lelaki ton kulit sederhana gelap
-👨🏾‍🐰‍👨🏻	lelaki berpesta ton kulit sederhana gelap dan ton kulit cerah
-👨🏾‍🐰‍👨🏼	lelaki berpesta ton kulit sederhana gelap dan ton kulit sederhana cerah
-👨🏾‍🐰‍👨🏽	lelaki berpesta ton kulit sederhana gelap dan ton kulit sederhana
-👨🏾‍🐰‍👨🏿	lelaki berpesta ton kulit sederhana gelap dan ton kulit gelap
-👨🏾‍💻	ahli teknologi lelaki ton kulit sederhana gelap
-👨🏾‍💼	pekerja pejabat lelaki ton kulit sederhana gelap
-👨🏾‍🔧	mekanik lelaki ton kulit sederhana gelap
-👨🏾‍🔬	saintis lelaki ton kulit sederhana gelap
-👨🏾‍🚀	angkasawan lelaki ton kulit sederhana gelap
-👨🏾‍🚒	ahli bomba lelaki ton kulit sederhana gelap
-👨🏾‍🤝‍👨🏻	dua lelaki berpegangan tangan ton kulit sederhana gelap dan ton kulit cerah
-👨🏾‍🤝‍👨🏼	dua lelaki berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana cerah
-👨🏾‍🤝‍👨🏽	dua lelaki berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana
-👨🏾‍🤝‍👨🏿	dua lelaki berpegangan tangan ton kulit sederhana gelap dan ton kulit gelap
-👨🏾‍🦯	lelaki dengan tongkat putih ton kulit sederhana gelap
-👨🏾‍🦯‍➡	lelaki dengan tongkat putih ton kulit sederhana gelap dan menghadap kanan
-👨🏾‍🦰	lelaki ton kulit sederhana gelap dan rambut merah
-👨🏾‍🦱	lelaki ton kulit sederhana gelap dan rambut kerinting
-👨🏾‍🦲	lelaki ton kulit sederhana gelap dan botak
-👨🏾‍🦳	lelaki ton kulit sederhana gelap dan rambut putih
-👨🏾‍🦼	lelaki dalam kerusi roda bermotor ton kulit sederhana gelap
-👨🏾‍🦼‍➡	lelaki dalam kerusi roda bermotor ton kulit sederhana gelap dan menghadap kanan
-👨🏾‍🦽	lelaki dalam kerusi roda manual ton kulit sederhana gelap
-👨🏾‍🦽‍➡	lelaki dalam kerusi roda manual ton kulit sederhana gelap dan menghadap kanan
-👨🏾‍🫯‍👨🏻	lelaki bergusti ton kulit sederhana gelap dan ton kulit cerah
-👨🏾‍🫯‍👨🏼	lelaki bergusti ton kulit sederhana gelap dan ton kulit sederhana cerah
-👨🏾‍🫯‍👨🏽	lelaki bergusti ton kulit sederhana gelap dan ton kulit sederhana
-👨🏾‍🫯‍👨🏿	lelaki bergusti ton kulit sederhana gelap dan ton kulit gelap
+👨🏾✈	juruterbang lelaki ton kulit sederhana gelap
+👨🏾❤👨🏻	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana gelap dan ton kulit cerah
+👨🏾❤👨🏼	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana gelap dan ton kulit sederhana cerah
+👨🏾❤👨🏽	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana gelap dan ton kulit sederhana
+👨🏾❤👨🏾	pasangan dengan simbol hati lelaki lelaki dan ton kulit sederhana gelap
+👨🏾❤👨🏿	pasangan dengan simbol hati lelaki lelaki ton kulit sederhana gelap dan ton kulit gelap
+👨🏾❤💋👨🏻	cium lelaki lelaki ton kulit sederhana gelap dan ton kulit cerah
+👨🏾❤💋👨🏼	cium lelaki lelaki ton kulit sederhana gelap dan ton kulit sederhana cerah
+👨🏾❤💋👨🏽	cium lelaki lelaki ton kulit sederhana gelap dan ton kulit sederhana
+👨🏾❤💋👨🏾	cium lelaki lelaki dan ton kulit sederhana gelap
+👨🏾❤💋👨🏿	cium lelaki lelaki ton kulit sederhana gelap dan ton kulit gelap
+👨🏾⚕	pekerja kesihatan lelaki ton kulit sederhana gelap
+👨🏾⚖	hakim lelaki ton kulit sederhana gelap
+👨🏾🌾	petani lelaki ton kulit sederhana gelap
+👨🏾🍳	tukang masak lelaki ton kulit sederhana gelap
+👨🏾🍼	lelaki menyusui bayi ton kulit sederhana gelap
+👨🏾🎓	pelajar lelaki ton kulit sederhana gelap
+👨🏾🎤	penyanyi lelaki ton kulit sederhana gelap
+👨🏾🎨	pelukis lelaki ton kulit sederhana gelap
+👨🏾🏫	guru lelaki ton kulit sederhana gelap
+👨🏾🏭	pekerja kilang lelaki ton kulit sederhana gelap
+👨🏾🐰👨🏻	lelaki berpesta ton kulit sederhana gelap dan ton kulit cerah
+👨🏾🐰👨🏼	lelaki berpesta ton kulit sederhana gelap dan ton kulit sederhana cerah
+👨🏾🐰👨🏽	lelaki berpesta ton kulit sederhana gelap dan ton kulit sederhana
+👨🏾🐰👨🏿	lelaki berpesta ton kulit sederhana gelap dan ton kulit gelap
+👨🏾💻	ahli teknologi lelaki ton kulit sederhana gelap
+👨🏾💼	pekerja pejabat lelaki ton kulit sederhana gelap
+👨🏾🔧	mekanik lelaki ton kulit sederhana gelap
+👨🏾🔬	saintis lelaki ton kulit sederhana gelap
+👨🏾🚀	angkasawan lelaki ton kulit sederhana gelap
+👨🏾🚒	ahli bomba lelaki ton kulit sederhana gelap
+👨🏾🤝👨🏻	dua lelaki berpegangan tangan ton kulit sederhana gelap dan ton kulit cerah
+👨🏾🤝👨🏼	dua lelaki berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana cerah
+👨🏾🤝👨🏽	dua lelaki berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana
+👨🏾🤝👨🏿	dua lelaki berpegangan tangan ton kulit sederhana gelap dan ton kulit gelap
+👨🏾🦯	lelaki dengan tongkat putih ton kulit sederhana gelap
+👨🏾🦯➡	lelaki dengan tongkat putih ton kulit sederhana gelap dan menghadap kanan
+👨🏾🦰	lelaki ton kulit sederhana gelap dan rambut merah
+👨🏾🦱	lelaki ton kulit sederhana gelap dan rambut kerinting
+👨🏾🦲	lelaki ton kulit sederhana gelap dan botak
+👨🏾🦳	lelaki ton kulit sederhana gelap dan rambut putih
+👨🏾🦼	lelaki dalam kerusi roda bermotor ton kulit sederhana gelap
+👨🏾🦼➡	lelaki dalam kerusi roda bermotor ton kulit sederhana gelap dan menghadap kanan
+👨🏾🦽	lelaki dalam kerusi roda manual ton kulit sederhana gelap
+👨🏾🦽➡	lelaki dalam kerusi roda manual ton kulit sederhana gelap dan menghadap kanan
+👨🏾🫯👨🏻	lelaki bergusti ton kulit sederhana gelap dan ton kulit cerah
+👨🏾🫯👨🏼	lelaki bergusti ton kulit sederhana gelap dan ton kulit sederhana cerah
+👨🏾🫯👨🏽	lelaki bergusti ton kulit sederhana gelap dan ton kulit sederhana
+👨🏾🫯👨🏿	lelaki bergusti ton kulit sederhana gelap dan ton kulit gelap
 👨🏿	lelaki ton kulit gelap
-👨🏿‍✈	juruterbang lelaki ton kulit gelap
-👨🏿‍❤‍👨🏻	pasangan dengan simbol hati lelaki lelaki ton kulit gelap dan ton kulit cerah
-👨🏿‍❤‍👨🏼	pasangan dengan simbol hati lelaki lelaki ton kulit gelap dan ton kulit sederhana cerah
-👨🏿‍❤‍👨🏽	pasangan dengan simbol hati lelaki lelaki ton kulit gelap dan ton kulit sederhana
-👨🏿‍❤‍👨🏾	pasangan dengan simbol hati lelaki lelaki ton kulit gelap dan ton kulit sederhana gelap
-👨🏿‍❤‍👨🏿	pasangan dengan simbol hati lelaki lelaki dan ton kulit gelap
-👨🏿‍❤‍💋‍👨🏻	cium lelaki lelaki ton kulit gelap dan ton kulit cerah
-👨🏿‍❤‍💋‍👨🏼	cium lelaki lelaki ton kulit gelap dan ton kulit sederhana cerah
-👨🏿‍❤‍💋‍👨🏽	cium lelaki lelaki ton kulit gelap dan ton kulit sederhana
-👨🏿‍❤‍💋‍👨🏾	cium lelaki lelaki ton kulit gelap dan ton kulit sederhana gelap
-👨🏿‍❤‍💋‍👨🏿	cium lelaki lelaki dan ton kulit gelap
-👨🏿‍⚕	pekerja kesihatan lelaki ton kulit gelap
-👨🏿‍⚖	hakim lelaki ton kulit gelap
-👨🏿‍🌾	petani lelaki ton kulit gelap
-👨🏿‍🍳	tukang masak lelaki ton kulit gelap
-👨🏿‍🍼	lelaki menyusui bayi ton kulit gelap
-👨🏿‍🎓	pelajar lelaki ton kulit gelap
-👨🏿‍🎤	penyanyi lelaki ton kulit gelap
-👨🏿‍🎨	pelukis lelaki ton kulit gelap
-👨🏿‍🏫	guru lelaki ton kulit gelap
-👨🏿‍🏭	pekerja kilang lelaki ton kulit gelap
-👨🏿‍🐰‍👨🏻	lelaki berpesta ton kulit gelap dan ton kulit cerah
-👨🏿‍🐰‍👨🏼	lelaki berpesta ton kulit gelap dan ton kulit sederhana cerah
-👨🏿‍🐰‍👨🏽	lelaki berpesta ton kulit gelap dan ton kulit sederhana
-👨🏿‍🐰‍👨🏾	lelaki berpesta ton kulit gelap dan ton kulit sederhana gelap
-👨🏿‍💻	ahli teknologi lelaki ton kulit gelap
-👨🏿‍💼	pekerja pejabat lelaki ton kulit gelap
-👨🏿‍🔧	mekanik lelaki ton kulit gelap
-👨🏿‍🔬	saintis lelaki ton kulit gelap
-👨🏿‍🚀	angkasawan lelaki ton kulit gelap
-👨🏿‍🚒	ahli bomba lelaki ton kulit gelap
-👨🏿‍🤝‍👨🏻	dua lelaki berpegangan tangan ton kulit gelap dan ton kulit cerah
-👨🏿‍🤝‍👨🏼	dua lelaki berpegangan tangan ton kulit gelap dan ton kulit sederhana cerah
-👨🏿‍🤝‍👨🏽	dua lelaki berpegangan tangan ton kulit gelap dan ton kulit sederhana
-👨🏿‍🤝‍👨🏾	dua lelaki berpegangan tangan ton kulit gelap dan ton kulit sederhana gelap
-👨🏿‍🦯	lelaki dengan tongkat putih ton kulit gelap
-👨🏿‍🦯‍➡	lelaki dengan tongkat putih ton kulit gelap dan menghadap kanan
-👨🏿‍🦰	lelaki ton kulit gelap dan rambut merah
-👨🏿‍🦱	lelaki ton kulit gelap dan rambut kerinting
-👨🏿‍🦲	lelaki ton kulit gelap dan botak
-👨🏿‍🦳	lelaki ton kulit gelap dan rambut putih
-👨🏿‍🦼	lelaki dalam kerusi roda bermotor ton kulit gelap
-👨🏿‍🦼‍➡	lelaki dalam kerusi roda bermotor ton kulit gelap dan menghadap kanan
-👨🏿‍🦽	lelaki dalam kerusi roda manual ton kulit gelap
-👨🏿‍🦽‍➡	lelaki dalam kerusi roda manual ton kulit gelap dan menghadap kanan
-👨🏿‍🫯‍👨🏻	lelaki bergusti ton kulit gelap dan ton kulit cerah
-👨🏿‍🫯‍👨🏼	lelaki bergusti ton kulit gelap dan ton kulit sederhana cerah
-👨🏿‍🫯‍👨🏽	lelaki bergusti ton kulit gelap dan ton kulit sederhana
-👨🏿‍🫯‍👨🏾	lelaki bergusti ton kulit gelap dan ton kulit sederhana gelap
-👨‍👦	keluarga lelaki dan kanak-kanak lelaki
-👨‍👦‍👦	keluarga lelaki kanak-kanak lelaki dan kanak-kanak lelaki
-👨‍👧	keluarga lelaki dan budak perempuan
-👨‍👧‍👦	keluarga lelaki budak perempuan dan kanak-kanak lelaki
-👨‍👧‍👧	keluarga lelaki budak perempuan dan budak perempuan
-👨‍👨‍👦	keluarga lelaki lelaki dan kanak-kanak lelaki
-👨‍👨‍👦‍👦	keluarga lelaki lelaki kanak-kanak lelaki dan kanak-kanak lelaki
-👨‍👨‍👧	keluarga lelaki lelaki dan budak perempuan
-👨‍👨‍👧‍👦	keluarga lelaki lelaki budak perempuan dan kanak-kanak lelaki
-👨‍👨‍👧‍👧	keluarga lelaki lelaki budak perempuan dan budak perempuan
-👨‍👩‍👦	keluarga lelaki perempuan dan kanak-kanak lelaki
-👨‍👩‍👦‍👦	keluarga lelaki perempuan kanak-kanak lelaki dan kanak-kanak lelaki
-👨‍👩‍👧	keluarga lelaki perempuan dan budak perempuan
-👨‍👩‍👧‍👦	keluarga lelaki perempuan budak perempuan dan kanak-kanak lelaki
-👨‍👩‍👧‍👧	keluarga lelaki perempuan budak perempuan dan budak perempuan
-👨‍💻	ahli teknologi lelaki
-👨‍💼	pekerja pejabat lelaki
-👨‍🔧	mekanik lelaki
-👨‍🔬	saintis lelaki
-👨‍🚀	angkasawan lelaki
-👨‍🚒	ahli bomba lelaki
-👨‍🦯	lelaki dengan tongkat putih
-👨‍🦯‍➡	lelaki dengan tongkat putih menghadap kanan
-👨‍🦰	lelaki rambut merah
-👨‍🦱	lelaki rambut kerinting
-👨‍🦲	lelaki botak
-👨‍🦳	lelaki rambut putih
-👨‍🦼	lelaki dalam kerusi roda bermotor
-👨‍🦼‍➡	lelaki dalam kerusi roda bermotor menghadap kanan
-👨‍🦽	lelaki dalam kerusi roda manual
-👨‍🦽‍➡	lelaki dalam kerusi roda manual menghadap kanan
+👨🏿✈	juruterbang lelaki ton kulit gelap
+👨🏿❤👨🏻	pasangan dengan simbol hati lelaki lelaki ton kulit gelap dan ton kulit cerah
+👨🏿❤👨🏼	pasangan dengan simbol hati lelaki lelaki ton kulit gelap dan ton kulit sederhana cerah
+👨🏿❤👨🏽	pasangan dengan simbol hati lelaki lelaki ton kulit gelap dan ton kulit sederhana
+👨🏿❤👨🏾	pasangan dengan simbol hati lelaki lelaki ton kulit gelap dan ton kulit sederhana gelap
+👨🏿❤👨🏿	pasangan dengan simbol hati lelaki lelaki dan ton kulit gelap
+👨🏿❤💋👨🏻	cium lelaki lelaki ton kulit gelap dan ton kulit cerah
+👨🏿❤💋👨🏼	cium lelaki lelaki ton kulit gelap dan ton kulit sederhana cerah
+👨🏿❤💋👨🏽	cium lelaki lelaki ton kulit gelap dan ton kulit sederhana
+👨🏿❤💋👨🏾	cium lelaki lelaki ton kulit gelap dan ton kulit sederhana gelap
+👨🏿❤💋👨🏿	cium lelaki lelaki dan ton kulit gelap
+👨🏿⚕	pekerja kesihatan lelaki ton kulit gelap
+👨🏿⚖	hakim lelaki ton kulit gelap
+👨🏿🌾	petani lelaki ton kulit gelap
+👨🏿🍳	tukang masak lelaki ton kulit gelap
+👨🏿🍼	lelaki menyusui bayi ton kulit gelap
+👨🏿🎓	pelajar lelaki ton kulit gelap
+👨🏿🎤	penyanyi lelaki ton kulit gelap
+👨🏿🎨	pelukis lelaki ton kulit gelap
+👨🏿🏫	guru lelaki ton kulit gelap
+👨🏿🏭	pekerja kilang lelaki ton kulit gelap
+👨🏿🐰👨🏻	lelaki berpesta ton kulit gelap dan ton kulit cerah
+👨🏿🐰👨🏼	lelaki berpesta ton kulit gelap dan ton kulit sederhana cerah
+👨🏿🐰👨🏽	lelaki berpesta ton kulit gelap dan ton kulit sederhana
+👨🏿🐰👨🏾	lelaki berpesta ton kulit gelap dan ton kulit sederhana gelap
+👨🏿💻	ahli teknologi lelaki ton kulit gelap
+👨🏿💼	pekerja pejabat lelaki ton kulit gelap
+👨🏿🔧	mekanik lelaki ton kulit gelap
+👨🏿🔬	saintis lelaki ton kulit gelap
+👨🏿🚀	angkasawan lelaki ton kulit gelap
+👨🏿🚒	ahli bomba lelaki ton kulit gelap
+👨🏿🤝👨🏻	dua lelaki berpegangan tangan ton kulit gelap dan ton kulit cerah
+👨🏿🤝👨🏼	dua lelaki berpegangan tangan ton kulit gelap dan ton kulit sederhana cerah
+👨🏿🤝👨🏽	dua lelaki berpegangan tangan ton kulit gelap dan ton kulit sederhana
+👨🏿🤝👨🏾	dua lelaki berpegangan tangan ton kulit gelap dan ton kulit sederhana gelap
+👨🏿🦯	lelaki dengan tongkat putih ton kulit gelap
+👨🏿🦯➡	lelaki dengan tongkat putih ton kulit gelap dan menghadap kanan
+👨🏿🦰	lelaki ton kulit gelap dan rambut merah
+👨🏿🦱	lelaki ton kulit gelap dan rambut kerinting
+👨🏿🦲	lelaki ton kulit gelap dan botak
+👨🏿🦳	lelaki ton kulit gelap dan rambut putih
+👨🏿🦼	lelaki dalam kerusi roda bermotor ton kulit gelap
+👨🏿🦼➡	lelaki dalam kerusi roda bermotor ton kulit gelap dan menghadap kanan
+👨🏿🦽	lelaki dalam kerusi roda manual ton kulit gelap
+👨🏿🦽➡	lelaki dalam kerusi roda manual ton kulit gelap dan menghadap kanan
+👨🏿🫯👨🏻	lelaki bergusti ton kulit gelap dan ton kulit cerah
+👨🏿🫯👨🏼	lelaki bergusti ton kulit gelap dan ton kulit sederhana cerah
+👨🏿🫯👨🏽	lelaki bergusti ton kulit gelap dan ton kulit sederhana
+👨🏿🫯👨🏾	lelaki bergusti ton kulit gelap dan ton kulit sederhana gelap
+👨👦	keluarga lelaki dan kanak-kanak lelaki
+👨👦👦	keluarga lelaki kanak-kanak lelaki dan kanak-kanak lelaki
+👨👧	keluarga lelaki dan budak perempuan
+👨👧👦	keluarga lelaki budak perempuan dan kanak-kanak lelaki
+👨👧👧	keluarga lelaki budak perempuan dan budak perempuan
+👨👨👦	keluarga lelaki lelaki dan kanak-kanak lelaki
+👨👨👦👦	keluarga lelaki lelaki kanak-kanak lelaki dan kanak-kanak lelaki
+👨👨👧	keluarga lelaki lelaki dan budak perempuan
+👨👨👧👦	keluarga lelaki lelaki budak perempuan dan kanak-kanak lelaki
+👨👨👧👧	keluarga lelaki lelaki budak perempuan dan budak perempuan
+👨👩👦	keluarga lelaki perempuan dan kanak-kanak lelaki
+👨👩👦👦	keluarga lelaki perempuan kanak-kanak lelaki dan kanak-kanak lelaki
+👨👩👧	keluarga lelaki perempuan dan budak perempuan
+👨👩👧👦	keluarga lelaki perempuan budak perempuan dan kanak-kanak lelaki
+👨👩👧👧	keluarga lelaki perempuan budak perempuan dan budak perempuan
+👨💻	ahli teknologi lelaki
+👨💼	pekerja pejabat lelaki
+👨🔧	mekanik lelaki
+👨🔬	saintis lelaki
+👨🚀	angkasawan lelaki
+👨🚒	ahli bomba lelaki
+👨🦯	lelaki dengan tongkat putih
+👨🦯➡	lelaki dengan tongkat putih menghadap kanan
+👨🦰	lelaki rambut merah
+👨🦱	lelaki rambut kerinting
+👨🦲	lelaki botak
+👨🦳	lelaki rambut putih
+👨🦼	lelaki dalam kerusi roda bermotor
+👨🦼➡	lelaki dalam kerusi roda bermotor menghadap kanan
+👨🦽	lelaki dalam kerusi roda manual
+👨🦽➡	lelaki dalam kerusi roda manual menghadap kanan
 👩	perempuan
-👩‍✈	juruterbang wanita
-👩‍❤‍👨	pasangan dengan simbol hati perempuan dan lelaki
-👩‍❤‍👩	pasangan dengan simbol hati perempuan dan perempuan
-👩‍❤‍💋‍👨	cium perempuan dan lelaki
-👩‍❤‍💋‍👩	cium perempuan dan perempuan
-👩‍⚕	pekerja kesihatan wanita
-👩‍⚖	hakim wanita
-👩‍🌾	petani wanita
-👩‍🍳	tukang masak wanita
-👩‍🍼	wanita menyusui bayi
-👩‍🎓	pelajar wanita
-👩‍🎤	penyanyi wanita
-👩‍🎨	pelukis wanita
-👩‍🏫	guru wanita
-👩‍🏭	pekerja kilang wanita
+👩✈	juruterbang wanita
+👩❤👨	pasangan dengan simbol hati perempuan dan lelaki
+👩❤👩	pasangan dengan simbol hati perempuan dan perempuan
+👩❤💋👨	cium perempuan dan lelaki
+👩❤💋👩	cium perempuan dan perempuan
+👩⚕	pekerja kesihatan wanita
+👩⚖	hakim wanita
+👩🌾	petani wanita
+👩🍳	tukang masak wanita
+👩🍼	wanita menyusui bayi
+👩🎓	pelajar wanita
+👩🎤	penyanyi wanita
+👩🎨	pelukis wanita
+👩🏫	guru wanita
+👩🏭	pekerja kilang wanita
 👩🏻	perempuan ton kulit cerah
-👩🏻‍✈	juruterbang wanita ton kulit cerah
-👩🏻‍❤‍👨🏻	pasangan dengan simbol hati perempuan lelaki dan ton kulit cerah
-👩🏻‍❤‍👨🏼	pasangan dengan simbol hati perempuan lelaki ton kulit cerah dan ton kulit sederhana cerah
-👩🏻‍❤‍👨🏽	pasangan dengan simbol hati perempuan lelaki ton kulit cerah dan ton kulit sederhana
-👩🏻‍❤‍👨🏾	pasangan dengan simbol hati perempuan lelaki ton kulit cerah dan ton kulit sederhana gelap
-👩🏻‍❤‍👨🏿	pasangan dengan simbol hati perempuan lelaki ton kulit cerah dan ton kulit gelap
-👩🏻‍❤‍👩🏻	pasangan dengan simbol hati perempuan perempuan dan ton kulit cerah
-👩🏻‍❤‍👩🏼	pasangan dengan simbol hati perempuan perempuan ton kulit cerah dan ton kulit sederhana cerah
-👩🏻‍❤‍👩🏽	pasangan dengan simbol hati perempuan perempuan ton kulit cerah dan ton kulit sederhana
-👩🏻‍❤‍👩🏾	pasangan dengan simbol hati perempuan perempuan ton kulit cerah dan ton kulit sederhana gelap
-👩🏻‍❤‍👩🏿	pasangan dengan simbol hati perempuan perempuan ton kulit cerah dan ton kulit gelap
-👩🏻‍❤‍💋‍👨🏻	cium perempuan lelaki dan ton kulit cerah
-👩🏻‍❤‍💋‍👨🏼	cium perempuan lelaki ton kulit cerah dan ton kulit sederhana cerah
-👩🏻‍❤‍💋‍👨🏽	cium perempuan lelaki ton kulit cerah dan ton kulit sederhana
-👩🏻‍❤‍💋‍👨🏾	cium perempuan lelaki ton kulit cerah dan ton kulit sederhana gelap
-👩🏻‍❤‍💋‍👨🏿	cium perempuan lelaki ton kulit cerah dan ton kulit gelap
-👩🏻‍❤‍💋‍👩🏻	cium perempuan perempuan dan ton kulit cerah
-👩🏻‍❤‍💋‍👩🏼	cium perempuan perempuan ton kulit cerah dan ton kulit sederhana cerah
-👩🏻‍❤‍💋‍👩🏽	cium perempuan perempuan ton kulit cerah dan ton kulit sederhana
-👩🏻‍❤‍💋‍👩🏾	cium perempuan perempuan ton kulit cerah dan ton kulit sederhana gelap
-👩🏻‍❤‍💋‍👩🏿	cium perempuan perempuan ton kulit cerah dan ton kulit gelap
-👩🏻‍⚕	pekerja kesihatan wanita ton kulit cerah
-👩🏻‍⚖	hakim wanita ton kulit cerah
-👩🏻‍🌾	petani wanita ton kulit cerah
-👩🏻‍🍳	tukang masak wanita ton kulit cerah
-👩🏻‍🍼	wanita menyusui bayi ton kulit cerah
-👩🏻‍🎓	pelajar wanita ton kulit cerah
-👩🏻‍🎤	penyanyi wanita ton kulit cerah
-👩🏻‍🎨	pelukis wanita ton kulit cerah
-👩🏻‍🏫	guru wanita ton kulit cerah
-👩🏻‍🏭	pekerja kilang wanita ton kulit cerah
-👩🏻‍🐰‍👩🏼	perempuan berpesta ton kulit cerah dan ton kulit sederhana cerah
-👩🏻‍🐰‍👩🏽	perempuan berpesta ton kulit cerah dan ton kulit sederhana
-👩🏻‍🐰‍👩🏾	perempuan berpesta ton kulit cerah dan ton kulit sederhana gelap
-👩🏻‍🐰‍👩🏿	perempuan berpesta ton kulit cerah dan ton kulit gelap
-👩🏻‍💻	ahli teknologi wanita ton kulit cerah
-👩🏻‍💼	pekerja pejabat wanita ton kulit cerah
-👩🏻‍🔧	mekanik wanita ton kulit cerah
-👩🏻‍🔬	saintis wanita ton kulit cerah
-👩🏻‍🚀	angkasawati ton kulit cerah
-👩🏻‍🚒	ahli bomba wanita ton kulit cerah
-👩🏻‍🤝‍👨🏼	lelaki dan wanita berpegangan tangan ton kulit cerah dan ton kulit sederhana cerah
-👩🏻‍🤝‍👨🏽	lelaki dan wanita berpegangan tangan ton kulit cerah dan ton kulit sederhana
-👩🏻‍🤝‍👨🏾	lelaki dan wanita berpegangan tangan ton kulit cerah dan ton kulit sederhana gelap
-👩🏻‍🤝‍👨🏿	lelaki dan wanita berpegangan tangan ton kulit cerah dan ton kulit gelap
-👩🏻‍🤝‍👩🏼	dua wanita berpegangan tangan ton kulit cerah dan ton kulit sederhana cerah
-👩🏻‍🤝‍👩🏽	dua wanita berpegangan tangan ton kulit cerah dan ton kulit sederhana
-👩🏻‍🤝‍👩🏾	dua wanita berpegangan tangan ton kulit cerah dan ton kulit sederhana gelap
-👩🏻‍🤝‍👩🏿	dua wanita berpegangan tangan ton kulit cerah dan ton kulit gelap
-👩🏻‍🦯	perempuan dengan tongkat putih ton kulit cerah
-👩🏻‍🦯‍➡	perempuan dengan tongkat putih ton kulit cerah dan menghadap kanan
-👩🏻‍🦰	perempuan ton kulit cerah dan rambut merah
-👩🏻‍🦱	perempuan ton kulit cerah dan rambut kerinting
-👩🏻‍🦲	perempuan ton kulit cerah dan botak
-👩🏻‍🦳	perempuan ton kulit cerah dan rambut putih
-👩🏻‍🦼	perempuan dalam kerusi roda bermotor ton kulit cerah
-👩🏻‍🦼‍➡	perempuan dalam kerusi roda bermotor ton kulit cerah dan menghadap kanan
-👩🏻‍🦽	perempuan dalam kereta roda manual ton kulit cerah
-👩🏻‍🦽‍➡	perempuan dalam kereta roda manual ton kulit cerah dan menghadap kanan
-👩🏻‍🫯‍👩🏼	wanita bergusti ton kulit cerah dan ton kulit sederhana cerah
-👩🏻‍🫯‍👩🏽	wanita bergusti ton kulit cerah dan ton kulit sederhana
-👩🏻‍🫯‍👩🏾	wanita bergusti ton kulit cerah dan ton kulit sederhana gelap
-👩🏻‍🫯‍👩🏿	wanita bergusti ton kulit cerah dan ton kulit gelap
+👩🏻✈	juruterbang wanita ton kulit cerah
+👩🏻❤👨🏻	pasangan dengan simbol hati perempuan lelaki dan ton kulit cerah
+👩🏻❤👨🏼	pasangan dengan simbol hati perempuan lelaki ton kulit cerah dan ton kulit sederhana cerah
+👩🏻❤👨🏽	pasangan dengan simbol hati perempuan lelaki ton kulit cerah dan ton kulit sederhana
+👩🏻❤👨🏾	pasangan dengan simbol hati perempuan lelaki ton kulit cerah dan ton kulit sederhana gelap
+👩🏻❤👨🏿	pasangan dengan simbol hati perempuan lelaki ton kulit cerah dan ton kulit gelap
+👩🏻❤👩🏻	pasangan dengan simbol hati perempuan perempuan dan ton kulit cerah
+👩🏻❤👩🏼	pasangan dengan simbol hati perempuan perempuan ton kulit cerah dan ton kulit sederhana cerah
+👩🏻❤👩🏽	pasangan dengan simbol hati perempuan perempuan ton kulit cerah dan ton kulit sederhana
+👩🏻❤👩🏾	pasangan dengan simbol hati perempuan perempuan ton kulit cerah dan ton kulit sederhana gelap
+👩🏻❤👩🏿	pasangan dengan simbol hati perempuan perempuan ton kulit cerah dan ton kulit gelap
+👩🏻❤💋👨🏻	cium perempuan lelaki dan ton kulit cerah
+👩🏻❤💋👨🏼	cium perempuan lelaki ton kulit cerah dan ton kulit sederhana cerah
+👩🏻❤💋👨🏽	cium perempuan lelaki ton kulit cerah dan ton kulit sederhana
+👩🏻❤💋👨🏾	cium perempuan lelaki ton kulit cerah dan ton kulit sederhana gelap
+👩🏻❤💋👨🏿	cium perempuan lelaki ton kulit cerah dan ton kulit gelap
+👩🏻❤💋👩🏻	cium perempuan perempuan dan ton kulit cerah
+👩🏻❤💋👩🏼	cium perempuan perempuan ton kulit cerah dan ton kulit sederhana cerah
+👩🏻❤💋👩🏽	cium perempuan perempuan ton kulit cerah dan ton kulit sederhana
+👩🏻❤💋👩🏾	cium perempuan perempuan ton kulit cerah dan ton kulit sederhana gelap
+👩🏻❤💋👩🏿	cium perempuan perempuan ton kulit cerah dan ton kulit gelap
+👩🏻⚕	pekerja kesihatan wanita ton kulit cerah
+👩🏻⚖	hakim wanita ton kulit cerah
+👩🏻🌾	petani wanita ton kulit cerah
+👩🏻🍳	tukang masak wanita ton kulit cerah
+👩🏻🍼	wanita menyusui bayi ton kulit cerah
+👩🏻🎓	pelajar wanita ton kulit cerah
+👩🏻🎤	penyanyi wanita ton kulit cerah
+👩🏻🎨	pelukis wanita ton kulit cerah
+👩🏻🏫	guru wanita ton kulit cerah
+👩🏻🏭	pekerja kilang wanita ton kulit cerah
+👩🏻🐰👩🏼	perempuan berpesta ton kulit cerah dan ton kulit sederhana cerah
+👩🏻🐰👩🏽	perempuan berpesta ton kulit cerah dan ton kulit sederhana
+👩🏻🐰👩🏾	perempuan berpesta ton kulit cerah dan ton kulit sederhana gelap
+👩🏻🐰👩🏿	perempuan berpesta ton kulit cerah dan ton kulit gelap
+👩🏻💻	ahli teknologi wanita ton kulit cerah
+👩🏻💼	pekerja pejabat wanita ton kulit cerah
+👩🏻🔧	mekanik wanita ton kulit cerah
+👩🏻🔬	saintis wanita ton kulit cerah
+👩🏻🚀	angkasawati ton kulit cerah
+👩🏻🚒	ahli bomba wanita ton kulit cerah
+👩🏻🤝👨🏼	lelaki dan wanita berpegangan tangan ton kulit cerah dan ton kulit sederhana cerah
+👩🏻🤝👨🏽	lelaki dan wanita berpegangan tangan ton kulit cerah dan ton kulit sederhana
+👩🏻🤝👨🏾	lelaki dan wanita berpegangan tangan ton kulit cerah dan ton kulit sederhana gelap
+👩🏻🤝👨🏿	lelaki dan wanita berpegangan tangan ton kulit cerah dan ton kulit gelap
+👩🏻🤝👩🏼	dua wanita berpegangan tangan ton kulit cerah dan ton kulit sederhana cerah
+👩🏻🤝👩🏽	dua wanita berpegangan tangan ton kulit cerah dan ton kulit sederhana
+👩🏻🤝👩🏾	dua wanita berpegangan tangan ton kulit cerah dan ton kulit sederhana gelap
+👩🏻🤝👩🏿	dua wanita berpegangan tangan ton kulit cerah dan ton kulit gelap
+👩🏻🦯	perempuan dengan tongkat putih ton kulit cerah
+👩🏻🦯➡	perempuan dengan tongkat putih ton kulit cerah dan menghadap kanan
+👩🏻🦰	perempuan ton kulit cerah dan rambut merah
+👩🏻🦱	perempuan ton kulit cerah dan rambut kerinting
+👩🏻🦲	perempuan ton kulit cerah dan botak
+👩🏻🦳	perempuan ton kulit cerah dan rambut putih
+👩🏻🦼	perempuan dalam kerusi roda bermotor ton kulit cerah
+👩🏻🦼➡	perempuan dalam kerusi roda bermotor ton kulit cerah dan menghadap kanan
+👩🏻🦽	perempuan dalam kereta roda manual ton kulit cerah
+👩🏻🦽➡	perempuan dalam kereta roda manual ton kulit cerah dan menghadap kanan
+👩🏻🫯👩🏼	wanita bergusti ton kulit cerah dan ton kulit sederhana cerah
+👩🏻🫯👩🏽	wanita bergusti ton kulit cerah dan ton kulit sederhana
+👩🏻🫯👩🏾	wanita bergusti ton kulit cerah dan ton kulit sederhana gelap
+👩🏻🫯👩🏿	wanita bergusti ton kulit cerah dan ton kulit gelap
 👩🏼	perempuan ton kulit sederhana cerah
-👩🏼‍✈	juruterbang wanita ton kulit sederhana cerah
-👩🏼‍❤‍👨🏻	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana cerah dan ton kulit cerah
-👩🏼‍❤‍👨🏼	pasangan dengan simbol hati perempuan lelaki dan ton kulit sederhana cerah
-👩🏼‍❤‍👨🏽	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana cerah dan ton kulit sederhana
-👩🏼‍❤‍👨🏾	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana cerah dan ton kulit sederhana gelap
-👩🏼‍❤‍👨🏿	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana cerah dan ton kulit gelap
-👩🏼‍❤‍👩🏻	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana cerah dan ton kulit cerah
-👩🏼‍❤‍👩🏼	pasangan dengan simbol hati perempuan perempuan dan ton kulit sederhana cerah
-👩🏼‍❤‍👩🏽	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana cerah dan ton kulit sederhana
-👩🏼‍❤‍👩🏾	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana cerah dan ton kulit sederhana gelap
-👩🏼‍❤‍👩🏿	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana cerah dan ton kulit gelap
-👩🏼‍❤‍💋‍👨🏻	cium perempuan lelaki ton kulit sederhana cerah dan ton kulit cerah
-👩🏼‍❤‍💋‍👨🏼	cium perempuan lelaki dan ton kulit sederhana cerah
-👩🏼‍❤‍💋‍👨🏽	cium perempuan lelaki ton kulit sederhana cerah dan ton kulit sederhana
-👩🏼‍❤‍💋‍👨🏾	cium perempuan lelaki ton kulit sederhana cerah dan ton kulit sederhana gelap
-👩🏼‍❤‍💋‍👨🏿	cium perempuan lelaki ton kulit sederhana cerah dan ton kulit gelap
-👩🏼‍❤‍💋‍👩🏻	cium perempuan perempuan ton kulit sederhana cerah dan ton kulit cerah
-👩🏼‍❤‍💋‍👩🏼	cium perempuan perempuan dan ton kulit sederhana cerah
-👩🏼‍❤‍💋‍👩🏽	cium perempuan perempuan ton kulit sederhana cerah dan ton kulit sederhana
-👩🏼‍❤‍💋‍👩🏾	cium perempuan perempuan ton kulit sederhana cerah dan ton kulit sederhana gelap
-👩🏼‍❤‍💋‍👩🏿	cium perempuan perempuan ton kulit sederhana cerah dan ton kulit gelap
-👩🏼‍⚕	pekerja kesihatan wanita ton kulit sederhana cerah
-👩🏼‍⚖	hakim wanita ton kulit sederhana cerah
-👩🏼‍🌾	petani wanita ton kulit sederhana cerah
-👩🏼‍🍳	tukang masak wanita ton kulit sederhana cerah
-👩🏼‍🍼	wanita menyusui bayi ton kulit sederhana cerah
-👩🏼‍🎓	pelajar wanita ton kulit sederhana cerah
-👩🏼‍🎤	penyanyi wanita ton kulit sederhana cerah
-👩🏼‍🎨	pelukis wanita ton kulit sederhana cerah
-👩🏼‍🏫	guru wanita ton kulit sederhana cerah
-👩🏼‍🏭	pekerja kilang wanita ton kulit sederhana cerah
-👩🏼‍🐰‍👩🏻	perempuan berpesta ton kulit sederhana cerah dan ton kulit cerah
-👩🏼‍🐰‍👩🏽	perempuan berpesta ton kulit sederhana cerah dan ton kulit sederhana
-👩🏼‍🐰‍👩🏾	perempuan berpesta ton kulit sederhana cerah dan ton kulit sederhana gelap
-👩🏼‍🐰‍👩🏿	perempuan berpesta ton kulit sederhana cerah dan ton kulit gelap
-👩🏼‍💻	ahli teknologi wanita ton kulit sederhana cerah
-👩🏼‍💼	pekerja pejabat wanita ton kulit sederhana cerah
-👩🏼‍🔧	mekanik wanita ton kulit sederhana cerah
-👩🏼‍🔬	saintis wanita ton kulit sederhana cerah
-👩🏼‍🚀	angkasawati ton kulit sederhana cerah
-👩🏼‍🚒	ahli bomba wanita ton kulit sederhana cerah
-👩🏼‍🤝‍👨🏻	lelaki dan wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit cerah
-👩🏼‍🤝‍👨🏽	lelaki dan wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana
-👩🏼‍🤝‍👨🏾	lelaki dan wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana gelap
-👩🏼‍🤝‍👨🏿	lelaki dan wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit gelap
-👩🏼‍🤝‍👩🏻	dua wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit cerah
-👩🏼‍🤝‍👩🏽	dua wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana
-👩🏼‍🤝‍👩🏾	dua wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana gelap
-👩🏼‍🤝‍👩🏿	dua wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit gelap
-👩🏼‍🦯	perempuan dengan tongkat putih ton kulit sederhana cerah
-👩🏼‍🦯‍➡	perempuan dengan tongkat putih ton kulit sederhana cerah dan menghadap kanan
-👩🏼‍🦰	perempuan ton kulit sederhana cerah dan rambut merah
-👩🏼‍🦱	perempuan ton kulit sederhana cerah dan rambut kerinting
-👩🏼‍🦲	perempuan ton kulit sederhana cerah dan botak
-👩🏼‍🦳	perempuan ton kulit sederhana cerah dan rambut putih
-👩🏼‍🦼	perempuan dalam kerusi roda bermotor ton kulit sederhana cerah
-👩🏼‍🦼‍➡	perempuan dalam kerusi roda bermotor ton kulit sederhana cerah dan menghadap kanan
-👩🏼‍🦽	perempuan dalam kereta roda manual ton kulit sederhana cerah
-👩🏼‍🦽‍➡	perempuan dalam kereta roda manual ton kulit sederhana cerah dan menghadap kanan
-👩🏼‍🫯‍👩🏻	wanita bergusti ton kulit sederhana cerah dan ton kulit cerah
-👩🏼‍🫯‍👩🏽	wanita bergusti ton kulit sederhana cerah dan ton kulit sederhana
-👩🏼‍🫯‍👩🏾	wanita bergusti ton kulit sederhana cerah dan ton kulit sederhana gelap
-👩🏼‍🫯‍👩🏿	wanita bergusti ton kulit sederhana cerah dan ton kulit gelap
+👩🏼✈	juruterbang wanita ton kulit sederhana cerah
+👩🏼❤👨🏻	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana cerah dan ton kulit cerah
+👩🏼❤👨🏼	pasangan dengan simbol hati perempuan lelaki dan ton kulit sederhana cerah
+👩🏼❤👨🏽	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana cerah dan ton kulit sederhana
+👩🏼❤👨🏾	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana cerah dan ton kulit sederhana gelap
+👩🏼❤👨🏿	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana cerah dan ton kulit gelap
+👩🏼❤👩🏻	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana cerah dan ton kulit cerah
+👩🏼❤👩🏼	pasangan dengan simbol hati perempuan perempuan dan ton kulit sederhana cerah
+👩🏼❤👩🏽	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana cerah dan ton kulit sederhana
+👩🏼❤👩🏾	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana cerah dan ton kulit sederhana gelap
+👩🏼❤👩🏿	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana cerah dan ton kulit gelap
+👩🏼❤💋👨🏻	cium perempuan lelaki ton kulit sederhana cerah dan ton kulit cerah
+👩🏼❤💋👨🏼	cium perempuan lelaki dan ton kulit sederhana cerah
+👩🏼❤💋👨🏽	cium perempuan lelaki ton kulit sederhana cerah dan ton kulit sederhana
+👩🏼❤💋👨🏾	cium perempuan lelaki ton kulit sederhana cerah dan ton kulit sederhana gelap
+👩🏼❤💋👨🏿	cium perempuan lelaki ton kulit sederhana cerah dan ton kulit gelap
+👩🏼❤💋👩🏻	cium perempuan perempuan ton kulit sederhana cerah dan ton kulit cerah
+👩🏼❤💋👩🏼	cium perempuan perempuan dan ton kulit sederhana cerah
+👩🏼❤💋👩🏽	cium perempuan perempuan ton kulit sederhana cerah dan ton kulit sederhana
+👩🏼❤💋👩🏾	cium perempuan perempuan ton kulit sederhana cerah dan ton kulit sederhana gelap
+👩🏼❤💋👩🏿	cium perempuan perempuan ton kulit sederhana cerah dan ton kulit gelap
+👩🏼⚕	pekerja kesihatan wanita ton kulit sederhana cerah
+👩🏼⚖	hakim wanita ton kulit sederhana cerah
+👩🏼🌾	petani wanita ton kulit sederhana cerah
+👩🏼🍳	tukang masak wanita ton kulit sederhana cerah
+👩🏼🍼	wanita menyusui bayi ton kulit sederhana cerah
+👩🏼🎓	pelajar wanita ton kulit sederhana cerah
+👩🏼🎤	penyanyi wanita ton kulit sederhana cerah
+👩🏼🎨	pelukis wanita ton kulit sederhana cerah
+👩🏼🏫	guru wanita ton kulit sederhana cerah
+👩🏼🏭	pekerja kilang wanita ton kulit sederhana cerah
+👩🏼🐰👩🏻	perempuan berpesta ton kulit sederhana cerah dan ton kulit cerah
+👩🏼🐰👩🏽	perempuan berpesta ton kulit sederhana cerah dan ton kulit sederhana
+👩🏼🐰👩🏾	perempuan berpesta ton kulit sederhana cerah dan ton kulit sederhana gelap
+👩🏼🐰👩🏿	perempuan berpesta ton kulit sederhana cerah dan ton kulit gelap
+👩🏼💻	ahli teknologi wanita ton kulit sederhana cerah
+👩🏼💼	pekerja pejabat wanita ton kulit sederhana cerah
+👩🏼🔧	mekanik wanita ton kulit sederhana cerah
+👩🏼🔬	saintis wanita ton kulit sederhana cerah
+👩🏼🚀	angkasawati ton kulit sederhana cerah
+👩🏼🚒	ahli bomba wanita ton kulit sederhana cerah
+👩🏼🤝👨🏻	lelaki dan wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit cerah
+👩🏼🤝👨🏽	lelaki dan wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana
+👩🏼🤝👨🏾	lelaki dan wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana gelap
+👩🏼🤝👨🏿	lelaki dan wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit gelap
+👩🏼🤝👩🏻	dua wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit cerah
+👩🏼🤝👩🏽	dua wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana
+👩🏼🤝👩🏾	dua wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana gelap
+👩🏼🤝👩🏿	dua wanita berpegangan tangan ton kulit sederhana cerah dan ton kulit gelap
+👩🏼🦯	perempuan dengan tongkat putih ton kulit sederhana cerah
+👩🏼🦯➡	perempuan dengan tongkat putih ton kulit sederhana cerah dan menghadap kanan
+👩🏼🦰	perempuan ton kulit sederhana cerah dan rambut merah
+👩🏼🦱	perempuan ton kulit sederhana cerah dan rambut kerinting
+👩🏼🦲	perempuan ton kulit sederhana cerah dan botak
+👩🏼🦳	perempuan ton kulit sederhana cerah dan rambut putih
+👩🏼🦼	perempuan dalam kerusi roda bermotor ton kulit sederhana cerah
+👩🏼🦼➡	perempuan dalam kerusi roda bermotor ton kulit sederhana cerah dan menghadap kanan
+👩🏼🦽	perempuan dalam kereta roda manual ton kulit sederhana cerah
+👩🏼🦽➡	perempuan dalam kereta roda manual ton kulit sederhana cerah dan menghadap kanan
+👩🏼🫯👩🏻	wanita bergusti ton kulit sederhana cerah dan ton kulit cerah
+👩🏼🫯👩🏽	wanita bergusti ton kulit sederhana cerah dan ton kulit sederhana
+👩🏼🫯👩🏾	wanita bergusti ton kulit sederhana cerah dan ton kulit sederhana gelap
+👩🏼🫯👩🏿	wanita bergusti ton kulit sederhana cerah dan ton kulit gelap
 👩🏽	perempuan ton kulit sederhana
-👩🏽‍✈	juruterbang wanita ton kulit sederhana
-👩🏽‍❤‍👨🏻	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana dan ton kulit cerah
-👩🏽‍❤‍👨🏼	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana dan ton kulit sederhana cerah
-👩🏽‍❤‍👨🏽	pasangan dengan simbol hati perempuan lelaki dan ton kulit sederhana
-👩🏽‍❤‍👨🏾	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana dan ton kulit sederhana gelap
-👩🏽‍❤‍👨🏿	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana dan ton kulit gelap
-👩🏽‍❤‍👩🏻	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana dan ton kulit cerah
-👩🏽‍❤‍👩🏼	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana dan ton kulit sederhana cerah
-👩🏽‍❤‍👩🏽	pasangan dengan simbol hati perempuan perempuan dan ton kulit sederhana
-👩🏽‍❤‍👩🏾	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana dan ton kulit sederhana gelap
-👩🏽‍❤‍👩🏿	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana dan ton kulit gelap
-👩🏽‍❤‍💋‍👨🏻	cium perempuan lelaki ton kulit sederhana dan ton kulit cerah
-👩🏽‍❤‍💋‍👨🏼	cium perempuan lelaki ton kulit sederhana dan ton kulit sederhana cerah
-👩🏽‍❤‍💋‍👨🏽	cium perempuan lelaki dan ton kulit sederhana
-👩🏽‍❤‍💋‍👨🏾	cium perempuan lelaki ton kulit sederhana dan ton kulit sederhana gelap
-👩🏽‍❤‍💋‍👨🏿	cium perempuan lelaki ton kulit sederhana dan ton kulit gelap
-👩🏽‍❤‍💋‍👩🏻	cium perempuan perempuan ton kulit sederhana dan ton kulit cerah
-👩🏽‍❤‍💋‍👩🏼	cium perempuan perempuan ton kulit sederhana dan ton kulit sederhana cerah
-👩🏽‍❤‍💋‍👩🏽	cium perempuan perempuan dan ton kulit sederhana
-👩🏽‍❤‍💋‍👩🏾	cium perempuan perempuan ton kulit sederhana dan ton kulit sederhana gelap
-👩🏽‍❤‍💋‍👩🏿	cium perempuan perempuan ton kulit sederhana dan ton kulit gelap
-👩🏽‍⚕	pekerja kesihatan wanita ton kulit sederhana
-👩🏽‍⚖	hakim wanita ton kulit sederhana
-👩🏽‍🌾	petani wanita ton kulit sederhana
-👩🏽‍🍳	tukang masak wanita ton kulit sederhana
-👩🏽‍🍼	wanita menyusui bayi ton kulit sederhana
-👩🏽‍🎓	pelajar wanita ton kulit sederhana
-👩🏽‍🎤	penyanyi wanita ton kulit sederhana
-👩🏽‍🎨	pelukis wanita ton kulit sederhana
-👩🏽‍🏫	guru wanita ton kulit sederhana
-👩🏽‍🏭	pekerja kilang wanita ton kulit sederhana
-👩🏽‍🐰‍👩🏻	perempuan berpesta ton kulit sederhana dan ton kulit cerah
-👩🏽‍🐰‍👩🏼	perempuan berpesta ton kulit sederhana dan ton kulit sederhana cerah
-👩🏽‍🐰‍👩🏾	perempuan berpesta ton kulit sederhana dan ton kulit sederhana gelap
-👩🏽‍🐰‍👩🏿	perempuan berpesta ton kulit sederhana dan ton kulit gelap
-👩🏽‍💻	ahli teknologi wanita ton kulit sederhana
-👩🏽‍💼	pekerja pejabat wanita ton kulit sederhana
-👩🏽‍🔧	mekanik wanita ton kulit sederhana
-👩🏽‍🔬	saintis wanita ton kulit sederhana
-👩🏽‍🚀	angkasawati ton kulit sederhana
-👩🏽‍🚒	ahli bomba wanita ton kulit sederhana
-👩🏽‍🤝‍👨🏻	lelaki dan wanita berpegangan tangan ton kulit sederhana dan ton kulit cerah
-👩🏽‍🤝‍👨🏼	lelaki dan wanita berpegangan tangan ton kulit sederhana dan ton kulit sederhana cerah
-👩🏽‍🤝‍👨🏾	lelaki dan wanita berpegangan tangan ton kulit sederhana dan ton kulit sederhana gelap
-👩🏽‍🤝‍👨🏿	lelaki dan wanita berpegangan tangan ton kulit sederhana dan ton kulit gelap
-👩🏽‍🤝‍👩🏻	dua wanita berpegangan tangan ton kulit sederhana dan ton kulit cerah
-👩🏽‍🤝‍👩🏼	dua wanita berpegangan tangan ton kulit sederhana dan ton kulit sederhana cerah
-👩🏽‍🤝‍👩🏾	dua wanita berpegangan tangan ton kulit sederhana dan ton kulit sederhana gelap
-👩🏽‍🤝‍👩🏿	dua wanita berpegangan tangan ton kulit sederhana dan ton kulit gelap
-👩🏽‍🦯	perempuan dengan tongkat putih ton kulit sederhana
-👩🏽‍🦯‍➡	perempuan dengan tongkat putih ton kulit sederhana dan menghadap kanan
-👩🏽‍🦰	perempuan ton kulit sederhana dan rambut merah
-👩🏽‍🦱	perempuan ton kulit sederhana dan rambut kerinting
-👩🏽‍🦲	perempuan ton kulit sederhana dan botak
-👩🏽‍🦳	perempuan ton kulit sederhana dan rambut putih
-👩🏽‍🦼	perempuan dalam kerusi roda bermotor ton kulit sederhana
-👩🏽‍🦼‍➡	perempuan dalam kerusi roda bermotor ton kulit sederhana dan menghadap kanan
-👩🏽‍🦽	perempuan dalam kereta roda manual ton kulit sederhana
-👩🏽‍🦽‍➡	perempuan dalam kereta roda manual ton kulit sederhana dan menghadap kanan
-👩🏽‍🫯‍👩🏻	wanita bergusti ton kulit sederhana dan ton kulit cerah
-👩🏽‍🫯‍👩🏼	wanita bergusti ton kulit sederhana dan ton kulit sederhana cerah
-👩🏽‍🫯‍👩🏾	wanita bergusti ton kulit sederhana dan ton kulit sederhana gelap
-👩🏽‍🫯‍👩🏿	wanita bergusti ton kulit sederhana dan ton kulit gelap
+👩🏽✈	juruterbang wanita ton kulit sederhana
+👩🏽❤👨🏻	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana dan ton kulit cerah
+👩🏽❤👨🏼	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana dan ton kulit sederhana cerah
+👩🏽❤👨🏽	pasangan dengan simbol hati perempuan lelaki dan ton kulit sederhana
+👩🏽❤👨🏾	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana dan ton kulit sederhana gelap
+👩🏽❤👨🏿	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana dan ton kulit gelap
+👩🏽❤👩🏻	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana dan ton kulit cerah
+👩🏽❤👩🏼	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana dan ton kulit sederhana cerah
+👩🏽❤👩🏽	pasangan dengan simbol hati perempuan perempuan dan ton kulit sederhana
+👩🏽❤👩🏾	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana dan ton kulit sederhana gelap
+👩🏽❤👩🏿	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana dan ton kulit gelap
+👩🏽❤💋👨🏻	cium perempuan lelaki ton kulit sederhana dan ton kulit cerah
+👩🏽❤💋👨🏼	cium perempuan lelaki ton kulit sederhana dan ton kulit sederhana cerah
+👩🏽❤💋👨🏽	cium perempuan lelaki dan ton kulit sederhana
+👩🏽❤💋👨🏾	cium perempuan lelaki ton kulit sederhana dan ton kulit sederhana gelap
+👩🏽❤💋👨🏿	cium perempuan lelaki ton kulit sederhana dan ton kulit gelap
+👩🏽❤💋👩🏻	cium perempuan perempuan ton kulit sederhana dan ton kulit cerah
+👩🏽❤💋👩🏼	cium perempuan perempuan ton kulit sederhana dan ton kulit sederhana cerah
+👩🏽❤💋👩🏽	cium perempuan perempuan dan ton kulit sederhana
+👩🏽❤💋👩🏾	cium perempuan perempuan ton kulit sederhana dan ton kulit sederhana gelap
+👩🏽❤💋👩🏿	cium perempuan perempuan ton kulit sederhana dan ton kulit gelap
+👩🏽⚕	pekerja kesihatan wanita ton kulit sederhana
+👩🏽⚖	hakim wanita ton kulit sederhana
+👩🏽🌾	petani wanita ton kulit sederhana
+👩🏽🍳	tukang masak wanita ton kulit sederhana
+👩🏽🍼	wanita menyusui bayi ton kulit sederhana
+👩🏽🎓	pelajar wanita ton kulit sederhana
+👩🏽🎤	penyanyi wanita ton kulit sederhana
+👩🏽🎨	pelukis wanita ton kulit sederhana
+👩🏽🏫	guru wanita ton kulit sederhana
+👩🏽🏭	pekerja kilang wanita ton kulit sederhana
+👩🏽🐰👩🏻	perempuan berpesta ton kulit sederhana dan ton kulit cerah
+👩🏽🐰👩🏼	perempuan berpesta ton kulit sederhana dan ton kulit sederhana cerah
+👩🏽🐰👩🏾	perempuan berpesta ton kulit sederhana dan ton kulit sederhana gelap
+👩🏽🐰👩🏿	perempuan berpesta ton kulit sederhana dan ton kulit gelap
+👩🏽💻	ahli teknologi wanita ton kulit sederhana
+👩🏽💼	pekerja pejabat wanita ton kulit sederhana
+👩🏽🔧	mekanik wanita ton kulit sederhana
+👩🏽🔬	saintis wanita ton kulit sederhana
+👩🏽🚀	angkasawati ton kulit sederhana
+👩🏽🚒	ahli bomba wanita ton kulit sederhana
+👩🏽🤝👨🏻	lelaki dan wanita berpegangan tangan ton kulit sederhana dan ton kulit cerah
+👩🏽🤝👨🏼	lelaki dan wanita berpegangan tangan ton kulit sederhana dan ton kulit sederhana cerah
+👩🏽🤝👨🏾	lelaki dan wanita berpegangan tangan ton kulit sederhana dan ton kulit sederhana gelap
+👩🏽🤝👨🏿	lelaki dan wanita berpegangan tangan ton kulit sederhana dan ton kulit gelap
+👩🏽🤝👩🏻	dua wanita berpegangan tangan ton kulit sederhana dan ton kulit cerah
+👩🏽🤝👩🏼	dua wanita berpegangan tangan ton kulit sederhana dan ton kulit sederhana cerah
+👩🏽🤝👩🏾	dua wanita berpegangan tangan ton kulit sederhana dan ton kulit sederhana gelap
+👩🏽🤝👩🏿	dua wanita berpegangan tangan ton kulit sederhana dan ton kulit gelap
+👩🏽🦯	perempuan dengan tongkat putih ton kulit sederhana
+👩🏽🦯➡	perempuan dengan tongkat putih ton kulit sederhana dan menghadap kanan
+👩🏽🦰	perempuan ton kulit sederhana dan rambut merah
+👩🏽🦱	perempuan ton kulit sederhana dan rambut kerinting
+👩🏽🦲	perempuan ton kulit sederhana dan botak
+👩🏽🦳	perempuan ton kulit sederhana dan rambut putih
+👩🏽🦼	perempuan dalam kerusi roda bermotor ton kulit sederhana
+👩🏽🦼➡	perempuan dalam kerusi roda bermotor ton kulit sederhana dan menghadap kanan
+👩🏽🦽	perempuan dalam kereta roda manual ton kulit sederhana
+👩🏽🦽➡	perempuan dalam kereta roda manual ton kulit sederhana dan menghadap kanan
+👩🏽🫯👩🏻	wanita bergusti ton kulit sederhana dan ton kulit cerah
+👩🏽🫯👩🏼	wanita bergusti ton kulit sederhana dan ton kulit sederhana cerah
+👩🏽🫯👩🏾	wanita bergusti ton kulit sederhana dan ton kulit sederhana gelap
+👩🏽🫯👩🏿	wanita bergusti ton kulit sederhana dan ton kulit gelap
 👩🏾	perempuan ton kulit sederhana gelap
-👩🏾‍✈	juruterbang wanita ton kulit sederhana gelap
-👩🏾‍❤‍👨🏻	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana gelap dan ton kulit cerah
-👩🏾‍❤‍👨🏼	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana gelap dan ton kulit sederhana cerah
-👩🏾‍❤‍👨🏽	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana gelap dan ton kulit sederhana
-👩🏾‍❤‍👨🏾	pasangan dengan simbol hati perempuan lelaki dan ton kulit sederhana gelap
-👩🏾‍❤‍👨🏿	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana gelap dan ton kulit gelap
-👩🏾‍❤‍👩🏻	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana gelap dan ton kulit cerah
-👩🏾‍❤‍👩🏼	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana gelap dan ton kulit sederhana cerah
-👩🏾‍❤‍👩🏽	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana gelap dan ton kulit sederhana
-👩🏾‍❤‍👩🏾	pasangan dengan simbol hati perempuan perempuan dan ton kulit sederhana gelap
-👩🏾‍❤‍👩🏿	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana gelap dan ton kulit gelap
-👩🏾‍❤‍💋‍👨🏻	cium perempuan lelaki ton kulit sederhana gelap dan ton kulit cerah
-👩🏾‍❤‍💋‍👨🏼	cium perempuan lelaki ton kulit sederhana gelap dan ton kulit sederhana cerah
-👩🏾‍❤‍💋‍👨🏽	cium perempuan lelaki ton kulit sederhana gelap dan ton kulit sederhana
-👩🏾‍❤‍💋‍👨🏾	cium perempuan lelaki dan ton kulit sederhana gelap
-👩🏾‍❤‍💋‍👨🏿	cium perempuan lelaki ton kulit sederhana gelap dan ton kulit gelap
-👩🏾‍❤‍💋‍👩🏻	cium perempuan perempuan ton kulit sederhana gelap dan ton kulit cerah
-👩🏾‍❤‍💋‍👩🏼	cium perempuan perempuan ton kulit sederhana gelap dan ton kulit sederhana cerah
-👩🏾‍❤‍💋‍👩🏽	cium perempuan perempuan ton kulit sederhana gelap dan ton kulit sederhana
-👩🏾‍❤‍💋‍👩🏾	cium perempuan perempuan dan ton kulit sederhana gelap
-👩🏾‍❤‍💋‍👩🏿	cium perempuan perempuan ton kulit sederhana gelap dan ton kulit gelap
-👩🏾‍⚕	pekerja kesihatan wanita ton kulit sederhana gelap
-👩🏾‍⚖	hakim wanita ton kulit sederhana gelap
-👩🏾‍🌾	petani wanita ton kulit sederhana gelap
-👩🏾‍🍳	tukang masak wanita ton kulit sederhana gelap
-👩🏾‍🍼	wanita menyusui bayi ton kulit sederhana gelap
-👩🏾‍🎓	pelajar wanita ton kulit sederhana gelap
-👩🏾‍🎤	penyanyi wanita ton kulit sederhana gelap
-👩🏾‍🎨	pelukis wanita ton kulit sederhana gelap
-👩🏾‍🏫	guru wanita ton kulit sederhana gelap
-👩🏾‍🏭	pekerja kilang wanita ton kulit sederhana gelap
-👩🏾‍🐰‍👩🏻	perempuan berpesta ton kulit sederhana gelap dan ton kulit cerah
-👩🏾‍🐰‍👩🏼	perempuan berpesta ton kulit sederhana gelap dan ton kulit sederhana cerah
-👩🏾‍🐰‍👩🏽	perempuan berpesta ton kulit sederhana gelap dan ton kulit sederhana
-👩🏾‍🐰‍👩🏿	perempuan berpesta ton kulit sederhana gelap dan ton kulit gelap
-👩🏾‍💻	ahli teknologi wanita ton kulit sederhana gelap
-👩🏾‍💼	pekerja pejabat wanita ton kulit sederhana gelap
-👩🏾‍🔧	mekanik wanita ton kulit sederhana gelap
-👩🏾‍🔬	saintis wanita ton kulit sederhana gelap
-👩🏾‍🚀	angkasawati ton kulit sederhana gelap
-👩🏾‍🚒	ahli bomba wanita ton kulit sederhana gelap
-👩🏾‍🤝‍👨🏻	lelaki dan wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit cerah
-👩🏾‍🤝‍👨🏼	lelaki dan wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana cerah
-👩🏾‍🤝‍👨🏽	lelaki dan wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana
-👩🏾‍🤝‍👨🏿	lelaki dan wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit gelap
-👩🏾‍🤝‍👩🏻	dua wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit cerah
-👩🏾‍🤝‍👩🏼	dua wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana cerah
-👩🏾‍🤝‍👩🏽	dua wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana
-👩🏾‍🤝‍👩🏿	dua wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit gelap
-👩🏾‍🦯	perempuan dengan tongkat putih ton kulit sederhana gelap
-👩🏾‍🦯‍➡	perempuan dengan tongkat putih ton kulit sederhana gelap dan menghadap kanan
-👩🏾‍🦰	perempuan ton kulit sederhana gelap dan rambut merah
-👩🏾‍🦱	perempuan ton kulit sederhana gelap dan rambut kerinting
-👩🏾‍🦲	perempuan ton kulit sederhana gelap dan botak
-👩🏾‍🦳	perempuan ton kulit sederhana gelap dan rambut putih
-👩🏾‍🦼	perempuan dalam kerusi roda bermotor ton kulit sederhana gelap
-👩🏾‍🦼‍➡	perempuan dalam kerusi roda bermotor ton kulit sederhana gelap dan menghadap kanan
-👩🏾‍🦽	perempuan dalam kereta roda manual ton kulit sederhana gelap
-👩🏾‍🦽‍➡	perempuan dalam kereta roda manual ton kulit sederhana gelap dan menghadap kanan
-👩🏾‍🫯‍👩🏻	wanita bergusti ton kulit sederhana gelap dan ton kulit cerah
-👩🏾‍🫯‍👩🏼	wanita bergusti ton kulit sederhana gelap dan ton kulit sederhana cerah
-👩🏾‍🫯‍👩🏽	wanita bergusti ton kulit sederhana gelap dan ton kulit sederhana
-👩🏾‍🫯‍👩🏿	wanita bergusti ton kulit sederhana gelap dan ton kulit gelap
+👩🏾✈	juruterbang wanita ton kulit sederhana gelap
+👩🏾❤👨🏻	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana gelap dan ton kulit cerah
+👩🏾❤👨🏼	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana gelap dan ton kulit sederhana cerah
+👩🏾❤👨🏽	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana gelap dan ton kulit sederhana
+👩🏾❤👨🏾	pasangan dengan simbol hati perempuan lelaki dan ton kulit sederhana gelap
+👩🏾❤👨🏿	pasangan dengan simbol hati perempuan lelaki ton kulit sederhana gelap dan ton kulit gelap
+👩🏾❤👩🏻	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana gelap dan ton kulit cerah
+👩🏾❤👩🏼	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana gelap dan ton kulit sederhana cerah
+👩🏾❤👩🏽	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana gelap dan ton kulit sederhana
+👩🏾❤👩🏾	pasangan dengan simbol hati perempuan perempuan dan ton kulit sederhana gelap
+👩🏾❤👩🏿	pasangan dengan simbol hati perempuan perempuan ton kulit sederhana gelap dan ton kulit gelap
+👩🏾❤💋👨🏻	cium perempuan lelaki ton kulit sederhana gelap dan ton kulit cerah
+👩🏾❤💋👨🏼	cium perempuan lelaki ton kulit sederhana gelap dan ton kulit sederhana cerah
+👩🏾❤💋👨🏽	cium perempuan lelaki ton kulit sederhana gelap dan ton kulit sederhana
+👩🏾❤💋👨🏾	cium perempuan lelaki dan ton kulit sederhana gelap
+👩🏾❤💋👨🏿	cium perempuan lelaki ton kulit sederhana gelap dan ton kulit gelap
+👩🏾❤💋👩🏻	cium perempuan perempuan ton kulit sederhana gelap dan ton kulit cerah
+👩🏾❤💋👩🏼	cium perempuan perempuan ton kulit sederhana gelap dan ton kulit sederhana cerah
+👩🏾❤💋👩🏽	cium perempuan perempuan ton kulit sederhana gelap dan ton kulit sederhana
+👩🏾❤💋👩🏾	cium perempuan perempuan dan ton kulit sederhana gelap
+👩🏾❤💋👩🏿	cium perempuan perempuan ton kulit sederhana gelap dan ton kulit gelap
+👩🏾⚕	pekerja kesihatan wanita ton kulit sederhana gelap
+👩🏾⚖	hakim wanita ton kulit sederhana gelap
+👩🏾🌾	petani wanita ton kulit sederhana gelap
+👩🏾🍳	tukang masak wanita ton kulit sederhana gelap
+👩🏾🍼	wanita menyusui bayi ton kulit sederhana gelap
+👩🏾🎓	pelajar wanita ton kulit sederhana gelap
+👩🏾🎤	penyanyi wanita ton kulit sederhana gelap
+👩🏾🎨	pelukis wanita ton kulit sederhana gelap
+👩🏾🏫	guru wanita ton kulit sederhana gelap
+👩🏾🏭	pekerja kilang wanita ton kulit sederhana gelap
+👩🏾🐰👩🏻	perempuan berpesta ton kulit sederhana gelap dan ton kulit cerah
+👩🏾🐰👩🏼	perempuan berpesta ton kulit sederhana gelap dan ton kulit sederhana cerah
+👩🏾🐰👩🏽	perempuan berpesta ton kulit sederhana gelap dan ton kulit sederhana
+👩🏾🐰👩🏿	perempuan berpesta ton kulit sederhana gelap dan ton kulit gelap
+👩🏾💻	ahli teknologi wanita ton kulit sederhana gelap
+👩🏾💼	pekerja pejabat wanita ton kulit sederhana gelap
+👩🏾🔧	mekanik wanita ton kulit sederhana gelap
+👩🏾🔬	saintis wanita ton kulit sederhana gelap
+👩🏾🚀	angkasawati ton kulit sederhana gelap
+👩🏾🚒	ahli bomba wanita ton kulit sederhana gelap
+👩🏾🤝👨🏻	lelaki dan wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit cerah
+👩🏾🤝👨🏼	lelaki dan wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana cerah
+👩🏾🤝👨🏽	lelaki dan wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana
+👩🏾🤝👨🏿	lelaki dan wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit gelap
+👩🏾🤝👩🏻	dua wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit cerah
+👩🏾🤝👩🏼	dua wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana cerah
+👩🏾🤝👩🏽	dua wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana
+👩🏾🤝👩🏿	dua wanita berpegangan tangan ton kulit sederhana gelap dan ton kulit gelap
+👩🏾🦯	perempuan dengan tongkat putih ton kulit sederhana gelap
+👩🏾🦯➡	perempuan dengan tongkat putih ton kulit sederhana gelap dan menghadap kanan
+👩🏾🦰	perempuan ton kulit sederhana gelap dan rambut merah
+👩🏾🦱	perempuan ton kulit sederhana gelap dan rambut kerinting
+👩🏾🦲	perempuan ton kulit sederhana gelap dan botak
+👩🏾🦳	perempuan ton kulit sederhana gelap dan rambut putih
+👩🏾🦼	perempuan dalam kerusi roda bermotor ton kulit sederhana gelap
+👩🏾🦼➡	perempuan dalam kerusi roda bermotor ton kulit sederhana gelap dan menghadap kanan
+👩🏾🦽	perempuan dalam kereta roda manual ton kulit sederhana gelap
+👩🏾🦽➡	perempuan dalam kereta roda manual ton kulit sederhana gelap dan menghadap kanan
+👩🏾🫯👩🏻	wanita bergusti ton kulit sederhana gelap dan ton kulit cerah
+👩🏾🫯👩🏼	wanita bergusti ton kulit sederhana gelap dan ton kulit sederhana cerah
+👩🏾🫯👩🏽	wanita bergusti ton kulit sederhana gelap dan ton kulit sederhana
+👩🏾🫯👩🏿	wanita bergusti ton kulit sederhana gelap dan ton kulit gelap
 👩🏿	perempuan ton kulit gelap
-👩🏿‍✈	juruterbang wanita ton kulit gelap
-👩🏿‍❤‍👨🏻	pasangan dengan simbol hati perempuan lelaki ton kulit gelap dan ton kulit cerah
-👩🏿‍❤‍👨🏼	pasangan dengan simbol hati perempuan lelaki ton kulit gelap dan ton kulit sederhana cerah
-👩🏿‍❤‍👨🏽	pasangan dengan simbol hati perempuan lelaki ton kulit gelap dan ton kulit sederhana
-👩🏿‍❤‍👨🏾	pasangan dengan simbol hati perempuan lelaki ton kulit gelap dan ton kulit sederhana gelap
-👩🏿‍❤‍👨🏿	pasangan dengan simbol hati perempuan lelaki dan ton kulit gelap
-👩🏿‍❤‍👩🏻	pasangan dengan simbol hati perempuan perempuan ton kulit gelap dan ton kulit cerah
-👩🏿‍❤‍👩🏼	pasangan dengan simbol hati perempuan perempuan ton kulit gelap dan ton kulit sederhana cerah
-👩🏿‍❤‍👩🏽	pasangan dengan simbol hati perempuan perempuan ton kulit gelap dan ton kulit sederhana
-👩🏿‍❤‍👩🏾	pasangan dengan simbol hati perempuan perempuan ton kulit gelap dan ton kulit sederhana gelap
-👩🏿‍❤‍👩🏿	pasangan dengan simbol hati perempuan perempuan dan ton kulit gelap
-👩🏿‍❤‍💋‍👨🏻	cium perempuan lelaki ton kulit gelap dan ton kulit cerah
-👩🏿‍❤‍💋‍👨🏼	cium perempuan lelaki ton kulit gelap dan ton kulit sederhana cerah
-👩🏿‍❤‍💋‍👨🏽	cium perempuan lelaki ton kulit gelap dan ton kulit sederhana
-👩🏿‍❤‍💋‍👨🏾	cium perempuan lelaki ton kulit gelap dan ton kulit sederhana gelap
-👩🏿‍❤‍💋‍👨🏿	cium perempuan lelaki dan ton kulit gelap
-👩🏿‍❤‍💋‍👩🏻	cium perempuan perempuan ton kulit gelap dan ton kulit cerah
-👩🏿‍❤‍💋‍👩🏼	cium perempuan perempuan ton kulit gelap dan ton kulit sederhana cerah
-👩🏿‍❤‍💋‍👩🏽	cium perempuan perempuan ton kulit gelap dan ton kulit sederhana
-👩🏿‍❤‍💋‍👩🏾	cium perempuan perempuan ton kulit gelap dan ton kulit sederhana gelap
-👩🏿‍❤‍💋‍👩🏿	cium perempuan perempuan dan ton kulit gelap
-👩🏿‍⚕	pekerja kesihatan wanita ton kulit gelap
-👩🏿‍⚖	hakim wanita ton kulit gelap
-👩🏿‍🌾	petani wanita ton kulit gelap
-👩🏿‍🍳	tukang masak wanita ton kulit gelap
-👩🏿‍🍼	wanita menyusui bayi ton kulit gelap
-👩🏿‍🎓	pelajar wanita ton kulit gelap
-👩🏿‍🎤	penyanyi wanita ton kulit gelap
-👩🏿‍🎨	pelukis wanita ton kulit gelap
-👩🏿‍🏫	guru wanita ton kulit gelap
-👩🏿‍🏭	pekerja kilang wanita ton kulit gelap
-👩🏿‍🐰‍👩🏻	perempuan berpesta ton kulit gelap dan ton kulit cerah
-👩🏿‍🐰‍👩🏼	perempuan berpesta ton kulit gelap dan ton kulit sederhana cerah
-👩🏿‍🐰‍👩🏽	perempuan berpesta ton kulit gelap dan ton kulit sederhana
-👩🏿‍🐰‍👩🏾	perempuan berpesta ton kulit gelap dan ton kulit sederhana gelap
-👩🏿‍💻	ahli teknologi wanita ton kulit gelap
-👩🏿‍💼	pekerja pejabat wanita ton kulit gelap
-👩🏿‍🔧	mekanik wanita ton kulit gelap
-👩🏿‍🔬	saintis wanita ton kulit gelap
-👩🏿‍🚀	angkasawati ton kulit gelap
-👩🏿‍🚒	ahli bomba wanita ton kulit gelap
-👩🏿‍🤝‍👨🏻	lelaki dan wanita berpegangan tangan ton kulit gelap dan ton kulit cerah
-👩🏿‍🤝‍👨🏼	lelaki dan wanita berpegangan tangan ton kulit gelap dan ton kulit sederhana cerah
-👩🏿‍🤝‍👨🏽	lelaki dan wanita berpegangan tangan ton kulit gelap dan ton kulit sederhana
-👩🏿‍🤝‍👨🏾	lelaki dan wanita berpegangan tangan ton kulit gelap dan ton kulit sederhana gelap
-👩🏿‍🤝‍👩🏻	dua wanita berpegangan tangan ton kulit gelap dan ton kulit cerah
-👩🏿‍🤝‍👩🏼	dua wanita berpegangan tangan ton kulit gelap dan ton kulit sederhana cerah
-👩🏿‍🤝‍👩🏽	dua wanita berpegangan tangan ton kulit gelap dan ton kulit sederhana
-👩🏿‍🤝‍👩🏾	dua wanita berpegangan tangan ton kulit gelap dan ton kulit sederhana gelap
-👩🏿‍🦯	perempuan dengan tongkat putih ton kulit gelap
-👩🏿‍🦯‍➡	perempuan dengan tongkat putih ton kulit gelap dan menghadap kanan
-👩🏿‍🦰	perempuan ton kulit gelap dan rambut merah
-👩🏿‍🦱	perempuan ton kulit gelap dan rambut kerinting
-👩🏿‍🦲	perempuan ton kulit gelap dan botak
-👩🏿‍🦳	perempuan ton kulit gelap dan rambut putih
-👩🏿‍🦼	perempuan dalam kerusi roda bermotor ton kulit gelap
-👩🏿‍🦼‍➡	perempuan dalam kerusi roda bermotor ton kulit gelap dan menghadap kanan
-👩🏿‍🦽	perempuan dalam kereta roda manual ton kulit gelap
-👩🏿‍🦽‍➡	perempuan dalam kereta roda manual ton kulit gelap dan menghadap kanan
-👩🏿‍🫯‍👩🏻	wanita bergusti ton kulit gelap dan ton kulit cerah
-👩🏿‍🫯‍👩🏼	wanita bergusti ton kulit gelap dan ton kulit sederhana cerah
-👩🏿‍🫯‍👩🏽	wanita bergusti ton kulit gelap dan ton kulit sederhana
-👩🏿‍🫯‍👩🏾	wanita bergusti ton kulit gelap dan ton kulit sederhana gelap
-👩‍👦	keluarga perempuan dan kanak-kanak lelaki
-👩‍👦‍👦	keluarga perempuan kanak-kanak lelaki dan kanak-kanak lelaki
-👩‍👧	keluarga perempuan dan budak perempuan
-👩‍👧‍👦	keluarga perempuan budak perempuan dan kanak-kanak lelaki
-👩‍👧‍👧	keluarga perempuan budak perempuan dan budak perempuan
-👩‍👩‍👦	keluarga perempuan perempuan dan kanak-kanak lelaki
-👩‍👩‍👦‍👦	keluarga perempuan perempuan kanak-kanak lelaki dan kanak-kanak lelaki
-👩‍👩‍👧	keluarga perempuan perempuan dan budak perempuan
-👩‍👩‍👧‍👦	keluarga perempuan perempuan budak perempuan dan kanak-kanak lelaki
-👩‍👩‍👧‍👧	keluarga perempuan perempuan budak perempuan dan budak perempuan
-👩‍💻	ahli teknologi wanita
-👩‍💼	pekerja pejabat wanita
-👩‍🔧	mekanik wanita
-👩‍🔬	saintis wanita
-👩‍🚀	angkasawati
-👩‍🚒	ahli bomba wanita
-👩‍🦯	perempuan dengan tongkat putih
-👩‍🦯‍➡	perempuan dengan tongkat putih menghadap kanan
-👩‍🦰	perempuan rambut merah
-👩‍🦱	perempuan rambut kerinting
-👩‍🦲	perempuan botak
-👩‍🦳	perempuan rambut putih
-👩‍🦼	perempuan dalam kerusi roda bermotor
-👩‍🦼‍➡	perempuan dalam kerusi roda bermotor menghadap kanan
-👩‍🦽	perempuan dalam kereta roda manual
-👩‍🦽‍➡	perempuan dalam kereta roda manual menghadap kanan
+👩🏿✈	juruterbang wanita ton kulit gelap
+👩🏿❤👨🏻	pasangan dengan simbol hati perempuan lelaki ton kulit gelap dan ton kulit cerah
+👩🏿❤👨🏼	pasangan dengan simbol hati perempuan lelaki ton kulit gelap dan ton kulit sederhana cerah
+👩🏿❤👨🏽	pasangan dengan simbol hati perempuan lelaki ton kulit gelap dan ton kulit sederhana
+👩🏿❤👨🏾	pasangan dengan simbol hati perempuan lelaki ton kulit gelap dan ton kulit sederhana gelap
+👩🏿❤👨🏿	pasangan dengan simbol hati perempuan lelaki dan ton kulit gelap
+👩🏿❤👩🏻	pasangan dengan simbol hati perempuan perempuan ton kulit gelap dan ton kulit cerah
+👩🏿❤👩🏼	pasangan dengan simbol hati perempuan perempuan ton kulit gelap dan ton kulit sederhana cerah
+👩🏿❤👩🏽	pasangan dengan simbol hati perempuan perempuan ton kulit gelap dan ton kulit sederhana
+👩🏿❤👩🏾	pasangan dengan simbol hati perempuan perempuan ton kulit gelap dan ton kulit sederhana gelap
+👩🏿❤👩🏿	pasangan dengan simbol hati perempuan perempuan dan ton kulit gelap
+👩🏿❤💋👨🏻	cium perempuan lelaki ton kulit gelap dan ton kulit cerah
+👩🏿❤💋👨🏼	cium perempuan lelaki ton kulit gelap dan ton kulit sederhana cerah
+👩🏿❤💋👨🏽	cium perempuan lelaki ton kulit gelap dan ton kulit sederhana
+👩🏿❤💋👨🏾	cium perempuan lelaki ton kulit gelap dan ton kulit sederhana gelap
+👩🏿❤💋👨🏿	cium perempuan lelaki dan ton kulit gelap
+👩🏿❤💋👩🏻	cium perempuan perempuan ton kulit gelap dan ton kulit cerah
+👩🏿❤💋👩🏼	cium perempuan perempuan ton kulit gelap dan ton kulit sederhana cerah
+👩🏿❤💋👩🏽	cium perempuan perempuan ton kulit gelap dan ton kulit sederhana
+👩🏿❤💋👩🏾	cium perempuan perempuan ton kulit gelap dan ton kulit sederhana gelap
+👩🏿❤💋👩🏿	cium perempuan perempuan dan ton kulit gelap
+👩🏿⚕	pekerja kesihatan wanita ton kulit gelap
+👩🏿⚖	hakim wanita ton kulit gelap
+👩🏿🌾	petani wanita ton kulit gelap
+👩🏿🍳	tukang masak wanita ton kulit gelap
+👩🏿🍼	wanita menyusui bayi ton kulit gelap
+👩🏿🎓	pelajar wanita ton kulit gelap
+👩🏿🎤	penyanyi wanita ton kulit gelap
+👩🏿🎨	pelukis wanita ton kulit gelap
+👩🏿🏫	guru wanita ton kulit gelap
+👩🏿🏭	pekerja kilang wanita ton kulit gelap
+👩🏿🐰👩🏻	perempuan berpesta ton kulit gelap dan ton kulit cerah
+👩🏿🐰👩🏼	perempuan berpesta ton kulit gelap dan ton kulit sederhana cerah
+👩🏿🐰👩🏽	perempuan berpesta ton kulit gelap dan ton kulit sederhana
+👩🏿🐰👩🏾	perempuan berpesta ton kulit gelap dan ton kulit sederhana gelap
+👩🏿💻	ahli teknologi wanita ton kulit gelap
+👩🏿💼	pekerja pejabat wanita ton kulit gelap
+👩🏿🔧	mekanik wanita ton kulit gelap
+👩🏿🔬	saintis wanita ton kulit gelap
+👩🏿🚀	angkasawati ton kulit gelap
+👩🏿🚒	ahli bomba wanita ton kulit gelap
+👩🏿🤝👨🏻	lelaki dan wanita berpegangan tangan ton kulit gelap dan ton kulit cerah
+👩🏿🤝👨🏼	lelaki dan wanita berpegangan tangan ton kulit gelap dan ton kulit sederhana cerah
+👩🏿🤝👨🏽	lelaki dan wanita berpegangan tangan ton kulit gelap dan ton kulit sederhana
+👩🏿🤝👨🏾	lelaki dan wanita berpegangan tangan ton kulit gelap dan ton kulit sederhana gelap
+👩🏿🤝👩🏻	dua wanita berpegangan tangan ton kulit gelap dan ton kulit cerah
+👩🏿🤝👩🏼	dua wanita berpegangan tangan ton kulit gelap dan ton kulit sederhana cerah
+👩🏿🤝👩🏽	dua wanita berpegangan tangan ton kulit gelap dan ton kulit sederhana
+👩🏿🤝👩🏾	dua wanita berpegangan tangan ton kulit gelap dan ton kulit sederhana gelap
+👩🏿🦯	perempuan dengan tongkat putih ton kulit gelap
+👩🏿🦯➡	perempuan dengan tongkat putih ton kulit gelap dan menghadap kanan
+👩🏿🦰	perempuan ton kulit gelap dan rambut merah
+👩🏿🦱	perempuan ton kulit gelap dan rambut kerinting
+👩🏿🦲	perempuan ton kulit gelap dan botak
+👩🏿🦳	perempuan ton kulit gelap dan rambut putih
+👩🏿🦼	perempuan dalam kerusi roda bermotor ton kulit gelap
+👩🏿🦼➡	perempuan dalam kerusi roda bermotor ton kulit gelap dan menghadap kanan
+👩🏿🦽	perempuan dalam kereta roda manual ton kulit gelap
+👩🏿🦽➡	perempuan dalam kereta roda manual ton kulit gelap dan menghadap kanan
+👩🏿🫯👩🏻	wanita bergusti ton kulit gelap dan ton kulit cerah
+👩🏿🫯👩🏼	wanita bergusti ton kulit gelap dan ton kulit sederhana cerah
+👩🏿🫯👩🏽	wanita bergusti ton kulit gelap dan ton kulit sederhana
+👩🏿🫯👩🏾	wanita bergusti ton kulit gelap dan ton kulit sederhana gelap
+👩👦	keluarga perempuan dan kanak-kanak lelaki
+👩👦👦	keluarga perempuan kanak-kanak lelaki dan kanak-kanak lelaki
+👩👧	keluarga perempuan dan budak perempuan
+👩👧👦	keluarga perempuan budak perempuan dan kanak-kanak lelaki
+👩👧👧	keluarga perempuan budak perempuan dan budak perempuan
+👩👩👦	keluarga perempuan perempuan dan kanak-kanak lelaki
+👩👩👦👦	keluarga perempuan perempuan kanak-kanak lelaki dan kanak-kanak lelaki
+👩👩👧	keluarga perempuan perempuan dan budak perempuan
+👩👩👧👦	keluarga perempuan perempuan budak perempuan dan kanak-kanak lelaki
+👩👩👧👧	keluarga perempuan perempuan budak perempuan dan budak perempuan
+👩💻	ahli teknologi wanita
+👩💼	pekerja pejabat wanita
+👩🔧	mekanik wanita
+👩🔬	saintis wanita
+👩🚀	angkasawati
+👩🚒	ahli bomba wanita
+👩🦯	perempuan dengan tongkat putih
+👩🦯➡	perempuan dengan tongkat putih menghadap kanan
+👩🦰	perempuan rambut merah
+👩🦱	perempuan rambut kerinting
+👩🦲	perempuan botak
+👩🦳	perempuan rambut putih
+👩🦼	perempuan dalam kerusi roda bermotor
+👩🦼➡	perempuan dalam kerusi roda bermotor menghadap kanan
+👩🦽	perempuan dalam kereta roda manual
+👩🦽➡	perempuan dalam kereta roda manual menghadap kanan
 👪	keluarga
 👫	lelaki dan wanita berpegangan tangan
 👫🏻	lelaki dan wanita berpegangan tangan ton kulit cerah
@@ -2005,77 +2006,77 @@ $textwords
 👭🏾	dua wanita berpegangan tangan ton kulit sederhana gelap
 👭🏿	dua wanita berpegangan tangan ton kulit gelap
 👮	pegawai polis
-👮‍♀	pegawai polis wanita
-👮‍♂	pegawai polis lelaki
+👮♀	pegawai polis wanita
+👮♂	pegawai polis lelaki
 👮🏻	pegawai polis ton kulit cerah
-👮🏻‍♀	pegawai polis wanita ton kulit cerah
-👮🏻‍♂	pegawai polis lelaki ton kulit cerah
+👮🏻♀	pegawai polis wanita ton kulit cerah
+👮🏻♂	pegawai polis lelaki ton kulit cerah
 👮🏼	pegawai polis ton kulit sederhana cerah
-👮🏼‍♀	pegawai polis wanita ton kulit sederhana cerah
-👮🏼‍♂	pegawai polis lelaki ton kulit sederhana cerah
+👮🏼♀	pegawai polis wanita ton kulit sederhana cerah
+👮🏼♂	pegawai polis lelaki ton kulit sederhana cerah
 👮🏽	pegawai polis ton kulit sederhana
-👮🏽‍♀	pegawai polis wanita ton kulit sederhana
-👮🏽‍♂	pegawai polis lelaki ton kulit sederhana
+👮🏽♀	pegawai polis wanita ton kulit sederhana
+👮🏽♂	pegawai polis lelaki ton kulit sederhana
 👮🏾	pegawai polis ton kulit sederhana gelap
-👮🏾‍♀	pegawai polis wanita ton kulit sederhana gelap
-👮🏾‍♂	pegawai polis lelaki ton kulit sederhana gelap
+👮🏾♀	pegawai polis wanita ton kulit sederhana gelap
+👮🏾♂	pegawai polis lelaki ton kulit sederhana gelap
 👮🏿	pegawai polis ton kulit gelap
-👮🏿‍♀	pegawai polis wanita ton kulit gelap
-👮🏿‍♂	pegawai polis lelaki ton kulit gelap
+👮🏿♀	pegawai polis wanita ton kulit gelap
+👮🏿♂	pegawai polis lelaki ton kulit gelap
 👯	orang dengan telinga arnab
-👯‍♀	perempuan berpesta
-👯‍♂	lelaki berpesta
+👯♀	perempuan berpesta
+👯♂	lelaki berpesta
 👯🏻	orang dengan telinga arnab ton kulit cerah
-👯🏻‍♀	perempuan berpesta ton kulit cerah
-👯🏻‍♂	lelaki berpesta ton kulit cerah
+👯🏻♀	perempuan berpesta ton kulit cerah
+👯🏻♂	lelaki berpesta ton kulit cerah
 👯🏼	orang dengan telinga arnab ton kulit sederhana cerah
-👯🏼‍♀	perempuan berpesta ton kulit sederhana cerah
-👯🏼‍♂	lelaki berpesta ton kulit sederhana cerah
+👯🏼♀	perempuan berpesta ton kulit sederhana cerah
+👯🏼♂	lelaki berpesta ton kulit sederhana cerah
 👯🏽	orang dengan telinga arnab ton kulit sederhana
-👯🏽‍♀	perempuan berpesta ton kulit sederhana
-👯🏽‍♂	lelaki berpesta ton kulit sederhana
+👯🏽♀	perempuan berpesta ton kulit sederhana
+👯🏽♂	lelaki berpesta ton kulit sederhana
 👯🏾	orang dengan telinga arnab ton kulit sederhana gelap
-👯🏾‍♀	perempuan berpesta ton kulit sederhana gelap
-👯🏾‍♂	lelaki berpesta ton kulit sederhana gelap
+👯🏾♀	perempuan berpesta ton kulit sederhana gelap
+👯🏾♂	lelaki berpesta ton kulit sederhana gelap
 👯🏿	orang dengan telinga arnab ton kulit gelap
-👯🏿‍♀	perempuan berpesta ton kulit gelap
-👯🏿‍♂	lelaki berpesta ton kulit gelap
+👯🏿♀	perempuan berpesta ton kulit gelap
+👯🏿♂	lelaki berpesta ton kulit gelap
 👰	orang memakai vel
-👰‍♀	wanita memakai vel
-👰‍♂	lelaki memakai vel
+👰♀	wanita memakai vel
+👰♂	lelaki memakai vel
 👰🏻	orang memakai vel ton kulit cerah
-👰🏻‍♀	wanita memakai vel ton kulit cerah
-👰🏻‍♂	lelaki memakai vel ton kulit cerah
+👰🏻♀	wanita memakai vel ton kulit cerah
+👰🏻♂	lelaki memakai vel ton kulit cerah
 👰🏼	orang memakai vel ton kulit sederhana cerah
-👰🏼‍♀	wanita memakai vel ton kulit sederhana cerah
-👰🏼‍♂	lelaki memakai vel ton kulit sederhana cerah
+👰🏼♀	wanita memakai vel ton kulit sederhana cerah
+👰🏼♂	lelaki memakai vel ton kulit sederhana cerah
 👰🏽	orang memakai vel ton kulit sederhana
-👰🏽‍♀	wanita memakai vel ton kulit sederhana
-👰🏽‍♂	lelaki memakai vel ton kulit sederhana
+👰🏽♀	wanita memakai vel ton kulit sederhana
+👰🏽♂	lelaki memakai vel ton kulit sederhana
 👰🏾	orang memakai vel ton kulit sederhana gelap
-👰🏾‍♀	wanita memakai vel ton kulit sederhana gelap
-👰🏾‍♂	lelaki memakai vel ton kulit sederhana gelap
+👰🏾♀	wanita memakai vel ton kulit sederhana gelap
+👰🏾♂	lelaki memakai vel ton kulit sederhana gelap
 👰🏿	orang memakai vel ton kulit gelap
-👰🏿‍♀	wanita memakai vel ton kulit gelap
-👰🏿‍♂	lelaki memakai vel ton kulit gelap
+👰🏿♀	wanita memakai vel ton kulit gelap
+👰🏿♂	lelaki memakai vel ton kulit gelap
 👱	orang rambut perang
-👱‍♀	perempuan rambut perang
-👱‍♂	lelaki rambut perang
+👱♀	perempuan rambut perang
+👱♂	lelaki rambut perang
 👱🏻	orang ton kulit cerah dan rambut perang
-👱🏻‍♀	perempuan ton kulit cerah dan rambut perang
-👱🏻‍♂	lelaki ton kulit cerah dan rambut perang
+👱🏻♀	perempuan ton kulit cerah dan rambut perang
+👱🏻♂	lelaki ton kulit cerah dan rambut perang
 👱🏼	orang ton kulit sederhana cerah dan rambut perang
-👱🏼‍♀	perempuan ton kulit sederhana cerah dan rambut perang
-👱🏼‍♂	lelaki ton kulit sederhana cerah dan rambut perang
+👱🏼♀	perempuan ton kulit sederhana cerah dan rambut perang
+👱🏼♂	lelaki ton kulit sederhana cerah dan rambut perang
 👱🏽	orang ton kulit sederhana dan rambut perang
-👱🏽‍♀	perempuan ton kulit sederhana dan rambut perang
-👱🏽‍♂	lelaki ton kulit sederhana dan rambut perang
+👱🏽♀	perempuan ton kulit sederhana dan rambut perang
+👱🏽♂	lelaki ton kulit sederhana dan rambut perang
 👱🏾	orang ton kulit sederhana gelap dan rambut perang
-👱🏾‍♀	perempuan ton kulit sederhana gelap dan rambut perang
-👱🏾‍♂	lelaki ton kulit sederhana gelap dan rambut perang
+👱🏾♀	perempuan ton kulit sederhana gelap dan rambut perang
+👱🏾♂	lelaki ton kulit sederhana gelap dan rambut perang
 👱🏿	orang ton kulit gelap dan rambut perang
-👱🏿‍♀	perempuan ton kulit gelap dan rambut perang
-👱🏿‍♂	lelaki ton kulit gelap dan rambut perang
+👱🏿♀	perempuan ton kulit gelap dan rambut perang
+👱🏿♂	lelaki ton kulit gelap dan rambut perang
 👲	lelaki bertopi cina
 👲🏻	lelaki bertopi cina ton kulit cerah
 👲🏼	lelaki bertopi cina ton kulit sederhana cerah
@@ -2083,23 +2084,23 @@ $textwords
 👲🏾	lelaki bertopi cina ton kulit sederhana gelap
 👲🏿	lelaki bertopi cina ton kulit gelap
 👳	orang berserban
-👳‍♀	wanita berserban
-👳‍♂	lelaki berserban
+👳♀	wanita berserban
+👳♂	lelaki berserban
 👳🏻	orang berserban ton kulit cerah
-👳🏻‍♀	wanita berserban ton kulit cerah
-👳🏻‍♂	lelaki berserban ton kulit cerah
+👳🏻♀	wanita berserban ton kulit cerah
+👳🏻♂	lelaki berserban ton kulit cerah
 👳🏼	orang berserban ton kulit sederhana cerah
-👳🏼‍♀	wanita berserban ton kulit sederhana cerah
-👳🏼‍♂	lelaki berserban ton kulit sederhana cerah
+👳🏼♀	wanita berserban ton kulit sederhana cerah
+👳🏼♂	lelaki berserban ton kulit sederhana cerah
 👳🏽	orang berserban ton kulit sederhana
-👳🏽‍♀	wanita berserban ton kulit sederhana
-👳🏽‍♂	lelaki berserban ton kulit sederhana
+👳🏽♀	wanita berserban ton kulit sederhana
+👳🏽♂	lelaki berserban ton kulit sederhana
 👳🏾	orang berserban ton kulit sederhana gelap
-👳🏾‍♀	wanita berserban ton kulit sederhana gelap
-👳🏾‍♂	lelaki berserban ton kulit sederhana gelap
+👳🏾♀	wanita berserban ton kulit sederhana gelap
+👳🏾♂	lelaki berserban ton kulit sederhana gelap
 👳🏿	orang berserban ton kulit gelap
-👳🏿‍♀	wanita berserban ton kulit gelap
-👳🏿‍♂	lelaki berserban ton kulit gelap
+👳🏿♀	wanita berserban ton kulit gelap
+👳🏿♂	lelaki berserban ton kulit gelap
 👴	lelaki tua
 👴🏻	lelaki tua ton kulit cerah
 👴🏼	lelaki tua ton kulit sederhana cerah
@@ -2119,23 +2120,23 @@ $textwords
 👶🏾	bayi ton kulit sederhana gelap
 👶🏿	bayi ton kulit gelap
 👷	pekerja pembinaan
-👷‍♀	pekerja pembinaan wanita
-👷‍♂	pekerja pembinaan lelaki
+👷♀	pekerja pembinaan wanita
+👷♂	pekerja pembinaan lelaki
 👷🏻	pekerja pembinaan ton kulit cerah
-👷🏻‍♀	pekerja pembinaan wanita ton kulit cerah
-👷🏻‍♂	pekerja pembinaan lelaki ton kulit cerah
+👷🏻♀	pekerja pembinaan wanita ton kulit cerah
+👷🏻♂	pekerja pembinaan lelaki ton kulit cerah
 👷🏼	pekerja pembinaan ton kulit sederhana cerah
-👷🏼‍♀	pekerja pembinaan wanita ton kulit sederhana cerah
-👷🏼‍♂	pekerja pembinaan lelaki ton kulit sederhana cerah
+👷🏼♀	pekerja pembinaan wanita ton kulit sederhana cerah
+👷🏼♂	pekerja pembinaan lelaki ton kulit sederhana cerah
 👷🏽	pekerja pembinaan ton kulit sederhana
-👷🏽‍♀	pekerja pembinaan wanita ton kulit sederhana
-👷🏽‍♂	pekerja pembinaan lelaki ton kulit sederhana
+👷🏽♀	pekerja pembinaan wanita ton kulit sederhana
+👷🏽♂	pekerja pembinaan lelaki ton kulit sederhana
 👷🏾	pekerja pembinaan ton kulit sederhana gelap
-👷🏾‍♀	pekerja pembinaan wanita ton kulit sederhana gelap
-👷🏾‍♂	pekerja pembinaan lelaki ton kulit sederhana gelap
+👷🏾♀	pekerja pembinaan wanita ton kulit sederhana gelap
+👷🏾♂	pekerja pembinaan lelaki ton kulit sederhana gelap
 👷🏿	pekerja pembinaan ton kulit gelap
-👷🏿‍♀	pekerja pembinaan wanita ton kulit gelap
-👷🏿‍♂	pekerja pembinaan lelaki ton kulit gelap
+👷🏿♀	pekerja pembinaan wanita ton kulit gelap
+👷🏿♂	pekerja pembinaan lelaki ton kulit gelap
 👸	puteri
 👸🏻	puteri ton kulit cerah
 👸🏼	puteri ton kulit sederhana cerah
@@ -2156,41 +2157,41 @@ $textwords
 👿	muka marah bertanduk
 💀	tengkorak
 💁	pegawai kaunter pertanyaan
-💁‍♀	perempuan menadah tangan
-💁‍♂	lelaki menadah tangan
+💁♀	perempuan menadah tangan
+💁♂	lelaki menadah tangan
 💁🏻	pegawai kaunter pertanyaan ton kulit cerah
-💁🏻‍♀	perempuan menadah tangan ton kulit cerah
-💁🏻‍♂	lelaki menadah tangan ton kulit cerah
+💁🏻♀	perempuan menadah tangan ton kulit cerah
+💁🏻♂	lelaki menadah tangan ton kulit cerah
 💁🏼	pegawai kaunter pertanyaan ton kulit sederhana cerah
-💁🏼‍♀	perempuan menadah tangan ton kulit sederhana cerah
-💁🏼‍♂	lelaki menadah tangan ton kulit sederhana cerah
+💁🏼♀	perempuan menadah tangan ton kulit sederhana cerah
+💁🏼♂	lelaki menadah tangan ton kulit sederhana cerah
 💁🏽	pegawai kaunter pertanyaan ton kulit sederhana
-💁🏽‍♀	perempuan menadah tangan ton kulit sederhana
-💁🏽‍♂	lelaki menadah tangan ton kulit sederhana
+💁🏽♀	perempuan menadah tangan ton kulit sederhana
+💁🏽♂	lelaki menadah tangan ton kulit sederhana
 💁🏾	pegawai kaunter pertanyaan ton kulit sederhana gelap
-💁🏾‍♀	perempuan menadah tangan ton kulit sederhana gelap
-💁🏾‍♂	lelaki menadah tangan ton kulit sederhana gelap
+💁🏾♀	perempuan menadah tangan ton kulit sederhana gelap
+💁🏾♂	lelaki menadah tangan ton kulit sederhana gelap
 💁🏿	pegawai kaunter pertanyaan ton kulit gelap
-💁🏿‍♀	perempuan menadah tangan ton kulit gelap
-💁🏿‍♂	lelaki menadah tangan ton kulit gelap
+💁🏿♀	perempuan menadah tangan ton kulit gelap
+💁🏿♂	lelaki menadah tangan ton kulit gelap
 💂	pengawal
-💂‍♀	pengawal wanita
-💂‍♂	pengawal lelaki
+💂♀	pengawal wanita
+💂♂	pengawal lelaki
 💂🏻	pengawal ton kulit cerah
-💂🏻‍♀	pengawal wanita ton kulit cerah
-💂🏻‍♂	pengawal lelaki ton kulit cerah
+💂🏻♀	pengawal wanita ton kulit cerah
+💂🏻♂	pengawal lelaki ton kulit cerah
 💂🏼	pengawal ton kulit sederhana cerah
-💂🏼‍♀	pengawal wanita ton kulit sederhana cerah
-💂🏼‍♂	pengawal lelaki ton kulit sederhana cerah
+💂🏼♀	pengawal wanita ton kulit sederhana cerah
+💂🏼♂	pengawal lelaki ton kulit sederhana cerah
 💂🏽	pengawal ton kulit sederhana
-💂🏽‍♀	pengawal wanita ton kulit sederhana
-💂🏽‍♂	pengawal lelaki ton kulit sederhana
+💂🏽♀	pengawal wanita ton kulit sederhana
+💂🏽♂	pengawal lelaki ton kulit sederhana
 💂🏾	pengawal ton kulit sederhana gelap
-💂🏾‍♀	pengawal wanita ton kulit sederhana gelap
-💂🏾‍♂	pengawal lelaki ton kulit sederhana gelap
+💂🏾♀	pengawal wanita ton kulit sederhana gelap
+💂🏾♂	pengawal lelaki ton kulit sederhana gelap
 💂🏿	pengawal ton kulit gelap
-💂🏿‍♀	pengawal wanita ton kulit gelap
-💂🏿‍♂	pengawal lelaki ton kulit gelap
+💂🏿♀	pengawal wanita ton kulit gelap
+💂🏿♂	pengawal lelaki ton kulit gelap
 💃	perempuan menari
 💃🏻	perempuan menari ton kulit cerah
 💃🏼	perempuan menari ton kulit sederhana cerah
@@ -2205,41 +2206,41 @@ $textwords
 💅🏾	pengilat kuku ton kulit sederhana gelap
 💅🏿	pengilat kuku ton kulit gelap
 💆	urut muka
-💆‍♀	perempuan diurut muka
-💆‍♂	lelaki diurut muka
+💆♀	perempuan diurut muka
+💆♂	lelaki diurut muka
 💆🏻	urut muka ton kulit cerah
-💆🏻‍♀	perempuan diurut muka ton kulit cerah
-💆🏻‍♂	lelaki diurut muka ton kulit cerah
+💆🏻♀	perempuan diurut muka ton kulit cerah
+💆🏻♂	lelaki diurut muka ton kulit cerah
 💆🏼	urut muka ton kulit sederhana cerah
-💆🏼‍♀	perempuan diurut muka ton kulit sederhana cerah
-💆🏼‍♂	lelaki diurut muka ton kulit sederhana cerah
+💆🏼♀	perempuan diurut muka ton kulit sederhana cerah
+💆🏼♂	lelaki diurut muka ton kulit sederhana cerah
 💆🏽	urut muka ton kulit sederhana
-💆🏽‍♀	perempuan diurut muka ton kulit sederhana
-💆🏽‍♂	lelaki diurut muka ton kulit sederhana
+💆🏽♀	perempuan diurut muka ton kulit sederhana
+💆🏽♂	lelaki diurut muka ton kulit sederhana
 💆🏾	urut muka ton kulit sederhana gelap
-💆🏾‍♀	perempuan diurut muka ton kulit sederhana gelap
-💆🏾‍♂	lelaki diurut muka ton kulit sederhana gelap
+💆🏾♀	perempuan diurut muka ton kulit sederhana gelap
+💆🏾♂	lelaki diurut muka ton kulit sederhana gelap
 💆🏿	urut muka ton kulit gelap
-💆🏿‍♀	perempuan diurut muka ton kulit gelap
-💆🏿‍♂	lelaki diurut muka ton kulit gelap
+💆🏿♀	perempuan diurut muka ton kulit gelap
+💆🏿♂	lelaki diurut muka ton kulit gelap
 💇	gunting rambut
-💇‍♀	perempuan digunting rambut
-💇‍♂	lelaki digunting rambut
+💇♀	perempuan digunting rambut
+💇♂	lelaki digunting rambut
 💇🏻	gunting rambut ton kulit cerah
-💇🏻‍♀	perempuan digunting rambut ton kulit cerah
-💇🏻‍♂	lelaki digunting rambut ton kulit cerah
+💇🏻♀	perempuan digunting rambut ton kulit cerah
+💇🏻♂	lelaki digunting rambut ton kulit cerah
 💇🏼	gunting rambut ton kulit sederhana cerah
-💇🏼‍♀	perempuan digunting rambut ton kulit sederhana cerah
-💇🏼‍♂	lelaki digunting rambut ton kulit sederhana cerah
+💇🏼♀	perempuan digunting rambut ton kulit sederhana cerah
+💇🏼♂	lelaki digunting rambut ton kulit sederhana cerah
 💇🏽	gunting rambut ton kulit sederhana
-💇🏽‍♀	perempuan digunting rambut ton kulit sederhana
-💇🏽‍♂	lelaki digunting rambut ton kulit sederhana
+💇🏽♀	perempuan digunting rambut ton kulit sederhana
+💇🏽♂	lelaki digunting rambut ton kulit sederhana
 💇🏾	gunting rambut ton kulit sederhana gelap
-💇🏾‍♀	perempuan digunting rambut ton kulit sederhana gelap
-💇🏾‍♂	lelaki digunting rambut ton kulit sederhana gelap
+💇🏾♀	perempuan digunting rambut ton kulit sederhana gelap
+💇🏾♂	lelaki digunting rambut ton kulit sederhana gelap
 💇🏿	gunting rambut ton kulit gelap
-💇🏿‍♀	perempuan digunting rambut ton kulit gelap
-💇🏿‍♂	lelaki digunting rambut ton kulit gelap
+💇🏿♀	perempuan digunting rambut ton kulit gelap
+💇🏿♂	lelaki digunting rambut ton kulit gelap
 💈	jalur kedai gunting rambut
 💉	picagari
 💊	pil
@@ -2476,23 +2477,23 @@ $textwords
 🕴🏾	lelaki memakai sut urusan terapung-apung ton kulit sederhana gelap
 🕴🏿	lelaki memakai sut urusan terapung-apung ton kulit gelap
 🕵	detektif
-🕵‍♀	mata-mata gelap wanita
-🕵‍♂	mata-mata gelap lelaki
+🕵♀	mata-mata gelap wanita
+🕵♂	mata-mata gelap lelaki
 🕵🏻	detektif ton kulit cerah
-🕵🏻‍♀	mata-mata gelap wanita ton kulit cerah
-🕵🏻‍♂	mata-mata gelap lelaki ton kulit cerah
+🕵🏻♀	mata-mata gelap wanita ton kulit cerah
+🕵🏻♂	mata-mata gelap lelaki ton kulit cerah
 🕵🏼	detektif ton kulit sederhana cerah
-🕵🏼‍♀	mata-mata gelap wanita ton kulit sederhana cerah
-🕵🏼‍♂	mata-mata gelap lelaki ton kulit sederhana cerah
+🕵🏼♀	mata-mata gelap wanita ton kulit sederhana cerah
+🕵🏼♂	mata-mata gelap lelaki ton kulit sederhana cerah
 🕵🏽	detektif ton kulit sederhana
-🕵🏽‍♀	mata-mata gelap wanita ton kulit sederhana
-🕵🏽‍♂	mata-mata gelap lelaki ton kulit sederhana
+🕵🏽♀	mata-mata gelap wanita ton kulit sederhana
+🕵🏽♂	mata-mata gelap lelaki ton kulit sederhana
 🕵🏾	detektif ton kulit sederhana gelap
-🕵🏾‍♀	mata-mata gelap wanita ton kulit sederhana gelap
-🕵🏾‍♂	mata-mata gelap lelaki ton kulit sederhana gelap
+🕵🏾♀	mata-mata gelap wanita ton kulit sederhana gelap
+🕵🏾♂	mata-mata gelap lelaki ton kulit sederhana gelap
 🕵🏿	detektif ton kulit gelap
-🕵🏿‍♀	mata-mata gelap wanita ton kulit gelap
-🕵🏿‍♂	mata-mata gelap lelaki ton kulit gelap
+🕵🏿♀	mata-mata gelap wanita ton kulit gelap
+🕵🏿♂	mata-mata gelap lelaki ton kulit gelap
 🕶	kaca mata hitam
 🕷	labah-labah
 🕸	sarang labah-labah
@@ -2599,7 +2600,7 @@ $textwords
 😬	muka menyeringai
 😭	muka meraung
 😮	muka bermulut ternganga
-😮‍💨	muka menghembuskan nafas
+😮💨	muka menghembuskan nafas
 😯	muka terkejut
 😰	muka gementar dan berpeluh sejuk
 😱	muka menjerit ketakutan
@@ -2607,9 +2608,9 @@ $textwords
 😳	muka malu
 😴	muka tidur
 😵	muka pening
-😵‍💫	muka dengan mata berpusar
+😵💫	muka dengan mata berpusar
 😶	muka tanpa mulut
-😶‍🌫	muka dikepung awan
+😶🌫	muka dikepung awan
 😷	muka memakai topeng perubatan
 😸	kucing tersengih dengan mata tersenyum
 😹	kucing dengan air mata kegembiraan
@@ -2622,85 +2623,85 @@ $textwords
 🙀	muka kucing keletihan
 🙁	muka berkerut sedikit
 🙂	muka tersenyum sedikit
-🙂‍↔	menggeleng kepala
-🙂‍↕	mengangguk kepala
+🙂↔	menggeleng kepala
+🙂↕	mengangguk kepala
 🙃	muka terbalik
 🙄	muka dengan mata juling ke atas
 🙅	gerak isyarat tidak
-🙅‍♀	perempuan memberi isyarat tidak ok
-🙅‍♂	lelaki memberi isyarat tidak ok
+🙅♀	perempuan memberi isyarat tidak ok
+🙅♂	lelaki memberi isyarat tidak ok
 🙅🏻	gerak isyarat tidak ton kulit cerah
-🙅🏻‍♀	perempuan memberi isyarat tidak ok ton kulit cerah
-🙅🏻‍♂	lelaki memberi isyarat tidak ok ton kulit cerah
+🙅🏻♀	perempuan memberi isyarat tidak ok ton kulit cerah
+🙅🏻♂	lelaki memberi isyarat tidak ok ton kulit cerah
 🙅🏼	gerak isyarat tidak ton kulit sederhana cerah
-🙅🏼‍♀	perempuan memberi isyarat tidak ok ton kulit sederhana cerah
-🙅🏼‍♂	lelaki memberi isyarat tidak ok ton kulit sederhana cerah
+🙅🏼♀	perempuan memberi isyarat tidak ok ton kulit sederhana cerah
+🙅🏼♂	lelaki memberi isyarat tidak ok ton kulit sederhana cerah
 🙅🏽	gerak isyarat tidak ton kulit sederhana
-🙅🏽‍♀	perempuan memberi isyarat tidak ok ton kulit sederhana
-🙅🏽‍♂	lelaki memberi isyarat tidak ok ton kulit sederhana
+🙅🏽♀	perempuan memberi isyarat tidak ok ton kulit sederhana
+🙅🏽♂	lelaki memberi isyarat tidak ok ton kulit sederhana
 🙅🏾	gerak isyarat tidak ton kulit sederhana gelap
-🙅🏾‍♀	perempuan memberi isyarat tidak ok ton kulit sederhana gelap
-🙅🏾‍♂	lelaki memberi isyarat tidak ok ton kulit sederhana gelap
+🙅🏾♀	perempuan memberi isyarat tidak ok ton kulit sederhana gelap
+🙅🏾♂	lelaki memberi isyarat tidak ok ton kulit sederhana gelap
 🙅🏿	gerak isyarat tidak ton kulit gelap
-🙅🏿‍♀	perempuan memberi isyarat tidak ok ton kulit gelap
-🙅🏿‍♂	lelaki memberi isyarat tidak ok ton kulit gelap
+🙅🏿♀	perempuan memberi isyarat tidak ok ton kulit gelap
+🙅🏿♂	lelaki memberi isyarat tidak ok ton kulit gelap
 🙆	gerak isyarat okey
-🙆‍♀	perempuan memberi isyarat ok
-🙆‍♂	lelaki memberi isyarat ok
+🙆♀	perempuan memberi isyarat ok
+🙆♂	lelaki memberi isyarat ok
 🙆🏻	gerak isyarat okey ton kulit cerah
-🙆🏻‍♀	perempuan memberi isyarat ok ton kulit cerah
-🙆🏻‍♂	lelaki memberi isyarat ok ton kulit cerah
+🙆🏻♀	perempuan memberi isyarat ok ton kulit cerah
+🙆🏻♂	lelaki memberi isyarat ok ton kulit cerah
 🙆🏼	gerak isyarat okey ton kulit sederhana cerah
-🙆🏼‍♀	perempuan memberi isyarat ok ton kulit sederhana cerah
-🙆🏼‍♂	lelaki memberi isyarat ok ton kulit sederhana cerah
+🙆🏼♀	perempuan memberi isyarat ok ton kulit sederhana cerah
+🙆🏼♂	lelaki memberi isyarat ok ton kulit sederhana cerah
 🙆🏽	gerak isyarat okey ton kulit sederhana
-🙆🏽‍♀	perempuan memberi isyarat ok ton kulit sederhana
-🙆🏽‍♂	lelaki memberi isyarat ok ton kulit sederhana
+🙆🏽♀	perempuan memberi isyarat ok ton kulit sederhana
+🙆🏽♂	lelaki memberi isyarat ok ton kulit sederhana
 🙆🏾	gerak isyarat okey ton kulit sederhana gelap
-🙆🏾‍♀	perempuan memberi isyarat ok ton kulit sederhana gelap
-🙆🏾‍♂	lelaki memberi isyarat ok ton kulit sederhana gelap
+🙆🏾♀	perempuan memberi isyarat ok ton kulit sederhana gelap
+🙆🏾♂	lelaki memberi isyarat ok ton kulit sederhana gelap
 🙆🏿	gerak isyarat okey ton kulit gelap
-🙆🏿‍♀	perempuan memberi isyarat ok ton kulit gelap
-🙆🏿‍♂	lelaki memberi isyarat ok ton kulit gelap
+🙆🏿♀	perempuan memberi isyarat ok ton kulit gelap
+🙆🏿♂	lelaki memberi isyarat ok ton kulit gelap
 🙇	orang menunduk
-🙇‍♀	perempuan menunduk
-🙇‍♂	lelaki menunduk
+🙇♀	perempuan menunduk
+🙇♂	lelaki menunduk
 🙇🏻	orang menunduk ton kulit cerah
-🙇🏻‍♀	perempuan menunduk ton kulit cerah
-🙇🏻‍♂	lelaki menunduk ton kulit cerah
+🙇🏻♀	perempuan menunduk ton kulit cerah
+🙇🏻♂	lelaki menunduk ton kulit cerah
 🙇🏼	orang menunduk ton kulit sederhana cerah
-🙇🏼‍♀	perempuan menunduk ton kulit sederhana cerah
-🙇🏼‍♂	lelaki menunduk ton kulit sederhana cerah
+🙇🏼♀	perempuan menunduk ton kulit sederhana cerah
+🙇🏼♂	lelaki menunduk ton kulit sederhana cerah
 🙇🏽	orang menunduk ton kulit sederhana
-🙇🏽‍♀	perempuan menunduk ton kulit sederhana
-🙇🏽‍♂	lelaki menunduk ton kulit sederhana
+🙇🏽♀	perempuan menunduk ton kulit sederhana
+🙇🏽♂	lelaki menunduk ton kulit sederhana
 🙇🏾	orang menunduk ton kulit sederhana gelap
-🙇🏾‍♀	perempuan menunduk ton kulit sederhana gelap
-🙇🏾‍♂	lelaki menunduk ton kulit sederhana gelap
+🙇🏾♀	perempuan menunduk ton kulit sederhana gelap
+🙇🏾♂	lelaki menunduk ton kulit sederhana gelap
 🙇🏿	orang menunduk ton kulit gelap
-🙇🏿‍♀	perempuan menunduk ton kulit gelap
-🙇🏿‍♂	lelaki menunduk ton kulit gelap
+🙇🏿♀	perempuan menunduk ton kulit gelap
+🙇🏿♂	lelaki menunduk ton kulit gelap
 🙈	monyet tutup mata
 🙉	monyet tutup telinga
 🙊	monyet tutup mulut
 🙋	orang gembira mengangkat tangan
-🙋‍♀	perempuan mengangkat tangan
-🙋‍♂	lelaki mengangkat tangan
+🙋♀	perempuan mengangkat tangan
+🙋♂	lelaki mengangkat tangan
 🙋🏻	orang gembira mengangkat tangan ton kulit cerah
-🙋🏻‍♀	perempuan mengangkat tangan ton kulit cerah
-🙋🏻‍♂	lelaki mengangkat tangan ton kulit cerah
+🙋🏻♀	perempuan mengangkat tangan ton kulit cerah
+🙋🏻♂	lelaki mengangkat tangan ton kulit cerah
 🙋🏼	orang gembira mengangkat tangan ton kulit sederhana cerah
-🙋🏼‍♀	perempuan mengangkat tangan ton kulit sederhana cerah
-🙋🏼‍♂	lelaki mengangkat tangan ton kulit sederhana cerah
+🙋🏼♀	perempuan mengangkat tangan ton kulit sederhana cerah
+🙋🏼♂	lelaki mengangkat tangan ton kulit sederhana cerah
 🙋🏽	orang gembira mengangkat tangan ton kulit sederhana
-🙋🏽‍♀	perempuan mengangkat tangan ton kulit sederhana
-🙋🏽‍♂	lelaki mengangkat tangan ton kulit sederhana
+🙋🏽♀	perempuan mengangkat tangan ton kulit sederhana
+🙋🏽♂	lelaki mengangkat tangan ton kulit sederhana
 🙋🏾	orang gembira mengangkat tangan ton kulit sederhana gelap
-🙋🏾‍♀	perempuan mengangkat tangan ton kulit sederhana gelap
-🙋🏾‍♂	lelaki mengangkat tangan ton kulit sederhana gelap
+🙋🏾♀	perempuan mengangkat tangan ton kulit sederhana gelap
+🙋🏾♂	lelaki mengangkat tangan ton kulit sederhana gelap
 🙋🏿	orang gembira mengangkat tangan ton kulit gelap
-🙋🏿‍♀	perempuan mengangkat tangan ton kulit gelap
-🙋🏿‍♂	lelaki mengangkat tangan ton kulit gelap
+🙋🏿♀	perempuan mengangkat tangan ton kulit gelap
+🙋🏿♂	lelaki mengangkat tangan ton kulit gelap
 🙌	orang mengangkat tangan
 🙌🏻	orang mengangkat tangan ton kulit cerah
 🙌🏼	orang mengangkat tangan ton kulit sederhana cerah
@@ -2708,41 +2709,41 @@ $textwords
 🙌🏾	orang mengangkat tangan ton kulit sederhana gelap
 🙌🏿	orang mengangkat tangan ton kulit gelap
 🙍	orang berkerut dahi
-🙍‍♀	perempuan berkerut dahi
-🙍‍♂	lelaki berkerut dahi
+🙍♀	perempuan berkerut dahi
+🙍♂	lelaki berkerut dahi
 🙍🏻	orang berkerut dahi ton kulit cerah
-🙍🏻‍♀	perempuan berkerut dahi ton kulit cerah
-🙍🏻‍♂	lelaki berkerut dahi ton kulit cerah
+🙍🏻♀	perempuan berkerut dahi ton kulit cerah
+🙍🏻♂	lelaki berkerut dahi ton kulit cerah
 🙍🏼	orang berkerut dahi ton kulit sederhana cerah
-🙍🏼‍♀	perempuan berkerut dahi ton kulit sederhana cerah
-🙍🏼‍♂	lelaki berkerut dahi ton kulit sederhana cerah
+🙍🏼♀	perempuan berkerut dahi ton kulit sederhana cerah
+🙍🏼♂	lelaki berkerut dahi ton kulit sederhana cerah
 🙍🏽	orang berkerut dahi ton kulit sederhana
-🙍🏽‍♀	perempuan berkerut dahi ton kulit sederhana
-🙍🏽‍♂	lelaki berkerut dahi ton kulit sederhana
+🙍🏽♀	perempuan berkerut dahi ton kulit sederhana
+🙍🏽♂	lelaki berkerut dahi ton kulit sederhana
 🙍🏾	orang berkerut dahi ton kulit sederhana gelap
-🙍🏾‍♀	perempuan berkerut dahi ton kulit sederhana gelap
-🙍🏾‍♂	lelaki berkerut dahi ton kulit sederhana gelap
+🙍🏾♀	perempuan berkerut dahi ton kulit sederhana gelap
+🙍🏾♂	lelaki berkerut dahi ton kulit sederhana gelap
 🙍🏿	orang berkerut dahi ton kulit gelap
-🙍🏿‍♀	perempuan berkerut dahi ton kulit gelap
-🙍🏿‍♂	lelaki berkerut dahi ton kulit gelap
+🙍🏿♀	perempuan berkerut dahi ton kulit gelap
+🙍🏿♂	lelaki berkerut dahi ton kulit gelap
 🙎	orang mencebik
-🙎‍♀	perempuan mencebik
-🙎‍♂	lelaki mencebik
+🙎♀	perempuan mencebik
+🙎♂	lelaki mencebik
 🙎🏻	orang mencebik ton kulit cerah
-🙎🏻‍♀	perempuan mencebik ton kulit cerah
-🙎🏻‍♂	lelaki mencebik ton kulit cerah
+🙎🏻♀	perempuan mencebik ton kulit cerah
+🙎🏻♂	lelaki mencebik ton kulit cerah
 🙎🏼	orang mencebik ton kulit sederhana cerah
-🙎🏼‍♀	perempuan mencebik ton kulit sederhana cerah
-🙎🏼‍♂	lelaki mencebik ton kulit sederhana cerah
+🙎🏼♀	perempuan mencebik ton kulit sederhana cerah
+🙎🏼♂	lelaki mencebik ton kulit sederhana cerah
 🙎🏽	orang mencebik ton kulit sederhana
-🙎🏽‍♀	perempuan mencebik ton kulit sederhana
-🙎🏽‍♂	lelaki mencebik ton kulit sederhana
+🙎🏽♀	perempuan mencebik ton kulit sederhana
+🙎🏽♂	lelaki mencebik ton kulit sederhana
 🙎🏾	orang mencebik ton kulit sederhana gelap
-🙎🏾‍♀	perempuan mencebik ton kulit sederhana gelap
-🙎🏾‍♂	lelaki mencebik ton kulit sederhana gelap
+🙎🏾♀	perempuan mencebik ton kulit sederhana gelap
+🙎🏾♂	lelaki mencebik ton kulit sederhana gelap
 🙎🏿	orang mencebik ton kulit gelap
-🙎🏿‍♀	perempuan mencebik ton kulit gelap
-🙎🏿‍♂	lelaki mencebik ton kulit gelap
+🙎🏿♀	perempuan mencebik ton kulit gelap
+🙎🏿♂	lelaki mencebik ton kulit gelap
 🙏	menyusun jari
 🙏🏻	menyusun jari ton kulit cerah
 🙏🏼	menyusun jari ton kulit sederhana cerah
@@ -2785,23 +2786,23 @@ $textwords
 🚡	jalan trem udara
 🚢	kapal
 🚣	orang mendayung sampan
-🚣‍♀	wanita mendayung sampan
-🚣‍♂	lelaki mendayung sampan
+🚣♀	wanita mendayung sampan
+🚣♂	lelaki mendayung sampan
 🚣🏻	orang mendayung sampan ton kulit cerah
-🚣🏻‍♀	wanita mendayung sampan ton kulit cerah
-🚣🏻‍♂	lelaki mendayung sampan ton kulit cerah
+🚣🏻♀	wanita mendayung sampan ton kulit cerah
+🚣🏻♂	lelaki mendayung sampan ton kulit cerah
 🚣🏼	orang mendayung sampan ton kulit sederhana cerah
-🚣🏼‍♀	wanita mendayung sampan ton kulit sederhana cerah
-🚣🏼‍♂	lelaki mendayung sampan ton kulit sederhana cerah
+🚣🏼♀	wanita mendayung sampan ton kulit sederhana cerah
+🚣🏼♂	lelaki mendayung sampan ton kulit sederhana cerah
 🚣🏽	orang mendayung sampan ton kulit sederhana
-🚣🏽‍♀	wanita mendayung sampan ton kulit sederhana
-🚣🏽‍♂	lelaki mendayung sampan ton kulit sederhana
+🚣🏽♀	wanita mendayung sampan ton kulit sederhana
+🚣🏽♂	lelaki mendayung sampan ton kulit sederhana
 🚣🏾	orang mendayung sampan ton kulit sederhana gelap
-🚣🏾‍♀	wanita mendayung sampan ton kulit sederhana gelap
-🚣🏾‍♂	lelaki mendayung sampan ton kulit sederhana gelap
+🚣🏾♀	wanita mendayung sampan ton kulit sederhana gelap
+🚣🏾♂	lelaki mendayung sampan ton kulit sederhana gelap
 🚣🏿	orang mendayung sampan ton kulit gelap
-🚣🏿‍♀	wanita mendayung sampan ton kulit gelap
-🚣🏿‍♂	lelaki mendayung sampan ton kulit gelap
+🚣🏿♀	wanita mendayung sampan ton kulit gelap
+🚣🏿♂	lelaki mendayung sampan ton kulit gelap
 🚤	bot laju
 🚥	lampu isyarat melintang
 🚦	lampu isyarat menegak
@@ -2819,77 +2820,77 @@ $textwords
 🚲	basikal
 🚳	basikal dilarang
 🚴	menunggang basikal
-🚴‍♀	wanita berbasikal
-🚴‍♂	lelaki berbasikal
+🚴♀	wanita berbasikal
+🚴♂	lelaki berbasikal
 🚴🏻	menunggang basikal ton kulit cerah
-🚴🏻‍♀	wanita berbasikal ton kulit cerah
-🚴🏻‍♂	lelaki berbasikal ton kulit cerah
+🚴🏻♀	wanita berbasikal ton kulit cerah
+🚴🏻♂	lelaki berbasikal ton kulit cerah
 🚴🏼	menunggang basikal ton kulit sederhana cerah
-🚴🏼‍♀	wanita berbasikal ton kulit sederhana cerah
-🚴🏼‍♂	lelaki berbasikal ton kulit sederhana cerah
+🚴🏼♀	wanita berbasikal ton kulit sederhana cerah
+🚴🏼♂	lelaki berbasikal ton kulit sederhana cerah
 🚴🏽	menunggang basikal ton kulit sederhana
-🚴🏽‍♀	wanita berbasikal ton kulit sederhana
-🚴🏽‍♂	lelaki berbasikal ton kulit sederhana
+🚴🏽♀	wanita berbasikal ton kulit sederhana
+🚴🏽♂	lelaki berbasikal ton kulit sederhana
 🚴🏾	menunggang basikal ton kulit sederhana gelap
-🚴🏾‍♀	wanita berbasikal ton kulit sederhana gelap
-🚴🏾‍♂	lelaki berbasikal ton kulit sederhana gelap
+🚴🏾♀	wanita berbasikal ton kulit sederhana gelap
+🚴🏾♂	lelaki berbasikal ton kulit sederhana gelap
 🚴🏿	menunggang basikal ton kulit gelap
-🚴🏿‍♀	wanita berbasikal ton kulit gelap
-🚴🏿‍♂	lelaki berbasikal ton kulit gelap
+🚴🏿♀	wanita berbasikal ton kulit gelap
+🚴🏿♂	lelaki berbasikal ton kulit gelap
 🚵	penunggang basikal bukit
-🚵‍♀	wanita berbasikal gunung
-🚵‍♂	lelaki berbasikal gunung
+🚵♀	wanita berbasikal gunung
+🚵♂	lelaki berbasikal gunung
 🚵🏻	penunggang basikal bukit ton kulit cerah
-🚵🏻‍♀	wanita berbasikal gunung ton kulit cerah
-🚵🏻‍♂	lelaki berbasikal gunung ton kulit cerah
+🚵🏻♀	wanita berbasikal gunung ton kulit cerah
+🚵🏻♂	lelaki berbasikal gunung ton kulit cerah
 🚵🏼	penunggang basikal bukit ton kulit sederhana cerah
-🚵🏼‍♀	wanita berbasikal gunung ton kulit sederhana cerah
-🚵🏼‍♂	lelaki berbasikal gunung ton kulit sederhana cerah
+🚵🏼♀	wanita berbasikal gunung ton kulit sederhana cerah
+🚵🏼♂	lelaki berbasikal gunung ton kulit sederhana cerah
 🚵🏽	penunggang basikal bukit ton kulit sederhana
-🚵🏽‍♀	wanita berbasikal gunung ton kulit sederhana
-🚵🏽‍♂	lelaki berbasikal gunung ton kulit sederhana
+🚵🏽♀	wanita berbasikal gunung ton kulit sederhana
+🚵🏽♂	lelaki berbasikal gunung ton kulit sederhana
 🚵🏾	penunggang basikal bukit ton kulit sederhana gelap
-🚵🏾‍♀	wanita berbasikal gunung ton kulit sederhana gelap
-🚵🏾‍♂	lelaki berbasikal gunung ton kulit sederhana gelap
+🚵🏾♀	wanita berbasikal gunung ton kulit sederhana gelap
+🚵🏾♂	lelaki berbasikal gunung ton kulit sederhana gelap
 🚵🏿	penunggang basikal bukit ton kulit gelap
-🚵🏿‍♀	wanita berbasikal gunung ton kulit gelap
-🚵🏿‍♂	lelaki berbasikal gunung ton kulit gelap
+🚵🏿♀	wanita berbasikal gunung ton kulit gelap
+🚵🏿♂	lelaki berbasikal gunung ton kulit gelap
 🚶	pejalan kaki
-🚶‍➡	pejalan kaki menghadap kanan
-🚶‍♀	perempuan berjalan
-🚶‍♀‍➡	perempuan berjalan menghadap kanan
-🚶‍♂	lelaki berjalan
-🚶‍♂‍➡	lelaki berjalan menghadap kanan
+🚶➡	pejalan kaki menghadap kanan
+🚶♀	perempuan berjalan
+🚶♀➡	perempuan berjalan menghadap kanan
+🚶♂	lelaki berjalan
+🚶♂➡	lelaki berjalan menghadap kanan
 🚶🏻	pejalan kaki ton kulit cerah
-🚶🏻‍➡	pejalan kaki ton kulit cerah dan menghadap kanan
-🚶🏻‍♀	perempuan berjalan ton kulit cerah
-🚶🏻‍♀‍➡	perempuan berjalan ton kulit cerah dan menghadap kanan
-🚶🏻‍♂	lelaki berjalan ton kulit cerah
-🚶🏻‍♂‍➡	lelaki berjalan ton kulit cerah dan menghadap kanan
+🚶🏻➡	pejalan kaki ton kulit cerah dan menghadap kanan
+🚶🏻♀	perempuan berjalan ton kulit cerah
+🚶🏻♀➡	perempuan berjalan ton kulit cerah dan menghadap kanan
+🚶🏻♂	lelaki berjalan ton kulit cerah
+🚶🏻♂➡	lelaki berjalan ton kulit cerah dan menghadap kanan
 🚶🏼	pejalan kaki ton kulit sederhana cerah
-🚶🏼‍➡	pejalan kaki ton kulit sederhana cerah dan menghadap kanan
-🚶🏼‍♀	perempuan berjalan ton kulit sederhana cerah
-🚶🏼‍♀‍➡	perempuan berjalan ton kulit sederhana cerah dan menghadap kanan
-🚶🏼‍♂	lelaki berjalan ton kulit sederhana cerah
-🚶🏼‍♂‍➡	lelaki berjalan ton kulit sederhana cerah dan menghadap kanan
+🚶🏼➡	pejalan kaki ton kulit sederhana cerah dan menghadap kanan
+🚶🏼♀	perempuan berjalan ton kulit sederhana cerah
+🚶🏼♀➡	perempuan berjalan ton kulit sederhana cerah dan menghadap kanan
+🚶🏼♂	lelaki berjalan ton kulit sederhana cerah
+🚶🏼♂➡	lelaki berjalan ton kulit sederhana cerah dan menghadap kanan
 🚶🏽	pejalan kaki ton kulit sederhana
-🚶🏽‍➡	pejalan kaki ton kulit sederhana dan menghadap kanan
-🚶🏽‍♀	perempuan berjalan ton kulit sederhana
-🚶🏽‍♀‍➡	perempuan berjalan ton kulit sederhana dan menghadap kanan
-🚶🏽‍♂	lelaki berjalan ton kulit sederhana
-🚶🏽‍♂‍➡	lelaki berjalan ton kulit sederhana dan menghadap kanan
+🚶🏽➡	pejalan kaki ton kulit sederhana dan menghadap kanan
+🚶🏽♀	perempuan berjalan ton kulit sederhana
+🚶🏽♀➡	perempuan berjalan ton kulit sederhana dan menghadap kanan
+🚶🏽♂	lelaki berjalan ton kulit sederhana
+🚶🏽♂➡	lelaki berjalan ton kulit sederhana dan menghadap kanan
 🚶🏾	pejalan kaki ton kulit sederhana gelap
-🚶🏾‍➡	pejalan kaki ton kulit sederhana gelap dan menghadap kanan
-🚶🏾‍♀	perempuan berjalan ton kulit sederhana gelap
-🚶🏾‍♀‍➡	perempuan berjalan ton kulit sederhana gelap dan menghadap kanan
-🚶🏾‍♂	lelaki berjalan ton kulit sederhana gelap
-🚶🏾‍♂‍➡	lelaki berjalan ton kulit sederhana gelap dan menghadap kanan
+🚶🏾➡	pejalan kaki ton kulit sederhana gelap dan menghadap kanan
+🚶🏾♀	perempuan berjalan ton kulit sederhana gelap
+🚶🏾♀➡	perempuan berjalan ton kulit sederhana gelap dan menghadap kanan
+🚶🏾♂	lelaki berjalan ton kulit sederhana gelap
+🚶🏾♂➡	lelaki berjalan ton kulit sederhana gelap dan menghadap kanan
 🚶🏿	pejalan kaki ton kulit gelap
-🚶🏿‍➡	pejalan kaki ton kulit gelap dan menghadap kanan
-🚶🏿‍♀	perempuan berjalan ton kulit gelap
-🚶🏿‍♀‍➡	perempuan berjalan ton kulit gelap dan menghadap kanan
-🚶🏿‍♂	lelaki berjalan ton kulit gelap
-🚶🏿‍♂‍➡	lelaki berjalan ton kulit gelap dan menghadap kanan
+🚶🏿➡	pejalan kaki ton kulit gelap dan menghadap kanan
+🚶🏿♀	perempuan berjalan ton kulit gelap
+🚶🏿♀➡	perempuan berjalan ton kulit gelap dan menghadap kanan
+🚶🏿♂	lelaki berjalan ton kulit gelap
+🚶🏿♂➡	lelaki berjalan ton kulit gelap dan menghadap kanan
 🚷	pejalan kaki dilarang
 🚸	kanak-kanak melintas
 🚹	tandas lelaki
@@ -3042,23 +3043,23 @@ $textwords
 🤤	muka meliur
 🤥	muka bohong
 🤦	tepuk dahi
-🤦‍♀	perempuan menepuk muka
-🤦‍♂	lelaki menepuk muka
+🤦♀	perempuan menepuk muka
+🤦♂	lelaki menepuk muka
 🤦🏻	tepuk dahi ton kulit cerah
-🤦🏻‍♀	perempuan menepuk muka ton kulit cerah
-🤦🏻‍♂	lelaki menepuk muka ton kulit cerah
+🤦🏻♀	perempuan menepuk muka ton kulit cerah
+🤦🏻♂	lelaki menepuk muka ton kulit cerah
 🤦🏼	tepuk dahi ton kulit sederhana cerah
-🤦🏼‍♀	perempuan menepuk muka ton kulit sederhana cerah
-🤦🏼‍♂	lelaki menepuk muka ton kulit sederhana cerah
+🤦🏼♀	perempuan menepuk muka ton kulit sederhana cerah
+🤦🏼♂	lelaki menepuk muka ton kulit sederhana cerah
 🤦🏽	tepuk dahi ton kulit sederhana
-🤦🏽‍♀	perempuan menepuk muka ton kulit sederhana
-🤦🏽‍♂	lelaki menepuk muka ton kulit sederhana
+🤦🏽♀	perempuan menepuk muka ton kulit sederhana
+🤦🏽♂	lelaki menepuk muka ton kulit sederhana
 🤦🏾	tepuk dahi ton kulit sederhana gelap
-🤦🏾‍♀	perempuan menepuk muka ton kulit sederhana gelap
-🤦🏾‍♂	lelaki menepuk muka ton kulit sederhana gelap
+🤦🏾♀	perempuan menepuk muka ton kulit sederhana gelap
+🤦🏾♂	lelaki menepuk muka ton kulit sederhana gelap
 🤦🏿	tepuk dahi ton kulit gelap
-🤦🏿‍♀	perempuan menepuk muka ton kulit gelap
-🤦🏿‍♂	lelaki menepuk muka ton kulit gelap
+🤦🏿♀	perempuan menepuk muka ton kulit gelap
+🤦🏿♂	lelaki menepuk muka ton kulit gelap
 🤧	muka bersin
 🤨	muka dengan kening terangkat
 🤩	terpesona
@@ -3099,23 +3100,23 @@ $textwords
 🤴🏾	putera ton kulit sederhana gelap
 🤴🏿	putera ton kulit gelap
 🤵	orang bertuksedo
-🤵‍♀	wanita berpakaian tuksedo
-🤵‍♂	lelaki berpakaian tuksedo
+🤵♀	wanita berpakaian tuksedo
+🤵♂	lelaki berpakaian tuksedo
 🤵🏻	orang bertuksedo ton kulit cerah
-🤵🏻‍♀	wanita berpakaian tuksedo ton kulit cerah
-🤵🏻‍♂	lelaki berpakaian tuksedo ton kulit cerah
+🤵🏻♀	wanita berpakaian tuksedo ton kulit cerah
+🤵🏻♂	lelaki berpakaian tuksedo ton kulit cerah
 🤵🏼	orang bertuksedo ton kulit sederhana cerah
-🤵🏼‍♀	wanita berpakaian tuksedo ton kulit sederhana cerah
-🤵🏼‍♂	lelaki berpakaian tuksedo ton kulit sederhana cerah
+🤵🏼♀	wanita berpakaian tuksedo ton kulit sederhana cerah
+🤵🏼♂	lelaki berpakaian tuksedo ton kulit sederhana cerah
 🤵🏽	orang bertuksedo ton kulit sederhana
-🤵🏽‍♀	wanita berpakaian tuksedo ton kulit sederhana
-🤵🏽‍♂	lelaki berpakaian tuksedo ton kulit sederhana
+🤵🏽♀	wanita berpakaian tuksedo ton kulit sederhana
+🤵🏽♂	lelaki berpakaian tuksedo ton kulit sederhana
 🤵🏾	orang bertuksedo ton kulit sederhana gelap
-🤵🏾‍♀	wanita berpakaian tuksedo ton kulit sederhana gelap
-🤵🏾‍♂	lelaki berpakaian tuksedo ton kulit sederhana gelap
+🤵🏾♀	wanita berpakaian tuksedo ton kulit sederhana gelap
+🤵🏾♂	lelaki berpakaian tuksedo ton kulit sederhana gelap
 🤵🏿	orang bertuksedo ton kulit gelap
-🤵🏿‍♀	wanita berpakaian tuksedo ton kulit gelap
-🤵🏿‍♂	lelaki berpakaian tuksedo ton kulit gelap
+🤵🏿♀	wanita berpakaian tuksedo ton kulit gelap
+🤵🏿♂	lelaki berpakaian tuksedo ton kulit gelap
 🤶	Pn Claus
 🤶🏻	Pn Claus ton kulit cerah
 🤶🏼	Pn Claus ton kulit sederhana cerah
@@ -3123,114 +3124,114 @@ $textwords
 🤶🏾	Pn Claus ton kulit sederhana gelap
 🤶🏿	Pn Claus ton kulit gelap
 🤷	angkat bahu
-🤷‍♀	perempuan mengangkat bahu
-🤷‍♂	lelaki mengangkat bahu
+🤷♀	perempuan mengangkat bahu
+🤷♂	lelaki mengangkat bahu
 🤷🏻	angkat bahu ton kulit cerah
-🤷🏻‍♀	perempuan mengangkat bahu ton kulit cerah
-🤷🏻‍♂	lelaki mengangkat bahu ton kulit cerah
+🤷🏻♀	perempuan mengangkat bahu ton kulit cerah
+🤷🏻♂	lelaki mengangkat bahu ton kulit cerah
 🤷🏼	angkat bahu ton kulit sederhana cerah
-🤷🏼‍♀	perempuan mengangkat bahu ton kulit sederhana cerah
-🤷🏼‍♂	lelaki mengangkat bahu ton kulit sederhana cerah
+🤷🏼♀	perempuan mengangkat bahu ton kulit sederhana cerah
+🤷🏼♂	lelaki mengangkat bahu ton kulit sederhana cerah
 🤷🏽	angkat bahu ton kulit sederhana
-🤷🏽‍♀	perempuan mengangkat bahu ton kulit sederhana
-🤷🏽‍♂	lelaki mengangkat bahu ton kulit sederhana
+🤷🏽♀	perempuan mengangkat bahu ton kulit sederhana
+🤷🏽♂	lelaki mengangkat bahu ton kulit sederhana
 🤷🏾	angkat bahu ton kulit sederhana gelap
-🤷🏾‍♀	perempuan mengangkat bahu ton kulit sederhana gelap
-🤷🏾‍♂	lelaki mengangkat bahu ton kulit sederhana gelap
+🤷🏾♀	perempuan mengangkat bahu ton kulit sederhana gelap
+🤷🏾♂	lelaki mengangkat bahu ton kulit sederhana gelap
 🤷🏿	angkat bahu ton kulit gelap
-🤷🏿‍♀	perempuan mengangkat bahu ton kulit gelap
-🤷🏿‍♂	lelaki mengangkat bahu ton kulit gelap
+🤷🏿♀	perempuan mengangkat bahu ton kulit gelap
+🤷🏿♂	lelaki mengangkat bahu ton kulit gelap
 🤸	putar roda
-🤸‍♀	wanita membuat putar roda
-🤸‍♂	lelaki membuat putar roda
+🤸♀	wanita membuat putar roda
+🤸♂	lelaki membuat putar roda
 🤸🏻	putar roda ton kulit cerah
-🤸🏻‍♀	wanita membuat putar roda ton kulit cerah
-🤸🏻‍♂	lelaki membuat putar roda ton kulit cerah
+🤸🏻♀	wanita membuat putar roda ton kulit cerah
+🤸🏻♂	lelaki membuat putar roda ton kulit cerah
 🤸🏼	putar roda ton kulit sederhana cerah
-🤸🏼‍♀	wanita membuat putar roda ton kulit sederhana cerah
-🤸🏼‍♂	lelaki membuat putar roda ton kulit sederhana cerah
+🤸🏼♀	wanita membuat putar roda ton kulit sederhana cerah
+🤸🏼♂	lelaki membuat putar roda ton kulit sederhana cerah
 🤸🏽	putar roda ton kulit sederhana
-🤸🏽‍♀	wanita membuat putar roda ton kulit sederhana
-🤸🏽‍♂	lelaki membuat putar roda ton kulit sederhana
+🤸🏽♀	wanita membuat putar roda ton kulit sederhana
+🤸🏽♂	lelaki membuat putar roda ton kulit sederhana
 🤸🏾	putar roda ton kulit sederhana gelap
-🤸🏾‍♀	wanita membuat putar roda ton kulit sederhana gelap
-🤸🏾‍♂	lelaki membuat putar roda ton kulit sederhana gelap
+🤸🏾♀	wanita membuat putar roda ton kulit sederhana gelap
+🤸🏾♂	lelaki membuat putar roda ton kulit sederhana gelap
 🤸🏿	putar roda ton kulit gelap
-🤸🏿‍♀	wanita membuat putar roda ton kulit gelap
-🤸🏿‍♂	lelaki membuat putar roda ton kulit gelap
+🤸🏿♀	wanita membuat putar roda ton kulit gelap
+🤸🏿♂	lelaki membuat putar roda ton kulit gelap
 🤹	menjugel
-🤹‍♀	wanita menjugel
-🤹‍♂	lelaki menjugel
+🤹♀	wanita menjugel
+🤹♂	lelaki menjugel
 🤹🏻	menjugel ton kulit cerah
-🤹🏻‍♀	wanita menjugel ton kulit cerah
-🤹🏻‍♂	lelaki menjugel ton kulit cerah
+🤹🏻♀	wanita menjugel ton kulit cerah
+🤹🏻♂	lelaki menjugel ton kulit cerah
 🤹🏼	menjugel ton kulit sederhana cerah
-🤹🏼‍♀	wanita menjugel ton kulit sederhana cerah
-🤹🏼‍♂	lelaki menjugel ton kulit sederhana cerah
+🤹🏼♀	wanita menjugel ton kulit sederhana cerah
+🤹🏼♂	lelaki menjugel ton kulit sederhana cerah
 🤹🏽	menjugel ton kulit sederhana
-🤹🏽‍♀	wanita menjugel ton kulit sederhana
-🤹🏽‍♂	lelaki menjugel ton kulit sederhana
+🤹🏽♀	wanita menjugel ton kulit sederhana
+🤹🏽♂	lelaki menjugel ton kulit sederhana
 🤹🏾	menjugel ton kulit sederhana gelap
-🤹🏾‍♀	wanita menjugel ton kulit sederhana gelap
-🤹🏾‍♂	lelaki menjugel ton kulit sederhana gelap
+🤹🏾♀	wanita menjugel ton kulit sederhana gelap
+🤹🏾♂	lelaki menjugel ton kulit sederhana gelap
 🤹🏿	menjugel ton kulit gelap
-🤹🏿‍♀	wanita menjugel ton kulit gelap
-🤹🏿‍♂	lelaki menjugel ton kulit gelap
+🤹🏿♀	wanita menjugel ton kulit gelap
+🤹🏿♂	lelaki menjugel ton kulit gelap
 🤺	pemain pedang
 🤼	bergusti
-🤼‍♀	wanita bergusti
-🤼‍♂	lelaki bergusti
+🤼♀	wanita bergusti
+🤼♂	lelaki bergusti
 🤼🏻	bergusti ton kulit cerah
-🤼🏻‍♀	wanita bergusti ton kulit cerah
-🤼🏻‍♂	lelaki bergusti ton kulit cerah
+🤼🏻♀	wanita bergusti ton kulit cerah
+🤼🏻♂	lelaki bergusti ton kulit cerah
 🤼🏼	bergusti ton kulit sederhana cerah
-🤼🏼‍♀	wanita bergusti ton kulit sederhana cerah
-🤼🏼‍♂	lelaki bergusti ton kulit sederhana cerah
+🤼🏼♀	wanita bergusti ton kulit sederhana cerah
+🤼🏼♂	lelaki bergusti ton kulit sederhana cerah
 🤼🏽	bergusti ton kulit sederhana
-🤼🏽‍♀	wanita bergusti ton kulit sederhana
-🤼🏽‍♂	lelaki bergusti ton kulit sederhana
+🤼🏽♀	wanita bergusti ton kulit sederhana
+🤼🏽♂	lelaki bergusti ton kulit sederhana
 🤼🏾	bergusti ton kulit sederhana gelap
-🤼🏾‍♀	wanita bergusti ton kulit sederhana gelap
-🤼🏾‍♂	lelaki bergusti ton kulit sederhana gelap
+🤼🏾♀	wanita bergusti ton kulit sederhana gelap
+🤼🏾♂	lelaki bergusti ton kulit sederhana gelap
 🤼🏿	bergusti ton kulit gelap
-🤼🏿‍♀	wanita bergusti ton kulit gelap
-🤼🏿‍♂	lelaki bergusti ton kulit gelap
+🤼🏿♀	wanita bergusti ton kulit gelap
+🤼🏿♂	lelaki bergusti ton kulit gelap
 🤽	polo air
-🤽‍♀	wanita bermain polo air
-🤽‍♂	lelaki bermain polo air
+🤽♀	wanita bermain polo air
+🤽♂	lelaki bermain polo air
 🤽🏻	polo air ton kulit cerah
-🤽🏻‍♀	wanita bermain polo air ton kulit cerah
-🤽🏻‍♂	lelaki bermain polo air ton kulit cerah
+🤽🏻♀	wanita bermain polo air ton kulit cerah
+🤽🏻♂	lelaki bermain polo air ton kulit cerah
 🤽🏼	polo air ton kulit sederhana cerah
-🤽🏼‍♀	wanita bermain polo air ton kulit sederhana cerah
-🤽🏼‍♂	lelaki bermain polo air ton kulit sederhana cerah
+🤽🏼♀	wanita bermain polo air ton kulit sederhana cerah
+🤽🏼♂	lelaki bermain polo air ton kulit sederhana cerah
 🤽🏽	polo air ton kulit sederhana
-🤽🏽‍♀	wanita bermain polo air ton kulit sederhana
-🤽🏽‍♂	lelaki bermain polo air ton kulit sederhana
+🤽🏽♀	wanita bermain polo air ton kulit sederhana
+🤽🏽♂	lelaki bermain polo air ton kulit sederhana
 🤽🏾	polo air ton kulit sederhana gelap
-🤽🏾‍♀	wanita bermain polo air ton kulit sederhana gelap
-🤽🏾‍♂	lelaki bermain polo air ton kulit sederhana gelap
+🤽🏾♀	wanita bermain polo air ton kulit sederhana gelap
+🤽🏾♂	lelaki bermain polo air ton kulit sederhana gelap
 🤽🏿	polo air ton kulit gelap
-🤽🏿‍♀	wanita bermain polo air ton kulit gelap
-🤽🏿‍♂	lelaki bermain polo air ton kulit gelap
+🤽🏿♀	wanita bermain polo air ton kulit gelap
+🤽🏿♂	lelaki bermain polo air ton kulit gelap
 🤾	main bola baling
-🤾‍♀	wanita bermain bola baling
-🤾‍♂	lelaki bermain bola baling
+🤾♀	wanita bermain bola baling
+🤾♂	lelaki bermain bola baling
 🤾🏻	main bola baling ton kulit cerah
-🤾🏻‍♀	wanita bermain bola baling ton kulit cerah
-🤾🏻‍♂	lelaki bermain bola baling ton kulit cerah
+🤾🏻♀	wanita bermain bola baling ton kulit cerah
+🤾🏻♂	lelaki bermain bola baling ton kulit cerah
 🤾🏼	main bola baling ton kulit sederhana cerah
-🤾🏼‍♀	wanita bermain bola baling ton kulit sederhana cerah
-🤾🏼‍♂	lelaki bermain bola baling ton kulit sederhana cerah
+🤾🏼♀	wanita bermain bola baling ton kulit sederhana cerah
+🤾🏼♂	lelaki bermain bola baling ton kulit sederhana cerah
 🤾🏽	main bola baling ton kulit sederhana
-🤾🏽‍♀	wanita bermain bola baling ton kulit sederhana
-🤾🏽‍♂	lelaki bermain bola baling ton kulit sederhana
+🤾🏽♀	wanita bermain bola baling ton kulit sederhana
+🤾🏽♂	lelaki bermain bola baling ton kulit sederhana
 🤾🏾	main bola baling ton kulit sederhana gelap
-🤾🏾‍♀	wanita bermain bola baling ton kulit sederhana gelap
-🤾🏾‍♂	lelaki bermain bola baling ton kulit sederhana gelap
+🤾🏾♀	wanita bermain bola baling ton kulit sederhana gelap
+🤾🏾♂	lelaki bermain bola baling ton kulit sederhana gelap
 🤾🏿	main bola baling ton kulit gelap
-🤾🏿‍♀	wanita bermain bola baling ton kulit gelap
-🤾🏿‍♂	lelaki bermain bola baling ton kulit gelap
+🤾🏿♀	wanita bermain bola baling ton kulit gelap
+🤾🏿♂	lelaki bermain bola baling ton kulit gelap
 🤿	topeng menyelam
 🥀	bunga layu
 🥁	dram
@@ -3367,41 +3368,41 @@ $textwords
 🦶🏿	hujung kaki ton kulit gelap
 🦷	gigi
 🦸	adiwira
-🦸‍♀	adi wira wanita
-🦸‍♂	adi wira lelaki
+🦸♀	adi wira wanita
+🦸♂	adi wira lelaki
 🦸🏻	adiwira ton kulit cerah
-🦸🏻‍♀	adi wira wanita ton kulit cerah
-🦸🏻‍♂	adi wira lelaki ton kulit cerah
+🦸🏻♀	adi wira wanita ton kulit cerah
+🦸🏻♂	adi wira lelaki ton kulit cerah
 🦸🏼	adiwira ton kulit sederhana cerah
-🦸🏼‍♀	adi wira wanita ton kulit sederhana cerah
-🦸🏼‍♂	adi wira lelaki ton kulit sederhana cerah
+🦸🏼♀	adi wira wanita ton kulit sederhana cerah
+🦸🏼♂	adi wira lelaki ton kulit sederhana cerah
 🦸🏽	adiwira ton kulit sederhana
-🦸🏽‍♀	adi wira wanita ton kulit sederhana
-🦸🏽‍♂	adi wira lelaki ton kulit sederhana
+🦸🏽♀	adi wira wanita ton kulit sederhana
+🦸🏽♂	adi wira lelaki ton kulit sederhana
 🦸🏾	adiwira ton kulit sederhana gelap
-🦸🏾‍♀	adi wira wanita ton kulit sederhana gelap
-🦸🏾‍♂	adi wira lelaki ton kulit sederhana gelap
+🦸🏾♀	adi wira wanita ton kulit sederhana gelap
+🦸🏾♂	adi wira lelaki ton kulit sederhana gelap
 🦸🏿	adiwira ton kulit gelap
-🦸🏿‍♀	adi wira wanita ton kulit gelap
-🦸🏿‍♂	adi wira lelaki ton kulit gelap
+🦸🏿♀	adi wira wanita ton kulit gelap
+🦸🏿♂	adi wira lelaki ton kulit gelap
 🦹	ketua penjahat
-🦹‍♀	ketua penjahat wanita
-🦹‍♂	ketua penjahat lelaki
+🦹♀	ketua penjahat wanita
+🦹♂	ketua penjahat lelaki
 🦹🏻	ketua penjahat ton kulit cerah
-🦹🏻‍♀	ketua penjahat wanita ton kulit cerah
-🦹🏻‍♂	ketua penjahat lelaki ton kulit cerah
+🦹🏻♀	ketua penjahat wanita ton kulit cerah
+🦹🏻♂	ketua penjahat lelaki ton kulit cerah
 🦹🏼	ketua penjahat ton kulit sederhana cerah
-🦹🏼‍♀	ketua penjahat wanita ton kulit sederhana cerah
-🦹🏼‍♂	ketua penjahat lelaki ton kulit sederhana cerah
+🦹🏼♀	ketua penjahat wanita ton kulit sederhana cerah
+🦹🏼♂	ketua penjahat lelaki ton kulit sederhana cerah
 🦹🏽	ketua penjahat ton kulit sederhana
-🦹🏽‍♀	ketua penjahat wanita ton kulit sederhana
-🦹🏽‍♂	ketua penjahat lelaki ton kulit sederhana
+🦹🏽♀	ketua penjahat wanita ton kulit sederhana
+🦹🏽♂	ketua penjahat lelaki ton kulit sederhana
 🦹🏾	ketua penjahat ton kulit sederhana gelap
-🦹🏾‍♀	ketua penjahat wanita ton kulit sederhana gelap
-🦹🏾‍♂	ketua penjahat lelaki ton kulit sederhana gelap
+🦹🏾♀	ketua penjahat wanita ton kulit sederhana gelap
+🦹🏾♂	ketua penjahat lelaki ton kulit sederhana gelap
 🦹🏿	ketua penjahat ton kulit gelap
-🦹🏿‍♀	ketua penjahat wanita ton kulit gelap
-🦹🏿‍♂	ketua penjahat lelaki ton kulit gelap
+🦹🏿♀	ketua penjahat wanita ton kulit gelap
+🦹🏿♂	ketua penjahat lelaki ton kulit gelap
 🦺	rompi keselamatan
 🦻	telinga dengan alat bantu dengar
 🦻🏻	telinga dengan alat bantu dengar ton kulit cerah
@@ -3427,368 +3428,368 @@ $textwords
 🧋	teh buih
 🧌	raksasa
 🧍	orang berdiri
-🧍‍♀	perempuan berdiri
-🧍‍♂	lelaki berdiri
+🧍♀	perempuan berdiri
+🧍♂	lelaki berdiri
 🧍🏻	orang berdiri ton kulit cerah
-🧍🏻‍♀	perempuan berdiri ton kulit cerah
-🧍🏻‍♂	lelaki berdiri ton kulit cerah
+🧍🏻♀	perempuan berdiri ton kulit cerah
+🧍🏻♂	lelaki berdiri ton kulit cerah
 🧍🏼	orang berdiri ton kulit sederhana cerah
-🧍🏼‍♀	perempuan berdiri ton kulit sederhana cerah
-🧍🏼‍♂	lelaki berdiri ton kulit sederhana cerah
+🧍🏼♀	perempuan berdiri ton kulit sederhana cerah
+🧍🏼♂	lelaki berdiri ton kulit sederhana cerah
 🧍🏽	orang berdiri ton kulit sederhana
-🧍🏽‍♀	perempuan berdiri ton kulit sederhana
-🧍🏽‍♂	lelaki berdiri ton kulit sederhana
+🧍🏽♀	perempuan berdiri ton kulit sederhana
+🧍🏽♂	lelaki berdiri ton kulit sederhana
 🧍🏾	orang berdiri ton kulit sederhana gelap
-🧍🏾‍♀	perempuan berdiri ton kulit sederhana gelap
-🧍🏾‍♂	lelaki berdiri ton kulit sederhana gelap
+🧍🏾♀	perempuan berdiri ton kulit sederhana gelap
+🧍🏾♂	lelaki berdiri ton kulit sederhana gelap
 🧍🏿	orang berdiri ton kulit gelap
-🧍🏿‍♀	perempuan berdiri ton kulit gelap
-🧍🏿‍♂	lelaki berdiri ton kulit gelap
+🧍🏿♀	perempuan berdiri ton kulit gelap
+🧍🏿♂	lelaki berdiri ton kulit gelap
 🧎	orang bersimpuh
-🧎‍➡	orang bersimpuh menghadap kanan
-🧎‍♀	perempuan bersimpuh
-🧎‍♀‍➡	perempuan bersimpuh menghadap kanan
-🧎‍♂	lelaki bersimpuh
-🧎‍♂‍➡	lelaki bersimpuh menghadap kanan
+🧎➡	orang bersimpuh menghadap kanan
+🧎♀	perempuan bersimpuh
+🧎♀➡	perempuan bersimpuh menghadap kanan
+🧎♂	lelaki bersimpuh
+🧎♂➡	lelaki bersimpuh menghadap kanan
 🧎🏻	orang bersimpuh ton kulit cerah
-🧎🏻‍➡	orang bersimpuh ton kulit cerah dan menghadap kanan
-🧎🏻‍♀	perempuan bersimpuh ton kulit cerah
-🧎🏻‍♀‍➡	perempuan bersimpuh ton kulit cerah dan menghadap kanan
-🧎🏻‍♂	lelaki bersimpuh ton kulit cerah
-🧎🏻‍♂‍➡	lelaki bersimpuh ton kulit cerah dan menghadap kanan
+🧎🏻➡	orang bersimpuh ton kulit cerah dan menghadap kanan
+🧎🏻♀	perempuan bersimpuh ton kulit cerah
+🧎🏻♀➡	perempuan bersimpuh ton kulit cerah dan menghadap kanan
+🧎🏻♂	lelaki bersimpuh ton kulit cerah
+🧎🏻♂➡	lelaki bersimpuh ton kulit cerah dan menghadap kanan
 🧎🏼	orang bersimpuh ton kulit sederhana cerah
-🧎🏼‍➡	orang bersimpuh ton kulit sederhana cerah dan menghadap kanan
-🧎🏼‍♀	perempuan bersimpuh ton kulit sederhana cerah
-🧎🏼‍♀‍➡	perempuan bersimpuh ton kulit sederhana cerah dan menghadap kanan
-🧎🏼‍♂	lelaki bersimpuh ton kulit sederhana cerah
-🧎🏼‍♂‍➡	lelaki bersimpuh ton kulit sederhana cerah dan menghadap kanan
+🧎🏼➡	orang bersimpuh ton kulit sederhana cerah dan menghadap kanan
+🧎🏼♀	perempuan bersimpuh ton kulit sederhana cerah
+🧎🏼♀➡	perempuan bersimpuh ton kulit sederhana cerah dan menghadap kanan
+🧎🏼♂	lelaki bersimpuh ton kulit sederhana cerah
+🧎🏼♂➡	lelaki bersimpuh ton kulit sederhana cerah dan menghadap kanan
 🧎🏽	orang bersimpuh ton kulit sederhana
-🧎🏽‍➡	orang bersimpuh ton kulit sederhana dan menghadap kanan
-🧎🏽‍♀	perempuan bersimpuh ton kulit sederhana
-🧎🏽‍♀‍➡	perempuan bersimpuh ton kulit sederhana dan menghadap kanan
-🧎🏽‍♂	lelaki bersimpuh ton kulit sederhana
-🧎🏽‍♂‍➡	lelaki bersimpuh ton kulit sederhana dan menghadap kanan
+🧎🏽➡	orang bersimpuh ton kulit sederhana dan menghadap kanan
+🧎🏽♀	perempuan bersimpuh ton kulit sederhana
+🧎🏽♀➡	perempuan bersimpuh ton kulit sederhana dan menghadap kanan
+🧎🏽♂	lelaki bersimpuh ton kulit sederhana
+🧎🏽♂➡	lelaki bersimpuh ton kulit sederhana dan menghadap kanan
 🧎🏾	orang bersimpuh ton kulit sederhana gelap
-🧎🏾‍➡	orang bersimpuh ton kulit sederhana gelap dan menghadap kanan
-🧎🏾‍♀	perempuan bersimpuh ton kulit sederhana gelap
-🧎🏾‍♀‍➡	perempuan bersimpuh ton kulit sederhana gelap dan menghadap kanan
-🧎🏾‍♂	lelaki bersimpuh ton kulit sederhana gelap
-🧎🏾‍♂‍➡	lelaki bersimpuh ton kulit sederhana gelap dan menghadap kanan
+🧎🏾➡	orang bersimpuh ton kulit sederhana gelap dan menghadap kanan
+🧎🏾♀	perempuan bersimpuh ton kulit sederhana gelap
+🧎🏾♀➡	perempuan bersimpuh ton kulit sederhana gelap dan menghadap kanan
+🧎🏾♂	lelaki bersimpuh ton kulit sederhana gelap
+🧎🏾♂➡	lelaki bersimpuh ton kulit sederhana gelap dan menghadap kanan
 🧎🏿	orang bersimpuh ton kulit gelap
-🧎🏿‍➡	orang bersimpuh ton kulit gelap dan menghadap kanan
-🧎🏿‍♀	perempuan bersimpuh ton kulit gelap
-🧎🏿‍♀‍➡	perempuan bersimpuh ton kulit gelap dan menghadap kanan
-🧎🏿‍♂	lelaki bersimpuh ton kulit gelap
-🧎🏿‍♂‍➡	lelaki bersimpuh ton kulit gelap dan menghadap kanan
+🧎🏿➡	orang bersimpuh ton kulit gelap dan menghadap kanan
+🧎🏿♀	perempuan bersimpuh ton kulit gelap
+🧎🏿♀➡	perempuan bersimpuh ton kulit gelap dan menghadap kanan
+🧎🏿♂	lelaki bersimpuh ton kulit gelap
+🧎🏿♂➡	lelaki bersimpuh ton kulit gelap dan menghadap kanan
 🧏	orang pekak
-🧏‍♀	perempuan pekak
-🧏‍♂	lelaki pekak
+🧏♀	perempuan pekak
+🧏♂	lelaki pekak
 🧏🏻	orang pekak ton kulit cerah
-🧏🏻‍♀	perempuan pekak ton kulit cerah
-🧏🏻‍♂	lelaki pekak ton kulit cerah
+🧏🏻♀	perempuan pekak ton kulit cerah
+🧏🏻♂	lelaki pekak ton kulit cerah
 🧏🏼	orang pekak ton kulit sederhana cerah
-🧏🏼‍♀	perempuan pekak ton kulit sederhana cerah
-🧏🏼‍♂	lelaki pekak ton kulit sederhana cerah
+🧏🏼♀	perempuan pekak ton kulit sederhana cerah
+🧏🏼♂	lelaki pekak ton kulit sederhana cerah
 🧏🏽	orang pekak ton kulit sederhana
-🧏🏽‍♀	perempuan pekak ton kulit sederhana
-🧏🏽‍♂	lelaki pekak ton kulit sederhana
+🧏🏽♀	perempuan pekak ton kulit sederhana
+🧏🏽♂	lelaki pekak ton kulit sederhana
 🧏🏾	orang pekak ton kulit sederhana gelap
-🧏🏾‍♀	perempuan pekak ton kulit sederhana gelap
-🧏🏾‍♂	lelaki pekak ton kulit sederhana gelap
+🧏🏾♀	perempuan pekak ton kulit sederhana gelap
+🧏🏾♂	lelaki pekak ton kulit sederhana gelap
 🧏🏿	orang pekak ton kulit gelap
-🧏🏿‍♀	perempuan pekak ton kulit gelap
-🧏🏿‍♂	lelaki pekak ton kulit gelap
+🧏🏿♀	perempuan pekak ton kulit gelap
+🧏🏿♂	lelaki pekak ton kulit gelap
 🧐	muka dengan cermin mata satu kanta
 🧑	dewasa
-🧑‍✈	juruterbang
-🧑‍⚕	pekerja kesihatan
-🧑‍⚖	hakim
-🧑‍🌾	petani
-🧑‍🍳	tukang masak
-🧑‍🍼	orang menyusui bayi
-🧑‍🎄	orang claus
-🧑‍🎓	pelajar
-🧑‍🎤	penyanyi
-🧑‍🎨	artis
-🧑‍🏫	guru
-🧑‍🏭	pekerja kilang
+🧑✈	juruterbang
+🧑⚕	pekerja kesihatan
+🧑⚖	hakim
+🧑🌾	petani
+🧑🍳	tukang masak
+🧑🍼	orang menyusui bayi
+🧑🎄	orang claus
+🧑🎓	pelajar
+🧑🎤	penyanyi
+🧑🎨	artis
+🧑🏫	guru
+🧑🏭	pekerja kilang
 🧑🏻	dewasa ton kulit cerah
-🧑🏻‍✈	juruterbang ton kulit cerah
-🧑🏻‍❤‍💋‍🧑🏼	cium dewasa dewasa ton kulit cerah dan ton kulit sederhana cerah
-🧑🏻‍❤‍💋‍🧑🏽	cium dewasa dewasa ton kulit cerah dan ton kulit sederhana
-🧑🏻‍❤‍💋‍🧑🏾	cium dewasa dewasa ton kulit cerah dan ton kulit sederhana gelap
-🧑🏻‍❤‍💋‍🧑🏿	cium dewasa dewasa ton kulit cerah dan ton kulit gelap
-🧑🏻‍❤‍🧑🏼	pasangan dengan simbol hati dewasa dewasa ton kulit cerah dan ton kulit sederhana cerah
-🧑🏻‍❤‍🧑🏽	pasangan dengan simbol hati dewasa dewasa ton kulit cerah dan ton kulit sederhana
-🧑🏻‍❤‍🧑🏾	pasangan dengan simbol hati dewasa dewasa ton kulit cerah dan ton kulit sederhana gelap
-🧑🏻‍❤‍🧑🏿	pasangan dengan simbol hati dewasa dewasa ton kulit cerah dan ton kulit gelap
-🧑🏻‍⚕	pekerja kesihatan ton kulit cerah
-🧑🏻‍⚖	hakim ton kulit cerah
-🧑🏻‍🌾	petani ton kulit cerah
-🧑🏻‍🍳	tukang masak ton kulit cerah
-🧑🏻‍🍼	orang menyusui bayi ton kulit cerah
-🧑🏻‍🎄	orang claus ton kulit cerah
-🧑🏻‍🎓	pelajar ton kulit cerah
-🧑🏻‍🎤	penyanyi ton kulit cerah
-🧑🏻‍🎨	artis ton kulit cerah
-🧑🏻‍🏫	guru ton kulit cerah
-🧑🏻‍🏭	pekerja kilang ton kulit cerah
-🧑🏻‍🐰‍🧑🏼	orang dengan telinga arnab ton kulit cerah dan ton kulit sederhana cerah
-🧑🏻‍🐰‍🧑🏽	orang dengan telinga arnab ton kulit cerah dan ton kulit sederhana
-🧑🏻‍🐰‍🧑🏾	orang dengan telinga arnab ton kulit cerah dan ton kulit sederhana gelap
-🧑🏻‍🐰‍🧑🏿	orang dengan telinga arnab ton kulit cerah dan ton kulit gelap
-🧑🏻‍💻	ahli teknologi ton kulit cerah
-🧑🏻‍💼	pekerja pejabat ton kulit cerah
-🧑🏻‍🔧	mekanik ton kulit cerah
-🧑🏻‍🔬	saintis ton kulit cerah
-🧑🏻‍🚀	angkasawan ton kulit cerah
-🧑🏻‍🚒	ahli bomba ton kulit cerah
-🧑🏻‍🤝‍🧑🏻	orang berpegangan tangan ton kulit cerah
-🧑🏻‍🤝‍🧑🏼	orang berpegangan tangan ton kulit cerah dan ton kulit sederhana cerah
-🧑🏻‍🤝‍🧑🏽	orang berpegangan tangan ton kulit cerah dan ton kulit sederhana
-🧑🏻‍🤝‍🧑🏾	orang berpegangan tangan ton kulit cerah dan ton kulit sederhana gelap
-🧑🏻‍🤝‍🧑🏿	orang berpegangan tangan ton kulit cerah dan ton kulit gelap
-🧑🏻‍🦯	orang dengan tongkat putih ton kulit cerah
-🧑🏻‍🦯‍➡	orang dengan tongkat putih ton kulit cerah dan menghadap kanan
-🧑🏻‍🦰	dewasa ton kulit cerah dan rambut merah
-🧑🏻‍🦱	dewasa ton kulit cerah dan rambut kerinting
-🧑🏻‍🦲	dewasa ton kulit cerah dan botak
-🧑🏻‍🦳	dewasa ton kulit cerah dan rambut putih
-🧑🏻‍🦼	orang dalam kerusi roda bermotor ton kulit cerah
-🧑🏻‍🦼‍➡	orang dalam kerusi roda bermotor ton kulit cerah dan menghadap kanan
-🧑🏻‍🦽	orang dalam kerusi roda manual ton kulit cerah
-🧑🏻‍🦽‍➡	orang dalam kerusi roda manual ton kulit cerah dan menghadap kanan
-🧑🏻‍🩰	penari balet ton kulit cerah
-🧑🏻‍🫯‍🧑🏼	bergusti ton kulit cerah dan ton kulit sederhana cerah
-🧑🏻‍🫯‍🧑🏽	bergusti ton kulit cerah dan ton kulit sederhana
-🧑🏻‍🫯‍🧑🏾	bergusti ton kulit cerah dan ton kulit sederhana gelap
-🧑🏻‍🫯‍🧑🏿	bergusti ton kulit cerah dan ton kulit gelap
+🧑🏻✈	juruterbang ton kulit cerah
+🧑🏻❤💋🧑🏼	cium dewasa dewasa ton kulit cerah dan ton kulit sederhana cerah
+🧑🏻❤💋🧑🏽	cium dewasa dewasa ton kulit cerah dan ton kulit sederhana
+🧑🏻❤💋🧑🏾	cium dewasa dewasa ton kulit cerah dan ton kulit sederhana gelap
+🧑🏻❤💋🧑🏿	cium dewasa dewasa ton kulit cerah dan ton kulit gelap
+🧑🏻❤🧑🏼	pasangan dengan simbol hati dewasa dewasa ton kulit cerah dan ton kulit sederhana cerah
+🧑🏻❤🧑🏽	pasangan dengan simbol hati dewasa dewasa ton kulit cerah dan ton kulit sederhana
+🧑🏻❤🧑🏾	pasangan dengan simbol hati dewasa dewasa ton kulit cerah dan ton kulit sederhana gelap
+🧑🏻❤🧑🏿	pasangan dengan simbol hati dewasa dewasa ton kulit cerah dan ton kulit gelap
+🧑🏻⚕	pekerja kesihatan ton kulit cerah
+🧑🏻⚖	hakim ton kulit cerah
+🧑🏻🌾	petani ton kulit cerah
+🧑🏻🍳	tukang masak ton kulit cerah
+🧑🏻🍼	orang menyusui bayi ton kulit cerah
+🧑🏻🎄	orang claus ton kulit cerah
+🧑🏻🎓	pelajar ton kulit cerah
+🧑🏻🎤	penyanyi ton kulit cerah
+🧑🏻🎨	artis ton kulit cerah
+🧑🏻🏫	guru ton kulit cerah
+🧑🏻🏭	pekerja kilang ton kulit cerah
+🧑🏻🐰🧑🏼	orang dengan telinga arnab ton kulit cerah dan ton kulit sederhana cerah
+🧑🏻🐰🧑🏽	orang dengan telinga arnab ton kulit cerah dan ton kulit sederhana
+🧑🏻🐰🧑🏾	orang dengan telinga arnab ton kulit cerah dan ton kulit sederhana gelap
+🧑🏻🐰🧑🏿	orang dengan telinga arnab ton kulit cerah dan ton kulit gelap
+🧑🏻💻	ahli teknologi ton kulit cerah
+🧑🏻💼	pekerja pejabat ton kulit cerah
+🧑🏻🔧	mekanik ton kulit cerah
+🧑🏻🔬	saintis ton kulit cerah
+🧑🏻🚀	angkasawan ton kulit cerah
+🧑🏻🚒	ahli bomba ton kulit cerah
+🧑🏻🤝🧑🏻	orang berpegangan tangan ton kulit cerah
+🧑🏻🤝🧑🏼	orang berpegangan tangan ton kulit cerah dan ton kulit sederhana cerah
+🧑🏻🤝🧑🏽	orang berpegangan tangan ton kulit cerah dan ton kulit sederhana
+🧑🏻🤝🧑🏾	orang berpegangan tangan ton kulit cerah dan ton kulit sederhana gelap
+🧑🏻🤝🧑🏿	orang berpegangan tangan ton kulit cerah dan ton kulit gelap
+🧑🏻🦯	orang dengan tongkat putih ton kulit cerah
+🧑🏻🦯➡	orang dengan tongkat putih ton kulit cerah dan menghadap kanan
+🧑🏻🦰	dewasa ton kulit cerah dan rambut merah
+🧑🏻🦱	dewasa ton kulit cerah dan rambut kerinting
+🧑🏻🦲	dewasa ton kulit cerah dan botak
+🧑🏻🦳	dewasa ton kulit cerah dan rambut putih
+🧑🏻🦼	orang dalam kerusi roda bermotor ton kulit cerah
+🧑🏻🦼➡	orang dalam kerusi roda bermotor ton kulit cerah dan menghadap kanan
+🧑🏻🦽	orang dalam kerusi roda manual ton kulit cerah
+🧑🏻🦽➡	orang dalam kerusi roda manual ton kulit cerah dan menghadap kanan
+🧑🏻🩰	penari balet ton kulit cerah
+🧑🏻🫯🧑🏼	bergusti ton kulit cerah dan ton kulit sederhana cerah
+🧑🏻🫯🧑🏽	bergusti ton kulit cerah dan ton kulit sederhana
+🧑🏻🫯🧑🏾	bergusti ton kulit cerah dan ton kulit sederhana gelap
+🧑🏻🫯🧑🏿	bergusti ton kulit cerah dan ton kulit gelap
 🧑🏼	dewasa ton kulit sederhana cerah
-🧑🏼‍✈	juruterbang ton kulit sederhana cerah
-🧑🏼‍❤‍💋‍🧑🏻	cium dewasa dewasa ton kulit sederhana cerah dan ton kulit cerah
-🧑🏼‍❤‍💋‍🧑🏽	cium dewasa dewasa ton kulit sederhana cerah dan ton kulit sederhana
-🧑🏼‍❤‍💋‍🧑🏾	cium dewasa dewasa ton kulit sederhana cerah dan ton kulit sederhana gelap
-🧑🏼‍❤‍💋‍🧑🏿	cium dewasa dewasa ton kulit sederhana cerah dan ton kulit gelap
-🧑🏼‍❤‍🧑🏻	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana cerah dan ton kulit cerah
-🧑🏼‍❤‍🧑🏽	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana cerah dan ton kulit sederhana
-🧑🏼‍❤‍🧑🏾	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana cerah dan ton kulit sederhana gelap
-🧑🏼‍❤‍🧑🏿	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana cerah dan ton kulit gelap
-🧑🏼‍⚕	pekerja kesihatan ton kulit sederhana cerah
-🧑🏼‍⚖	hakim ton kulit sederhana cerah
-🧑🏼‍🌾	petani ton kulit sederhana cerah
-🧑🏼‍🍳	tukang masak ton kulit sederhana cerah
-🧑🏼‍🍼	orang menyusui bayi ton kulit sederhana cerah
-🧑🏼‍🎄	orang claus ton kulit sederhana cerah
-🧑🏼‍🎓	pelajar ton kulit sederhana cerah
-🧑🏼‍🎤	penyanyi ton kulit sederhana cerah
-🧑🏼‍🎨	artis ton kulit sederhana cerah
-🧑🏼‍🏫	guru ton kulit sederhana cerah
-🧑🏼‍🏭	pekerja kilang ton kulit sederhana cerah
-🧑🏼‍🐰‍🧑🏻	orang dengan telinga arnab ton kulit sederhana cerah dan ton kulit cerah
-🧑🏼‍🐰‍🧑🏽	orang dengan telinga arnab ton kulit sederhana cerah dan ton kulit sederhana
-🧑🏼‍🐰‍🧑🏾	orang dengan telinga arnab ton kulit sederhana cerah dan ton kulit sederhana gelap
-🧑🏼‍🐰‍🧑🏿	orang dengan telinga arnab ton kulit sederhana cerah dan ton kulit gelap
-🧑🏼‍💻	ahli teknologi ton kulit sederhana cerah
-🧑🏼‍💼	pekerja pejabat ton kulit sederhana cerah
-🧑🏼‍🔧	mekanik ton kulit sederhana cerah
-🧑🏼‍🔬	saintis ton kulit sederhana cerah
-🧑🏼‍🚀	angkasawan ton kulit sederhana cerah
-🧑🏼‍🚒	ahli bomba ton kulit sederhana cerah
-🧑🏼‍🤝‍🧑🏻	orang berpegangan tangan ton kulit sederhana cerah dan ton kulit cerah
-🧑🏼‍🤝‍🧑🏼	orang berpegangan tangan ton kulit sederhana cerah
-🧑🏼‍🤝‍🧑🏽	orang berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana
-🧑🏼‍🤝‍🧑🏾	orang berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana gelap
-🧑🏼‍🤝‍🧑🏿	orang berpegangan tangan ton kulit sederhana cerah dan ton kulit gelap
-🧑🏼‍🦯	orang dengan tongkat putih ton kulit sederhana cerah
-🧑🏼‍🦯‍➡	orang dengan tongkat putih ton kulit sederhana cerah dan menghadap kanan
-🧑🏼‍🦰	dewasa ton kulit sederhana cerah dan rambut merah
-🧑🏼‍🦱	dewasa ton kulit sederhana cerah dan rambut kerinting
-🧑🏼‍🦲	dewasa ton kulit sederhana cerah dan botak
-🧑🏼‍🦳	dewasa ton kulit sederhana cerah dan rambut putih
-🧑🏼‍🦼	orang dalam kerusi roda bermotor ton kulit sederhana cerah
-🧑🏼‍🦼‍➡	orang dalam kerusi roda bermotor ton kulit sederhana cerah dan menghadap kanan
-🧑🏼‍🦽	orang dalam kerusi roda manual ton kulit sederhana cerah
-🧑🏼‍🦽‍➡	orang dalam kerusi roda manual ton kulit sederhana cerah dan menghadap kanan
-🧑🏼‍🩰	penari balet ton kulit sederhana cerah
-🧑🏼‍🫯‍🧑🏻	bergusti ton kulit sederhana cerah dan ton kulit cerah
-🧑🏼‍🫯‍🧑🏽	bergusti ton kulit sederhana cerah dan ton kulit sederhana
-🧑🏼‍🫯‍🧑🏾	bergusti ton kulit sederhana cerah dan ton kulit sederhana gelap
-🧑🏼‍🫯‍🧑🏿	bergusti ton kulit sederhana cerah dan ton kulit gelap
+🧑🏼✈	juruterbang ton kulit sederhana cerah
+🧑🏼❤💋🧑🏻	cium dewasa dewasa ton kulit sederhana cerah dan ton kulit cerah
+🧑🏼❤💋🧑🏽	cium dewasa dewasa ton kulit sederhana cerah dan ton kulit sederhana
+🧑🏼❤💋🧑🏾	cium dewasa dewasa ton kulit sederhana cerah dan ton kulit sederhana gelap
+🧑🏼❤💋🧑🏿	cium dewasa dewasa ton kulit sederhana cerah dan ton kulit gelap
+🧑🏼❤🧑🏻	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana cerah dan ton kulit cerah
+🧑🏼❤🧑🏽	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana cerah dan ton kulit sederhana
+🧑🏼❤🧑🏾	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana cerah dan ton kulit sederhana gelap
+🧑🏼❤🧑🏿	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana cerah dan ton kulit gelap
+🧑🏼⚕	pekerja kesihatan ton kulit sederhana cerah
+🧑🏼⚖	hakim ton kulit sederhana cerah
+🧑🏼🌾	petani ton kulit sederhana cerah
+🧑🏼🍳	tukang masak ton kulit sederhana cerah
+🧑🏼🍼	orang menyusui bayi ton kulit sederhana cerah
+🧑🏼🎄	orang claus ton kulit sederhana cerah
+🧑🏼🎓	pelajar ton kulit sederhana cerah
+🧑🏼🎤	penyanyi ton kulit sederhana cerah
+🧑🏼🎨	artis ton kulit sederhana cerah
+🧑🏼🏫	guru ton kulit sederhana cerah
+🧑🏼🏭	pekerja kilang ton kulit sederhana cerah
+🧑🏼🐰🧑🏻	orang dengan telinga arnab ton kulit sederhana cerah dan ton kulit cerah
+🧑🏼🐰🧑🏽	orang dengan telinga arnab ton kulit sederhana cerah dan ton kulit sederhana
+🧑🏼🐰🧑🏾	orang dengan telinga arnab ton kulit sederhana cerah dan ton kulit sederhana gelap
+🧑🏼🐰🧑🏿	orang dengan telinga arnab ton kulit sederhana cerah dan ton kulit gelap
+🧑🏼💻	ahli teknologi ton kulit sederhana cerah
+🧑🏼💼	pekerja pejabat ton kulit sederhana cerah
+🧑🏼🔧	mekanik ton kulit sederhana cerah
+🧑🏼🔬	saintis ton kulit sederhana cerah
+🧑🏼🚀	angkasawan ton kulit sederhana cerah
+🧑🏼🚒	ahli bomba ton kulit sederhana cerah
+🧑🏼🤝🧑🏻	orang berpegangan tangan ton kulit sederhana cerah dan ton kulit cerah
+🧑🏼🤝🧑🏼	orang berpegangan tangan ton kulit sederhana cerah
+🧑🏼🤝🧑🏽	orang berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana
+🧑🏼🤝🧑🏾	orang berpegangan tangan ton kulit sederhana cerah dan ton kulit sederhana gelap
+🧑🏼🤝🧑🏿	orang berpegangan tangan ton kulit sederhana cerah dan ton kulit gelap
+🧑🏼🦯	orang dengan tongkat putih ton kulit sederhana cerah
+🧑🏼🦯➡	orang dengan tongkat putih ton kulit sederhana cerah dan menghadap kanan
+🧑🏼🦰	dewasa ton kulit sederhana cerah dan rambut merah
+🧑🏼🦱	dewasa ton kulit sederhana cerah dan rambut kerinting
+🧑🏼🦲	dewasa ton kulit sederhana cerah dan botak
+🧑🏼🦳	dewasa ton kulit sederhana cerah dan rambut putih
+🧑🏼🦼	orang dalam kerusi roda bermotor ton kulit sederhana cerah
+🧑🏼🦼➡	orang dalam kerusi roda bermotor ton kulit sederhana cerah dan menghadap kanan
+🧑🏼🦽	orang dalam kerusi roda manual ton kulit sederhana cerah
+🧑🏼🦽➡	orang dalam kerusi roda manual ton kulit sederhana cerah dan menghadap kanan
+🧑🏼🩰	penari balet ton kulit sederhana cerah
+🧑🏼🫯🧑🏻	bergusti ton kulit sederhana cerah dan ton kulit cerah
+🧑🏼🫯🧑🏽	bergusti ton kulit sederhana cerah dan ton kulit sederhana
+🧑🏼🫯🧑🏾	bergusti ton kulit sederhana cerah dan ton kulit sederhana gelap
+🧑🏼🫯🧑🏿	bergusti ton kulit sederhana cerah dan ton kulit gelap
 🧑🏽	dewasa ton kulit sederhana
-🧑🏽‍✈	juruterbang ton kulit sederhana
-🧑🏽‍❤‍💋‍🧑🏻	cium dewasa dewasa ton kulit sederhana dan ton kulit cerah
-🧑🏽‍❤‍💋‍🧑🏼	cium dewasa dewasa ton kulit sederhana dan ton kulit sederhana cerah
-🧑🏽‍❤‍💋‍🧑🏾	cium dewasa dewasa ton kulit sederhana dan ton kulit sederhana gelap
-🧑🏽‍❤‍💋‍🧑🏿	cium dewasa dewasa ton kulit sederhana dan ton kulit gelap
-🧑🏽‍❤‍🧑🏻	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana dan ton kulit cerah
-🧑🏽‍❤‍🧑🏼	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana dan ton kulit sederhana cerah
-🧑🏽‍❤‍🧑🏾	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana dan ton kulit sederhana gelap
-🧑🏽‍❤‍🧑🏿	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana dan ton kulit gelap
-🧑🏽‍⚕	pekerja kesihatan ton kulit sederhana
-🧑🏽‍⚖	hakim ton kulit sederhana
-🧑🏽‍🌾	petani ton kulit sederhana
-🧑🏽‍🍳	tukang masak ton kulit sederhana
-🧑🏽‍🍼	orang menyusui bayi ton kulit sederhana
-🧑🏽‍🎄	orang claus ton kulit sederhana
-🧑🏽‍🎓	pelajar ton kulit sederhana
-🧑🏽‍🎤	penyanyi ton kulit sederhana
-🧑🏽‍🎨	artis ton kulit sederhana
-🧑🏽‍🏫	guru ton kulit sederhana
-🧑🏽‍🏭	pekerja kilang ton kulit sederhana
-🧑🏽‍🐰‍🧑🏻	orang dengan telinga arnab ton kulit sederhana dan ton kulit cerah
-🧑🏽‍🐰‍🧑🏼	orang dengan telinga arnab ton kulit sederhana dan ton kulit sederhana cerah
-🧑🏽‍🐰‍🧑🏾	orang dengan telinga arnab ton kulit sederhana dan ton kulit sederhana gelap
-🧑🏽‍🐰‍🧑🏿	orang dengan telinga arnab ton kulit sederhana dan ton kulit gelap
-🧑🏽‍💻	ahli teknologi ton kulit sederhana
-🧑🏽‍💼	pekerja pejabat ton kulit sederhana
-🧑🏽‍🔧	mekanik ton kulit sederhana
-🧑🏽‍🔬	saintis ton kulit sederhana
-🧑🏽‍🚀	angkasawan ton kulit sederhana
-🧑🏽‍🚒	ahli bomba ton kulit sederhana
-🧑🏽‍🤝‍🧑🏻	orang berpegangan tangan ton kulit sederhana dan ton kulit cerah
-🧑🏽‍🤝‍🧑🏼	orang berpegangan tangan ton kulit sederhana dan ton kulit sederhana cerah
-🧑🏽‍🤝‍🧑🏽	orang berpegangan tangan ton kulit sederhana
-🧑🏽‍🤝‍🧑🏾	orang berpegangan tangan ton kulit sederhana dan ton kulit sederhana gelap
-🧑🏽‍🤝‍🧑🏿	orang berpegangan tangan ton kulit sederhana dan ton kulit gelap
-🧑🏽‍🦯	orang dengan tongkat putih ton kulit sederhana
-🧑🏽‍🦯‍➡	orang dengan tongkat putih ton kulit sederhana dan menghadap kanan
-🧑🏽‍🦰	dewasa ton kulit sederhana dan rambut merah
-🧑🏽‍🦱	dewasa ton kulit sederhana dan rambut kerinting
-🧑🏽‍🦲	dewasa ton kulit sederhana dan botak
-🧑🏽‍🦳	dewasa ton kulit sederhana dan rambut putih
-🧑🏽‍🦼	orang dalam kerusi roda bermotor ton kulit sederhana
-🧑🏽‍🦼‍➡	orang dalam kerusi roda bermotor ton kulit sederhana dan menghadap kanan
-🧑🏽‍🦽	orang dalam kerusi roda manual ton kulit sederhana
-🧑🏽‍🦽‍➡	orang dalam kerusi roda manual ton kulit sederhana dan menghadap kanan
-🧑🏽‍🩰	penari balet ton kulit sederhana
-🧑🏽‍🫯‍🧑🏻	bergusti ton kulit sederhana dan ton kulit cerah
-🧑🏽‍🫯‍🧑🏼	bergusti ton kulit sederhana dan ton kulit sederhana cerah
-🧑🏽‍🫯‍🧑🏾	bergusti ton kulit sederhana dan ton kulit sederhana gelap
-🧑🏽‍🫯‍🧑🏿	bergusti ton kulit sederhana dan ton kulit gelap
+🧑🏽✈	juruterbang ton kulit sederhana
+🧑🏽❤💋🧑🏻	cium dewasa dewasa ton kulit sederhana dan ton kulit cerah
+🧑🏽❤💋🧑🏼	cium dewasa dewasa ton kulit sederhana dan ton kulit sederhana cerah
+🧑🏽❤💋🧑🏾	cium dewasa dewasa ton kulit sederhana dan ton kulit sederhana gelap
+🧑🏽❤💋🧑🏿	cium dewasa dewasa ton kulit sederhana dan ton kulit gelap
+🧑🏽❤🧑🏻	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana dan ton kulit cerah
+🧑🏽❤🧑🏼	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana dan ton kulit sederhana cerah
+🧑🏽❤🧑🏾	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana dan ton kulit sederhana gelap
+🧑🏽❤🧑🏿	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana dan ton kulit gelap
+🧑🏽⚕	pekerja kesihatan ton kulit sederhana
+🧑🏽⚖	hakim ton kulit sederhana
+🧑🏽🌾	petani ton kulit sederhana
+🧑🏽🍳	tukang masak ton kulit sederhana
+🧑🏽🍼	orang menyusui bayi ton kulit sederhana
+🧑🏽🎄	orang claus ton kulit sederhana
+🧑🏽🎓	pelajar ton kulit sederhana
+🧑🏽🎤	penyanyi ton kulit sederhana
+🧑🏽🎨	artis ton kulit sederhana
+🧑🏽🏫	guru ton kulit sederhana
+🧑🏽🏭	pekerja kilang ton kulit sederhana
+🧑🏽🐰🧑🏻	orang dengan telinga arnab ton kulit sederhana dan ton kulit cerah
+🧑🏽🐰🧑🏼	orang dengan telinga arnab ton kulit sederhana dan ton kulit sederhana cerah
+🧑🏽🐰🧑🏾	orang dengan telinga arnab ton kulit sederhana dan ton kulit sederhana gelap
+🧑🏽🐰🧑🏿	orang dengan telinga arnab ton kulit sederhana dan ton kulit gelap
+🧑🏽💻	ahli teknologi ton kulit sederhana
+🧑🏽💼	pekerja pejabat ton kulit sederhana
+🧑🏽🔧	mekanik ton kulit sederhana
+🧑🏽🔬	saintis ton kulit sederhana
+🧑🏽🚀	angkasawan ton kulit sederhana
+🧑🏽🚒	ahli bomba ton kulit sederhana
+🧑🏽🤝🧑🏻	orang berpegangan tangan ton kulit sederhana dan ton kulit cerah
+🧑🏽🤝🧑🏼	orang berpegangan tangan ton kulit sederhana dan ton kulit sederhana cerah
+🧑🏽🤝🧑🏽	orang berpegangan tangan ton kulit sederhana
+🧑🏽🤝🧑🏾	orang berpegangan tangan ton kulit sederhana dan ton kulit sederhana gelap
+🧑🏽🤝🧑🏿	orang berpegangan tangan ton kulit sederhana dan ton kulit gelap
+🧑🏽🦯	orang dengan tongkat putih ton kulit sederhana
+🧑🏽🦯➡	orang dengan tongkat putih ton kulit sederhana dan menghadap kanan
+🧑🏽🦰	dewasa ton kulit sederhana dan rambut merah
+🧑🏽🦱	dewasa ton kulit sederhana dan rambut kerinting
+🧑🏽🦲	dewasa ton kulit sederhana dan botak
+🧑🏽🦳	dewasa ton kulit sederhana dan rambut putih
+🧑🏽🦼	orang dalam kerusi roda bermotor ton kulit sederhana
+🧑🏽🦼➡	orang dalam kerusi roda bermotor ton kulit sederhana dan menghadap kanan
+🧑🏽🦽	orang dalam kerusi roda manual ton kulit sederhana
+🧑🏽🦽➡	orang dalam kerusi roda manual ton kulit sederhana dan menghadap kanan
+🧑🏽🩰	penari balet ton kulit sederhana
+🧑🏽🫯🧑🏻	bergusti ton kulit sederhana dan ton kulit cerah
+🧑🏽🫯🧑🏼	bergusti ton kulit sederhana dan ton kulit sederhana cerah
+🧑🏽🫯🧑🏾	bergusti ton kulit sederhana dan ton kulit sederhana gelap
+🧑🏽🫯🧑🏿	bergusti ton kulit sederhana dan ton kulit gelap
 🧑🏾	dewasa ton kulit sederhana gelap
-🧑🏾‍✈	juruterbang ton kulit sederhana gelap
-🧑🏾‍❤‍💋‍🧑🏻	cium dewasa dewasa ton kulit sederhana gelap dan ton kulit cerah
-🧑🏾‍❤‍💋‍🧑🏼	cium dewasa dewasa ton kulit sederhana gelap dan ton kulit sederhana cerah
-🧑🏾‍❤‍💋‍🧑🏽	cium dewasa dewasa ton kulit sederhana gelap dan ton kulit sederhana
-🧑🏾‍❤‍💋‍🧑🏿	cium dewasa dewasa ton kulit sederhana gelap dan ton kulit gelap
-🧑🏾‍❤‍🧑🏻	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana gelap dan ton kulit cerah
-🧑🏾‍❤‍🧑🏼	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana gelap dan ton kulit sederhana cerah
-🧑🏾‍❤‍🧑🏽	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana gelap dan ton kulit sederhana
-🧑🏾‍❤‍🧑🏿	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana gelap dan ton kulit gelap
-🧑🏾‍⚕	pekerja kesihatan ton kulit sederhana gelap
-🧑🏾‍⚖	hakim ton kulit sederhana gelap
-🧑🏾‍🌾	petani ton kulit sederhana gelap
-🧑🏾‍🍳	tukang masak ton kulit sederhana gelap
-🧑🏾‍🍼	orang menyusui bayi ton kulit sederhana gelap
-🧑🏾‍🎄	orang claus ton kulit sederhana gelap
-🧑🏾‍🎓	pelajar ton kulit sederhana gelap
-🧑🏾‍🎤	penyanyi ton kulit sederhana gelap
-🧑🏾‍🎨	artis ton kulit sederhana gelap
-🧑🏾‍🏫	guru ton kulit sederhana gelap
-🧑🏾‍🏭	pekerja kilang ton kulit sederhana gelap
-🧑🏾‍🐰‍🧑🏻	orang dengan telinga arnab ton kulit sederhana gelap dan ton kulit cerah
-🧑🏾‍🐰‍🧑🏼	orang dengan telinga arnab ton kulit sederhana gelap dan ton kulit sederhana cerah
-🧑🏾‍🐰‍🧑🏽	orang dengan telinga arnab ton kulit sederhana gelap dan ton kulit sederhana
-🧑🏾‍🐰‍🧑🏿	orang dengan telinga arnab ton kulit sederhana gelap dan ton kulit gelap
-🧑🏾‍💻	ahli teknologi ton kulit sederhana gelap
-🧑🏾‍💼	pekerja pejabat ton kulit sederhana gelap
-🧑🏾‍🔧	mekanik ton kulit sederhana gelap
-🧑🏾‍🔬	saintis ton kulit sederhana gelap
-🧑🏾‍🚀	angkasawan ton kulit sederhana gelap
-🧑🏾‍🚒	ahli bomba ton kulit sederhana gelap
-🧑🏾‍🤝‍🧑🏻	orang berpegangan tangan ton kulit sederhana gelap dan ton kulit cerah
-🧑🏾‍🤝‍🧑🏼	orang berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana cerah
-🧑🏾‍🤝‍🧑🏽	orang berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana
-🧑🏾‍🤝‍🧑🏾	orang berpegangan tangan ton kulit sederhana gelap
-🧑🏾‍🤝‍🧑🏿	orang berpegangan tangan ton kulit sederhana gelap dan ton kulit gelap
-🧑🏾‍🦯	orang dengan tongkat putih ton kulit sederhana gelap
-🧑🏾‍🦯‍➡	orang dengan tongkat putih ton kulit sederhana gelap dan menghadap kanan
-🧑🏾‍🦰	dewasa ton kulit sederhana gelap dan rambut merah
-🧑🏾‍🦱	dewasa ton kulit sederhana gelap dan rambut kerinting
-🧑🏾‍🦲	dewasa ton kulit sederhana gelap dan botak
-🧑🏾‍🦳	dewasa ton kulit sederhana gelap dan rambut putih
-🧑🏾‍🦼	orang dalam kerusi roda bermotor ton kulit sederhana gelap
-🧑🏾‍🦼‍➡	orang dalam kerusi roda bermotor ton kulit sederhana gelap dan menghadap kanan
-🧑🏾‍🦽	orang dalam kerusi roda manual ton kulit sederhana gelap
-🧑🏾‍🦽‍➡	orang dalam kerusi roda manual ton kulit sederhana gelap dan menghadap kanan
-🧑🏾‍🩰	penari balet ton kulit sederhana gelap
-🧑🏾‍🫯‍🧑🏻	bergusti ton kulit sederhana gelap dan ton kulit cerah
-🧑🏾‍🫯‍🧑🏼	bergusti ton kulit sederhana gelap dan ton kulit sederhana cerah
-🧑🏾‍🫯‍🧑🏽	bergusti ton kulit sederhana gelap dan ton kulit sederhana
-🧑🏾‍🫯‍🧑🏿	bergusti ton kulit sederhana gelap dan ton kulit gelap
+🧑🏾✈	juruterbang ton kulit sederhana gelap
+🧑🏾❤💋🧑🏻	cium dewasa dewasa ton kulit sederhana gelap dan ton kulit cerah
+🧑🏾❤💋🧑🏼	cium dewasa dewasa ton kulit sederhana gelap dan ton kulit sederhana cerah
+🧑🏾❤💋🧑🏽	cium dewasa dewasa ton kulit sederhana gelap dan ton kulit sederhana
+🧑🏾❤💋🧑🏿	cium dewasa dewasa ton kulit sederhana gelap dan ton kulit gelap
+🧑🏾❤🧑🏻	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana gelap dan ton kulit cerah
+🧑🏾❤🧑🏼	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana gelap dan ton kulit sederhana cerah
+🧑🏾❤🧑🏽	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana gelap dan ton kulit sederhana
+🧑🏾❤🧑🏿	pasangan dengan simbol hati dewasa dewasa ton kulit sederhana gelap dan ton kulit gelap
+🧑🏾⚕	pekerja kesihatan ton kulit sederhana gelap
+🧑🏾⚖	hakim ton kulit sederhana gelap
+🧑🏾🌾	petani ton kulit sederhana gelap
+🧑🏾🍳	tukang masak ton kulit sederhana gelap
+🧑🏾🍼	orang menyusui bayi ton kulit sederhana gelap
+🧑🏾🎄	orang claus ton kulit sederhana gelap
+🧑🏾🎓	pelajar ton kulit sederhana gelap
+🧑🏾🎤	penyanyi ton kulit sederhana gelap
+🧑🏾🎨	artis ton kulit sederhana gelap
+🧑🏾🏫	guru ton kulit sederhana gelap
+🧑🏾🏭	pekerja kilang ton kulit sederhana gelap
+🧑🏾🐰🧑🏻	orang dengan telinga arnab ton kulit sederhana gelap dan ton kulit cerah
+🧑🏾🐰🧑🏼	orang dengan telinga arnab ton kulit sederhana gelap dan ton kulit sederhana cerah
+🧑🏾🐰🧑🏽	orang dengan telinga arnab ton kulit sederhana gelap dan ton kulit sederhana
+🧑🏾🐰🧑🏿	orang dengan telinga arnab ton kulit sederhana gelap dan ton kulit gelap
+🧑🏾💻	ahli teknologi ton kulit sederhana gelap
+🧑🏾💼	pekerja pejabat ton kulit sederhana gelap
+🧑🏾🔧	mekanik ton kulit sederhana gelap
+🧑🏾🔬	saintis ton kulit sederhana gelap
+🧑🏾🚀	angkasawan ton kulit sederhana gelap
+🧑🏾🚒	ahli bomba ton kulit sederhana gelap
+🧑🏾🤝🧑🏻	orang berpegangan tangan ton kulit sederhana gelap dan ton kulit cerah
+🧑🏾🤝🧑🏼	orang berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana cerah
+🧑🏾🤝🧑🏽	orang berpegangan tangan ton kulit sederhana gelap dan ton kulit sederhana
+🧑🏾🤝🧑🏾	orang berpegangan tangan ton kulit sederhana gelap
+🧑🏾🤝🧑🏿	orang berpegangan tangan ton kulit sederhana gelap dan ton kulit gelap
+🧑🏾🦯	orang dengan tongkat putih ton kulit sederhana gelap
+🧑🏾🦯➡	orang dengan tongkat putih ton kulit sederhana gelap dan menghadap kanan
+🧑🏾🦰	dewasa ton kulit sederhana gelap dan rambut merah
+🧑🏾🦱	dewasa ton kulit sederhana gelap dan rambut kerinting
+🧑🏾🦲	dewasa ton kulit sederhana gelap dan botak
+🧑🏾🦳	dewasa ton kulit sederhana gelap dan rambut putih
+🧑🏾🦼	orang dalam kerusi roda bermotor ton kulit sederhana gelap
+🧑🏾🦼➡	orang dalam kerusi roda bermotor ton kulit sederhana gelap dan menghadap kanan
+🧑🏾🦽	orang dalam kerusi roda manual ton kulit sederhana gelap
+🧑🏾🦽➡	orang dalam kerusi roda manual ton kulit sederhana gelap dan menghadap kanan
+🧑🏾🩰	penari balet ton kulit sederhana gelap
+🧑🏾🫯🧑🏻	bergusti ton kulit sederhana gelap dan ton kulit cerah
+🧑🏾🫯🧑🏼	bergusti ton kulit sederhana gelap dan ton kulit sederhana cerah
+🧑🏾🫯🧑🏽	bergusti ton kulit sederhana gelap dan ton kulit sederhana
+🧑🏾🫯🧑🏿	bergusti ton kulit sederhana gelap dan ton kulit gelap
 🧑🏿	dewasa ton kulit gelap
-🧑🏿‍✈	juruterbang ton kulit gelap
-🧑🏿‍❤‍💋‍🧑🏻	cium dewasa dewasa ton kulit gelap dan ton kulit cerah
-🧑🏿‍❤‍💋‍🧑🏼	cium dewasa dewasa ton kulit gelap dan ton kulit sederhana cerah
-🧑🏿‍❤‍💋‍🧑🏽	cium dewasa dewasa ton kulit gelap dan ton kulit sederhana
-🧑🏿‍❤‍💋‍🧑🏾	cium dewasa dewasa ton kulit gelap dan ton kulit sederhana gelap
-🧑🏿‍❤‍🧑🏻	pasangan dengan simbol hati dewasa dewasa ton kulit gelap dan ton kulit cerah
-🧑🏿‍❤‍🧑🏼	pasangan dengan simbol hati dewasa dewasa ton kulit gelap dan ton kulit sederhana cerah
-🧑🏿‍❤‍🧑🏽	pasangan dengan simbol hati dewasa dewasa ton kulit gelap dan ton kulit sederhana
-🧑🏿‍❤‍🧑🏾	pasangan dengan simbol hati dewasa dewasa ton kulit gelap dan ton kulit sederhana gelap
-🧑🏿‍⚕	pekerja kesihatan ton kulit gelap
-🧑🏿‍⚖	hakim ton kulit gelap
-🧑🏿‍🌾	petani ton kulit gelap
-🧑🏿‍🍳	tukang masak ton kulit gelap
-🧑🏿‍🍼	orang menyusui bayi ton kulit gelap
-🧑🏿‍🎄	orang claus ton kulit gelap
-🧑🏿‍🎓	pelajar ton kulit gelap
-🧑🏿‍🎤	penyanyi ton kulit gelap
-🧑🏿‍🎨	artis ton kulit gelap
-🧑🏿‍🏫	guru ton kulit gelap
-🧑🏿‍🏭	pekerja kilang ton kulit gelap
-🧑🏿‍🐰‍🧑🏻	orang dengan telinga arnab ton kulit gelap dan ton kulit cerah
-🧑🏿‍🐰‍🧑🏼	orang dengan telinga arnab ton kulit gelap dan ton kulit sederhana cerah
-🧑🏿‍🐰‍🧑🏽	orang dengan telinga arnab ton kulit gelap dan ton kulit sederhana
-🧑🏿‍🐰‍🧑🏾	orang dengan telinga arnab ton kulit gelap dan ton kulit sederhana gelap
-🧑🏿‍💻	ahli teknologi ton kulit gelap
-🧑🏿‍💼	pekerja pejabat ton kulit gelap
-🧑🏿‍🔧	mekanik ton kulit gelap
-🧑🏿‍🔬	saintis ton kulit gelap
-🧑🏿‍🚀	angkasawan ton kulit gelap
-🧑🏿‍🚒	ahli bomba ton kulit gelap
-🧑🏿‍🤝‍🧑🏻	orang berpegangan tangan ton kulit gelap dan ton kulit cerah
-🧑🏿‍🤝‍🧑🏼	orang berpegangan tangan ton kulit gelap dan ton kulit sederhana cerah
-🧑🏿‍🤝‍🧑🏽	orang berpegangan tangan ton kulit gelap dan ton kulit sederhana
-🧑🏿‍🤝‍🧑🏾	orang berpegangan tangan ton kulit gelap dan ton kulit sederhana gelap
-🧑🏿‍🤝‍🧑🏿	orang berpegangan tangan ton kulit gelap
-🧑🏿‍🦯	orang dengan tongkat putih ton kulit gelap
-🧑🏿‍🦯‍➡	orang dengan tongkat putih ton kulit gelap dan menghadap kanan
-🧑🏿‍🦰	dewasa ton kulit gelap dan rambut merah
-🧑🏿‍🦱	dewasa ton kulit gelap dan rambut kerinting
-🧑🏿‍🦲	dewasa ton kulit gelap dan botak
-🧑🏿‍🦳	dewasa ton kulit gelap dan rambut putih
-🧑🏿‍🦼	orang dalam kerusi roda bermotor ton kulit gelap
-🧑🏿‍🦼‍➡	orang dalam kerusi roda bermotor ton kulit gelap dan menghadap kanan
-🧑🏿‍🦽	orang dalam kerusi roda manual ton kulit gelap
-🧑🏿‍🦽‍➡	orang dalam kerusi roda manual ton kulit gelap dan menghadap kanan
-🧑🏿‍🩰	penari balet ton kulit gelap
-🧑🏿‍🫯‍🧑🏻	bergusti ton kulit gelap dan ton kulit cerah
-🧑🏿‍🫯‍🧑🏼	bergusti ton kulit gelap dan ton kulit sederhana cerah
-🧑🏿‍🫯‍🧑🏽	bergusti ton kulit gelap dan ton kulit sederhana
-🧑🏿‍🫯‍🧑🏾	bergusti ton kulit gelap dan ton kulit sederhana gelap
-🧑‍💻	ahli teknologi
-🧑‍💼	pekerja pejabat
-🧑‍🔧	mekanik
-🧑‍🔬	saintis
-🧑‍🚀	angkasawan
-🧑‍🚒	ahli bomba
-🧑‍🤝‍🧑	orang berpegangan tangan
-🧑‍🦯	orang dengan tongkat putih
-🧑‍🦯‍➡	orang dengan tongkat putih menghadap kanan
-🧑‍🦰	dewasa rambut merah
-🧑‍🦱	dewasa rambut kerinting
-🧑‍🦲	dewasa botak
-🧑‍🦳	dewasa rambut putih
-🧑‍🦼	orang dalam kerusi roda bermotor
-🧑‍🦼‍➡	orang dalam kerusi roda bermotor menghadap kanan
-🧑‍🦽	orang dalam kerusi roda manual
-🧑‍🦽‍➡	orang dalam kerusi roda manual menghadap kanan
-🧑‍🧑‍🧒	keluarga dewasa dewasa kanak-kanak
-🧑‍🧑‍🧒‍🧒	keluarga dewasa dewasa kanak-kanak kanak-kanak
-🧑‍🧒	keluarga dewasa kanak-kanak
-🧑‍🧒‍🧒	keluarga dewasa kanak-kanak kanak-kanak
-🧑‍🩰	penari balet
+🧑🏿✈	juruterbang ton kulit gelap
+🧑🏿❤💋🧑🏻	cium dewasa dewasa ton kulit gelap dan ton kulit cerah
+🧑🏿❤💋🧑🏼	cium dewasa dewasa ton kulit gelap dan ton kulit sederhana cerah
+🧑🏿❤💋🧑🏽	cium dewasa dewasa ton kulit gelap dan ton kulit sederhana
+🧑🏿❤💋🧑🏾	cium dewasa dewasa ton kulit gelap dan ton kulit sederhana gelap
+🧑🏿❤🧑🏻	pasangan dengan simbol hati dewasa dewasa ton kulit gelap dan ton kulit cerah
+🧑🏿❤🧑🏼	pasangan dengan simbol hati dewasa dewasa ton kulit gelap dan ton kulit sederhana cerah
+🧑🏿❤🧑🏽	pasangan dengan simbol hati dewasa dewasa ton kulit gelap dan ton kulit sederhana
+🧑🏿❤🧑🏾	pasangan dengan simbol hati dewasa dewasa ton kulit gelap dan ton kulit sederhana gelap
+🧑🏿⚕	pekerja kesihatan ton kulit gelap
+🧑🏿⚖	hakim ton kulit gelap
+🧑🏿🌾	petani ton kulit gelap
+🧑🏿🍳	tukang masak ton kulit gelap
+🧑🏿🍼	orang menyusui bayi ton kulit gelap
+🧑🏿🎄	orang claus ton kulit gelap
+🧑🏿🎓	pelajar ton kulit gelap
+🧑🏿🎤	penyanyi ton kulit gelap
+🧑🏿🎨	artis ton kulit gelap
+🧑🏿🏫	guru ton kulit gelap
+🧑🏿🏭	pekerja kilang ton kulit gelap
+🧑🏿🐰🧑🏻	orang dengan telinga arnab ton kulit gelap dan ton kulit cerah
+🧑🏿🐰🧑🏼	orang dengan telinga arnab ton kulit gelap dan ton kulit sederhana cerah
+🧑🏿🐰🧑🏽	orang dengan telinga arnab ton kulit gelap dan ton kulit sederhana
+🧑🏿🐰🧑🏾	orang dengan telinga arnab ton kulit gelap dan ton kulit sederhana gelap
+🧑🏿💻	ahli teknologi ton kulit gelap
+🧑🏿💼	pekerja pejabat ton kulit gelap
+🧑🏿🔧	mekanik ton kulit gelap
+🧑🏿🔬	saintis ton kulit gelap
+🧑🏿🚀	angkasawan ton kulit gelap
+🧑🏿🚒	ahli bomba ton kulit gelap
+🧑🏿🤝🧑🏻	orang berpegangan tangan ton kulit gelap dan ton kulit cerah
+🧑🏿🤝🧑🏼	orang berpegangan tangan ton kulit gelap dan ton kulit sederhana cerah
+🧑🏿🤝🧑🏽	orang berpegangan tangan ton kulit gelap dan ton kulit sederhana
+🧑🏿🤝🧑🏾	orang berpegangan tangan ton kulit gelap dan ton kulit sederhana gelap
+🧑🏿🤝🧑🏿	orang berpegangan tangan ton kulit gelap
+🧑🏿🦯	orang dengan tongkat putih ton kulit gelap
+🧑🏿🦯➡	orang dengan tongkat putih ton kulit gelap dan menghadap kanan
+🧑🏿🦰	dewasa ton kulit gelap dan rambut merah
+🧑🏿🦱	dewasa ton kulit gelap dan rambut kerinting
+🧑🏿🦲	dewasa ton kulit gelap dan botak
+🧑🏿🦳	dewasa ton kulit gelap dan rambut putih
+🧑🏿🦼	orang dalam kerusi roda bermotor ton kulit gelap
+🧑🏿🦼➡	orang dalam kerusi roda bermotor ton kulit gelap dan menghadap kanan
+🧑🏿🦽	orang dalam kerusi roda manual ton kulit gelap
+🧑🏿🦽➡	orang dalam kerusi roda manual ton kulit gelap dan menghadap kanan
+🧑🏿🩰	penari balet ton kulit gelap
+🧑🏿🫯🧑🏻	bergusti ton kulit gelap dan ton kulit cerah
+🧑🏿🫯🧑🏼	bergusti ton kulit gelap dan ton kulit sederhana cerah
+🧑🏿🫯🧑🏽	bergusti ton kulit gelap dan ton kulit sederhana
+🧑🏿🫯🧑🏾	bergusti ton kulit gelap dan ton kulit sederhana gelap
+🧑💻	ahli teknologi
+🧑💼	pekerja pejabat
+🧑🔧	mekanik
+🧑🔬	saintis
+🧑🚀	angkasawan
+🧑🚒	ahli bomba
+🧑🤝🧑	orang berpegangan tangan
+🧑🦯	orang dengan tongkat putih
+🧑🦯➡	orang dengan tongkat putih menghadap kanan
+🧑🦰	dewasa rambut merah
+🧑🦱	dewasa rambut kerinting
+🧑🦲	dewasa botak
+🧑🦳	dewasa rambut putih
+🧑🦼	orang dalam kerusi roda bermotor
+🧑🦼➡	orang dalam kerusi roda bermotor menghadap kanan
+🧑🦽	orang dalam kerusi roda manual
+🧑🦽➡	orang dalam kerusi roda manual menghadap kanan
+🧑🧑🧒	keluarga dewasa dewasa kanak-kanak
+🧑🧑🧒🧒	keluarga dewasa dewasa kanak-kanak kanak-kanak
+🧑🧒	keluarga dewasa kanak-kanak
+🧑🧒🧒	keluarga dewasa kanak-kanak kanak-kanak
+🧑🩰	penari balet
 🧒	kanak-kanak
 🧒🏻	kanak-kanak ton kulit cerah
 🧒🏼	kanak-kanak ton kulit sederhana cerah
@@ -3802,23 +3803,23 @@ $textwords
 🧓🏾	dewasa lebih tua ton kulit sederhana gelap
 🧓🏿	dewasa lebih tua ton kulit gelap
 🧔	orang janggut
-🧔‍♀	wanita janggut
-🧔‍♂	lelaki janggut
+🧔♀	wanita janggut
+🧔♂	lelaki janggut
 🧔🏻	orang ton kulit cerah dan janggut
-🧔🏻‍♀	wanita ton kulit cerah dan janggut
-🧔🏻‍♂	lelaki ton kulit cerah dan janggut
+🧔🏻♀	wanita ton kulit cerah dan janggut
+🧔🏻♂	lelaki ton kulit cerah dan janggut
 🧔🏼	orang ton kulit sederhana cerah dan janggut
-🧔🏼‍♀	wanita ton kulit sederhana cerah dan janggut
-🧔🏼‍♂	lelaki ton kulit sederhana cerah dan janggut
+🧔🏼♀	wanita ton kulit sederhana cerah dan janggut
+🧔🏼♂	lelaki ton kulit sederhana cerah dan janggut
 🧔🏽	orang ton kulit sederhana dan janggut
-🧔🏽‍♀	wanita ton kulit sederhana dan janggut
-🧔🏽‍♂	lelaki ton kulit sederhana dan janggut
+🧔🏽♀	wanita ton kulit sederhana dan janggut
+🧔🏽♂	lelaki ton kulit sederhana dan janggut
 🧔🏾	orang ton kulit sederhana gelap dan janggut
-🧔🏾‍♀	wanita ton kulit sederhana gelap dan janggut
-🧔🏾‍♂	lelaki ton kulit sederhana gelap dan janggut
+🧔🏾♀	wanita ton kulit sederhana gelap dan janggut
+🧔🏾♂	lelaki ton kulit sederhana gelap dan janggut
 🧔🏿	orang ton kulit gelap dan janggut
-🧔🏿‍♀	wanita ton kulit gelap dan janggut
-🧔🏿‍♂	lelaki ton kulit gelap dan janggut
+🧔🏿♀	wanita ton kulit gelap dan janggut
+🧔🏿♂	lelaki ton kulit gelap dan janggut
 🧕	wanita bertudung
 🧕🏻	wanita bertudung ton kulit cerah
 🧕🏼	wanita bertudung ton kulit sederhana cerah
@@ -3826,155 +3827,155 @@ $textwords
 🧕🏾	wanita bertudung ton kulit sederhana gelap
 🧕🏿	wanita bertudung ton kulit gelap
 🧖	orang dalam bilik berwap
-🧖‍♀	wanita dalam bilik berwap
-🧖‍♂	lelaki dalam bilik berwap
+🧖♀	wanita dalam bilik berwap
+🧖♂	lelaki dalam bilik berwap
 🧖🏻	orang dalam bilik berwap ton kulit cerah
-🧖🏻‍♀	wanita dalam bilik berwap ton kulit cerah
-🧖🏻‍♂	lelaki dalam bilik berwap ton kulit cerah
+🧖🏻♀	wanita dalam bilik berwap ton kulit cerah
+🧖🏻♂	lelaki dalam bilik berwap ton kulit cerah
 🧖🏼	orang dalam bilik berwap ton kulit sederhana cerah
-🧖🏼‍♀	wanita dalam bilik berwap ton kulit sederhana cerah
-🧖🏼‍♂	lelaki dalam bilik berwap ton kulit sederhana cerah
+🧖🏼♀	wanita dalam bilik berwap ton kulit sederhana cerah
+🧖🏼♂	lelaki dalam bilik berwap ton kulit sederhana cerah
 🧖🏽	orang dalam bilik berwap ton kulit sederhana
-🧖🏽‍♀	wanita dalam bilik berwap ton kulit sederhana
-🧖🏽‍♂	lelaki dalam bilik berwap ton kulit sederhana
+🧖🏽♀	wanita dalam bilik berwap ton kulit sederhana
+🧖🏽♂	lelaki dalam bilik berwap ton kulit sederhana
 🧖🏾	orang dalam bilik berwap ton kulit sederhana gelap
-🧖🏾‍♀	wanita dalam bilik berwap ton kulit sederhana gelap
-🧖🏾‍♂	lelaki dalam bilik berwap ton kulit sederhana gelap
+🧖🏾♀	wanita dalam bilik berwap ton kulit sederhana gelap
+🧖🏾♂	lelaki dalam bilik berwap ton kulit sederhana gelap
 🧖🏿	orang dalam bilik berwap ton kulit gelap
-🧖🏿‍♀	wanita dalam bilik berwap ton kulit gelap
-🧖🏿‍♂	lelaki dalam bilik berwap ton kulit gelap
+🧖🏿♀	wanita dalam bilik berwap ton kulit gelap
+🧖🏿♂	lelaki dalam bilik berwap ton kulit gelap
 🧗	orang mendaki
-🧗‍♀	wanita mendaki
-🧗‍♂	lelaki mendaki
+🧗♀	wanita mendaki
+🧗♂	lelaki mendaki
 🧗🏻	orang mendaki ton kulit cerah
-🧗🏻‍♀	wanita mendaki ton kulit cerah
-🧗🏻‍♂	lelaki mendaki ton kulit cerah
+🧗🏻♀	wanita mendaki ton kulit cerah
+🧗🏻♂	lelaki mendaki ton kulit cerah
 🧗🏼	orang mendaki ton kulit sederhana cerah
-🧗🏼‍♀	wanita mendaki ton kulit sederhana cerah
-🧗🏼‍♂	lelaki mendaki ton kulit sederhana cerah
+🧗🏼♀	wanita mendaki ton kulit sederhana cerah
+🧗🏼♂	lelaki mendaki ton kulit sederhana cerah
 🧗🏽	orang mendaki ton kulit sederhana
-🧗🏽‍♀	wanita mendaki ton kulit sederhana
-🧗🏽‍♂	lelaki mendaki ton kulit sederhana
+🧗🏽♀	wanita mendaki ton kulit sederhana
+🧗🏽♂	lelaki mendaki ton kulit sederhana
 🧗🏾	orang mendaki ton kulit sederhana gelap
-🧗🏾‍♀	wanita mendaki ton kulit sederhana gelap
-🧗🏾‍♂	lelaki mendaki ton kulit sederhana gelap
+🧗🏾♀	wanita mendaki ton kulit sederhana gelap
+🧗🏾♂	lelaki mendaki ton kulit sederhana gelap
 🧗🏿	orang mendaki ton kulit gelap
-🧗🏿‍♀	wanita mendaki ton kulit gelap
-🧗🏿‍♂	lelaki mendaki ton kulit gelap
+🧗🏿♀	wanita mendaki ton kulit gelap
+🧗🏿♂	lelaki mendaki ton kulit gelap
 🧘	orang dalam kedudukan teratai
-🧘‍♀	wanita duduk teratai
-🧘‍♂	lelaki duduk teratai
+🧘♀	wanita duduk teratai
+🧘♂	lelaki duduk teratai
 🧘🏻	orang dalam kedudukan teratai ton kulit cerah
-🧘🏻‍♀	wanita duduk teratai ton kulit cerah
-🧘🏻‍♂	lelaki duduk teratai ton kulit cerah
+🧘🏻♀	wanita duduk teratai ton kulit cerah
+🧘🏻♂	lelaki duduk teratai ton kulit cerah
 🧘🏼	orang dalam kedudukan teratai ton kulit sederhana cerah
-🧘🏼‍♀	wanita duduk teratai ton kulit sederhana cerah
-🧘🏼‍♂	lelaki duduk teratai ton kulit sederhana cerah
+🧘🏼♀	wanita duduk teratai ton kulit sederhana cerah
+🧘🏼♂	lelaki duduk teratai ton kulit sederhana cerah
 🧘🏽	orang dalam kedudukan teratai ton kulit sederhana
-🧘🏽‍♀	wanita duduk teratai ton kulit sederhana
-🧘🏽‍♂	lelaki duduk teratai ton kulit sederhana
+🧘🏽♀	wanita duduk teratai ton kulit sederhana
+🧘🏽♂	lelaki duduk teratai ton kulit sederhana
 🧘🏾	orang dalam kedudukan teratai ton kulit sederhana gelap
-🧘🏾‍♀	wanita duduk teratai ton kulit sederhana gelap
-🧘🏾‍♂	lelaki duduk teratai ton kulit sederhana gelap
+🧘🏾♀	wanita duduk teratai ton kulit sederhana gelap
+🧘🏾♂	lelaki duduk teratai ton kulit sederhana gelap
 🧘🏿	orang dalam kedudukan teratai ton kulit gelap
-🧘🏿‍♀	wanita duduk teratai ton kulit gelap
-🧘🏿‍♂	lelaki duduk teratai ton kulit gelap
+🧘🏿♀	wanita duduk teratai ton kulit gelap
+🧘🏿♂	lelaki duduk teratai ton kulit gelap
 🧙	ahli silap mata
-🧙‍♀	ahli sihir wanita
-🧙‍♂	ahli sihir lelaki
+🧙♀	ahli sihir wanita
+🧙♂	ahli sihir lelaki
 🧙🏻	ahli silap mata ton kulit cerah
-🧙🏻‍♀	ahli sihir wanita ton kulit cerah
-🧙🏻‍♂	ahli sihir lelaki ton kulit cerah
+🧙🏻♀	ahli sihir wanita ton kulit cerah
+🧙🏻♂	ahli sihir lelaki ton kulit cerah
 🧙🏼	ahli silap mata ton kulit sederhana cerah
-🧙🏼‍♀	ahli sihir wanita ton kulit sederhana cerah
-🧙🏼‍♂	ahli sihir lelaki ton kulit sederhana cerah
+🧙🏼♀	ahli sihir wanita ton kulit sederhana cerah
+🧙🏼♂	ahli sihir lelaki ton kulit sederhana cerah
 🧙🏽	ahli silap mata ton kulit sederhana
-🧙🏽‍♀	ahli sihir wanita ton kulit sederhana
-🧙🏽‍♂	ahli sihir lelaki ton kulit sederhana
+🧙🏽♀	ahli sihir wanita ton kulit sederhana
+🧙🏽♂	ahli sihir lelaki ton kulit sederhana
 🧙🏾	ahli silap mata ton kulit sederhana gelap
-🧙🏾‍♀	ahli sihir wanita ton kulit sederhana gelap
-🧙🏾‍♂	ahli sihir lelaki ton kulit sederhana gelap
+🧙🏾♀	ahli sihir wanita ton kulit sederhana gelap
+🧙🏾♂	ahli sihir lelaki ton kulit sederhana gelap
 🧙🏿	ahli silap mata ton kulit gelap
-🧙🏿‍♀	ahli sihir wanita ton kulit gelap
-🧙🏿‍♂	ahli sihir lelaki ton kulit gelap
+🧙🏿♀	ahli sihir wanita ton kulit gelap
+🧙🏿♂	ahli sihir lelaki ton kulit gelap
 🧚	pari-pari
-🧚‍♀	pari-pari wanita
-🧚‍♂	pari-pari lelaki
+🧚♀	pari-pari wanita
+🧚♂	pari-pari lelaki
 🧚🏻	pari-pari ton kulit cerah
-🧚🏻‍♀	pari-pari wanita ton kulit cerah
-🧚🏻‍♂	pari-pari lelaki ton kulit cerah
+🧚🏻♀	pari-pari wanita ton kulit cerah
+🧚🏻♂	pari-pari lelaki ton kulit cerah
 🧚🏼	pari-pari ton kulit sederhana cerah
-🧚🏼‍♀	pari-pari wanita ton kulit sederhana cerah
-🧚🏼‍♂	pari-pari lelaki ton kulit sederhana cerah
+🧚🏼♀	pari-pari wanita ton kulit sederhana cerah
+🧚🏼♂	pari-pari lelaki ton kulit sederhana cerah
 🧚🏽	pari-pari ton kulit sederhana
-🧚🏽‍♀	pari-pari wanita ton kulit sederhana
-🧚🏽‍♂	pari-pari lelaki ton kulit sederhana
+🧚🏽♀	pari-pari wanita ton kulit sederhana
+🧚🏽♂	pari-pari lelaki ton kulit sederhana
 🧚🏾	pari-pari ton kulit sederhana gelap
-🧚🏾‍♀	pari-pari wanita ton kulit sederhana gelap
-🧚🏾‍♂	pari-pari lelaki ton kulit sederhana gelap
+🧚🏾♀	pari-pari wanita ton kulit sederhana gelap
+🧚🏾♂	pari-pari lelaki ton kulit sederhana gelap
 🧚🏿	pari-pari ton kulit gelap
-🧚🏿‍♀	pari-pari wanita ton kulit gelap
-🧚🏿‍♂	pari-pari lelaki ton kulit gelap
+🧚🏿♀	pari-pari wanita ton kulit gelap
+🧚🏿♂	pari-pari lelaki ton kulit gelap
 🧛	puntianak
-🧛‍♀	puntianak wanita
-🧛‍♂	puntianak lelaki
+🧛♀	puntianak wanita
+🧛♂	puntianak lelaki
 🧛🏻	puntianak ton kulit cerah
-🧛🏻‍♀	puntianak wanita ton kulit cerah
-🧛🏻‍♂	puntianak lelaki ton kulit cerah
+🧛🏻♀	puntianak wanita ton kulit cerah
+🧛🏻♂	puntianak lelaki ton kulit cerah
 🧛🏼	puntianak ton kulit sederhana cerah
-🧛🏼‍♀	puntianak wanita ton kulit sederhana cerah
-🧛🏼‍♂	puntianak lelaki ton kulit sederhana cerah
+🧛🏼♀	puntianak wanita ton kulit sederhana cerah
+🧛🏼♂	puntianak lelaki ton kulit sederhana cerah
 🧛🏽	puntianak ton kulit sederhana
-🧛🏽‍♀	puntianak wanita ton kulit sederhana
-🧛🏽‍♂	puntianak lelaki ton kulit sederhana
+🧛🏽♀	puntianak wanita ton kulit sederhana
+🧛🏽♂	puntianak lelaki ton kulit sederhana
 🧛🏾	puntianak ton kulit sederhana gelap
-🧛🏾‍♀	puntianak wanita ton kulit sederhana gelap
-🧛🏾‍♂	puntianak lelaki ton kulit sederhana gelap
+🧛🏾♀	puntianak wanita ton kulit sederhana gelap
+🧛🏾♂	puntianak lelaki ton kulit sederhana gelap
 🧛🏿	puntianak ton kulit gelap
-🧛🏿‍♀	puntianak wanita ton kulit gelap
-🧛🏿‍♂	puntianak lelaki ton kulit gelap
+🧛🏿♀	puntianak wanita ton kulit gelap
+🧛🏿♂	puntianak lelaki ton kulit gelap
 🧜	manusia duyung
-🧜‍♀	ikan duyung
-🧜‍♂	duyung jantan
+🧜♀	ikan duyung
+🧜♂	duyung jantan
 🧜🏻	manusia duyung ton kulit cerah
-🧜🏻‍♀	ikan duyung ton kulit cerah
-🧜🏻‍♂	duyung jantan ton kulit cerah
+🧜🏻♀	ikan duyung ton kulit cerah
+🧜🏻♂	duyung jantan ton kulit cerah
 🧜🏼	manusia duyung ton kulit sederhana cerah
-🧜🏼‍♀	ikan duyung ton kulit sederhana cerah
-🧜🏼‍♂	duyung jantan ton kulit sederhana cerah
+🧜🏼♀	ikan duyung ton kulit sederhana cerah
+🧜🏼♂	duyung jantan ton kulit sederhana cerah
 🧜🏽	manusia duyung ton kulit sederhana
-🧜🏽‍♀	ikan duyung ton kulit sederhana
-🧜🏽‍♂	duyung jantan ton kulit sederhana
+🧜🏽♀	ikan duyung ton kulit sederhana
+🧜🏽♂	duyung jantan ton kulit sederhana
 🧜🏾	manusia duyung ton kulit sederhana gelap
-🧜🏾‍♀	ikan duyung ton kulit sederhana gelap
-🧜🏾‍♂	duyung jantan ton kulit sederhana gelap
+🧜🏾♀	ikan duyung ton kulit sederhana gelap
+🧜🏾♂	duyung jantan ton kulit sederhana gelap
 🧜🏿	manusia duyung ton kulit gelap
-🧜🏿‍♀	ikan duyung ton kulit gelap
-🧜🏿‍♂	duyung jantan ton kulit gelap
+🧜🏿♀	ikan duyung ton kulit gelap
+🧜🏿♂	duyung jantan ton kulit gelap
 🧝	orang halus
-🧝‍♀	orang halus wanita
-🧝‍♂	orang halus lelaki
+🧝♀	orang halus wanita
+🧝♂	orang halus lelaki
 🧝🏻	orang halus ton kulit cerah
-🧝🏻‍♀	orang halus wanita ton kulit cerah
-🧝🏻‍♂	orang halus lelaki ton kulit cerah
+🧝🏻♀	orang halus wanita ton kulit cerah
+🧝🏻♂	orang halus lelaki ton kulit cerah
 🧝🏼	orang halus ton kulit sederhana cerah
-🧝🏼‍♀	orang halus wanita ton kulit sederhana cerah
-🧝🏼‍♂	orang halus lelaki ton kulit sederhana cerah
+🧝🏼♀	orang halus wanita ton kulit sederhana cerah
+🧝🏼♂	orang halus lelaki ton kulit sederhana cerah
 🧝🏽	orang halus ton kulit sederhana
-🧝🏽‍♀	orang halus wanita ton kulit sederhana
-🧝🏽‍♂	orang halus lelaki ton kulit sederhana
+🧝🏽♀	orang halus wanita ton kulit sederhana
+🧝🏽♂	orang halus lelaki ton kulit sederhana
 🧝🏾	orang halus ton kulit sederhana gelap
-🧝🏾‍♀	orang halus wanita ton kulit sederhana gelap
-🧝🏾‍♂	orang halus lelaki ton kulit sederhana gelap
+🧝🏾♀	orang halus wanita ton kulit sederhana gelap
+🧝🏾♂	orang halus lelaki ton kulit sederhana gelap
 🧝🏿	orang halus ton kulit gelap
-🧝🏿‍♀	orang halus wanita ton kulit gelap
-🧝🏿‍♂	orang halus lelaki ton kulit gelap
+🧝🏿♀	orang halus wanita ton kulit gelap
+🧝🏿♂	orang halus lelaki ton kulit gelap
 🧞	jin
-🧞‍♀	jin betina
-🧞‍♂	jin jantan
+🧞♀	jin betina
+🧞♂	jin jantan
 🧟	zombi
-🧟‍♀	zombi wanita
-🧟‍♂	zombi lelaki
+🧟♀	zombi wanita
+🧟♂	zombi lelaki
 🧠	otak
 🧡	hati jingga
 🧢	kep berbil
@@ -4147,30 +4148,30 @@ $textwords
 🫰🏿	tangan dengan jari telunjuk dan ibu jari bersilang ton kulit gelap
 🫱	tangan kanan
 🫱🏻	tangan kanan ton kulit cerah
-🫱🏻‍🫲🏼	berjabat tangan ton kulit cerah dan ton kulit sederhana cerah
-🫱🏻‍🫲🏽	berjabat tangan ton kulit cerah dan ton kulit sederhana
-🫱🏻‍🫲🏾	berjabat tangan ton kulit cerah dan ton kulit sederhana gelap
-🫱🏻‍🫲🏿	berjabat tangan ton kulit cerah dan ton kulit gelap
+🫱🏻🫲🏼	berjabat tangan ton kulit cerah dan ton kulit sederhana cerah
+🫱🏻🫲🏽	berjabat tangan ton kulit cerah dan ton kulit sederhana
+🫱🏻🫲🏾	berjabat tangan ton kulit cerah dan ton kulit sederhana gelap
+🫱🏻🫲🏿	berjabat tangan ton kulit cerah dan ton kulit gelap
 🫱🏼	tangan kanan ton kulit sederhana cerah
-🫱🏼‍🫲🏻	berjabat tangan ton kulit sederhana cerah dan ton kulit cerah
-🫱🏼‍🫲🏽	berjabat tangan ton kulit sederhana cerah dan ton kulit sederhana
-🫱🏼‍🫲🏾	berjabat tangan ton kulit sederhana cerah dan ton kulit sederhana gelap
-🫱🏼‍🫲🏿	berjabat tangan ton kulit sederhana cerah dan ton kulit gelap
+🫱🏼🫲🏻	berjabat tangan ton kulit sederhana cerah dan ton kulit cerah
+🫱🏼🫲🏽	berjabat tangan ton kulit sederhana cerah dan ton kulit sederhana
+🫱🏼🫲🏾	berjabat tangan ton kulit sederhana cerah dan ton kulit sederhana gelap
+🫱🏼🫲🏿	berjabat tangan ton kulit sederhana cerah dan ton kulit gelap
 🫱🏽	tangan kanan ton kulit sederhana
-🫱🏽‍🫲🏻	berjabat tangan ton kulit sederhana dan ton kulit cerah
-🫱🏽‍🫲🏼	berjabat tangan ton kulit sederhana dan ton kulit sederhana cerah
-🫱🏽‍🫲🏾	berjabat tangan ton kulit sederhana dan ton kulit sederhana gelap
-🫱🏽‍🫲🏿	berjabat tangan ton kulit sederhana dan ton kulit gelap
+🫱🏽🫲🏻	berjabat tangan ton kulit sederhana dan ton kulit cerah
+🫱🏽🫲🏼	berjabat tangan ton kulit sederhana dan ton kulit sederhana cerah
+🫱🏽🫲🏾	berjabat tangan ton kulit sederhana dan ton kulit sederhana gelap
+🫱🏽🫲🏿	berjabat tangan ton kulit sederhana dan ton kulit gelap
 🫱🏾	tangan kanan ton kulit sederhana gelap
-🫱🏾‍🫲🏻	berjabat tangan ton kulit sederhana gelap dan ton kulit cerah
-🫱🏾‍🫲🏼	berjabat tangan ton kulit sederhana gelap dan ton kulit sederhana cerah
-🫱🏾‍🫲🏽	berjabat tangan ton kulit sederhana gelap dan ton kulit sederhana
-🫱🏾‍🫲🏿	berjabat tangan ton kulit sederhana gelap dan ton kulit gelap
+🫱🏾🫲🏻	berjabat tangan ton kulit sederhana gelap dan ton kulit cerah
+🫱🏾🫲🏼	berjabat tangan ton kulit sederhana gelap dan ton kulit sederhana cerah
+🫱🏾🫲🏽	berjabat tangan ton kulit sederhana gelap dan ton kulit sederhana
+🫱🏾🫲🏿	berjabat tangan ton kulit sederhana gelap dan ton kulit gelap
 🫱🏿	tangan kanan ton kulit gelap
-🫱🏿‍🫲🏻	berjabat tangan ton kulit gelap dan ton kulit cerah
-🫱🏿‍🫲🏼	berjabat tangan ton kulit gelap dan ton kulit sederhana cerah
-🫱🏿‍🫲🏽	berjabat tangan ton kulit gelap dan ton kulit sederhana
-🫱🏿‍🫲🏾	berjabat tangan ton kulit gelap dan ton kulit sederhana gelap
+🫱🏿🫲🏻	berjabat tangan ton kulit gelap dan ton kulit cerah
+🫱🏿🫲🏼	berjabat tangan ton kulit gelap dan ton kulit sederhana cerah
+🫱🏿🫲🏽	berjabat tangan ton kulit gelap dan ton kulit sederhana
+🫱🏿🫲🏾	berjabat tangan ton kulit gelap dan ton kulit sederhana gelap
 🫲	tangan kiri
 🫲🏻	tangan kiri ton kulit cerah
 🫲🏼	tangan kiri ton kulit sederhana cerah

@@ -393,8 +393,8 @@ $textwords
 ❗	signe d’exclamació vermell
 ❣	exclamació en forma de cor
 ❤	cor vermell
-❤‍🔥	cor en flames
-❤‍🩹	cor embenat
+❤🔥	cor en flames
+❤🩹	cor embenat
 ℗	enregistrament de so amb copyright
 ✅	botó de marca de verificació
 ✊	puny alçat
@@ -462,24 +462,24 @@ $textwords
 ⛹	persona amb una pilota
 ⛺	tenda
 ⛽	assortidor de gasolina
-⛹‍♀	dona amb una pilota
-⛹‍♂	home amb una pilota
+⛹♀	dona amb una pilota
+⛹♂	home amb una pilota
 ⛹🏻	persona amb una pilota pell molt clara
-⛹🏻‍♀	dona amb una pilota pell molt clara
-⛹🏻‍♂	home amb una pilota pell molt clara
+⛹🏻♀	dona amb una pilota pell molt clara
+⛹🏻♂	home amb una pilota pell molt clara
 ⛹🏼	persona amb una pilota pell bastant clara
-⛹🏼‍♀	dona amb una pilota pell bastant clara
-⛹🏼‍♂	home amb una pilota pell bastant clara
+⛹🏼♀	dona amb una pilota pell bastant clara
+⛹🏼♂	home amb una pilota pell bastant clara
 ⛹🏽	persona amb una pilota pell morena
-⛹🏽‍♀	dona amb una pilota pell morena
-⛹🏽‍♂	home amb una pilota pell morena
+⛹🏽♀	dona amb una pilota pell morena
+⛹🏽♂	home amb una pilota pell morena
 ⛹🏾	persona amb una pilota pell fosca
-⛹🏾‍♀	dona amb una pilota pell fosca
-⛹🏾‍♂	home amb una pilota pell fosca
+⛹🏾♀	dona amb una pilota pell fosca
+⛹🏾♂	home amb una pilota pell fosca
 ⛹🏿	persona amb una pilota pell molt fosca
-⛹🏿‍♀	dona amb una pilota pell molt fosca
-⛹🏿‍♂	home amb una pilota pell molt fosca
-⛓‍💥	cadena trencada
+⛹🏿♀	dona amb una pilota pell molt fosca
+⛹🏿♂	home amb una pilota pell molt fosca
+⛓💥	cadena trencada
 ⭐	estrella
 ⭕	cercle buit vermell
 ∞	signe d’infinit
@@ -843,7 +843,7 @@ $textwords
 🍂	fulla seca
 🍃	fulla que vola amb el vent
 🍄	bolet
-🍄‍🟫	bolet marró
+🍄🟫	bolet marró
 🍅	tomàquet
 🍆	albergínia
 🍇	raïm
@@ -851,7 +851,7 @@ $textwords
 🍉	síndria
 🍊	mandarina
 🍋	llimona
-🍋‍🟩	llima
+🍋🟩	llima
 🍌	plàtan
 🍍	pinya
 🍎	poma vermella
@@ -977,59 +977,59 @@ $textwords
 🏂🏾	surfista de neu pell fosca
 🏂🏿	surfista de neu pell molt fosca
 🏃	persona que corre
-🏃‍➡	persona que corre que mira a la dreta
-🏃‍♀	dona que corre
-🏃‍♀‍➡	dona que corre que mira a la dreta
-🏃‍♂	home que corre
-🏃‍♂‍➡	home que corre que mira a la dreta
+🏃➡	persona que corre que mira a la dreta
+🏃♀	dona que corre
+🏃♀➡	dona que corre que mira a la dreta
+🏃♂	home que corre
+🏃♂➡	home que corre que mira a la dreta
 🏃🏻	persona que corre pell molt clara
-🏃🏻‍➡	persona que corre pell molt clara i que mira a la dreta
-🏃🏻‍♀	dona que corre pell molt clara
-🏃🏻‍♀‍➡	dona que corre pell molt clara i que mira a la dreta
-🏃🏻‍♂	home que corre pell molt clara
-🏃🏻‍♂‍➡	home que corre pell molt clara i que mira a la dreta
+🏃🏻➡	persona que corre pell molt clara i que mira a la dreta
+🏃🏻♀	dona que corre pell molt clara
+🏃🏻♀➡	dona que corre pell molt clara i que mira a la dreta
+🏃🏻♂	home que corre pell molt clara
+🏃🏻♂➡	home que corre pell molt clara i que mira a la dreta
 🏃🏼	persona que corre pell bastant clara
-🏃🏼‍➡	persona que corre pell bastant clara i que mira a la dreta
-🏃🏼‍♀	dona que corre pell bastant clara
-🏃🏼‍♀‍➡	dona que corre pell bastant clara i que mira a la dreta
-🏃🏼‍♂	home que corre pell bastant clara
-🏃🏼‍♂‍➡	home que corre pell bastant clara i que mira a la dreta
+🏃🏼➡	persona que corre pell bastant clara i que mira a la dreta
+🏃🏼♀	dona que corre pell bastant clara
+🏃🏼♀➡	dona que corre pell bastant clara i que mira a la dreta
+🏃🏼♂	home que corre pell bastant clara
+🏃🏼♂➡	home que corre pell bastant clara i que mira a la dreta
 🏃🏽	persona que corre pell morena
-🏃🏽‍➡	persona que corre pell morena i que mira a la dreta
-🏃🏽‍♀	dona que corre pell morena
-🏃🏽‍♀‍➡	dona que corre pell morena i que mira a la dreta
-🏃🏽‍♂	home que corre pell morena
-🏃🏽‍♂‍➡	home que corre pell morena i que mira a la dreta
+🏃🏽➡	persona que corre pell morena i que mira a la dreta
+🏃🏽♀	dona que corre pell morena
+🏃🏽♀➡	dona que corre pell morena i que mira a la dreta
+🏃🏽♂	home que corre pell morena
+🏃🏽♂➡	home que corre pell morena i que mira a la dreta
 🏃🏾	persona que corre pell fosca
-🏃🏾‍➡	persona que corre pell fosca i que mira a la dreta
-🏃🏾‍♀	dona que corre pell fosca
-🏃🏾‍♀‍➡	dona que corre pell fosca i que mira a la dreta
-🏃🏾‍♂	home que corre pell fosca
-🏃🏾‍♂‍➡	home que corre pell fosca i que mira a la dreta
+🏃🏾➡	persona que corre pell fosca i que mira a la dreta
+🏃🏾♀	dona que corre pell fosca
+🏃🏾♀➡	dona que corre pell fosca i que mira a la dreta
+🏃🏾♂	home que corre pell fosca
+🏃🏾♂➡	home que corre pell fosca i que mira a la dreta
 🏃🏿	persona que corre pell molt fosca
-🏃🏿‍➡	persona que corre pell molt fosca i que mira a la dreta
-🏃🏿‍♀	dona que corre pell molt fosca
-🏃🏿‍♀‍➡	dona que corre pell molt fosca i que mira a la dreta
-🏃🏿‍♂	home que corre pell molt fosca
-🏃🏿‍♂‍➡	home que corre pell molt fosca i que mira a la dreta
+🏃🏿➡	persona que corre pell molt fosca i que mira a la dreta
+🏃🏿♀	dona que corre pell molt fosca
+🏃🏿♀➡	dona que corre pell molt fosca i que mira a la dreta
+🏃🏿♂	home que corre pell molt fosca
+🏃🏿♂➡	home que corre pell molt fosca i que mira a la dreta
 🏄	persona que fa surf
-🏄‍♀	dona que fa surf
-🏄‍♂	home que fa surf
+🏄♀	dona que fa surf
+🏄♂	home que fa surf
 🏄🏻	persona que fa surf pell molt clara
-🏄🏻‍♀	dona que fa surf pell molt clara
-🏄🏻‍♂	home que fa surf pell molt clara
+🏄🏻♀	dona que fa surf pell molt clara
+🏄🏻♂	home que fa surf pell molt clara
 🏄🏼	persona que fa surf pell bastant clara
-🏄🏼‍♀	dona que fa surf pell bastant clara
-🏄🏼‍♂	home que fa surf pell bastant clara
+🏄🏼♀	dona que fa surf pell bastant clara
+🏄🏼♂	home que fa surf pell bastant clara
 🏄🏽	persona que fa surf pell morena
-🏄🏽‍♀	dona que fa surf pell morena
-🏄🏽‍♂	home que fa surf pell morena
+🏄🏽♀	dona que fa surf pell morena
+🏄🏽♂	home que fa surf pell morena
 🏄🏾	persona que fa surf pell fosca
-🏄🏾‍♀	dona que fa surf pell fosca
-🏄🏾‍♂	home que fa surf pell fosca
+🏄🏾♀	dona que fa surf pell fosca
+🏄🏾♂	home que fa surf pell fosca
 🏄🏿	persona que fa surf pell molt fosca
-🏄🏿‍♀	dona que fa surf pell molt fosca
-🏄🏿‍♂	home que fa surf pell molt fosca
+🏄🏿♀	dona que fa surf pell molt fosca
+🏄🏿♂	home que fa surf pell molt fosca
 🏅	medalla esportiva
 🏆	trofeu
 🏇	curses de cavalls
@@ -1041,59 +1041,59 @@ $textwords
 🏈	pilota de futbol americà
 🏉	pilota de rugbi
 🏊	persona que neda
-🏊‍♀	dona que neda
-🏊‍♂	home que neda
+🏊♀	dona que neda
+🏊♂	home que neda
 🏊🏻	persona que neda pell molt clara
-🏊🏻‍♀	dona que neda pell molt clara
-🏊🏻‍♂	home que neda pell molt clara
+🏊🏻♀	dona que neda pell molt clara
+🏊🏻♂	home que neda pell molt clara
 🏊🏼	persona que neda pell bastant clara
-🏊🏼‍♀	dona que neda pell bastant clara
-🏊🏼‍♂	home que neda pell bastant clara
+🏊🏼♀	dona que neda pell bastant clara
+🏊🏼♂	home que neda pell bastant clara
 🏊🏽	persona que neda pell morena
-🏊🏽‍♀	dona que neda pell morena
-🏊🏽‍♂	home que neda pell morena
+🏊🏽♀	dona que neda pell morena
+🏊🏽♂	home que neda pell morena
 🏊🏾	persona que neda pell fosca
-🏊🏾‍♀	dona que neda pell fosca
-🏊🏾‍♂	home que neda pell fosca
+🏊🏾♀	dona que neda pell fosca
+🏊🏾♂	home que neda pell fosca
 🏊🏿	persona que neda pell molt fosca
-🏊🏿‍♀	dona que neda pell molt fosca
-🏊🏿‍♂	home que neda pell molt fosca
+🏊🏿♀	dona que neda pell molt fosca
+🏊🏿♂	home que neda pell molt fosca
 🏋	persona que aixeca pesos
-🏋‍♀	dona que aixeca pesos
-🏋‍♂	home que aixeca pesos
+🏋♀	dona que aixeca pesos
+🏋♂	home que aixeca pesos
 🏋🏻	persona que aixeca pesos pell molt clara
-🏋🏻‍♀	dona que aixeca pesos pell molt clara
-🏋🏻‍♂	home que aixeca pesos pell molt clara
+🏋🏻♀	dona que aixeca pesos pell molt clara
+🏋🏻♂	home que aixeca pesos pell molt clara
 🏋🏼	persona que aixeca pesos pell bastant clara
-🏋🏼‍♀	dona que aixeca pesos pell bastant clara
-🏋🏼‍♂	home que aixeca pesos pell bastant clara
+🏋🏼♀	dona que aixeca pesos pell bastant clara
+🏋🏼♂	home que aixeca pesos pell bastant clara
 🏋🏽	persona que aixeca pesos pell morena
-🏋🏽‍♀	dona que aixeca pesos pell morena
-🏋🏽‍♂	home que aixeca pesos pell morena
+🏋🏽♀	dona que aixeca pesos pell morena
+🏋🏽♂	home que aixeca pesos pell morena
 🏋🏾	persona que aixeca pesos pell fosca
-🏋🏾‍♀	dona que aixeca pesos pell fosca
-🏋🏾‍♂	home que aixeca pesos pell fosca
+🏋🏾♀	dona que aixeca pesos pell fosca
+🏋🏾♂	home que aixeca pesos pell fosca
 🏋🏿	persona que aixeca pesos pell molt fosca
-🏋🏿‍♀	dona que aixeca pesos pell molt fosca
-🏋🏿‍♂	home que aixeca pesos pell molt fosca
+🏋🏿♀	dona que aixeca pesos pell molt fosca
+🏋🏿♂	home que aixeca pesos pell molt fosca
 🏌	golfista
-🏌‍♀	dona que juga a golf
-🏌‍♂	home que juga a golf
+🏌♀	dona que juga a golf
+🏌♂	home que juga a golf
 🏌🏻	golfista pell molt clara
-🏌🏻‍♀	dona que juga a golf pell molt clara
-🏌🏻‍♂	home que juga a golf pell molt clara
+🏌🏻♀	dona que juga a golf pell molt clara
+🏌🏻♂	home que juga a golf pell molt clara
 🏌🏼	golfista pell bastant clara
-🏌🏼‍♀	dona que juga a golf pell bastant clara
-🏌🏼‍♂	home que juga a golf pell bastant clara
+🏌🏼♀	dona que juga a golf pell bastant clara
+🏌🏼♂	home que juga a golf pell bastant clara
 🏌🏽	golfista pell morena
-🏌🏽‍♀	dona que juga a golf pell morena
-🏌🏽‍♂	home que juga a golf pell morena
+🏌🏽♀	dona que juga a golf pell morena
+🏌🏽♂	home que juga a golf pell morena
 🏌🏾	golfista pell fosca
-🏌🏾‍♀	dona que juga a golf pell fosca
-🏌🏾‍♂	home que juga a golf pell fosca
+🏌🏾♀	dona que juga a golf pell fosca
+🏌🏾♂	home que juga a golf pell fosca
 🏌🏿	golfista pell molt fosca
-🏌🏿‍♀	dona que juga a golf pell molt fosca
-🏌🏿‍♂	home que juga a golf pell molt fosca
+🏌🏿♀	dona que juga a golf pell molt fosca
+🏌🏿♂	home que juga a golf pell molt fosca
 🏍	motocicleta
 🏎	cotxe de curses
 🏏	criquet
@@ -1131,10 +1131,10 @@ $textwords
 🏯	castell japonès
 🏰	castell
 🏳	bandera blanca
-🏳‍⚧	bandera transgènere
-🏳‍🌈	bandera de l’arc de Sant Martí
+🏳⚧	bandera transgènere
+🏳🌈	bandera de l’arc de Sant Martí
 🏴	bandera negra
-🏴‍☠	bandera pirata
+🏴☠	bandera pirata
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	bandera Anglaterra
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	bandera Escòcia
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	bandera Gal·les
@@ -1152,7 +1152,7 @@ $textwords
 🐆	lleopard
 🐇	conill
 🐈	gat
-🐈‍⬛	gat negre
+🐈⬛	gat negre
 🐉	drac
 🐊	cocodril
 🐋	balena
@@ -1166,7 +1166,7 @@ $textwords
 🐓	gall
 🐔	pollastre
 🐕	gos
-🐕‍🦺	gos de servei
+🐕🦺	gos de servei
 🐖	porc
 🐗	senglar
 🐘	elefant
@@ -1184,8 +1184,8 @@ $textwords
 🐤	pollet de perfil
 🐥	pollet de cara
 🐦	ocell
-🐦‍⬛	ocell negre
-🐦‍🔥	fènix
+🐦⬛	ocell negre
+🐦🔥	fènix
 🐧	pingüí
 🐨	coala
 🐩	caniche
@@ -1207,14 +1207,14 @@ $textwords
 🐹	hàmster
 🐺	llop
 🐻	cara d’os
-🐻‍❄	os polar
+🐻❄	os polar
 🐼	panda
 🐽	nas de porc
 🐾	petjades d’animal
 🐿	esquirol
 👀	ulls
 👁	ull
-👁‍🗨	ull dins d’una bafarada
+👁🗨	ull dins d’una bafarada
 👂	orella
 👂🏻	orella pell molt clara
 👂🏼	orella pell bastant clara
@@ -1329,662 +1329,662 @@ $textwords
 👧🏾	noia pell fosca
 👧🏿	noia pell molt fosca
 👨	home
-👨‍✈	home pilot
-👨‍❤‍👨	parella amb un cor home i home
-👨‍❤‍💋‍👨	petó home i home
-👨‍⚕	home professional de la salut
-👨‍⚖	home jutge
-👨‍🌾	home pagès
-👨‍🍳	home cuiner
-👨‍🍼	home que alleta un bebè
-👨‍🎓	noi estudiant
-👨‍🎤	cantant home
-👨‍🎨	artista home
-👨‍🏫	home professor
-👨‍🏭	home operari
+👨✈	home pilot
+👨❤👨	parella amb un cor home i home
+👨❤💋👨	petó home i home
+👨⚕	home professional de la salut
+👨⚖	home jutge
+👨🌾	home pagès
+👨🍳	home cuiner
+👨🍼	home que alleta un bebè
+👨🎓	noi estudiant
+👨🎤	cantant home
+👨🎨	artista home
+👨🏫	home professor
+👨🏭	home operari
 👨🏻	home pell molt clara
-👨🏻‍✈	home pilot pell molt clara
-👨🏻‍❤‍👨🏻	parella amb un cor home home i pell molt clara
-👨🏻‍❤‍👨🏼	parella amb un cor home home pell molt clara i pell bastant clara
-👨🏻‍❤‍👨🏽	parella amb un cor home home pell molt clara i pell morena
-👨🏻‍❤‍👨🏾	parella amb un cor home home pell molt clara i pell fosca
-👨🏻‍❤‍👨🏿	parella amb un cor home home pell molt clara i pell molt fosca
-👨🏻‍❤‍💋‍👨🏻	petó home home i pell molt clara
-👨🏻‍❤‍💋‍👨🏼	petó home home pell molt clara i pell bastant clara
-👨🏻‍❤‍💋‍👨🏽	petó home home pell molt clara i pell morena
-👨🏻‍❤‍💋‍👨🏾	petó home home pell molt clara i pell fosca
-👨🏻‍❤‍💋‍👨🏿	petó home home pell molt clara i pell molt fosca
-👨🏻‍⚕	home professional de la salut pell molt clara
-👨🏻‍⚖	home jutge pell molt clara
-👨🏻‍🌾	home pagès pell molt clara
-👨🏻‍🍳	home cuiner pell molt clara
-👨🏻‍🍼	home que alleta un bebè pell molt clara
-👨🏻‍🎓	noi estudiant pell molt clara
-👨🏻‍🎤	cantant home pell molt clara
-👨🏻‍🎨	artista home pell molt clara
-👨🏻‍🏫	home professor pell molt clara
-👨🏻‍🏭	home operari pell molt clara
-👨🏻‍🐰‍👨🏼	homes que ballen disfressats pell molt clara i pell bastant clara
-👨🏻‍🐰‍👨🏽	homes que ballen disfressats pell molt clara i pell morena
-👨🏻‍🐰‍👨🏾	homes que ballen disfressats pell molt clara i pell fosca
-👨🏻‍🐰‍👨🏿	homes que ballen disfressats pell molt clara i pell molt fosca
-👨🏻‍💻	home tecnòleg pell molt clara
-👨🏻‍💼	home treballador d’oficina pell molt clara
-👨🏻‍🔧	home mecànic pell molt clara
-👨🏻‍🔬	home científic pell molt clara
-👨🏻‍🚀	home astronauta pell molt clara
-👨🏻‍🚒	home bomber pell molt clara
-👨🏻‍🤝‍👨🏼	homes que s’agafen de la mà pell molt clara i pell bastant clara
-👨🏻‍🤝‍👨🏽	homes que s’agafen de la mà pell molt clara i pell morena
-👨🏻‍🤝‍👨🏾	homes que s’agafen de la mà pell molt clara i pell fosca
-👨🏻‍🤝‍👨🏿	homes que s’agafen de la mà pell molt clara i pell molt fosca
-👨🏻‍🦯	home amb un bastó per a invidents pell molt clara
-👨🏻‍🦯‍➡	home amb un bastó per a invidents pell molt clara i que mira a la dreta
-👨🏻‍🦰	home pell molt clara i cabells vermells
-👨🏻‍🦱	home pell molt clara i cabells arrissats
-👨🏻‍🦲	home pell molt clara i calvície
-👨🏻‍🦳	home pell molt clara i cabells blancs
-👨🏻‍🦼	home amb una cadira de rodes elèctrica pell molt clara
-👨🏻‍🦼‍➡	home amb una cadira de rodes elèctrica pell molt clara i que mira a la dreta
-👨🏻‍🦽	home amb una cadira de rodes manual pell molt clara
-👨🏻‍🦽‍➡	home amb una cadira de rodes manual pell molt clara i que mira a la dreta
-👨🏻‍🫯‍👨🏼	jugadors de lluita pell molt clara i pell bastant clara
-👨🏻‍🫯‍👨🏽	jugadors de lluita pell molt clara i pell morena
-👨🏻‍🫯‍👨🏾	jugadors de lluita pell molt clara i pell fosca
-👨🏻‍🫯‍👨🏿	jugadors de lluita pell molt clara i pell molt fosca
+👨🏻✈	home pilot pell molt clara
+👨🏻❤👨🏻	parella amb un cor home home i pell molt clara
+👨🏻❤👨🏼	parella amb un cor home home pell molt clara i pell bastant clara
+👨🏻❤👨🏽	parella amb un cor home home pell molt clara i pell morena
+👨🏻❤👨🏾	parella amb un cor home home pell molt clara i pell fosca
+👨🏻❤👨🏿	parella amb un cor home home pell molt clara i pell molt fosca
+👨🏻❤💋👨🏻	petó home home i pell molt clara
+👨🏻❤💋👨🏼	petó home home pell molt clara i pell bastant clara
+👨🏻❤💋👨🏽	petó home home pell molt clara i pell morena
+👨🏻❤💋👨🏾	petó home home pell molt clara i pell fosca
+👨🏻❤💋👨🏿	petó home home pell molt clara i pell molt fosca
+👨🏻⚕	home professional de la salut pell molt clara
+👨🏻⚖	home jutge pell molt clara
+👨🏻🌾	home pagès pell molt clara
+👨🏻🍳	home cuiner pell molt clara
+👨🏻🍼	home que alleta un bebè pell molt clara
+👨🏻🎓	noi estudiant pell molt clara
+👨🏻🎤	cantant home pell molt clara
+👨🏻🎨	artista home pell molt clara
+👨🏻🏫	home professor pell molt clara
+👨🏻🏭	home operari pell molt clara
+👨🏻🐰👨🏼	homes que ballen disfressats pell molt clara i pell bastant clara
+👨🏻🐰👨🏽	homes que ballen disfressats pell molt clara i pell morena
+👨🏻🐰👨🏾	homes que ballen disfressats pell molt clara i pell fosca
+👨🏻🐰👨🏿	homes que ballen disfressats pell molt clara i pell molt fosca
+👨🏻💻	home tecnòleg pell molt clara
+👨🏻💼	home treballador d’oficina pell molt clara
+👨🏻🔧	home mecànic pell molt clara
+👨🏻🔬	home científic pell molt clara
+👨🏻🚀	home astronauta pell molt clara
+👨🏻🚒	home bomber pell molt clara
+👨🏻🤝👨🏼	homes que s’agafen de la mà pell molt clara i pell bastant clara
+👨🏻🤝👨🏽	homes que s’agafen de la mà pell molt clara i pell morena
+👨🏻🤝👨🏾	homes que s’agafen de la mà pell molt clara i pell fosca
+👨🏻🤝👨🏿	homes que s’agafen de la mà pell molt clara i pell molt fosca
+👨🏻🦯	home amb un bastó per a invidents pell molt clara
+👨🏻🦯➡	home amb un bastó per a invidents pell molt clara i que mira a la dreta
+👨🏻🦰	home pell molt clara i cabells vermells
+👨🏻🦱	home pell molt clara i cabells arrissats
+👨🏻🦲	home pell molt clara i calvície
+👨🏻🦳	home pell molt clara i cabells blancs
+👨🏻🦼	home amb una cadira de rodes elèctrica pell molt clara
+👨🏻🦼➡	home amb una cadira de rodes elèctrica pell molt clara i que mira a la dreta
+👨🏻🦽	home amb una cadira de rodes manual pell molt clara
+👨🏻🦽➡	home amb una cadira de rodes manual pell molt clara i que mira a la dreta
+👨🏻🫯👨🏼	jugadors de lluita pell molt clara i pell bastant clara
+👨🏻🫯👨🏽	jugadors de lluita pell molt clara i pell morena
+👨🏻🫯👨🏾	jugadors de lluita pell molt clara i pell fosca
+👨🏻🫯👨🏿	jugadors de lluita pell molt clara i pell molt fosca
 👨🏼	home pell bastant clara
-👨🏼‍✈	home pilot pell bastant clara
-👨🏼‍❤‍👨🏻	parella amb un cor home home pell bastant clara i pell molt clara
-👨🏼‍❤‍👨🏼	parella amb un cor home home i pell bastant clara
-👨🏼‍❤‍👨🏽	parella amb un cor home home pell bastant clara i pell morena
-👨🏼‍❤‍👨🏾	parella amb un cor home home pell bastant clara i pell fosca
-👨🏼‍❤‍👨🏿	parella amb un cor home home pell bastant clara i pell molt fosca
-👨🏼‍❤‍💋‍👨🏻	petó home home pell bastant clara i pell molt clara
-👨🏼‍❤‍💋‍👨🏼	petó home home i pell bastant clara
-👨🏼‍❤‍💋‍👨🏽	petó home home pell bastant clara i pell morena
-👨🏼‍❤‍💋‍👨🏾	petó home home pell bastant clara i pell fosca
-👨🏼‍❤‍💋‍👨🏿	petó home home pell bastant clara i pell molt fosca
-👨🏼‍⚕	home professional de la salut pell bastant clara
-👨🏼‍⚖	home jutge pell bastant clara
-👨🏼‍🌾	home pagès pell bastant clara
-👨🏼‍🍳	home cuiner pell bastant clara
-👨🏼‍🍼	home que alleta un bebè pell bastant clara
-👨🏼‍🎓	noi estudiant pell bastant clara
-👨🏼‍🎤	cantant home pell bastant clara
-👨🏼‍🎨	artista home pell bastant clara
-👨🏼‍🏫	home professor pell bastant clara
-👨🏼‍🏭	home operari pell bastant clara
-👨🏼‍🐰‍👨🏻	homes que ballen disfressats pell bastant clara i pell molt clara
-👨🏼‍🐰‍👨🏽	homes que ballen disfressats pell bastant clara i pell morena
-👨🏼‍🐰‍👨🏾	homes que ballen disfressats pell bastant clara i pell fosca
-👨🏼‍🐰‍👨🏿	homes que ballen disfressats pell bastant clara i pell molt fosca
-👨🏼‍💻	home tecnòleg pell bastant clara
-👨🏼‍💼	home treballador d’oficina pell bastant clara
-👨🏼‍🔧	home mecànic pell bastant clara
-👨🏼‍🔬	home científic pell bastant clara
-👨🏼‍🚀	home astronauta pell bastant clara
-👨🏼‍🚒	home bomber pell bastant clara
-👨🏼‍🤝‍👨🏻	homes que s’agafen de la mà pell bastant clara i pell molt clara
-👨🏼‍🤝‍👨🏽	homes que s’agafen de la mà pell bastant clara i pell morena
-👨🏼‍🤝‍👨🏾	homes que s’agafen de la mà pell bastant clara i pell fosca
-👨🏼‍🤝‍👨🏿	homes que s’agafen de la mà pell bastant clara i pell molt fosca
-👨🏼‍🦯	home amb un bastó per a invidents pell bastant clara
-👨🏼‍🦯‍➡	home amb un bastó per a invidents pell bastant clara i que mira a la dreta
-👨🏼‍🦰	home pell bastant clara i cabells vermells
-👨🏼‍🦱	home pell bastant clara i cabells arrissats
-👨🏼‍🦲	home pell bastant clara i calvície
-👨🏼‍🦳	home pell bastant clara i cabells blancs
-👨🏼‍🦼	home amb una cadira de rodes elèctrica pell bastant clara
-👨🏼‍🦼‍➡	home amb una cadira de rodes elèctrica pell bastant clara i que mira a la dreta
-👨🏼‍🦽	home amb una cadira de rodes manual pell bastant clara
-👨🏼‍🦽‍➡	home amb una cadira de rodes manual pell bastant clara i que mira a la dreta
-👨🏼‍🫯‍👨🏻	jugadors de lluita pell bastant clara i pell molt clara
-👨🏼‍🫯‍👨🏽	jugadors de lluita pell bastant clara i pell morena
-👨🏼‍🫯‍👨🏾	jugadors de lluita pell bastant clara i pell fosca
-👨🏼‍🫯‍👨🏿	jugadors de lluita pell bastant clara i pell molt fosca
+👨🏼✈	home pilot pell bastant clara
+👨🏼❤👨🏻	parella amb un cor home home pell bastant clara i pell molt clara
+👨🏼❤👨🏼	parella amb un cor home home i pell bastant clara
+👨🏼❤👨🏽	parella amb un cor home home pell bastant clara i pell morena
+👨🏼❤👨🏾	parella amb un cor home home pell bastant clara i pell fosca
+👨🏼❤👨🏿	parella amb un cor home home pell bastant clara i pell molt fosca
+👨🏼❤💋👨🏻	petó home home pell bastant clara i pell molt clara
+👨🏼❤💋👨🏼	petó home home i pell bastant clara
+👨🏼❤💋👨🏽	petó home home pell bastant clara i pell morena
+👨🏼❤💋👨🏾	petó home home pell bastant clara i pell fosca
+👨🏼❤💋👨🏿	petó home home pell bastant clara i pell molt fosca
+👨🏼⚕	home professional de la salut pell bastant clara
+👨🏼⚖	home jutge pell bastant clara
+👨🏼🌾	home pagès pell bastant clara
+👨🏼🍳	home cuiner pell bastant clara
+👨🏼🍼	home que alleta un bebè pell bastant clara
+👨🏼🎓	noi estudiant pell bastant clara
+👨🏼🎤	cantant home pell bastant clara
+👨🏼🎨	artista home pell bastant clara
+👨🏼🏫	home professor pell bastant clara
+👨🏼🏭	home operari pell bastant clara
+👨🏼🐰👨🏻	homes que ballen disfressats pell bastant clara i pell molt clara
+👨🏼🐰👨🏽	homes que ballen disfressats pell bastant clara i pell morena
+👨🏼🐰👨🏾	homes que ballen disfressats pell bastant clara i pell fosca
+👨🏼🐰👨🏿	homes que ballen disfressats pell bastant clara i pell molt fosca
+👨🏼💻	home tecnòleg pell bastant clara
+👨🏼💼	home treballador d’oficina pell bastant clara
+👨🏼🔧	home mecànic pell bastant clara
+👨🏼🔬	home científic pell bastant clara
+👨🏼🚀	home astronauta pell bastant clara
+👨🏼🚒	home bomber pell bastant clara
+👨🏼🤝👨🏻	homes que s’agafen de la mà pell bastant clara i pell molt clara
+👨🏼🤝👨🏽	homes que s’agafen de la mà pell bastant clara i pell morena
+👨🏼🤝👨🏾	homes que s’agafen de la mà pell bastant clara i pell fosca
+👨🏼🤝👨🏿	homes que s’agafen de la mà pell bastant clara i pell molt fosca
+👨🏼🦯	home amb un bastó per a invidents pell bastant clara
+👨🏼🦯➡	home amb un bastó per a invidents pell bastant clara i que mira a la dreta
+👨🏼🦰	home pell bastant clara i cabells vermells
+👨🏼🦱	home pell bastant clara i cabells arrissats
+👨🏼🦲	home pell bastant clara i calvície
+👨🏼🦳	home pell bastant clara i cabells blancs
+👨🏼🦼	home amb una cadira de rodes elèctrica pell bastant clara
+👨🏼🦼➡	home amb una cadira de rodes elèctrica pell bastant clara i que mira a la dreta
+👨🏼🦽	home amb una cadira de rodes manual pell bastant clara
+👨🏼🦽➡	home amb una cadira de rodes manual pell bastant clara i que mira a la dreta
+👨🏼🫯👨🏻	jugadors de lluita pell bastant clara i pell molt clara
+👨🏼🫯👨🏽	jugadors de lluita pell bastant clara i pell morena
+👨🏼🫯👨🏾	jugadors de lluita pell bastant clara i pell fosca
+👨🏼🫯👨🏿	jugadors de lluita pell bastant clara i pell molt fosca
 👨🏽	home pell morena
-👨🏽‍✈	home pilot pell morena
-👨🏽‍❤‍👨🏻	parella amb un cor home home pell morena i pell molt clara
-👨🏽‍❤‍👨🏼	parella amb un cor home home pell morena i pell bastant clara
-👨🏽‍❤‍👨🏽	parella amb un cor home home i pell morena
-👨🏽‍❤‍👨🏾	parella amb un cor home home pell morena i pell fosca
-👨🏽‍❤‍👨🏿	parella amb un cor home home pell morena i pell molt fosca
-👨🏽‍❤‍💋‍👨🏻	petó home home pell morena i pell molt clara
-👨🏽‍❤‍💋‍👨🏼	petó home home pell morena i pell bastant clara
-👨🏽‍❤‍💋‍👨🏽	petó home home i pell morena
-👨🏽‍❤‍💋‍👨🏾	petó home home pell morena i pell fosca
-👨🏽‍❤‍💋‍👨🏿	petó home home pell morena i pell molt fosca
-👨🏽‍⚕	home professional de la salut pell morena
-👨🏽‍⚖	home jutge pell morena
-👨🏽‍🌾	home pagès pell morena
-👨🏽‍🍳	home cuiner pell morena
-👨🏽‍🍼	home que alleta un bebè pell morena
-👨🏽‍🎓	noi estudiant pell morena
-👨🏽‍🎤	cantant home pell morena
-👨🏽‍🎨	artista home pell morena
-👨🏽‍🏫	home professor pell morena
-👨🏽‍🏭	home operari pell morena
-👨🏽‍🐰‍👨🏻	homes que ballen disfressats pell morena i pell molt clara
-👨🏽‍🐰‍👨🏼	homes que ballen disfressats pell morena i pell bastant clara
-👨🏽‍🐰‍👨🏾	homes que ballen disfressats pell morena i pell fosca
-👨🏽‍🐰‍👨🏿	homes que ballen disfressats pell morena i pell molt fosca
-👨🏽‍💻	home tecnòleg pell morena
-👨🏽‍💼	home treballador d’oficina pell morena
-👨🏽‍🔧	home mecànic pell morena
-👨🏽‍🔬	home científic pell morena
-👨🏽‍🚀	home astronauta pell morena
-👨🏽‍🚒	home bomber pell morena
-👨🏽‍🤝‍👨🏻	homes que s’agafen de la mà pell morena i pell molt clara
-👨🏽‍🤝‍👨🏼	homes que s’agafen de la mà pell morena i pell bastant clara
-👨🏽‍🤝‍👨🏾	homes que s’agafen de la mà pell morena i pell fosca
-👨🏽‍🤝‍👨🏿	homes que s’agafen de la mà pell morena i pell molt fosca
-👨🏽‍🦯	home amb un bastó per a invidents pell morena
-👨🏽‍🦯‍➡	home amb un bastó per a invidents pell morena i que mira a la dreta
-👨🏽‍🦰	home pell morena i cabells vermells
-👨🏽‍🦱	home pell morena i cabells arrissats
-👨🏽‍🦲	home pell morena i calvície
-👨🏽‍🦳	home pell morena i cabells blancs
-👨🏽‍🦼	home amb una cadira de rodes elèctrica pell morena
-👨🏽‍🦼‍➡	home amb una cadira de rodes elèctrica pell morena i que mira a la dreta
-👨🏽‍🦽	home amb una cadira de rodes manual pell morena
-👨🏽‍🦽‍➡	home amb una cadira de rodes manual pell morena i que mira a la dreta
-👨🏽‍🫯‍👨🏻	jugadors de lluita pell morena i pell molt clara
-👨🏽‍🫯‍👨🏼	jugadors de lluita pell morena i pell bastant clara
-👨🏽‍🫯‍👨🏾	jugadors de lluita pell morena i pell fosca
-👨🏽‍🫯‍👨🏿	jugadors de lluita pell morena i pell molt fosca
+👨🏽✈	home pilot pell morena
+👨🏽❤👨🏻	parella amb un cor home home pell morena i pell molt clara
+👨🏽❤👨🏼	parella amb un cor home home pell morena i pell bastant clara
+👨🏽❤👨🏽	parella amb un cor home home i pell morena
+👨🏽❤👨🏾	parella amb un cor home home pell morena i pell fosca
+👨🏽❤👨🏿	parella amb un cor home home pell morena i pell molt fosca
+👨🏽❤💋👨🏻	petó home home pell morena i pell molt clara
+👨🏽❤💋👨🏼	petó home home pell morena i pell bastant clara
+👨🏽❤💋👨🏽	petó home home i pell morena
+👨🏽❤💋👨🏾	petó home home pell morena i pell fosca
+👨🏽❤💋👨🏿	petó home home pell morena i pell molt fosca
+👨🏽⚕	home professional de la salut pell morena
+👨🏽⚖	home jutge pell morena
+👨🏽🌾	home pagès pell morena
+👨🏽🍳	home cuiner pell morena
+👨🏽🍼	home que alleta un bebè pell morena
+👨🏽🎓	noi estudiant pell morena
+👨🏽🎤	cantant home pell morena
+👨🏽🎨	artista home pell morena
+👨🏽🏫	home professor pell morena
+👨🏽🏭	home operari pell morena
+👨🏽🐰👨🏻	homes que ballen disfressats pell morena i pell molt clara
+👨🏽🐰👨🏼	homes que ballen disfressats pell morena i pell bastant clara
+👨🏽🐰👨🏾	homes que ballen disfressats pell morena i pell fosca
+👨🏽🐰👨🏿	homes que ballen disfressats pell morena i pell molt fosca
+👨🏽💻	home tecnòleg pell morena
+👨🏽💼	home treballador d’oficina pell morena
+👨🏽🔧	home mecànic pell morena
+👨🏽🔬	home científic pell morena
+👨🏽🚀	home astronauta pell morena
+👨🏽🚒	home bomber pell morena
+👨🏽🤝👨🏻	homes que s’agafen de la mà pell morena i pell molt clara
+👨🏽🤝👨🏼	homes que s’agafen de la mà pell morena i pell bastant clara
+👨🏽🤝👨🏾	homes que s’agafen de la mà pell morena i pell fosca
+👨🏽🤝👨🏿	homes que s’agafen de la mà pell morena i pell molt fosca
+👨🏽🦯	home amb un bastó per a invidents pell morena
+👨🏽🦯➡	home amb un bastó per a invidents pell morena i que mira a la dreta
+👨🏽🦰	home pell morena i cabells vermells
+👨🏽🦱	home pell morena i cabells arrissats
+👨🏽🦲	home pell morena i calvície
+👨🏽🦳	home pell morena i cabells blancs
+👨🏽🦼	home amb una cadira de rodes elèctrica pell morena
+👨🏽🦼➡	home amb una cadira de rodes elèctrica pell morena i que mira a la dreta
+👨🏽🦽	home amb una cadira de rodes manual pell morena
+👨🏽🦽➡	home amb una cadira de rodes manual pell morena i que mira a la dreta
+👨🏽🫯👨🏻	jugadors de lluita pell morena i pell molt clara
+👨🏽🫯👨🏼	jugadors de lluita pell morena i pell bastant clara
+👨🏽🫯👨🏾	jugadors de lluita pell morena i pell fosca
+👨🏽🫯👨🏿	jugadors de lluita pell morena i pell molt fosca
 👨🏾	home pell fosca
-👨🏾‍✈	home pilot pell fosca
-👨🏾‍❤‍👨🏻	parella amb un cor home home pell fosca i pell molt clara
-👨🏾‍❤‍👨🏼	parella amb un cor home home pell fosca i pell bastant clara
-👨🏾‍❤‍👨🏽	parella amb un cor home home pell fosca i pell morena
-👨🏾‍❤‍👨🏾	parella amb un cor home home i pell fosca
-👨🏾‍❤‍👨🏿	parella amb un cor home home pell fosca i pell molt fosca
-👨🏾‍❤‍💋‍👨🏻	petó home home pell fosca i pell molt clara
-👨🏾‍❤‍💋‍👨🏼	petó home home pell fosca i pell bastant clara
-👨🏾‍❤‍💋‍👨🏽	petó home home pell fosca i pell morena
-👨🏾‍❤‍💋‍👨🏾	petó home home i pell fosca
-👨🏾‍❤‍💋‍👨🏿	petó home home pell fosca i pell molt fosca
-👨🏾‍⚕	home professional de la salut pell fosca
-👨🏾‍⚖	home jutge pell fosca
-👨🏾‍🌾	home pagès pell fosca
-👨🏾‍🍳	home cuiner pell fosca
-👨🏾‍🍼	home que alleta un bebè pell fosca
-👨🏾‍🎓	noi estudiant pell fosca
-👨🏾‍🎤	cantant home pell fosca
-👨🏾‍🎨	artista home pell fosca
-👨🏾‍🏫	home professor pell fosca
-👨🏾‍🏭	home operari pell fosca
-👨🏾‍🐰‍👨🏻	homes que ballen disfressats pell fosca i pell molt clara
-👨🏾‍🐰‍👨🏼	homes que ballen disfressats pell fosca i pell bastant clara
-👨🏾‍🐰‍👨🏽	homes que ballen disfressats pell fosca i pell morena
-👨🏾‍🐰‍👨🏿	homes que ballen disfressats pell fosca i pell molt fosca
-👨🏾‍💻	home tecnòleg pell fosca
-👨🏾‍💼	home treballador d’oficina pell fosca
-👨🏾‍🔧	home mecànic pell fosca
-👨🏾‍🔬	home científic pell fosca
-👨🏾‍🚀	home astronauta pell fosca
-👨🏾‍🚒	home bomber pell fosca
-👨🏾‍🤝‍👨🏻	homes que s’agafen de la mà pell fosca i pell molt clara
-👨🏾‍🤝‍👨🏼	homes que s’agafen de la mà pell fosca i pell bastant clara
-👨🏾‍🤝‍👨🏽	homes que s’agafen de la mà pell fosca i pell morena
-👨🏾‍🤝‍👨🏿	homes que s’agafen de la mà pell fosca i pell molt fosca
-👨🏾‍🦯	home amb un bastó per a invidents pell fosca
-👨🏾‍🦯‍➡	home amb un bastó per a invidents pell fosca i que mira a la dreta
-👨🏾‍🦰	home pell fosca i cabells vermells
-👨🏾‍🦱	home pell fosca i cabells arrissats
-👨🏾‍🦲	home pell fosca i calvície
-👨🏾‍🦳	home pell fosca i cabells blancs
-👨🏾‍🦼	home amb una cadira de rodes elèctrica pell fosca
-👨🏾‍🦼‍➡	home amb una cadira de rodes elèctrica pell fosca i que mira a la dreta
-👨🏾‍🦽	home amb una cadira de rodes manual pell fosca
-👨🏾‍🦽‍➡	home amb una cadira de rodes manual pell fosca i que mira a la dreta
-👨🏾‍🫯‍👨🏻	jugadors de lluita pell fosca i pell molt clara
-👨🏾‍🫯‍👨🏼	jugadors de lluita pell fosca i pell bastant clara
-👨🏾‍🫯‍👨🏽	jugadors de lluita pell fosca i pell morena
-👨🏾‍🫯‍👨🏿	jugadors de lluita pell fosca i pell molt fosca
+👨🏾✈	home pilot pell fosca
+👨🏾❤👨🏻	parella amb un cor home home pell fosca i pell molt clara
+👨🏾❤👨🏼	parella amb un cor home home pell fosca i pell bastant clara
+👨🏾❤👨🏽	parella amb un cor home home pell fosca i pell morena
+👨🏾❤👨🏾	parella amb un cor home home i pell fosca
+👨🏾❤👨🏿	parella amb un cor home home pell fosca i pell molt fosca
+👨🏾❤💋👨🏻	petó home home pell fosca i pell molt clara
+👨🏾❤💋👨🏼	petó home home pell fosca i pell bastant clara
+👨🏾❤💋👨🏽	petó home home pell fosca i pell morena
+👨🏾❤💋👨🏾	petó home home i pell fosca
+👨🏾❤💋👨🏿	petó home home pell fosca i pell molt fosca
+👨🏾⚕	home professional de la salut pell fosca
+👨🏾⚖	home jutge pell fosca
+👨🏾🌾	home pagès pell fosca
+👨🏾🍳	home cuiner pell fosca
+👨🏾🍼	home que alleta un bebè pell fosca
+👨🏾🎓	noi estudiant pell fosca
+👨🏾🎤	cantant home pell fosca
+👨🏾🎨	artista home pell fosca
+👨🏾🏫	home professor pell fosca
+👨🏾🏭	home operari pell fosca
+👨🏾🐰👨🏻	homes que ballen disfressats pell fosca i pell molt clara
+👨🏾🐰👨🏼	homes que ballen disfressats pell fosca i pell bastant clara
+👨🏾🐰👨🏽	homes que ballen disfressats pell fosca i pell morena
+👨🏾🐰👨🏿	homes que ballen disfressats pell fosca i pell molt fosca
+👨🏾💻	home tecnòleg pell fosca
+👨🏾💼	home treballador d’oficina pell fosca
+👨🏾🔧	home mecànic pell fosca
+👨🏾🔬	home científic pell fosca
+👨🏾🚀	home astronauta pell fosca
+👨🏾🚒	home bomber pell fosca
+👨🏾🤝👨🏻	homes que s’agafen de la mà pell fosca i pell molt clara
+👨🏾🤝👨🏼	homes que s’agafen de la mà pell fosca i pell bastant clara
+👨🏾🤝👨🏽	homes que s’agafen de la mà pell fosca i pell morena
+👨🏾🤝👨🏿	homes que s’agafen de la mà pell fosca i pell molt fosca
+👨🏾🦯	home amb un bastó per a invidents pell fosca
+👨🏾🦯➡	home amb un bastó per a invidents pell fosca i que mira a la dreta
+👨🏾🦰	home pell fosca i cabells vermells
+👨🏾🦱	home pell fosca i cabells arrissats
+👨🏾🦲	home pell fosca i calvície
+👨🏾🦳	home pell fosca i cabells blancs
+👨🏾🦼	home amb una cadira de rodes elèctrica pell fosca
+👨🏾🦼➡	home amb una cadira de rodes elèctrica pell fosca i que mira a la dreta
+👨🏾🦽	home amb una cadira de rodes manual pell fosca
+👨🏾🦽➡	home amb una cadira de rodes manual pell fosca i que mira a la dreta
+👨🏾🫯👨🏻	jugadors de lluita pell fosca i pell molt clara
+👨🏾🫯👨🏼	jugadors de lluita pell fosca i pell bastant clara
+👨🏾🫯👨🏽	jugadors de lluita pell fosca i pell morena
+👨🏾🫯👨🏿	jugadors de lluita pell fosca i pell molt fosca
 👨🏿	home pell molt fosca
-👨🏿‍✈	home pilot pell molt fosca
-👨🏿‍❤‍👨🏻	parella amb un cor home home pell molt fosca i pell molt clara
-👨🏿‍❤‍👨🏼	parella amb un cor home home pell molt fosca i pell bastant clara
-👨🏿‍❤‍👨🏽	parella amb un cor home home pell molt fosca i pell morena
-👨🏿‍❤‍👨🏾	parella amb un cor home home pell molt fosca i pell fosca
-👨🏿‍❤‍👨🏿	parella amb un cor home home i pell molt fosca
-👨🏿‍❤‍💋‍👨🏻	petó home home pell molt fosca i pell molt clara
-👨🏿‍❤‍💋‍👨🏼	petó home home pell molt fosca i pell bastant clara
-👨🏿‍❤‍💋‍👨🏽	petó home home pell molt fosca i pell morena
-👨🏿‍❤‍💋‍👨🏾	petó home home pell molt fosca i pell fosca
-👨🏿‍❤‍💋‍👨🏿	petó home home i pell molt fosca
-👨🏿‍⚕	home professional de la salut pell molt fosca
-👨🏿‍⚖	home jutge pell molt fosca
-👨🏿‍🌾	home pagès pell molt fosca
-👨🏿‍🍳	home cuiner pell molt fosca
-👨🏿‍🍼	home que alleta un bebè pell molt fosca
-👨🏿‍🎓	noi estudiant pell molt fosca
-👨🏿‍🎤	cantant home pell molt fosca
-👨🏿‍🎨	artista home pell molt fosca
-👨🏿‍🏫	home professor pell molt fosca
-👨🏿‍🏭	home operari pell molt fosca
-👨🏿‍🐰‍👨🏻	homes que ballen disfressats pell molt fosca i pell molt clara
-👨🏿‍🐰‍👨🏼	homes que ballen disfressats pell molt fosca i pell bastant clara
-👨🏿‍🐰‍👨🏽	homes que ballen disfressats pell molt fosca i pell morena
-👨🏿‍🐰‍👨🏾	homes que ballen disfressats pell molt fosca i pell fosca
-👨🏿‍💻	home tecnòleg pell molt fosca
-👨🏿‍💼	home treballador d’oficina pell molt fosca
-👨🏿‍🔧	home mecànic pell molt fosca
-👨🏿‍🔬	home científic pell molt fosca
-👨🏿‍🚀	home astronauta pell molt fosca
-👨🏿‍🚒	home bomber pell molt fosca
-👨🏿‍🤝‍👨🏻	homes que s’agafen de la mà pell molt fosca i pell molt clara
-👨🏿‍🤝‍👨🏼	homes que s’agafen de la mà pell molt fosca i pell bastant clara
-👨🏿‍🤝‍👨🏽	homes que s’agafen de la mà pell molt fosca i pell morena
-👨🏿‍🤝‍👨🏾	homes que s’agafen de la mà pell molt fosca i pell fosca
-👨🏿‍🦯	home amb un bastó per a invidents pell molt fosca
-👨🏿‍🦯‍➡	home amb un bastó per a invidents pell molt fosca i que mira a la dreta
-👨🏿‍🦰	home pell molt fosca i cabells vermells
-👨🏿‍🦱	home pell molt fosca i cabells arrissats
-👨🏿‍🦲	home pell molt fosca i calvície
-👨🏿‍🦳	home pell molt fosca i cabells blancs
-👨🏿‍🦼	home amb una cadira de rodes elèctrica pell molt fosca
-👨🏿‍🦼‍➡	home amb una cadira de rodes elèctrica pell molt fosca i que mira a la dreta
-👨🏿‍🦽	home amb una cadira de rodes manual pell molt fosca
-👨🏿‍🦽‍➡	home amb una cadira de rodes manual pell molt fosca i que mira a la dreta
-👨🏿‍🫯‍👨🏻	jugadors de lluita pell molt fosca i pell molt clara
-👨🏿‍🫯‍👨🏼	jugadors de lluita pell molt fosca i pell bastant clara
-👨🏿‍🫯‍👨🏽	jugadors de lluita pell molt fosca i pell morena
-👨🏿‍🫯‍👨🏾	jugadors de lluita pell molt fosca i pell fosca
-👨‍👦	família home i noi
-👨‍👦‍👦	família home noi i noi
-👨‍👧	família home i noia
-👨‍👧‍👦	família home noia i noi
-👨‍👧‍👧	família home noia i noia
-👨‍👨‍👦	família home home i noi
-👨‍👨‍👦‍👦	família home home noi i noi
-👨‍👨‍👧	família home home i noia
-👨‍👨‍👧‍👦	família home home noia i noi
-👨‍👨‍👧‍👧	família home home noia i noia
-👨‍👩‍👦	família home dona i noi
-👨‍👩‍👦‍👦	família home dona noi i noi
-👨‍👩‍👧	família home dona i noia
-👨‍👩‍👧‍👦	família home dona noia i noi
-👨‍👩‍👧‍👧	família home dona noia i noia
-👨‍💻	home tecnòleg
-👨‍💼	home treballador d’oficina
-👨‍🔧	home mecànic
-👨‍🔬	home científic
-👨‍🚀	home astronauta
-👨‍🚒	home bomber
-👨‍🦯	home amb un bastó per a invidents
-👨‍🦯‍➡	home amb un bastó per a invidents que mira a la dreta
-👨‍🦰	home cabells vermells
-👨‍🦱	home cabells arrissats
-👨‍🦲	home calvície
-👨‍🦳	home cabells blancs
-👨‍🦼	home amb una cadira de rodes elèctrica
-👨‍🦼‍➡	home amb una cadira de rodes elèctrica que mira a la dreta
-👨‍🦽	home amb una cadira de rodes manual
-👨‍🦽‍➡	home amb una cadira de rodes manual que mira a la dreta
+👨🏿✈	home pilot pell molt fosca
+👨🏿❤👨🏻	parella amb un cor home home pell molt fosca i pell molt clara
+👨🏿❤👨🏼	parella amb un cor home home pell molt fosca i pell bastant clara
+👨🏿❤👨🏽	parella amb un cor home home pell molt fosca i pell morena
+👨🏿❤👨🏾	parella amb un cor home home pell molt fosca i pell fosca
+👨🏿❤👨🏿	parella amb un cor home home i pell molt fosca
+👨🏿❤💋👨🏻	petó home home pell molt fosca i pell molt clara
+👨🏿❤💋👨🏼	petó home home pell molt fosca i pell bastant clara
+👨🏿❤💋👨🏽	petó home home pell molt fosca i pell morena
+👨🏿❤💋👨🏾	petó home home pell molt fosca i pell fosca
+👨🏿❤💋👨🏿	petó home home i pell molt fosca
+👨🏿⚕	home professional de la salut pell molt fosca
+👨🏿⚖	home jutge pell molt fosca
+👨🏿🌾	home pagès pell molt fosca
+👨🏿🍳	home cuiner pell molt fosca
+👨🏿🍼	home que alleta un bebè pell molt fosca
+👨🏿🎓	noi estudiant pell molt fosca
+👨🏿🎤	cantant home pell molt fosca
+👨🏿🎨	artista home pell molt fosca
+👨🏿🏫	home professor pell molt fosca
+👨🏿🏭	home operari pell molt fosca
+👨🏿🐰👨🏻	homes que ballen disfressats pell molt fosca i pell molt clara
+👨🏿🐰👨🏼	homes que ballen disfressats pell molt fosca i pell bastant clara
+👨🏿🐰👨🏽	homes que ballen disfressats pell molt fosca i pell morena
+👨🏿🐰👨🏾	homes que ballen disfressats pell molt fosca i pell fosca
+👨🏿💻	home tecnòleg pell molt fosca
+👨🏿💼	home treballador d’oficina pell molt fosca
+👨🏿🔧	home mecànic pell molt fosca
+👨🏿🔬	home científic pell molt fosca
+👨🏿🚀	home astronauta pell molt fosca
+👨🏿🚒	home bomber pell molt fosca
+👨🏿🤝👨🏻	homes que s’agafen de la mà pell molt fosca i pell molt clara
+👨🏿🤝👨🏼	homes que s’agafen de la mà pell molt fosca i pell bastant clara
+👨🏿🤝👨🏽	homes que s’agafen de la mà pell molt fosca i pell morena
+👨🏿🤝👨🏾	homes que s’agafen de la mà pell molt fosca i pell fosca
+👨🏿🦯	home amb un bastó per a invidents pell molt fosca
+👨🏿🦯➡	home amb un bastó per a invidents pell molt fosca i que mira a la dreta
+👨🏿🦰	home pell molt fosca i cabells vermells
+👨🏿🦱	home pell molt fosca i cabells arrissats
+👨🏿🦲	home pell molt fosca i calvície
+👨🏿🦳	home pell molt fosca i cabells blancs
+👨🏿🦼	home amb una cadira de rodes elèctrica pell molt fosca
+👨🏿🦼➡	home amb una cadira de rodes elèctrica pell molt fosca i que mira a la dreta
+👨🏿🦽	home amb una cadira de rodes manual pell molt fosca
+👨🏿🦽➡	home amb una cadira de rodes manual pell molt fosca i que mira a la dreta
+👨🏿🫯👨🏻	jugadors de lluita pell molt fosca i pell molt clara
+👨🏿🫯👨🏼	jugadors de lluita pell molt fosca i pell bastant clara
+👨🏿🫯👨🏽	jugadors de lluita pell molt fosca i pell morena
+👨🏿🫯👨🏾	jugadors de lluita pell molt fosca i pell fosca
+👨👦	família home i noi
+👨👦👦	família home noi i noi
+👨👧	família home i noia
+👨👧👦	família home noia i noi
+👨👧👧	família home noia i noia
+👨👨👦	família home home i noi
+👨👨👦👦	família home home noi i noi
+👨👨👧	família home home i noia
+👨👨👧👦	família home home noia i noi
+👨👨👧👧	família home home noia i noia
+👨👩👦	família home dona i noi
+👨👩👦👦	família home dona noi i noi
+👨👩👧	família home dona i noia
+👨👩👧👦	família home dona noia i noi
+👨👩👧👧	família home dona noia i noia
+👨💻	home tecnòleg
+👨💼	home treballador d’oficina
+👨🔧	home mecànic
+👨🔬	home científic
+👨🚀	home astronauta
+👨🚒	home bomber
+👨🦯	home amb un bastó per a invidents
+👨🦯➡	home amb un bastó per a invidents que mira a la dreta
+👨🦰	home cabells vermells
+👨🦱	home cabells arrissats
+👨🦲	home calvície
+👨🦳	home cabells blancs
+👨🦼	home amb una cadira de rodes elèctrica
+👨🦼➡	home amb una cadira de rodes elèctrica que mira a la dreta
+👨🦽	home amb una cadira de rodes manual
+👨🦽➡	home amb una cadira de rodes manual que mira a la dreta
 👩	dona
-👩‍✈	dona pilot
-👩‍❤‍👨	parella amb un cor dona i home
-👩‍❤‍👩	parella amb un cor dona i dona
-👩‍❤‍💋‍👨	petó dona i home
-👩‍❤‍💋‍👩	petó dona i dona
-👩‍⚕	dona professional de la salut
-👩‍⚖	jutgessa
-👩‍🌾	agricultora
-👩‍🍳	cuinera
-👩‍🍼	dona que alleta un bebè
-👩‍🎓	noia estudiant
-👩‍🎤	cantant dona
-👩‍🎨	artista dona
-👩‍🏫	professora
-👩‍🏭	operària
+👩✈	dona pilot
+👩❤👨	parella amb un cor dona i home
+👩❤👩	parella amb un cor dona i dona
+👩❤💋👨	petó dona i home
+👩❤💋👩	petó dona i dona
+👩⚕	dona professional de la salut
+👩⚖	jutgessa
+👩🌾	agricultora
+👩🍳	cuinera
+👩🍼	dona que alleta un bebè
+👩🎓	noia estudiant
+👩🎤	cantant dona
+👩🎨	artista dona
+👩🏫	professora
+👩🏭	operària
 👩🏻	dona pell molt clara
-👩🏻‍✈	dona pilot pell molt clara
-👩🏻‍❤‍👨🏻	parella amb un cor dona home i pell molt clara
-👩🏻‍❤‍👨🏼	parella amb un cor dona home pell molt clara i pell bastant clara
-👩🏻‍❤‍👨🏽	parella amb un cor dona home pell molt clara i pell morena
-👩🏻‍❤‍👨🏾	parella amb un cor dona home pell molt clara i pell fosca
-👩🏻‍❤‍👨🏿	parella amb un cor dona home pell molt clara i pell molt fosca
-👩🏻‍❤‍👩🏻	parella amb un cor dona dona i pell molt clara
-👩🏻‍❤‍👩🏼	parella amb un cor dona dona pell molt clara i pell bastant clara
-👩🏻‍❤‍👩🏽	parella amb un cor dona dona pell molt clara i pell morena
-👩🏻‍❤‍👩🏾	parella amb un cor dona dona pell molt clara i pell fosca
-👩🏻‍❤‍👩🏿	parella amb un cor dona dona pell molt clara i pell molt fosca
-👩🏻‍❤‍💋‍👨🏻	petó dona home i pell molt clara
-👩🏻‍❤‍💋‍👨🏼	petó dona home pell molt clara i pell bastant clara
-👩🏻‍❤‍💋‍👨🏽	petó dona home pell molt clara i pell morena
-👩🏻‍❤‍💋‍👨🏾	petó dona home pell molt clara i pell fosca
-👩🏻‍❤‍💋‍👨🏿	petó dona home pell molt clara i pell molt fosca
-👩🏻‍❤‍💋‍👩🏻	petó dona dona i pell molt clara
-👩🏻‍❤‍💋‍👩🏼	petó dona dona pell molt clara i pell bastant clara
-👩🏻‍❤‍💋‍👩🏽	petó dona dona pell molt clara i pell morena
-👩🏻‍❤‍💋‍👩🏾	petó dona dona pell molt clara i pell fosca
-👩🏻‍❤‍💋‍👩🏿	petó dona dona pell molt clara i pell molt fosca
-👩🏻‍⚕	dona professional de la salut pell molt clara
-👩🏻‍⚖	jutgessa pell molt clara
-👩🏻‍🌾	agricultora pell molt clara
-👩🏻‍🍳	cuinera pell molt clara
-👩🏻‍🍼	dona que alleta un bebè pell molt clara
-👩🏻‍🎓	noia estudiant pell molt clara
-👩🏻‍🎤	cantant dona pell molt clara
-👩🏻‍🎨	artista dona pell molt clara
-👩🏻‍🏫	professora pell molt clara
-👩🏻‍🏭	operària pell molt clara
-👩🏻‍🐰‍👩🏼	dones que ballen disfressades pell molt clara i pell bastant clara
-👩🏻‍🐰‍👩🏽	dones que ballen disfressades pell molt clara i pell morena
-👩🏻‍🐰‍👩🏾	dones que ballen disfressades pell molt clara i pell fosca
-👩🏻‍🐰‍👩🏿	dones que ballen disfressades pell molt clara i pell molt fosca
-👩🏻‍💻	tecnòloga pell molt clara
-👩🏻‍💼	treballadora d’oficina pell molt clara
-👩🏻‍🔧	mecànica pell molt clara
-👩🏻‍🔬	científica pell molt clara
-👩🏻‍🚀	dona astronauta pell molt clara
-👩🏻‍🚒	bombera pell molt clara
-👩🏻‍🤝‍👨🏼	home i dona que s’agafen de la mà pell molt clara i pell bastant clara
-👩🏻‍🤝‍👨🏽	home i dona que s’agafen de la mà pell molt clara i pell morena
-👩🏻‍🤝‍👨🏾	home i dona que s’agafen de la mà pell molt clara i pell fosca
-👩🏻‍🤝‍👨🏿	home i dona que s’agafen de la mà pell molt clara i pell molt fosca
-👩🏻‍🤝‍👩🏼	dones que s’agafen de la mà pell molt clara i pell bastant clara
-👩🏻‍🤝‍👩🏽	dones que s’agafen de la mà pell molt clara i pell morena
-👩🏻‍🤝‍👩🏾	dones que s’agafen de la mà pell molt clara i pell fosca
-👩🏻‍🤝‍👩🏿	dones que s’agafen de la mà pell molt clara i pell molt fosca
-👩🏻‍🦯	dona amb un bastó per a invidents pell molt clara
-👩🏻‍🦯‍➡	dona amb un bastó per a invidents pell molt clara i que mira a la dreta
-👩🏻‍🦰	dona pell molt clara i cabells vermells
-👩🏻‍🦱	dona pell molt clara i cabells arrissats
-👩🏻‍🦲	dona pell molt clara i calvície
-👩🏻‍🦳	dona pell molt clara i cabells blancs
-👩🏻‍🦼	dona amb una cadira de rodes elèctrica pell molt clara
-👩🏻‍🦼‍➡	dona amb una cadira de rodes elèctrica pell molt clara i que mira a la dreta
-👩🏻‍🦽	dona amb una cadira de rodes manual pell molt clara
-👩🏻‍🦽‍➡	dona amb una cadira de rodes manual pell molt clara i que mira a la dreta
-👩🏻‍🫯‍👩🏼	jugadores de lluita pell molt clara i pell bastant clara
-👩🏻‍🫯‍👩🏽	jugadores de lluita pell molt clara i pell morena
-👩🏻‍🫯‍👩🏾	jugadores de lluita pell molt clara i pell fosca
-👩🏻‍🫯‍👩🏿	jugadores de lluita pell molt clara i pell molt fosca
+👩🏻✈	dona pilot pell molt clara
+👩🏻❤👨🏻	parella amb un cor dona home i pell molt clara
+👩🏻❤👨🏼	parella amb un cor dona home pell molt clara i pell bastant clara
+👩🏻❤👨🏽	parella amb un cor dona home pell molt clara i pell morena
+👩🏻❤👨🏾	parella amb un cor dona home pell molt clara i pell fosca
+👩🏻❤👨🏿	parella amb un cor dona home pell molt clara i pell molt fosca
+👩🏻❤👩🏻	parella amb un cor dona dona i pell molt clara
+👩🏻❤👩🏼	parella amb un cor dona dona pell molt clara i pell bastant clara
+👩🏻❤👩🏽	parella amb un cor dona dona pell molt clara i pell morena
+👩🏻❤👩🏾	parella amb un cor dona dona pell molt clara i pell fosca
+👩🏻❤👩🏿	parella amb un cor dona dona pell molt clara i pell molt fosca
+👩🏻❤💋👨🏻	petó dona home i pell molt clara
+👩🏻❤💋👨🏼	petó dona home pell molt clara i pell bastant clara
+👩🏻❤💋👨🏽	petó dona home pell molt clara i pell morena
+👩🏻❤💋👨🏾	petó dona home pell molt clara i pell fosca
+👩🏻❤💋👨🏿	petó dona home pell molt clara i pell molt fosca
+👩🏻❤💋👩🏻	petó dona dona i pell molt clara
+👩🏻❤💋👩🏼	petó dona dona pell molt clara i pell bastant clara
+👩🏻❤💋👩🏽	petó dona dona pell molt clara i pell morena
+👩🏻❤💋👩🏾	petó dona dona pell molt clara i pell fosca
+👩🏻❤💋👩🏿	petó dona dona pell molt clara i pell molt fosca
+👩🏻⚕	dona professional de la salut pell molt clara
+👩🏻⚖	jutgessa pell molt clara
+👩🏻🌾	agricultora pell molt clara
+👩🏻🍳	cuinera pell molt clara
+👩🏻🍼	dona que alleta un bebè pell molt clara
+👩🏻🎓	noia estudiant pell molt clara
+👩🏻🎤	cantant dona pell molt clara
+👩🏻🎨	artista dona pell molt clara
+👩🏻🏫	professora pell molt clara
+👩🏻🏭	operària pell molt clara
+👩🏻🐰👩🏼	dones que ballen disfressades pell molt clara i pell bastant clara
+👩🏻🐰👩🏽	dones que ballen disfressades pell molt clara i pell morena
+👩🏻🐰👩🏾	dones que ballen disfressades pell molt clara i pell fosca
+👩🏻🐰👩🏿	dones que ballen disfressades pell molt clara i pell molt fosca
+👩🏻💻	tecnòloga pell molt clara
+👩🏻💼	treballadora d’oficina pell molt clara
+👩🏻🔧	mecànica pell molt clara
+👩🏻🔬	científica pell molt clara
+👩🏻🚀	dona astronauta pell molt clara
+👩🏻🚒	bombera pell molt clara
+👩🏻🤝👨🏼	home i dona que s’agafen de la mà pell molt clara i pell bastant clara
+👩🏻🤝👨🏽	home i dona que s’agafen de la mà pell molt clara i pell morena
+👩🏻🤝👨🏾	home i dona que s’agafen de la mà pell molt clara i pell fosca
+👩🏻🤝👨🏿	home i dona que s’agafen de la mà pell molt clara i pell molt fosca
+👩🏻🤝👩🏼	dones que s’agafen de la mà pell molt clara i pell bastant clara
+👩🏻🤝👩🏽	dones que s’agafen de la mà pell molt clara i pell morena
+👩🏻🤝👩🏾	dones que s’agafen de la mà pell molt clara i pell fosca
+👩🏻🤝👩🏿	dones que s’agafen de la mà pell molt clara i pell molt fosca
+👩🏻🦯	dona amb un bastó per a invidents pell molt clara
+👩🏻🦯➡	dona amb un bastó per a invidents pell molt clara i que mira a la dreta
+👩🏻🦰	dona pell molt clara i cabells vermells
+👩🏻🦱	dona pell molt clara i cabells arrissats
+👩🏻🦲	dona pell molt clara i calvície
+👩🏻🦳	dona pell molt clara i cabells blancs
+👩🏻🦼	dona amb una cadira de rodes elèctrica pell molt clara
+👩🏻🦼➡	dona amb una cadira de rodes elèctrica pell molt clara i que mira a la dreta
+👩🏻🦽	dona amb una cadira de rodes manual pell molt clara
+👩🏻🦽➡	dona amb una cadira de rodes manual pell molt clara i que mira a la dreta
+👩🏻🫯👩🏼	jugadores de lluita pell molt clara i pell bastant clara
+👩🏻🫯👩🏽	jugadores de lluita pell molt clara i pell morena
+👩🏻🫯👩🏾	jugadores de lluita pell molt clara i pell fosca
+👩🏻🫯👩🏿	jugadores de lluita pell molt clara i pell molt fosca
 👩🏼	dona pell bastant clara
-👩🏼‍✈	dona pilot pell bastant clara
-👩🏼‍❤‍👨🏻	parella amb un cor dona home pell bastant clara i pell molt clara
-👩🏼‍❤‍👨🏼	parella amb un cor dona home i pell bastant clara
-👩🏼‍❤‍👨🏽	parella amb un cor dona home pell bastant clara i pell morena
-👩🏼‍❤‍👨🏾	parella amb un cor dona home pell bastant clara i pell fosca
-👩🏼‍❤‍👨🏿	parella amb un cor dona home pell bastant clara i pell molt fosca
-👩🏼‍❤‍👩🏻	parella amb un cor dona dona pell bastant clara i pell molt clara
-👩🏼‍❤‍👩🏼	parella amb un cor dona dona i pell bastant clara
-👩🏼‍❤‍👩🏽	parella amb un cor dona dona pell bastant clara i pell morena
-👩🏼‍❤‍👩🏾	parella amb un cor dona dona pell bastant clara i pell fosca
-👩🏼‍❤‍👩🏿	parella amb un cor dona dona pell bastant clara i pell molt fosca
-👩🏼‍❤‍💋‍👨🏻	petó dona home pell bastant clara i pell molt clara
-👩🏼‍❤‍💋‍👨🏼	petó dona home i pell bastant clara
-👩🏼‍❤‍💋‍👨🏽	petó dona home pell bastant clara i pell morena
-👩🏼‍❤‍💋‍👨🏾	petó dona home pell bastant clara i pell fosca
-👩🏼‍❤‍💋‍👨🏿	petó dona home pell bastant clara i pell molt fosca
-👩🏼‍❤‍💋‍👩🏻	petó dona dona pell bastant clara i pell molt clara
-👩🏼‍❤‍💋‍👩🏼	petó dona dona i pell bastant clara
-👩🏼‍❤‍💋‍👩🏽	petó dona dona pell bastant clara i pell morena
-👩🏼‍❤‍💋‍👩🏾	petó dona dona pell bastant clara i pell fosca
-👩🏼‍❤‍💋‍👩🏿	petó dona dona pell bastant clara i pell molt fosca
-👩🏼‍⚕	dona professional de la salut pell bastant clara
-👩🏼‍⚖	jutgessa pell bastant clara
-👩🏼‍🌾	agricultora pell bastant clara
-👩🏼‍🍳	cuinera pell bastant clara
-👩🏼‍🍼	dona que alleta un bebè pell bastant clara
-👩🏼‍🎓	noia estudiant pell bastant clara
-👩🏼‍🎤	cantant dona pell bastant clara
-👩🏼‍🎨	artista dona pell bastant clara
-👩🏼‍🏫	professora pell bastant clara
-👩🏼‍🏭	operària pell bastant clara
-👩🏼‍🐰‍👩🏻	dones que ballen disfressades pell bastant clara i pell molt clara
-👩🏼‍🐰‍👩🏽	dones que ballen disfressades pell bastant clara i pell morena
-👩🏼‍🐰‍👩🏾	dones que ballen disfressades pell bastant clara i pell fosca
-👩🏼‍🐰‍👩🏿	dones que ballen disfressades pell bastant clara i pell molt fosca
-👩🏼‍💻	tecnòloga pell bastant clara
-👩🏼‍💼	treballadora d’oficina pell bastant clara
-👩🏼‍🔧	mecànica pell bastant clara
-👩🏼‍🔬	científica pell bastant clara
-👩🏼‍🚀	dona astronauta pell bastant clara
-👩🏼‍🚒	bombera pell bastant clara
-👩🏼‍🤝‍👨🏻	home i dona que s’agafen de la mà pell bastant clara i pell molt clara
-👩🏼‍🤝‍👨🏽	home i dona que s’agafen de la mà pell bastant clara i pell morena
-👩🏼‍🤝‍👨🏾	home i dona que s’agafen de la mà pell bastant clara i pell fosca
-👩🏼‍🤝‍👨🏿	home i dona que s’agafen de la mà pell bastant clara i pell molt fosca
-👩🏼‍🤝‍👩🏻	dones que s’agafen de la mà pell bastant clara i pell molt clara
-👩🏼‍🤝‍👩🏽	dones que s’agafen de la mà pell bastant clara i pell morena
-👩🏼‍🤝‍👩🏾	dones que s’agafen de la mà pell bastant clara i pell fosca
-👩🏼‍🤝‍👩🏿	dones que s’agafen de la mà pell bastant clara i pell molt fosca
-👩🏼‍🦯	dona amb un bastó per a invidents pell bastant clara
-👩🏼‍🦯‍➡	dona amb un bastó per a invidents pell bastant clara i que mira a la dreta
-👩🏼‍🦰	dona pell bastant clara i cabells vermells
-👩🏼‍🦱	dona pell bastant clara i cabells arrissats
-👩🏼‍🦲	dona pell bastant clara i calvície
-👩🏼‍🦳	dona pell bastant clara i cabells blancs
-👩🏼‍🦼	dona amb una cadira de rodes elèctrica pell bastant clara
-👩🏼‍🦼‍➡	dona amb una cadira de rodes elèctrica pell bastant clara i que mira a la dreta
-👩🏼‍🦽	dona amb una cadira de rodes manual pell bastant clara
-👩🏼‍🦽‍➡	dona amb una cadira de rodes manual pell bastant clara i que mira a la dreta
-👩🏼‍🫯‍👩🏻	jugadores de lluita pell bastant clara i pell molt clara
-👩🏼‍🫯‍👩🏽	jugadores de lluita pell bastant clara i pell morena
-👩🏼‍🫯‍👩🏾	jugadores de lluita pell bastant clara i pell fosca
-👩🏼‍🫯‍👩🏿	jugadores de lluita pell bastant clara i pell molt fosca
+👩🏼✈	dona pilot pell bastant clara
+👩🏼❤👨🏻	parella amb un cor dona home pell bastant clara i pell molt clara
+👩🏼❤👨🏼	parella amb un cor dona home i pell bastant clara
+👩🏼❤👨🏽	parella amb un cor dona home pell bastant clara i pell morena
+👩🏼❤👨🏾	parella amb un cor dona home pell bastant clara i pell fosca
+👩🏼❤👨🏿	parella amb un cor dona home pell bastant clara i pell molt fosca
+👩🏼❤👩🏻	parella amb un cor dona dona pell bastant clara i pell molt clara
+👩🏼❤👩🏼	parella amb un cor dona dona i pell bastant clara
+👩🏼❤👩🏽	parella amb un cor dona dona pell bastant clara i pell morena
+👩🏼❤👩🏾	parella amb un cor dona dona pell bastant clara i pell fosca
+👩🏼❤👩🏿	parella amb un cor dona dona pell bastant clara i pell molt fosca
+👩🏼❤💋👨🏻	petó dona home pell bastant clara i pell molt clara
+👩🏼❤💋👨🏼	petó dona home i pell bastant clara
+👩🏼❤💋👨🏽	petó dona home pell bastant clara i pell morena
+👩🏼❤💋👨🏾	petó dona home pell bastant clara i pell fosca
+👩🏼❤💋👨🏿	petó dona home pell bastant clara i pell molt fosca
+👩🏼❤💋👩🏻	petó dona dona pell bastant clara i pell molt clara
+👩🏼❤💋👩🏼	petó dona dona i pell bastant clara
+👩🏼❤💋👩🏽	petó dona dona pell bastant clara i pell morena
+👩🏼❤💋👩🏾	petó dona dona pell bastant clara i pell fosca
+👩🏼❤💋👩🏿	petó dona dona pell bastant clara i pell molt fosca
+👩🏼⚕	dona professional de la salut pell bastant clara
+👩🏼⚖	jutgessa pell bastant clara
+👩🏼🌾	agricultora pell bastant clara
+👩🏼🍳	cuinera pell bastant clara
+👩🏼🍼	dona que alleta un bebè pell bastant clara
+👩🏼🎓	noia estudiant pell bastant clara
+👩🏼🎤	cantant dona pell bastant clara
+👩🏼🎨	artista dona pell bastant clara
+👩🏼🏫	professora pell bastant clara
+👩🏼🏭	operària pell bastant clara
+👩🏼🐰👩🏻	dones que ballen disfressades pell bastant clara i pell molt clara
+👩🏼🐰👩🏽	dones que ballen disfressades pell bastant clara i pell morena
+👩🏼🐰👩🏾	dones que ballen disfressades pell bastant clara i pell fosca
+👩🏼🐰👩🏿	dones que ballen disfressades pell bastant clara i pell molt fosca
+👩🏼💻	tecnòloga pell bastant clara
+👩🏼💼	treballadora d’oficina pell bastant clara
+👩🏼🔧	mecànica pell bastant clara
+👩🏼🔬	científica pell bastant clara
+👩🏼🚀	dona astronauta pell bastant clara
+👩🏼🚒	bombera pell bastant clara
+👩🏼🤝👨🏻	home i dona que s’agafen de la mà pell bastant clara i pell molt clara
+👩🏼🤝👨🏽	home i dona que s’agafen de la mà pell bastant clara i pell morena
+👩🏼🤝👨🏾	home i dona que s’agafen de la mà pell bastant clara i pell fosca
+👩🏼🤝👨🏿	home i dona que s’agafen de la mà pell bastant clara i pell molt fosca
+👩🏼🤝👩🏻	dones que s’agafen de la mà pell bastant clara i pell molt clara
+👩🏼🤝👩🏽	dones que s’agafen de la mà pell bastant clara i pell morena
+👩🏼🤝👩🏾	dones que s’agafen de la mà pell bastant clara i pell fosca
+👩🏼🤝👩🏿	dones que s’agafen de la mà pell bastant clara i pell molt fosca
+👩🏼🦯	dona amb un bastó per a invidents pell bastant clara
+👩🏼🦯➡	dona amb un bastó per a invidents pell bastant clara i que mira a la dreta
+👩🏼🦰	dona pell bastant clara i cabells vermells
+👩🏼🦱	dona pell bastant clara i cabells arrissats
+👩🏼🦲	dona pell bastant clara i calvície
+👩🏼🦳	dona pell bastant clara i cabells blancs
+👩🏼🦼	dona amb una cadira de rodes elèctrica pell bastant clara
+👩🏼🦼➡	dona amb una cadira de rodes elèctrica pell bastant clara i que mira a la dreta
+👩🏼🦽	dona amb una cadira de rodes manual pell bastant clara
+👩🏼🦽➡	dona amb una cadira de rodes manual pell bastant clara i que mira a la dreta
+👩🏼🫯👩🏻	jugadores de lluita pell bastant clara i pell molt clara
+👩🏼🫯👩🏽	jugadores de lluita pell bastant clara i pell morena
+👩🏼🫯👩🏾	jugadores de lluita pell bastant clara i pell fosca
+👩🏼🫯👩🏿	jugadores de lluita pell bastant clara i pell molt fosca
 👩🏽	dona pell morena
-👩🏽‍✈	dona pilot pell morena
-👩🏽‍❤‍👨🏻	parella amb un cor dona home pell morena i pell molt clara
-👩🏽‍❤‍👨🏼	parella amb un cor dona home pell morena i pell bastant clara
-👩🏽‍❤‍👨🏽	parella amb un cor dona home i pell morena
-👩🏽‍❤‍👨🏾	parella amb un cor dona home pell morena i pell fosca
-👩🏽‍❤‍👨🏿	parella amb un cor dona home pell morena i pell molt fosca
-👩🏽‍❤‍👩🏻	parella amb un cor dona dona pell morena i pell molt clara
-👩🏽‍❤‍👩🏼	parella amb un cor dona dona pell morena i pell bastant clara
-👩🏽‍❤‍👩🏽	parella amb un cor dona dona i pell morena
-👩🏽‍❤‍👩🏾	parella amb un cor dona dona pell morena i pell fosca
-👩🏽‍❤‍👩🏿	parella amb un cor dona dona pell morena i pell molt fosca
-👩🏽‍❤‍💋‍👨🏻	petó dona home pell morena i pell molt clara
-👩🏽‍❤‍💋‍👨🏼	petó dona home pell morena i pell bastant clara
-👩🏽‍❤‍💋‍👨🏽	petó dona home i pell morena
-👩🏽‍❤‍💋‍👨🏾	petó dona home pell morena i pell fosca
-👩🏽‍❤‍💋‍👨🏿	petó dona home pell morena i pell molt fosca
-👩🏽‍❤‍💋‍👩🏻	petó dona dona pell morena i pell molt clara
-👩🏽‍❤‍💋‍👩🏼	petó dona dona pell morena i pell bastant clara
-👩🏽‍❤‍💋‍👩🏽	petó dona dona i pell morena
-👩🏽‍❤‍💋‍👩🏾	petó dona dona pell morena i pell fosca
-👩🏽‍❤‍💋‍👩🏿	petó dona dona pell morena i pell molt fosca
-👩🏽‍⚕	dona professional de la salut pell morena
-👩🏽‍⚖	jutgessa pell morena
-👩🏽‍🌾	agricultora pell morena
-👩🏽‍🍳	cuinera pell morena
-👩🏽‍🍼	dona que alleta un bebè pell morena
-👩🏽‍🎓	noia estudiant pell morena
-👩🏽‍🎤	cantant dona pell morena
-👩🏽‍🎨	artista dona pell morena
-👩🏽‍🏫	professora pell morena
-👩🏽‍🏭	operària pell morena
-👩🏽‍🐰‍👩🏻	dones que ballen disfressades pell morena i pell molt clara
-👩🏽‍🐰‍👩🏼	dones que ballen disfressades pell morena i pell bastant clara
-👩🏽‍🐰‍👩🏾	dones que ballen disfressades pell morena i pell fosca
-👩🏽‍🐰‍👩🏿	dones que ballen disfressades pell morena i pell molt fosca
-👩🏽‍💻	tecnòloga pell morena
-👩🏽‍💼	treballadora d’oficina pell morena
-👩🏽‍🔧	mecànica pell morena
-👩🏽‍🔬	científica pell morena
-👩🏽‍🚀	dona astronauta pell morena
-👩🏽‍🚒	bombera pell morena
-👩🏽‍🤝‍👨🏻	home i dona que s’agafen de la mà pell morena i pell molt clara
-👩🏽‍🤝‍👨🏼	home i dona que s’agafen de la mà pell morena i pell bastant clara
-👩🏽‍🤝‍👨🏾	home i dona que s’agafen de la mà pell morena i pell fosca
-👩🏽‍🤝‍👨🏿	home i dona que s’agafen de la mà pell morena i pell molt fosca
-👩🏽‍🤝‍👩🏻	dones que s’agafen de la mà pell morena i pell molt clara
-👩🏽‍🤝‍👩🏼	dones que s’agafen de la mà pell morena i pell bastant clara
-👩🏽‍🤝‍👩🏾	dones que s’agafen de la mà pell morena i pell fosca
-👩🏽‍🤝‍👩🏿	dones que s’agafen de la mà pell morena i pell molt fosca
-👩🏽‍🦯	dona amb un bastó per a invidents pell morena
-👩🏽‍🦯‍➡	dona amb un bastó per a invidents pell morena i que mira a la dreta
-👩🏽‍🦰	dona pell morena i cabells vermells
-👩🏽‍🦱	dona pell morena i cabells arrissats
-👩🏽‍🦲	dona pell morena i calvície
-👩🏽‍🦳	dona pell morena i cabells blancs
-👩🏽‍🦼	dona amb una cadira de rodes elèctrica pell morena
-👩🏽‍🦼‍➡	dona amb una cadira de rodes elèctrica pell morena i que mira a la dreta
-👩🏽‍🦽	dona amb una cadira de rodes manual pell morena
-👩🏽‍🦽‍➡	dona amb una cadira de rodes manual pell morena i que mira a la dreta
-👩🏽‍🫯‍👩🏻	jugadores de lluita pell morena i pell molt clara
-👩🏽‍🫯‍👩🏼	jugadores de lluita pell morena i pell bastant clara
-👩🏽‍🫯‍👩🏾	jugadores de lluita pell morena i pell fosca
-👩🏽‍🫯‍👩🏿	jugadores de lluita pell morena i pell molt fosca
+👩🏽✈	dona pilot pell morena
+👩🏽❤👨🏻	parella amb un cor dona home pell morena i pell molt clara
+👩🏽❤👨🏼	parella amb un cor dona home pell morena i pell bastant clara
+👩🏽❤👨🏽	parella amb un cor dona home i pell morena
+👩🏽❤👨🏾	parella amb un cor dona home pell morena i pell fosca
+👩🏽❤👨🏿	parella amb un cor dona home pell morena i pell molt fosca
+👩🏽❤👩🏻	parella amb un cor dona dona pell morena i pell molt clara
+👩🏽❤👩🏼	parella amb un cor dona dona pell morena i pell bastant clara
+👩🏽❤👩🏽	parella amb un cor dona dona i pell morena
+👩🏽❤👩🏾	parella amb un cor dona dona pell morena i pell fosca
+👩🏽❤👩🏿	parella amb un cor dona dona pell morena i pell molt fosca
+👩🏽❤💋👨🏻	petó dona home pell morena i pell molt clara
+👩🏽❤💋👨🏼	petó dona home pell morena i pell bastant clara
+👩🏽❤💋👨🏽	petó dona home i pell morena
+👩🏽❤💋👨🏾	petó dona home pell morena i pell fosca
+👩🏽❤💋👨🏿	petó dona home pell morena i pell molt fosca
+👩🏽❤💋👩🏻	petó dona dona pell morena i pell molt clara
+👩🏽❤💋👩🏼	petó dona dona pell morena i pell bastant clara
+👩🏽❤💋👩🏽	petó dona dona i pell morena
+👩🏽❤💋👩🏾	petó dona dona pell morena i pell fosca
+👩🏽❤💋👩🏿	petó dona dona pell morena i pell molt fosca
+👩🏽⚕	dona professional de la salut pell morena
+👩🏽⚖	jutgessa pell morena
+👩🏽🌾	agricultora pell morena
+👩🏽🍳	cuinera pell morena
+👩🏽🍼	dona que alleta un bebè pell morena
+👩🏽🎓	noia estudiant pell morena
+👩🏽🎤	cantant dona pell morena
+👩🏽🎨	artista dona pell morena
+👩🏽🏫	professora pell morena
+👩🏽🏭	operària pell morena
+👩🏽🐰👩🏻	dones que ballen disfressades pell morena i pell molt clara
+👩🏽🐰👩🏼	dones que ballen disfressades pell morena i pell bastant clara
+👩🏽🐰👩🏾	dones que ballen disfressades pell morena i pell fosca
+👩🏽🐰👩🏿	dones que ballen disfressades pell morena i pell molt fosca
+👩🏽💻	tecnòloga pell morena
+👩🏽💼	treballadora d’oficina pell morena
+👩🏽🔧	mecànica pell morena
+👩🏽🔬	científica pell morena
+👩🏽🚀	dona astronauta pell morena
+👩🏽🚒	bombera pell morena
+👩🏽🤝👨🏻	home i dona que s’agafen de la mà pell morena i pell molt clara
+👩🏽🤝👨🏼	home i dona que s’agafen de la mà pell morena i pell bastant clara
+👩🏽🤝👨🏾	home i dona que s’agafen de la mà pell morena i pell fosca
+👩🏽🤝👨🏿	home i dona que s’agafen de la mà pell morena i pell molt fosca
+👩🏽🤝👩🏻	dones que s’agafen de la mà pell morena i pell molt clara
+👩🏽🤝👩🏼	dones que s’agafen de la mà pell morena i pell bastant clara
+👩🏽🤝👩🏾	dones que s’agafen de la mà pell morena i pell fosca
+👩🏽🤝👩🏿	dones que s’agafen de la mà pell morena i pell molt fosca
+👩🏽🦯	dona amb un bastó per a invidents pell morena
+👩🏽🦯➡	dona amb un bastó per a invidents pell morena i que mira a la dreta
+👩🏽🦰	dona pell morena i cabells vermells
+👩🏽🦱	dona pell morena i cabells arrissats
+👩🏽🦲	dona pell morena i calvície
+👩🏽🦳	dona pell morena i cabells blancs
+👩🏽🦼	dona amb una cadira de rodes elèctrica pell morena
+👩🏽🦼➡	dona amb una cadira de rodes elèctrica pell morena i que mira a la dreta
+👩🏽🦽	dona amb una cadira de rodes manual pell morena
+👩🏽🦽➡	dona amb una cadira de rodes manual pell morena i que mira a la dreta
+👩🏽🫯👩🏻	jugadores de lluita pell morena i pell molt clara
+👩🏽🫯👩🏼	jugadores de lluita pell morena i pell bastant clara
+👩🏽🫯👩🏾	jugadores de lluita pell morena i pell fosca
+👩🏽🫯👩🏿	jugadores de lluita pell morena i pell molt fosca
 👩🏾	dona pell fosca
-👩🏾‍✈	dona pilot pell fosca
-👩🏾‍❤‍👨🏻	parella amb un cor dona home pell fosca i pell molt clara
-👩🏾‍❤‍👨🏼	parella amb un cor dona home pell fosca i pell bastant clara
-👩🏾‍❤‍👨🏽	parella amb un cor dona home pell fosca i pell morena
-👩🏾‍❤‍👨🏾	parella amb un cor dona home i pell fosca
-👩🏾‍❤‍👨🏿	parella amb un cor dona home pell fosca i pell molt fosca
-👩🏾‍❤‍👩🏻	parella amb un cor dona dona pell fosca i pell molt clara
-👩🏾‍❤‍👩🏼	parella amb un cor dona dona pell fosca i pell bastant clara
-👩🏾‍❤‍👩🏽	parella amb un cor dona dona pell fosca i pell morena
-👩🏾‍❤‍👩🏾	parella amb un cor dona dona i pell fosca
-👩🏾‍❤‍👩🏿	parella amb un cor dona dona pell fosca i pell molt fosca
-👩🏾‍❤‍💋‍👨🏻	petó dona home pell fosca i pell molt clara
-👩🏾‍❤‍💋‍👨🏼	petó dona home pell fosca i pell bastant clara
-👩🏾‍❤‍💋‍👨🏽	petó dona home pell fosca i pell morena
-👩🏾‍❤‍💋‍👨🏾	petó dona home i pell fosca
-👩🏾‍❤‍💋‍👨🏿	petó dona home pell fosca i pell molt fosca
-👩🏾‍❤‍💋‍👩🏻	petó dona dona pell fosca i pell molt clara
-👩🏾‍❤‍💋‍👩🏼	petó dona dona pell fosca i pell bastant clara
-👩🏾‍❤‍💋‍👩🏽	petó dona dona pell fosca i pell morena
-👩🏾‍❤‍💋‍👩🏾	petó dona dona i pell fosca
-👩🏾‍❤‍💋‍👩🏿	petó dona dona pell fosca i pell molt fosca
-👩🏾‍⚕	dona professional de la salut pell fosca
-👩🏾‍⚖	jutgessa pell fosca
-👩🏾‍🌾	agricultora pell fosca
-👩🏾‍🍳	cuinera pell fosca
-👩🏾‍🍼	dona que alleta un bebè pell fosca
-👩🏾‍🎓	noia estudiant pell fosca
-👩🏾‍🎤	cantant dona pell fosca
-👩🏾‍🎨	artista dona pell fosca
-👩🏾‍🏫	professora pell fosca
-👩🏾‍🏭	operària pell fosca
-👩🏾‍🐰‍👩🏻	dones que ballen disfressades pell fosca i pell molt clara
-👩🏾‍🐰‍👩🏼	dones que ballen disfressades pell fosca i pell bastant clara
-👩🏾‍🐰‍👩🏽	dones que ballen disfressades pell fosca i pell morena
-👩🏾‍🐰‍👩🏿	dones que ballen disfressades pell fosca i pell molt fosca
-👩🏾‍💻	tecnòloga pell fosca
-👩🏾‍💼	treballadora d’oficina pell fosca
-👩🏾‍🔧	mecànica pell fosca
-👩🏾‍🔬	científica pell fosca
-👩🏾‍🚀	dona astronauta pell fosca
-👩🏾‍🚒	bombera pell fosca
-👩🏾‍🤝‍👨🏻	home i dona que s’agafen de la mà pell fosca i pell molt clara
-👩🏾‍🤝‍👨🏼	home i dona que s’agafen de la mà pell fosca i pell bastant clara
-👩🏾‍🤝‍👨🏽	home i dona que s’agafen de la mà pell fosca i pell morena
-👩🏾‍🤝‍👨🏿	home i dona que s’agafen de la mà pell fosca i pell molt fosca
-👩🏾‍🤝‍👩🏻	dones que s’agafen de la mà pell fosca i pell molt clara
-👩🏾‍🤝‍👩🏼	dones que s’agafen de la mà pell fosca i pell bastant clara
-👩🏾‍🤝‍👩🏽	dones que s’agafen de la mà pell fosca i pell morena
-👩🏾‍🤝‍👩🏿	dones que s’agafen de la mà pell fosca i pell molt fosca
-👩🏾‍🦯	dona amb un bastó per a invidents pell fosca
-👩🏾‍🦯‍➡	dona amb un bastó per a invidents pell fosca i que mira a la dreta
-👩🏾‍🦰	dona pell fosca i cabells vermells
-👩🏾‍🦱	dona pell fosca i cabells arrissats
-👩🏾‍🦲	dona pell fosca i calvície
-👩🏾‍🦳	dona pell fosca i cabells blancs
-👩🏾‍🦼	dona amb una cadira de rodes elèctrica pell fosca
-👩🏾‍🦼‍➡	dona amb una cadira de rodes elèctrica pell fosca i que mira a la dreta
-👩🏾‍🦽	dona amb una cadira de rodes manual pell fosca
-👩🏾‍🦽‍➡	dona amb una cadira de rodes manual pell fosca i que mira a la dreta
-👩🏾‍🫯‍👩🏻	jugadores de lluita pell fosca i pell molt clara
-👩🏾‍🫯‍👩🏼	jugadores de lluita pell fosca i pell bastant clara
-👩🏾‍🫯‍👩🏽	jugadores de lluita pell fosca i pell morena
-👩🏾‍🫯‍👩🏿	jugadores de lluita pell fosca i pell molt fosca
+👩🏾✈	dona pilot pell fosca
+👩🏾❤👨🏻	parella amb un cor dona home pell fosca i pell molt clara
+👩🏾❤👨🏼	parella amb un cor dona home pell fosca i pell bastant clara
+👩🏾❤👨🏽	parella amb un cor dona home pell fosca i pell morena
+👩🏾❤👨🏾	parella amb un cor dona home i pell fosca
+👩🏾❤👨🏿	parella amb un cor dona home pell fosca i pell molt fosca
+👩🏾❤👩🏻	parella amb un cor dona dona pell fosca i pell molt clara
+👩🏾❤👩🏼	parella amb un cor dona dona pell fosca i pell bastant clara
+👩🏾❤👩🏽	parella amb un cor dona dona pell fosca i pell morena
+👩🏾❤👩🏾	parella amb un cor dona dona i pell fosca
+👩🏾❤👩🏿	parella amb un cor dona dona pell fosca i pell molt fosca
+👩🏾❤💋👨🏻	petó dona home pell fosca i pell molt clara
+👩🏾❤💋👨🏼	petó dona home pell fosca i pell bastant clara
+👩🏾❤💋👨🏽	petó dona home pell fosca i pell morena
+👩🏾❤💋👨🏾	petó dona home i pell fosca
+👩🏾❤💋👨🏿	petó dona home pell fosca i pell molt fosca
+👩🏾❤💋👩🏻	petó dona dona pell fosca i pell molt clara
+👩🏾❤💋👩🏼	petó dona dona pell fosca i pell bastant clara
+👩🏾❤💋👩🏽	petó dona dona pell fosca i pell morena
+👩🏾❤💋👩🏾	petó dona dona i pell fosca
+👩🏾❤💋👩🏿	petó dona dona pell fosca i pell molt fosca
+👩🏾⚕	dona professional de la salut pell fosca
+👩🏾⚖	jutgessa pell fosca
+👩🏾🌾	agricultora pell fosca
+👩🏾🍳	cuinera pell fosca
+👩🏾🍼	dona que alleta un bebè pell fosca
+👩🏾🎓	noia estudiant pell fosca
+👩🏾🎤	cantant dona pell fosca
+👩🏾🎨	artista dona pell fosca
+👩🏾🏫	professora pell fosca
+👩🏾🏭	operària pell fosca
+👩🏾🐰👩🏻	dones que ballen disfressades pell fosca i pell molt clara
+👩🏾🐰👩🏼	dones que ballen disfressades pell fosca i pell bastant clara
+👩🏾🐰👩🏽	dones que ballen disfressades pell fosca i pell morena
+👩🏾🐰👩🏿	dones que ballen disfressades pell fosca i pell molt fosca
+👩🏾💻	tecnòloga pell fosca
+👩🏾💼	treballadora d’oficina pell fosca
+👩🏾🔧	mecànica pell fosca
+👩🏾🔬	científica pell fosca
+👩🏾🚀	dona astronauta pell fosca
+👩🏾🚒	bombera pell fosca
+👩🏾🤝👨🏻	home i dona que s’agafen de la mà pell fosca i pell molt clara
+👩🏾🤝👨🏼	home i dona que s’agafen de la mà pell fosca i pell bastant clara
+👩🏾🤝👨🏽	home i dona que s’agafen de la mà pell fosca i pell morena
+👩🏾🤝👨🏿	home i dona que s’agafen de la mà pell fosca i pell molt fosca
+👩🏾🤝👩🏻	dones que s’agafen de la mà pell fosca i pell molt clara
+👩🏾🤝👩🏼	dones que s’agafen de la mà pell fosca i pell bastant clara
+👩🏾🤝👩🏽	dones que s’agafen de la mà pell fosca i pell morena
+👩🏾🤝👩🏿	dones que s’agafen de la mà pell fosca i pell molt fosca
+👩🏾🦯	dona amb un bastó per a invidents pell fosca
+👩🏾🦯➡	dona amb un bastó per a invidents pell fosca i que mira a la dreta
+👩🏾🦰	dona pell fosca i cabells vermells
+👩🏾🦱	dona pell fosca i cabells arrissats
+👩🏾🦲	dona pell fosca i calvície
+👩🏾🦳	dona pell fosca i cabells blancs
+👩🏾🦼	dona amb una cadira de rodes elèctrica pell fosca
+👩🏾🦼➡	dona amb una cadira de rodes elèctrica pell fosca i que mira a la dreta
+👩🏾🦽	dona amb una cadira de rodes manual pell fosca
+👩🏾🦽➡	dona amb una cadira de rodes manual pell fosca i que mira a la dreta
+👩🏾🫯👩🏻	jugadores de lluita pell fosca i pell molt clara
+👩🏾🫯👩🏼	jugadores de lluita pell fosca i pell bastant clara
+👩🏾🫯👩🏽	jugadores de lluita pell fosca i pell morena
+👩🏾🫯👩🏿	jugadores de lluita pell fosca i pell molt fosca
 👩🏿	dona pell molt fosca
-👩🏿‍✈	dona pilot pell molt fosca
-👩🏿‍❤‍👨🏻	parella amb un cor dona home pell molt fosca i pell molt clara
-👩🏿‍❤‍👨🏼	parella amb un cor dona home pell molt fosca i pell bastant clara
-👩🏿‍❤‍👨🏽	parella amb un cor dona home pell molt fosca i pell morena
-👩🏿‍❤‍👨🏾	parella amb un cor dona home pell molt fosca i pell fosca
-👩🏿‍❤‍👨🏿	parella amb un cor dona home i pell molt fosca
-👩🏿‍❤‍👩🏻	parella amb un cor dona dona pell molt fosca i pell molt clara
-👩🏿‍❤‍👩🏼	parella amb un cor dona dona pell molt fosca i pell bastant clara
-👩🏿‍❤‍👩🏽	parella amb un cor dona dona pell molt fosca i pell morena
-👩🏿‍❤‍👩🏾	parella amb un cor dona dona pell molt fosca i pell fosca
-👩🏿‍❤‍👩🏿	parella amb un cor dona dona i pell molt fosca
-👩🏿‍❤‍💋‍👨🏻	petó dona home pell molt fosca i pell molt clara
-👩🏿‍❤‍💋‍👨🏼	petó dona home pell molt fosca i pell bastant clara
-👩🏿‍❤‍💋‍👨🏽	petó dona home pell molt fosca i pell morena
-👩🏿‍❤‍💋‍👨🏾	petó dona home pell molt fosca i pell fosca
-👩🏿‍❤‍💋‍👨🏿	petó dona home i pell molt fosca
-👩🏿‍❤‍💋‍👩🏻	petó dona dona pell molt fosca i pell molt clara
-👩🏿‍❤‍💋‍👩🏼	petó dona dona pell molt fosca i pell bastant clara
-👩🏿‍❤‍💋‍👩🏽	petó dona dona pell molt fosca i pell morena
-👩🏿‍❤‍💋‍👩🏾	petó dona dona pell molt fosca i pell fosca
-👩🏿‍❤‍💋‍👩🏿	petó dona dona i pell molt fosca
-👩🏿‍⚕	dona professional de la salut pell molt fosca
-👩🏿‍⚖	jutgessa pell molt fosca
-👩🏿‍🌾	agricultora pell molt fosca
-👩🏿‍🍳	cuinera pell molt fosca
-👩🏿‍🍼	dona que alleta un bebè pell molt fosca
-👩🏿‍🎓	noia estudiant pell molt fosca
-👩🏿‍🎤	cantant dona pell molt fosca
-👩🏿‍🎨	artista dona pell molt fosca
-👩🏿‍🏫	professora pell molt fosca
-👩🏿‍🏭	operària pell molt fosca
-👩🏿‍🐰‍👩🏻	dones que ballen disfressades pell molt fosca i pell molt clara
-👩🏿‍🐰‍👩🏼	dones que ballen disfressades pell molt fosca i pell bastant clara
-👩🏿‍🐰‍👩🏽	dones que ballen disfressades pell molt fosca i pell morena
-👩🏿‍🐰‍👩🏾	dones que ballen disfressades pell molt fosca i pell fosca
-👩🏿‍💻	tecnòloga pell molt fosca
-👩🏿‍💼	treballadora d’oficina pell molt fosca
-👩🏿‍🔧	mecànica pell molt fosca
-👩🏿‍🔬	científica pell molt fosca
-👩🏿‍🚀	dona astronauta pell molt fosca
-👩🏿‍🚒	bombera pell molt fosca
-👩🏿‍🤝‍👨🏻	home i dona que s’agafen de la mà pell molt fosca i pell molt clara
-👩🏿‍🤝‍👨🏼	home i dona que s’agafen de la mà pell molt fosca i pell bastant clara
-👩🏿‍🤝‍👨🏽	home i dona que s’agafen de la mà pell molt fosca i pell morena
-👩🏿‍🤝‍👨🏾	home i dona que s’agafen de la mà pell molt fosca i pell fosca
-👩🏿‍🤝‍👩🏻	dones que s’agafen de la mà pell molt fosca i pell molt clara
-👩🏿‍🤝‍👩🏼	dones que s’agafen de la mà pell molt fosca i pell bastant clara
-👩🏿‍🤝‍👩🏽	dones que s’agafen de la mà pell molt fosca i pell morena
-👩🏿‍🤝‍👩🏾	dones que s’agafen de la mà pell molt fosca i pell fosca
-👩🏿‍🦯	dona amb un bastó per a invidents pell molt fosca
-👩🏿‍🦯‍➡	dona amb un bastó per a invidents pell molt fosca i que mira a la dreta
-👩🏿‍🦰	dona pell molt fosca i cabells vermells
-👩🏿‍🦱	dona pell molt fosca i cabells arrissats
-👩🏿‍🦲	dona pell molt fosca i calvície
-👩🏿‍🦳	dona pell molt fosca i cabells blancs
-👩🏿‍🦼	dona amb una cadira de rodes elèctrica pell molt fosca
-👩🏿‍🦼‍➡	dona amb una cadira de rodes elèctrica pell molt fosca i que mira a la dreta
-👩🏿‍🦽	dona amb una cadira de rodes manual pell molt fosca
-👩🏿‍🦽‍➡	dona amb una cadira de rodes manual pell molt fosca i que mira a la dreta
-👩🏿‍🫯‍👩🏻	jugadores de lluita pell molt fosca i pell molt clara
-👩🏿‍🫯‍👩🏼	jugadores de lluita pell molt fosca i pell bastant clara
-👩🏿‍🫯‍👩🏽	jugadores de lluita pell molt fosca i pell morena
-👩🏿‍🫯‍👩🏾	jugadores de lluita pell molt fosca i pell fosca
-👩‍👦	família dona i noi
-👩‍👦‍👦	família dona noi i noi
-👩‍👧	família dona i noia
-👩‍👧‍👦	família dona noia i noi
-👩‍👧‍👧	família dona noia i noia
-👩‍👩‍👦	família dona dona i noi
-👩‍👩‍👦‍👦	família dona dona noi i noi
-👩‍👩‍👧	família dona dona i noia
-👩‍👩‍👧‍👦	família dona dona noia i noi
-👩‍👩‍👧‍👧	família dona dona noia i noia
-👩‍💻	tecnòloga
-👩‍💼	treballadora d’oficina
-👩‍🔧	mecànica
-👩‍🔬	científica
-👩‍🚀	dona astronauta
-👩‍🚒	bombera
-👩‍🦯	dona amb un bastó per a invidents
-👩‍🦯‍➡	dona amb un bastó per a invidents que mira a la dreta
-👩‍🦰	dona cabells vermells
-👩‍🦱	dona cabells arrissats
-👩‍🦲	dona calvície
-👩‍🦳	dona cabells blancs
-👩‍🦼	dona amb una cadira de rodes elèctrica
-👩‍🦼‍➡	dona amb una cadira de rodes elèctrica que mira a la dreta
-👩‍🦽	dona amb una cadira de rodes manual
-👩‍🦽‍➡	dona amb una cadira de rodes manual que mira a la dreta
+👩🏿✈	dona pilot pell molt fosca
+👩🏿❤👨🏻	parella amb un cor dona home pell molt fosca i pell molt clara
+👩🏿❤👨🏼	parella amb un cor dona home pell molt fosca i pell bastant clara
+👩🏿❤👨🏽	parella amb un cor dona home pell molt fosca i pell morena
+👩🏿❤👨🏾	parella amb un cor dona home pell molt fosca i pell fosca
+👩🏿❤👨🏿	parella amb un cor dona home i pell molt fosca
+👩🏿❤👩🏻	parella amb un cor dona dona pell molt fosca i pell molt clara
+👩🏿❤👩🏼	parella amb un cor dona dona pell molt fosca i pell bastant clara
+👩🏿❤👩🏽	parella amb un cor dona dona pell molt fosca i pell morena
+👩🏿❤👩🏾	parella amb un cor dona dona pell molt fosca i pell fosca
+👩🏿❤👩🏿	parella amb un cor dona dona i pell molt fosca
+👩🏿❤💋👨🏻	petó dona home pell molt fosca i pell molt clara
+👩🏿❤💋👨🏼	petó dona home pell molt fosca i pell bastant clara
+👩🏿❤💋👨🏽	petó dona home pell molt fosca i pell morena
+👩🏿❤💋👨🏾	petó dona home pell molt fosca i pell fosca
+👩🏿❤💋👨🏿	petó dona home i pell molt fosca
+👩🏿❤💋👩🏻	petó dona dona pell molt fosca i pell molt clara
+👩🏿❤💋👩🏼	petó dona dona pell molt fosca i pell bastant clara
+👩🏿❤💋👩🏽	petó dona dona pell molt fosca i pell morena
+👩🏿❤💋👩🏾	petó dona dona pell molt fosca i pell fosca
+👩🏿❤💋👩🏿	petó dona dona i pell molt fosca
+👩🏿⚕	dona professional de la salut pell molt fosca
+👩🏿⚖	jutgessa pell molt fosca
+👩🏿🌾	agricultora pell molt fosca
+👩🏿🍳	cuinera pell molt fosca
+👩🏿🍼	dona que alleta un bebè pell molt fosca
+👩🏿🎓	noia estudiant pell molt fosca
+👩🏿🎤	cantant dona pell molt fosca
+👩🏿🎨	artista dona pell molt fosca
+👩🏿🏫	professora pell molt fosca
+👩🏿🏭	operària pell molt fosca
+👩🏿🐰👩🏻	dones que ballen disfressades pell molt fosca i pell molt clara
+👩🏿🐰👩🏼	dones que ballen disfressades pell molt fosca i pell bastant clara
+👩🏿🐰👩🏽	dones que ballen disfressades pell molt fosca i pell morena
+👩🏿🐰👩🏾	dones que ballen disfressades pell molt fosca i pell fosca
+👩🏿💻	tecnòloga pell molt fosca
+👩🏿💼	treballadora d’oficina pell molt fosca
+👩🏿🔧	mecànica pell molt fosca
+👩🏿🔬	científica pell molt fosca
+👩🏿🚀	dona astronauta pell molt fosca
+👩🏿🚒	bombera pell molt fosca
+👩🏿🤝👨🏻	home i dona que s’agafen de la mà pell molt fosca i pell molt clara
+👩🏿🤝👨🏼	home i dona que s’agafen de la mà pell molt fosca i pell bastant clara
+👩🏿🤝👨🏽	home i dona que s’agafen de la mà pell molt fosca i pell morena
+👩🏿🤝👨🏾	home i dona que s’agafen de la mà pell molt fosca i pell fosca
+👩🏿🤝👩🏻	dones que s’agafen de la mà pell molt fosca i pell molt clara
+👩🏿🤝👩🏼	dones que s’agafen de la mà pell molt fosca i pell bastant clara
+👩🏿🤝👩🏽	dones que s’agafen de la mà pell molt fosca i pell morena
+👩🏿🤝👩🏾	dones que s’agafen de la mà pell molt fosca i pell fosca
+👩🏿🦯	dona amb un bastó per a invidents pell molt fosca
+👩🏿🦯➡	dona amb un bastó per a invidents pell molt fosca i que mira a la dreta
+👩🏿🦰	dona pell molt fosca i cabells vermells
+👩🏿🦱	dona pell molt fosca i cabells arrissats
+👩🏿🦲	dona pell molt fosca i calvície
+👩🏿🦳	dona pell molt fosca i cabells blancs
+👩🏿🦼	dona amb una cadira de rodes elèctrica pell molt fosca
+👩🏿🦼➡	dona amb una cadira de rodes elèctrica pell molt fosca i que mira a la dreta
+👩🏿🦽	dona amb una cadira de rodes manual pell molt fosca
+👩🏿🦽➡	dona amb una cadira de rodes manual pell molt fosca i que mira a la dreta
+👩🏿🫯👩🏻	jugadores de lluita pell molt fosca i pell molt clara
+👩🏿🫯👩🏼	jugadores de lluita pell molt fosca i pell bastant clara
+👩🏿🫯👩🏽	jugadores de lluita pell molt fosca i pell morena
+👩🏿🫯👩🏾	jugadores de lluita pell molt fosca i pell fosca
+👩👦	família dona i noi
+👩👦👦	família dona noi i noi
+👩👧	família dona i noia
+👩👧👦	família dona noia i noi
+👩👧👧	família dona noia i noia
+👩👩👦	família dona dona i noi
+👩👩👦👦	família dona dona noi i noi
+👩👩👧	família dona dona i noia
+👩👩👧👦	família dona dona noia i noi
+👩👩👧👧	família dona dona noia i noia
+👩💻	tecnòloga
+👩💼	treballadora d’oficina
+👩🔧	mecànica
+👩🔬	científica
+👩🚀	dona astronauta
+👩🚒	bombera
+👩🦯	dona amb un bastó per a invidents
+👩🦯➡	dona amb un bastó per a invidents que mira a la dreta
+👩🦰	dona cabells vermells
+👩🦱	dona cabells arrissats
+👩🦲	dona calvície
+👩🦳	dona cabells blancs
+👩🦼	dona amb una cadira de rodes elèctrica
+👩🦼➡	dona amb una cadira de rodes elèctrica que mira a la dreta
+👩🦽	dona amb una cadira de rodes manual
+👩🦽➡	dona amb una cadira de rodes manual que mira a la dreta
 👪	família
 👫	home i dona que s’agafen de la mà
 👫🏻	home i dona que s’agafen de la mà pell molt clara
@@ -2005,77 +2005,77 @@ $textwords
 👭🏾	dones que s’agafen de la mà pell fosca
 👭🏿	dones que s’agafen de la mà pell molt fosca
 👮	agent de policia
-👮‍♀	agent de policia dona
-👮‍♂	agent de policia home
+👮♀	agent de policia dona
+👮♂	agent de policia home
 👮🏻	agent de policia pell molt clara
-👮🏻‍♀	agent de policia dona pell molt clara
-👮🏻‍♂	agent de policia home pell molt clara
+👮🏻♀	agent de policia dona pell molt clara
+👮🏻♂	agent de policia home pell molt clara
 👮🏼	agent de policia pell bastant clara
-👮🏼‍♀	agent de policia dona pell bastant clara
-👮🏼‍♂	agent de policia home pell bastant clara
+👮🏼♀	agent de policia dona pell bastant clara
+👮🏼♂	agent de policia home pell bastant clara
 👮🏽	agent de policia pell morena
-👮🏽‍♀	agent de policia dona pell morena
-👮🏽‍♂	agent de policia home pell morena
+👮🏽♀	agent de policia dona pell morena
+👮🏽♂	agent de policia home pell morena
 👮🏾	agent de policia pell fosca
-👮🏾‍♀	agent de policia dona pell fosca
-👮🏾‍♂	agent de policia home pell fosca
+👮🏾♀	agent de policia dona pell fosca
+👮🏾♂	agent de policia home pell fosca
 👮🏿	agent de policia pell molt fosca
-👮🏿‍♀	agent de policia dona pell molt fosca
-👮🏿‍♂	agent de policia home pell molt fosca
+👮🏿♀	agent de policia dona pell molt fosca
+👮🏿♂	agent de policia home pell molt fosca
 👯	persones que ballen disfressades
-👯‍♀	dones que ballen disfressades
-👯‍♂	homes que ballen disfressats
+👯♀	dones que ballen disfressades
+👯♂	homes que ballen disfressats
 👯🏻	persones que ballen disfressades pell molt clara
-👯🏻‍♀	dones que ballen disfressades pell molt clara
-👯🏻‍♂	homes que ballen disfressats pell molt clara
+👯🏻♀	dones que ballen disfressades pell molt clara
+👯🏻♂	homes que ballen disfressats pell molt clara
 👯🏼	persones que ballen disfressades pell bastant clara
-👯🏼‍♀	dones que ballen disfressades pell bastant clara
-👯🏼‍♂	homes que ballen disfressats pell bastant clara
+👯🏼♀	dones que ballen disfressades pell bastant clara
+👯🏼♂	homes que ballen disfressats pell bastant clara
 👯🏽	persones que ballen disfressades pell morena
-👯🏽‍♀	dones que ballen disfressades pell morena
-👯🏽‍♂	homes que ballen disfressats pell morena
+👯🏽♀	dones que ballen disfressades pell morena
+👯🏽♂	homes que ballen disfressats pell morena
 👯🏾	persones que ballen disfressades pell fosca
-👯🏾‍♀	dones que ballen disfressades pell fosca
-👯🏾‍♂	homes que ballen disfressats pell fosca
+👯🏾♀	dones que ballen disfressades pell fosca
+👯🏾♂	homes que ballen disfressats pell fosca
 👯🏿	persones que ballen disfressades pell molt fosca
-👯🏿‍♀	dones que ballen disfressades pell molt fosca
-👯🏿‍♂	homes que ballen disfressats pell molt fosca
+👯🏿♀	dones que ballen disfressades pell molt fosca
+👯🏿♂	homes que ballen disfressats pell molt fosca
 👰	persona amb vel
-👰‍♀	dona amb vel
-👰‍♂	home amb vel
+👰♀	dona amb vel
+👰♂	home amb vel
 👰🏻	persona amb vel pell molt clara
-👰🏻‍♀	dona amb vel pell molt clara
-👰🏻‍♂	home amb vel pell molt clara
+👰🏻♀	dona amb vel pell molt clara
+👰🏻♂	home amb vel pell molt clara
 👰🏼	persona amb vel pell bastant clara
-👰🏼‍♀	dona amb vel pell bastant clara
-👰🏼‍♂	home amb vel pell bastant clara
+👰🏼♀	dona amb vel pell bastant clara
+👰🏼♂	home amb vel pell bastant clara
 👰🏽	persona amb vel pell morena
-👰🏽‍♀	dona amb vel pell morena
-👰🏽‍♂	home amb vel pell morena
+👰🏽♀	dona amb vel pell morena
+👰🏽♂	home amb vel pell morena
 👰🏾	persona amb vel pell fosca
-👰🏾‍♀	dona amb vel pell fosca
-👰🏾‍♂	home amb vel pell fosca
+👰🏾♀	dona amb vel pell fosca
+👰🏾♂	home amb vel pell fosca
 👰🏿	persona amb vel pell molt fosca
-👰🏿‍♀	dona amb vel pell molt fosca
-👰🏿‍♂	home amb vel pell molt fosca
+👰🏿♀	dona amb vel pell molt fosca
+👰🏿♂	home amb vel pell molt fosca
 👱	persona cabells rossos
-👱‍♀	dona cabell ros
-👱‍♂	home cabell ros
+👱♀	dona cabell ros
+👱♂	home cabell ros
 👱🏻	persona pell molt clara i cabells rossos
-👱🏻‍♀	dona pell molt clara i cabell ros
-👱🏻‍♂	home pell molt clara i cabell ros
+👱🏻♀	dona pell molt clara i cabell ros
+👱🏻♂	home pell molt clara i cabell ros
 👱🏼	persona pell bastant clara i cabells rossos
-👱🏼‍♀	dona pell bastant clara i cabell ros
-👱🏼‍♂	home pell bastant clara i cabell ros
+👱🏼♀	dona pell bastant clara i cabell ros
+👱🏼♂	home pell bastant clara i cabell ros
 👱🏽	persona pell morena i cabells rossos
-👱🏽‍♀	dona pell morena i cabell ros
-👱🏽‍♂	home pell morena i cabell ros
+👱🏽♀	dona pell morena i cabell ros
+👱🏽♂	home pell morena i cabell ros
 👱🏾	persona pell fosca i cabells rossos
-👱🏾‍♀	dona pell fosca i cabell ros
-👱🏾‍♂	home pell fosca i cabell ros
+👱🏾♀	dona pell fosca i cabell ros
+👱🏾♂	home pell fosca i cabell ros
 👱🏿	persona pell molt fosca i cabells rossos
-👱🏿‍♀	dona pell molt fosca i cabell ros
-👱🏿‍♂	home pell molt fosca i cabell ros
+👱🏿♀	dona pell molt fosca i cabell ros
+👱🏿♂	home pell molt fosca i cabell ros
 👲	home amb barret xinès
 👲🏻	home amb barret xinès pell molt clara
 👲🏼	home amb barret xinès pell bastant clara
@@ -2083,23 +2083,23 @@ $textwords
 👲🏾	home amb barret xinès pell fosca
 👲🏿	home amb barret xinès pell molt fosca
 👳	persona amb turbant
-👳‍♀	dona amb turbant
-👳‍♂	home amb turbant
+👳♀	dona amb turbant
+👳♂	home amb turbant
 👳🏻	persona amb turbant pell molt clara
-👳🏻‍♀	dona amb turbant pell molt clara
-👳🏻‍♂	home amb turbant pell molt clara
+👳🏻♀	dona amb turbant pell molt clara
+👳🏻♂	home amb turbant pell molt clara
 👳🏼	persona amb turbant pell bastant clara
-👳🏼‍♀	dona amb turbant pell bastant clara
-👳🏼‍♂	home amb turbant pell bastant clara
+👳🏼♀	dona amb turbant pell bastant clara
+👳🏼♂	home amb turbant pell bastant clara
 👳🏽	persona amb turbant pell morena
-👳🏽‍♀	dona amb turbant pell morena
-👳🏽‍♂	home amb turbant pell morena
+👳🏽♀	dona amb turbant pell morena
+👳🏽♂	home amb turbant pell morena
 👳🏾	persona amb turbant pell fosca
-👳🏾‍♀	dona amb turbant pell fosca
-👳🏾‍♂	home amb turbant pell fosca
+👳🏾♀	dona amb turbant pell fosca
+👳🏾♂	home amb turbant pell fosca
 👳🏿	persona amb turbant pell molt fosca
-👳🏿‍♀	dona amb turbant pell molt fosca
-👳🏿‍♂	home amb turbant pell molt fosca
+👳🏿♀	dona amb turbant pell molt fosca
+👳🏿♂	home amb turbant pell molt fosca
 👴	home gran
 👴🏻	home gran pell molt clara
 👴🏼	home gran pell bastant clara
@@ -2119,23 +2119,23 @@ $textwords
 👶🏾	nadó pell fosca
 👶🏿	nadó pell molt fosca
 👷	treballador de la construcció
-👷‍♀	dona paleta
-👷‍♂	home paleta
+👷♀	dona paleta
+👷♂	home paleta
 👷🏻	treballador de la construcció pell molt clara
-👷🏻‍♀	dona paleta pell molt clara
-👷🏻‍♂	home paleta pell molt clara
+👷🏻♀	dona paleta pell molt clara
+👷🏻♂	home paleta pell molt clara
 👷🏼	treballador de la construcció pell bastant clara
-👷🏼‍♀	dona paleta pell bastant clara
-👷🏼‍♂	home paleta pell bastant clara
+👷🏼♀	dona paleta pell bastant clara
+👷🏼♂	home paleta pell bastant clara
 👷🏽	treballador de la construcció pell morena
-👷🏽‍♀	dona paleta pell morena
-👷🏽‍♂	home paleta pell morena
+👷🏽♀	dona paleta pell morena
+👷🏽♂	home paleta pell morena
 👷🏾	treballador de la construcció pell fosca
-👷🏾‍♀	dona paleta pell fosca
-👷🏾‍♂	home paleta pell fosca
+👷🏾♀	dona paleta pell fosca
+👷🏾♂	home paleta pell fosca
 👷🏿	treballador de la construcció pell molt fosca
-👷🏿‍♀	dona paleta pell molt fosca
-👷🏿‍♂	home paleta pell molt fosca
+👷🏿♀	dona paleta pell molt fosca
+👷🏿♂	home paleta pell molt fosca
 👸	princesa
 👸🏻	princesa pell molt clara
 👸🏼	princesa pell bastant clara
@@ -2156,41 +2156,41 @@ $textwords
 👿	cara enfadada amb banyes
 💀	crani
 💁	persona amb mà inclinada cap amunt
-💁‍♀	dona amb mà inclinada cap amunt
-💁‍♂	home amb mà inclinada cap amunt
+💁♀	dona amb mà inclinada cap amunt
+💁♂	home amb mà inclinada cap amunt
 💁🏻	persona amb mà inclinada cap amunt pell molt clara
-💁🏻‍♀	dona amb mà inclinada cap amunt pell molt clara
-💁🏻‍♂	home amb mà inclinada cap amunt pell molt clara
+💁🏻♀	dona amb mà inclinada cap amunt pell molt clara
+💁🏻♂	home amb mà inclinada cap amunt pell molt clara
 💁🏼	persona amb mà inclinada cap amunt pell bastant clara
-💁🏼‍♀	dona amb mà inclinada cap amunt pell bastant clara
-💁🏼‍♂	home amb mà inclinada cap amunt pell bastant clara
+💁🏼♀	dona amb mà inclinada cap amunt pell bastant clara
+💁🏼♂	home amb mà inclinada cap amunt pell bastant clara
 💁🏽	persona amb mà inclinada cap amunt pell morena
-💁🏽‍♀	dona amb mà inclinada cap amunt pell morena
-💁🏽‍♂	home amb mà inclinada cap amunt pell morena
+💁🏽♀	dona amb mà inclinada cap amunt pell morena
+💁🏽♂	home amb mà inclinada cap amunt pell morena
 💁🏾	persona amb mà inclinada cap amunt pell fosca
-💁🏾‍♀	dona amb mà inclinada cap amunt pell fosca
-💁🏾‍♂	home amb mà inclinada cap amunt pell fosca
+💁🏾♀	dona amb mà inclinada cap amunt pell fosca
+💁🏾♂	home amb mà inclinada cap amunt pell fosca
 💁🏿	persona amb mà inclinada cap amunt pell molt fosca
-💁🏿‍♀	dona amb mà inclinada cap amunt pell molt fosca
-💁🏿‍♂	home amb mà inclinada cap amunt pell molt fosca
+💁🏿♀	dona amb mà inclinada cap amunt pell molt fosca
+💁🏿♂	home amb mà inclinada cap amunt pell molt fosca
 💂	guarda
-💂‍♀	dona guarda
-💂‍♂	home guarda
+💂♀	dona guarda
+💂♂	home guarda
 💂🏻	guarda pell molt clara
-💂🏻‍♀	dona guarda pell molt clara
-💂🏻‍♂	home guarda pell molt clara
+💂🏻♀	dona guarda pell molt clara
+💂🏻♂	home guarda pell molt clara
 💂🏼	guarda pell bastant clara
-💂🏼‍♀	dona guarda pell bastant clara
-💂🏼‍♂	home guarda pell bastant clara
+💂🏼♀	dona guarda pell bastant clara
+💂🏼♂	home guarda pell bastant clara
 💂🏽	guarda pell morena
-💂🏽‍♀	dona guarda pell morena
-💂🏽‍♂	home guarda pell morena
+💂🏽♀	dona guarda pell morena
+💂🏽♂	home guarda pell morena
 💂🏾	guarda pell fosca
-💂🏾‍♀	dona guarda pell fosca
-💂🏾‍♂	home guarda pell fosca
+💂🏾♀	dona guarda pell fosca
+💂🏾♂	home guarda pell fosca
 💂🏿	guarda pell molt fosca
-💂🏿‍♀	dona guarda pell molt fosca
-💂🏿‍♂	home guarda pell molt fosca
+💂🏿♀	dona guarda pell molt fosca
+💂🏿♂	home guarda pell molt fosca
 💃	dona que balla
 💃🏻	dona que balla pell molt clara
 💃🏼	dona que balla pell bastant clara
@@ -2205,41 +2205,41 @@ $textwords
 💅🏾	esmalt d’ungles pell fosca
 💅🏿	esmalt d’ungles pell molt fosca
 💆	persona que rep un massatge al cap
-💆‍♀	dona que rep un massatge al cap
-💆‍♂	home que rep un massatge al cap
+💆♀	dona que rep un massatge al cap
+💆♂	home que rep un massatge al cap
 💆🏻	persona que rep un massatge al cap pell molt clara
-💆🏻‍♀	dona que rep un massatge al cap pell molt clara
-💆🏻‍♂	home que rep un massatge al cap pell molt clara
+💆🏻♀	dona que rep un massatge al cap pell molt clara
+💆🏻♂	home que rep un massatge al cap pell molt clara
 💆🏼	persona que rep un massatge al cap pell bastant clara
-💆🏼‍♀	dona que rep un massatge al cap pell bastant clara
-💆🏼‍♂	home que rep un massatge al cap pell bastant clara
+💆🏼♀	dona que rep un massatge al cap pell bastant clara
+💆🏼♂	home que rep un massatge al cap pell bastant clara
 💆🏽	persona que rep un massatge al cap pell morena
-💆🏽‍♀	dona que rep un massatge al cap pell morena
-💆🏽‍♂	home que rep un massatge al cap pell morena
+💆🏽♀	dona que rep un massatge al cap pell morena
+💆🏽♂	home que rep un massatge al cap pell morena
 💆🏾	persona que rep un massatge al cap pell fosca
-💆🏾‍♀	dona que rep un massatge al cap pell fosca
-💆🏾‍♂	home que rep un massatge al cap pell fosca
+💆🏾♀	dona que rep un massatge al cap pell fosca
+💆🏾♂	home que rep un massatge al cap pell fosca
 💆🏿	persona que rep un massatge al cap pell molt fosca
-💆🏿‍♀	dona que rep un massatge al cap pell molt fosca
-💆🏿‍♂	home que rep un massatge al cap pell molt fosca
+💆🏿♀	dona que rep un massatge al cap pell molt fosca
+💆🏿♂	home que rep un massatge al cap pell molt fosca
 💇	persona que es talla els cabells
-💇‍♀	dona que es talla els cabells
-💇‍♂	home que es talla els cabells
+💇♀	dona que es talla els cabells
+💇♂	home que es talla els cabells
 💇🏻	persona que es talla els cabells pell molt clara
-💇🏻‍♀	dona que es talla els cabells pell molt clara
-💇🏻‍♂	home que es talla els cabells pell molt clara
+💇🏻♀	dona que es talla els cabells pell molt clara
+💇🏻♂	home que es talla els cabells pell molt clara
 💇🏼	persona que es talla els cabells pell bastant clara
-💇🏼‍♀	dona que es talla els cabells pell bastant clara
-💇🏼‍♂	home que es talla els cabells pell bastant clara
+💇🏼♀	dona que es talla els cabells pell bastant clara
+💇🏼♂	home que es talla els cabells pell bastant clara
 💇🏽	persona que es talla els cabells pell morena
-💇🏽‍♀	dona que es talla els cabells pell morena
-💇🏽‍♂	home que es talla els cabells pell morena
+💇🏽♀	dona que es talla els cabells pell morena
+💇🏽♂	home que es talla els cabells pell morena
 💇🏾	persona que es talla els cabells pell fosca
-💇🏾‍♀	dona que es talla els cabells pell fosca
-💇🏾‍♂	home que es talla els cabells pell fosca
+💇🏾♀	dona que es talla els cabells pell fosca
+💇🏾♂	home que es talla els cabells pell fosca
 💇🏿	persona que es talla els cabells pell molt fosca
-💇🏿‍♀	dona que es talla els cabells pell molt fosca
-💇🏿‍♂	home que es talla els cabells pell molt fosca
+💇🏿♀	dona que es talla els cabells pell molt fosca
+💇🏿♂	home que es talla els cabells pell molt fosca
 💈	barberia
 💉	xeringa
 💊	píndola
@@ -2476,23 +2476,23 @@ $textwords
 🕴🏾	home de negocis que levita pell fosca
 🕴🏿	home de negocis que levita pell molt fosca
 🕵	detectiu
-🕵‍♀	detectiu dona
-🕵‍♂	detectiu home
+🕵♀	detectiu dona
+🕵♂	detectiu home
 🕵🏻	detectiu pell molt clara
-🕵🏻‍♀	detectiu dona pell molt clara
-🕵🏻‍♂	detectiu home pell molt clara
+🕵🏻♀	detectiu dona pell molt clara
+🕵🏻♂	detectiu home pell molt clara
 🕵🏼	detectiu pell bastant clara
-🕵🏼‍♀	detectiu dona pell bastant clara
-🕵🏼‍♂	detectiu home pell bastant clara
+🕵🏼♀	detectiu dona pell bastant clara
+🕵🏼♂	detectiu home pell bastant clara
 🕵🏽	detectiu pell morena
-🕵🏽‍♀	detectiu dona pell morena
-🕵🏽‍♂	detectiu home pell morena
+🕵🏽♀	detectiu dona pell morena
+🕵🏽♂	detectiu home pell morena
 🕵🏾	detectiu pell fosca
-🕵🏾‍♀	detectiu dona pell fosca
-🕵🏾‍♂	detectiu home pell fosca
+🕵🏾♀	detectiu dona pell fosca
+🕵🏾♂	detectiu home pell fosca
 🕵🏿	detectiu pell molt fosca
-🕵🏿‍♀	detectiu dona pell molt fosca
-🕵🏿‍♂	detectiu home pell molt fosca
+🕵🏿♀	detectiu dona pell molt fosca
+🕵🏿♂	detectiu home pell molt fosca
 🕶	ulleres de sol
 🕷	aranya
 🕸	teranyina
@@ -2599,7 +2599,7 @@ $textwords
 😬	cara que fa una ganyota amb les dents
 😭	cara que plora desconsoladament
 😮	cara amb la boca oberta
-😮‍💨	cara que exhala
+😮💨	cara que exhala
 😯	cara de sorpresa
 😰	cara amb la boca oberta i suor freda
 😱	cara que crida de por
@@ -2607,9 +2607,9 @@ $textwords
 😳	cara enrojolada
 😴	cara de dormir
 😵	cara marejada
-😵‍💫	cara amb ulls d’espiral
+😵💫	cara amb ulls d’espiral
 😶	cara sense boca
-😶‍🌫	cara entre núvols
+😶🌫	cara entre núvols
 😷	cara amb mascareta
 😸	gat somrient amb els ulls alegres
 😹	gat amb llàgrimes d’alegria
@@ -2622,85 +2622,85 @@ $textwords
 🙀	gat sorprès
 🙁	cara una mica arrufada
 🙂	cara que somriu una mica
-🙂‍↔	cap que tremola horitzontalment
-🙂‍↕	cap que tremola verticalment
+🙂↔	cap que tremola horitzontalment
+🙂↕	cap que tremola verticalment
 🙃	cara de cap per avall
 🙄	cara amb els ulls en blanc
 🙅	gest de negació
-🙅‍♀	dona amb gest de negació
-🙅‍♂	home amb gest de negació
+🙅♀	dona amb gest de negació
+🙅♂	home amb gest de negació
 🙅🏻	gest de negació pell molt clara
-🙅🏻‍♀	dona amb gest de negació pell molt clara
-🙅🏻‍♂	home amb gest de negació pell molt clara
+🙅🏻♀	dona amb gest de negació pell molt clara
+🙅🏻♂	home amb gest de negació pell molt clara
 🙅🏼	gest de negació pell bastant clara
-🙅🏼‍♀	dona amb gest de negació pell bastant clara
-🙅🏼‍♂	home amb gest de negació pell bastant clara
+🙅🏼♀	dona amb gest de negació pell bastant clara
+🙅🏼♂	home amb gest de negació pell bastant clara
 🙅🏽	gest de negació pell morena
-🙅🏽‍♀	dona amb gest de negació pell morena
-🙅🏽‍♂	home amb gest de negació pell morena
+🙅🏽♀	dona amb gest de negació pell morena
+🙅🏽♂	home amb gest de negació pell morena
 🙅🏾	gest de negació pell fosca
-🙅🏾‍♀	dona amb gest de negació pell fosca
-🙅🏾‍♂	home amb gest de negació pell fosca
+🙅🏾♀	dona amb gest de negació pell fosca
+🙅🏾♂	home amb gest de negació pell fosca
 🙅🏿	gest de negació pell molt fosca
-🙅🏿‍♀	dona amb gest de negació pell molt fosca
-🙅🏿‍♂	home amb gest de negació pell molt fosca
+🙅🏿♀	dona amb gest de negació pell molt fosca
+🙅🏿♂	home amb gest de negació pell molt fosca
 🙆	gest d’aprovació
-🙆‍♀	dona amb gest d’aprovació
-🙆‍♂	home amb gest d’aprovació
+🙆♀	dona amb gest d’aprovació
+🙆♂	home amb gest d’aprovació
 🙆🏻	gest d’aprovació pell molt clara
-🙆🏻‍♀	dona amb gest d’aprovació pell molt clara
-🙆🏻‍♂	home amb gest d’aprovació pell molt clara
+🙆🏻♀	dona amb gest d’aprovació pell molt clara
+🙆🏻♂	home amb gest d’aprovació pell molt clara
 🙆🏼	gest d’aprovació pell bastant clara
-🙆🏼‍♀	dona amb gest d’aprovació pell bastant clara
-🙆🏼‍♂	home amb gest d’aprovació pell bastant clara
+🙆🏼♀	dona amb gest d’aprovació pell bastant clara
+🙆🏼♂	home amb gest d’aprovació pell bastant clara
 🙆🏽	gest d’aprovació pell morena
-🙆🏽‍♀	dona amb gest d’aprovació pell morena
-🙆🏽‍♂	home amb gest d’aprovació pell morena
+🙆🏽♀	dona amb gest d’aprovació pell morena
+🙆🏽♂	home amb gest d’aprovació pell morena
 🙆🏾	gest d’aprovació pell fosca
-🙆🏾‍♀	dona amb gest d’aprovació pell fosca
-🙆🏾‍♂	home amb gest d’aprovació pell fosca
+🙆🏾♀	dona amb gest d’aprovació pell fosca
+🙆🏾♂	home amb gest d’aprovació pell fosca
 🙆🏿	gest d’aprovació pell molt fosca
-🙆🏿‍♀	dona amb gest d’aprovació pell molt fosca
-🙆🏿‍♂	home amb gest d’aprovació pell molt fosca
+🙆🏿♀	dona amb gest d’aprovació pell molt fosca
+🙆🏿♂	home amb gest d’aprovació pell molt fosca
 🙇	persona capcota
-🙇‍♀	dona capcota
-🙇‍♂	home capcot
+🙇♀	dona capcota
+🙇♂	home capcot
 🙇🏻	persona capcota pell molt clara
-🙇🏻‍♀	dona capcota pell molt clara
-🙇🏻‍♂	home capcot pell molt clara
+🙇🏻♀	dona capcota pell molt clara
+🙇🏻♂	home capcot pell molt clara
 🙇🏼	persona capcota pell bastant clara
-🙇🏼‍♀	dona capcota pell bastant clara
-🙇🏼‍♂	home capcot pell bastant clara
+🙇🏼♀	dona capcota pell bastant clara
+🙇🏼♂	home capcot pell bastant clara
 🙇🏽	persona capcota pell morena
-🙇🏽‍♀	dona capcota pell morena
-🙇🏽‍♂	home capcot pell morena
+🙇🏽♀	dona capcota pell morena
+🙇🏽♂	home capcot pell morena
 🙇🏾	persona capcota pell fosca
-🙇🏾‍♀	dona capcota pell fosca
-🙇🏾‍♂	home capcot pell fosca
+🙇🏾♀	dona capcota pell fosca
+🙇🏾♂	home capcot pell fosca
 🙇🏿	persona capcota pell molt fosca
-🙇🏿‍♀	dona capcota pell molt fosca
-🙇🏿‍♂	home capcot pell molt fosca
+🙇🏿♀	dona capcota pell molt fosca
+🙇🏿♂	home capcot pell molt fosca
 🙈	mona que no mira
 🙉	mona que no escolta
 🙊	mona que no parla
 🙋	persona amb la mà aixecada
-🙋‍♀	dona amb la mà aixecada
-🙋‍♂	home amb la mà aixecada
+🙋♀	dona amb la mà aixecada
+🙋♂	home amb la mà aixecada
 🙋🏻	persona amb la mà aixecada pell molt clara
-🙋🏻‍♀	dona amb la mà aixecada pell molt clara
-🙋🏻‍♂	home amb la mà aixecada pell molt clara
+🙋🏻♀	dona amb la mà aixecada pell molt clara
+🙋🏻♂	home amb la mà aixecada pell molt clara
 🙋🏼	persona amb la mà aixecada pell bastant clara
-🙋🏼‍♀	dona amb la mà aixecada pell bastant clara
-🙋🏼‍♂	home amb la mà aixecada pell bastant clara
+🙋🏼♀	dona amb la mà aixecada pell bastant clara
+🙋🏼♂	home amb la mà aixecada pell bastant clara
 🙋🏽	persona amb la mà aixecada pell morena
-🙋🏽‍♀	dona amb la mà aixecada pell morena
-🙋🏽‍♂	home amb la mà aixecada pell morena
+🙋🏽♀	dona amb la mà aixecada pell morena
+🙋🏽♂	home amb la mà aixecada pell morena
 🙋🏾	persona amb la mà aixecada pell fosca
-🙋🏾‍♀	dona amb la mà aixecada pell fosca
-🙋🏾‍♂	home amb la mà aixecada pell fosca
+🙋🏾♀	dona amb la mà aixecada pell fosca
+🙋🏾♂	home amb la mà aixecada pell fosca
 🙋🏿	persona amb la mà aixecada pell molt fosca
-🙋🏿‍♀	dona amb la mà aixecada pell molt fosca
-🙋🏿‍♂	home amb la mà aixecada pell molt fosca
+🙋🏿♀	dona amb la mà aixecada pell molt fosca
+🙋🏿♂	home amb la mà aixecada pell molt fosca
 🙌	mans enlaire
 🙌🏻	mans enlaire pell molt clara
 🙌🏼	mans enlaire pell bastant clara
@@ -2708,41 +2708,41 @@ $textwords
 🙌🏾	mans enlaire pell fosca
 🙌🏿	mans enlaire pell molt fosca
 🙍	persona emmurriada
-🙍‍♀	dona emmurriada
-🙍‍♂	home emmurriat
+🙍♀	dona emmurriada
+🙍♂	home emmurriat
 🙍🏻	persona emmurriada pell molt clara
-🙍🏻‍♀	dona emmurriada pell molt clara
-🙍🏻‍♂	home emmurriat pell molt clara
+🙍🏻♀	dona emmurriada pell molt clara
+🙍🏻♂	home emmurriat pell molt clara
 🙍🏼	persona emmurriada pell bastant clara
-🙍🏼‍♀	dona emmurriada pell bastant clara
-🙍🏼‍♂	home emmurriat pell bastant clara
+🙍🏼♀	dona emmurriada pell bastant clara
+🙍🏼♂	home emmurriat pell bastant clara
 🙍🏽	persona emmurriada pell morena
-🙍🏽‍♀	dona emmurriada pell morena
-🙍🏽‍♂	home emmurriat pell morena
+🙍🏽♀	dona emmurriada pell morena
+🙍🏽♂	home emmurriat pell morena
 🙍🏾	persona emmurriada pell fosca
-🙍🏾‍♀	dona emmurriada pell fosca
-🙍🏾‍♂	home emmurriat pell fosca
+🙍🏾♀	dona emmurriada pell fosca
+🙍🏾♂	home emmurriat pell fosca
 🙍🏿	persona emmurriada pell molt fosca
-🙍🏿‍♀	dona emmurriada pell molt fosca
-🙍🏿‍♂	home emmurriat pell molt fosca
+🙍🏿♀	dona emmurriada pell molt fosca
+🙍🏿♂	home emmurriat pell molt fosca
 🙎	persona enutjada
-🙎‍♀	dona enutjada
-🙎‍♂	home enutjat
+🙎♀	dona enutjada
+🙎♂	home enutjat
 🙎🏻	persona enutjada pell molt clara
-🙎🏻‍♀	dona enutjada pell molt clara
-🙎🏻‍♂	home enutjat pell molt clara
+🙎🏻♀	dona enutjada pell molt clara
+🙎🏻♂	home enutjat pell molt clara
 🙎🏼	persona enutjada pell bastant clara
-🙎🏼‍♀	dona enutjada pell bastant clara
-🙎🏼‍♂	home enutjat pell bastant clara
+🙎🏼♀	dona enutjada pell bastant clara
+🙎🏼♂	home enutjat pell bastant clara
 🙎🏽	persona enutjada pell morena
-🙎🏽‍♀	dona enutjada pell morena
-🙎🏽‍♂	home enutjat pell morena
+🙎🏽♀	dona enutjada pell morena
+🙎🏽♂	home enutjat pell morena
 🙎🏾	persona enutjada pell fosca
-🙎🏾‍♀	dona enutjada pell fosca
-🙎🏾‍♂	home enutjat pell fosca
+🙎🏾♀	dona enutjada pell fosca
+🙎🏾♂	home enutjat pell fosca
 🙎🏿	persona enutjada pell molt fosca
-🙎🏿‍♀	dona enutjada pell molt fosca
-🙎🏿‍♂	home enutjat pell molt fosca
+🙎🏿♀	dona enutjada pell molt fosca
+🙎🏿♂	home enutjat pell molt fosca
 🙏	mans ajuntades
 🙏🏻	mans ajuntades pell molt clara
 🙏🏼	mans ajuntades pell bastant clara
@@ -2785,23 +2785,23 @@ $textwords
 🚡	telefèric
 🚢	vaixell
 🚣	persona que rema en una barca
-🚣‍♀	dona que rema en una barca
-🚣‍♂	home que rema en una barca
+🚣♀	dona que rema en una barca
+🚣♂	home que rema en una barca
 🚣🏻	persona que rema en una barca pell molt clara
-🚣🏻‍♀	dona que rema en una barca pell molt clara
-🚣🏻‍♂	home que rema en una barca pell molt clara
+🚣🏻♀	dona que rema en una barca pell molt clara
+🚣🏻♂	home que rema en una barca pell molt clara
 🚣🏼	persona que rema en una barca pell bastant clara
-🚣🏼‍♀	dona que rema en una barca pell bastant clara
-🚣🏼‍♂	home que rema en una barca pell bastant clara
+🚣🏼♀	dona que rema en una barca pell bastant clara
+🚣🏼♂	home que rema en una barca pell bastant clara
 🚣🏽	persona que rema en una barca pell morena
-🚣🏽‍♀	dona que rema en una barca pell morena
-🚣🏽‍♂	home que rema en una barca pell morena
+🚣🏽♀	dona que rema en una barca pell morena
+🚣🏽♂	home que rema en una barca pell morena
 🚣🏾	persona que rema en una barca pell fosca
-🚣🏾‍♀	dona que rema en una barca pell fosca
-🚣🏾‍♂	home que rema en una barca pell fosca
+🚣🏾♀	dona que rema en una barca pell fosca
+🚣🏾♂	home que rema en una barca pell fosca
 🚣🏿	persona que rema en una barca pell molt fosca
-🚣🏿‍♀	dona que rema en una barca pell molt fosca
-🚣🏿‍♂	home que rema en una barca pell molt fosca
+🚣🏿♀	dona que rema en una barca pell molt fosca
+🚣🏿♂	home que rema en una barca pell molt fosca
 🚤	llanxa ràpida
 🚥	semàfor horitzontal
 🚦	semàfor vertical
@@ -2819,77 +2819,77 @@ $textwords
 🚲	bicicleta
 🚳	bicicletes prohibides
 🚴	ciclista
-🚴‍♀	ciclista dona
-🚴‍♂	ciclista home
+🚴♀	ciclista dona
+🚴♂	ciclista home
 🚴🏻	ciclista pell molt clara
-🚴🏻‍♀	ciclista dona pell molt clara
-🚴🏻‍♂	ciclista home pell molt clara
+🚴🏻♀	ciclista dona pell molt clara
+🚴🏻♂	ciclista home pell molt clara
 🚴🏼	ciclista pell bastant clara
-🚴🏼‍♀	ciclista dona pell bastant clara
-🚴🏼‍♂	ciclista home pell bastant clara
+🚴🏼♀	ciclista dona pell bastant clara
+🚴🏼♂	ciclista home pell bastant clara
 🚴🏽	ciclista pell morena
-🚴🏽‍♀	ciclista dona pell morena
-🚴🏽‍♂	ciclista home pell morena
+🚴🏽♀	ciclista dona pell morena
+🚴🏽♂	ciclista home pell morena
 🚴🏾	ciclista pell fosca
-🚴🏾‍♀	ciclista dona pell fosca
-🚴🏾‍♂	ciclista home pell fosca
+🚴🏾♀	ciclista dona pell fosca
+🚴🏾♂	ciclista home pell fosca
 🚴🏿	ciclista pell molt fosca
-🚴🏿‍♀	ciclista dona pell molt fosca
-🚴🏿‍♂	ciclista home pell molt fosca
+🚴🏿♀	ciclista dona pell molt fosca
+🚴🏿♂	ciclista home pell molt fosca
 🚵	ciclista de muntanya
-🚵‍♀	ciclista de muntanya dona
-🚵‍♂	ciclista de muntanya home
+🚵♀	ciclista de muntanya dona
+🚵♂	ciclista de muntanya home
 🚵🏻	ciclista de muntanya pell molt clara
-🚵🏻‍♀	ciclista de muntanya dona pell molt clara
-🚵🏻‍♂	ciclista de muntanya home pell molt clara
+🚵🏻♀	ciclista de muntanya dona pell molt clara
+🚵🏻♂	ciclista de muntanya home pell molt clara
 🚵🏼	ciclista de muntanya pell bastant clara
-🚵🏼‍♀	ciclista de muntanya dona pell bastant clara
-🚵🏼‍♂	ciclista de muntanya home pell bastant clara
+🚵🏼♀	ciclista de muntanya dona pell bastant clara
+🚵🏼♂	ciclista de muntanya home pell bastant clara
 🚵🏽	ciclista de muntanya pell morena
-🚵🏽‍♀	ciclista de muntanya dona pell morena
-🚵🏽‍♂	ciclista de muntanya home pell morena
+🚵🏽♀	ciclista de muntanya dona pell morena
+🚵🏽♂	ciclista de muntanya home pell morena
 🚵🏾	ciclista de muntanya pell fosca
-🚵🏾‍♀	ciclista de muntanya dona pell fosca
-🚵🏾‍♂	ciclista de muntanya home pell fosca
+🚵🏾♀	ciclista de muntanya dona pell fosca
+🚵🏾♂	ciclista de muntanya home pell fosca
 🚵🏿	ciclista de muntanya pell molt fosca
-🚵🏿‍♀	ciclista de muntanya dona pell molt fosca
-🚵🏿‍♂	ciclista de muntanya home pell molt fosca
+🚵🏿♀	ciclista de muntanya dona pell molt fosca
+🚵🏿♂	ciclista de muntanya home pell molt fosca
 🚶	persona que camina
-🚶‍➡	persona que camina que mira a la dreta
-🚶‍♀	dona que camina
-🚶‍♀‍➡	dona que camina que mira a la dreta
-🚶‍♂	home que camina
-🚶‍♂‍➡	home que camina que mira a la dreta
+🚶➡	persona que camina que mira a la dreta
+🚶♀	dona que camina
+🚶♀➡	dona que camina que mira a la dreta
+🚶♂	home que camina
+🚶♂➡	home que camina que mira a la dreta
 🚶🏻	persona que camina pell molt clara
-🚶🏻‍➡	persona que camina pell molt clara i que mira a la dreta
-🚶🏻‍♀	dona que camina pell molt clara
-🚶🏻‍♀‍➡	dona que camina pell molt clara i que mira a la dreta
-🚶🏻‍♂	home que camina pell molt clara
-🚶🏻‍♂‍➡	home que camina pell molt clara i que mira a la dreta
+🚶🏻➡	persona que camina pell molt clara i que mira a la dreta
+🚶🏻♀	dona que camina pell molt clara
+🚶🏻♀➡	dona que camina pell molt clara i que mira a la dreta
+🚶🏻♂	home que camina pell molt clara
+🚶🏻♂➡	home que camina pell molt clara i que mira a la dreta
 🚶🏼	persona que camina pell bastant clara
-🚶🏼‍➡	persona que camina pell bastant clara i que mira a la dreta
-🚶🏼‍♀	dona que camina pell bastant clara
-🚶🏼‍♀‍➡	dona que camina pell bastant clara i que mira a la dreta
-🚶🏼‍♂	home que camina pell bastant clara
-🚶🏼‍♂‍➡	home que camina pell bastant clara i que mira a la dreta
+🚶🏼➡	persona que camina pell bastant clara i que mira a la dreta
+🚶🏼♀	dona que camina pell bastant clara
+🚶🏼♀➡	dona que camina pell bastant clara i que mira a la dreta
+🚶🏼♂	home que camina pell bastant clara
+🚶🏼♂➡	home que camina pell bastant clara i que mira a la dreta
 🚶🏽	persona que camina pell morena
-🚶🏽‍➡	persona que camina pell morena i que mira a la dreta
-🚶🏽‍♀	dona que camina pell morena
-🚶🏽‍♀‍➡	dona que camina pell morena i que mira a la dreta
-🚶🏽‍♂	home que camina pell morena
-🚶🏽‍♂‍➡	home que camina pell morena i que mira a la dreta
+🚶🏽➡	persona que camina pell morena i que mira a la dreta
+🚶🏽♀	dona que camina pell morena
+🚶🏽♀➡	dona que camina pell morena i que mira a la dreta
+🚶🏽♂	home que camina pell morena
+🚶🏽♂➡	home que camina pell morena i que mira a la dreta
 🚶🏾	persona que camina pell fosca
-🚶🏾‍➡	persona que camina pell fosca i que mira a la dreta
-🚶🏾‍♀	dona que camina pell fosca
-🚶🏾‍♀‍➡	dona que camina pell fosca i que mira a la dreta
-🚶🏾‍♂	home que camina pell fosca
-🚶🏾‍♂‍➡	home que camina pell fosca i que mira a la dreta
+🚶🏾➡	persona que camina pell fosca i que mira a la dreta
+🚶🏾♀	dona que camina pell fosca
+🚶🏾♀➡	dona que camina pell fosca i que mira a la dreta
+🚶🏾♂	home que camina pell fosca
+🚶🏾♂➡	home que camina pell fosca i que mira a la dreta
 🚶🏿	persona que camina pell molt fosca
-🚶🏿‍➡	persona que camina pell molt fosca i que mira a la dreta
-🚶🏿‍♀	dona que camina pell molt fosca
-🚶🏿‍♀‍➡	dona que camina pell molt fosca i que mira a la dreta
-🚶🏿‍♂	home que camina pell molt fosca
-🚶🏿‍♂‍➡	home que camina pell molt fosca i que mira a la dreta
+🚶🏿➡	persona que camina pell molt fosca i que mira a la dreta
+🚶🏿♀	dona que camina pell molt fosca
+🚶🏿♀➡	dona que camina pell molt fosca i que mira a la dreta
+🚶🏿♂	home que camina pell molt fosca
+🚶🏿♂➡	home que camina pell molt fosca i que mira a la dreta
 🚷	prohibit el pas als vianants
 🚸	nens que creuen
 🚹	lavabo d’homes
@@ -3042,23 +3042,23 @@ $textwords
 🤤	cara que baveja
 🤥	cara de mentider
 🤦	persona amb la mà a la cara
-🤦‍♀	dona amb la mà a la cara
-🤦‍♂	home amb la mà a la cara
+🤦♀	dona amb la mà a la cara
+🤦♂	home amb la mà a la cara
 🤦🏻	persona amb la mà a la cara pell molt clara
-🤦🏻‍♀	dona amb la mà a la cara pell molt clara
-🤦🏻‍♂	home amb la mà a la cara pell molt clara
+🤦🏻♀	dona amb la mà a la cara pell molt clara
+🤦🏻♂	home amb la mà a la cara pell molt clara
 🤦🏼	persona amb la mà a la cara pell bastant clara
-🤦🏼‍♀	dona amb la mà a la cara pell bastant clara
-🤦🏼‍♂	home amb la mà a la cara pell bastant clara
+🤦🏼♀	dona amb la mà a la cara pell bastant clara
+🤦🏼♂	home amb la mà a la cara pell bastant clara
 🤦🏽	persona amb la mà a la cara pell morena
-🤦🏽‍♀	dona amb la mà a la cara pell morena
-🤦🏽‍♂	home amb la mà a la cara pell morena
+🤦🏽♀	dona amb la mà a la cara pell morena
+🤦🏽♂	home amb la mà a la cara pell morena
 🤦🏾	persona amb la mà a la cara pell fosca
-🤦🏾‍♀	dona amb la mà a la cara pell fosca
-🤦🏾‍♂	home amb la mà a la cara pell fosca
+🤦🏾♀	dona amb la mà a la cara pell fosca
+🤦🏾♂	home amb la mà a la cara pell fosca
 🤦🏿	persona amb la mà a la cara pell molt fosca
-🤦🏿‍♀	dona amb la mà a la cara pell molt fosca
-🤦🏿‍♂	home amb la mà a la cara pell molt fosca
+🤦🏿♀	dona amb la mà a la cara pell molt fosca
+🤦🏿♂	home amb la mà a la cara pell molt fosca
 🤧	cara que esternuda
 🤨	cara amb una cella aixecada
 🤩	cara amb estrelles als ulls
@@ -3099,23 +3099,23 @@ $textwords
 🤴🏾	príncep pell fosca
 🤴🏿	príncep pell molt fosca
 🤵	persona amb esmòquing
-🤵‍♀	dona amb esmòquing
-🤵‍♂	home amb esmòquing
+🤵♀	dona amb esmòquing
+🤵♂	home amb esmòquing
 🤵🏻	persona amb esmòquing pell molt clara
-🤵🏻‍♀	dona amb esmòquing pell molt clara
-🤵🏻‍♂	home amb esmòquing pell molt clara
+🤵🏻♀	dona amb esmòquing pell molt clara
+🤵🏻♂	home amb esmòquing pell molt clara
 🤵🏼	persona amb esmòquing pell bastant clara
-🤵🏼‍♀	dona amb esmòquing pell bastant clara
-🤵🏼‍♂	home amb esmòquing pell bastant clara
+🤵🏼♀	dona amb esmòquing pell bastant clara
+🤵🏼♂	home amb esmòquing pell bastant clara
 🤵🏽	persona amb esmòquing pell morena
-🤵🏽‍♀	dona amb esmòquing pell morena
-🤵🏽‍♂	home amb esmòquing pell morena
+🤵🏽♀	dona amb esmòquing pell morena
+🤵🏽♂	home amb esmòquing pell morena
 🤵🏾	persona amb esmòquing pell fosca
-🤵🏾‍♀	dona amb esmòquing pell fosca
-🤵🏾‍♂	home amb esmòquing pell fosca
+🤵🏾♀	dona amb esmòquing pell fosca
+🤵🏾♂	home amb esmòquing pell fosca
 🤵🏿	persona amb esmòquing pell molt fosca
-🤵🏿‍♀	dona amb esmòquing pell molt fosca
-🤵🏿‍♂	home amb esmòquing pell molt fosca
+🤵🏿♀	dona amb esmòquing pell molt fosca
+🤵🏿♂	home amb esmòquing pell molt fosca
 🤶	mare Noel
 🤶🏻	mare Noel pell molt clara
 🤶🏼	mare Noel pell bastant clara
@@ -3123,114 +3123,114 @@ $textwords
 🤶🏾	mare Noel pell fosca
 🤶🏿	mare Noel pell molt fosca
 🤷	persona que arronsa les espatlles
-🤷‍♀	dona que arronsa les espatlles
-🤷‍♂	home que arronsa les espatlles
+🤷♀	dona que arronsa les espatlles
+🤷♂	home que arronsa les espatlles
 🤷🏻	persona que arronsa les espatlles pell molt clara
-🤷🏻‍♀	dona que arronsa les espatlles pell molt clara
-🤷🏻‍♂	home que arronsa les espatlles pell molt clara
+🤷🏻♀	dona que arronsa les espatlles pell molt clara
+🤷🏻♂	home que arronsa les espatlles pell molt clara
 🤷🏼	persona que arronsa les espatlles pell bastant clara
-🤷🏼‍♀	dona que arronsa les espatlles pell bastant clara
-🤷🏼‍♂	home que arronsa les espatlles pell bastant clara
+🤷🏼♀	dona que arronsa les espatlles pell bastant clara
+🤷🏼♂	home que arronsa les espatlles pell bastant clara
 🤷🏽	persona que arronsa les espatlles pell morena
-🤷🏽‍♀	dona que arronsa les espatlles pell morena
-🤷🏽‍♂	home que arronsa les espatlles pell morena
+🤷🏽♀	dona que arronsa les espatlles pell morena
+🤷🏽♂	home que arronsa les espatlles pell morena
 🤷🏾	persona que arronsa les espatlles pell fosca
-🤷🏾‍♀	dona que arronsa les espatlles pell fosca
-🤷🏾‍♂	home que arronsa les espatlles pell fosca
+🤷🏾♀	dona que arronsa les espatlles pell fosca
+🤷🏾♂	home que arronsa les espatlles pell fosca
 🤷🏿	persona que arronsa les espatlles pell molt fosca
-🤷🏿‍♀	dona que arronsa les espatlles pell molt fosca
-🤷🏿‍♂	home que arronsa les espatlles pell molt fosca
+🤷🏿♀	dona que arronsa les espatlles pell molt fosca
+🤷🏿♂	home que arronsa les espatlles pell molt fosca
 🤸	persona que fa la roda
-🤸‍♀	dona que fa la roda
-🤸‍♂	home que fa la roda
+🤸♀	dona que fa la roda
+🤸♂	home que fa la roda
 🤸🏻	persona que fa la roda pell molt clara
-🤸🏻‍♀	dona que fa la roda pell molt clara
-🤸🏻‍♂	home que fa la roda pell molt clara
+🤸🏻♀	dona que fa la roda pell molt clara
+🤸🏻♂	home que fa la roda pell molt clara
 🤸🏼	persona que fa la roda pell bastant clara
-🤸🏼‍♀	dona que fa la roda pell bastant clara
-🤸🏼‍♂	home que fa la roda pell bastant clara
+🤸🏼♀	dona que fa la roda pell bastant clara
+🤸🏼♂	home que fa la roda pell bastant clara
 🤸🏽	persona que fa la roda pell morena
-🤸🏽‍♀	dona que fa la roda pell morena
-🤸🏽‍♂	home que fa la roda pell morena
+🤸🏽♀	dona que fa la roda pell morena
+🤸🏽♂	home que fa la roda pell morena
 🤸🏾	persona que fa la roda pell fosca
-🤸🏾‍♀	dona que fa la roda pell fosca
-🤸🏾‍♂	home que fa la roda pell fosca
+🤸🏾♀	dona que fa la roda pell fosca
+🤸🏾♂	home que fa la roda pell fosca
 🤸🏿	persona que fa la roda pell molt fosca
-🤸🏿‍♀	dona que fa la roda pell molt fosca
-🤸🏿‍♂	home que fa la roda pell molt fosca
+🤸🏿♀	dona que fa la roda pell molt fosca
+🤸🏿♂	home que fa la roda pell molt fosca
 🤹	persona que fa malabars
-🤹‍♀	malabarista dona
-🤹‍♂	malabarista home
+🤹♀	malabarista dona
+🤹♂	malabarista home
 🤹🏻	persona que fa malabars pell molt clara
-🤹🏻‍♀	malabarista dona pell molt clara
-🤹🏻‍♂	malabarista home pell molt clara
+🤹🏻♀	malabarista dona pell molt clara
+🤹🏻♂	malabarista home pell molt clara
 🤹🏼	persona que fa malabars pell bastant clara
-🤹🏼‍♀	malabarista dona pell bastant clara
-🤹🏼‍♂	malabarista home pell bastant clara
+🤹🏼♀	malabarista dona pell bastant clara
+🤹🏼♂	malabarista home pell bastant clara
 🤹🏽	persona que fa malabars pell morena
-🤹🏽‍♀	malabarista dona pell morena
-🤹🏽‍♂	malabarista home pell morena
+🤹🏽♀	malabarista dona pell morena
+🤹🏽♂	malabarista home pell morena
 🤹🏾	persona que fa malabars pell fosca
-🤹🏾‍♀	malabarista dona pell fosca
-🤹🏾‍♂	malabarista home pell fosca
+🤹🏾♀	malabarista dona pell fosca
+🤹🏾♂	malabarista home pell fosca
 🤹🏿	persona que fa malabars pell molt fosca
-🤹🏿‍♀	malabarista dona pell molt fosca
-🤹🏿‍♂	malabarista home pell molt fosca
+🤹🏿♀	malabarista dona pell molt fosca
+🤹🏿♂	malabarista home pell molt fosca
 🤺	persona que fa esgrima
 🤼	persones que lluiten
-🤼‍♀	jugadores de lluita
-🤼‍♂	jugadors de lluita
+🤼♀	jugadores de lluita
+🤼♂	jugadors de lluita
 🤼🏻	persones que lluiten pell molt clara
-🤼🏻‍♀	jugadores de lluita pell molt clara
-🤼🏻‍♂	jugadors de lluita pell molt clara
+🤼🏻♀	jugadores de lluita pell molt clara
+🤼🏻♂	jugadors de lluita pell molt clara
 🤼🏼	persones que lluiten pell bastant clara
-🤼🏼‍♀	jugadores de lluita pell bastant clara
-🤼🏼‍♂	jugadors de lluita pell bastant clara
+🤼🏼♀	jugadores de lluita pell bastant clara
+🤼🏼♂	jugadors de lluita pell bastant clara
 🤼🏽	persones que lluiten pell morena
-🤼🏽‍♀	jugadores de lluita pell morena
-🤼🏽‍♂	jugadors de lluita pell morena
+🤼🏽♀	jugadores de lluita pell morena
+🤼🏽♂	jugadors de lluita pell morena
 🤼🏾	persones que lluiten pell fosca
-🤼🏾‍♀	jugadores de lluita pell fosca
-🤼🏾‍♂	jugadors de lluita pell fosca
+🤼🏾♀	jugadores de lluita pell fosca
+🤼🏾♂	jugadors de lluita pell fosca
 🤼🏿	persones que lluiten pell molt fosca
-🤼🏿‍♀	jugadores de lluita pell molt fosca
-🤼🏿‍♂	jugadors de lluita pell molt fosca
+🤼🏿♀	jugadores de lluita pell molt fosca
+🤼🏿♂	jugadors de lluita pell molt fosca
 🤽	persona que juga a waterpolo
-🤽‍♀	jugadora de waterpolo
-🤽‍♂	jugador de waterpolo
+🤽♀	jugadora de waterpolo
+🤽♂	jugador de waterpolo
 🤽🏻	persona que juga a waterpolo pell molt clara
-🤽🏻‍♀	jugadora de waterpolo pell molt clara
-🤽🏻‍♂	jugador de waterpolo pell molt clara
+🤽🏻♀	jugadora de waterpolo pell molt clara
+🤽🏻♂	jugador de waterpolo pell molt clara
 🤽🏼	persona que juga a waterpolo pell bastant clara
-🤽🏼‍♀	jugadora de waterpolo pell bastant clara
-🤽🏼‍♂	jugador de waterpolo pell bastant clara
+🤽🏼♀	jugadora de waterpolo pell bastant clara
+🤽🏼♂	jugador de waterpolo pell bastant clara
 🤽🏽	persona que juga a waterpolo pell morena
-🤽🏽‍♀	jugadora de waterpolo pell morena
-🤽🏽‍♂	jugador de waterpolo pell morena
+🤽🏽♀	jugadora de waterpolo pell morena
+🤽🏽♂	jugador de waterpolo pell morena
 🤽🏾	persona que juga a waterpolo pell fosca
-🤽🏾‍♀	jugadora de waterpolo pell fosca
-🤽🏾‍♂	jugador de waterpolo pell fosca
+🤽🏾♀	jugadora de waterpolo pell fosca
+🤽🏾♂	jugador de waterpolo pell fosca
 🤽🏿	persona que juga a waterpolo pell molt fosca
-🤽🏿‍♀	jugadora de waterpolo pell molt fosca
-🤽🏿‍♂	jugador de waterpolo pell molt fosca
+🤽🏿♀	jugadora de waterpolo pell molt fosca
+🤽🏿♂	jugador de waterpolo pell molt fosca
 🤾	persona que juga a handbol
-🤾‍♀	jugadora d’handbol
-🤾‍♂	jugador d’handbol
+🤾♀	jugadora d’handbol
+🤾♂	jugador d’handbol
 🤾🏻	persona que juga a handbol pell molt clara
-🤾🏻‍♀	jugadora d’handbol pell molt clara
-🤾🏻‍♂	jugador d’handbol pell molt clara
+🤾🏻♀	jugadora d’handbol pell molt clara
+🤾🏻♂	jugador d’handbol pell molt clara
 🤾🏼	persona que juga a handbol pell bastant clara
-🤾🏼‍♀	jugadora d’handbol pell bastant clara
-🤾🏼‍♂	jugador d’handbol pell bastant clara
+🤾🏼♀	jugadora d’handbol pell bastant clara
+🤾🏼♂	jugador d’handbol pell bastant clara
 🤾🏽	persona que juga a handbol pell morena
-🤾🏽‍♀	jugadora d’handbol pell morena
-🤾🏽‍♂	jugador d’handbol pell morena
+🤾🏽♀	jugadora d’handbol pell morena
+🤾🏽♂	jugador d’handbol pell morena
 🤾🏾	persona que juga a handbol pell fosca
-🤾🏾‍♀	jugadora d’handbol pell fosca
-🤾🏾‍♂	jugador d’handbol pell fosca
+🤾🏾♀	jugadora d’handbol pell fosca
+🤾🏾♂	jugador d’handbol pell fosca
 🤾🏿	persona que juga a handbol pell molt fosca
-🤾🏿‍♀	jugadora d’handbol pell molt fosca
-🤾🏿‍♂	jugador d’handbol pell molt fosca
+🤾🏿♀	jugadora d’handbol pell molt fosca
+🤾🏿♂	jugador d’handbol pell molt fosca
 🤿	ulleres de busseig
 🥀	rosa pansida
 🥁	tambor
@@ -3367,41 +3367,41 @@ $textwords
 🦶🏿	peu pell molt fosca
 🦷	dent
 🦸	superheroi
-🦸‍♀	dona superheroïna
-🦸‍♂	home superheroi
+🦸♀	dona superheroïna
+🦸♂	home superheroi
 🦸🏻	superheroi pell molt clara
-🦸🏻‍♀	dona superheroïna pell molt clara
-🦸🏻‍♂	home superheroi pell molt clara
+🦸🏻♀	dona superheroïna pell molt clara
+🦸🏻♂	home superheroi pell molt clara
 🦸🏼	superheroi pell bastant clara
-🦸🏼‍♀	dona superheroïna pell bastant clara
-🦸🏼‍♂	home superheroi pell bastant clara
+🦸🏼♀	dona superheroïna pell bastant clara
+🦸🏼♂	home superheroi pell bastant clara
 🦸🏽	superheroi pell morena
-🦸🏽‍♀	dona superheroïna pell morena
-🦸🏽‍♂	home superheroi pell morena
+🦸🏽♀	dona superheroïna pell morena
+🦸🏽♂	home superheroi pell morena
 🦸🏾	superheroi pell fosca
-🦸🏾‍♀	dona superheroïna pell fosca
-🦸🏾‍♂	home superheroi pell fosca
+🦸🏾♀	dona superheroïna pell fosca
+🦸🏾♂	home superheroi pell fosca
 🦸🏿	superheroi pell molt fosca
-🦸🏿‍♀	dona superheroïna pell molt fosca
-🦸🏿‍♂	home superheroi pell molt fosca
+🦸🏿♀	dona superheroïna pell molt fosca
+🦸🏿♂	home superheroi pell molt fosca
 🦹	superdolent
-🦹‍♀	dona superdolenta
-🦹‍♂	home superdolent
+🦹♀	dona superdolenta
+🦹♂	home superdolent
 🦹🏻	superdolent pell molt clara
-🦹🏻‍♀	dona superdolenta pell molt clara
-🦹🏻‍♂	home superdolent pell molt clara
+🦹🏻♀	dona superdolenta pell molt clara
+🦹🏻♂	home superdolent pell molt clara
 🦹🏼	superdolent pell bastant clara
-🦹🏼‍♀	dona superdolenta pell bastant clara
-🦹🏼‍♂	home superdolent pell bastant clara
+🦹🏼♀	dona superdolenta pell bastant clara
+🦹🏼♂	home superdolent pell bastant clara
 🦹🏽	superdolent pell morena
-🦹🏽‍♀	dona superdolenta pell morena
-🦹🏽‍♂	home superdolent pell morena
+🦹🏽♀	dona superdolenta pell morena
+🦹🏽♂	home superdolent pell morena
 🦹🏾	superdolent pell fosca
-🦹🏾‍♀	dona superdolenta pell fosca
-🦹🏾‍♂	home superdolent pell fosca
+🦹🏾♀	dona superdolenta pell fosca
+🦹🏾♂	home superdolent pell fosca
 🦹🏿	superdolent pell molt fosca
-🦹🏿‍♀	dona superdolenta pell molt fosca
-🦹🏿‍♂	home superdolent pell molt fosca
+🦹🏿♀	dona superdolenta pell molt fosca
+🦹🏿♂	home superdolent pell molt fosca
 🦺	armilla salvavides
 🦻	orella amb audiòfon
 🦻🏻	orella amb audiòfon pell molt clara
@@ -3427,368 +3427,368 @@ $textwords
 🧋	te amb bombolles
 🧌	trol
 🧍	persona dreta
-🧍‍♀	dona dreta
-🧍‍♂	home dret
+🧍♀	dona dreta
+🧍♂	home dret
 🧍🏻	persona dreta pell molt clara
-🧍🏻‍♀	dona dreta pell molt clara
-🧍🏻‍♂	home dret pell molt clara
+🧍🏻♀	dona dreta pell molt clara
+🧍🏻♂	home dret pell molt clara
 🧍🏼	persona dreta pell bastant clara
-🧍🏼‍♀	dona dreta pell bastant clara
-🧍🏼‍♂	home dret pell bastant clara
+🧍🏼♀	dona dreta pell bastant clara
+🧍🏼♂	home dret pell bastant clara
 🧍🏽	persona dreta pell morena
-🧍🏽‍♀	dona dreta pell morena
-🧍🏽‍♂	home dret pell morena
+🧍🏽♀	dona dreta pell morena
+🧍🏽♂	home dret pell morena
 🧍🏾	persona dreta pell fosca
-🧍🏾‍♀	dona dreta pell fosca
-🧍🏾‍♂	home dret pell fosca
+🧍🏾♀	dona dreta pell fosca
+🧍🏾♂	home dret pell fosca
 🧍🏿	persona dreta pell molt fosca
-🧍🏿‍♀	dona dreta pell molt fosca
-🧍🏿‍♂	home dret pell molt fosca
+🧍🏿♀	dona dreta pell molt fosca
+🧍🏿♂	home dret pell molt fosca
 🧎	persona agenollada
-🧎‍➡	persona agenollada que mira a la dreta
-🧎‍♀	dona agenollada
-🧎‍♀‍➡	dona agenollada que mira a la dreta
-🧎‍♂	home agenollat
-🧎‍♂‍➡	home agenollat que mira a la dreta
+🧎➡	persona agenollada que mira a la dreta
+🧎♀	dona agenollada
+🧎♀➡	dona agenollada que mira a la dreta
+🧎♂	home agenollat
+🧎♂➡	home agenollat que mira a la dreta
 🧎🏻	persona agenollada pell molt clara
-🧎🏻‍➡	persona agenollada pell molt clara i que mira a la dreta
-🧎🏻‍♀	dona agenollada pell molt clara
-🧎🏻‍♀‍➡	dona agenollada pell molt clara i que mira a la dreta
-🧎🏻‍♂	home agenollat pell molt clara
-🧎🏻‍♂‍➡	home agenollat pell molt clara i que mira a la dreta
+🧎🏻➡	persona agenollada pell molt clara i que mira a la dreta
+🧎🏻♀	dona agenollada pell molt clara
+🧎🏻♀➡	dona agenollada pell molt clara i que mira a la dreta
+🧎🏻♂	home agenollat pell molt clara
+🧎🏻♂➡	home agenollat pell molt clara i que mira a la dreta
 🧎🏼	persona agenollada pell bastant clara
-🧎🏼‍➡	persona agenollada pell bastant clara i que mira a la dreta
-🧎🏼‍♀	dona agenollada pell bastant clara
-🧎🏼‍♀‍➡	dona agenollada pell bastant clara i que mira a la dreta
-🧎🏼‍♂	home agenollat pell bastant clara
-🧎🏼‍♂‍➡	home agenollat pell bastant clara i que mira a la dreta
+🧎🏼➡	persona agenollada pell bastant clara i que mira a la dreta
+🧎🏼♀	dona agenollada pell bastant clara
+🧎🏼♀➡	dona agenollada pell bastant clara i que mira a la dreta
+🧎🏼♂	home agenollat pell bastant clara
+🧎🏼♂➡	home agenollat pell bastant clara i que mira a la dreta
 🧎🏽	persona agenollada pell morena
-🧎🏽‍➡	persona agenollada pell morena i que mira a la dreta
-🧎🏽‍♀	dona agenollada pell morena
-🧎🏽‍♀‍➡	dona agenollada pell morena i que mira a la dreta
-🧎🏽‍♂	home agenollat pell morena
-🧎🏽‍♂‍➡	home agenollat pell morena i que mira a la dreta
+🧎🏽➡	persona agenollada pell morena i que mira a la dreta
+🧎🏽♀	dona agenollada pell morena
+🧎🏽♀➡	dona agenollada pell morena i que mira a la dreta
+🧎🏽♂	home agenollat pell morena
+🧎🏽♂➡	home agenollat pell morena i que mira a la dreta
 🧎🏾	persona agenollada pell fosca
-🧎🏾‍➡	persona agenollada pell fosca i que mira a la dreta
-🧎🏾‍♀	dona agenollada pell fosca
-🧎🏾‍♀‍➡	dona agenollada pell fosca i que mira a la dreta
-🧎🏾‍♂	home agenollat pell fosca
-🧎🏾‍♂‍➡	home agenollat pell fosca i que mira a la dreta
+🧎🏾➡	persona agenollada pell fosca i que mira a la dreta
+🧎🏾♀	dona agenollada pell fosca
+🧎🏾♀➡	dona agenollada pell fosca i que mira a la dreta
+🧎🏾♂	home agenollat pell fosca
+🧎🏾♂➡	home agenollat pell fosca i que mira a la dreta
 🧎🏿	persona agenollada pell molt fosca
-🧎🏿‍➡	persona agenollada pell molt fosca i que mira a la dreta
-🧎🏿‍♀	dona agenollada pell molt fosca
-🧎🏿‍♀‍➡	dona agenollada pell molt fosca i que mira a la dreta
-🧎🏿‍♂	home agenollat pell molt fosca
-🧎🏿‍♂‍➡	home agenollat pell molt fosca i que mira a la dreta
+🧎🏿➡	persona agenollada pell molt fosca i que mira a la dreta
+🧎🏿♀	dona agenollada pell molt fosca
+🧎🏿♀➡	dona agenollada pell molt fosca i que mira a la dreta
+🧎🏿♂	home agenollat pell molt fosca
+🧎🏿♂➡	home agenollat pell molt fosca i que mira a la dreta
 🧏	persona sorda
-🧏‍♀	dona sorda
-🧏‍♂	home sord
+🧏♀	dona sorda
+🧏♂	home sord
 🧏🏻	persona sorda pell molt clara
-🧏🏻‍♀	dona sorda pell molt clara
-🧏🏻‍♂	home sord pell molt clara
+🧏🏻♀	dona sorda pell molt clara
+🧏🏻♂	home sord pell molt clara
 🧏🏼	persona sorda pell bastant clara
-🧏🏼‍♀	dona sorda pell bastant clara
-🧏🏼‍♂	home sord pell bastant clara
+🧏🏼♀	dona sorda pell bastant clara
+🧏🏼♂	home sord pell bastant clara
 🧏🏽	persona sorda pell morena
-🧏🏽‍♀	dona sorda pell morena
-🧏🏽‍♂	home sord pell morena
+🧏🏽♀	dona sorda pell morena
+🧏🏽♂	home sord pell morena
 🧏🏾	persona sorda pell fosca
-🧏🏾‍♀	dona sorda pell fosca
-🧏🏾‍♂	home sord pell fosca
+🧏🏾♀	dona sorda pell fosca
+🧏🏾♂	home sord pell fosca
 🧏🏿	persona sorda pell molt fosca
-🧏🏿‍♀	dona sorda pell molt fosca
-🧏🏿‍♂	home sord pell molt fosca
+🧏🏿♀	dona sorda pell molt fosca
+🧏🏿♂	home sord pell molt fosca
 🧐	cara amb monocle
 🧑	persona
-🧑‍✈	pilot
-🧑‍⚕	professional de la salut
-🧑‍⚖	jutge
-🧑‍🌾	agricultor
-🧑‍🍳	cuiner
-🧑‍🍼	persona que alleta un bebè
-🧑‍🎄	Noel
-🧑‍🎓	estudiant
-🧑‍🎤	cantant
-🧑‍🎨	artista
-🧑‍🏫	professor
-🧑‍🏭	operari
+🧑✈	pilot
+🧑⚕	professional de la salut
+🧑⚖	jutge
+🧑🌾	agricultor
+🧑🍳	cuiner
+🧑🍼	persona que alleta un bebè
+🧑🎄	Noel
+🧑🎓	estudiant
+🧑🎤	cantant
+🧑🎨	artista
+🧑🏫	professor
+🧑🏭	operari
 🧑🏻	persona pell molt clara
-🧑🏻‍✈	pilot pell molt clara
-🧑🏻‍❤‍💋‍🧑🏼	petó persona persona pell molt clara i pell bastant clara
-🧑🏻‍❤‍💋‍🧑🏽	petó persona persona pell molt clara i pell morena
-🧑🏻‍❤‍💋‍🧑🏾	petó persona persona pell molt clara i pell fosca
-🧑🏻‍❤‍💋‍🧑🏿	petó persona persona pell molt clara i pell molt fosca
-🧑🏻‍❤‍🧑🏼	parella amb un cor persona persona pell molt clara i pell bastant clara
-🧑🏻‍❤‍🧑🏽	parella amb un cor persona persona pell molt clara i pell morena
-🧑🏻‍❤‍🧑🏾	parella amb un cor persona persona pell molt clara i pell fosca
-🧑🏻‍❤‍🧑🏿	parella amb un cor persona persona pell molt clara i pell molt fosca
-🧑🏻‍⚕	professional de la salut pell molt clara
-🧑🏻‍⚖	jutge pell molt clara
-🧑🏻‍🌾	agricultor pell molt clara
-🧑🏻‍🍳	cuiner pell molt clara
-🧑🏻‍🍼	persona que alleta un bebè pell molt clara
-🧑🏻‍🎄	Noel pell molt clara
-🧑🏻‍🎓	estudiant pell molt clara
-🧑🏻‍🎤	cantant pell molt clara
-🧑🏻‍🎨	artista pell molt clara
-🧑🏻‍🏫	professor pell molt clara
-🧑🏻‍🏭	operari pell molt clara
-🧑🏻‍🐰‍🧑🏼	persones que ballen disfressades pell molt clara i pell bastant clara
-🧑🏻‍🐰‍🧑🏽	persones que ballen disfressades pell molt clara i pell morena
-🧑🏻‍🐰‍🧑🏾	persones que ballen disfressades pell molt clara i pell fosca
-🧑🏻‍🐰‍🧑🏿	persones que ballen disfressades pell molt clara i pell molt fosca
-🧑🏻‍💻	tecnòleg pell molt clara
-🧑🏻‍💼	treballador d’oficina pell molt clara
-🧑🏻‍🔧	mecànic pell molt clara
-🧑🏻‍🔬	científic pell molt clara
-🧑🏻‍🚀	astronauta pell molt clara
-🧑🏻‍🚒	bomber pell molt clara
-🧑🏻‍🤝‍🧑🏻	persones que s’agafen de la mà pell molt clara
-🧑🏻‍🤝‍🧑🏼	persones que s’agafen de la mà pell molt clara i pell bastant clara
-🧑🏻‍🤝‍🧑🏽	persones que s’agafen de la mà pell molt clara i pell morena
-🧑🏻‍🤝‍🧑🏾	persones que s’agafen de la mà pell molt clara i pell fosca
-🧑🏻‍🤝‍🧑🏿	persones que s’agafen de la mà pell molt clara i pell molt fosca
-🧑🏻‍🦯	persona amb un bastó per a invidents pell molt clara
-🧑🏻‍🦯‍➡	persona amb un bastó per a invidents pell molt clara i que mira a la dreta
-🧑🏻‍🦰	persona pell molt clara i cabells vermells
-🧑🏻‍🦱	persona pell molt clara i cabells arrissats
-🧑🏻‍🦲	persona pell molt clara i calvície
-🧑🏻‍🦳	persona pell molt clara i cabells blancs
-🧑🏻‍🦼	persona amb una cadira de rodes elèctrica pell molt clara
-🧑🏻‍🦼‍➡	persona amb una cadira de rodes elèctrica pell molt clara i que mira a la dreta
-🧑🏻‍🦽	persona amb una cadira de rodes manual pell molt clara
-🧑🏻‍🦽‍➡	persona amb una cadira de rodes manual pell molt clara i que mira a la dreta
-🧑🏻‍🩰	ballarí de ballet pell molt clara
-🧑🏻‍🫯‍🧑🏼	persones que lluiten pell molt clara i pell bastant clara
-🧑🏻‍🫯‍🧑🏽	persones que lluiten pell molt clara i pell morena
-🧑🏻‍🫯‍🧑🏾	persones que lluiten pell molt clara i pell fosca
-🧑🏻‍🫯‍🧑🏿	persones que lluiten pell molt clara i pell molt fosca
+🧑🏻✈	pilot pell molt clara
+🧑🏻❤💋🧑🏼	petó persona persona pell molt clara i pell bastant clara
+🧑🏻❤💋🧑🏽	petó persona persona pell molt clara i pell morena
+🧑🏻❤💋🧑🏾	petó persona persona pell molt clara i pell fosca
+🧑🏻❤💋🧑🏿	petó persona persona pell molt clara i pell molt fosca
+🧑🏻❤🧑🏼	parella amb un cor persona persona pell molt clara i pell bastant clara
+🧑🏻❤🧑🏽	parella amb un cor persona persona pell molt clara i pell morena
+🧑🏻❤🧑🏾	parella amb un cor persona persona pell molt clara i pell fosca
+🧑🏻❤🧑🏿	parella amb un cor persona persona pell molt clara i pell molt fosca
+🧑🏻⚕	professional de la salut pell molt clara
+🧑🏻⚖	jutge pell molt clara
+🧑🏻🌾	agricultor pell molt clara
+🧑🏻🍳	cuiner pell molt clara
+🧑🏻🍼	persona que alleta un bebè pell molt clara
+🧑🏻🎄	Noel pell molt clara
+🧑🏻🎓	estudiant pell molt clara
+🧑🏻🎤	cantant pell molt clara
+🧑🏻🎨	artista pell molt clara
+🧑🏻🏫	professor pell molt clara
+🧑🏻🏭	operari pell molt clara
+🧑🏻🐰🧑🏼	persones que ballen disfressades pell molt clara i pell bastant clara
+🧑🏻🐰🧑🏽	persones que ballen disfressades pell molt clara i pell morena
+🧑🏻🐰🧑🏾	persones que ballen disfressades pell molt clara i pell fosca
+🧑🏻🐰🧑🏿	persones que ballen disfressades pell molt clara i pell molt fosca
+🧑🏻💻	tecnòleg pell molt clara
+🧑🏻💼	treballador d’oficina pell molt clara
+🧑🏻🔧	mecànic pell molt clara
+🧑🏻🔬	científic pell molt clara
+🧑🏻🚀	astronauta pell molt clara
+🧑🏻🚒	bomber pell molt clara
+🧑🏻🤝🧑🏻	persones que s’agafen de la mà pell molt clara
+🧑🏻🤝🧑🏼	persones que s’agafen de la mà pell molt clara i pell bastant clara
+🧑🏻🤝🧑🏽	persones que s’agafen de la mà pell molt clara i pell morena
+🧑🏻🤝🧑🏾	persones que s’agafen de la mà pell molt clara i pell fosca
+🧑🏻🤝🧑🏿	persones que s’agafen de la mà pell molt clara i pell molt fosca
+🧑🏻🦯	persona amb un bastó per a invidents pell molt clara
+🧑🏻🦯➡	persona amb un bastó per a invidents pell molt clara i que mira a la dreta
+🧑🏻🦰	persona pell molt clara i cabells vermells
+🧑🏻🦱	persona pell molt clara i cabells arrissats
+🧑🏻🦲	persona pell molt clara i calvície
+🧑🏻🦳	persona pell molt clara i cabells blancs
+🧑🏻🦼	persona amb una cadira de rodes elèctrica pell molt clara
+🧑🏻🦼➡	persona amb una cadira de rodes elèctrica pell molt clara i que mira a la dreta
+🧑🏻🦽	persona amb una cadira de rodes manual pell molt clara
+🧑🏻🦽➡	persona amb una cadira de rodes manual pell molt clara i que mira a la dreta
+🧑🏻🩰	ballarí de ballet pell molt clara
+🧑🏻🫯🧑🏼	persones que lluiten pell molt clara i pell bastant clara
+🧑🏻🫯🧑🏽	persones que lluiten pell molt clara i pell morena
+🧑🏻🫯🧑🏾	persones que lluiten pell molt clara i pell fosca
+🧑🏻🫯🧑🏿	persones que lluiten pell molt clara i pell molt fosca
 🧑🏼	persona pell bastant clara
-🧑🏼‍✈	pilot pell bastant clara
-🧑🏼‍❤‍💋‍🧑🏻	petó persona persona pell bastant clara i pell molt clara
-🧑🏼‍❤‍💋‍🧑🏽	petó persona persona pell bastant clara i pell morena
-🧑🏼‍❤‍💋‍🧑🏾	petó persona persona pell bastant clara i pell fosca
-🧑🏼‍❤‍💋‍🧑🏿	petó persona persona pell bastant clara i pell molt fosca
-🧑🏼‍❤‍🧑🏻	parella amb un cor persona persona pell bastant clara i pell molt clara
-🧑🏼‍❤‍🧑🏽	parella amb un cor persona persona pell bastant clara i pell morena
-🧑🏼‍❤‍🧑🏾	parella amb un cor persona persona pell bastant clara i pell fosca
-🧑🏼‍❤‍🧑🏿	parella amb un cor persona persona pell bastant clara i pell molt fosca
-🧑🏼‍⚕	professional de la salut pell bastant clara
-🧑🏼‍⚖	jutge pell bastant clara
-🧑🏼‍🌾	agricultor pell bastant clara
-🧑🏼‍🍳	cuiner pell bastant clara
-🧑🏼‍🍼	persona que alleta un bebè pell bastant clara
-🧑🏼‍🎄	Noel pell bastant clara
-🧑🏼‍🎓	estudiant pell bastant clara
-🧑🏼‍🎤	cantant pell bastant clara
-🧑🏼‍🎨	artista pell bastant clara
-🧑🏼‍🏫	professor pell bastant clara
-🧑🏼‍🏭	operari pell bastant clara
-🧑🏼‍🐰‍🧑🏻	persones que ballen disfressades pell bastant clara i pell molt clara
-🧑🏼‍🐰‍🧑🏽	persones que ballen disfressades pell bastant clara i pell morena
-🧑🏼‍🐰‍🧑🏾	persones que ballen disfressades pell bastant clara i pell fosca
-🧑🏼‍🐰‍🧑🏿	persones que ballen disfressades pell bastant clara i pell molt fosca
-🧑🏼‍💻	tecnòleg pell bastant clara
-🧑🏼‍💼	treballador d’oficina pell bastant clara
-🧑🏼‍🔧	mecànic pell bastant clara
-🧑🏼‍🔬	científic pell bastant clara
-🧑🏼‍🚀	astronauta pell bastant clara
-🧑🏼‍🚒	bomber pell bastant clara
-🧑🏼‍🤝‍🧑🏻	persones que s’agafen de la mà pell bastant clara i pell molt clara
-🧑🏼‍🤝‍🧑🏼	persones que s’agafen de la mà pell bastant clara
-🧑🏼‍🤝‍🧑🏽	persones que s’agafen de la mà pell bastant clara i pell morena
-🧑🏼‍🤝‍🧑🏾	persones que s’agafen de la mà pell bastant clara i pell fosca
-🧑🏼‍🤝‍🧑🏿	persones que s’agafen de la mà pell bastant clara i pell molt fosca
-🧑🏼‍🦯	persona amb un bastó per a invidents pell bastant clara
-🧑🏼‍🦯‍➡	persona amb un bastó per a invidents pell bastant clara i que mira a la dreta
-🧑🏼‍🦰	persona pell bastant clara i cabells vermells
-🧑🏼‍🦱	persona pell bastant clara i cabells arrissats
-🧑🏼‍🦲	persona pell bastant clara i calvície
-🧑🏼‍🦳	persona pell bastant clara i cabells blancs
-🧑🏼‍🦼	persona amb una cadira de rodes elèctrica pell bastant clara
-🧑🏼‍🦼‍➡	persona amb una cadira de rodes elèctrica pell bastant clara i que mira a la dreta
-🧑🏼‍🦽	persona amb una cadira de rodes manual pell bastant clara
-🧑🏼‍🦽‍➡	persona amb una cadira de rodes manual pell bastant clara i que mira a la dreta
-🧑🏼‍🩰	ballarí de ballet pell bastant clara
-🧑🏼‍🫯‍🧑🏻	persones que lluiten pell bastant clara i pell molt clara
-🧑🏼‍🫯‍🧑🏽	persones que lluiten pell bastant clara i pell morena
-🧑🏼‍🫯‍🧑🏾	persones que lluiten pell bastant clara i pell fosca
-🧑🏼‍🫯‍🧑🏿	persones que lluiten pell bastant clara i pell molt fosca
+🧑🏼✈	pilot pell bastant clara
+🧑🏼❤💋🧑🏻	petó persona persona pell bastant clara i pell molt clara
+🧑🏼❤💋🧑🏽	petó persona persona pell bastant clara i pell morena
+🧑🏼❤💋🧑🏾	petó persona persona pell bastant clara i pell fosca
+🧑🏼❤💋🧑🏿	petó persona persona pell bastant clara i pell molt fosca
+🧑🏼❤🧑🏻	parella amb un cor persona persona pell bastant clara i pell molt clara
+🧑🏼❤🧑🏽	parella amb un cor persona persona pell bastant clara i pell morena
+🧑🏼❤🧑🏾	parella amb un cor persona persona pell bastant clara i pell fosca
+🧑🏼❤🧑🏿	parella amb un cor persona persona pell bastant clara i pell molt fosca
+🧑🏼⚕	professional de la salut pell bastant clara
+🧑🏼⚖	jutge pell bastant clara
+🧑🏼🌾	agricultor pell bastant clara
+🧑🏼🍳	cuiner pell bastant clara
+🧑🏼🍼	persona que alleta un bebè pell bastant clara
+🧑🏼🎄	Noel pell bastant clara
+🧑🏼🎓	estudiant pell bastant clara
+🧑🏼🎤	cantant pell bastant clara
+🧑🏼🎨	artista pell bastant clara
+🧑🏼🏫	professor pell bastant clara
+🧑🏼🏭	operari pell bastant clara
+🧑🏼🐰🧑🏻	persones que ballen disfressades pell bastant clara i pell molt clara
+🧑🏼🐰🧑🏽	persones que ballen disfressades pell bastant clara i pell morena
+🧑🏼🐰🧑🏾	persones que ballen disfressades pell bastant clara i pell fosca
+🧑🏼🐰🧑🏿	persones que ballen disfressades pell bastant clara i pell molt fosca
+🧑🏼💻	tecnòleg pell bastant clara
+🧑🏼💼	treballador d’oficina pell bastant clara
+🧑🏼🔧	mecànic pell bastant clara
+🧑🏼🔬	científic pell bastant clara
+🧑🏼🚀	astronauta pell bastant clara
+🧑🏼🚒	bomber pell bastant clara
+🧑🏼🤝🧑🏻	persones que s’agafen de la mà pell bastant clara i pell molt clara
+🧑🏼🤝🧑🏼	persones que s’agafen de la mà pell bastant clara
+🧑🏼🤝🧑🏽	persones que s’agafen de la mà pell bastant clara i pell morena
+🧑🏼🤝🧑🏾	persones que s’agafen de la mà pell bastant clara i pell fosca
+🧑🏼🤝🧑🏿	persones que s’agafen de la mà pell bastant clara i pell molt fosca
+🧑🏼🦯	persona amb un bastó per a invidents pell bastant clara
+🧑🏼🦯➡	persona amb un bastó per a invidents pell bastant clara i que mira a la dreta
+🧑🏼🦰	persona pell bastant clara i cabells vermells
+🧑🏼🦱	persona pell bastant clara i cabells arrissats
+🧑🏼🦲	persona pell bastant clara i calvície
+🧑🏼🦳	persona pell bastant clara i cabells blancs
+🧑🏼🦼	persona amb una cadira de rodes elèctrica pell bastant clara
+🧑🏼🦼➡	persona amb una cadira de rodes elèctrica pell bastant clara i que mira a la dreta
+🧑🏼🦽	persona amb una cadira de rodes manual pell bastant clara
+🧑🏼🦽➡	persona amb una cadira de rodes manual pell bastant clara i que mira a la dreta
+🧑🏼🩰	ballarí de ballet pell bastant clara
+🧑🏼🫯🧑🏻	persones que lluiten pell bastant clara i pell molt clara
+🧑🏼🫯🧑🏽	persones que lluiten pell bastant clara i pell morena
+🧑🏼🫯🧑🏾	persones que lluiten pell bastant clara i pell fosca
+🧑🏼🫯🧑🏿	persones que lluiten pell bastant clara i pell molt fosca
 🧑🏽	persona pell morena
-🧑🏽‍✈	pilot pell morena
-🧑🏽‍❤‍💋‍🧑🏻	petó persona persona pell morena i pell molt clara
-🧑🏽‍❤‍💋‍🧑🏼	petó persona persona pell morena i pell bastant clara
-🧑🏽‍❤‍💋‍🧑🏾	petó persona persona pell morena i pell fosca
-🧑🏽‍❤‍💋‍🧑🏿	petó persona persona pell morena i pell molt fosca
-🧑🏽‍❤‍🧑🏻	parella amb un cor persona persona pell morena i pell molt clara
-🧑🏽‍❤‍🧑🏼	parella amb un cor persona persona pell morena i pell bastant clara
-🧑🏽‍❤‍🧑🏾	parella amb un cor persona persona pell morena i pell fosca
-🧑🏽‍❤‍🧑🏿	parella amb un cor persona persona pell morena i pell molt fosca
-🧑🏽‍⚕	professional de la salut pell morena
-🧑🏽‍⚖	jutge pell morena
-🧑🏽‍🌾	agricultor pell morena
-🧑🏽‍🍳	cuiner pell morena
-🧑🏽‍🍼	persona que alleta un bebè pell morena
-🧑🏽‍🎄	Noel pell morena
-🧑🏽‍🎓	estudiant pell morena
-🧑🏽‍🎤	cantant pell morena
-🧑🏽‍🎨	artista pell morena
-🧑🏽‍🏫	professor pell morena
-🧑🏽‍🏭	operari pell morena
-🧑🏽‍🐰‍🧑🏻	persones que ballen disfressades pell morena i pell molt clara
-🧑🏽‍🐰‍🧑🏼	persones que ballen disfressades pell morena i pell bastant clara
-🧑🏽‍🐰‍🧑🏾	persones que ballen disfressades pell morena i pell fosca
-🧑🏽‍🐰‍🧑🏿	persones que ballen disfressades pell morena i pell molt fosca
-🧑🏽‍💻	tecnòleg pell morena
-🧑🏽‍💼	treballador d’oficina pell morena
-🧑🏽‍🔧	mecànic pell morena
-🧑🏽‍🔬	científic pell morena
-🧑🏽‍🚀	astronauta pell morena
-🧑🏽‍🚒	bomber pell morena
-🧑🏽‍🤝‍🧑🏻	persones que s’agafen de la mà pell morena i pell molt clara
-🧑🏽‍🤝‍🧑🏼	persones que s’agafen de la mà pell morena i pell bastant clara
-🧑🏽‍🤝‍🧑🏽	persones que s’agafen de la mà pell morena
-🧑🏽‍🤝‍🧑🏾	persones que s’agafen de la mà pell morena i pell fosca
-🧑🏽‍🤝‍🧑🏿	persones que s’agafen de la mà pell morena i pell molt fosca
-🧑🏽‍🦯	persona amb un bastó per a invidents pell morena
-🧑🏽‍🦯‍➡	persona amb un bastó per a invidents pell morena i que mira a la dreta
-🧑🏽‍🦰	persona pell morena i cabells vermells
-🧑🏽‍🦱	persona pell morena i cabells arrissats
-🧑🏽‍🦲	persona pell morena i calvície
-🧑🏽‍🦳	persona pell morena i cabells blancs
-🧑🏽‍🦼	persona amb una cadira de rodes elèctrica pell morena
-🧑🏽‍🦼‍➡	persona amb una cadira de rodes elèctrica pell morena i que mira a la dreta
-🧑🏽‍🦽	persona amb una cadira de rodes manual pell morena
-🧑🏽‍🦽‍➡	persona amb una cadira de rodes manual pell morena i que mira a la dreta
-🧑🏽‍🩰	ballarí de ballet pell morena
-🧑🏽‍🫯‍🧑🏻	persones que lluiten pell morena i pell molt clara
-🧑🏽‍🫯‍🧑🏼	persones que lluiten pell morena i pell bastant clara
-🧑🏽‍🫯‍🧑🏾	persones que lluiten pell morena i pell fosca
-🧑🏽‍🫯‍🧑🏿	persones que lluiten pell morena i pell molt fosca
+🧑🏽✈	pilot pell morena
+🧑🏽❤💋🧑🏻	petó persona persona pell morena i pell molt clara
+🧑🏽❤💋🧑🏼	petó persona persona pell morena i pell bastant clara
+🧑🏽❤💋🧑🏾	petó persona persona pell morena i pell fosca
+🧑🏽❤💋🧑🏿	petó persona persona pell morena i pell molt fosca
+🧑🏽❤🧑🏻	parella amb un cor persona persona pell morena i pell molt clara
+🧑🏽❤🧑🏼	parella amb un cor persona persona pell morena i pell bastant clara
+🧑🏽❤🧑🏾	parella amb un cor persona persona pell morena i pell fosca
+🧑🏽❤🧑🏿	parella amb un cor persona persona pell morena i pell molt fosca
+🧑🏽⚕	professional de la salut pell morena
+🧑🏽⚖	jutge pell morena
+🧑🏽🌾	agricultor pell morena
+🧑🏽🍳	cuiner pell morena
+🧑🏽🍼	persona que alleta un bebè pell morena
+🧑🏽🎄	Noel pell morena
+🧑🏽🎓	estudiant pell morena
+🧑🏽🎤	cantant pell morena
+🧑🏽🎨	artista pell morena
+🧑🏽🏫	professor pell morena
+🧑🏽🏭	operari pell morena
+🧑🏽🐰🧑🏻	persones que ballen disfressades pell morena i pell molt clara
+🧑🏽🐰🧑🏼	persones que ballen disfressades pell morena i pell bastant clara
+🧑🏽🐰🧑🏾	persones que ballen disfressades pell morena i pell fosca
+🧑🏽🐰🧑🏿	persones que ballen disfressades pell morena i pell molt fosca
+🧑🏽💻	tecnòleg pell morena
+🧑🏽💼	treballador d’oficina pell morena
+🧑🏽🔧	mecànic pell morena
+🧑🏽🔬	científic pell morena
+🧑🏽🚀	astronauta pell morena
+🧑🏽🚒	bomber pell morena
+🧑🏽🤝🧑🏻	persones que s’agafen de la mà pell morena i pell molt clara
+🧑🏽🤝🧑🏼	persones que s’agafen de la mà pell morena i pell bastant clara
+🧑🏽🤝🧑🏽	persones que s’agafen de la mà pell morena
+🧑🏽🤝🧑🏾	persones que s’agafen de la mà pell morena i pell fosca
+🧑🏽🤝🧑🏿	persones que s’agafen de la mà pell morena i pell molt fosca
+🧑🏽🦯	persona amb un bastó per a invidents pell morena
+🧑🏽🦯➡	persona amb un bastó per a invidents pell morena i que mira a la dreta
+🧑🏽🦰	persona pell morena i cabells vermells
+🧑🏽🦱	persona pell morena i cabells arrissats
+🧑🏽🦲	persona pell morena i calvície
+🧑🏽🦳	persona pell morena i cabells blancs
+🧑🏽🦼	persona amb una cadira de rodes elèctrica pell morena
+🧑🏽🦼➡	persona amb una cadira de rodes elèctrica pell morena i que mira a la dreta
+🧑🏽🦽	persona amb una cadira de rodes manual pell morena
+🧑🏽🦽➡	persona amb una cadira de rodes manual pell morena i que mira a la dreta
+🧑🏽🩰	ballarí de ballet pell morena
+🧑🏽🫯🧑🏻	persones que lluiten pell morena i pell molt clara
+🧑🏽🫯🧑🏼	persones que lluiten pell morena i pell bastant clara
+🧑🏽🫯🧑🏾	persones que lluiten pell morena i pell fosca
+🧑🏽🫯🧑🏿	persones que lluiten pell morena i pell molt fosca
 🧑🏾	persona pell fosca
-🧑🏾‍✈	pilot pell fosca
-🧑🏾‍❤‍💋‍🧑🏻	petó persona persona pell fosca i pell molt clara
-🧑🏾‍❤‍💋‍🧑🏼	petó persona persona pell fosca i pell bastant clara
-🧑🏾‍❤‍💋‍🧑🏽	petó persona persona pell fosca i pell morena
-🧑🏾‍❤‍💋‍🧑🏿	petó persona persona pell fosca i pell molt fosca
-🧑🏾‍❤‍🧑🏻	parella amb un cor persona persona pell fosca i pell molt clara
-🧑🏾‍❤‍🧑🏼	parella amb un cor persona persona pell fosca i pell bastant clara
-🧑🏾‍❤‍🧑🏽	parella amb un cor persona persona pell fosca i pell morena
-🧑🏾‍❤‍🧑🏿	parella amb un cor persona persona pell fosca i pell molt fosca
-🧑🏾‍⚕	professional de la salut pell fosca
-🧑🏾‍⚖	jutge pell fosca
-🧑🏾‍🌾	agricultor pell fosca
-🧑🏾‍🍳	cuiner pell fosca
-🧑🏾‍🍼	persona que alleta un bebè pell fosca
-🧑🏾‍🎄	Noel pell fosca
-🧑🏾‍🎓	estudiant pell fosca
-🧑🏾‍🎤	cantant pell fosca
-🧑🏾‍🎨	artista pell fosca
-🧑🏾‍🏫	professor pell fosca
-🧑🏾‍🏭	operari pell fosca
-🧑🏾‍🐰‍🧑🏻	persones que ballen disfressades pell fosca i pell molt clara
-🧑🏾‍🐰‍🧑🏼	persones que ballen disfressades pell fosca i pell bastant clara
-🧑🏾‍🐰‍🧑🏽	persones que ballen disfressades pell fosca i pell morena
-🧑🏾‍🐰‍🧑🏿	persones que ballen disfressades pell fosca i pell molt fosca
-🧑🏾‍💻	tecnòleg pell fosca
-🧑🏾‍💼	treballador d’oficina pell fosca
-🧑🏾‍🔧	mecànic pell fosca
-🧑🏾‍🔬	científic pell fosca
-🧑🏾‍🚀	astronauta pell fosca
-🧑🏾‍🚒	bomber pell fosca
-🧑🏾‍🤝‍🧑🏻	persones que s’agafen de la mà pell fosca i pell molt clara
-🧑🏾‍🤝‍🧑🏼	persones que s’agafen de la mà pell fosca i pell bastant clara
-🧑🏾‍🤝‍🧑🏽	persones que s’agafen de la mà pell fosca i pell morena
-🧑🏾‍🤝‍🧑🏾	persones que s’agafen de la mà pell fosca
-🧑🏾‍🤝‍🧑🏿	persones que s’agafen de la mà pell fosca i pell molt fosca
-🧑🏾‍🦯	persona amb un bastó per a invidents pell fosca
-🧑🏾‍🦯‍➡	persona amb un bastó per a invidents pell fosca i que mira a la dreta
-🧑🏾‍🦰	persona pell fosca i cabells vermells
-🧑🏾‍🦱	persona pell fosca i cabells arrissats
-🧑🏾‍🦲	persona pell fosca i calvície
-🧑🏾‍🦳	persona pell fosca i cabells blancs
-🧑🏾‍🦼	persona amb una cadira de rodes elèctrica pell fosca
-🧑🏾‍🦼‍➡	persona amb una cadira de rodes elèctrica pell fosca i que mira a la dreta
-🧑🏾‍🦽	persona amb una cadira de rodes manual pell fosca
-🧑🏾‍🦽‍➡	persona amb una cadira de rodes manual pell fosca i que mira a la dreta
-🧑🏾‍🩰	ballarí de ballet pell fosca
-🧑🏾‍🫯‍🧑🏻	persones que lluiten pell fosca i pell molt clara
-🧑🏾‍🫯‍🧑🏼	persones que lluiten pell fosca i pell bastant clara
-🧑🏾‍🫯‍🧑🏽	persones que lluiten pell fosca i pell morena
-🧑🏾‍🫯‍🧑🏿	persones que lluiten pell fosca i pell molt fosca
+🧑🏾✈	pilot pell fosca
+🧑🏾❤💋🧑🏻	petó persona persona pell fosca i pell molt clara
+🧑🏾❤💋🧑🏼	petó persona persona pell fosca i pell bastant clara
+🧑🏾❤💋🧑🏽	petó persona persona pell fosca i pell morena
+🧑🏾❤💋🧑🏿	petó persona persona pell fosca i pell molt fosca
+🧑🏾❤🧑🏻	parella amb un cor persona persona pell fosca i pell molt clara
+🧑🏾❤🧑🏼	parella amb un cor persona persona pell fosca i pell bastant clara
+🧑🏾❤🧑🏽	parella amb un cor persona persona pell fosca i pell morena
+🧑🏾❤🧑🏿	parella amb un cor persona persona pell fosca i pell molt fosca
+🧑🏾⚕	professional de la salut pell fosca
+🧑🏾⚖	jutge pell fosca
+🧑🏾🌾	agricultor pell fosca
+🧑🏾🍳	cuiner pell fosca
+🧑🏾🍼	persona que alleta un bebè pell fosca
+🧑🏾🎄	Noel pell fosca
+🧑🏾🎓	estudiant pell fosca
+🧑🏾🎤	cantant pell fosca
+🧑🏾🎨	artista pell fosca
+🧑🏾🏫	professor pell fosca
+🧑🏾🏭	operari pell fosca
+🧑🏾🐰🧑🏻	persones que ballen disfressades pell fosca i pell molt clara
+🧑🏾🐰🧑🏼	persones que ballen disfressades pell fosca i pell bastant clara
+🧑🏾🐰🧑🏽	persones que ballen disfressades pell fosca i pell morena
+🧑🏾🐰🧑🏿	persones que ballen disfressades pell fosca i pell molt fosca
+🧑🏾💻	tecnòleg pell fosca
+🧑🏾💼	treballador d’oficina pell fosca
+🧑🏾🔧	mecànic pell fosca
+🧑🏾🔬	científic pell fosca
+🧑🏾🚀	astronauta pell fosca
+🧑🏾🚒	bomber pell fosca
+🧑🏾🤝🧑🏻	persones que s’agafen de la mà pell fosca i pell molt clara
+🧑🏾🤝🧑🏼	persones que s’agafen de la mà pell fosca i pell bastant clara
+🧑🏾🤝🧑🏽	persones que s’agafen de la mà pell fosca i pell morena
+🧑🏾🤝🧑🏾	persones que s’agafen de la mà pell fosca
+🧑🏾🤝🧑🏿	persones que s’agafen de la mà pell fosca i pell molt fosca
+🧑🏾🦯	persona amb un bastó per a invidents pell fosca
+🧑🏾🦯➡	persona amb un bastó per a invidents pell fosca i que mira a la dreta
+🧑🏾🦰	persona pell fosca i cabells vermells
+🧑🏾🦱	persona pell fosca i cabells arrissats
+🧑🏾🦲	persona pell fosca i calvície
+🧑🏾🦳	persona pell fosca i cabells blancs
+🧑🏾🦼	persona amb una cadira de rodes elèctrica pell fosca
+🧑🏾🦼➡	persona amb una cadira de rodes elèctrica pell fosca i que mira a la dreta
+🧑🏾🦽	persona amb una cadira de rodes manual pell fosca
+🧑🏾🦽➡	persona amb una cadira de rodes manual pell fosca i que mira a la dreta
+🧑🏾🩰	ballarí de ballet pell fosca
+🧑🏾🫯🧑🏻	persones que lluiten pell fosca i pell molt clara
+🧑🏾🫯🧑🏼	persones que lluiten pell fosca i pell bastant clara
+🧑🏾🫯🧑🏽	persones que lluiten pell fosca i pell morena
+🧑🏾🫯🧑🏿	persones que lluiten pell fosca i pell molt fosca
 🧑🏿	persona pell molt fosca
-🧑🏿‍✈	pilot pell molt fosca
-🧑🏿‍❤‍💋‍🧑🏻	petó persona persona pell molt fosca i pell molt clara
-🧑🏿‍❤‍💋‍🧑🏼	petó persona persona pell molt fosca i pell bastant clara
-🧑🏿‍❤‍💋‍🧑🏽	petó persona persona pell molt fosca i pell morena
-🧑🏿‍❤‍💋‍🧑🏾	petó persona persona pell molt fosca i pell fosca
-🧑🏿‍❤‍🧑🏻	parella amb un cor persona persona pell molt fosca i pell molt clara
-🧑🏿‍❤‍🧑🏼	parella amb un cor persona persona pell molt fosca i pell bastant clara
-🧑🏿‍❤‍🧑🏽	parella amb un cor persona persona pell molt fosca i pell morena
-🧑🏿‍❤‍🧑🏾	parella amb un cor persona persona pell molt fosca i pell fosca
-🧑🏿‍⚕	professional de la salut pell molt fosca
-🧑🏿‍⚖	jutge pell molt fosca
-🧑🏿‍🌾	agricultor pell molt fosca
-🧑🏿‍🍳	cuiner pell molt fosca
-🧑🏿‍🍼	persona que alleta un bebè pell molt fosca
-🧑🏿‍🎄	Noel pell molt fosca
-🧑🏿‍🎓	estudiant pell molt fosca
-🧑🏿‍🎤	cantant pell molt fosca
-🧑🏿‍🎨	artista pell molt fosca
-🧑🏿‍🏫	professor pell molt fosca
-🧑🏿‍🏭	operari pell molt fosca
-🧑🏿‍🐰‍🧑🏻	persones que ballen disfressades pell molt fosca i pell molt clara
-🧑🏿‍🐰‍🧑🏼	persones que ballen disfressades pell molt fosca i pell bastant clara
-🧑🏿‍🐰‍🧑🏽	persones que ballen disfressades pell molt fosca i pell morena
-🧑🏿‍🐰‍🧑🏾	persones que ballen disfressades pell molt fosca i pell fosca
-🧑🏿‍💻	tecnòleg pell molt fosca
-🧑🏿‍💼	treballador d’oficina pell molt fosca
-🧑🏿‍🔧	mecànic pell molt fosca
-🧑🏿‍🔬	científic pell molt fosca
-🧑🏿‍🚀	astronauta pell molt fosca
-🧑🏿‍🚒	bomber pell molt fosca
-🧑🏿‍🤝‍🧑🏻	persones que s’agafen de la mà pell molt fosca i pell molt clara
-🧑🏿‍🤝‍🧑🏼	persones que s’agafen de la mà pell molt fosca i pell bastant clara
-🧑🏿‍🤝‍🧑🏽	persones que s’agafen de la mà pell molt fosca i pell morena
-🧑🏿‍🤝‍🧑🏾	persones que s’agafen de la mà pell molt fosca i pell fosca
-🧑🏿‍🤝‍🧑🏿	persones que s’agafen de la mà pell molt fosca
-🧑🏿‍🦯	persona amb un bastó per a invidents pell molt fosca
-🧑🏿‍🦯‍➡	persona amb un bastó per a invidents pell molt fosca i que mira a la dreta
-🧑🏿‍🦰	persona pell molt fosca i cabells vermells
-🧑🏿‍🦱	persona pell molt fosca i cabells arrissats
-🧑🏿‍🦲	persona pell molt fosca i calvície
-🧑🏿‍🦳	persona pell molt fosca i cabells blancs
-🧑🏿‍🦼	persona amb una cadira de rodes elèctrica pell molt fosca
-🧑🏿‍🦼‍➡	persona amb una cadira de rodes elèctrica pell molt fosca i que mira a la dreta
-🧑🏿‍🦽	persona amb una cadira de rodes manual pell molt fosca
-🧑🏿‍🦽‍➡	persona amb una cadira de rodes manual pell molt fosca i que mira a la dreta
-🧑🏿‍🩰	ballarí de ballet pell molt fosca
-🧑🏿‍🫯‍🧑🏻	persones que lluiten pell molt fosca i pell molt clara
-🧑🏿‍🫯‍🧑🏼	persones que lluiten pell molt fosca i pell bastant clara
-🧑🏿‍🫯‍🧑🏽	persones que lluiten pell molt fosca i pell morena
-🧑🏿‍🫯‍🧑🏾	persones que lluiten pell molt fosca i pell fosca
-🧑‍💻	tecnòleg
-🧑‍💼	treballador d’oficina
-🧑‍🔧	mecànic
-🧑‍🔬	científic
-🧑‍🚀	astronauta
-🧑‍🚒	bomber
-🧑‍🤝‍🧑	persones que s’agafen de la mà
-🧑‍🦯	persona amb un bastó per a invidents
-🧑‍🦯‍➡	persona amb un bastó per a invidents que mira a la dreta
-🧑‍🦰	persona cabells vermells
-🧑‍🦱	persona cabells arrissats
-🧑‍🦲	persona calvície
-🧑‍🦳	persona cabells blancs
-🧑‍🦼	persona amb una cadira de rodes elèctrica
-🧑‍🦼‍➡	persona amb una cadira de rodes elèctrica que mira a la dreta
-🧑‍🦽	persona amb una cadira de rodes manual
-🧑‍🦽‍➡	persona amb una cadira de rodes manual que mira a la dreta
-🧑‍🧑‍🧒	família adult adult infant
-🧑‍🧑‍🧒‍🧒	família adult adult infant infant
-🧑‍🧒	família adult infant
-🧑‍🧒‍🧒	família adult infant infant
-🧑‍🩰	ballarí de ballet
+🧑🏿✈	pilot pell molt fosca
+🧑🏿❤💋🧑🏻	petó persona persona pell molt fosca i pell molt clara
+🧑🏿❤💋🧑🏼	petó persona persona pell molt fosca i pell bastant clara
+🧑🏿❤💋🧑🏽	petó persona persona pell molt fosca i pell morena
+🧑🏿❤💋🧑🏾	petó persona persona pell molt fosca i pell fosca
+🧑🏿❤🧑🏻	parella amb un cor persona persona pell molt fosca i pell molt clara
+🧑🏿❤🧑🏼	parella amb un cor persona persona pell molt fosca i pell bastant clara
+🧑🏿❤🧑🏽	parella amb un cor persona persona pell molt fosca i pell morena
+🧑🏿❤🧑🏾	parella amb un cor persona persona pell molt fosca i pell fosca
+🧑🏿⚕	professional de la salut pell molt fosca
+🧑🏿⚖	jutge pell molt fosca
+🧑🏿🌾	agricultor pell molt fosca
+🧑🏿🍳	cuiner pell molt fosca
+🧑🏿🍼	persona que alleta un bebè pell molt fosca
+🧑🏿🎄	Noel pell molt fosca
+🧑🏿🎓	estudiant pell molt fosca
+🧑🏿🎤	cantant pell molt fosca
+🧑🏿🎨	artista pell molt fosca
+🧑🏿🏫	professor pell molt fosca
+🧑🏿🏭	operari pell molt fosca
+🧑🏿🐰🧑🏻	persones que ballen disfressades pell molt fosca i pell molt clara
+🧑🏿🐰🧑🏼	persones que ballen disfressades pell molt fosca i pell bastant clara
+🧑🏿🐰🧑🏽	persones que ballen disfressades pell molt fosca i pell morena
+🧑🏿🐰🧑🏾	persones que ballen disfressades pell molt fosca i pell fosca
+🧑🏿💻	tecnòleg pell molt fosca
+🧑🏿💼	treballador d’oficina pell molt fosca
+🧑🏿🔧	mecànic pell molt fosca
+🧑🏿🔬	científic pell molt fosca
+🧑🏿🚀	astronauta pell molt fosca
+🧑🏿🚒	bomber pell molt fosca
+🧑🏿🤝🧑🏻	persones que s’agafen de la mà pell molt fosca i pell molt clara
+🧑🏿🤝🧑🏼	persones que s’agafen de la mà pell molt fosca i pell bastant clara
+🧑🏿🤝🧑🏽	persones que s’agafen de la mà pell molt fosca i pell morena
+🧑🏿🤝🧑🏾	persones que s’agafen de la mà pell molt fosca i pell fosca
+🧑🏿🤝🧑🏿	persones que s’agafen de la mà pell molt fosca
+🧑🏿🦯	persona amb un bastó per a invidents pell molt fosca
+🧑🏿🦯➡	persona amb un bastó per a invidents pell molt fosca i que mira a la dreta
+🧑🏿🦰	persona pell molt fosca i cabells vermells
+🧑🏿🦱	persona pell molt fosca i cabells arrissats
+🧑🏿🦲	persona pell molt fosca i calvície
+🧑🏿🦳	persona pell molt fosca i cabells blancs
+🧑🏿🦼	persona amb una cadira de rodes elèctrica pell molt fosca
+🧑🏿🦼➡	persona amb una cadira de rodes elèctrica pell molt fosca i que mira a la dreta
+🧑🏿🦽	persona amb una cadira de rodes manual pell molt fosca
+🧑🏿🦽➡	persona amb una cadira de rodes manual pell molt fosca i que mira a la dreta
+🧑🏿🩰	ballarí de ballet pell molt fosca
+🧑🏿🫯🧑🏻	persones que lluiten pell molt fosca i pell molt clara
+🧑🏿🫯🧑🏼	persones que lluiten pell molt fosca i pell bastant clara
+🧑🏿🫯🧑🏽	persones que lluiten pell molt fosca i pell morena
+🧑🏿🫯🧑🏾	persones que lluiten pell molt fosca i pell fosca
+🧑💻	tecnòleg
+🧑💼	treballador d’oficina
+🧑🔧	mecànic
+🧑🔬	científic
+🧑🚀	astronauta
+🧑🚒	bomber
+🧑🤝🧑	persones que s’agafen de la mà
+🧑🦯	persona amb un bastó per a invidents
+🧑🦯➡	persona amb un bastó per a invidents que mira a la dreta
+🧑🦰	persona cabells vermells
+🧑🦱	persona cabells arrissats
+🧑🦲	persona calvície
+🧑🦳	persona cabells blancs
+🧑🦼	persona amb una cadira de rodes elèctrica
+🧑🦼➡	persona amb una cadira de rodes elèctrica que mira a la dreta
+🧑🦽	persona amb una cadira de rodes manual
+🧑🦽➡	persona amb una cadira de rodes manual que mira a la dreta
+🧑🧑🧒	família adult adult infant
+🧑🧑🧒🧒	família adult adult infant infant
+🧑🧒	família adult infant
+🧑🧒🧒	família adult infant infant
+🧑🩰	ballarí de ballet
 🧒	criatura
 🧒🏻	criatura pell molt clara
 🧒🏼	criatura pell bastant clara
@@ -3802,23 +3802,23 @@ $textwords
 🧓🏾	persona gran pell fosca
 🧓🏿	persona gran pell molt fosca
 🧔	persona barba
-🧔‍♀	dona barba
-🧔‍♂	home barba
+🧔♀	dona barba
+🧔♂	home barba
 🧔🏻	persona pell molt clara i barba
-🧔🏻‍♀	dona pell molt clara i barba
-🧔🏻‍♂	home pell molt clara i barba
+🧔🏻♀	dona pell molt clara i barba
+🧔🏻♂	home pell molt clara i barba
 🧔🏼	persona pell bastant clara i barba
-🧔🏼‍♀	dona pell bastant clara i barba
-🧔🏼‍♂	home pell bastant clara i barba
+🧔🏼♀	dona pell bastant clara i barba
+🧔🏼♂	home pell bastant clara i barba
 🧔🏽	persona pell morena i barba
-🧔🏽‍♀	dona pell morena i barba
-🧔🏽‍♂	home pell morena i barba
+🧔🏽♀	dona pell morena i barba
+🧔🏽♂	home pell morena i barba
 🧔🏾	persona pell fosca i barba
-🧔🏾‍♀	dona pell fosca i barba
-🧔🏾‍♂	home pell fosca i barba
+🧔🏾♀	dona pell fosca i barba
+🧔🏾♂	home pell fosca i barba
 🧔🏿	persona pell molt fosca i barba
-🧔🏿‍♀	dona pell molt fosca i barba
-🧔🏿‍♂	home pell molt fosca i barba
+🧔🏿♀	dona pell molt fosca i barba
+🧔🏿♂	home pell molt fosca i barba
 🧕	dona amb el cap cobert
 🧕🏻	dona amb el cap cobert pell molt clara
 🧕🏼	dona amb el cap cobert pell bastant clara
@@ -3826,155 +3826,155 @@ $textwords
 🧕🏾	dona amb el cap cobert pell fosca
 🧕🏿	dona amb el cap cobert pell molt fosca
 🧖	persona a la sauna
-🧖‍♀	dona a la sauna
-🧖‍♂	home a la sauna
+🧖♀	dona a la sauna
+🧖♂	home a la sauna
 🧖🏻	persona a la sauna pell molt clara
-🧖🏻‍♀	dona a la sauna pell molt clara
-🧖🏻‍♂	home a la sauna pell molt clara
+🧖🏻♀	dona a la sauna pell molt clara
+🧖🏻♂	home a la sauna pell molt clara
 🧖🏼	persona a la sauna pell bastant clara
-🧖🏼‍♀	dona a la sauna pell bastant clara
-🧖🏼‍♂	home a la sauna pell bastant clara
+🧖🏼♀	dona a la sauna pell bastant clara
+🧖🏼♂	home a la sauna pell bastant clara
 🧖🏽	persona a la sauna pell morena
-🧖🏽‍♀	dona a la sauna pell morena
-🧖🏽‍♂	home a la sauna pell morena
+🧖🏽♀	dona a la sauna pell morena
+🧖🏽♂	home a la sauna pell morena
 🧖🏾	persona a la sauna pell fosca
-🧖🏾‍♀	dona a la sauna pell fosca
-🧖🏾‍♂	home a la sauna pell fosca
+🧖🏾♀	dona a la sauna pell fosca
+🧖🏾♂	home a la sauna pell fosca
 🧖🏿	persona a la sauna pell molt fosca
-🧖🏿‍♀	dona a la sauna pell molt fosca
-🧖🏿‍♂	home a la sauna pell molt fosca
+🧖🏿♀	dona a la sauna pell molt fosca
+🧖🏿♂	home a la sauna pell molt fosca
 🧗	persona que escala
-🧗‍♀	escaladora
-🧗‍♂	escalador
+🧗♀	escaladora
+🧗♂	escalador
 🧗🏻	persona que escala pell molt clara
-🧗🏻‍♀	escaladora pell molt clara
-🧗🏻‍♂	escalador pell molt clara
+🧗🏻♀	escaladora pell molt clara
+🧗🏻♂	escalador pell molt clara
 🧗🏼	persona que escala pell bastant clara
-🧗🏼‍♀	escaladora pell bastant clara
-🧗🏼‍♂	escalador pell bastant clara
+🧗🏼♀	escaladora pell bastant clara
+🧗🏼♂	escalador pell bastant clara
 🧗🏽	persona que escala pell morena
-🧗🏽‍♀	escaladora pell morena
-🧗🏽‍♂	escalador pell morena
+🧗🏽♀	escaladora pell morena
+🧗🏽♂	escalador pell morena
 🧗🏾	persona que escala pell fosca
-🧗🏾‍♀	escaladora pell fosca
-🧗🏾‍♂	escalador pell fosca
+🧗🏾♀	escaladora pell fosca
+🧗🏾♂	escalador pell fosca
 🧗🏿	persona que escala pell molt fosca
-🧗🏿‍♀	escaladora pell molt fosca
-🧗🏿‍♂	escalador pell molt fosca
+🧗🏿♀	escaladora pell molt fosca
+🧗🏿♂	escalador pell molt fosca
 🧘	persona en la posició de lotus
-🧘‍♀	dona en la posició de lotus
-🧘‍♂	home en la posició de lotus
+🧘♀	dona en la posició de lotus
+🧘♂	home en la posició de lotus
 🧘🏻	persona en la posició de lotus pell molt clara
-🧘🏻‍♀	dona en la posició de lotus pell molt clara
-🧘🏻‍♂	home en la posició de lotus pell molt clara
+🧘🏻♀	dona en la posició de lotus pell molt clara
+🧘🏻♂	home en la posició de lotus pell molt clara
 🧘🏼	persona en la posició de lotus pell bastant clara
-🧘🏼‍♀	dona en la posició de lotus pell bastant clara
-🧘🏼‍♂	home en la posició de lotus pell bastant clara
+🧘🏼♀	dona en la posició de lotus pell bastant clara
+🧘🏼♂	home en la posició de lotus pell bastant clara
 🧘🏽	persona en la posició de lotus pell morena
-🧘🏽‍♀	dona en la posició de lotus pell morena
-🧘🏽‍♂	home en la posició de lotus pell morena
+🧘🏽♀	dona en la posició de lotus pell morena
+🧘🏽♂	home en la posició de lotus pell morena
 🧘🏾	persona en la posició de lotus pell fosca
-🧘🏾‍♀	dona en la posició de lotus pell fosca
-🧘🏾‍♂	home en la posició de lotus pell fosca
+🧘🏾♀	dona en la posició de lotus pell fosca
+🧘🏾♂	home en la posició de lotus pell fosca
 🧘🏿	persona en la posició de lotus pell molt fosca
-🧘🏿‍♀	dona en la posició de lotus pell molt fosca
-🧘🏿‍♂	home en la posició de lotus pell molt fosca
+🧘🏿♀	dona en la posició de lotus pell molt fosca
+🧘🏿♂	home en la posició de lotus pell molt fosca
 🧙	mag
-🧙‍♀	dona maga
-🧙‍♂	home mag
+🧙♀	dona maga
+🧙♂	home mag
 🧙🏻	mag pell molt clara
-🧙🏻‍♀	dona maga pell molt clara
-🧙🏻‍♂	home mag pell molt clara
+🧙🏻♀	dona maga pell molt clara
+🧙🏻♂	home mag pell molt clara
 🧙🏼	mag pell bastant clara
-🧙🏼‍♀	dona maga pell bastant clara
-🧙🏼‍♂	home mag pell bastant clara
+🧙🏼♀	dona maga pell bastant clara
+🧙🏼♂	home mag pell bastant clara
 🧙🏽	mag pell morena
-🧙🏽‍♀	dona maga pell morena
-🧙🏽‍♂	home mag pell morena
+🧙🏽♀	dona maga pell morena
+🧙🏽♂	home mag pell morena
 🧙🏾	mag pell fosca
-🧙🏾‍♀	dona maga pell fosca
-🧙🏾‍♂	home mag pell fosca
+🧙🏾♀	dona maga pell fosca
+🧙🏾♂	home mag pell fosca
 🧙🏿	mag pell molt fosca
-🧙🏿‍♀	dona maga pell molt fosca
-🧙🏿‍♂	home mag pell molt fosca
+🧙🏿♀	dona maga pell molt fosca
+🧙🏿♂	home mag pell molt fosca
 🧚	fada
-🧚‍♀	dona fada
-🧚‍♂	home fada
+🧚♀	dona fada
+🧚♂	home fada
 🧚🏻	fada pell molt clara
-🧚🏻‍♀	dona fada pell molt clara
-🧚🏻‍♂	home fada pell molt clara
+🧚🏻♀	dona fada pell molt clara
+🧚🏻♂	home fada pell molt clara
 🧚🏼	fada pell bastant clara
-🧚🏼‍♀	dona fada pell bastant clara
-🧚🏼‍♂	home fada pell bastant clara
+🧚🏼♀	dona fada pell bastant clara
+🧚🏼♂	home fada pell bastant clara
 🧚🏽	fada pell morena
-🧚🏽‍♀	dona fada pell morena
-🧚🏽‍♂	home fada pell morena
+🧚🏽♀	dona fada pell morena
+🧚🏽♂	home fada pell morena
 🧚🏾	fada pell fosca
-🧚🏾‍♀	dona fada pell fosca
-🧚🏾‍♂	home fada pell fosca
+🧚🏾♀	dona fada pell fosca
+🧚🏾♂	home fada pell fosca
 🧚🏿	fada pell molt fosca
-🧚🏿‍♀	dona fada pell molt fosca
-🧚🏿‍♂	home fada pell molt fosca
+🧚🏿♀	dona fada pell molt fosca
+🧚🏿♂	home fada pell molt fosca
 🧛	vampir
-🧛‍♀	dona vampir
-🧛‍♂	home vampir
+🧛♀	dona vampir
+🧛♂	home vampir
 🧛🏻	vampir pell molt clara
-🧛🏻‍♀	dona vampir pell molt clara
-🧛🏻‍♂	home vampir pell molt clara
+🧛🏻♀	dona vampir pell molt clara
+🧛🏻♂	home vampir pell molt clara
 🧛🏼	vampir pell bastant clara
-🧛🏼‍♀	dona vampir pell bastant clara
-🧛🏼‍♂	home vampir pell bastant clara
+🧛🏼♀	dona vampir pell bastant clara
+🧛🏼♂	home vampir pell bastant clara
 🧛🏽	vampir pell morena
-🧛🏽‍♀	dona vampir pell morena
-🧛🏽‍♂	home vampir pell morena
+🧛🏽♀	dona vampir pell morena
+🧛🏽♂	home vampir pell morena
 🧛🏾	vampir pell fosca
-🧛🏾‍♀	dona vampir pell fosca
-🧛🏾‍♂	home vampir pell fosca
+🧛🏾♀	dona vampir pell fosca
+🧛🏾♂	home vampir pell fosca
 🧛🏿	vampir pell molt fosca
-🧛🏿‍♀	dona vampir pell molt fosca
-🧛🏿‍♂	home vampir pell molt fosca
+🧛🏿♀	dona vampir pell molt fosca
+🧛🏿♂	home vampir pell molt fosca
 🧜	persona sirena
-🧜‍♀	sirena
-🧜‍♂	home sirena
+🧜♀	sirena
+🧜♂	home sirena
 🧜🏻	persona sirena pell molt clara
-🧜🏻‍♀	sirena pell molt clara
-🧜🏻‍♂	home sirena pell molt clara
+🧜🏻♀	sirena pell molt clara
+🧜🏻♂	home sirena pell molt clara
 🧜🏼	persona sirena pell bastant clara
-🧜🏼‍♀	sirena pell bastant clara
-🧜🏼‍♂	home sirena pell bastant clara
+🧜🏼♀	sirena pell bastant clara
+🧜🏼♂	home sirena pell bastant clara
 🧜🏽	persona sirena pell morena
-🧜🏽‍♀	sirena pell morena
-🧜🏽‍♂	home sirena pell morena
+🧜🏽♀	sirena pell morena
+🧜🏽♂	home sirena pell morena
 🧜🏾	persona sirena pell fosca
-🧜🏾‍♀	sirena pell fosca
-🧜🏾‍♂	home sirena pell fosca
+🧜🏾♀	sirena pell fosca
+🧜🏾♂	home sirena pell fosca
 🧜🏿	persona sirena pell molt fosca
-🧜🏿‍♀	sirena pell molt fosca
-🧜🏿‍♂	home sirena pell molt fosca
+🧜🏿♀	sirena pell molt fosca
+🧜🏿♂	home sirena pell molt fosca
 🧝	elf
-🧝‍♀	dona elfa
-🧝‍♂	home elf
+🧝♀	dona elfa
+🧝♂	home elf
 🧝🏻	elf pell molt clara
-🧝🏻‍♀	dona elfa pell molt clara
-🧝🏻‍♂	home elf pell molt clara
+🧝🏻♀	dona elfa pell molt clara
+🧝🏻♂	home elf pell molt clara
 🧝🏼	elf pell bastant clara
-🧝🏼‍♀	dona elfa pell bastant clara
-🧝🏼‍♂	home elf pell bastant clara
+🧝🏼♀	dona elfa pell bastant clara
+🧝🏼♂	home elf pell bastant clara
 🧝🏽	elf pell morena
-🧝🏽‍♀	dona elfa pell morena
-🧝🏽‍♂	home elf pell morena
+🧝🏽♀	dona elfa pell morena
+🧝🏽♂	home elf pell morena
 🧝🏾	elf pell fosca
-🧝🏾‍♀	dona elfa pell fosca
-🧝🏾‍♂	home elf pell fosca
+🧝🏾♀	dona elfa pell fosca
+🧝🏾♂	home elf pell fosca
 🧝🏿	elf pell molt fosca
-🧝🏿‍♀	dona elfa pell molt fosca
-🧝🏿‍♂	home elf pell molt fosca
+🧝🏿♀	dona elfa pell molt fosca
+🧝🏿♂	home elf pell molt fosca
 🧞	geni
-🧞‍♀	dona geni
-🧞‍♂	home geni
+🧞♀	dona geni
+🧞♂	home geni
 🧟	zombi
-🧟‍♀	dona zombi
-🧟‍♂	home zombi
+🧟♀	dona zombi
+🧟♂	home zombi
 🧠	cervell
 🧡	cor taronja
 🧢	gorra
@@ -4147,30 +4147,30 @@ $textwords
 🫰🏿	mà amb el dit índex i el polze creuats pell molt fosca
 🫱	mà cap a la dreta
 🫱🏻	mà cap a la dreta pell molt clara
-🫱🏻‍🫲🏼	encaixada de mans pell molt clara i pell bastant clara
-🫱🏻‍🫲🏽	encaixada de mans pell molt clara i pell morena
-🫱🏻‍🫲🏾	encaixada de mans pell molt clara i pell fosca
-🫱🏻‍🫲🏿	encaixada de mans pell molt clara i pell molt fosca
+🫱🏻🫲🏼	encaixada de mans pell molt clara i pell bastant clara
+🫱🏻🫲🏽	encaixada de mans pell molt clara i pell morena
+🫱🏻🫲🏾	encaixada de mans pell molt clara i pell fosca
+🫱🏻🫲🏿	encaixada de mans pell molt clara i pell molt fosca
 🫱🏼	mà cap a la dreta pell bastant clara
-🫱🏼‍🫲🏻	encaixada de mans pell bastant clara i pell molt clara
-🫱🏼‍🫲🏽	encaixada de mans pell bastant clara i pell morena
-🫱🏼‍🫲🏾	encaixada de mans pell bastant clara i pell fosca
-🫱🏼‍🫲🏿	encaixada de mans pell bastant clara i pell molt fosca
+🫱🏼🫲🏻	encaixada de mans pell bastant clara i pell molt clara
+🫱🏼🫲🏽	encaixada de mans pell bastant clara i pell morena
+🫱🏼🫲🏾	encaixada de mans pell bastant clara i pell fosca
+🫱🏼🫲🏿	encaixada de mans pell bastant clara i pell molt fosca
 🫱🏽	mà cap a la dreta pell morena
-🫱🏽‍🫲🏻	encaixada de mans pell morena i pell molt clara
-🫱🏽‍🫲🏼	encaixada de mans pell morena i pell bastant clara
-🫱🏽‍🫲🏾	encaixada de mans pell morena i pell fosca
-🫱🏽‍🫲🏿	encaixada de mans pell morena i pell molt fosca
+🫱🏽🫲🏻	encaixada de mans pell morena i pell molt clara
+🫱🏽🫲🏼	encaixada de mans pell morena i pell bastant clara
+🫱🏽🫲🏾	encaixada de mans pell morena i pell fosca
+🫱🏽🫲🏿	encaixada de mans pell morena i pell molt fosca
 🫱🏾	mà cap a la dreta pell fosca
-🫱🏾‍🫲🏻	encaixada de mans pell fosca i pell molt clara
-🫱🏾‍🫲🏼	encaixada de mans pell fosca i pell bastant clara
-🫱🏾‍🫲🏽	encaixada de mans pell fosca i pell morena
-🫱🏾‍🫲🏿	encaixada de mans pell fosca i pell molt fosca
+🫱🏾🫲🏻	encaixada de mans pell fosca i pell molt clara
+🫱🏾🫲🏼	encaixada de mans pell fosca i pell bastant clara
+🫱🏾🫲🏽	encaixada de mans pell fosca i pell morena
+🫱🏾🫲🏿	encaixada de mans pell fosca i pell molt fosca
 🫱🏿	mà cap a la dreta pell molt fosca
-🫱🏿‍🫲🏻	encaixada de mans pell molt fosca i pell molt clara
-🫱🏿‍🫲🏼	encaixada de mans pell molt fosca i pell bastant clara
-🫱🏿‍🫲🏽	encaixada de mans pell molt fosca i pell morena
-🫱🏿‍🫲🏾	encaixada de mans pell molt fosca i pell fosca
+🫱🏿🫲🏻	encaixada de mans pell molt fosca i pell molt clara
+🫱🏿🫲🏼	encaixada de mans pell molt fosca i pell bastant clara
+🫱🏿🫲🏽	encaixada de mans pell molt fosca i pell morena
+🫱🏿🫲🏾	encaixada de mans pell molt fosca i pell fosca
 🫲	mà cap a l’esquerra
 🫲🏻	mà cap a l’esquerra pell molt clara
 🫲🏼	mà cap a l’esquerra pell bastant clara

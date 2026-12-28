@@ -17,6 +17,7 @@ $textwords
 ₩	von
 ₰	alman pennisi
 ₮	Monqoliya Tuqriki
+€	avro
 ฿	Tayland Batı
 ៛	Kamboca Rieli
 ؋	Əfqanıstan Əfqanisi
@@ -395,8 +396,8 @@ $textwords
 ❗	qırmızı nida işarəsi
 ❣	ürək nida işarəsi ornamenti
 ❤	qırmızı ürək
-❤‍🔥	alovlu ürək
-❤‍🩹	yara bandlı ürək
+❤🔥	alovlu ürək
+❤🩹	yara bandlı ürək
 ℗	səs yazma üzrə müəllif hüququ
 ✅	təsdiq işarəsi
 ✊	qaldırılmış yumruq
@@ -464,24 +465,24 @@ $textwords
 ⛹	toplu adam
 ⛺	çadır
 ⛽	yanacaq borusu
-⛹‍♀	futbolçu qadın
-⛹‍♂	futbolçu kişi
+⛹♀	futbolçu qadın
+⛹♂	futbolçu kişi
 ⛹🏻	toplu adam açıq dəri tonu
-⛹🏻‍♀	futbolçu qadın açıq dəri tonu
-⛹🏻‍♂	futbolçu kişi açıq dəri tonu
+⛹🏻♀	futbolçu qadın açıq dəri tonu
+⛹🏻♂	futbolçu kişi açıq dəri tonu
 ⛹🏼	toplu adam orta-açıq dəri tonu
-⛹🏼‍♀	futbolçu qadın orta-açıq dəri tonu
-⛹🏼‍♂	futbolçu kişi orta-açıq dəri tonu
+⛹🏼♀	futbolçu qadın orta-açıq dəri tonu
+⛹🏼♂	futbolçu kişi orta-açıq dəri tonu
 ⛹🏽	toplu adam orta dəri tonu
-⛹🏽‍♀	futbolçu qadın orta dəri tonu
-⛹🏽‍♂	futbolçu kişi orta dəri tonu
+⛹🏽♀	futbolçu qadın orta dəri tonu
+⛹🏽♂	futbolçu kişi orta dəri tonu
 ⛹🏾	toplu adam orta-tünd dəri tonu
-⛹🏾‍♀	futbolçu qadın orta-tünd dəri tonu
-⛹🏾‍♂	futbolçu kişi orta-tünd dəri tonu
+⛹🏾♀	futbolçu qadın orta-tünd dəri tonu
+⛹🏾♂	futbolçu kişi orta-tünd dəri tonu
 ⛹🏿	toplu adam tünd dəri tonu
-⛹🏿‍♀	futbolçu qadın tünd dəri tonu
-⛹🏿‍♂	futbolçu kişi tünd dəri tonu
-⛓‍💥	qırılmış zəncir
+⛹🏿♀	futbolçu qadın tünd dəri tonu
+⛹🏿♂	futbolçu kişi tünd dəri tonu
+⛓💥	qırılmış zəncir
 ⭐	ağ orta ulduz
 ⭕	qırmızı qalın dairə
 ∞	sonsuzluq işarəsi
@@ -845,7 +846,7 @@ $textwords
 🍂	tökülən yarpaq
 🍃	küləkdə əsən yarpaq
 🍄	göbələk
-🍄‍🟫	qəhvəyi göbələk
+🍄🟫	qəhvəyi göbələk
 🍅	pomidor
 🍆	badımcan
 🍇	üzüm
@@ -853,7 +854,7 @@ $textwords
 🍉	qarpız
 🍊	mandarin
 🍋	limon
-🍋‍🟩	laym
+🍋🟩	laym
 🍌	banan
 🍍	ananas
 🍎	qırmızı alma
@@ -979,59 +980,59 @@ $textwords
 🏂🏾	snouborder orta-tünd dəri tonu
 🏂🏿	snouborder tünd dəri tonu
 🏃	atlet
-🏃‍➡	atlet sağa baxan
-🏃‍♀	qaçan qadın
-🏃‍♀‍➡	qaçan qadın sağa baxan
-🏃‍♂	qaçan kişi
-🏃‍♂‍➡	qaçan kişi sağa baxan
+🏃➡	atlet sağa baxan
+🏃♀	qaçan qadın
+🏃♀➡	qaçan qadın sağa baxan
+🏃♂	qaçan kişi
+🏃♂➡	qaçan kişi sağa baxan
 🏃🏻	atlet açıq dəri tonu
-🏃🏻‍➡	atlet açıq dəri tonu sağa baxan
-🏃🏻‍♀	qaçan qadın açıq dəri tonu
-🏃🏻‍♀‍➡	qaçan qadın açıq dəri tonu sağa baxan
-🏃🏻‍♂	qaçan kişi açıq dəri tonu
-🏃🏻‍♂‍➡	qaçan kişi açıq dəri tonu sağa baxan
+🏃🏻➡	atlet açıq dəri tonu sağa baxan
+🏃🏻♀	qaçan qadın açıq dəri tonu
+🏃🏻♀➡	qaçan qadın açıq dəri tonu sağa baxan
+🏃🏻♂	qaçan kişi açıq dəri tonu
+🏃🏻♂➡	qaçan kişi açıq dəri tonu sağa baxan
 🏃🏼	atlet orta-açıq dəri tonu
-🏃🏼‍➡	atlet orta-açıq dəri tonu sağa baxan
-🏃🏼‍♀	qaçan qadın orta-açıq dəri tonu
-🏃🏼‍♀‍➡	qaçan qadın orta-açıq dəri tonu sağa baxan
-🏃🏼‍♂	qaçan kişi orta-açıq dəri tonu
-🏃🏼‍♂‍➡	qaçan kişi orta-açıq dəri tonu sağa baxan
+🏃🏼➡	atlet orta-açıq dəri tonu sağa baxan
+🏃🏼♀	qaçan qadın orta-açıq dəri tonu
+🏃🏼♀➡	qaçan qadın orta-açıq dəri tonu sağa baxan
+🏃🏼♂	qaçan kişi orta-açıq dəri tonu
+🏃🏼♂➡	qaçan kişi orta-açıq dəri tonu sağa baxan
 🏃🏽	atlet orta dəri tonu
-🏃🏽‍➡	atlet orta dəri tonu sağa baxan
-🏃🏽‍♀	qaçan qadın orta dəri tonu
-🏃🏽‍♀‍➡	qaçan qadın orta dəri tonu sağa baxan
-🏃🏽‍♂	qaçan kişi orta dəri tonu
-🏃🏽‍♂‍➡	qaçan kişi orta dəri tonu sağa baxan
+🏃🏽➡	atlet orta dəri tonu sağa baxan
+🏃🏽♀	qaçan qadın orta dəri tonu
+🏃🏽♀➡	qaçan qadın orta dəri tonu sağa baxan
+🏃🏽♂	qaçan kişi orta dəri tonu
+🏃🏽♂➡	qaçan kişi orta dəri tonu sağa baxan
 🏃🏾	atlet orta-tünd dəri tonu
-🏃🏾‍➡	atlet orta-tünd dəri tonu sağa baxan
-🏃🏾‍♀	qaçan qadın orta-tünd dəri tonu
-🏃🏾‍♀‍➡	qaçan qadın orta-tünd dəri tonu sağa baxan
-🏃🏾‍♂	qaçan kişi orta-tünd dəri tonu
-🏃🏾‍♂‍➡	qaçan kişi orta-tünd dəri tonu sağa baxan
+🏃🏾➡	atlet orta-tünd dəri tonu sağa baxan
+🏃🏾♀	qaçan qadın orta-tünd dəri tonu
+🏃🏾♀➡	qaçan qadın orta-tünd dəri tonu sağa baxan
+🏃🏾♂	qaçan kişi orta-tünd dəri tonu
+🏃🏾♂➡	qaçan kişi orta-tünd dəri tonu sağa baxan
 🏃🏿	atlet tünd dəri tonu
-🏃🏿‍➡	atlet tünd dəri tonu sağa baxan
-🏃🏿‍♀	qaçan qadın tünd dəri tonu
-🏃🏿‍♀‍➡	qaçan qadın tünd dəri tonu sağa baxan
-🏃🏿‍♂	qaçan kişi tünd dəri tonu
-🏃🏿‍♂‍➡	qaçan kişi tünd dəri tonu sağa baxan
+🏃🏿➡	atlet tünd dəri tonu sağa baxan
+🏃🏿♀	qaçan qadın tünd dəri tonu
+🏃🏿♀➡	qaçan qadın tünd dəri tonu sağa baxan
+🏃🏿♂	qaçan kişi tünd dəri tonu
+🏃🏿♂➡	qaçan kişi tünd dəri tonu sağa baxan
 🏄	sörfer
-🏄‍♀	sörfçü qadın
-🏄‍♂	sörfçü kişi
+🏄♀	sörfçü qadın
+🏄♂	sörfçü kişi
 🏄🏻	sörfer açıq dəri tonu
-🏄🏻‍♀	sörfçü qadın açıq dəri tonu
-🏄🏻‍♂	sörfçü kişi açıq dəri tonu
+🏄🏻♀	sörfçü qadın açıq dəri tonu
+🏄🏻♂	sörfçü kişi açıq dəri tonu
 🏄🏼	sörfer orta-açıq dəri tonu
-🏄🏼‍♀	sörfçü qadın orta-açıq dəri tonu
-🏄🏼‍♂	sörfçü kişi orta-açıq dəri tonu
+🏄🏼♀	sörfçü qadın orta-açıq dəri tonu
+🏄🏼♂	sörfçü kişi orta-açıq dəri tonu
 🏄🏽	sörfer orta dəri tonu
-🏄🏽‍♀	sörfçü qadın orta dəri tonu
-🏄🏽‍♂	sörfçü kişi orta dəri tonu
+🏄🏽♀	sörfçü qadın orta dəri tonu
+🏄🏽♂	sörfçü kişi orta dəri tonu
 🏄🏾	sörfer orta-tünd dəri tonu
-🏄🏾‍♀	sörfçü qadın orta-tünd dəri tonu
-🏄🏾‍♂	sörfçü kişi orta-tünd dəri tonu
+🏄🏾♀	sörfçü qadın orta-tünd dəri tonu
+🏄🏾♂	sörfçü kişi orta-tünd dəri tonu
 🏄🏿	sörfer tünd dəri tonu
-🏄🏿‍♀	sörfçü qadın tünd dəri tonu
-🏄🏿‍♂	sörfçü kişi tünd dəri tonu
+🏄🏿♀	sörfçü qadın tünd dəri tonu
+🏄🏿♂	sörfçü kişi tünd dəri tonu
 🏅	idman medalı
 🏆	kubok
 🏇	at yarışı
@@ -1043,59 +1044,59 @@ $textwords
 🏈	amerikan futbolu
 🏉	reqbi
 🏊	üzgüçü
-🏊‍♀	üzgüçü qadın
-🏊‍♂	üzgüçü kişi
+🏊♀	üzgüçü qadın
+🏊♂	üzgüçü kişi
 🏊🏻	üzgüçü açıq dəri tonu
-🏊🏻‍♀	üzgüçü qadın açıq dəri tonu
-🏊🏻‍♂	üzgüçü kişi açıq dəri tonu
+🏊🏻♀	üzgüçü qadın açıq dəri tonu
+🏊🏻♂	üzgüçü kişi açıq dəri tonu
 🏊🏼	üzgüçü orta-açıq dəri tonu
-🏊🏼‍♀	üzgüçü qadın orta-açıq dəri tonu
-🏊🏼‍♂	üzgüçü kişi orta-açıq dəri tonu
+🏊🏼♀	üzgüçü qadın orta-açıq dəri tonu
+🏊🏼♂	üzgüçü kişi orta-açıq dəri tonu
 🏊🏽	üzgüçü orta dəri tonu
-🏊🏽‍♀	üzgüçü qadın orta dəri tonu
-🏊🏽‍♂	üzgüçü kişi orta dəri tonu
+🏊🏽♀	üzgüçü qadın orta dəri tonu
+🏊🏽♂	üzgüçü kişi orta dəri tonu
 🏊🏾	üzgüçü orta-tünd dəri tonu
-🏊🏾‍♀	üzgüçü qadın orta-tünd dəri tonu
-🏊🏾‍♂	üzgüçü kişi orta-tünd dəri tonu
+🏊🏾♀	üzgüçü qadın orta-tünd dəri tonu
+🏊🏾♂	üzgüçü kişi orta-tünd dəri tonu
 🏊🏿	üzgüçü tünd dəri tonu
-🏊🏿‍♀	üzgüçü qadın tünd dəri tonu
-🏊🏿‍♂	üzgüçü kişi tünd dəri tonu
+🏊🏿♀	üzgüçü qadın tünd dəri tonu
+🏊🏿♂	üzgüçü kişi tünd dəri tonu
 🏋	ştanqçı
-🏋‍♀	ştanqçı qadın
-🏋‍♂	ştanqçı kişi
+🏋♀	ştanqçı qadın
+🏋♂	ştanqçı kişi
 🏋🏻	ştanqçı açıq dəri tonu
-🏋🏻‍♀	ştanqçı qadın açıq dəri tonu
-🏋🏻‍♂	ştanqçı kişi açıq dəri tonu
+🏋🏻♀	ştanqçı qadın açıq dəri tonu
+🏋🏻♂	ştanqçı kişi açıq dəri tonu
 🏋🏼	ştanqçı orta-açıq dəri tonu
-🏋🏼‍♀	ştanqçı qadın orta-açıq dəri tonu
-🏋🏼‍♂	ştanqçı kişi orta-açıq dəri tonu
+🏋🏼♀	ştanqçı qadın orta-açıq dəri tonu
+🏋🏼♂	ştanqçı kişi orta-açıq dəri tonu
 🏋🏽	ştanqçı orta dəri tonu
-🏋🏽‍♀	ştanqçı qadın orta dəri tonu
-🏋🏽‍♂	ştanqçı kişi orta dəri tonu
+🏋🏽♀	ştanqçı qadın orta dəri tonu
+🏋🏽♂	ştanqçı kişi orta dəri tonu
 🏋🏾	ştanqçı orta-tünd dəri tonu
-🏋🏾‍♀	ştanqçı qadın orta-tünd dəri tonu
-🏋🏾‍♂	ştanqçı kişi orta-tünd dəri tonu
+🏋🏾♀	ştanqçı qadın orta-tünd dəri tonu
+🏋🏾♂	ştanqçı kişi orta-tünd dəri tonu
 🏋🏿	ştanqçı tünd dəri tonu
-🏋🏿‍♀	ştanqçı qadın tünd dəri tonu
-🏋🏿‍♂	ştanqçı kişi tünd dəri tonu
+🏋🏿♀	ştanqçı qadın tünd dəri tonu
+🏋🏿♂	ştanqçı kişi tünd dəri tonu
 🏌	qolf oynayan
-🏌‍♀	qolfçu qadın
-🏌‍♂	qolfçu kişi
+🏌♀	qolfçu qadın
+🏌♂	qolfçu kişi
 🏌🏻	qolf oynayan açıq dəri tonu
-🏌🏻‍♀	qolfçu qadın açıq dəri tonu
-🏌🏻‍♂	qolfçu kişi açıq dəri tonu
+🏌🏻♀	qolfçu qadın açıq dəri tonu
+🏌🏻♂	qolfçu kişi açıq dəri tonu
 🏌🏼	qolf oynayan orta-açıq dəri tonu
-🏌🏼‍♀	qolfçu qadın orta-açıq dəri tonu
-🏌🏼‍♂	qolfçu kişi orta-açıq dəri tonu
+🏌🏼♀	qolfçu qadın orta-açıq dəri tonu
+🏌🏼♂	qolfçu kişi orta-açıq dəri tonu
 🏌🏽	qolf oynayan orta dəri tonu
-🏌🏽‍♀	qolfçu qadın orta dəri tonu
-🏌🏽‍♂	qolfçu kişi orta dəri tonu
+🏌🏽♀	qolfçu qadın orta dəri tonu
+🏌🏽♂	qolfçu kişi orta dəri tonu
 🏌🏾	qolf oynayan orta-tünd dəri tonu
-🏌🏾‍♀	qolfçu qadın orta-tünd dəri tonu
-🏌🏾‍♂	qolfçu kişi orta-tünd dəri tonu
+🏌🏾♀	qolfçu qadın orta-tünd dəri tonu
+🏌🏾♂	qolfçu kişi orta-tünd dəri tonu
 🏌🏿	qolf oynayan tünd dəri tonu
-🏌🏿‍♀	qolfçu qadın tünd dəri tonu
-🏌🏿‍♂	qolfçu kişi tünd dəri tonu
+🏌🏿♀	qolfçu qadın tünd dəri tonu
+🏌🏿♂	qolfçu kişi tünd dəri tonu
 🏍	motosiklet
 🏎	yarış maşını
 🏏	kriket
@@ -1133,10 +1134,10 @@ $textwords
 🏯	yapon qəsri
 🏰	qəsr
 🏳	ağ bayraq
-🏳‍⚧	göy çəhrayı və ağ bayraq
-🏳‍🌈	göy qurşağı bayrağı
+🏳⚧	göy çəhrayı və ağ bayraq
+🏳🌈	göy qurşağı bayrağı
 🏴	qara bayraq
-🏴‍☠	quldur bayrağı
+🏴☠	quldur bayrağı
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	bayraq İngiltərə
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	bayraq Şotlandiya
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	bayraq Uels
@@ -1154,7 +1155,7 @@ $textwords
 🐆	bəbir
 🐇	dovşan
 🐈	pişik
-🐈‍⬛	qara pişik
+🐈⬛	qara pişik
 🐉	əjdaha
 🐊	timsah
 🐋	kit
@@ -1168,7 +1169,7 @@ $textwords
 🐓	xoruz
 🐔	toyuq
 🐕	it
-🐕‍🦺	xidmətçi it
+🐕🦺	xidmətçi it
 🐖	donuz
 🐗	qaban
 🐘	fil
@@ -1186,8 +1187,8 @@ $textwords
 🐤	körpə cücə
 🐥	qabağa baxan balaca cücə
 🐦	quş
-🐦‍⬛	qara quş
-🐦‍🔥	feniks
+🐦⬛	qara quş
+🐦🔥	feniks
 🐧	pinqvin
 🐨	koala
 🐩	pudel
@@ -1209,14 +1210,14 @@ $textwords
 🐹	dağsiçanı
 🐺	canavar
 🐻	ayı üzü
-🐻‍❄	qütb ayısı
+🐻❄	qütb ayısı
 🐼	panda üzü
 🐽	donuz burnu
 🐾	pəncə izləri
 🐿	brunduk
 👀	gözlər
 👁	göz
-👁‍🗨	tanıq işarəsi
+👁🗨	tanıq işarəsi
 👂	qulaq
 👂🏻	qulaq açıq dəri tonu
 👂🏼	qulaq orta-açıq dəri tonu
@@ -1331,662 +1332,662 @@ $textwords
 👧🏾	qız uşağı orta-tünd dəri tonu
 👧🏿	qız uşağı tünd dəri tonu
 👨	kişi
-👨‍✈	kişi pilot
-👨‍❤‍👨	ürəkli cütlük kişi kişi
-👨‍❤‍💋‍👨	öpüş kişi kişi
-👨‍⚕	kişi həkim
-👨‍⚖	kişi hakim
-👨‍🌾	kişi fermer
-👨‍🍳	kişi aşbaz
-👨‍🍼	körpə əmizdirən kişi
-👨‍🎓	oğlan tələbə
-👨‍🎤	kişi müğənni
-👨‍🎨	kişi rəssam
-👨‍🏫	kişi müəllim
-👨‍🏭	kişi fabrik işçisi
+👨✈	kişi pilot
+👨❤👨	ürəkli cütlük kişi kişi
+👨❤💋👨	öpüş kişi kişi
+👨⚕	kişi həkim
+👨⚖	kişi hakim
+👨🌾	kişi fermer
+👨🍳	kişi aşbaz
+👨🍼	körpə əmizdirən kişi
+👨🎓	oğlan tələbə
+👨🎤	kişi müğənni
+👨🎨	kişi rəssam
+👨🏫	kişi müəllim
+👨🏭	kişi fabrik işçisi
 👨🏻	kişi açıq dəri tonu
-👨🏻‍✈	kişi pilot açıq dəri tonu
-👨🏻‍❤‍👨🏻	ürəkli cütlük kişi kişi açıq dəri tonu
-👨🏻‍❤‍👨🏼	ürəkli cütlük kişi kişi açıq dəri tonu orta-açıq dəri tonu
-👨🏻‍❤‍👨🏽	ürəkli cütlük kişi kişi açıq dəri tonu orta dəri tonu
-👨🏻‍❤‍👨🏾	ürəkli cütlük kişi kişi açıq dəri tonu orta-tünd dəri tonu
-👨🏻‍❤‍👨🏿	ürəkli cütlük kişi kişi açıq dəri tonu tünd dəri tonu
-👨🏻‍❤‍💋‍👨🏻	öpüş kişi kişi açıq dəri tonu
-👨🏻‍❤‍💋‍👨🏼	öpüş kişi kişi açıq dəri tonu orta-açıq dəri tonu
-👨🏻‍❤‍💋‍👨🏽	öpüş kişi kişi açıq dəri tonu orta dəri tonu
-👨🏻‍❤‍💋‍👨🏾	öpüş kişi kişi açıq dəri tonu orta-tünd dəri tonu
-👨🏻‍❤‍💋‍👨🏿	öpüş kişi kişi açıq dəri tonu tünd dəri tonu
-👨🏻‍⚕	kişi həkim açıq dəri tonu
-👨🏻‍⚖	kişi hakim açıq dəri tonu
-👨🏻‍🌾	kişi fermer açıq dəri tonu
-👨🏻‍🍳	kişi aşbaz açıq dəri tonu
-👨🏻‍🍼	körpə əmizdirən kişi açıq dəri tonu
-👨🏻‍🎓	oğlan tələbə açıq dəri tonu
-👨🏻‍🎤	kişi müğənni açıq dəri tonu
-👨🏻‍🎨	kişi rəssam açıq dəri tonu
-👨🏻‍🏫	kişi müəllim açıq dəri tonu
-👨🏻‍🏭	kişi fabrik işçisi açıq dəri tonu
-👨🏻‍🐰‍👨🏼	rəqs edən kişi açıq dəri tonu orta-açıq dəri tonu
-👨🏻‍🐰‍👨🏽	rəqs edən kişi açıq dəri tonu orta dəri tonu
-👨🏻‍🐰‍👨🏾	rəqs edən kişi açıq dəri tonu orta-tünd dəri tonu
-👨🏻‍🐰‍👨🏿	rəqs edən kişi açıq dəri tonu tünd dəri tonu
-👨🏻‍💻	kişi texnoloq açıq dəri tonu
-👨🏻‍💼	kişi ofis işçisi açıq dəri tonu
-👨🏻‍🔧	kişi mexanik açıq dəri tonu
-👨🏻‍🔬	kişi alim açıq dəri tonu
-👨🏻‍🚀	kişi astronavt açıq dəri tonu
-👨🏻‍🚒	kişi yanğınsöndürən açıq dəri tonu
-👨🏻‍🤝‍👨🏼	əl-ələ tutan iki kişi açıq dəri tonu orta-açıq dəri tonu
-👨🏻‍🤝‍👨🏽	əl-ələ tutan iki kişi açıq dəri tonu orta dəri tonu
-👨🏻‍🤝‍👨🏾	əl-ələ tutan iki kişi açıq dəri tonu orta-tünd dəri tonu
-👨🏻‍🤝‍👨🏿	əl-ələ tutan iki kişi açıq dəri tonu tünd dəri tonu
-👨🏻‍🦯	zond ilə kişi açıq dəri tonu
-👨🏻‍🦯‍➡	zond ilə kişi açıq dəri tonu sağa baxan
-👨🏻‍🦰	kişi açıq dəri tonu qırmızı saç
-👨🏻‍🦱	kişi açıq dəri tonu buruq saç
-👨🏻‍🦲	kişi açıq dəri tonu keçəl
-👨🏻‍🦳	kişi açıq dəri tonu ağ saç
-👨🏻‍🦼	motorlu oturacaqda kişi açıq dəri tonu
-👨🏻‍🦼‍➡	motorlu oturacaqda kişi açıq dəri tonu sağa baxan
-👨🏻‍🦽	manual oturacaqda kişi açıq dəri tonu
-👨🏻‍🦽‍➡	manual oturacaqda kişi açıq dəri tonu sağa baxan
-👨🏻‍🫯‍👨🏼	güləşçi kişi açıq dəri tonu orta-açıq dəri tonu
-👨🏻‍🫯‍👨🏽	güləşçi kişi açıq dəri tonu orta dəri tonu
-👨🏻‍🫯‍👨🏾	güləşçi kişi açıq dəri tonu orta-tünd dəri tonu
-👨🏻‍🫯‍👨🏿	güləşçi kişi açıq dəri tonu tünd dəri tonu
+👨🏻✈	kişi pilot açıq dəri tonu
+👨🏻❤👨🏻	ürəkli cütlük kişi kişi açıq dəri tonu
+👨🏻❤👨🏼	ürəkli cütlük kişi kişi açıq dəri tonu orta-açıq dəri tonu
+👨🏻❤👨🏽	ürəkli cütlük kişi kişi açıq dəri tonu orta dəri tonu
+👨🏻❤👨🏾	ürəkli cütlük kişi kişi açıq dəri tonu orta-tünd dəri tonu
+👨🏻❤👨🏿	ürəkli cütlük kişi kişi açıq dəri tonu tünd dəri tonu
+👨🏻❤💋👨🏻	öpüş kişi kişi açıq dəri tonu
+👨🏻❤💋👨🏼	öpüş kişi kişi açıq dəri tonu orta-açıq dəri tonu
+👨🏻❤💋👨🏽	öpüş kişi kişi açıq dəri tonu orta dəri tonu
+👨🏻❤💋👨🏾	öpüş kişi kişi açıq dəri tonu orta-tünd dəri tonu
+👨🏻❤💋👨🏿	öpüş kişi kişi açıq dəri tonu tünd dəri tonu
+👨🏻⚕	kişi həkim açıq dəri tonu
+👨🏻⚖	kişi hakim açıq dəri tonu
+👨🏻🌾	kişi fermer açıq dəri tonu
+👨🏻🍳	kişi aşbaz açıq dəri tonu
+👨🏻🍼	körpə əmizdirən kişi açıq dəri tonu
+👨🏻🎓	oğlan tələbə açıq dəri tonu
+👨🏻🎤	kişi müğənni açıq dəri tonu
+👨🏻🎨	kişi rəssam açıq dəri tonu
+👨🏻🏫	kişi müəllim açıq dəri tonu
+👨🏻🏭	kişi fabrik işçisi açıq dəri tonu
+👨🏻🐰👨🏼	rəqs edən kişi açıq dəri tonu orta-açıq dəri tonu
+👨🏻🐰👨🏽	rəqs edən kişi açıq dəri tonu orta dəri tonu
+👨🏻🐰👨🏾	rəqs edən kişi açıq dəri tonu orta-tünd dəri tonu
+👨🏻🐰👨🏿	rəqs edən kişi açıq dəri tonu tünd dəri tonu
+👨🏻💻	kişi texnoloq açıq dəri tonu
+👨🏻💼	kişi ofis işçisi açıq dəri tonu
+👨🏻🔧	kişi mexanik açıq dəri tonu
+👨🏻🔬	kişi alim açıq dəri tonu
+👨🏻🚀	kişi astronavt açıq dəri tonu
+👨🏻🚒	kişi yanğınsöndürən açıq dəri tonu
+👨🏻🤝👨🏼	əl-ələ tutan iki kişi açıq dəri tonu orta-açıq dəri tonu
+👨🏻🤝👨🏽	əl-ələ tutan iki kişi açıq dəri tonu orta dəri tonu
+👨🏻🤝👨🏾	əl-ələ tutan iki kişi açıq dəri tonu orta-tünd dəri tonu
+👨🏻🤝👨🏿	əl-ələ tutan iki kişi açıq dəri tonu tünd dəri tonu
+👨🏻🦯	zond ilə kişi açıq dəri tonu
+👨🏻🦯➡	zond ilə kişi açıq dəri tonu sağa baxan
+👨🏻🦰	kişi açıq dəri tonu qırmızı saç
+👨🏻🦱	kişi açıq dəri tonu buruq saç
+👨🏻🦲	kişi açıq dəri tonu keçəl
+👨🏻🦳	kişi açıq dəri tonu ağ saç
+👨🏻🦼	motorlu oturacaqda kişi açıq dəri tonu
+👨🏻🦼➡	motorlu oturacaqda kişi açıq dəri tonu sağa baxan
+👨🏻🦽	manual oturacaqda kişi açıq dəri tonu
+👨🏻🦽➡	manual oturacaqda kişi açıq dəri tonu sağa baxan
+👨🏻🫯👨🏼	güləşçi kişi açıq dəri tonu orta-açıq dəri tonu
+👨🏻🫯👨🏽	güləşçi kişi açıq dəri tonu orta dəri tonu
+👨🏻🫯👨🏾	güləşçi kişi açıq dəri tonu orta-tünd dəri tonu
+👨🏻🫯👨🏿	güləşçi kişi açıq dəri tonu tünd dəri tonu
 👨🏼	kişi orta-açıq dəri tonu
-👨🏼‍✈	kişi pilot orta-açıq dəri tonu
-👨🏼‍❤‍👨🏻	ürəkli cütlük kişi kişi orta-açıq dəri tonu açıq dəri tonu
-👨🏼‍❤‍👨🏼	ürəkli cütlük kişi kişi orta-açıq dəri tonu
-👨🏼‍❤‍👨🏽	ürəkli cütlük kişi kişi orta-açıq dəri tonu orta dəri tonu
-👨🏼‍❤‍👨🏾	ürəkli cütlük kişi kişi orta-açıq dəri tonu orta-tünd dəri tonu
-👨🏼‍❤‍👨🏿	ürəkli cütlük kişi kişi orta-açıq dəri tonu tünd dəri tonu
-👨🏼‍❤‍💋‍👨🏻	öpüş kişi kişi orta-açıq dəri tonu açıq dəri tonu
-👨🏼‍❤‍💋‍👨🏼	öpüş kişi kişi orta-açıq dəri tonu
-👨🏼‍❤‍💋‍👨🏽	öpüş kişi kişi orta-açıq dəri tonu orta dəri tonu
-👨🏼‍❤‍💋‍👨🏾	öpüş kişi kişi orta-açıq dəri tonu orta-tünd dəri tonu
-👨🏼‍❤‍💋‍👨🏿	öpüş kişi kişi orta-açıq dəri tonu tünd dəri tonu
-👨🏼‍⚕	kişi həkim orta-açıq dəri tonu
-👨🏼‍⚖	kişi hakim orta-açıq dəri tonu
-👨🏼‍🌾	kişi fermer orta-açıq dəri tonu
-👨🏼‍🍳	kişi aşbaz orta-açıq dəri tonu
-👨🏼‍🍼	körpə əmizdirən kişi orta-açıq dəri tonu
-👨🏼‍🎓	oğlan tələbə orta-açıq dəri tonu
-👨🏼‍🎤	kişi müğənni orta-açıq dəri tonu
-👨🏼‍🎨	kişi rəssam orta-açıq dəri tonu
-👨🏼‍🏫	kişi müəllim orta-açıq dəri tonu
-👨🏼‍🏭	kişi fabrik işçisi orta-açıq dəri tonu
-👨🏼‍🐰‍👨🏻	rəqs edən kişi orta-açıq dəri tonu açıq dəri tonu
-👨🏼‍🐰‍👨🏽	rəqs edən kişi orta-açıq dəri tonu orta dəri tonu
-👨🏼‍🐰‍👨🏾	rəqs edən kişi orta-açıq dəri tonu orta-tünd dəri tonu
-👨🏼‍🐰‍👨🏿	rəqs edən kişi orta-açıq dəri tonu tünd dəri tonu
-👨🏼‍💻	kişi texnoloq orta-açıq dəri tonu
-👨🏼‍💼	kişi ofis işçisi orta-açıq dəri tonu
-👨🏼‍🔧	kişi mexanik orta-açıq dəri tonu
-👨🏼‍🔬	kişi alim orta-açıq dəri tonu
-👨🏼‍🚀	kişi astronavt orta-açıq dəri tonu
-👨🏼‍🚒	kişi yanğınsöndürən orta-açıq dəri tonu
-👨🏼‍🤝‍👨🏻	əl-ələ tutan iki kişi orta-açıq dəri tonu açıq dəri tonu
-👨🏼‍🤝‍👨🏽	əl-ələ tutan iki kişi orta-açıq dəri tonu orta dəri tonu
-👨🏼‍🤝‍👨🏾	əl-ələ tutan iki kişi orta-açıq dəri tonu orta-tünd dəri tonu
-👨🏼‍🤝‍👨🏿	əl-ələ tutan iki kişi orta-açıq dəri tonu tünd dəri tonu
-👨🏼‍🦯	zond ilə kişi orta-açıq dəri tonu
-👨🏼‍🦯‍➡	zond ilə kişi orta-açıq dəri tonu sağa baxan
-👨🏼‍🦰	kişi orta-açıq dəri tonu qırmızı saç
-👨🏼‍🦱	kişi orta-açıq dəri tonu buruq saç
-👨🏼‍🦲	kişi orta-açıq dəri tonu keçəl
-👨🏼‍🦳	kişi orta-açıq dəri tonu ağ saç
-👨🏼‍🦼	motorlu oturacaqda kişi orta-açıq dəri tonu
-👨🏼‍🦼‍➡	motorlu oturacaqda kişi orta-açıq dəri tonu sağa baxan
-👨🏼‍🦽	manual oturacaqda kişi orta-açıq dəri tonu
-👨🏼‍🦽‍➡	manual oturacaqda kişi orta-açıq dəri tonu sağa baxan
-👨🏼‍🫯‍👨🏻	güləşçi kişi orta-açıq dəri tonu açıq dəri tonu
-👨🏼‍🫯‍👨🏽	güləşçi kişi orta-açıq dəri tonu orta dəri tonu
-👨🏼‍🫯‍👨🏾	güləşçi kişi orta-açıq dəri tonu orta-tünd dəri tonu
-👨🏼‍🫯‍👨🏿	güləşçi kişi orta-açıq dəri tonu tünd dəri tonu
+👨🏼✈	kişi pilot orta-açıq dəri tonu
+👨🏼❤👨🏻	ürəkli cütlük kişi kişi orta-açıq dəri tonu açıq dəri tonu
+👨🏼❤👨🏼	ürəkli cütlük kişi kişi orta-açıq dəri tonu
+👨🏼❤👨🏽	ürəkli cütlük kişi kişi orta-açıq dəri tonu orta dəri tonu
+👨🏼❤👨🏾	ürəkli cütlük kişi kişi orta-açıq dəri tonu orta-tünd dəri tonu
+👨🏼❤👨🏿	ürəkli cütlük kişi kişi orta-açıq dəri tonu tünd dəri tonu
+👨🏼❤💋👨🏻	öpüş kişi kişi orta-açıq dəri tonu açıq dəri tonu
+👨🏼❤💋👨🏼	öpüş kişi kişi orta-açıq dəri tonu
+👨🏼❤💋👨🏽	öpüş kişi kişi orta-açıq dəri tonu orta dəri tonu
+👨🏼❤💋👨🏾	öpüş kişi kişi orta-açıq dəri tonu orta-tünd dəri tonu
+👨🏼❤💋👨🏿	öpüş kişi kişi orta-açıq dəri tonu tünd dəri tonu
+👨🏼⚕	kişi həkim orta-açıq dəri tonu
+👨🏼⚖	kişi hakim orta-açıq dəri tonu
+👨🏼🌾	kişi fermer orta-açıq dəri tonu
+👨🏼🍳	kişi aşbaz orta-açıq dəri tonu
+👨🏼🍼	körpə əmizdirən kişi orta-açıq dəri tonu
+👨🏼🎓	oğlan tələbə orta-açıq dəri tonu
+👨🏼🎤	kişi müğənni orta-açıq dəri tonu
+👨🏼🎨	kişi rəssam orta-açıq dəri tonu
+👨🏼🏫	kişi müəllim orta-açıq dəri tonu
+👨🏼🏭	kişi fabrik işçisi orta-açıq dəri tonu
+👨🏼🐰👨🏻	rəqs edən kişi orta-açıq dəri tonu açıq dəri tonu
+👨🏼🐰👨🏽	rəqs edən kişi orta-açıq dəri tonu orta dəri tonu
+👨🏼🐰👨🏾	rəqs edən kişi orta-açıq dəri tonu orta-tünd dəri tonu
+👨🏼🐰👨🏿	rəqs edən kişi orta-açıq dəri tonu tünd dəri tonu
+👨🏼💻	kişi texnoloq orta-açıq dəri tonu
+👨🏼💼	kişi ofis işçisi orta-açıq dəri tonu
+👨🏼🔧	kişi mexanik orta-açıq dəri tonu
+👨🏼🔬	kişi alim orta-açıq dəri tonu
+👨🏼🚀	kişi astronavt orta-açıq dəri tonu
+👨🏼🚒	kişi yanğınsöndürən orta-açıq dəri tonu
+👨🏼🤝👨🏻	əl-ələ tutan iki kişi orta-açıq dəri tonu açıq dəri tonu
+👨🏼🤝👨🏽	əl-ələ tutan iki kişi orta-açıq dəri tonu orta dəri tonu
+👨🏼🤝👨🏾	əl-ələ tutan iki kişi orta-açıq dəri tonu orta-tünd dəri tonu
+👨🏼🤝👨🏿	əl-ələ tutan iki kişi orta-açıq dəri tonu tünd dəri tonu
+👨🏼🦯	zond ilə kişi orta-açıq dəri tonu
+👨🏼🦯➡	zond ilə kişi orta-açıq dəri tonu sağa baxan
+👨🏼🦰	kişi orta-açıq dəri tonu qırmızı saç
+👨🏼🦱	kişi orta-açıq dəri tonu buruq saç
+👨🏼🦲	kişi orta-açıq dəri tonu keçəl
+👨🏼🦳	kişi orta-açıq dəri tonu ağ saç
+👨🏼🦼	motorlu oturacaqda kişi orta-açıq dəri tonu
+👨🏼🦼➡	motorlu oturacaqda kişi orta-açıq dəri tonu sağa baxan
+👨🏼🦽	manual oturacaqda kişi orta-açıq dəri tonu
+👨🏼🦽➡	manual oturacaqda kişi orta-açıq dəri tonu sağa baxan
+👨🏼🫯👨🏻	güləşçi kişi orta-açıq dəri tonu açıq dəri tonu
+👨🏼🫯👨🏽	güləşçi kişi orta-açıq dəri tonu orta dəri tonu
+👨🏼🫯👨🏾	güləşçi kişi orta-açıq dəri tonu orta-tünd dəri tonu
+👨🏼🫯👨🏿	güləşçi kişi orta-açıq dəri tonu tünd dəri tonu
 👨🏽	kişi orta dəri tonu
-👨🏽‍✈	kişi pilot orta dəri tonu
-👨🏽‍❤‍👨🏻	ürəkli cütlük kişi kişi orta dəri tonu açıq dəri tonu
-👨🏽‍❤‍👨🏼	ürəkli cütlük kişi kişi orta dəri tonu orta-açıq dəri tonu
-👨🏽‍❤‍👨🏽	ürəkli cütlük kişi kişi orta dəri tonu
-👨🏽‍❤‍👨🏾	ürəkli cütlük kişi kişi orta dəri tonu orta-tünd dəri tonu
-👨🏽‍❤‍👨🏿	ürəkli cütlük kişi kişi orta dəri tonu tünd dəri tonu
-👨🏽‍❤‍💋‍👨🏻	öpüş kişi kişi orta dəri tonu açıq dəri tonu
-👨🏽‍❤‍💋‍👨🏼	öpüş kişi kişi orta dəri tonu orta-açıq dəri tonu
-👨🏽‍❤‍💋‍👨🏽	öpüş kişi kişi orta dəri tonu
-👨🏽‍❤‍💋‍👨🏾	öpüş kişi kişi orta dəri tonu orta-tünd dəri tonu
-👨🏽‍❤‍💋‍👨🏿	öpüş kişi kişi orta dəri tonu tünd dəri tonu
-👨🏽‍⚕	kişi həkim orta dəri tonu
-👨🏽‍⚖	kişi hakim orta dəri tonu
-👨🏽‍🌾	kişi fermer orta dəri tonu
-👨🏽‍🍳	kişi aşbaz orta dəri tonu
-👨🏽‍🍼	körpə əmizdirən kişi orta dəri tonu
-👨🏽‍🎓	oğlan tələbə orta dəri tonu
-👨🏽‍🎤	kişi müğənni orta dəri tonu
-👨🏽‍🎨	kişi rəssam orta dəri tonu
-👨🏽‍🏫	kişi müəllim orta dəri tonu
-👨🏽‍🏭	kişi fabrik işçisi orta dəri tonu
-👨🏽‍🐰‍👨🏻	rəqs edən kişi orta dəri tonu açıq dəri tonu
-👨🏽‍🐰‍👨🏼	rəqs edən kişi orta dəri tonu orta-açıq dəri tonu
-👨🏽‍🐰‍👨🏾	rəqs edən kişi orta dəri tonu orta-tünd dəri tonu
-👨🏽‍🐰‍👨🏿	rəqs edən kişi orta dəri tonu tünd dəri tonu
-👨🏽‍💻	kişi texnoloq orta dəri tonu
-👨🏽‍💼	kişi ofis işçisi orta dəri tonu
-👨🏽‍🔧	kişi mexanik orta dəri tonu
-👨🏽‍🔬	kişi alim orta dəri tonu
-👨🏽‍🚀	kişi astronavt orta dəri tonu
-👨🏽‍🚒	kişi yanğınsöndürən orta dəri tonu
-👨🏽‍🤝‍👨🏻	əl-ələ tutan iki kişi orta dəri tonu açıq dəri tonu
-👨🏽‍🤝‍👨🏼	əl-ələ tutan iki kişi orta dəri tonu orta-açıq dəri tonu
-👨🏽‍🤝‍👨🏾	əl-ələ tutan iki kişi orta dəri tonu orta-tünd dəri tonu
-👨🏽‍🤝‍👨🏿	əl-ələ tutan iki kişi orta dəri tonu tünd dəri tonu
-👨🏽‍🦯	zond ilə kişi orta dəri tonu
-👨🏽‍🦯‍➡	zond ilə kişi orta dəri tonu sağa baxan
-👨🏽‍🦰	kişi orta dəri tonu qırmızı saç
-👨🏽‍🦱	kişi orta dəri tonu buruq saç
-👨🏽‍🦲	kişi orta dəri tonu keçəl
-👨🏽‍🦳	kişi orta dəri tonu ağ saç
-👨🏽‍🦼	motorlu oturacaqda kişi orta dəri tonu
-👨🏽‍🦼‍➡	motorlu oturacaqda kişi orta dəri tonu sağa baxan
-👨🏽‍🦽	manual oturacaqda kişi orta dəri tonu
-👨🏽‍🦽‍➡	manual oturacaqda kişi orta dəri tonu sağa baxan
-👨🏽‍🫯‍👨🏻	güləşçi kişi orta dəri tonu açıq dəri tonu
-👨🏽‍🫯‍👨🏼	güləşçi kişi orta dəri tonu orta-açıq dəri tonu
-👨🏽‍🫯‍👨🏾	güləşçi kişi orta dəri tonu orta-tünd dəri tonu
-👨🏽‍🫯‍👨🏿	güləşçi kişi orta dəri tonu tünd dəri tonu
+👨🏽✈	kişi pilot orta dəri tonu
+👨🏽❤👨🏻	ürəkli cütlük kişi kişi orta dəri tonu açıq dəri tonu
+👨🏽❤👨🏼	ürəkli cütlük kişi kişi orta dəri tonu orta-açıq dəri tonu
+👨🏽❤👨🏽	ürəkli cütlük kişi kişi orta dəri tonu
+👨🏽❤👨🏾	ürəkli cütlük kişi kişi orta dəri tonu orta-tünd dəri tonu
+👨🏽❤👨🏿	ürəkli cütlük kişi kişi orta dəri tonu tünd dəri tonu
+👨🏽❤💋👨🏻	öpüş kişi kişi orta dəri tonu açıq dəri tonu
+👨🏽❤💋👨🏼	öpüş kişi kişi orta dəri tonu orta-açıq dəri tonu
+👨🏽❤💋👨🏽	öpüş kişi kişi orta dəri tonu
+👨🏽❤💋👨🏾	öpüş kişi kişi orta dəri tonu orta-tünd dəri tonu
+👨🏽❤💋👨🏿	öpüş kişi kişi orta dəri tonu tünd dəri tonu
+👨🏽⚕	kişi həkim orta dəri tonu
+👨🏽⚖	kişi hakim orta dəri tonu
+👨🏽🌾	kişi fermer orta dəri tonu
+👨🏽🍳	kişi aşbaz orta dəri tonu
+👨🏽🍼	körpə əmizdirən kişi orta dəri tonu
+👨🏽🎓	oğlan tələbə orta dəri tonu
+👨🏽🎤	kişi müğənni orta dəri tonu
+👨🏽🎨	kişi rəssam orta dəri tonu
+👨🏽🏫	kişi müəllim orta dəri tonu
+👨🏽🏭	kişi fabrik işçisi orta dəri tonu
+👨🏽🐰👨🏻	rəqs edən kişi orta dəri tonu açıq dəri tonu
+👨🏽🐰👨🏼	rəqs edən kişi orta dəri tonu orta-açıq dəri tonu
+👨🏽🐰👨🏾	rəqs edən kişi orta dəri tonu orta-tünd dəri tonu
+👨🏽🐰👨🏿	rəqs edən kişi orta dəri tonu tünd dəri tonu
+👨🏽💻	kişi texnoloq orta dəri tonu
+👨🏽💼	kişi ofis işçisi orta dəri tonu
+👨🏽🔧	kişi mexanik orta dəri tonu
+👨🏽🔬	kişi alim orta dəri tonu
+👨🏽🚀	kişi astronavt orta dəri tonu
+👨🏽🚒	kişi yanğınsöndürən orta dəri tonu
+👨🏽🤝👨🏻	əl-ələ tutan iki kişi orta dəri tonu açıq dəri tonu
+👨🏽🤝👨🏼	əl-ələ tutan iki kişi orta dəri tonu orta-açıq dəri tonu
+👨🏽🤝👨🏾	əl-ələ tutan iki kişi orta dəri tonu orta-tünd dəri tonu
+👨🏽🤝👨🏿	əl-ələ tutan iki kişi orta dəri tonu tünd dəri tonu
+👨🏽🦯	zond ilə kişi orta dəri tonu
+👨🏽🦯➡	zond ilə kişi orta dəri tonu sağa baxan
+👨🏽🦰	kişi orta dəri tonu qırmızı saç
+👨🏽🦱	kişi orta dəri tonu buruq saç
+👨🏽🦲	kişi orta dəri tonu keçəl
+👨🏽🦳	kişi orta dəri tonu ağ saç
+👨🏽🦼	motorlu oturacaqda kişi orta dəri tonu
+👨🏽🦼➡	motorlu oturacaqda kişi orta dəri tonu sağa baxan
+👨🏽🦽	manual oturacaqda kişi orta dəri tonu
+👨🏽🦽➡	manual oturacaqda kişi orta dəri tonu sağa baxan
+👨🏽🫯👨🏻	güləşçi kişi orta dəri tonu açıq dəri tonu
+👨🏽🫯👨🏼	güləşçi kişi orta dəri tonu orta-açıq dəri tonu
+👨🏽🫯👨🏾	güləşçi kişi orta dəri tonu orta-tünd dəri tonu
+👨🏽🫯👨🏿	güləşçi kişi orta dəri tonu tünd dəri tonu
 👨🏾	kişi orta-tünd dəri tonu
-👨🏾‍✈	kişi pilot orta-tünd dəri tonu
-👨🏾‍❤‍👨🏻	ürəkli cütlük kişi kişi orta-tünd dəri tonu açıq dəri tonu
-👨🏾‍❤‍👨🏼	ürəkli cütlük kişi kişi orta-tünd dəri tonu orta-açıq dəri tonu
-👨🏾‍❤‍👨🏽	ürəkli cütlük kişi kişi orta-tünd dəri tonu orta dəri tonu
-👨🏾‍❤‍👨🏾	ürəkli cütlük kişi kişi orta-tünd dəri tonu
-👨🏾‍❤‍👨🏿	ürəkli cütlük kişi kişi orta-tünd dəri tonu tünd dəri tonu
-👨🏾‍❤‍💋‍👨🏻	öpüş kişi kişi orta-tünd dəri tonu açıq dəri tonu
-👨🏾‍❤‍💋‍👨🏼	öpüş kişi kişi orta-tünd dəri tonu orta-açıq dəri tonu
-👨🏾‍❤‍💋‍👨🏽	öpüş kişi kişi orta-tünd dəri tonu orta dəri tonu
-👨🏾‍❤‍💋‍👨🏾	öpüş kişi kişi orta-tünd dəri tonu
-👨🏾‍❤‍💋‍👨🏿	öpüş kişi kişi orta-tünd dəri tonu tünd dəri tonu
-👨🏾‍⚕	kişi həkim orta-tünd dəri tonu
-👨🏾‍⚖	kişi hakim orta-tünd dəri tonu
-👨🏾‍🌾	kişi fermer orta-tünd dəri tonu
-👨🏾‍🍳	kişi aşbaz orta-tünd dəri tonu
-👨🏾‍🍼	körpə əmizdirən kişi orta-tünd dəri tonu
-👨🏾‍🎓	oğlan tələbə orta-tünd dəri tonu
-👨🏾‍🎤	kişi müğənni orta-tünd dəri tonu
-👨🏾‍🎨	kişi rəssam orta-tünd dəri tonu
-👨🏾‍🏫	kişi müəllim orta-tünd dəri tonu
-👨🏾‍🏭	kişi fabrik işçisi orta-tünd dəri tonu
-👨🏾‍🐰‍👨🏻	rəqs edən kişi orta-tünd dəri tonu açıq dəri tonu
-👨🏾‍🐰‍👨🏼	rəqs edən kişi orta-tünd dəri tonu orta-açıq dəri tonu
-👨🏾‍🐰‍👨🏽	rəqs edən kişi orta-tünd dəri tonu orta dəri tonu
-👨🏾‍🐰‍👨🏿	rəqs edən kişi orta-tünd dəri tonu tünd dəri tonu
-👨🏾‍💻	kişi texnoloq orta-tünd dəri tonu
-👨🏾‍💼	kişi ofis işçisi orta-tünd dəri tonu
-👨🏾‍🔧	kişi mexanik orta-tünd dəri tonu
-👨🏾‍🔬	kişi alim orta-tünd dəri tonu
-👨🏾‍🚀	kişi astronavt orta-tünd dəri tonu
-👨🏾‍🚒	kişi yanğınsöndürən orta-tünd dəri tonu
-👨🏾‍🤝‍👨🏻	əl-ələ tutan iki kişi orta-tünd dəri tonu açıq dəri tonu
-👨🏾‍🤝‍👨🏼	əl-ələ tutan iki kişi orta-tünd dəri tonu orta-açıq dəri tonu
-👨🏾‍🤝‍👨🏽	əl-ələ tutan iki kişi orta-tünd dəri tonu orta dəri tonu
-👨🏾‍🤝‍👨🏿	əl-ələ tutan iki kişi orta-tünd dəri tonu tünd dəri tonu
-👨🏾‍🦯	zond ilə kişi orta-tünd dəri tonu
-👨🏾‍🦯‍➡	zond ilə kişi orta-tünd dəri tonu sağa baxan
-👨🏾‍🦰	kişi orta-tünd dəri tonu qırmızı saç
-👨🏾‍🦱	kişi orta-tünd dəri tonu buruq saç
-👨🏾‍🦲	kişi orta-tünd dəri tonu keçəl
-👨🏾‍🦳	kişi orta-tünd dəri tonu ağ saç
-👨🏾‍🦼	motorlu oturacaqda kişi orta-tünd dəri tonu
-👨🏾‍🦼‍➡	motorlu oturacaqda kişi orta-tünd dəri tonu sağa baxan
-👨🏾‍🦽	manual oturacaqda kişi orta-tünd dəri tonu
-👨🏾‍🦽‍➡	manual oturacaqda kişi orta-tünd dəri tonu sağa baxan
-👨🏾‍🫯‍👨🏻	güləşçi kişi orta-tünd dəri tonu açıq dəri tonu
-👨🏾‍🫯‍👨🏼	güləşçi kişi orta-tünd dəri tonu orta-açıq dəri tonu
-👨🏾‍🫯‍👨🏽	güləşçi kişi orta-tünd dəri tonu orta dəri tonu
-👨🏾‍🫯‍👨🏿	güləşçi kişi orta-tünd dəri tonu tünd dəri tonu
+👨🏾✈	kişi pilot orta-tünd dəri tonu
+👨🏾❤👨🏻	ürəkli cütlük kişi kişi orta-tünd dəri tonu açıq dəri tonu
+👨🏾❤👨🏼	ürəkli cütlük kişi kişi orta-tünd dəri tonu orta-açıq dəri tonu
+👨🏾❤👨🏽	ürəkli cütlük kişi kişi orta-tünd dəri tonu orta dəri tonu
+👨🏾❤👨🏾	ürəkli cütlük kişi kişi orta-tünd dəri tonu
+👨🏾❤👨🏿	ürəkli cütlük kişi kişi orta-tünd dəri tonu tünd dəri tonu
+👨🏾❤💋👨🏻	öpüş kişi kişi orta-tünd dəri tonu açıq dəri tonu
+👨🏾❤💋👨🏼	öpüş kişi kişi orta-tünd dəri tonu orta-açıq dəri tonu
+👨🏾❤💋👨🏽	öpüş kişi kişi orta-tünd dəri tonu orta dəri tonu
+👨🏾❤💋👨🏾	öpüş kişi kişi orta-tünd dəri tonu
+👨🏾❤💋👨🏿	öpüş kişi kişi orta-tünd dəri tonu tünd dəri tonu
+👨🏾⚕	kişi həkim orta-tünd dəri tonu
+👨🏾⚖	kişi hakim orta-tünd dəri tonu
+👨🏾🌾	kişi fermer orta-tünd dəri tonu
+👨🏾🍳	kişi aşbaz orta-tünd dəri tonu
+👨🏾🍼	körpə əmizdirən kişi orta-tünd dəri tonu
+👨🏾🎓	oğlan tələbə orta-tünd dəri tonu
+👨🏾🎤	kişi müğənni orta-tünd dəri tonu
+👨🏾🎨	kişi rəssam orta-tünd dəri tonu
+👨🏾🏫	kişi müəllim orta-tünd dəri tonu
+👨🏾🏭	kişi fabrik işçisi orta-tünd dəri tonu
+👨🏾🐰👨🏻	rəqs edən kişi orta-tünd dəri tonu açıq dəri tonu
+👨🏾🐰👨🏼	rəqs edən kişi orta-tünd dəri tonu orta-açıq dəri tonu
+👨🏾🐰👨🏽	rəqs edən kişi orta-tünd dəri tonu orta dəri tonu
+👨🏾🐰👨🏿	rəqs edən kişi orta-tünd dəri tonu tünd dəri tonu
+👨🏾💻	kişi texnoloq orta-tünd dəri tonu
+👨🏾💼	kişi ofis işçisi orta-tünd dəri tonu
+👨🏾🔧	kişi mexanik orta-tünd dəri tonu
+👨🏾🔬	kişi alim orta-tünd dəri tonu
+👨🏾🚀	kişi astronavt orta-tünd dəri tonu
+👨🏾🚒	kişi yanğınsöndürən orta-tünd dəri tonu
+👨🏾🤝👨🏻	əl-ələ tutan iki kişi orta-tünd dəri tonu açıq dəri tonu
+👨🏾🤝👨🏼	əl-ələ tutan iki kişi orta-tünd dəri tonu orta-açıq dəri tonu
+👨🏾🤝👨🏽	əl-ələ tutan iki kişi orta-tünd dəri tonu orta dəri tonu
+👨🏾🤝👨🏿	əl-ələ tutan iki kişi orta-tünd dəri tonu tünd dəri tonu
+👨🏾🦯	zond ilə kişi orta-tünd dəri tonu
+👨🏾🦯➡	zond ilə kişi orta-tünd dəri tonu sağa baxan
+👨🏾🦰	kişi orta-tünd dəri tonu qırmızı saç
+👨🏾🦱	kişi orta-tünd dəri tonu buruq saç
+👨🏾🦲	kişi orta-tünd dəri tonu keçəl
+👨🏾🦳	kişi orta-tünd dəri tonu ağ saç
+👨🏾🦼	motorlu oturacaqda kişi orta-tünd dəri tonu
+👨🏾🦼➡	motorlu oturacaqda kişi orta-tünd dəri tonu sağa baxan
+👨🏾🦽	manual oturacaqda kişi orta-tünd dəri tonu
+👨🏾🦽➡	manual oturacaqda kişi orta-tünd dəri tonu sağa baxan
+👨🏾🫯👨🏻	güləşçi kişi orta-tünd dəri tonu açıq dəri tonu
+👨🏾🫯👨🏼	güləşçi kişi orta-tünd dəri tonu orta-açıq dəri tonu
+👨🏾🫯👨🏽	güləşçi kişi orta-tünd dəri tonu orta dəri tonu
+👨🏾🫯👨🏿	güləşçi kişi orta-tünd dəri tonu tünd dəri tonu
 👨🏿	kişi tünd dəri tonu
-👨🏿‍✈	kişi pilot tünd dəri tonu
-👨🏿‍❤‍👨🏻	ürəkli cütlük kişi kişi tünd dəri tonu açıq dəri tonu
-👨🏿‍❤‍👨🏼	ürəkli cütlük kişi kişi tünd dəri tonu orta-açıq dəri tonu
-👨🏿‍❤‍👨🏽	ürəkli cütlük kişi kişi tünd dəri tonu orta dəri tonu
-👨🏿‍❤‍👨🏾	ürəkli cütlük kişi kişi tünd dəri tonu orta-tünd dəri tonu
-👨🏿‍❤‍👨🏿	ürəkli cütlük kişi kişi tünd dəri tonu
-👨🏿‍❤‍💋‍👨🏻	öpüş kişi kişi tünd dəri tonu açıq dəri tonu
-👨🏿‍❤‍💋‍👨🏼	öpüş kişi kişi tünd dəri tonu orta-açıq dəri tonu
-👨🏿‍❤‍💋‍👨🏽	öpüş kişi kişi tünd dəri tonu orta dəri tonu
-👨🏿‍❤‍💋‍👨🏾	öpüş kişi kişi tünd dəri tonu orta-tünd dəri tonu
-👨🏿‍❤‍💋‍👨🏿	öpüş kişi kişi tünd dəri tonu
-👨🏿‍⚕	kişi həkim tünd dəri tonu
-👨🏿‍⚖	kişi hakim tünd dəri tonu
-👨🏿‍🌾	kişi fermer tünd dəri tonu
-👨🏿‍🍳	kişi aşbaz tünd dəri tonu
-👨🏿‍🍼	körpə əmizdirən kişi tünd dəri tonu
-👨🏿‍🎓	oğlan tələbə tünd dəri tonu
-👨🏿‍🎤	kişi müğənni tünd dəri tonu
-👨🏿‍🎨	kişi rəssam tünd dəri tonu
-👨🏿‍🏫	kişi müəllim tünd dəri tonu
-👨🏿‍🏭	kişi fabrik işçisi tünd dəri tonu
-👨🏿‍🐰‍👨🏻	rəqs edən kişi tünd dəri tonu açıq dəri tonu
-👨🏿‍🐰‍👨🏼	rəqs edən kişi tünd dəri tonu orta-açıq dəri tonu
-👨🏿‍🐰‍👨🏽	rəqs edən kişi tünd dəri tonu orta dəri tonu
-👨🏿‍🐰‍👨🏾	rəqs edən kişi tünd dəri tonu orta-tünd dəri tonu
-👨🏿‍💻	kişi texnoloq tünd dəri tonu
-👨🏿‍💼	kişi ofis işçisi tünd dəri tonu
-👨🏿‍🔧	kişi mexanik tünd dəri tonu
-👨🏿‍🔬	kişi alim tünd dəri tonu
-👨🏿‍🚀	kişi astronavt tünd dəri tonu
-👨🏿‍🚒	kişi yanğınsöndürən tünd dəri tonu
-👨🏿‍🤝‍👨🏻	əl-ələ tutan iki kişi tünd dəri tonu açıq dəri tonu
-👨🏿‍🤝‍👨🏼	əl-ələ tutan iki kişi tünd dəri tonu orta-açıq dəri tonu
-👨🏿‍🤝‍👨🏽	əl-ələ tutan iki kişi tünd dəri tonu orta dəri tonu
-👨🏿‍🤝‍👨🏾	əl-ələ tutan iki kişi tünd dəri tonu orta-tünd dəri tonu
-👨🏿‍🦯	zond ilə kişi tünd dəri tonu
-👨🏿‍🦯‍➡	zond ilə kişi tünd dəri tonu sağa baxan
-👨🏿‍🦰	kişi tünd dəri tonu qırmızı saç
-👨🏿‍🦱	kişi tünd dəri tonu buruq saç
-👨🏿‍🦲	kişi tünd dəri tonu keçəl
-👨🏿‍🦳	kişi tünd dəri tonu ağ saç
-👨🏿‍🦼	motorlu oturacaqda kişi tünd dəri tonu
-👨🏿‍🦼‍➡	motorlu oturacaqda kişi tünd dəri tonu sağa baxan
-👨🏿‍🦽	manual oturacaqda kişi tünd dəri tonu
-👨🏿‍🦽‍➡	manual oturacaqda kişi tünd dəri tonu sağa baxan
-👨🏿‍🫯‍👨🏻	güləşçi kişi tünd dəri tonu açıq dəri tonu
-👨🏿‍🫯‍👨🏼	güləşçi kişi tünd dəri tonu orta-açıq dəri tonu
-👨🏿‍🫯‍👨🏽	güləşçi kişi tünd dəri tonu orta dəri tonu
-👨🏿‍🫯‍👨🏾	güləşçi kişi tünd dəri tonu orta-tünd dəri tonu
-👨‍👦	ailə kişi oğlan
-👨‍👦‍👦	ailə kişi oğlan oğlan
-👨‍👧	ailə kişi qız uşağı
-👨‍👧‍👦	ailə kişi qız uşağı oğlan
-👨‍👧‍👧	ailə kişi qız uşağı qız uşağı
-👨‍👨‍👦	ailə kişi kişi oğlan
-👨‍👨‍👦‍👦	ailə kişi kişi oğlan oğlan
-👨‍👨‍👧	ailə kişi kişi qız uşağı
-👨‍👨‍👧‍👦	ailə kişi kişi qız uşağı oğlan
-👨‍👨‍👧‍👧	ailə kişi kişi qız uşağı qız uşağı
-👨‍👩‍👦	ailə kişi qadın oğlan
-👨‍👩‍👦‍👦	ailə kişi qadın oğlan oğlan
-👨‍👩‍👧	ailə kişi qadın qız uşağı
-👨‍👩‍👧‍👦	ailə kişi qadın qız uşağı oğlan
-👨‍👩‍👧‍👧	ailə kişi qadın qız uşağı qız uşağı
-👨‍💻	kişi texnoloq
-👨‍💼	kişi ofis işçisi
-👨‍🔧	kişi mexanik
-👨‍🔬	kişi alim
-👨‍🚀	kişi astronavt
-👨‍🚒	kişi yanğınsöndürən
-👨‍🦯	zond ilə kişi
-👨‍🦯‍➡	zond ilə kişi sağa baxan
-👨‍🦰	kişi qırmızı saç
-👨‍🦱	kişi buruq saç
-👨‍🦲	kişi keçəl
-👨‍🦳	kişi ağ saç
-👨‍🦼	motorlu oturacaqda kişi
-👨‍🦼‍➡	motorlu oturacaqda kişi sağa baxan
-👨‍🦽	manual oturacaqda kişi
-👨‍🦽‍➡	manual oturacaqda kişi sağa baxan
+👨🏿✈	kişi pilot tünd dəri tonu
+👨🏿❤👨🏻	ürəkli cütlük kişi kişi tünd dəri tonu açıq dəri tonu
+👨🏿❤👨🏼	ürəkli cütlük kişi kişi tünd dəri tonu orta-açıq dəri tonu
+👨🏿❤👨🏽	ürəkli cütlük kişi kişi tünd dəri tonu orta dəri tonu
+👨🏿❤👨🏾	ürəkli cütlük kişi kişi tünd dəri tonu orta-tünd dəri tonu
+👨🏿❤👨🏿	ürəkli cütlük kişi kişi tünd dəri tonu
+👨🏿❤💋👨🏻	öpüş kişi kişi tünd dəri tonu açıq dəri tonu
+👨🏿❤💋👨🏼	öpüş kişi kişi tünd dəri tonu orta-açıq dəri tonu
+👨🏿❤💋👨🏽	öpüş kişi kişi tünd dəri tonu orta dəri tonu
+👨🏿❤💋👨🏾	öpüş kişi kişi tünd dəri tonu orta-tünd dəri tonu
+👨🏿❤💋👨🏿	öpüş kişi kişi tünd dəri tonu
+👨🏿⚕	kişi həkim tünd dəri tonu
+👨🏿⚖	kişi hakim tünd dəri tonu
+👨🏿🌾	kişi fermer tünd dəri tonu
+👨🏿🍳	kişi aşbaz tünd dəri tonu
+👨🏿🍼	körpə əmizdirən kişi tünd dəri tonu
+👨🏿🎓	oğlan tələbə tünd dəri tonu
+👨🏿🎤	kişi müğənni tünd dəri tonu
+👨🏿🎨	kişi rəssam tünd dəri tonu
+👨🏿🏫	kişi müəllim tünd dəri tonu
+👨🏿🏭	kişi fabrik işçisi tünd dəri tonu
+👨🏿🐰👨🏻	rəqs edən kişi tünd dəri tonu açıq dəri tonu
+👨🏿🐰👨🏼	rəqs edən kişi tünd dəri tonu orta-açıq dəri tonu
+👨🏿🐰👨🏽	rəqs edən kişi tünd dəri tonu orta dəri tonu
+👨🏿🐰👨🏾	rəqs edən kişi tünd dəri tonu orta-tünd dəri tonu
+👨🏿💻	kişi texnoloq tünd dəri tonu
+👨🏿💼	kişi ofis işçisi tünd dəri tonu
+👨🏿🔧	kişi mexanik tünd dəri tonu
+👨🏿🔬	kişi alim tünd dəri tonu
+👨🏿🚀	kişi astronavt tünd dəri tonu
+👨🏿🚒	kişi yanğınsöndürən tünd dəri tonu
+👨🏿🤝👨🏻	əl-ələ tutan iki kişi tünd dəri tonu açıq dəri tonu
+👨🏿🤝👨🏼	əl-ələ tutan iki kişi tünd dəri tonu orta-açıq dəri tonu
+👨🏿🤝👨🏽	əl-ələ tutan iki kişi tünd dəri tonu orta dəri tonu
+👨🏿🤝👨🏾	əl-ələ tutan iki kişi tünd dəri tonu orta-tünd dəri tonu
+👨🏿🦯	zond ilə kişi tünd dəri tonu
+👨🏿🦯➡	zond ilə kişi tünd dəri tonu sağa baxan
+👨🏿🦰	kişi tünd dəri tonu qırmızı saç
+👨🏿🦱	kişi tünd dəri tonu buruq saç
+👨🏿🦲	kişi tünd dəri tonu keçəl
+👨🏿🦳	kişi tünd dəri tonu ağ saç
+👨🏿🦼	motorlu oturacaqda kişi tünd dəri tonu
+👨🏿🦼➡	motorlu oturacaqda kişi tünd dəri tonu sağa baxan
+👨🏿🦽	manual oturacaqda kişi tünd dəri tonu
+👨🏿🦽➡	manual oturacaqda kişi tünd dəri tonu sağa baxan
+👨🏿🫯👨🏻	güləşçi kişi tünd dəri tonu açıq dəri tonu
+👨🏿🫯👨🏼	güləşçi kişi tünd dəri tonu orta-açıq dəri tonu
+👨🏿🫯👨🏽	güləşçi kişi tünd dəri tonu orta dəri tonu
+👨🏿🫯👨🏾	güləşçi kişi tünd dəri tonu orta-tünd dəri tonu
+👨👦	ailə kişi oğlan
+👨👦👦	ailə kişi oğlan oğlan
+👨👧	ailə kişi qız uşağı
+👨👧👦	ailə kişi qız uşağı oğlan
+👨👧👧	ailə kişi qız uşağı qız uşağı
+👨👨👦	ailə kişi kişi oğlan
+👨👨👦👦	ailə kişi kişi oğlan oğlan
+👨👨👧	ailə kişi kişi qız uşağı
+👨👨👧👦	ailə kişi kişi qız uşağı oğlan
+👨👨👧👧	ailə kişi kişi qız uşağı qız uşağı
+👨👩👦	ailə kişi qadın oğlan
+👨👩👦👦	ailə kişi qadın oğlan oğlan
+👨👩👧	ailə kişi qadın qız uşağı
+👨👩👧👦	ailə kişi qadın qız uşağı oğlan
+👨👩👧👧	ailə kişi qadın qız uşağı qız uşağı
+👨💻	kişi texnoloq
+👨💼	kişi ofis işçisi
+👨🔧	kişi mexanik
+👨🔬	kişi alim
+👨🚀	kişi astronavt
+👨🚒	kişi yanğınsöndürən
+👨🦯	zond ilə kişi
+👨🦯➡	zond ilə kişi sağa baxan
+👨🦰	kişi qırmızı saç
+👨🦱	kişi buruq saç
+👨🦲	kişi keçəl
+👨🦳	kişi ağ saç
+👨🦼	motorlu oturacaqda kişi
+👨🦼➡	motorlu oturacaqda kişi sağa baxan
+👨🦽	manual oturacaqda kişi
+👨🦽➡	manual oturacaqda kişi sağa baxan
 👩	qadın
-👩‍✈	qadın pilot
-👩‍❤‍👨	ürəkli cütlük qadın kişi
-👩‍❤‍👩	ürəkli cütlük qadın qadın
-👩‍❤‍💋‍👨	öpüş qadın kişi
-👩‍❤‍💋‍👩	öpüş qadın qadın
-👩‍⚕	qadın həkim
-👩‍⚖	qadın hakim
-👩‍🌾	qadın fermer
-👩‍🍳	qadın aşbaz
-👩‍🍼	körpə əmizdirən qadın
-👩‍🎓	qız tələbə
-👩‍🎤	qadın müğənni
-👩‍🎨	qadın rəssam
-👩‍🏫	qadın müəllim
-👩‍🏭	qadın fabrik işçisi
+👩✈	qadın pilot
+👩❤👨	ürəkli cütlük qadın kişi
+👩❤👩	ürəkli cütlük qadın qadın
+👩❤💋👨	öpüş qadın kişi
+👩❤💋👩	öpüş qadın qadın
+👩⚕	qadın həkim
+👩⚖	qadın hakim
+👩🌾	qadın fermer
+👩🍳	qadın aşbaz
+👩🍼	körpə əmizdirən qadın
+👩🎓	qız tələbə
+👩🎤	qadın müğənni
+👩🎨	qadın rəssam
+👩🏫	qadın müəllim
+👩🏭	qadın fabrik işçisi
 👩🏻	qadın açıq dəri tonu
-👩🏻‍✈	qadın pilot açıq dəri tonu
-👩🏻‍❤‍👨🏻	ürəkli cütlük qadın kişi açıq dəri tonu
-👩🏻‍❤‍👨🏼	ürəkli cütlük qadın kişi açıq dəri tonu orta-açıq dəri tonu
-👩🏻‍❤‍👨🏽	ürəkli cütlük qadın kişi açıq dəri tonu orta dəri tonu
-👩🏻‍❤‍👨🏾	ürəkli cütlük qadın kişi açıq dəri tonu orta-tünd dəri tonu
-👩🏻‍❤‍👨🏿	ürəkli cütlük qadın kişi açıq dəri tonu tünd dəri tonu
-👩🏻‍❤‍👩🏻	ürəkli cütlük qadın qadın açıq dəri tonu
-👩🏻‍❤‍👩🏼	ürəkli cütlük qadın qadın açıq dəri tonu orta-açıq dəri tonu
-👩🏻‍❤‍👩🏽	ürəkli cütlük qadın qadın açıq dəri tonu orta dəri tonu
-👩🏻‍❤‍👩🏾	ürəkli cütlük qadın qadın açıq dəri tonu orta-tünd dəri tonu
-👩🏻‍❤‍👩🏿	ürəkli cütlük qadın qadın açıq dəri tonu tünd dəri tonu
-👩🏻‍❤‍💋‍👨🏻	öpüş qadın kişi açıq dəri tonu
-👩🏻‍❤‍💋‍👨🏼	öpüş qadın kişi açıq dəri tonu orta-açıq dəri tonu
-👩🏻‍❤‍💋‍👨🏽	öpüş qadın kişi açıq dəri tonu orta dəri tonu
-👩🏻‍❤‍💋‍👨🏾	öpüş qadın kişi açıq dəri tonu orta-tünd dəri tonu
-👩🏻‍❤‍💋‍👨🏿	öpüş qadın kişi açıq dəri tonu tünd dəri tonu
-👩🏻‍❤‍💋‍👩🏻	öpüş qadın qadın açıq dəri tonu
-👩🏻‍❤‍💋‍👩🏼	öpüş qadın qadın açıq dəri tonu orta-açıq dəri tonu
-👩🏻‍❤‍💋‍👩🏽	öpüş qadın qadın açıq dəri tonu orta dəri tonu
-👩🏻‍❤‍💋‍👩🏾	öpüş qadın qadın açıq dəri tonu orta-tünd dəri tonu
-👩🏻‍❤‍💋‍👩🏿	öpüş qadın qadın açıq dəri tonu tünd dəri tonu
-👩🏻‍⚕	qadın həkim açıq dəri tonu
-👩🏻‍⚖	qadın hakim açıq dəri tonu
-👩🏻‍🌾	qadın fermer açıq dəri tonu
-👩🏻‍🍳	qadın aşbaz açıq dəri tonu
-👩🏻‍🍼	körpə əmizdirən qadın açıq dəri tonu
-👩🏻‍🎓	qız tələbə açıq dəri tonu
-👩🏻‍🎤	qadın müğənni açıq dəri tonu
-👩🏻‍🎨	qadın rəssam açıq dəri tonu
-👩🏻‍🏫	qadın müəllim açıq dəri tonu
-👩🏻‍🏭	qadın fabrik işçisi açıq dəri tonu
-👩🏻‍🐰‍👩🏼	rəqs edən qadınlar açıq dəri tonu orta-açıq dəri tonu
-👩🏻‍🐰‍👩🏽	rəqs edən qadınlar açıq dəri tonu orta dəri tonu
-👩🏻‍🐰‍👩🏾	rəqs edən qadınlar açıq dəri tonu orta-tünd dəri tonu
-👩🏻‍🐰‍👩🏿	rəqs edən qadınlar açıq dəri tonu tünd dəri tonu
-👩🏻‍💻	qadın texnoloq açıq dəri tonu
-👩🏻‍💼	qadın ofis işçisi açıq dəri tonu
-👩🏻‍🔧	qadın mexanik açıq dəri tonu
-👩🏻‍🔬	qadın alim açıq dəri tonu
-👩🏻‍🚀	qadın astronavt açıq dəri tonu
-👩🏻‍🚒	qadın yanğınsöndürən açıq dəri tonu
-👩🏻‍🤝‍👨🏼	əl-ələ tutan kişi və qadın açıq dəri tonu orta-açıq dəri tonu
-👩🏻‍🤝‍👨🏽	əl-ələ tutan kişi və qadın açıq dəri tonu orta dəri tonu
-👩🏻‍🤝‍👨🏾	əl-ələ tutan kişi və qadın açıq dəri tonu orta-tünd dəri tonu
-👩🏻‍🤝‍👨🏿	əl-ələ tutan kişi və qadın açıq dəri tonu tünd dəri tonu
-👩🏻‍🤝‍👩🏼	əl-ələ tutan iki qadın açıq dəri tonu orta-açıq dəri tonu
-👩🏻‍🤝‍👩🏽	əl-ələ tutan iki qadın açıq dəri tonu orta dəri tonu
-👩🏻‍🤝‍👩🏾	əl-ələ tutan iki qadın açıq dəri tonu orta-tünd dəri tonu
-👩🏻‍🤝‍👩🏿	əl-ələ tutan iki qadın açıq dəri tonu tünd dəri tonu
-👩🏻‍🦯	zond ilə qadın açıq dəri tonu
-👩🏻‍🦯‍➡	zond ilə qadın açıq dəri tonu sağa baxan
-👩🏻‍🦰	qadın açıq dəri tonu qırmızı saç
-👩🏻‍🦱	qadın açıq dəri tonu buruq saç
-👩🏻‍🦲	qadın açıq dəri tonu keçəl
-👩🏻‍🦳	qadın açıq dəri tonu ağ saç
-👩🏻‍🦼	motorlu oturacaqda qadın açıq dəri tonu
-👩🏻‍🦼‍➡	motorlu oturacaqda qadın açıq dəri tonu sağa baxan
-👩🏻‍🦽	manual oturacaqda qadın açıq dəri tonu
-👩🏻‍🦽‍➡	manual oturacaqda qadın açıq dəri tonu sağa baxan
-👩🏻‍🫯‍👩🏼	güləşçi qadın açıq dəri tonu orta-açıq dəri tonu
-👩🏻‍🫯‍👩🏽	güləşçi qadın açıq dəri tonu orta dəri tonu
-👩🏻‍🫯‍👩🏾	güləşçi qadın açıq dəri tonu orta-tünd dəri tonu
-👩🏻‍🫯‍👩🏿	güləşçi qadın açıq dəri tonu tünd dəri tonu
+👩🏻✈	qadın pilot açıq dəri tonu
+👩🏻❤👨🏻	ürəkli cütlük qadın kişi açıq dəri tonu
+👩🏻❤👨🏼	ürəkli cütlük qadın kişi açıq dəri tonu orta-açıq dəri tonu
+👩🏻❤👨🏽	ürəkli cütlük qadın kişi açıq dəri tonu orta dəri tonu
+👩🏻❤👨🏾	ürəkli cütlük qadın kişi açıq dəri tonu orta-tünd dəri tonu
+👩🏻❤👨🏿	ürəkli cütlük qadın kişi açıq dəri tonu tünd dəri tonu
+👩🏻❤👩🏻	ürəkli cütlük qadın qadın açıq dəri tonu
+👩🏻❤👩🏼	ürəkli cütlük qadın qadın açıq dəri tonu orta-açıq dəri tonu
+👩🏻❤👩🏽	ürəkli cütlük qadın qadın açıq dəri tonu orta dəri tonu
+👩🏻❤👩🏾	ürəkli cütlük qadın qadın açıq dəri tonu orta-tünd dəri tonu
+👩🏻❤👩🏿	ürəkli cütlük qadın qadın açıq dəri tonu tünd dəri tonu
+👩🏻❤💋👨🏻	öpüş qadın kişi açıq dəri tonu
+👩🏻❤💋👨🏼	öpüş qadın kişi açıq dəri tonu orta-açıq dəri tonu
+👩🏻❤💋👨🏽	öpüş qadın kişi açıq dəri tonu orta dəri tonu
+👩🏻❤💋👨🏾	öpüş qadın kişi açıq dəri tonu orta-tünd dəri tonu
+👩🏻❤💋👨🏿	öpüş qadın kişi açıq dəri tonu tünd dəri tonu
+👩🏻❤💋👩🏻	öpüş qadın qadın açıq dəri tonu
+👩🏻❤💋👩🏼	öpüş qadın qadın açıq dəri tonu orta-açıq dəri tonu
+👩🏻❤💋👩🏽	öpüş qadın qadın açıq dəri tonu orta dəri tonu
+👩🏻❤💋👩🏾	öpüş qadın qadın açıq dəri tonu orta-tünd dəri tonu
+👩🏻❤💋👩🏿	öpüş qadın qadın açıq dəri tonu tünd dəri tonu
+👩🏻⚕	qadın həkim açıq dəri tonu
+👩🏻⚖	qadın hakim açıq dəri tonu
+👩🏻🌾	qadın fermer açıq dəri tonu
+👩🏻🍳	qadın aşbaz açıq dəri tonu
+👩🏻🍼	körpə əmizdirən qadın açıq dəri tonu
+👩🏻🎓	qız tələbə açıq dəri tonu
+👩🏻🎤	qadın müğənni açıq dəri tonu
+👩🏻🎨	qadın rəssam açıq dəri tonu
+👩🏻🏫	qadın müəllim açıq dəri tonu
+👩🏻🏭	qadın fabrik işçisi açıq dəri tonu
+👩🏻🐰👩🏼	rəqs edən qadınlar açıq dəri tonu orta-açıq dəri tonu
+👩🏻🐰👩🏽	rəqs edən qadınlar açıq dəri tonu orta dəri tonu
+👩🏻🐰👩🏾	rəqs edən qadınlar açıq dəri tonu orta-tünd dəri tonu
+👩🏻🐰👩🏿	rəqs edən qadınlar açıq dəri tonu tünd dəri tonu
+👩🏻💻	qadın texnoloq açıq dəri tonu
+👩🏻💼	qadın ofis işçisi açıq dəri tonu
+👩🏻🔧	qadın mexanik açıq dəri tonu
+👩🏻🔬	qadın alim açıq dəri tonu
+👩🏻🚀	qadın astronavt açıq dəri tonu
+👩🏻🚒	qadın yanğınsöndürən açıq dəri tonu
+👩🏻🤝👨🏼	əl-ələ tutan kişi və qadın açıq dəri tonu orta-açıq dəri tonu
+👩🏻🤝👨🏽	əl-ələ tutan kişi və qadın açıq dəri tonu orta dəri tonu
+👩🏻🤝👨🏾	əl-ələ tutan kişi və qadın açıq dəri tonu orta-tünd dəri tonu
+👩🏻🤝👨🏿	əl-ələ tutan kişi və qadın açıq dəri tonu tünd dəri tonu
+👩🏻🤝👩🏼	əl-ələ tutan iki qadın açıq dəri tonu orta-açıq dəri tonu
+👩🏻🤝👩🏽	əl-ələ tutan iki qadın açıq dəri tonu orta dəri tonu
+👩🏻🤝👩🏾	əl-ələ tutan iki qadın açıq dəri tonu orta-tünd dəri tonu
+👩🏻🤝👩🏿	əl-ələ tutan iki qadın açıq dəri tonu tünd dəri tonu
+👩🏻🦯	zond ilə qadın açıq dəri tonu
+👩🏻🦯➡	zond ilə qadın açıq dəri tonu sağa baxan
+👩🏻🦰	qadın açıq dəri tonu qırmızı saç
+👩🏻🦱	qadın açıq dəri tonu buruq saç
+👩🏻🦲	qadın açıq dəri tonu keçəl
+👩🏻🦳	qadın açıq dəri tonu ağ saç
+👩🏻🦼	motorlu oturacaqda qadın açıq dəri tonu
+👩🏻🦼➡	motorlu oturacaqda qadın açıq dəri tonu sağa baxan
+👩🏻🦽	manual oturacaqda qadın açıq dəri tonu
+👩🏻🦽➡	manual oturacaqda qadın açıq dəri tonu sağa baxan
+👩🏻🫯👩🏼	güləşçi qadın açıq dəri tonu orta-açıq dəri tonu
+👩🏻🫯👩🏽	güləşçi qadın açıq dəri tonu orta dəri tonu
+👩🏻🫯👩🏾	güləşçi qadın açıq dəri tonu orta-tünd dəri tonu
+👩🏻🫯👩🏿	güləşçi qadın açıq dəri tonu tünd dəri tonu
 👩🏼	qadın orta-açıq dəri tonu
-👩🏼‍✈	qadın pilot orta-açıq dəri tonu
-👩🏼‍❤‍👨🏻	ürəkli cütlük qadın kişi orta-açıq dəri tonu açıq dəri tonu
-👩🏼‍❤‍👨🏼	ürəkli cütlük qadın kişi orta-açıq dəri tonu
-👩🏼‍❤‍👨🏽	ürəkli cütlük qadın kişi orta-açıq dəri tonu orta dəri tonu
-👩🏼‍❤‍👨🏾	ürəkli cütlük qadın kişi orta-açıq dəri tonu orta-tünd dəri tonu
-👩🏼‍❤‍👨🏿	ürəkli cütlük qadın kişi orta-açıq dəri tonu tünd dəri tonu
-👩🏼‍❤‍👩🏻	ürəkli cütlük qadın qadın orta-açıq dəri tonu açıq dəri tonu
-👩🏼‍❤‍👩🏼	ürəkli cütlük qadın qadın orta-açıq dəri tonu
-👩🏼‍❤‍👩🏽	ürəkli cütlük qadın qadın orta-açıq dəri tonu orta dəri tonu
-👩🏼‍❤‍👩🏾	ürəkli cütlük qadın qadın orta-açıq dəri tonu orta-tünd dəri tonu
-👩🏼‍❤‍👩🏿	ürəkli cütlük qadın qadın orta-açıq dəri tonu tünd dəri tonu
-👩🏼‍❤‍💋‍👨🏻	öpüş qadın kişi orta-açıq dəri tonu açıq dəri tonu
-👩🏼‍❤‍💋‍👨🏼	öpüş qadın kişi orta-açıq dəri tonu
-👩🏼‍❤‍💋‍👨🏽	öpüş qadın kişi orta-açıq dəri tonu orta dəri tonu
-👩🏼‍❤‍💋‍👨🏾	öpüş qadın kişi orta-açıq dəri tonu orta-tünd dəri tonu
-👩🏼‍❤‍💋‍👨🏿	öpüş qadın kişi orta-açıq dəri tonu tünd dəri tonu
-👩🏼‍❤‍💋‍👩🏻	öpüş qadın qadın orta-açıq dəri tonu açıq dəri tonu
-👩🏼‍❤‍💋‍👩🏼	öpüş qadın qadın orta-açıq dəri tonu
-👩🏼‍❤‍💋‍👩🏽	öpüş qadın qadın orta-açıq dəri tonu orta dəri tonu
-👩🏼‍❤‍💋‍👩🏾	öpüş qadın qadın orta-açıq dəri tonu orta-tünd dəri tonu
-👩🏼‍❤‍💋‍👩🏿	öpüş qadın qadın orta-açıq dəri tonu tünd dəri tonu
-👩🏼‍⚕	qadın həkim orta-açıq dəri tonu
-👩🏼‍⚖	qadın hakim orta-açıq dəri tonu
-👩🏼‍🌾	qadın fermer orta-açıq dəri tonu
-👩🏼‍🍳	qadın aşbaz orta-açıq dəri tonu
-👩🏼‍🍼	körpə əmizdirən qadın orta-açıq dəri tonu
-👩🏼‍🎓	qız tələbə orta-açıq dəri tonu
-👩🏼‍🎤	qadın müğənni orta-açıq dəri tonu
-👩🏼‍🎨	qadın rəssam orta-açıq dəri tonu
-👩🏼‍🏫	qadın müəllim orta-açıq dəri tonu
-👩🏼‍🏭	qadın fabrik işçisi orta-açıq dəri tonu
-👩🏼‍🐰‍👩🏻	rəqs edən qadınlar orta-açıq dəri tonu açıq dəri tonu
-👩🏼‍🐰‍👩🏽	rəqs edən qadınlar orta-açıq dəri tonu orta dəri tonu
-👩🏼‍🐰‍👩🏾	rəqs edən qadınlar orta-açıq dəri tonu orta-tünd dəri tonu
-👩🏼‍🐰‍👩🏿	rəqs edən qadınlar orta-açıq dəri tonu tünd dəri tonu
-👩🏼‍💻	qadın texnoloq orta-açıq dəri tonu
-👩🏼‍💼	qadın ofis işçisi orta-açıq dəri tonu
-👩🏼‍🔧	qadın mexanik orta-açıq dəri tonu
-👩🏼‍🔬	qadın alim orta-açıq dəri tonu
-👩🏼‍🚀	qadın astronavt orta-açıq dəri tonu
-👩🏼‍🚒	qadın yanğınsöndürən orta-açıq dəri tonu
-👩🏼‍🤝‍👨🏻	əl-ələ tutan kişi və qadın orta-açıq dəri tonu açıq dəri tonu
-👩🏼‍🤝‍👨🏽	əl-ələ tutan kişi və qadın orta-açıq dəri tonu orta dəri tonu
-👩🏼‍🤝‍👨🏾	əl-ələ tutan kişi və qadın orta-açıq dəri tonu orta-tünd dəri tonu
-👩🏼‍🤝‍👨🏿	əl-ələ tutan kişi və qadın orta-açıq dəri tonu tünd dəri tonu
-👩🏼‍🤝‍👩🏻	əl-ələ tutan iki qadın orta-açıq dəri tonu açıq dəri tonu
-👩🏼‍🤝‍👩🏽	əl-ələ tutan iki qadın orta-açıq dəri tonu orta dəri tonu
-👩🏼‍🤝‍👩🏾	əl-ələ tutan iki qadın orta-açıq dəri tonu orta-tünd dəri tonu
-👩🏼‍🤝‍👩🏿	əl-ələ tutan iki qadın orta-açıq dəri tonu tünd dəri tonu
-👩🏼‍🦯	zond ilə qadın orta-açıq dəri tonu
-👩🏼‍🦯‍➡	zond ilə qadın orta-açıq dəri tonu sağa baxan
-👩🏼‍🦰	qadın orta-açıq dəri tonu qırmızı saç
-👩🏼‍🦱	qadın orta-açıq dəri tonu buruq saç
-👩🏼‍🦲	qadın orta-açıq dəri tonu keçəl
-👩🏼‍🦳	qadın orta-açıq dəri tonu ağ saç
-👩🏼‍🦼	motorlu oturacaqda qadın orta-açıq dəri tonu
-👩🏼‍🦼‍➡	motorlu oturacaqda qadın orta-açıq dəri tonu sağa baxan
-👩🏼‍🦽	manual oturacaqda qadın orta-açıq dəri tonu
-👩🏼‍🦽‍➡	manual oturacaqda qadın orta-açıq dəri tonu sağa baxan
-👩🏼‍🫯‍👩🏻	güləşçi qadın orta-açıq dəri tonu açıq dəri tonu
-👩🏼‍🫯‍👩🏽	güləşçi qadın orta-açıq dəri tonu orta dəri tonu
-👩🏼‍🫯‍👩🏾	güləşçi qadın orta-açıq dəri tonu orta-tünd dəri tonu
-👩🏼‍🫯‍👩🏿	güləşçi qadın orta-açıq dəri tonu tünd dəri tonu
+👩🏼✈	qadın pilot orta-açıq dəri tonu
+👩🏼❤👨🏻	ürəkli cütlük qadın kişi orta-açıq dəri tonu açıq dəri tonu
+👩🏼❤👨🏼	ürəkli cütlük qadın kişi orta-açıq dəri tonu
+👩🏼❤👨🏽	ürəkli cütlük qadın kişi orta-açıq dəri tonu orta dəri tonu
+👩🏼❤👨🏾	ürəkli cütlük qadın kişi orta-açıq dəri tonu orta-tünd dəri tonu
+👩🏼❤👨🏿	ürəkli cütlük qadın kişi orta-açıq dəri tonu tünd dəri tonu
+👩🏼❤👩🏻	ürəkli cütlük qadın qadın orta-açıq dəri tonu açıq dəri tonu
+👩🏼❤👩🏼	ürəkli cütlük qadın qadın orta-açıq dəri tonu
+👩🏼❤👩🏽	ürəkli cütlük qadın qadın orta-açıq dəri tonu orta dəri tonu
+👩🏼❤👩🏾	ürəkli cütlük qadın qadın orta-açıq dəri tonu orta-tünd dəri tonu
+👩🏼❤👩🏿	ürəkli cütlük qadın qadın orta-açıq dəri tonu tünd dəri tonu
+👩🏼❤💋👨🏻	öpüş qadın kişi orta-açıq dəri tonu açıq dəri tonu
+👩🏼❤💋👨🏼	öpüş qadın kişi orta-açıq dəri tonu
+👩🏼❤💋👨🏽	öpüş qadın kişi orta-açıq dəri tonu orta dəri tonu
+👩🏼❤💋👨🏾	öpüş qadın kişi orta-açıq dəri tonu orta-tünd dəri tonu
+👩🏼❤💋👨🏿	öpüş qadın kişi orta-açıq dəri tonu tünd dəri tonu
+👩🏼❤💋👩🏻	öpüş qadın qadın orta-açıq dəri tonu açıq dəri tonu
+👩🏼❤💋👩🏼	öpüş qadın qadın orta-açıq dəri tonu
+👩🏼❤💋👩🏽	öpüş qadın qadın orta-açıq dəri tonu orta dəri tonu
+👩🏼❤💋👩🏾	öpüş qadın qadın orta-açıq dəri tonu orta-tünd dəri tonu
+👩🏼❤💋👩🏿	öpüş qadın qadın orta-açıq dəri tonu tünd dəri tonu
+👩🏼⚕	qadın həkim orta-açıq dəri tonu
+👩🏼⚖	qadın hakim orta-açıq dəri tonu
+👩🏼🌾	qadın fermer orta-açıq dəri tonu
+👩🏼🍳	qadın aşbaz orta-açıq dəri tonu
+👩🏼🍼	körpə əmizdirən qadın orta-açıq dəri tonu
+👩🏼🎓	qız tələbə orta-açıq dəri tonu
+👩🏼🎤	qadın müğənni orta-açıq dəri tonu
+👩🏼🎨	qadın rəssam orta-açıq dəri tonu
+👩🏼🏫	qadın müəllim orta-açıq dəri tonu
+👩🏼🏭	qadın fabrik işçisi orta-açıq dəri tonu
+👩🏼🐰👩🏻	rəqs edən qadınlar orta-açıq dəri tonu açıq dəri tonu
+👩🏼🐰👩🏽	rəqs edən qadınlar orta-açıq dəri tonu orta dəri tonu
+👩🏼🐰👩🏾	rəqs edən qadınlar orta-açıq dəri tonu orta-tünd dəri tonu
+👩🏼🐰👩🏿	rəqs edən qadınlar orta-açıq dəri tonu tünd dəri tonu
+👩🏼💻	qadın texnoloq orta-açıq dəri tonu
+👩🏼💼	qadın ofis işçisi orta-açıq dəri tonu
+👩🏼🔧	qadın mexanik orta-açıq dəri tonu
+👩🏼🔬	qadın alim orta-açıq dəri tonu
+👩🏼🚀	qadın astronavt orta-açıq dəri tonu
+👩🏼🚒	qadın yanğınsöndürən orta-açıq dəri tonu
+👩🏼🤝👨🏻	əl-ələ tutan kişi və qadın orta-açıq dəri tonu açıq dəri tonu
+👩🏼🤝👨🏽	əl-ələ tutan kişi və qadın orta-açıq dəri tonu orta dəri tonu
+👩🏼🤝👨🏾	əl-ələ tutan kişi və qadın orta-açıq dəri tonu orta-tünd dəri tonu
+👩🏼🤝👨🏿	əl-ələ tutan kişi və qadın orta-açıq dəri tonu tünd dəri tonu
+👩🏼🤝👩🏻	əl-ələ tutan iki qadın orta-açıq dəri tonu açıq dəri tonu
+👩🏼🤝👩🏽	əl-ələ tutan iki qadın orta-açıq dəri tonu orta dəri tonu
+👩🏼🤝👩🏾	əl-ələ tutan iki qadın orta-açıq dəri tonu orta-tünd dəri tonu
+👩🏼🤝👩🏿	əl-ələ tutan iki qadın orta-açıq dəri tonu tünd dəri tonu
+👩🏼🦯	zond ilə qadın orta-açıq dəri tonu
+👩🏼🦯➡	zond ilə qadın orta-açıq dəri tonu sağa baxan
+👩🏼🦰	qadın orta-açıq dəri tonu qırmızı saç
+👩🏼🦱	qadın orta-açıq dəri tonu buruq saç
+👩🏼🦲	qadın orta-açıq dəri tonu keçəl
+👩🏼🦳	qadın orta-açıq dəri tonu ağ saç
+👩🏼🦼	motorlu oturacaqda qadın orta-açıq dəri tonu
+👩🏼🦼➡	motorlu oturacaqda qadın orta-açıq dəri tonu sağa baxan
+👩🏼🦽	manual oturacaqda qadın orta-açıq dəri tonu
+👩🏼🦽➡	manual oturacaqda qadın orta-açıq dəri tonu sağa baxan
+👩🏼🫯👩🏻	güləşçi qadın orta-açıq dəri tonu açıq dəri tonu
+👩🏼🫯👩🏽	güləşçi qadın orta-açıq dəri tonu orta dəri tonu
+👩🏼🫯👩🏾	güləşçi qadın orta-açıq dəri tonu orta-tünd dəri tonu
+👩🏼🫯👩🏿	güləşçi qadın orta-açıq dəri tonu tünd dəri tonu
 👩🏽	qadın orta dəri tonu
-👩🏽‍✈	qadın pilot orta dəri tonu
-👩🏽‍❤‍👨🏻	ürəkli cütlük qadın kişi orta dəri tonu açıq dəri tonu
-👩🏽‍❤‍👨🏼	ürəkli cütlük qadın kişi orta dəri tonu orta-açıq dəri tonu
-👩🏽‍❤‍👨🏽	ürəkli cütlük qadın kişi orta dəri tonu
-👩🏽‍❤‍👨🏾	ürəkli cütlük qadın kişi orta dəri tonu orta-tünd dəri tonu
-👩🏽‍❤‍👨🏿	ürəkli cütlük qadın kişi orta dəri tonu tünd dəri tonu
-👩🏽‍❤‍👩🏻	ürəkli cütlük qadın qadın orta dəri tonu açıq dəri tonu
-👩🏽‍❤‍👩🏼	ürəkli cütlük qadın qadın orta dəri tonu orta-açıq dəri tonu
-👩🏽‍❤‍👩🏽	ürəkli cütlük qadın qadın orta dəri tonu
-👩🏽‍❤‍👩🏾	ürəkli cütlük qadın qadın orta dəri tonu orta-tünd dəri tonu
-👩🏽‍❤‍👩🏿	ürəkli cütlük qadın qadın orta dəri tonu tünd dəri tonu
-👩🏽‍❤‍💋‍👨🏻	öpüş qadın kişi orta dəri tonu açıq dəri tonu
-👩🏽‍❤‍💋‍👨🏼	öpüş qadın kişi orta dəri tonu orta-açıq dəri tonu
-👩🏽‍❤‍💋‍👨🏽	öpüş qadın kişi orta dəri tonu
-👩🏽‍❤‍💋‍👨🏾	öpüş qadın kişi orta dəri tonu orta-tünd dəri tonu
-👩🏽‍❤‍💋‍👨🏿	öpüş qadın kişi orta dəri tonu tünd dəri tonu
-👩🏽‍❤‍💋‍👩🏻	öpüş qadın qadın orta dəri tonu açıq dəri tonu
-👩🏽‍❤‍💋‍👩🏼	öpüş qadın qadın orta dəri tonu orta-açıq dəri tonu
-👩🏽‍❤‍💋‍👩🏽	öpüş qadın qadın orta dəri tonu
-👩🏽‍❤‍💋‍👩🏾	öpüş qadın qadın orta dəri tonu orta-tünd dəri tonu
-👩🏽‍❤‍💋‍👩🏿	öpüş qadın qadın orta dəri tonu tünd dəri tonu
-👩🏽‍⚕	qadın həkim orta dəri tonu
-👩🏽‍⚖	qadın hakim orta dəri tonu
-👩🏽‍🌾	qadın fermer orta dəri tonu
-👩🏽‍🍳	qadın aşbaz orta dəri tonu
-👩🏽‍🍼	körpə əmizdirən qadın orta dəri tonu
-👩🏽‍🎓	qız tələbə orta dəri tonu
-👩🏽‍🎤	qadın müğənni orta dəri tonu
-👩🏽‍🎨	qadın rəssam orta dəri tonu
-👩🏽‍🏫	qadın müəllim orta dəri tonu
-👩🏽‍🏭	qadın fabrik işçisi orta dəri tonu
-👩🏽‍🐰‍👩🏻	rəqs edən qadınlar orta dəri tonu açıq dəri tonu
-👩🏽‍🐰‍👩🏼	rəqs edən qadınlar orta dəri tonu orta-açıq dəri tonu
-👩🏽‍🐰‍👩🏾	rəqs edən qadınlar orta dəri tonu orta-tünd dəri tonu
-👩🏽‍🐰‍👩🏿	rəqs edən qadınlar orta dəri tonu tünd dəri tonu
-👩🏽‍💻	qadın texnoloq orta dəri tonu
-👩🏽‍💼	qadın ofis işçisi orta dəri tonu
-👩🏽‍🔧	qadın mexanik orta dəri tonu
-👩🏽‍🔬	qadın alim orta dəri tonu
-👩🏽‍🚀	qadın astronavt orta dəri tonu
-👩🏽‍🚒	qadın yanğınsöndürən orta dəri tonu
-👩🏽‍🤝‍👨🏻	əl-ələ tutan kişi və qadın orta dəri tonu açıq dəri tonu
-👩🏽‍🤝‍👨🏼	əl-ələ tutan kişi və qadın orta dəri tonu orta-açıq dəri tonu
-👩🏽‍🤝‍👨🏾	əl-ələ tutan kişi və qadın orta dəri tonu orta-tünd dəri tonu
-👩🏽‍🤝‍👨🏿	əl-ələ tutan kişi və qadın orta dəri tonu tünd dəri tonu
-👩🏽‍🤝‍👩🏻	əl-ələ tutan iki qadın orta dəri tonu açıq dəri tonu
-👩🏽‍🤝‍👩🏼	əl-ələ tutan iki qadın orta dəri tonu orta-açıq dəri tonu
-👩🏽‍🤝‍👩🏾	əl-ələ tutan iki qadın orta dəri tonu orta-tünd dəri tonu
-👩🏽‍🤝‍👩🏿	əl-ələ tutan iki qadın orta dəri tonu tünd dəri tonu
-👩🏽‍🦯	zond ilə qadın orta dəri tonu
-👩🏽‍🦯‍➡	zond ilə qadın orta dəri tonu sağa baxan
-👩🏽‍🦰	qadın orta dəri tonu qırmızı saç
-👩🏽‍🦱	qadın orta dəri tonu buruq saç
-👩🏽‍🦲	qadın orta dəri tonu keçəl
-👩🏽‍🦳	qadın orta dəri tonu ağ saç
-👩🏽‍🦼	motorlu oturacaqda qadın orta dəri tonu
-👩🏽‍🦼‍➡	motorlu oturacaqda qadın orta dəri tonu sağa baxan
-👩🏽‍🦽	manual oturacaqda qadın orta dəri tonu
-👩🏽‍🦽‍➡	manual oturacaqda qadın orta dəri tonu sağa baxan
-👩🏽‍🫯‍👩🏻	güləşçi qadın orta dəri tonu açıq dəri tonu
-👩🏽‍🫯‍👩🏼	güləşçi qadın orta dəri tonu orta-açıq dəri tonu
-👩🏽‍🫯‍👩🏾	güləşçi qadın orta dəri tonu orta-tünd dəri tonu
-👩🏽‍🫯‍👩🏿	güləşçi qadın orta dəri tonu tünd dəri tonu
+👩🏽✈	qadın pilot orta dəri tonu
+👩🏽❤👨🏻	ürəkli cütlük qadın kişi orta dəri tonu açıq dəri tonu
+👩🏽❤👨🏼	ürəkli cütlük qadın kişi orta dəri tonu orta-açıq dəri tonu
+👩🏽❤👨🏽	ürəkli cütlük qadın kişi orta dəri tonu
+👩🏽❤👨🏾	ürəkli cütlük qadın kişi orta dəri tonu orta-tünd dəri tonu
+👩🏽❤👨🏿	ürəkli cütlük qadın kişi orta dəri tonu tünd dəri tonu
+👩🏽❤👩🏻	ürəkli cütlük qadın qadın orta dəri tonu açıq dəri tonu
+👩🏽❤👩🏼	ürəkli cütlük qadın qadın orta dəri tonu orta-açıq dəri tonu
+👩🏽❤👩🏽	ürəkli cütlük qadın qadın orta dəri tonu
+👩🏽❤👩🏾	ürəkli cütlük qadın qadın orta dəri tonu orta-tünd dəri tonu
+👩🏽❤👩🏿	ürəkli cütlük qadın qadın orta dəri tonu tünd dəri tonu
+👩🏽❤💋👨🏻	öpüş qadın kişi orta dəri tonu açıq dəri tonu
+👩🏽❤💋👨🏼	öpüş qadın kişi orta dəri tonu orta-açıq dəri tonu
+👩🏽❤💋👨🏽	öpüş qadın kişi orta dəri tonu
+👩🏽❤💋👨🏾	öpüş qadın kişi orta dəri tonu orta-tünd dəri tonu
+👩🏽❤💋👨🏿	öpüş qadın kişi orta dəri tonu tünd dəri tonu
+👩🏽❤💋👩🏻	öpüş qadın qadın orta dəri tonu açıq dəri tonu
+👩🏽❤💋👩🏼	öpüş qadın qadın orta dəri tonu orta-açıq dəri tonu
+👩🏽❤💋👩🏽	öpüş qadın qadın orta dəri tonu
+👩🏽❤💋👩🏾	öpüş qadın qadın orta dəri tonu orta-tünd dəri tonu
+👩🏽❤💋👩🏿	öpüş qadın qadın orta dəri tonu tünd dəri tonu
+👩🏽⚕	qadın həkim orta dəri tonu
+👩🏽⚖	qadın hakim orta dəri tonu
+👩🏽🌾	qadın fermer orta dəri tonu
+👩🏽🍳	qadın aşbaz orta dəri tonu
+👩🏽🍼	körpə əmizdirən qadın orta dəri tonu
+👩🏽🎓	qız tələbə orta dəri tonu
+👩🏽🎤	qadın müğənni orta dəri tonu
+👩🏽🎨	qadın rəssam orta dəri tonu
+👩🏽🏫	qadın müəllim orta dəri tonu
+👩🏽🏭	qadın fabrik işçisi orta dəri tonu
+👩🏽🐰👩🏻	rəqs edən qadınlar orta dəri tonu açıq dəri tonu
+👩🏽🐰👩🏼	rəqs edən qadınlar orta dəri tonu orta-açıq dəri tonu
+👩🏽🐰👩🏾	rəqs edən qadınlar orta dəri tonu orta-tünd dəri tonu
+👩🏽🐰👩🏿	rəqs edən qadınlar orta dəri tonu tünd dəri tonu
+👩🏽💻	qadın texnoloq orta dəri tonu
+👩🏽💼	qadın ofis işçisi orta dəri tonu
+👩🏽🔧	qadın mexanik orta dəri tonu
+👩🏽🔬	qadın alim orta dəri tonu
+👩🏽🚀	qadın astronavt orta dəri tonu
+👩🏽🚒	qadın yanğınsöndürən orta dəri tonu
+👩🏽🤝👨🏻	əl-ələ tutan kişi və qadın orta dəri tonu açıq dəri tonu
+👩🏽🤝👨🏼	əl-ələ tutan kişi və qadın orta dəri tonu orta-açıq dəri tonu
+👩🏽🤝👨🏾	əl-ələ tutan kişi və qadın orta dəri tonu orta-tünd dəri tonu
+👩🏽🤝👨🏿	əl-ələ tutan kişi və qadın orta dəri tonu tünd dəri tonu
+👩🏽🤝👩🏻	əl-ələ tutan iki qadın orta dəri tonu açıq dəri tonu
+👩🏽🤝👩🏼	əl-ələ tutan iki qadın orta dəri tonu orta-açıq dəri tonu
+👩🏽🤝👩🏾	əl-ələ tutan iki qadın orta dəri tonu orta-tünd dəri tonu
+👩🏽🤝👩🏿	əl-ələ tutan iki qadın orta dəri tonu tünd dəri tonu
+👩🏽🦯	zond ilə qadın orta dəri tonu
+👩🏽🦯➡	zond ilə qadın orta dəri tonu sağa baxan
+👩🏽🦰	qadın orta dəri tonu qırmızı saç
+👩🏽🦱	qadın orta dəri tonu buruq saç
+👩🏽🦲	qadın orta dəri tonu keçəl
+👩🏽🦳	qadın orta dəri tonu ağ saç
+👩🏽🦼	motorlu oturacaqda qadın orta dəri tonu
+👩🏽🦼➡	motorlu oturacaqda qadın orta dəri tonu sağa baxan
+👩🏽🦽	manual oturacaqda qadın orta dəri tonu
+👩🏽🦽➡	manual oturacaqda qadın orta dəri tonu sağa baxan
+👩🏽🫯👩🏻	güləşçi qadın orta dəri tonu açıq dəri tonu
+👩🏽🫯👩🏼	güləşçi qadın orta dəri tonu orta-açıq dəri tonu
+👩🏽🫯👩🏾	güləşçi qadın orta dəri tonu orta-tünd dəri tonu
+👩🏽🫯👩🏿	güləşçi qadın orta dəri tonu tünd dəri tonu
 👩🏾	qadın orta-tünd dəri tonu
-👩🏾‍✈	qadın pilot orta-tünd dəri tonu
-👩🏾‍❤‍👨🏻	ürəkli cütlük qadın kişi orta-tünd dəri tonu açıq dəri tonu
-👩🏾‍❤‍👨🏼	ürəkli cütlük qadın kişi orta-tünd dəri tonu orta-açıq dəri tonu
-👩🏾‍❤‍👨🏽	ürəkli cütlük qadın kişi orta-tünd dəri tonu orta dəri tonu
-👩🏾‍❤‍👨🏾	ürəkli cütlük qadın kişi orta-tünd dəri tonu
-👩🏾‍❤‍👨🏿	ürəkli cütlük qadın kişi orta-tünd dəri tonu tünd dəri tonu
-👩🏾‍❤‍👩🏻	ürəkli cütlük qadın qadın orta-tünd dəri tonu açıq dəri tonu
-👩🏾‍❤‍👩🏼	ürəkli cütlük qadın qadın orta-tünd dəri tonu orta-açıq dəri tonu
-👩🏾‍❤‍👩🏽	ürəkli cütlük qadın qadın orta-tünd dəri tonu orta dəri tonu
-👩🏾‍❤‍👩🏾	ürəkli cütlük qadın qadın orta-tünd dəri tonu
-👩🏾‍❤‍👩🏿	ürəkli cütlük qadın qadın orta-tünd dəri tonu tünd dəri tonu
-👩🏾‍❤‍💋‍👨🏻	öpüş qadın kişi orta-tünd dəri tonu açıq dəri tonu
-👩🏾‍❤‍💋‍👨🏼	öpüş qadın kişi orta-tünd dəri tonu orta-açıq dəri tonu
-👩🏾‍❤‍💋‍👨🏽	öpüş qadın kişi orta-tünd dəri tonu orta dəri tonu
-👩🏾‍❤‍💋‍👨🏾	öpüş qadın kişi orta-tünd dəri tonu
-👩🏾‍❤‍💋‍👨🏿	öpüş qadın kişi orta-tünd dəri tonu tünd dəri tonu
-👩🏾‍❤‍💋‍👩🏻	öpüş qadın qadın orta-tünd dəri tonu açıq dəri tonu
-👩🏾‍❤‍💋‍👩🏼	öpüş qadın qadın orta-tünd dəri tonu orta-açıq dəri tonu
-👩🏾‍❤‍💋‍👩🏽	öpüş qadın qadın orta-tünd dəri tonu orta dəri tonu
-👩🏾‍❤‍💋‍👩🏾	öpüş qadın qadın orta-tünd dəri tonu
-👩🏾‍❤‍💋‍👩🏿	öpüş qadın qadın orta-tünd dəri tonu tünd dəri tonu
-👩🏾‍⚕	qadın həkim orta-tünd dəri tonu
-👩🏾‍⚖	qadın hakim orta-tünd dəri tonu
-👩🏾‍🌾	qadın fermer orta-tünd dəri tonu
-👩🏾‍🍳	qadın aşbaz orta-tünd dəri tonu
-👩🏾‍🍼	körpə əmizdirən qadın orta-tünd dəri tonu
-👩🏾‍🎓	qız tələbə orta-tünd dəri tonu
-👩🏾‍🎤	qadın müğənni orta-tünd dəri tonu
-👩🏾‍🎨	qadın rəssam orta-tünd dəri tonu
-👩🏾‍🏫	qadın müəllim orta-tünd dəri tonu
-👩🏾‍🏭	qadın fabrik işçisi orta-tünd dəri tonu
-👩🏾‍🐰‍👩🏻	rəqs edən qadınlar orta-tünd dəri tonu açıq dəri tonu
-👩🏾‍🐰‍👩🏼	rəqs edən qadınlar orta-tünd dəri tonu orta-açıq dəri tonu
-👩🏾‍🐰‍👩🏽	rəqs edən qadınlar orta-tünd dəri tonu orta dəri tonu
-👩🏾‍🐰‍👩🏿	rəqs edən qadınlar orta-tünd dəri tonu tünd dəri tonu
-👩🏾‍💻	qadın texnoloq orta-tünd dəri tonu
-👩🏾‍💼	qadın ofis işçisi orta-tünd dəri tonu
-👩🏾‍🔧	qadın mexanik orta-tünd dəri tonu
-👩🏾‍🔬	qadın alim orta-tünd dəri tonu
-👩🏾‍🚀	qadın astronavt orta-tünd dəri tonu
-👩🏾‍🚒	qadın yanğınsöndürən orta-tünd dəri tonu
-👩🏾‍🤝‍👨🏻	əl-ələ tutan kişi və qadın orta-tünd dəri tonu açıq dəri tonu
-👩🏾‍🤝‍👨🏼	əl-ələ tutan kişi və qadın orta-tünd dəri tonu orta-açıq dəri tonu
-👩🏾‍🤝‍👨🏽	əl-ələ tutan kişi və qadın orta-tünd dəri tonu orta dəri tonu
-👩🏾‍🤝‍👨🏿	əl-ələ tutan kişi və qadın orta-tünd dəri tonu tünd dəri tonu
-👩🏾‍🤝‍👩🏻	əl-ələ tutan iki qadın orta-tünd dəri tonu açıq dəri tonu
-👩🏾‍🤝‍👩🏼	əl-ələ tutan iki qadın orta-tünd dəri tonu orta-açıq dəri tonu
-👩🏾‍🤝‍👩🏽	əl-ələ tutan iki qadın orta-tünd dəri tonu orta dəri tonu
-👩🏾‍🤝‍👩🏿	əl-ələ tutan iki qadın orta-tünd dəri tonu tünd dəri tonu
-👩🏾‍🦯	zond ilə qadın orta-tünd dəri tonu
-👩🏾‍🦯‍➡	zond ilə qadın orta-tünd dəri tonu sağa baxan
-👩🏾‍🦰	qadın orta-tünd dəri tonu qırmızı saç
-👩🏾‍🦱	qadın orta-tünd dəri tonu buruq saç
-👩🏾‍🦲	qadın orta-tünd dəri tonu keçəl
-👩🏾‍🦳	qadın orta-tünd dəri tonu ağ saç
-👩🏾‍🦼	motorlu oturacaqda qadın orta-tünd dəri tonu
-👩🏾‍🦼‍➡	motorlu oturacaqda qadın orta-tünd dəri tonu sağa baxan
-👩🏾‍🦽	manual oturacaqda qadın orta-tünd dəri tonu
-👩🏾‍🦽‍➡	manual oturacaqda qadın orta-tünd dəri tonu sağa baxan
-👩🏾‍🫯‍👩🏻	güləşçi qadın orta-tünd dəri tonu açıq dəri tonu
-👩🏾‍🫯‍👩🏼	güləşçi qadın orta-tünd dəri tonu orta-açıq dəri tonu
-👩🏾‍🫯‍👩🏽	güləşçi qadın orta-tünd dəri tonu orta dəri tonu
-👩🏾‍🫯‍👩🏿	güləşçi qadın orta-tünd dəri tonu tünd dəri tonu
+👩🏾✈	qadın pilot orta-tünd dəri tonu
+👩🏾❤👨🏻	ürəkli cütlük qadın kişi orta-tünd dəri tonu açıq dəri tonu
+👩🏾❤👨🏼	ürəkli cütlük qadın kişi orta-tünd dəri tonu orta-açıq dəri tonu
+👩🏾❤👨🏽	ürəkli cütlük qadın kişi orta-tünd dəri tonu orta dəri tonu
+👩🏾❤👨🏾	ürəkli cütlük qadın kişi orta-tünd dəri tonu
+👩🏾❤👨🏿	ürəkli cütlük qadın kişi orta-tünd dəri tonu tünd dəri tonu
+👩🏾❤👩🏻	ürəkli cütlük qadın qadın orta-tünd dəri tonu açıq dəri tonu
+👩🏾❤👩🏼	ürəkli cütlük qadın qadın orta-tünd dəri tonu orta-açıq dəri tonu
+👩🏾❤👩🏽	ürəkli cütlük qadın qadın orta-tünd dəri tonu orta dəri tonu
+👩🏾❤👩🏾	ürəkli cütlük qadın qadın orta-tünd dəri tonu
+👩🏾❤👩🏿	ürəkli cütlük qadın qadın orta-tünd dəri tonu tünd dəri tonu
+👩🏾❤💋👨🏻	öpüş qadın kişi orta-tünd dəri tonu açıq dəri tonu
+👩🏾❤💋👨🏼	öpüş qadın kişi orta-tünd dəri tonu orta-açıq dəri tonu
+👩🏾❤💋👨🏽	öpüş qadın kişi orta-tünd dəri tonu orta dəri tonu
+👩🏾❤💋👨🏾	öpüş qadın kişi orta-tünd dəri tonu
+👩🏾❤💋👨🏿	öpüş qadın kişi orta-tünd dəri tonu tünd dəri tonu
+👩🏾❤💋👩🏻	öpüş qadın qadın orta-tünd dəri tonu açıq dəri tonu
+👩🏾❤💋👩🏼	öpüş qadın qadın orta-tünd dəri tonu orta-açıq dəri tonu
+👩🏾❤💋👩🏽	öpüş qadın qadın orta-tünd dəri tonu orta dəri tonu
+👩🏾❤💋👩🏾	öpüş qadın qadın orta-tünd dəri tonu
+👩🏾❤💋👩🏿	öpüş qadın qadın orta-tünd dəri tonu tünd dəri tonu
+👩🏾⚕	qadın həkim orta-tünd dəri tonu
+👩🏾⚖	qadın hakim orta-tünd dəri tonu
+👩🏾🌾	qadın fermer orta-tünd dəri tonu
+👩🏾🍳	qadın aşbaz orta-tünd dəri tonu
+👩🏾🍼	körpə əmizdirən qadın orta-tünd dəri tonu
+👩🏾🎓	qız tələbə orta-tünd dəri tonu
+👩🏾🎤	qadın müğənni orta-tünd dəri tonu
+👩🏾🎨	qadın rəssam orta-tünd dəri tonu
+👩🏾🏫	qadın müəllim orta-tünd dəri tonu
+👩🏾🏭	qadın fabrik işçisi orta-tünd dəri tonu
+👩🏾🐰👩🏻	rəqs edən qadınlar orta-tünd dəri tonu açıq dəri tonu
+👩🏾🐰👩🏼	rəqs edən qadınlar orta-tünd dəri tonu orta-açıq dəri tonu
+👩🏾🐰👩🏽	rəqs edən qadınlar orta-tünd dəri tonu orta dəri tonu
+👩🏾🐰👩🏿	rəqs edən qadınlar orta-tünd dəri tonu tünd dəri tonu
+👩🏾💻	qadın texnoloq orta-tünd dəri tonu
+👩🏾💼	qadın ofis işçisi orta-tünd dəri tonu
+👩🏾🔧	qadın mexanik orta-tünd dəri tonu
+👩🏾🔬	qadın alim orta-tünd dəri tonu
+👩🏾🚀	qadın astronavt orta-tünd dəri tonu
+👩🏾🚒	qadın yanğınsöndürən orta-tünd dəri tonu
+👩🏾🤝👨🏻	əl-ələ tutan kişi və qadın orta-tünd dəri tonu açıq dəri tonu
+👩🏾🤝👨🏼	əl-ələ tutan kişi və qadın orta-tünd dəri tonu orta-açıq dəri tonu
+👩🏾🤝👨🏽	əl-ələ tutan kişi və qadın orta-tünd dəri tonu orta dəri tonu
+👩🏾🤝👨🏿	əl-ələ tutan kişi və qadın orta-tünd dəri tonu tünd dəri tonu
+👩🏾🤝👩🏻	əl-ələ tutan iki qadın orta-tünd dəri tonu açıq dəri tonu
+👩🏾🤝👩🏼	əl-ələ tutan iki qadın orta-tünd dəri tonu orta-açıq dəri tonu
+👩🏾🤝👩🏽	əl-ələ tutan iki qadın orta-tünd dəri tonu orta dəri tonu
+👩🏾🤝👩🏿	əl-ələ tutan iki qadın orta-tünd dəri tonu tünd dəri tonu
+👩🏾🦯	zond ilə qadın orta-tünd dəri tonu
+👩🏾🦯➡	zond ilə qadın orta-tünd dəri tonu sağa baxan
+👩🏾🦰	qadın orta-tünd dəri tonu qırmızı saç
+👩🏾🦱	qadın orta-tünd dəri tonu buruq saç
+👩🏾🦲	qadın orta-tünd dəri tonu keçəl
+👩🏾🦳	qadın orta-tünd dəri tonu ağ saç
+👩🏾🦼	motorlu oturacaqda qadın orta-tünd dəri tonu
+👩🏾🦼➡	motorlu oturacaqda qadın orta-tünd dəri tonu sağa baxan
+👩🏾🦽	manual oturacaqda qadın orta-tünd dəri tonu
+👩🏾🦽➡	manual oturacaqda qadın orta-tünd dəri tonu sağa baxan
+👩🏾🫯👩🏻	güləşçi qadın orta-tünd dəri tonu açıq dəri tonu
+👩🏾🫯👩🏼	güləşçi qadın orta-tünd dəri tonu orta-açıq dəri tonu
+👩🏾🫯👩🏽	güləşçi qadın orta-tünd dəri tonu orta dəri tonu
+👩🏾🫯👩🏿	güləşçi qadın orta-tünd dəri tonu tünd dəri tonu
 👩🏿	qadın tünd dəri tonu
-👩🏿‍✈	qadın pilot tünd dəri tonu
-👩🏿‍❤‍👨🏻	ürəkli cütlük qadın kişi tünd dəri tonu açıq dəri tonu
-👩🏿‍❤‍👨🏼	ürəkli cütlük qadın kişi tünd dəri tonu orta-açıq dəri tonu
-👩🏿‍❤‍👨🏽	ürəkli cütlük qadın kişi tünd dəri tonu orta dəri tonu
-👩🏿‍❤‍👨🏾	ürəkli cütlük qadın kişi tünd dəri tonu orta-tünd dəri tonu
-👩🏿‍❤‍👨🏿	ürəkli cütlük qadın kişi tünd dəri tonu
-👩🏿‍❤‍👩🏻	ürəkli cütlük qadın qadın tünd dəri tonu açıq dəri tonu
-👩🏿‍❤‍👩🏼	ürəkli cütlük qadın qadın tünd dəri tonu orta-açıq dəri tonu
-👩🏿‍❤‍👩🏽	ürəkli cütlük qadın qadın tünd dəri tonu orta dəri tonu
-👩🏿‍❤‍👩🏾	ürəkli cütlük qadın qadın tünd dəri tonu orta-tünd dəri tonu
-👩🏿‍❤‍👩🏿	ürəkli cütlük qadın qadın tünd dəri tonu
-👩🏿‍❤‍💋‍👨🏻	öpüş qadın kişi tünd dəri tonu açıq dəri tonu
-👩🏿‍❤‍💋‍👨🏼	öpüş qadın kişi tünd dəri tonu orta-açıq dəri tonu
-👩🏿‍❤‍💋‍👨🏽	öpüş qadın kişi tünd dəri tonu orta dəri tonu
-👩🏿‍❤‍💋‍👨🏾	öpüş qadın kişi tünd dəri tonu orta-tünd dəri tonu
-👩🏿‍❤‍💋‍👨🏿	öpüş qadın kişi tünd dəri tonu
-👩🏿‍❤‍💋‍👩🏻	öpüş qadın qadın tünd dəri tonu açıq dəri tonu
-👩🏿‍❤‍💋‍👩🏼	öpüş qadın qadın tünd dəri tonu orta-açıq dəri tonu
-👩🏿‍❤‍💋‍👩🏽	öpüş qadın qadın tünd dəri tonu orta dəri tonu
-👩🏿‍❤‍💋‍👩🏾	öpüş qadın qadın tünd dəri tonu orta-tünd dəri tonu
-👩🏿‍❤‍💋‍👩🏿	öpüş qadın qadın tünd dəri tonu
-👩🏿‍⚕	qadın həkim tünd dəri tonu
-👩🏿‍⚖	qadın hakim tünd dəri tonu
-👩🏿‍🌾	qadın fermer tünd dəri tonu
-👩🏿‍🍳	qadın aşbaz tünd dəri tonu
-👩🏿‍🍼	körpə əmizdirən qadın tünd dəri tonu
-👩🏿‍🎓	qız tələbə tünd dəri tonu
-👩🏿‍🎤	qadın müğənni tünd dəri tonu
-👩🏿‍🎨	qadın rəssam tünd dəri tonu
-👩🏿‍🏫	qadın müəllim tünd dəri tonu
-👩🏿‍🏭	qadın fabrik işçisi tünd dəri tonu
-👩🏿‍🐰‍👩🏻	rəqs edən qadınlar tünd dəri tonu açıq dəri tonu
-👩🏿‍🐰‍👩🏼	rəqs edən qadınlar tünd dəri tonu orta-açıq dəri tonu
-👩🏿‍🐰‍👩🏽	rəqs edən qadınlar tünd dəri tonu orta dəri tonu
-👩🏿‍🐰‍👩🏾	rəqs edən qadınlar tünd dəri tonu orta-tünd dəri tonu
-👩🏿‍💻	qadın texnoloq tünd dəri tonu
-👩🏿‍💼	qadın ofis işçisi tünd dəri tonu
-👩🏿‍🔧	qadın mexanik tünd dəri tonu
-👩🏿‍🔬	qadın alim tünd dəri tonu
-👩🏿‍🚀	qadın astronavt tünd dəri tonu
-👩🏿‍🚒	qadın yanğınsöndürən tünd dəri tonu
-👩🏿‍🤝‍👨🏻	əl-ələ tutan kişi və qadın tünd dəri tonu açıq dəri tonu
-👩🏿‍🤝‍👨🏼	əl-ələ tutan kişi və qadın tünd dəri tonu orta-açıq dəri tonu
-👩🏿‍🤝‍👨🏽	əl-ələ tutan kişi və qadın tünd dəri tonu orta dəri tonu
-👩🏿‍🤝‍👨🏾	əl-ələ tutan kişi və qadın tünd dəri tonu orta-tünd dəri tonu
-👩🏿‍🤝‍👩🏻	əl-ələ tutan iki qadın tünd dəri tonu açıq dəri tonu
-👩🏿‍🤝‍👩🏼	əl-ələ tutan iki qadın tünd dəri tonu orta-açıq dəri tonu
-👩🏿‍🤝‍👩🏽	əl-ələ tutan iki qadın tünd dəri tonu orta dəri tonu
-👩🏿‍🤝‍👩🏾	əl-ələ tutan iki qadın tünd dəri tonu orta-tünd dəri tonu
-👩🏿‍🦯	zond ilə qadın tünd dəri tonu
-👩🏿‍🦯‍➡	zond ilə qadın tünd dəri tonu sağa baxan
-👩🏿‍🦰	qadın tünd dəri tonu qırmızı saç
-👩🏿‍🦱	qadın tünd dəri tonu buruq saç
-👩🏿‍🦲	qadın tünd dəri tonu keçəl
-👩🏿‍🦳	qadın tünd dəri tonu ağ saç
-👩🏿‍🦼	motorlu oturacaqda qadın tünd dəri tonu
-👩🏿‍🦼‍➡	motorlu oturacaqda qadın tünd dəri tonu sağa baxan
-👩🏿‍🦽	manual oturacaqda qadın tünd dəri tonu
-👩🏿‍🦽‍➡	manual oturacaqda qadın tünd dəri tonu sağa baxan
-👩🏿‍🫯‍👩🏻	güləşçi qadın tünd dəri tonu açıq dəri tonu
-👩🏿‍🫯‍👩🏼	güləşçi qadın tünd dəri tonu orta-açıq dəri tonu
-👩🏿‍🫯‍👩🏽	güləşçi qadın tünd dəri tonu orta dəri tonu
-👩🏿‍🫯‍👩🏾	güləşçi qadın tünd dəri tonu orta-tünd dəri tonu
-👩‍👦	ailə qadın oğlan
-👩‍👦‍👦	ailə qadın oğlan oğlan
-👩‍👧	ailə qadın qız uşağı
-👩‍👧‍👦	ailə qadın qız uşağı oğlan
-👩‍👧‍👧	ailə qadın qız uşağı qız uşağı
-👩‍👩‍👦	ailə qadın qadın oğlan
-👩‍👩‍👦‍👦	ailə qadın qadın oğlan oğlan
-👩‍👩‍👧	ailə qadın qadın qız uşağı
-👩‍👩‍👧‍👦	ailə qadın qadın qız uşağı oğlan
-👩‍👩‍👧‍👧	ailə qadın qadın qız uşağı qız uşağı
-👩‍💻	qadın texnoloq
-👩‍💼	qadın ofis işçisi
-👩‍🔧	qadın mexanik
-👩‍🔬	qadın alim
-👩‍🚀	qadın astronavt
-👩‍🚒	qadın yanğınsöndürən
-👩‍🦯	zond ilə qadın
-👩‍🦯‍➡	zond ilə qadın sağa baxan
-👩‍🦰	qadın qırmızı saç
-👩‍🦱	qadın buruq saç
-👩‍🦲	qadın keçəl
-👩‍🦳	qadın ağ saç
-👩‍🦼	motorlu oturacaqda qadın
-👩‍🦼‍➡	motorlu oturacaqda qadın sağa baxan
-👩‍🦽	manual oturacaqda qadın
-👩‍🦽‍➡	manual oturacaqda qadın sağa baxan
+👩🏿✈	qadın pilot tünd dəri tonu
+👩🏿❤👨🏻	ürəkli cütlük qadın kişi tünd dəri tonu açıq dəri tonu
+👩🏿❤👨🏼	ürəkli cütlük qadın kişi tünd dəri tonu orta-açıq dəri tonu
+👩🏿❤👨🏽	ürəkli cütlük qadın kişi tünd dəri tonu orta dəri tonu
+👩🏿❤👨🏾	ürəkli cütlük qadın kişi tünd dəri tonu orta-tünd dəri tonu
+👩🏿❤👨🏿	ürəkli cütlük qadın kişi tünd dəri tonu
+👩🏿❤👩🏻	ürəkli cütlük qadın qadın tünd dəri tonu açıq dəri tonu
+👩🏿❤👩🏼	ürəkli cütlük qadın qadın tünd dəri tonu orta-açıq dəri tonu
+👩🏿❤👩🏽	ürəkli cütlük qadın qadın tünd dəri tonu orta dəri tonu
+👩🏿❤👩🏾	ürəkli cütlük qadın qadın tünd dəri tonu orta-tünd dəri tonu
+👩🏿❤👩🏿	ürəkli cütlük qadın qadın tünd dəri tonu
+👩🏿❤💋👨🏻	öpüş qadın kişi tünd dəri tonu açıq dəri tonu
+👩🏿❤💋👨🏼	öpüş qadın kişi tünd dəri tonu orta-açıq dəri tonu
+👩🏿❤💋👨🏽	öpüş qadın kişi tünd dəri tonu orta dəri tonu
+👩🏿❤💋👨🏾	öpüş qadın kişi tünd dəri tonu orta-tünd dəri tonu
+👩🏿❤💋👨🏿	öpüş qadın kişi tünd dəri tonu
+👩🏿❤💋👩🏻	öpüş qadın qadın tünd dəri tonu açıq dəri tonu
+👩🏿❤💋👩🏼	öpüş qadın qadın tünd dəri tonu orta-açıq dəri tonu
+👩🏿❤💋👩🏽	öpüş qadın qadın tünd dəri tonu orta dəri tonu
+👩🏿❤💋👩🏾	öpüş qadın qadın tünd dəri tonu orta-tünd dəri tonu
+👩🏿❤💋👩🏿	öpüş qadın qadın tünd dəri tonu
+👩🏿⚕	qadın həkim tünd dəri tonu
+👩🏿⚖	qadın hakim tünd dəri tonu
+👩🏿🌾	qadın fermer tünd dəri tonu
+👩🏿🍳	qadın aşbaz tünd dəri tonu
+👩🏿🍼	körpə əmizdirən qadın tünd dəri tonu
+👩🏿🎓	qız tələbə tünd dəri tonu
+👩🏿🎤	qadın müğənni tünd dəri tonu
+👩🏿🎨	qadın rəssam tünd dəri tonu
+👩🏿🏫	qadın müəllim tünd dəri tonu
+👩🏿🏭	qadın fabrik işçisi tünd dəri tonu
+👩🏿🐰👩🏻	rəqs edən qadınlar tünd dəri tonu açıq dəri tonu
+👩🏿🐰👩🏼	rəqs edən qadınlar tünd dəri tonu orta-açıq dəri tonu
+👩🏿🐰👩🏽	rəqs edən qadınlar tünd dəri tonu orta dəri tonu
+👩🏿🐰👩🏾	rəqs edən qadınlar tünd dəri tonu orta-tünd dəri tonu
+👩🏿💻	qadın texnoloq tünd dəri tonu
+👩🏿💼	qadın ofis işçisi tünd dəri tonu
+👩🏿🔧	qadın mexanik tünd dəri tonu
+👩🏿🔬	qadın alim tünd dəri tonu
+👩🏿🚀	qadın astronavt tünd dəri tonu
+👩🏿🚒	qadın yanğınsöndürən tünd dəri tonu
+👩🏿🤝👨🏻	əl-ələ tutan kişi və qadın tünd dəri tonu açıq dəri tonu
+👩🏿🤝👨🏼	əl-ələ tutan kişi və qadın tünd dəri tonu orta-açıq dəri tonu
+👩🏿🤝👨🏽	əl-ələ tutan kişi və qadın tünd dəri tonu orta dəri tonu
+👩🏿🤝👨🏾	əl-ələ tutan kişi və qadın tünd dəri tonu orta-tünd dəri tonu
+👩🏿🤝👩🏻	əl-ələ tutan iki qadın tünd dəri tonu açıq dəri tonu
+👩🏿🤝👩🏼	əl-ələ tutan iki qadın tünd dəri tonu orta-açıq dəri tonu
+👩🏿🤝👩🏽	əl-ələ tutan iki qadın tünd dəri tonu orta dəri tonu
+👩🏿🤝👩🏾	əl-ələ tutan iki qadın tünd dəri tonu orta-tünd dəri tonu
+👩🏿🦯	zond ilə qadın tünd dəri tonu
+👩🏿🦯➡	zond ilə qadın tünd dəri tonu sağa baxan
+👩🏿🦰	qadın tünd dəri tonu qırmızı saç
+👩🏿🦱	qadın tünd dəri tonu buruq saç
+👩🏿🦲	qadın tünd dəri tonu keçəl
+👩🏿🦳	qadın tünd dəri tonu ağ saç
+👩🏿🦼	motorlu oturacaqda qadın tünd dəri tonu
+👩🏿🦼➡	motorlu oturacaqda qadın tünd dəri tonu sağa baxan
+👩🏿🦽	manual oturacaqda qadın tünd dəri tonu
+👩🏿🦽➡	manual oturacaqda qadın tünd dəri tonu sağa baxan
+👩🏿🫯👩🏻	güləşçi qadın tünd dəri tonu açıq dəri tonu
+👩🏿🫯👩🏼	güləşçi qadın tünd dəri tonu orta-açıq dəri tonu
+👩🏿🫯👩🏽	güləşçi qadın tünd dəri tonu orta dəri tonu
+👩🏿🫯👩🏾	güləşçi qadın tünd dəri tonu orta-tünd dəri tonu
+👩👦	ailə qadın oğlan
+👩👦👦	ailə qadın oğlan oğlan
+👩👧	ailə qadın qız uşağı
+👩👧👦	ailə qadın qız uşağı oğlan
+👩👧👧	ailə qadın qız uşağı qız uşağı
+👩👩👦	ailə qadın qadın oğlan
+👩👩👦👦	ailə qadın qadın oğlan oğlan
+👩👩👧	ailə qadın qadın qız uşağı
+👩👩👧👦	ailə qadın qadın qız uşağı oğlan
+👩👩👧👧	ailə qadın qadın qız uşağı qız uşağı
+👩💻	qadın texnoloq
+👩💼	qadın ofis işçisi
+👩🔧	qadın mexanik
+👩🔬	qadın alim
+👩🚀	qadın astronavt
+👩🚒	qadın yanğınsöndürən
+👩🦯	zond ilə qadın
+👩🦯➡	zond ilə qadın sağa baxan
+👩🦰	qadın qırmızı saç
+👩🦱	qadın buruq saç
+👩🦲	qadın keçəl
+👩🦳	qadın ağ saç
+👩🦼	motorlu oturacaqda qadın
+👩🦼➡	motorlu oturacaqda qadın sağa baxan
+👩🦽	manual oturacaqda qadın
+👩🦽➡	manual oturacaqda qadın sağa baxan
 👪	ailə
 👫	əl-ələ tutan kişi və qadın
 👫🏻	əl-ələ tutan kişi və qadın açıq dəri tonu
@@ -2007,77 +2008,77 @@ $textwords
 👭🏾	əl-ələ tutan iki qadın orta-tünd dəri tonu
 👭🏿	əl-ələ tutan iki qadın tünd dəri tonu
 👮	polis məmuru
-👮‍♀	qadın polis
-👮‍♂	kişi polis
+👮♀	qadın polis
+👮♂	kişi polis
 👮🏻	polis məmuru açıq dəri tonu
-👮🏻‍♀	qadın polis açıq dəri tonu
-👮🏻‍♂	kişi polis açıq dəri tonu
+👮🏻♀	qadın polis açıq dəri tonu
+👮🏻♂	kişi polis açıq dəri tonu
 👮🏼	polis məmuru orta-açıq dəri tonu
-👮🏼‍♀	qadın polis orta-açıq dəri tonu
-👮🏼‍♂	kişi polis orta-açıq dəri tonu
+👮🏼♀	qadın polis orta-açıq dəri tonu
+👮🏼♂	kişi polis orta-açıq dəri tonu
 👮🏽	polis məmuru orta dəri tonu
-👮🏽‍♀	qadın polis orta dəri tonu
-👮🏽‍♂	kişi polis orta dəri tonu
+👮🏽♀	qadın polis orta dəri tonu
+👮🏽♂	kişi polis orta dəri tonu
 👮🏾	polis məmuru orta-tünd dəri tonu
-👮🏾‍♀	qadın polis orta-tünd dəri tonu
-👮🏾‍♂	kişi polis orta-tünd dəri tonu
+👮🏾♀	qadın polis orta-tünd dəri tonu
+👮🏾♂	kişi polis orta-tünd dəri tonu
 👮🏿	polis məmuru tünd dəri tonu
-👮🏿‍♀	qadın polis tünd dəri tonu
-👮🏿‍♂	kişi polis tünd dəri tonu
+👮🏿♀	qadın polis tünd dəri tonu
+👮🏿♂	kişi polis tünd dəri tonu
 👯	şənlənən qadınlar
-👯‍♀	rəqs edən qadınlar
-👯‍♂	rəqs edən kişi
+👯♀	rəqs edən qadınlar
+👯♂	rəqs edən kişi
 👯🏻	şənlənən qadınlar açıq dəri tonu
-👯🏻‍♀	rəqs edən qadınlar açıq dəri tonu
-👯🏻‍♂	rəqs edən kişi açıq dəri tonu
+👯🏻♀	rəqs edən qadınlar açıq dəri tonu
+👯🏻♂	rəqs edən kişi açıq dəri tonu
 👯🏼	şənlənən qadınlar orta-açıq dəri tonu
-👯🏼‍♀	rəqs edən qadınlar orta-açıq dəri tonu
-👯🏼‍♂	rəqs edən kişi orta-açıq dəri tonu
+👯🏼♀	rəqs edən qadınlar orta-açıq dəri tonu
+👯🏼♂	rəqs edən kişi orta-açıq dəri tonu
 👯🏽	şənlənən qadınlar orta dəri tonu
-👯🏽‍♀	rəqs edən qadınlar orta dəri tonu
-👯🏽‍♂	rəqs edən kişi orta dəri tonu
+👯🏽♀	rəqs edən qadınlar orta dəri tonu
+👯🏽♂	rəqs edən kişi orta dəri tonu
 👯🏾	şənlənən qadınlar orta-tünd dəri tonu
-👯🏾‍♀	rəqs edən qadınlar orta-tünd dəri tonu
-👯🏾‍♂	rəqs edən kişi orta-tünd dəri tonu
+👯🏾♀	rəqs edən qadınlar orta-tünd dəri tonu
+👯🏾♂	rəqs edən kişi orta-tünd dəri tonu
 👯🏿	şənlənən qadınlar tünd dəri tonu
-👯🏿‍♀	rəqs edən qadınlar tünd dəri tonu
-👯🏿‍♂	rəqs edən kişi tünd dəri tonu
+👯🏿♀	rəqs edən qadınlar tünd dəri tonu
+👯🏿♂	rəqs edən kişi tünd dəri tonu
 👰	duvaqlı şəxs
-👰‍♀	duvaqlı qadın
-👰‍♂	duvaqlı adam
+👰♀	duvaqlı qadın
+👰♂	duvaqlı adam
 👰🏻	duvaqlı şəxs açıq dəri tonu
-👰🏻‍♀	duvaqlı qadın açıq dəri tonu
-👰🏻‍♂	duvaqlı adam açıq dəri tonu
+👰🏻♀	duvaqlı qadın açıq dəri tonu
+👰🏻♂	duvaqlı adam açıq dəri tonu
 👰🏼	duvaqlı şəxs orta-açıq dəri tonu
-👰🏼‍♀	duvaqlı qadın orta-açıq dəri tonu
-👰🏼‍♂	duvaqlı adam orta-açıq dəri tonu
+👰🏼♀	duvaqlı qadın orta-açıq dəri tonu
+👰🏼♂	duvaqlı adam orta-açıq dəri tonu
 👰🏽	duvaqlı şəxs orta dəri tonu
-👰🏽‍♀	duvaqlı qadın orta dəri tonu
-👰🏽‍♂	duvaqlı adam orta dəri tonu
+👰🏽♀	duvaqlı qadın orta dəri tonu
+👰🏽♂	duvaqlı adam orta dəri tonu
 👰🏾	duvaqlı şəxs orta-tünd dəri tonu
-👰🏾‍♀	duvaqlı qadın orta-tünd dəri tonu
-👰🏾‍♂	duvaqlı adam orta-tünd dəri tonu
+👰🏾♀	duvaqlı qadın orta-tünd dəri tonu
+👰🏾♂	duvaqlı adam orta-tünd dəri tonu
 👰🏿	duvaqlı şəxs tünd dəri tonu
-👰🏿‍♀	duvaqlı qadın tünd dəri tonu
-👰🏿‍♂	duvaqlı adam tünd dəri tonu
+👰🏿♀	duvaqlı qadın tünd dəri tonu
+👰🏿♂	duvaqlı adam tünd dəri tonu
 👱	sarı saçlı adam
-👱‍♀	sarışın qadın
-👱‍♂	sarışın kişi
+👱♀	sarışın qadın
+👱♂	sarışın kişi
 👱🏻	sarı saçlı adam açıq dəri tonu
-👱🏻‍♀	sarışın qadın açıq dəri tonu
-👱🏻‍♂	sarışın kişi açıq dəri tonu
+👱🏻♀	sarışın qadın açıq dəri tonu
+👱🏻♂	sarışın kişi açıq dəri tonu
 👱🏼	sarı saçlı adam orta-açıq dəri tonu
-👱🏼‍♀	sarışın qadın orta-açıq dəri tonu
-👱🏼‍♂	sarışın kişi orta-açıq dəri tonu
+👱🏼♀	sarışın qadın orta-açıq dəri tonu
+👱🏼♂	sarışın kişi orta-açıq dəri tonu
 👱🏽	sarı saçlı adam orta dəri tonu
-👱🏽‍♀	sarışın qadın orta dəri tonu
-👱🏽‍♂	sarışın kişi orta dəri tonu
+👱🏽♀	sarışın qadın orta dəri tonu
+👱🏽♂	sarışın kişi orta dəri tonu
 👱🏾	sarı saçlı adam orta-tünd dəri tonu
-👱🏾‍♀	sarışın qadın orta-tünd dəri tonu
-👱🏾‍♂	sarışın kişi orta-tünd dəri tonu
+👱🏾♀	sarışın qadın orta-tünd dəri tonu
+👱🏾♂	sarışın kişi orta-tünd dəri tonu
 👱🏿	sarı saçlı adam tünd dəri tonu
-👱🏿‍♀	sarışın qadın tünd dəri tonu
-👱🏿‍♂	sarışın kişi tünd dəri tonu
+👱🏿♀	sarışın qadın tünd dəri tonu
+👱🏿♂	sarışın kişi tünd dəri tonu
 👲	çin kepkalı kişi
 👲🏻	çin kepkalı kişi açıq dəri tonu
 👲🏼	çin kepkalı kişi orta-açıq dəri tonu
@@ -2085,23 +2086,23 @@ $textwords
 👲🏾	çin kepkalı kişi orta-tünd dəri tonu
 👲🏿	çin kepkalı kişi tünd dəri tonu
 👳	çalmalı kişi
-👳‍♀	türbanlı qadın
-👳‍♂	türbanlı kişi
+👳♀	türbanlı qadın
+👳♂	türbanlı kişi
 👳🏻	çalmalı kişi açıq dəri tonu
-👳🏻‍♀	türbanlı qadın açıq dəri tonu
-👳🏻‍♂	türbanlı kişi açıq dəri tonu
+👳🏻♀	türbanlı qadın açıq dəri tonu
+👳🏻♂	türbanlı kişi açıq dəri tonu
 👳🏼	çalmalı kişi orta-açıq dəri tonu
-👳🏼‍♀	türbanlı qadın orta-açıq dəri tonu
-👳🏼‍♂	türbanlı kişi orta-açıq dəri tonu
+👳🏼♀	türbanlı qadın orta-açıq dəri tonu
+👳🏼♂	türbanlı kişi orta-açıq dəri tonu
 👳🏽	çalmalı kişi orta dəri tonu
-👳🏽‍♀	türbanlı qadın orta dəri tonu
-👳🏽‍♂	türbanlı kişi orta dəri tonu
+👳🏽♀	türbanlı qadın orta dəri tonu
+👳🏽♂	türbanlı kişi orta dəri tonu
 👳🏾	çalmalı kişi orta-tünd dəri tonu
-👳🏾‍♀	türbanlı qadın orta-tünd dəri tonu
-👳🏾‍♂	türbanlı kişi orta-tünd dəri tonu
+👳🏾♀	türbanlı qadın orta-tünd dəri tonu
+👳🏾♂	türbanlı kişi orta-tünd dəri tonu
 👳🏿	çalmalı kişi tünd dəri tonu
-👳🏿‍♀	türbanlı qadın tünd dəri tonu
-👳🏿‍♂	türbanlı kişi tünd dəri tonu
+👳🏿♀	türbanlı qadın tünd dəri tonu
+👳🏿♂	türbanlı kişi tünd dəri tonu
 👴	yaşlı kişi
 👴🏻	yaşlı kişi açıq dəri tonu
 👴🏼	yaşlı kişi orta-açıq dəri tonu
@@ -2121,23 +2122,23 @@ $textwords
 👶🏾	körpə orta-tünd dəri tonu
 👶🏿	körpə tünd dəri tonu
 👷	tikinti işçisi
-👷‍♀	qadın bənna
-👷‍♂	kişi bənna
+👷♀	qadın bənna
+👷♂	kişi bənna
 👷🏻	tikinti işçisi açıq dəri tonu
-👷🏻‍♀	qadın bənna açıq dəri tonu
-👷🏻‍♂	kişi bənna açıq dəri tonu
+👷🏻♀	qadın bənna açıq dəri tonu
+👷🏻♂	kişi bənna açıq dəri tonu
 👷🏼	tikinti işçisi orta-açıq dəri tonu
-👷🏼‍♀	qadın bənna orta-açıq dəri tonu
-👷🏼‍♂	kişi bənna orta-açıq dəri tonu
+👷🏼♀	qadın bənna orta-açıq dəri tonu
+👷🏼♂	kişi bənna orta-açıq dəri tonu
 👷🏽	tikinti işçisi orta dəri tonu
-👷🏽‍♀	qadın bənna orta dəri tonu
-👷🏽‍♂	kişi bənna orta dəri tonu
+👷🏽♀	qadın bənna orta dəri tonu
+👷🏽♂	kişi bənna orta dəri tonu
 👷🏾	tikinti işçisi orta-tünd dəri tonu
-👷🏾‍♀	qadın bənna orta-tünd dəri tonu
-👷🏾‍♂	kişi bənna orta-tünd dəri tonu
+👷🏾♀	qadın bənna orta-tünd dəri tonu
+👷🏾♂	kişi bənna orta-tünd dəri tonu
 👷🏿	tikinti işçisi tünd dəri tonu
-👷🏿‍♀	qadın bənna tünd dəri tonu
-👷🏿‍♂	kişi bənna tünd dəri tonu
+👷🏿♀	qadın bənna tünd dəri tonu
+👷🏿♂	kişi bənna tünd dəri tonu
 👸	qız şahzadə
 👸🏻	qız şahzadə açıq dəri tonu
 👸🏼	qız şahzadə orta-açıq dəri tonu
@@ -2158,41 +2159,41 @@ $textwords
 👿	şeytan
 💀	kəllə
 💁	məlumat verən şəxs
-💁‍♀	əl uzadan qadın
-💁‍♂	əl uzadan kişi
+💁♀	əl uzadan qadın
+💁♂	əl uzadan kişi
 💁🏻	məlumat verən şəxs açıq dəri tonu
-💁🏻‍♀	əl uzadan qadın açıq dəri tonu
-💁🏻‍♂	əl uzadan kişi açıq dəri tonu
+💁🏻♀	əl uzadan qadın açıq dəri tonu
+💁🏻♂	əl uzadan kişi açıq dəri tonu
 💁🏼	məlumat verən şəxs orta-açıq dəri tonu
-💁🏼‍♀	əl uzadan qadın orta-açıq dəri tonu
-💁🏼‍♂	əl uzadan kişi orta-açıq dəri tonu
+💁🏼♀	əl uzadan qadın orta-açıq dəri tonu
+💁🏼♂	əl uzadan kişi orta-açıq dəri tonu
 💁🏽	məlumat verən şəxs orta dəri tonu
-💁🏽‍♀	əl uzadan qadın orta dəri tonu
-💁🏽‍♂	əl uzadan kişi orta dəri tonu
+💁🏽♀	əl uzadan qadın orta dəri tonu
+💁🏽♂	əl uzadan kişi orta dəri tonu
 💁🏾	məlumat verən şəxs orta-tünd dəri tonu
-💁🏾‍♀	əl uzadan qadın orta-tünd dəri tonu
-💁🏾‍♂	əl uzadan kişi orta-tünd dəri tonu
+💁🏾♀	əl uzadan qadın orta-tünd dəri tonu
+💁🏾♂	əl uzadan kişi orta-tünd dəri tonu
 💁🏿	məlumat verən şəxs tünd dəri tonu
-💁🏿‍♀	əl uzadan qadın tünd dəri tonu
-💁🏿‍♂	əl uzadan kişi tünd dəri tonu
+💁🏿♀	əl uzadan qadın tünd dəri tonu
+💁🏿♂	əl uzadan kişi tünd dəri tonu
 💂	keşikçi
-💂‍♀	qadın keşikçi
-💂‍♂	kişi keşikçi
+💂♀	qadın keşikçi
+💂♂	kişi keşikçi
 💂🏻	keşikçi açıq dəri tonu
-💂🏻‍♀	qadın keşikçi açıq dəri tonu
-💂🏻‍♂	kişi keşikçi açıq dəri tonu
+💂🏻♀	qadın keşikçi açıq dəri tonu
+💂🏻♂	kişi keşikçi açıq dəri tonu
 💂🏼	keşikçi orta-açıq dəri tonu
-💂🏼‍♀	qadın keşikçi orta-açıq dəri tonu
-💂🏼‍♂	kişi keşikçi orta-açıq dəri tonu
+💂🏼♀	qadın keşikçi orta-açıq dəri tonu
+💂🏼♂	kişi keşikçi orta-açıq dəri tonu
 💂🏽	keşikçi orta dəri tonu
-💂🏽‍♀	qadın keşikçi orta dəri tonu
-💂🏽‍♂	kişi keşikçi orta dəri tonu
+💂🏽♀	qadın keşikçi orta dəri tonu
+💂🏽♂	kişi keşikçi orta dəri tonu
 💂🏾	keşikçi orta-tünd dəri tonu
-💂🏾‍♀	qadın keşikçi orta-tünd dəri tonu
-💂🏾‍♂	kişi keşikçi orta-tünd dəri tonu
+💂🏾♀	qadın keşikçi orta-tünd dəri tonu
+💂🏾♂	kişi keşikçi orta-tünd dəri tonu
 💂🏿	keşikçi tünd dəri tonu
-💂🏿‍♀	qadın keşikçi tünd dəri tonu
-💂🏿‍♂	kişi keşikçi tünd dəri tonu
+💂🏿♀	qadın keşikçi tünd dəri tonu
+💂🏿♂	kişi keşikçi tünd dəri tonu
 💃	rəqs edən qadın
 💃🏻	rəqs edən qadın açıq dəri tonu
 💃🏼	rəqs edən qadın orta-açıq dəri tonu
@@ -2207,41 +2208,41 @@ $textwords
 💅🏾	dırnaq laklamaq orta-tünd dəri tonu
 💅🏿	dırnaq laklamaq tünd dəri tonu
 💆	üz masajı
-💆‍♀	üzünə masaj edən qadın
-💆‍♂	üzünə masaj edən kişi
+💆♀	üzünə masaj edən qadın
+💆♂	üzünə masaj edən kişi
 💆🏻	üz masajı açıq dəri tonu
-💆🏻‍♀	üzünə masaj edən qadın açıq dəri tonu
-💆🏻‍♂	üzünə masaj edən kişi açıq dəri tonu
+💆🏻♀	üzünə masaj edən qadın açıq dəri tonu
+💆🏻♂	üzünə masaj edən kişi açıq dəri tonu
 💆🏼	üz masajı orta-açıq dəri tonu
-💆🏼‍♀	üzünə masaj edən qadın orta-açıq dəri tonu
-💆🏼‍♂	üzünə masaj edən kişi orta-açıq dəri tonu
+💆🏼♀	üzünə masaj edən qadın orta-açıq dəri tonu
+💆🏼♂	üzünə masaj edən kişi orta-açıq dəri tonu
 💆🏽	üz masajı orta dəri tonu
-💆🏽‍♀	üzünə masaj edən qadın orta dəri tonu
-💆🏽‍♂	üzünə masaj edən kişi orta dəri tonu
+💆🏽♀	üzünə masaj edən qadın orta dəri tonu
+💆🏽♂	üzünə masaj edən kişi orta dəri tonu
 💆🏾	üz masajı orta-tünd dəri tonu
-💆🏾‍♀	üzünə masaj edən qadın orta-tünd dəri tonu
-💆🏾‍♂	üzünə masaj edən kişi orta-tünd dəri tonu
+💆🏾♀	üzünə masaj edən qadın orta-tünd dəri tonu
+💆🏾♂	üzünə masaj edən kişi orta-tünd dəri tonu
 💆🏿	üz masajı tünd dəri tonu
-💆🏿‍♀	üzünə masaj edən qadın tünd dəri tonu
-💆🏿‍♂	üzünə masaj edən kişi tünd dəri tonu
+💆🏿♀	üzünə masaj edən qadın tünd dəri tonu
+💆🏿♂	üzünə masaj edən kişi tünd dəri tonu
 💇	saç kəsimi
-💇‍♀	saçını kəsdirən qadın
-💇‍♂	saçını kəsdirən kişi
+💇♀	saçını kəsdirən qadın
+💇♂	saçını kəsdirən kişi
 💇🏻	saç kəsimi açıq dəri tonu
-💇🏻‍♀	saçını kəsdirən qadın açıq dəri tonu
-💇🏻‍♂	saçını kəsdirən kişi açıq dəri tonu
+💇🏻♀	saçını kəsdirən qadın açıq dəri tonu
+💇🏻♂	saçını kəsdirən kişi açıq dəri tonu
 💇🏼	saç kəsimi orta-açıq dəri tonu
-💇🏼‍♀	saçını kəsdirən qadın orta-açıq dəri tonu
-💇🏼‍♂	saçını kəsdirən kişi orta-açıq dəri tonu
+💇🏼♀	saçını kəsdirən qadın orta-açıq dəri tonu
+💇🏼♂	saçını kəsdirən kişi orta-açıq dəri tonu
 💇🏽	saç kəsimi orta dəri tonu
-💇🏽‍♀	saçını kəsdirən qadın orta dəri tonu
-💇🏽‍♂	saçını kəsdirən kişi orta dəri tonu
+💇🏽♀	saçını kəsdirən qadın orta dəri tonu
+💇🏽♂	saçını kəsdirən kişi orta dəri tonu
 💇🏾	saç kəsimi orta-tünd dəri tonu
-💇🏾‍♀	saçını kəsdirən qadın orta-tünd dəri tonu
-💇🏾‍♂	saçını kəsdirən kişi orta-tünd dəri tonu
+💇🏾♀	saçını kəsdirən qadın orta-tünd dəri tonu
+💇🏾♂	saçını kəsdirən kişi orta-tünd dəri tonu
 💇🏿	saç kəsimi tünd dəri tonu
-💇🏿‍♀	saçını kəsdirən qadın tünd dəri tonu
-💇🏿‍♂	saçını kəsdirən kişi tünd dəri tonu
+💇🏿♀	saçını kəsdirən qadın tünd dəri tonu
+💇🏿♂	saçını kəsdirən kişi tünd dəri tonu
 💈	şlaqbaum
 💉	şpris
 💊	həb
@@ -2478,23 +2479,23 @@ $textwords
 🕴🏾	işgüzar kostyumlu kişi orta-tünd dəri tonu
 🕴🏿	işgüzar kostyumlu kişi tünd dəri tonu
 🕵	detektiv
-🕵‍♀	qadın detektiv
-🕵‍♂	kişi detektiv
+🕵♀	qadın detektiv
+🕵♂	kişi detektiv
 🕵🏻	detektiv açıq dəri tonu
-🕵🏻‍♀	qadın detektiv açıq dəri tonu
-🕵🏻‍♂	kişi detektiv açıq dəri tonu
+🕵🏻♀	qadın detektiv açıq dəri tonu
+🕵🏻♂	kişi detektiv açıq dəri tonu
 🕵🏼	detektiv orta-açıq dəri tonu
-🕵🏼‍♀	qadın detektiv orta-açıq dəri tonu
-🕵🏼‍♂	kişi detektiv orta-açıq dəri tonu
+🕵🏼♀	qadın detektiv orta-açıq dəri tonu
+🕵🏼♂	kişi detektiv orta-açıq dəri tonu
 🕵🏽	detektiv orta dəri tonu
-🕵🏽‍♀	qadın detektiv orta dəri tonu
-🕵🏽‍♂	kişi detektiv orta dəri tonu
+🕵🏽♀	qadın detektiv orta dəri tonu
+🕵🏽♂	kişi detektiv orta dəri tonu
 🕵🏾	detektiv orta-tünd dəri tonu
-🕵🏾‍♀	qadın detektiv orta-tünd dəri tonu
-🕵🏾‍♂	kişi detektiv orta-tünd dəri tonu
+🕵🏾♀	qadın detektiv orta-tünd dəri tonu
+🕵🏾♂	kişi detektiv orta-tünd dəri tonu
 🕵🏿	detektiv tünd dəri tonu
-🕵🏿‍♀	qadın detektiv tünd dəri tonu
-🕵🏿‍♂	kişi detektiv tünd dəri tonu
+🕵🏿♀	qadın detektiv tünd dəri tonu
+🕵🏿♂	kişi detektiv tünd dəri tonu
 🕶	gün eynəyi
 🕷	hörümçək
 🕸	hörümçək toru
@@ -2601,7 +2602,7 @@ $textwords
 😬	üz-gözünü turşudan üz
 😭	bərkdən ağlayan üz
 😮	ağzı açıq üz
-😮‍💨	nəfəs alan üz
+😮💨	nəfəs alan üz
 😯	heyrətlənmiş üz
 😰	ağzı açıq və soyuq tər olan üz
 😱	qorxudan çığıran üz
@@ -2609,9 +2610,9 @@ $textwords
 😳	qızarmış üz
 😴	yatan üz
 😵	başıgicəllənən üz
-😵‍💫	spiral gözlü üz
+😵💫	spiral gözlü üz
 😶	ağızsız üz
-😶‍🌫	buludlu üz
+😶🌫	buludlu üz
 😷	tibbi maskalı üz
 😸	gözləri gülən dişini ağardan pişik üzü
 😹	sevinc göz yaşları olan pişik üzü
@@ -2624,85 +2625,85 @@ $textwords
 🙀	təəccüblənmiş pişik üzü
 🙁	bir az qaşqabaqlı üz
 🙂	yüngülcə gülümsəyən üz
-🙂‍↔	başı üfüqi silkələmək
-🙂‍↕	başı şaquli silkələmək
+🙂↔	başı üfüqi silkələmək
+🙂↕	başı şaquli silkələmək
 🙃	başı-aşağı üz
 🙄	gözlərini fırladan üz
 🙅	yox jesti
-🙅‍♀	əleyhinə olan qadın
-🙅‍♂	əleyhinə olan kişi
+🙅♀	əleyhinə olan qadın
+🙅♂	əleyhinə olan kişi
 🙅🏻	yox jesti açıq dəri tonu
-🙅🏻‍♀	əleyhinə olan qadın açıq dəri tonu
-🙅🏻‍♂	əleyhinə olan kişi açıq dəri tonu
+🙅🏻♀	əleyhinə olan qadın açıq dəri tonu
+🙅🏻♂	əleyhinə olan kişi açıq dəri tonu
 🙅🏼	yox jesti orta-açıq dəri tonu
-🙅🏼‍♀	əleyhinə olan qadın orta-açıq dəri tonu
-🙅🏼‍♂	əleyhinə olan kişi orta-açıq dəri tonu
+🙅🏼♀	əleyhinə olan qadın orta-açıq dəri tonu
+🙅🏼♂	əleyhinə olan kişi orta-açıq dəri tonu
 🙅🏽	yox jesti orta dəri tonu
-🙅🏽‍♀	əleyhinə olan qadın orta dəri tonu
-🙅🏽‍♂	əleyhinə olan kişi orta dəri tonu
+🙅🏽♀	əleyhinə olan qadın orta dəri tonu
+🙅🏽♂	əleyhinə olan kişi orta dəri tonu
 🙅🏾	yox jesti orta-tünd dəri tonu
-🙅🏾‍♀	əleyhinə olan qadın orta-tünd dəri tonu
-🙅🏾‍♂	əleyhinə olan kişi orta-tünd dəri tonu
+🙅🏾♀	əleyhinə olan qadın orta-tünd dəri tonu
+🙅🏾♂	əleyhinə olan kişi orta-tünd dəri tonu
 🙅🏿	yox jesti tünd dəri tonu
-🙅🏿‍♀	əleyhinə olan qadın tünd dəri tonu
-🙅🏿‍♂	əleyhinə olan kişi tünd dəri tonu
+🙅🏿♀	əleyhinə olan qadın tünd dəri tonu
+🙅🏿♂	əleyhinə olan kişi tünd dəri tonu
 🙆	ok jesti
-🙆‍♀	lehinə olan qadın
-🙆‍♂	lehinə olan kişi
+🙆♀	lehinə olan qadın
+🙆♂	lehinə olan kişi
 🙆🏻	ok jesti açıq dəri tonu
-🙆🏻‍♀	lehinə olan qadın açıq dəri tonu
-🙆🏻‍♂	lehinə olan kişi açıq dəri tonu
+🙆🏻♀	lehinə olan qadın açıq dəri tonu
+🙆🏻♂	lehinə olan kişi açıq dəri tonu
 🙆🏼	ok jesti orta-açıq dəri tonu
-🙆🏼‍♀	lehinə olan qadın orta-açıq dəri tonu
-🙆🏼‍♂	lehinə olan kişi orta-açıq dəri tonu
+🙆🏼♀	lehinə olan qadın orta-açıq dəri tonu
+🙆🏼♂	lehinə olan kişi orta-açıq dəri tonu
 🙆🏽	ok jesti orta dəri tonu
-🙆🏽‍♀	lehinə olan qadın orta dəri tonu
-🙆🏽‍♂	lehinə olan kişi orta dəri tonu
+🙆🏽♀	lehinə olan qadın orta dəri tonu
+🙆🏽♂	lehinə olan kişi orta dəri tonu
 🙆🏾	ok jesti orta-tünd dəri tonu
-🙆🏾‍♀	lehinə olan qadın orta-tünd dəri tonu
-🙆🏾‍♂	lehinə olan kişi orta-tünd dəri tonu
+🙆🏾♀	lehinə olan qadın orta-tünd dəri tonu
+🙆🏾♂	lehinə olan kişi orta-tünd dəri tonu
 🙆🏿	ok jesti tünd dəri tonu
-🙆🏿‍♀	lehinə olan qadın tünd dəri tonu
-🙆🏿‍♂	lehinə olan kişi tünd dəri tonu
+🙆🏿♀	lehinə olan qadın tünd dəri tonu
+🙆🏿♂	lehinə olan kişi tünd dəri tonu
 🙇	tənzim edən adam
-🙇‍♀	baş əyən qadın
-🙇‍♂	baş əyən kişi
+🙇♀	baş əyən qadın
+🙇♂	baş əyən kişi
 🙇🏻	tənzim edən adam açıq dəri tonu
-🙇🏻‍♀	baş əyən qadın açıq dəri tonu
-🙇🏻‍♂	baş əyən kişi açıq dəri tonu
+🙇🏻♀	baş əyən qadın açıq dəri tonu
+🙇🏻♂	baş əyən kişi açıq dəri tonu
 🙇🏼	tənzim edən adam orta-açıq dəri tonu
-🙇🏼‍♀	baş əyən qadın orta-açıq dəri tonu
-🙇🏼‍♂	baş əyən kişi orta-açıq dəri tonu
+🙇🏼♀	baş əyən qadın orta-açıq dəri tonu
+🙇🏼♂	baş əyən kişi orta-açıq dəri tonu
 🙇🏽	tənzim edən adam orta dəri tonu
-🙇🏽‍♀	baş əyən qadın orta dəri tonu
-🙇🏽‍♂	baş əyən kişi orta dəri tonu
+🙇🏽♀	baş əyən qadın orta dəri tonu
+🙇🏽♂	baş əyən kişi orta dəri tonu
 🙇🏾	tənzim edən adam orta-tünd dəri tonu
-🙇🏾‍♀	baş əyən qadın orta-tünd dəri tonu
-🙇🏾‍♂	baş əyən kişi orta-tünd dəri tonu
+🙇🏾♀	baş əyən qadın orta-tünd dəri tonu
+🙇🏾♂	baş əyən kişi orta-tünd dəri tonu
 🙇🏿	tənzim edən adam tünd dəri tonu
-🙇🏿‍♀	baş əyən qadın tünd dəri tonu
-🙇🏿‍♂	baş əyən kişi tünd dəri tonu
+🙇🏿♀	baş əyən qadın tünd dəri tonu
+🙇🏿♂	baş əyən kişi tünd dəri tonu
 🙈	pisliyi görümürəm
 🙉	pisliyi eşitmirəm
 🙊	pis danışmıram
 🙋	əlini qaldıran xoşbəxt adam
-🙋‍♀	əl qaldıran qadın
-🙋‍♂	əl qaldıran kişi
+🙋♀	əl qaldıran qadın
+🙋♂	əl qaldıran kişi
 🙋🏻	əlini qaldıran xoşbəxt adam açıq dəri tonu
-🙋🏻‍♀	əl qaldıran qadın açıq dəri tonu
-🙋🏻‍♂	əl qaldıran kişi açıq dəri tonu
+🙋🏻♀	əl qaldıran qadın açıq dəri tonu
+🙋🏻♂	əl qaldıran kişi açıq dəri tonu
 🙋🏼	əlini qaldıran xoşbəxt adam orta-açıq dəri tonu
-🙋🏼‍♀	əl qaldıran qadın orta-açıq dəri tonu
-🙋🏼‍♂	əl qaldıran kişi orta-açıq dəri tonu
+🙋🏼♀	əl qaldıran qadın orta-açıq dəri tonu
+🙋🏼♂	əl qaldıran kişi orta-açıq dəri tonu
 🙋🏽	əlini qaldıran xoşbəxt adam orta dəri tonu
-🙋🏽‍♀	əl qaldıran qadın orta dəri tonu
-🙋🏽‍♂	əl qaldıran kişi orta dəri tonu
+🙋🏽♀	əl qaldıran qadın orta dəri tonu
+🙋🏽♂	əl qaldıran kişi orta dəri tonu
 🙋🏾	əlini qaldıran xoşbəxt adam orta-tünd dəri tonu
-🙋🏾‍♀	əl qaldıran qadın orta-tünd dəri tonu
-🙋🏾‍♂	əl qaldıran kişi orta-tünd dəri tonu
+🙋🏾♀	əl qaldıran qadın orta-tünd dəri tonu
+🙋🏾♂	əl qaldıran kişi orta-tünd dəri tonu
 🙋🏿	əlini qaldıran xoşbəxt adam tünd dəri tonu
-🙋🏿‍♀	əl qaldıran qadın tünd dəri tonu
-🙋🏿‍♂	əl qaldıran kişi tünd dəri tonu
+🙋🏿♀	əl qaldıran qadın tünd dəri tonu
+🙋🏿♂	əl qaldıran kişi tünd dəri tonu
 🙌	əllərini qaldıran adam
 🙌🏻	əllərini qaldıran adam açıq dəri tonu
 🙌🏼	əllərini qaldıran adam orta-açıq dəri tonu
@@ -2710,41 +2711,41 @@ $textwords
 🙌🏾	əllərini qaldıran adam orta-tünd dəri tonu
 🙌🏿	əllərini qaldıran adam tünd dəri tonu
 🙍	qaşqabaqlı adam
-🙍‍♀	kefsiz qadın
-🙍‍♂	kefsiz kişi
+🙍♀	kefsiz qadın
+🙍♂	kefsiz kişi
 🙍🏻	qaşqabaqlı adam açıq dəri tonu
-🙍🏻‍♀	kefsiz qadın açıq dəri tonu
-🙍🏻‍♂	kefsiz kişi açıq dəri tonu
+🙍🏻♀	kefsiz qadın açıq dəri tonu
+🙍🏻♂	kefsiz kişi açıq dəri tonu
 🙍🏼	qaşqabaqlı adam orta-açıq dəri tonu
-🙍🏼‍♀	kefsiz qadın orta-açıq dəri tonu
-🙍🏼‍♂	kefsiz kişi orta-açıq dəri tonu
+🙍🏼♀	kefsiz qadın orta-açıq dəri tonu
+🙍🏼♂	kefsiz kişi orta-açıq dəri tonu
 🙍🏽	qaşqabaqlı adam orta dəri tonu
-🙍🏽‍♀	kefsiz qadın orta dəri tonu
-🙍🏽‍♂	kefsiz kişi orta dəri tonu
+🙍🏽♀	kefsiz qadın orta dəri tonu
+🙍🏽♂	kefsiz kişi orta dəri tonu
 🙍🏾	qaşqabaqlı adam orta-tünd dəri tonu
-🙍🏾‍♀	kefsiz qadın orta-tünd dəri tonu
-🙍🏾‍♂	kefsiz kişi orta-tünd dəri tonu
+🙍🏾♀	kefsiz qadın orta-tünd dəri tonu
+🙍🏾♂	kefsiz kişi orta-tünd dəri tonu
 🙍🏿	qaşqabaqlı adam tünd dəri tonu
-🙍🏿‍♀	kefsiz qadın tünd dəri tonu
-🙍🏿‍♂	kefsiz kişi tünd dəri tonu
+🙍🏿♀	kefsiz qadın tünd dəri tonu
+🙍🏿♂	kefsiz kişi tünd dəri tonu
 🙎	acıq edən adam
-🙎‍♀	acıqlı qadın
-🙎‍♂	acıqlı kişi
+🙎♀	acıqlı qadın
+🙎♂	acıqlı kişi
 🙎🏻	acıq edən adam açıq dəri tonu
-🙎🏻‍♀	acıqlı qadın açıq dəri tonu
-🙎🏻‍♂	acıqlı kişi açıq dəri tonu
+🙎🏻♀	acıqlı qadın açıq dəri tonu
+🙎🏻♂	acıqlı kişi açıq dəri tonu
 🙎🏼	acıq edən adam orta-açıq dəri tonu
-🙎🏼‍♀	acıqlı qadın orta-açıq dəri tonu
-🙎🏼‍♂	acıqlı kişi orta-açıq dəri tonu
+🙎🏼♀	acıqlı qadın orta-açıq dəri tonu
+🙎🏼♂	acıqlı kişi orta-açıq dəri tonu
 🙎🏽	acıq edən adam orta dəri tonu
-🙎🏽‍♀	acıqlı qadın orta dəri tonu
-🙎🏽‍♂	acıqlı kişi orta dəri tonu
+🙎🏽♀	acıqlı qadın orta dəri tonu
+🙎🏽♂	acıqlı kişi orta dəri tonu
 🙎🏾	acıq edən adam orta-tünd dəri tonu
-🙎🏾‍♀	acıqlı qadın orta-tünd dəri tonu
-🙎🏾‍♂	acıqlı kişi orta-tünd dəri tonu
+🙎🏾♀	acıqlı qadın orta-tünd dəri tonu
+🙎🏾♂	acıqlı kişi orta-tünd dəri tonu
 🙎🏿	acıq edən adam tünd dəri tonu
-🙎🏿‍♀	acıqlı qadın tünd dəri tonu
-🙎🏿‍♂	acıqlı kişi tünd dəri tonu
+🙎🏿♀	acıqlı qadın tünd dəri tonu
+🙎🏿♂	acıqlı kişi tünd dəri tonu
 🙏	qatlanmış əllər
 🙏🏻	qatlanmış əllər açıq dəri tonu
 🙏🏼	qatlanmış əllər orta-açıq dəri tonu
@@ -2787,23 +2788,23 @@ $textwords
 🚡	hava tramvayı
 🚢	gəmi
 🚣	avarçəkmə qayığı
-🚣‍♀	qayıqçı qadın
-🚣‍♂	qayıqçı kişi
+🚣♀	qayıqçı qadın
+🚣♂	qayıqçı kişi
 🚣🏻	avarçəkmə qayığı açıq dəri tonu
-🚣🏻‍♀	qayıqçı qadın açıq dəri tonu
-🚣🏻‍♂	qayıqçı kişi açıq dəri tonu
+🚣🏻♀	qayıqçı qadın açıq dəri tonu
+🚣🏻♂	qayıqçı kişi açıq dəri tonu
 🚣🏼	avarçəkmə qayığı orta-açıq dəri tonu
-🚣🏼‍♀	qayıqçı qadın orta-açıq dəri tonu
-🚣🏼‍♂	qayıqçı kişi orta-açıq dəri tonu
+🚣🏼♀	qayıqçı qadın orta-açıq dəri tonu
+🚣🏼♂	qayıqçı kişi orta-açıq dəri tonu
 🚣🏽	avarçəkmə qayığı orta dəri tonu
-🚣🏽‍♀	qayıqçı qadın orta dəri tonu
-🚣🏽‍♂	qayıqçı kişi orta dəri tonu
+🚣🏽♀	qayıqçı qadın orta dəri tonu
+🚣🏽♂	qayıqçı kişi orta dəri tonu
 🚣🏾	avarçəkmə qayığı orta-tünd dəri tonu
-🚣🏾‍♀	qayıqçı qadın orta-tünd dəri tonu
-🚣🏾‍♂	qayıqçı kişi orta-tünd dəri tonu
+🚣🏾♀	qayıqçı qadın orta-tünd dəri tonu
+🚣🏾♂	qayıqçı kişi orta-tünd dəri tonu
 🚣🏿	avarçəkmə qayığı tünd dəri tonu
-🚣🏿‍♀	qayıqçı qadın tünd dəri tonu
-🚣🏿‍♂	qayıqçı kişi tünd dəri tonu
+🚣🏿♀	qayıqçı qadın tünd dəri tonu
+🚣🏿♂	qayıqçı kişi tünd dəri tonu
 🚤	sürətli qayıq
 🚥	üfüqi işıqfor
 🚦	şaquli işıqfor
@@ -2821,77 +2822,77 @@ $textwords
 🚲	velosiped
 🚳	velosiped sürmək olmaz
 🚴	velosipedçi
-🚴‍♀	velosipedçi qadın
-🚴‍♂	velosipedçi kişi
+🚴♀	velosipedçi qadın
+🚴♂	velosipedçi kişi
 🚴🏻	velosipedçi açıq dəri tonu
-🚴🏻‍♀	velosipedçi qadın açıq dəri tonu
-🚴🏻‍♂	velosipedçi kişi açıq dəri tonu
+🚴🏻♀	velosipedçi qadın açıq dəri tonu
+🚴🏻♂	velosipedçi kişi açıq dəri tonu
 🚴🏼	velosipedçi orta-açıq dəri tonu
-🚴🏼‍♀	velosipedçi qadın orta-açıq dəri tonu
-🚴🏼‍♂	velosipedçi kişi orta-açıq dəri tonu
+🚴🏼♀	velosipedçi qadın orta-açıq dəri tonu
+🚴🏼♂	velosipedçi kişi orta-açıq dəri tonu
 🚴🏽	velosipedçi orta dəri tonu
-🚴🏽‍♀	velosipedçi qadın orta dəri tonu
-🚴🏽‍♂	velosipedçi kişi orta dəri tonu
+🚴🏽♀	velosipedçi qadın orta dəri tonu
+🚴🏽♂	velosipedçi kişi orta dəri tonu
 🚴🏾	velosipedçi orta-tünd dəri tonu
-🚴🏾‍♀	velosipedçi qadın orta-tünd dəri tonu
-🚴🏾‍♂	velosipedçi kişi orta-tünd dəri tonu
+🚴🏾♀	velosipedçi qadın orta-tünd dəri tonu
+🚴🏾♂	velosipedçi kişi orta-tünd dəri tonu
 🚴🏿	velosipedçi tünd dəri tonu
-🚴🏿‍♀	velosipedçi qadın tünd dəri tonu
-🚴🏿‍♂	velosipedçi kişi tünd dəri tonu
+🚴🏿♀	velosipedçi qadın tünd dəri tonu
+🚴🏿♂	velosipedçi kişi tünd dəri tonu
 🚵	dağ velosipedçisi
-🚵‍♀	dağ velosipedçisi qadın
-🚵‍♂	dağ velosipedçisi kişi
+🚵♀	dağ velosipedçisi qadın
+🚵♂	dağ velosipedçisi kişi
 🚵🏻	dağ velosipedçisi açıq dəri tonu
-🚵🏻‍♀	dağ velosipedçisi qadın açıq dəri tonu
-🚵🏻‍♂	dağ velosipedçisi kişi açıq dəri tonu
+🚵🏻♀	dağ velosipedçisi qadın açıq dəri tonu
+🚵🏻♂	dağ velosipedçisi kişi açıq dəri tonu
 🚵🏼	dağ velosipedçisi orta-açıq dəri tonu
-🚵🏼‍♀	dağ velosipedçisi qadın orta-açıq dəri tonu
-🚵🏼‍♂	dağ velosipedçisi kişi orta-açıq dəri tonu
+🚵🏼♀	dağ velosipedçisi qadın orta-açıq dəri tonu
+🚵🏼♂	dağ velosipedçisi kişi orta-açıq dəri tonu
 🚵🏽	dağ velosipedçisi orta dəri tonu
-🚵🏽‍♀	dağ velosipedçisi qadın orta dəri tonu
-🚵🏽‍♂	dağ velosipedçisi kişi orta dəri tonu
+🚵🏽♀	dağ velosipedçisi qadın orta dəri tonu
+🚵🏽♂	dağ velosipedçisi kişi orta dəri tonu
 🚵🏾	dağ velosipedçisi orta-tünd dəri tonu
-🚵🏾‍♀	dağ velosipedçisi qadın orta-tünd dəri tonu
-🚵🏾‍♂	dağ velosipedçisi kişi orta-tünd dəri tonu
+🚵🏾♀	dağ velosipedçisi qadın orta-tünd dəri tonu
+🚵🏾♂	dağ velosipedçisi kişi orta-tünd dəri tonu
 🚵🏿	dağ velosipedçisi tünd dəri tonu
-🚵🏿‍♀	dağ velosipedçisi qadın tünd dəri tonu
-🚵🏿‍♂	dağ velosipedçisi kişi tünd dəri tonu
+🚵🏿♀	dağ velosipedçisi qadın tünd dəri tonu
+🚵🏿♂	dağ velosipedçisi kişi tünd dəri tonu
 🚶	piyada
-🚶‍➡	piyada sağa baxan
-🚶‍♀	gəzən qadın
-🚶‍♀‍➡	gəzən qadın sağa baxan
-🚶‍♂	gəzən kişi
-🚶‍♂‍➡	gəzən kişi sağa baxan
+🚶➡	piyada sağa baxan
+🚶♀	gəzən qadın
+🚶♀➡	gəzən qadın sağa baxan
+🚶♂	gəzən kişi
+🚶♂➡	gəzən kişi sağa baxan
 🚶🏻	piyada açıq dəri tonu
-🚶🏻‍➡	piyada açıq dəri tonu sağa baxan
-🚶🏻‍♀	gəzən qadın açıq dəri tonu
-🚶🏻‍♀‍➡	gəzən qadın açıq dəri tonu sağa baxan
-🚶🏻‍♂	gəzən kişi açıq dəri tonu
-🚶🏻‍♂‍➡	gəzən kişi açıq dəri tonu sağa baxan
+🚶🏻➡	piyada açıq dəri tonu sağa baxan
+🚶🏻♀	gəzən qadın açıq dəri tonu
+🚶🏻♀➡	gəzən qadın açıq dəri tonu sağa baxan
+🚶🏻♂	gəzən kişi açıq dəri tonu
+🚶🏻♂➡	gəzən kişi açıq dəri tonu sağa baxan
 🚶🏼	piyada orta-açıq dəri tonu
-🚶🏼‍➡	piyada orta-açıq dəri tonu sağa baxan
-🚶🏼‍♀	gəzən qadın orta-açıq dəri tonu
-🚶🏼‍♀‍➡	gəzən qadın orta-açıq dəri tonu sağa baxan
-🚶🏼‍♂	gəzən kişi orta-açıq dəri tonu
-🚶🏼‍♂‍➡	gəzən kişi orta-açıq dəri tonu sağa baxan
+🚶🏼➡	piyada orta-açıq dəri tonu sağa baxan
+🚶🏼♀	gəzən qadın orta-açıq dəri tonu
+🚶🏼♀➡	gəzən qadın orta-açıq dəri tonu sağa baxan
+🚶🏼♂	gəzən kişi orta-açıq dəri tonu
+🚶🏼♂➡	gəzən kişi orta-açıq dəri tonu sağa baxan
 🚶🏽	piyada orta dəri tonu
-🚶🏽‍➡	piyada orta dəri tonu sağa baxan
-🚶🏽‍♀	gəzən qadın orta dəri tonu
-🚶🏽‍♀‍➡	gəzən qadın orta dəri tonu sağa baxan
-🚶🏽‍♂	gəzən kişi orta dəri tonu
-🚶🏽‍♂‍➡	gəzən kişi orta dəri tonu sağa baxan
+🚶🏽➡	piyada orta dəri tonu sağa baxan
+🚶🏽♀	gəzən qadın orta dəri tonu
+🚶🏽♀➡	gəzən qadın orta dəri tonu sağa baxan
+🚶🏽♂	gəzən kişi orta dəri tonu
+🚶🏽♂➡	gəzən kişi orta dəri tonu sağa baxan
 🚶🏾	piyada orta-tünd dəri tonu
-🚶🏾‍➡	piyada orta-tünd dəri tonu sağa baxan
-🚶🏾‍♀	gəzən qadın orta-tünd dəri tonu
-🚶🏾‍♀‍➡	gəzən qadın orta-tünd dəri tonu sağa baxan
-🚶🏾‍♂	gəzən kişi orta-tünd dəri tonu
-🚶🏾‍♂‍➡	gəzən kişi orta-tünd dəri tonu sağa baxan
+🚶🏾➡	piyada orta-tünd dəri tonu sağa baxan
+🚶🏾♀	gəzən qadın orta-tünd dəri tonu
+🚶🏾♀➡	gəzən qadın orta-tünd dəri tonu sağa baxan
+🚶🏾♂	gəzən kişi orta-tünd dəri tonu
+🚶🏾♂➡	gəzən kişi orta-tünd dəri tonu sağa baxan
 🚶🏿	piyada tünd dəri tonu
-🚶🏿‍➡	piyada tünd dəri tonu sağa baxan
-🚶🏿‍♀	gəzən qadın tünd dəri tonu
-🚶🏿‍♀‍➡	gəzən qadın tünd dəri tonu sağa baxan
-🚶🏿‍♂	gəzən kişi tünd dəri tonu
-🚶🏿‍♂‍➡	gəzən kişi tünd dəri tonu sağa baxan
+🚶🏿➡	piyada tünd dəri tonu sağa baxan
+🚶🏿♀	gəzən qadın tünd dəri tonu
+🚶🏿♀➡	gəzən qadın tünd dəri tonu sağa baxan
+🚶🏿♂	gəzən kişi tünd dəri tonu
+🚶🏿♂➡	gəzən kişi tünd dəri tonu sağa baxan
 🚷	piyadalara keçmək olmaz
 🚸	uşaqlar yol keçir
 🚹	kişi tualeti
@@ -3044,23 +3045,23 @@ $textwords
 🤤	ağız sulanan üz
 🤥	yalançı adam üzü
 🤦	inanmaq olmur
-🤦‍♀	üzünü tutan qadın
-🤦‍♂	üzünü tutan kişi
+🤦♀	üzünü tutan qadın
+🤦♂	üzünü tutan kişi
 🤦🏻	inanmaq olmur açıq dəri tonu
-🤦🏻‍♀	üzünü tutan qadın açıq dəri tonu
-🤦🏻‍♂	üzünü tutan kişi açıq dəri tonu
+🤦🏻♀	üzünü tutan qadın açıq dəri tonu
+🤦🏻♂	üzünü tutan kişi açıq dəri tonu
 🤦🏼	inanmaq olmur orta-açıq dəri tonu
-🤦🏼‍♀	üzünü tutan qadın orta-açıq dəri tonu
-🤦🏼‍♂	üzünü tutan kişi orta-açıq dəri tonu
+🤦🏼♀	üzünü tutan qadın orta-açıq dəri tonu
+🤦🏼♂	üzünü tutan kişi orta-açıq dəri tonu
 🤦🏽	inanmaq olmur orta dəri tonu
-🤦🏽‍♀	üzünü tutan qadın orta dəri tonu
-🤦🏽‍♂	üzünü tutan kişi orta dəri tonu
+🤦🏽♀	üzünü tutan qadın orta dəri tonu
+🤦🏽♂	üzünü tutan kişi orta dəri tonu
 🤦🏾	inanmaq olmur orta-tünd dəri tonu
-🤦🏾‍♀	üzünü tutan qadın orta-tünd dəri tonu
-🤦🏾‍♂	üzünü tutan kişi orta-tünd dəri tonu
+🤦🏾♀	üzünü tutan qadın orta-tünd dəri tonu
+🤦🏾♂	üzünü tutan kişi orta-tünd dəri tonu
 🤦🏿	inanmaq olmur tünd dəri tonu
-🤦🏿‍♀	üzünü tutan qadın tünd dəri tonu
-🤦🏿‍♂	üzünü tutan kişi tünd dəri tonu
+🤦🏿♀	üzünü tutan qadın tünd dəri tonu
+🤦🏿♂	üzünü tutan kişi tünd dəri tonu
 🤧	asqıran üz
 🤨	qaşları qalxmış üz
 🤩	ulduza heyranlıq
@@ -3101,23 +3102,23 @@ $textwords
 🤴🏾	oğlan şahzadə orta-tünd dəri tonu
 🤴🏿	oğlan şahzadə tünd dəri tonu
 🤵	smokinqli şəxs
-🤵‍♀	smokinqli qadın
-🤵‍♂	smokinqli adam
+🤵♀	smokinqli qadın
+🤵♂	smokinqli adam
 🤵🏻	smokinqli şəxs açıq dəri tonu
-🤵🏻‍♀	smokinqli qadın açıq dəri tonu
-🤵🏻‍♂	smokinqli adam açıq dəri tonu
+🤵🏻♀	smokinqli qadın açıq dəri tonu
+🤵🏻♂	smokinqli adam açıq dəri tonu
 🤵🏼	smokinqli şəxs orta-açıq dəri tonu
-🤵🏼‍♀	smokinqli qadın orta-açıq dəri tonu
-🤵🏼‍♂	smokinqli adam orta-açıq dəri tonu
+🤵🏼♀	smokinqli qadın orta-açıq dəri tonu
+🤵🏼♂	smokinqli adam orta-açıq dəri tonu
 🤵🏽	smokinqli şəxs orta dəri tonu
-🤵🏽‍♀	smokinqli qadın orta dəri tonu
-🤵🏽‍♂	smokinqli adam orta dəri tonu
+🤵🏽♀	smokinqli qadın orta dəri tonu
+🤵🏽♂	smokinqli adam orta dəri tonu
 🤵🏾	smokinqli şəxs orta-tünd dəri tonu
-🤵🏾‍♀	smokinqli qadın orta-tünd dəri tonu
-🤵🏾‍♂	smokinqli adam orta-tünd dəri tonu
+🤵🏾♀	smokinqli qadın orta-tünd dəri tonu
+🤵🏾♂	smokinqli adam orta-tünd dəri tonu
 🤵🏿	smokinqli şəxs tünd dəri tonu
-🤵🏿‍♀	smokinqli qadın tünd dəri tonu
-🤵🏿‍♂	smokinqli adam tünd dəri tonu
+🤵🏿♀	smokinqli qadın tünd dəri tonu
+🤵🏿♂	smokinqli adam tünd dəri tonu
 🤶	xanım Klaus
 🤶🏻	xanım Klaus açıq dəri tonu
 🤶🏼	xanım Klaus orta-açıq dəri tonu
@@ -3125,114 +3126,114 @@ $textwords
 🤶🏾	xanım Klaus orta-tünd dəri tonu
 🤶🏿	xanım Klaus tünd dəri tonu
 🤷	çiynini çəkmək
-🤷‍♀	çiynini çəkən qadın
-🤷‍♂	çiynini çəkən kişi
+🤷♀	çiynini çəkən qadın
+🤷♂	çiynini çəkən kişi
 🤷🏻	çiynini çəkmək açıq dəri tonu
-🤷🏻‍♀	çiynini çəkən qadın açıq dəri tonu
-🤷🏻‍♂	çiynini çəkən kişi açıq dəri tonu
+🤷🏻♀	çiynini çəkən qadın açıq dəri tonu
+🤷🏻♂	çiynini çəkən kişi açıq dəri tonu
 🤷🏼	çiynini çəkmək orta-açıq dəri tonu
-🤷🏼‍♀	çiynini çəkən qadın orta-açıq dəri tonu
-🤷🏼‍♂	çiynini çəkən kişi orta-açıq dəri tonu
+🤷🏼♀	çiynini çəkən qadın orta-açıq dəri tonu
+🤷🏼♂	çiynini çəkən kişi orta-açıq dəri tonu
 🤷🏽	çiynini çəkmək orta dəri tonu
-🤷🏽‍♀	çiynini çəkən qadın orta dəri tonu
-🤷🏽‍♂	çiynini çəkən kişi orta dəri tonu
+🤷🏽♀	çiynini çəkən qadın orta dəri tonu
+🤷🏽♂	çiynini çəkən kişi orta dəri tonu
 🤷🏾	çiynini çəkmək orta-tünd dəri tonu
-🤷🏾‍♀	çiynini çəkən qadın orta-tünd dəri tonu
-🤷🏾‍♂	çiynini çəkən kişi orta-tünd dəri tonu
+🤷🏾♀	çiynini çəkən qadın orta-tünd dəri tonu
+🤷🏾♂	çiynini çəkən kişi orta-tünd dəri tonu
 🤷🏿	çiynini çəkmək tünd dəri tonu
-🤷🏿‍♀	çiynini çəkən qadın tünd dəri tonu
-🤷🏿‍♂	çiynini çəkən kişi tünd dəri tonu
+🤷🏿♀	çiynini çəkən qadın tünd dəri tonu
+🤷🏿♂	çiynini çəkən kişi tünd dəri tonu
 🤸	akrobatik hərəkət
-🤸‍♀	aktobat qadın
-🤸‍♂	akrobat kişi
+🤸♀	aktobat qadın
+🤸♂	akrobat kişi
 🤸🏻	akrobatik hərəkət açıq dəri tonu
-🤸🏻‍♀	aktobat qadın açıq dəri tonu
-🤸🏻‍♂	akrobat kişi açıq dəri tonu
+🤸🏻♀	aktobat qadın açıq dəri tonu
+🤸🏻♂	akrobat kişi açıq dəri tonu
 🤸🏼	akrobatik hərəkət orta-açıq dəri tonu
-🤸🏼‍♀	aktobat qadın orta-açıq dəri tonu
-🤸🏼‍♂	akrobat kişi orta-açıq dəri tonu
+🤸🏼♀	aktobat qadın orta-açıq dəri tonu
+🤸🏼♂	akrobat kişi orta-açıq dəri tonu
 🤸🏽	akrobatik hərəkət orta dəri tonu
-🤸🏽‍♀	aktobat qadın orta dəri tonu
-🤸🏽‍♂	akrobat kişi orta dəri tonu
+🤸🏽♀	aktobat qadın orta dəri tonu
+🤸🏽♂	akrobat kişi orta dəri tonu
 🤸🏾	akrobatik hərəkət orta-tünd dəri tonu
-🤸🏾‍♀	aktobat qadın orta-tünd dəri tonu
-🤸🏾‍♂	akrobat kişi orta-tünd dəri tonu
+🤸🏾♀	aktobat qadın orta-tünd dəri tonu
+🤸🏾♂	akrobat kişi orta-tünd dəri tonu
 🤸🏿	akrobatik hərəkət tünd dəri tonu
-🤸🏿‍♀	aktobat qadın tünd dəri tonu
-🤸🏿‍♂	akrobat kişi tünd dəri tonu
+🤸🏿♀	aktobat qadın tünd dəri tonu
+🤸🏿♂	akrobat kişi tünd dəri tonu
 🤹	janqlyor
-🤹‍♀	jonqlyor qadın
-🤹‍♂	jonqlyor kişi
+🤹♀	jonqlyor qadın
+🤹♂	jonqlyor kişi
 🤹🏻	janqlyor açıq dəri tonu
-🤹🏻‍♀	jonqlyor qadın açıq dəri tonu
-🤹🏻‍♂	jonqlyor kişi açıq dəri tonu
+🤹🏻♀	jonqlyor qadın açıq dəri tonu
+🤹🏻♂	jonqlyor kişi açıq dəri tonu
 🤹🏼	janqlyor orta-açıq dəri tonu
-🤹🏼‍♀	jonqlyor qadın orta-açıq dəri tonu
-🤹🏼‍♂	jonqlyor kişi orta-açıq dəri tonu
+🤹🏼♀	jonqlyor qadın orta-açıq dəri tonu
+🤹🏼♂	jonqlyor kişi orta-açıq dəri tonu
 🤹🏽	janqlyor orta dəri tonu
-🤹🏽‍♀	jonqlyor qadın orta dəri tonu
-🤹🏽‍♂	jonqlyor kişi orta dəri tonu
+🤹🏽♀	jonqlyor qadın orta dəri tonu
+🤹🏽♂	jonqlyor kişi orta dəri tonu
 🤹🏾	janqlyor orta-tünd dəri tonu
-🤹🏾‍♀	jonqlyor qadın orta-tünd dəri tonu
-🤹🏾‍♂	jonqlyor kişi orta-tünd dəri tonu
+🤹🏾♀	jonqlyor qadın orta-tünd dəri tonu
+🤹🏾♂	jonqlyor kişi orta-tünd dəri tonu
 🤹🏿	janqlyor tünd dəri tonu
-🤹🏿‍♀	jonqlyor qadın tünd dəri tonu
-🤹🏿‍♂	jonqlyor kişi tünd dəri tonu
+🤹🏿♀	jonqlyor qadın tünd dəri tonu
+🤹🏿♂	jonqlyor kişi tünd dəri tonu
 🤺	qılınc oynatma
 🤼	güləş
-🤼‍♀	güləşçi qadın
-🤼‍♂	güləşçi kişi
+🤼♀	güləşçi qadın
+🤼♂	güləşçi kişi
 🤼🏻	güləş açıq dəri tonu
-🤼🏻‍♀	güləşçi qadın açıq dəri tonu
-🤼🏻‍♂	güləşçi kişi açıq dəri tonu
+🤼🏻♀	güləşçi qadın açıq dəri tonu
+🤼🏻♂	güləşçi kişi açıq dəri tonu
 🤼🏼	güləş orta-açıq dəri tonu
-🤼🏼‍♀	güləşçi qadın orta-açıq dəri tonu
-🤼🏼‍♂	güləşçi kişi orta-açıq dəri tonu
+🤼🏼♀	güləşçi qadın orta-açıq dəri tonu
+🤼🏼♂	güləşçi kişi orta-açıq dəri tonu
 🤼🏽	güləş orta dəri tonu
-🤼🏽‍♀	güləşçi qadın orta dəri tonu
-🤼🏽‍♂	güləşçi kişi orta dəri tonu
+🤼🏽♀	güləşçi qadın orta dəri tonu
+🤼🏽♂	güləşçi kişi orta dəri tonu
 🤼🏾	güləş orta-tünd dəri tonu
-🤼🏾‍♀	güləşçi qadın orta-tünd dəri tonu
-🤼🏾‍♂	güləşçi kişi orta-tünd dəri tonu
+🤼🏾♀	güləşçi qadın orta-tünd dəri tonu
+🤼🏾♂	güləşçi kişi orta-tünd dəri tonu
 🤼🏿	güləş tünd dəri tonu
-🤼🏿‍♀	güləşçi qadın tünd dəri tonu
-🤼🏿‍♂	güləşçi kişi tünd dəri tonu
+🤼🏿♀	güləşçi qadın tünd dəri tonu
+🤼🏿♂	güləşçi kişi tünd dəri tonu
 🤽	su polosu
-🤽‍♀	su poloçusu qadın
-🤽‍♂	su poloçusu kişi
+🤽♀	su poloçusu qadın
+🤽♂	su poloçusu kişi
 🤽🏻	su polosu açıq dəri tonu
-🤽🏻‍♀	su poloçusu qadın açıq dəri tonu
-🤽🏻‍♂	su poloçusu kişi açıq dəri tonu
+🤽🏻♀	su poloçusu qadın açıq dəri tonu
+🤽🏻♂	su poloçusu kişi açıq dəri tonu
 🤽🏼	su polosu orta-açıq dəri tonu
-🤽🏼‍♀	su poloçusu qadın orta-açıq dəri tonu
-🤽🏼‍♂	su poloçusu kişi orta-açıq dəri tonu
+🤽🏼♀	su poloçusu qadın orta-açıq dəri tonu
+🤽🏼♂	su poloçusu kişi orta-açıq dəri tonu
 🤽🏽	su polosu orta dəri tonu
-🤽🏽‍♀	su poloçusu qadın orta dəri tonu
-🤽🏽‍♂	su poloçusu kişi orta dəri tonu
+🤽🏽♀	su poloçusu qadın orta dəri tonu
+🤽🏽♂	su poloçusu kişi orta dəri tonu
 🤽🏾	su polosu orta-tünd dəri tonu
-🤽🏾‍♀	su poloçusu qadın orta-tünd dəri tonu
-🤽🏾‍♂	su poloçusu kişi orta-tünd dəri tonu
+🤽🏾♀	su poloçusu qadın orta-tünd dəri tonu
+🤽🏾♂	su poloçusu kişi orta-tünd dəri tonu
 🤽🏿	su polosu tünd dəri tonu
-🤽🏿‍♀	su poloçusu qadın tünd dəri tonu
-🤽🏿‍♂	su poloçusu kişi tünd dəri tonu
+🤽🏿♀	su poloçusu qadın tünd dəri tonu
+🤽🏿♂	su poloçusu kişi tünd dəri tonu
 🤾	həndbol
-🤾‍♀	həndbolçu qadın
-🤾‍♂	həndbolçu kişi
+🤾♀	həndbolçu qadın
+🤾♂	həndbolçu kişi
 🤾🏻	həndbol açıq dəri tonu
-🤾🏻‍♀	həndbolçu qadın açıq dəri tonu
-🤾🏻‍♂	həndbolçu kişi açıq dəri tonu
+🤾🏻♀	həndbolçu qadın açıq dəri tonu
+🤾🏻♂	həndbolçu kişi açıq dəri tonu
 🤾🏼	həndbol orta-açıq dəri tonu
-🤾🏼‍♀	həndbolçu qadın orta-açıq dəri tonu
-🤾🏼‍♂	həndbolçu kişi orta-açıq dəri tonu
+🤾🏼♀	həndbolçu qadın orta-açıq dəri tonu
+🤾🏼♂	həndbolçu kişi orta-açıq dəri tonu
 🤾🏽	həndbol orta dəri tonu
-🤾🏽‍♀	həndbolçu qadın orta dəri tonu
-🤾🏽‍♂	həndbolçu kişi orta dəri tonu
+🤾🏽♀	həndbolçu qadın orta dəri tonu
+🤾🏽♂	həndbolçu kişi orta dəri tonu
 🤾🏾	həndbol orta-tünd dəri tonu
-🤾🏾‍♀	həndbolçu qadın orta-tünd dəri tonu
-🤾🏾‍♂	həndbolçu kişi orta-tünd dəri tonu
+🤾🏾♀	həndbolçu qadın orta-tünd dəri tonu
+🤾🏾♂	həndbolçu kişi orta-tünd dəri tonu
 🤾🏿	həndbol tünd dəri tonu
-🤾🏿‍♀	həndbolçu qadın tünd dəri tonu
-🤾🏿‍♂	həndbolçu kişi tünd dəri tonu
+🤾🏿♀	həndbolçu qadın tünd dəri tonu
+🤾🏿♂	həndbolçu kişi tünd dəri tonu
 🤿	dalğıc maskası
 🥀	solmuş gül
 🥁	davul
@@ -3369,41 +3370,41 @@ $textwords
 🦶🏿	ayaq tünd dəri tonu
 🦷	diş
 🦸	superqəhrəman
-🦸‍♀	qadın superqəhrəman
-🦸‍♂	kişi superqəhrəman
+🦸♀	qadın superqəhrəman
+🦸♂	kişi superqəhrəman
 🦸🏻	superqəhrəman açıq dəri tonu
-🦸🏻‍♀	qadın superqəhrəman açıq dəri tonu
-🦸🏻‍♂	kişi superqəhrəman açıq dəri tonu
+🦸🏻♀	qadın superqəhrəman açıq dəri tonu
+🦸🏻♂	kişi superqəhrəman açıq dəri tonu
 🦸🏼	superqəhrəman orta-açıq dəri tonu
-🦸🏼‍♀	qadın superqəhrəman orta-açıq dəri tonu
-🦸🏼‍♂	kişi superqəhrəman orta-açıq dəri tonu
+🦸🏼♀	qadın superqəhrəman orta-açıq dəri tonu
+🦸🏼♂	kişi superqəhrəman orta-açıq dəri tonu
 🦸🏽	superqəhrəman orta dəri tonu
-🦸🏽‍♀	qadın superqəhrəman orta dəri tonu
-🦸🏽‍♂	kişi superqəhrəman orta dəri tonu
+🦸🏽♀	qadın superqəhrəman orta dəri tonu
+🦸🏽♂	kişi superqəhrəman orta dəri tonu
 🦸🏾	superqəhrəman orta-tünd dəri tonu
-🦸🏾‍♀	qadın superqəhrəman orta-tünd dəri tonu
-🦸🏾‍♂	kişi superqəhrəman orta-tünd dəri tonu
+🦸🏾♀	qadın superqəhrəman orta-tünd dəri tonu
+🦸🏾♂	kişi superqəhrəman orta-tünd dəri tonu
 🦸🏿	superqəhrəman tünd dəri tonu
-🦸🏿‍♀	qadın superqəhrəman tünd dəri tonu
-🦸🏿‍♂	kişi superqəhrəman tünd dəri tonu
+🦸🏿♀	qadın superqəhrəman tünd dəri tonu
+🦸🏿♂	kişi superqəhrəman tünd dəri tonu
 🦹	supercani
-🦹‍♀	qadın supercani
-🦹‍♂	kişi supercani
+🦹♀	qadın supercani
+🦹♂	kişi supercani
 🦹🏻	supercani açıq dəri tonu
-🦹🏻‍♀	qadın supercani açıq dəri tonu
-🦹🏻‍♂	kişi supercani açıq dəri tonu
+🦹🏻♀	qadın supercani açıq dəri tonu
+🦹🏻♂	kişi supercani açıq dəri tonu
 🦹🏼	supercani orta-açıq dəri tonu
-🦹🏼‍♀	qadın supercani orta-açıq dəri tonu
-🦹🏼‍♂	kişi supercani orta-açıq dəri tonu
+🦹🏼♀	qadın supercani orta-açıq dəri tonu
+🦹🏼♂	kişi supercani orta-açıq dəri tonu
 🦹🏽	supercani orta dəri tonu
-🦹🏽‍♀	qadın supercani orta dəri tonu
-🦹🏽‍♂	kişi supercani orta dəri tonu
+🦹🏽♀	qadın supercani orta dəri tonu
+🦹🏽♂	kişi supercani orta dəri tonu
 🦹🏾	supercani orta-tünd dəri tonu
-🦹🏾‍♀	qadın supercani orta-tünd dəri tonu
-🦹🏾‍♂	kişi supercani orta-tünd dəri tonu
+🦹🏾♀	qadın supercani orta-tünd dəri tonu
+🦹🏾♂	kişi supercani orta-tünd dəri tonu
 🦹🏿	supercani tünd dəri tonu
-🦹🏿‍♀	qadın supercani tünd dəri tonu
-🦹🏿‍♂	kişi supercani tünd dəri tonu
+🦹🏿♀	qadın supercani tünd dəri tonu
+🦹🏿♂	kişi supercani tünd dəri tonu
 🦺	güvənlik jaketi
 🦻	eşitmə cihazlı qulaq
 🦻🏻	eşitmə cihazlı qulaq açıq dəri tonu
@@ -3429,368 +3430,368 @@ $textwords
 🧋	köpüklü çay
 🧌	troll
 🧍	duran adam
-🧍‍♀	duran qadın
-🧍‍♂	duran kişi
+🧍♀	duran qadın
+🧍♂	duran kişi
 🧍🏻	duran adam açıq dəri tonu
-🧍🏻‍♀	duran qadın açıq dəri tonu
-🧍🏻‍♂	duran kişi açıq dəri tonu
+🧍🏻♀	duran qadın açıq dəri tonu
+🧍🏻♂	duran kişi açıq dəri tonu
 🧍🏼	duran adam orta-açıq dəri tonu
-🧍🏼‍♀	duran qadın orta-açıq dəri tonu
-🧍🏼‍♂	duran kişi orta-açıq dəri tonu
+🧍🏼♀	duran qadın orta-açıq dəri tonu
+🧍🏼♂	duran kişi orta-açıq dəri tonu
 🧍🏽	duran adam orta dəri tonu
-🧍🏽‍♀	duran qadın orta dəri tonu
-🧍🏽‍♂	duran kişi orta dəri tonu
+🧍🏽♀	duran qadın orta dəri tonu
+🧍🏽♂	duran kişi orta dəri tonu
 🧍🏾	duran adam orta-tünd dəri tonu
-🧍🏾‍♀	duran qadın orta-tünd dəri tonu
-🧍🏾‍♂	duran kişi orta-tünd dəri tonu
+🧍🏾♀	duran qadın orta-tünd dəri tonu
+🧍🏾♂	duran kişi orta-tünd dəri tonu
 🧍🏿	duran adam tünd dəri tonu
-🧍🏿‍♀	duran qadın tünd dəri tonu
-🧍🏿‍♂	duran kişi tünd dəri tonu
+🧍🏿♀	duran qadın tünd dəri tonu
+🧍🏿♂	duran kişi tünd dəri tonu
 🧎	dizi üstündə adam
-🧎‍➡	dizi üstündə adam sağa baxan
-🧎‍♀	dizi üstündə qadın
-🧎‍♀‍➡	dizi üstündə qadın sağa baxan
-🧎‍♂	dizi üstündə kişi
-🧎‍♂‍➡	dizi üstündə kişi sağa baxan
+🧎➡	dizi üstündə adam sağa baxan
+🧎♀	dizi üstündə qadın
+🧎♀➡	dizi üstündə qadın sağa baxan
+🧎♂	dizi üstündə kişi
+🧎♂➡	dizi üstündə kişi sağa baxan
 🧎🏻	dizi üstündə adam açıq dəri tonu
-🧎🏻‍➡	dizi üstündə adam açıq dəri tonu sağa baxan
-🧎🏻‍♀	dizi üstündə qadın açıq dəri tonu
-🧎🏻‍♀‍➡	dizi üstündə qadın açıq dəri tonu sağa baxan
-🧎🏻‍♂	dizi üstündə kişi açıq dəri tonu
-🧎🏻‍♂‍➡	dizi üstündə kişi açıq dəri tonu sağa baxan
+🧎🏻➡	dizi üstündə adam açıq dəri tonu sağa baxan
+🧎🏻♀	dizi üstündə qadın açıq dəri tonu
+🧎🏻♀➡	dizi üstündə qadın açıq dəri tonu sağa baxan
+🧎🏻♂	dizi üstündə kişi açıq dəri tonu
+🧎🏻♂➡	dizi üstündə kişi açıq dəri tonu sağa baxan
 🧎🏼	dizi üstündə adam orta-açıq dəri tonu
-🧎🏼‍➡	dizi üstündə adam orta-açıq dəri tonu sağa baxan
-🧎🏼‍♀	dizi üstündə qadın orta-açıq dəri tonu
-🧎🏼‍♀‍➡	dizi üstündə qadın orta-açıq dəri tonu sağa baxan
-🧎🏼‍♂	dizi üstündə kişi orta-açıq dəri tonu
-🧎🏼‍♂‍➡	dizi üstündə kişi orta-açıq dəri tonu sağa baxan
+🧎🏼➡	dizi üstündə adam orta-açıq dəri tonu sağa baxan
+🧎🏼♀	dizi üstündə qadın orta-açıq dəri tonu
+🧎🏼♀➡	dizi üstündə qadın orta-açıq dəri tonu sağa baxan
+🧎🏼♂	dizi üstündə kişi orta-açıq dəri tonu
+🧎🏼♂➡	dizi üstündə kişi orta-açıq dəri tonu sağa baxan
 🧎🏽	dizi üstündə adam orta dəri tonu
-🧎🏽‍➡	dizi üstündə adam orta dəri tonu sağa baxan
-🧎🏽‍♀	dizi üstündə qadın orta dəri tonu
-🧎🏽‍♀‍➡	dizi üstündə qadın orta dəri tonu sağa baxan
-🧎🏽‍♂	dizi üstündə kişi orta dəri tonu
-🧎🏽‍♂‍➡	dizi üstündə kişi orta dəri tonu sağa baxan
+🧎🏽➡	dizi üstündə adam orta dəri tonu sağa baxan
+🧎🏽♀	dizi üstündə qadın orta dəri tonu
+🧎🏽♀➡	dizi üstündə qadın orta dəri tonu sağa baxan
+🧎🏽♂	dizi üstündə kişi orta dəri tonu
+🧎🏽♂➡	dizi üstündə kişi orta dəri tonu sağa baxan
 🧎🏾	dizi üstündə adam orta-tünd dəri tonu
-🧎🏾‍➡	dizi üstündə adam orta-tünd dəri tonu sağa baxan
-🧎🏾‍♀	dizi üstündə qadın orta-tünd dəri tonu
-🧎🏾‍♀‍➡	dizi üstündə qadın orta-tünd dəri tonu sağa baxan
-🧎🏾‍♂	dizi üstündə kişi orta-tünd dəri tonu
-🧎🏾‍♂‍➡	dizi üstündə kişi orta-tünd dəri tonu sağa baxan
+🧎🏾➡	dizi üstündə adam orta-tünd dəri tonu sağa baxan
+🧎🏾♀	dizi üstündə qadın orta-tünd dəri tonu
+🧎🏾♀➡	dizi üstündə qadın orta-tünd dəri tonu sağa baxan
+🧎🏾♂	dizi üstündə kişi orta-tünd dəri tonu
+🧎🏾♂➡	dizi üstündə kişi orta-tünd dəri tonu sağa baxan
 🧎🏿	dizi üstündə adam tünd dəri tonu
-🧎🏿‍➡	dizi üstündə adam tünd dəri tonu sağa baxan
-🧎🏿‍♀	dizi üstündə qadın tünd dəri tonu
-🧎🏿‍♀‍➡	dizi üstündə qadın tünd dəri tonu sağa baxan
-🧎🏿‍♂	dizi üstündə kişi tünd dəri tonu
-🧎🏿‍♂‍➡	dizi üstündə kişi tünd dəri tonu sağa baxan
+🧎🏿➡	dizi üstündə adam tünd dəri tonu sağa baxan
+🧎🏿♀	dizi üstündə qadın tünd dəri tonu
+🧎🏿♀➡	dizi üstündə qadın tünd dəri tonu sağa baxan
+🧎🏿♂	dizi üstündə kişi tünd dəri tonu
+🧎🏿♂➡	dizi üstündə kişi tünd dəri tonu sağa baxan
 🧏	kar şəxs
-🧏‍♀	kar qadın
-🧏‍♂	kar kişi
+🧏♀	kar qadın
+🧏♂	kar kişi
 🧏🏻	kar şəxs açıq dəri tonu
-🧏🏻‍♀	kar qadın açıq dəri tonu
-🧏🏻‍♂	kar kişi açıq dəri tonu
+🧏🏻♀	kar qadın açıq dəri tonu
+🧏🏻♂	kar kişi açıq dəri tonu
 🧏🏼	kar şəxs orta-açıq dəri tonu
-🧏🏼‍♀	kar qadın orta-açıq dəri tonu
-🧏🏼‍♂	kar kişi orta-açıq dəri tonu
+🧏🏼♀	kar qadın orta-açıq dəri tonu
+🧏🏼♂	kar kişi orta-açıq dəri tonu
 🧏🏽	kar şəxs orta dəri tonu
-🧏🏽‍♀	kar qadın orta dəri tonu
-🧏🏽‍♂	kar kişi orta dəri tonu
+🧏🏽♀	kar qadın orta dəri tonu
+🧏🏽♂	kar kişi orta dəri tonu
 🧏🏾	kar şəxs orta-tünd dəri tonu
-🧏🏾‍♀	kar qadın orta-tünd dəri tonu
-🧏🏾‍♂	kar kişi orta-tünd dəri tonu
+🧏🏾♀	kar qadın orta-tünd dəri tonu
+🧏🏾♂	kar kişi orta-tünd dəri tonu
 🧏🏿	kar şəxs tünd dəri tonu
-🧏🏿‍♀	kar qadın tünd dəri tonu
-🧏🏿‍♂	kar kişi tünd dəri tonu
+🧏🏿♀	kar qadın tünd dəri tonu
+🧏🏿♂	kar kişi tünd dəri tonu
 🧐	monokllu üz
 🧑	böyük
-🧑‍✈	pilot
-🧑‍⚕	tibb işçisi
-🧑‍⚖	hakim
-🧑‍🌾	fermer
-🧑‍🍳	aşpaz
-🧑‍🍼	körpə əmizdirən şəxs
-🧑‍🎄	mx klaus
-🧑‍🎓	tələbə
-🧑‍🎤	müğənni
-🧑‍🎨	aktyor
-🧑‍🏫	müəllim
-🧑‍🏭	fabrik işçisi
+🧑✈	pilot
+🧑⚕	tibb işçisi
+🧑⚖	hakim
+🧑🌾	fermer
+🧑🍳	aşpaz
+🧑🍼	körpə əmizdirən şəxs
+🧑🎄	mx klaus
+🧑🎓	tələbə
+🧑🎤	müğənni
+🧑🎨	aktyor
+🧑🏫	müəllim
+🧑🏭	fabrik işçisi
 🧑🏻	böyük açıq dəri tonu
-🧑🏻‍✈	pilot açıq dəri tonu
-🧑🏻‍❤‍💋‍🧑🏼	öpüş böyük böyük açıq dəri tonu orta-açıq dəri tonu
-🧑🏻‍❤‍💋‍🧑🏽	öpüş böyük böyük açıq dəri tonu orta dəri tonu
-🧑🏻‍❤‍💋‍🧑🏾	öpüş böyük böyük açıq dəri tonu orta-tünd dəri tonu
-🧑🏻‍❤‍💋‍🧑🏿	öpüş böyük böyük açıq dəri tonu tünd dəri tonu
-🧑🏻‍❤‍🧑🏼	ürəkli cütlük böyük böyük açıq dəri tonu orta-açıq dəri tonu
-🧑🏻‍❤‍🧑🏽	ürəkli cütlük böyük böyük açıq dəri tonu orta dəri tonu
-🧑🏻‍❤‍🧑🏾	ürəkli cütlük böyük böyük açıq dəri tonu orta-tünd dəri tonu
-🧑🏻‍❤‍🧑🏿	ürəkli cütlük böyük böyük açıq dəri tonu tünd dəri tonu
-🧑🏻‍⚕	tibb işçisi açıq dəri tonu
-🧑🏻‍⚖	hakim açıq dəri tonu
-🧑🏻‍🌾	fermer açıq dəri tonu
-🧑🏻‍🍳	aşpaz açıq dəri tonu
-🧑🏻‍🍼	körpə əmizdirən şəxs açıq dəri tonu
-🧑🏻‍🎄	mx klaus açıq dəri tonu
-🧑🏻‍🎓	tələbə açıq dəri tonu
-🧑🏻‍🎤	müğənni açıq dəri tonu
-🧑🏻‍🎨	aktyor açıq dəri tonu
-🧑🏻‍🏫	müəllim açıq dəri tonu
-🧑🏻‍🏭	fabrik işçisi açıq dəri tonu
-🧑🏻‍🐰‍🧑🏼	şənlənən qadınlar açıq dəri tonu orta-açıq dəri tonu
-🧑🏻‍🐰‍🧑🏽	şənlənən qadınlar açıq dəri tonu orta dəri tonu
-🧑🏻‍🐰‍🧑🏾	şənlənən qadınlar açıq dəri tonu orta-tünd dəri tonu
-🧑🏻‍🐰‍🧑🏿	şənlənən qadınlar açıq dəri tonu tünd dəri tonu
-🧑🏻‍💻	texnoloq açıq dəri tonu
-🧑🏻‍💼	ofis işçisi açıq dəri tonu
-🧑🏻‍🔧	mexanik açıq dəri tonu
-🧑🏻‍🔬	alim açıq dəri tonu
-🧑🏻‍🚀	astronavt açıq dəri tonu
-🧑🏻‍🚒	yanğınsöndürən maşın açıq dəri tonu
-🧑🏻‍🤝‍🧑🏻	əl-ələ tutan adamlar açıq dəri tonu
-🧑🏻‍🤝‍🧑🏼	əl-ələ tutan adamlar açıq dəri tonu orta-açıq dəri tonu
-🧑🏻‍🤝‍🧑🏽	əl-ələ tutan adamlar açıq dəri tonu orta dəri tonu
-🧑🏻‍🤝‍🧑🏾	əl-ələ tutan adamlar açıq dəri tonu orta-tünd dəri tonu
-🧑🏻‍🤝‍🧑🏿	əl-ələ tutan adamlar açıq dəri tonu tünd dəri tonu
-🧑🏻‍🦯	zondlayan çəlikli adam açıq dəri tonu
-🧑🏻‍🦯‍➡	zondlayan çəlikli adam açıq dəri tonu sağa baxan
-🧑🏻‍🦰	böyük açıq dəri tonu qırmızı saç
-🧑🏻‍🦱	böyük açıq dəri tonu buruq saç
-🧑🏻‍🦲	böyük açıq dəri tonu keçəl
-🧑🏻‍🦳	böyük açıq dəri tonu ağ saç
-🧑🏻‍🦼	motorlu kresloda oturmuş adam açıq dəri tonu
-🧑🏻‍🦼‍➡	motorlu kresloda oturmuş adam açıq dəri tonu sağa baxan
-🧑🏻‍🦽	əl arabasında adam açıq dəri tonu
-🧑🏻‍🦽‍➡	əl arabasında adam açıq dəri tonu sağa baxan
-🧑🏻‍🩰	balet rəqqası açıq dəri tonu
-🧑🏻‍🫯‍🧑🏼	güləş açıq dəri tonu orta-açıq dəri tonu
-🧑🏻‍🫯‍🧑🏽	güləş açıq dəri tonu orta dəri tonu
-🧑🏻‍🫯‍🧑🏾	güləş açıq dəri tonu orta-tünd dəri tonu
-🧑🏻‍🫯‍🧑🏿	güləş açıq dəri tonu tünd dəri tonu
+🧑🏻✈	pilot açıq dəri tonu
+🧑🏻❤💋🧑🏼	öpüş böyük böyük açıq dəri tonu orta-açıq dəri tonu
+🧑🏻❤💋🧑🏽	öpüş böyük böyük açıq dəri tonu orta dəri tonu
+🧑🏻❤💋🧑🏾	öpüş böyük böyük açıq dəri tonu orta-tünd dəri tonu
+🧑🏻❤💋🧑🏿	öpüş böyük böyük açıq dəri tonu tünd dəri tonu
+🧑🏻❤🧑🏼	ürəkli cütlük böyük böyük açıq dəri tonu orta-açıq dəri tonu
+🧑🏻❤🧑🏽	ürəkli cütlük böyük böyük açıq dəri tonu orta dəri tonu
+🧑🏻❤🧑🏾	ürəkli cütlük böyük böyük açıq dəri tonu orta-tünd dəri tonu
+🧑🏻❤🧑🏿	ürəkli cütlük böyük böyük açıq dəri tonu tünd dəri tonu
+🧑🏻⚕	tibb işçisi açıq dəri tonu
+🧑🏻⚖	hakim açıq dəri tonu
+🧑🏻🌾	fermer açıq dəri tonu
+🧑🏻🍳	aşpaz açıq dəri tonu
+🧑🏻🍼	körpə əmizdirən şəxs açıq dəri tonu
+🧑🏻🎄	mx klaus açıq dəri tonu
+🧑🏻🎓	tələbə açıq dəri tonu
+🧑🏻🎤	müğənni açıq dəri tonu
+🧑🏻🎨	aktyor açıq dəri tonu
+🧑🏻🏫	müəllim açıq dəri tonu
+🧑🏻🏭	fabrik işçisi açıq dəri tonu
+🧑🏻🐰🧑🏼	şənlənən qadınlar açıq dəri tonu orta-açıq dəri tonu
+🧑🏻🐰🧑🏽	şənlənən qadınlar açıq dəri tonu orta dəri tonu
+🧑🏻🐰🧑🏾	şənlənən qadınlar açıq dəri tonu orta-tünd dəri tonu
+🧑🏻🐰🧑🏿	şənlənən qadınlar açıq dəri tonu tünd dəri tonu
+🧑🏻💻	texnoloq açıq dəri tonu
+🧑🏻💼	ofis işçisi açıq dəri tonu
+🧑🏻🔧	mexanik açıq dəri tonu
+🧑🏻🔬	alim açıq dəri tonu
+🧑🏻🚀	astronavt açıq dəri tonu
+🧑🏻🚒	yanğınsöndürən maşın açıq dəri tonu
+🧑🏻🤝🧑🏻	əl-ələ tutan adamlar açıq dəri tonu
+🧑🏻🤝🧑🏼	əl-ələ tutan adamlar açıq dəri tonu orta-açıq dəri tonu
+🧑🏻🤝🧑🏽	əl-ələ tutan adamlar açıq dəri tonu orta dəri tonu
+🧑🏻🤝🧑🏾	əl-ələ tutan adamlar açıq dəri tonu orta-tünd dəri tonu
+🧑🏻🤝🧑🏿	əl-ələ tutan adamlar açıq dəri tonu tünd dəri tonu
+🧑🏻🦯	zondlayan çəlikli adam açıq dəri tonu
+🧑🏻🦯➡	zondlayan çəlikli adam açıq dəri tonu sağa baxan
+🧑🏻🦰	böyük açıq dəri tonu qırmızı saç
+🧑🏻🦱	böyük açıq dəri tonu buruq saç
+🧑🏻🦲	böyük açıq dəri tonu keçəl
+🧑🏻🦳	böyük açıq dəri tonu ağ saç
+🧑🏻🦼	motorlu kresloda oturmuş adam açıq dəri tonu
+🧑🏻🦼➡	motorlu kresloda oturmuş adam açıq dəri tonu sağa baxan
+🧑🏻🦽	əl arabasında adam açıq dəri tonu
+🧑🏻🦽➡	əl arabasında adam açıq dəri tonu sağa baxan
+🧑🏻🩰	balet rəqqası açıq dəri tonu
+🧑🏻🫯🧑🏼	güləş açıq dəri tonu orta-açıq dəri tonu
+🧑🏻🫯🧑🏽	güləş açıq dəri tonu orta dəri tonu
+🧑🏻🫯🧑🏾	güləş açıq dəri tonu orta-tünd dəri tonu
+🧑🏻🫯🧑🏿	güləş açıq dəri tonu tünd dəri tonu
 🧑🏼	böyük orta-açıq dəri tonu
-🧑🏼‍✈	pilot orta-açıq dəri tonu
-🧑🏼‍❤‍💋‍🧑🏻	öpüş böyük böyük orta-açıq dəri tonu açıq dəri tonu
-🧑🏼‍❤‍💋‍🧑🏽	öpüş böyük böyük orta-açıq dəri tonu orta dəri tonu
-🧑🏼‍❤‍💋‍🧑🏾	öpüş böyük böyük orta-açıq dəri tonu orta-tünd dəri tonu
-🧑🏼‍❤‍💋‍🧑🏿	öpüş böyük böyük orta-açıq dəri tonu tünd dəri tonu
-🧑🏼‍❤‍🧑🏻	ürəkli cütlük böyük böyük orta-açıq dəri tonu açıq dəri tonu
-🧑🏼‍❤‍🧑🏽	ürəkli cütlük böyük böyük orta-açıq dəri tonu orta dəri tonu
-🧑🏼‍❤‍🧑🏾	ürəkli cütlük böyük böyük orta-açıq dəri tonu orta-tünd dəri tonu
-🧑🏼‍❤‍🧑🏿	ürəkli cütlük böyük böyük orta-açıq dəri tonu tünd dəri tonu
-🧑🏼‍⚕	tibb işçisi orta-açıq dəri tonu
-🧑🏼‍⚖	hakim orta-açıq dəri tonu
-🧑🏼‍🌾	fermer orta-açıq dəri tonu
-🧑🏼‍🍳	aşpaz orta-açıq dəri tonu
-🧑🏼‍🍼	körpə əmizdirən şəxs orta-açıq dəri tonu
-🧑🏼‍🎄	mx klaus orta-açıq dəri tonu
-🧑🏼‍🎓	tələbə orta-açıq dəri tonu
-🧑🏼‍🎤	müğənni orta-açıq dəri tonu
-🧑🏼‍🎨	aktyor orta-açıq dəri tonu
-🧑🏼‍🏫	müəllim orta-açıq dəri tonu
-🧑🏼‍🏭	fabrik işçisi orta-açıq dəri tonu
-🧑🏼‍🐰‍🧑🏻	şənlənən qadınlar orta-açıq dəri tonu açıq dəri tonu
-🧑🏼‍🐰‍🧑🏽	şənlənən qadınlar orta-açıq dəri tonu orta dəri tonu
-🧑🏼‍🐰‍🧑🏾	şənlənən qadınlar orta-açıq dəri tonu orta-tünd dəri tonu
-🧑🏼‍🐰‍🧑🏿	şənlənən qadınlar orta-açıq dəri tonu tünd dəri tonu
-🧑🏼‍💻	texnoloq orta-açıq dəri tonu
-🧑🏼‍💼	ofis işçisi orta-açıq dəri tonu
-🧑🏼‍🔧	mexanik orta-açıq dəri tonu
-🧑🏼‍🔬	alim orta-açıq dəri tonu
-🧑🏼‍🚀	astronavt orta-açıq dəri tonu
-🧑🏼‍🚒	yanğınsöndürən maşın orta-açıq dəri tonu
-🧑🏼‍🤝‍🧑🏻	əl-ələ tutan adamlar orta-açıq dəri tonu açıq dəri tonu
-🧑🏼‍🤝‍🧑🏼	əl-ələ tutan adamlar orta-açıq dəri tonu
-🧑🏼‍🤝‍🧑🏽	əl-ələ tutan adamlar orta-açıq dəri tonu orta dəri tonu
-🧑🏼‍🤝‍🧑🏾	əl-ələ tutan adamlar orta-açıq dəri tonu orta-tünd dəri tonu
-🧑🏼‍🤝‍🧑🏿	əl-ələ tutan adamlar orta-açıq dəri tonu tünd dəri tonu
-🧑🏼‍🦯	zondlayan çəlikli adam orta-açıq dəri tonu
-🧑🏼‍🦯‍➡	zondlayan çəlikli adam orta-açıq dəri tonu sağa baxan
-🧑🏼‍🦰	böyük orta-açıq dəri tonu qırmızı saç
-🧑🏼‍🦱	böyük orta-açıq dəri tonu buruq saç
-🧑🏼‍🦲	böyük orta-açıq dəri tonu keçəl
-🧑🏼‍🦳	böyük orta-açıq dəri tonu ağ saç
-🧑🏼‍🦼	motorlu kresloda oturmuş adam orta-açıq dəri tonu
-🧑🏼‍🦼‍➡	motorlu kresloda oturmuş adam orta-açıq dəri tonu sağa baxan
-🧑🏼‍🦽	əl arabasında adam orta-açıq dəri tonu
-🧑🏼‍🦽‍➡	əl arabasında adam orta-açıq dəri tonu sağa baxan
-🧑🏼‍🩰	balet rəqqası orta-açıq dəri tonu
-🧑🏼‍🫯‍🧑🏻	güləş orta-açıq dəri tonu açıq dəri tonu
-🧑🏼‍🫯‍🧑🏽	güləş orta-açıq dəri tonu orta dəri tonu
-🧑🏼‍🫯‍🧑🏾	güləş orta-açıq dəri tonu orta-tünd dəri tonu
-🧑🏼‍🫯‍🧑🏿	güləş orta-açıq dəri tonu tünd dəri tonu
+🧑🏼✈	pilot orta-açıq dəri tonu
+🧑🏼❤💋🧑🏻	öpüş böyük böyük orta-açıq dəri tonu açıq dəri tonu
+🧑🏼❤💋🧑🏽	öpüş böyük böyük orta-açıq dəri tonu orta dəri tonu
+🧑🏼❤💋🧑🏾	öpüş böyük böyük orta-açıq dəri tonu orta-tünd dəri tonu
+🧑🏼❤💋🧑🏿	öpüş böyük böyük orta-açıq dəri tonu tünd dəri tonu
+🧑🏼❤🧑🏻	ürəkli cütlük böyük böyük orta-açıq dəri tonu açıq dəri tonu
+🧑🏼❤🧑🏽	ürəkli cütlük böyük böyük orta-açıq dəri tonu orta dəri tonu
+🧑🏼❤🧑🏾	ürəkli cütlük böyük böyük orta-açıq dəri tonu orta-tünd dəri tonu
+🧑🏼❤🧑🏿	ürəkli cütlük böyük böyük orta-açıq dəri tonu tünd dəri tonu
+🧑🏼⚕	tibb işçisi orta-açıq dəri tonu
+🧑🏼⚖	hakim orta-açıq dəri tonu
+🧑🏼🌾	fermer orta-açıq dəri tonu
+🧑🏼🍳	aşpaz orta-açıq dəri tonu
+🧑🏼🍼	körpə əmizdirən şəxs orta-açıq dəri tonu
+🧑🏼🎄	mx klaus orta-açıq dəri tonu
+🧑🏼🎓	tələbə orta-açıq dəri tonu
+🧑🏼🎤	müğənni orta-açıq dəri tonu
+🧑🏼🎨	aktyor orta-açıq dəri tonu
+🧑🏼🏫	müəllim orta-açıq dəri tonu
+🧑🏼🏭	fabrik işçisi orta-açıq dəri tonu
+🧑🏼🐰🧑🏻	şənlənən qadınlar orta-açıq dəri tonu açıq dəri tonu
+🧑🏼🐰🧑🏽	şənlənən qadınlar orta-açıq dəri tonu orta dəri tonu
+🧑🏼🐰🧑🏾	şənlənən qadınlar orta-açıq dəri tonu orta-tünd dəri tonu
+🧑🏼🐰🧑🏿	şənlənən qadınlar orta-açıq dəri tonu tünd dəri tonu
+🧑🏼💻	texnoloq orta-açıq dəri tonu
+🧑🏼💼	ofis işçisi orta-açıq dəri tonu
+🧑🏼🔧	mexanik orta-açıq dəri tonu
+🧑🏼🔬	alim orta-açıq dəri tonu
+🧑🏼🚀	astronavt orta-açıq dəri tonu
+🧑🏼🚒	yanğınsöndürən maşın orta-açıq dəri tonu
+🧑🏼🤝🧑🏻	əl-ələ tutan adamlar orta-açıq dəri tonu açıq dəri tonu
+🧑🏼🤝🧑🏼	əl-ələ tutan adamlar orta-açıq dəri tonu
+🧑🏼🤝🧑🏽	əl-ələ tutan adamlar orta-açıq dəri tonu orta dəri tonu
+🧑🏼🤝🧑🏾	əl-ələ tutan adamlar orta-açıq dəri tonu orta-tünd dəri tonu
+🧑🏼🤝🧑🏿	əl-ələ tutan adamlar orta-açıq dəri tonu tünd dəri tonu
+🧑🏼🦯	zondlayan çəlikli adam orta-açıq dəri tonu
+🧑🏼🦯➡	zondlayan çəlikli adam orta-açıq dəri tonu sağa baxan
+🧑🏼🦰	böyük orta-açıq dəri tonu qırmızı saç
+🧑🏼🦱	böyük orta-açıq dəri tonu buruq saç
+🧑🏼🦲	böyük orta-açıq dəri tonu keçəl
+🧑🏼🦳	böyük orta-açıq dəri tonu ağ saç
+🧑🏼🦼	motorlu kresloda oturmuş adam orta-açıq dəri tonu
+🧑🏼🦼➡	motorlu kresloda oturmuş adam orta-açıq dəri tonu sağa baxan
+🧑🏼🦽	əl arabasında adam orta-açıq dəri tonu
+🧑🏼🦽➡	əl arabasında adam orta-açıq dəri tonu sağa baxan
+🧑🏼🩰	balet rəqqası orta-açıq dəri tonu
+🧑🏼🫯🧑🏻	güləş orta-açıq dəri tonu açıq dəri tonu
+🧑🏼🫯🧑🏽	güləş orta-açıq dəri tonu orta dəri tonu
+🧑🏼🫯🧑🏾	güləş orta-açıq dəri tonu orta-tünd dəri tonu
+🧑🏼🫯🧑🏿	güləş orta-açıq dəri tonu tünd dəri tonu
 🧑🏽	böyük orta dəri tonu
-🧑🏽‍✈	pilot orta dəri tonu
-🧑🏽‍❤‍💋‍🧑🏻	öpüş böyük böyük orta dəri tonu açıq dəri tonu
-🧑🏽‍❤‍💋‍🧑🏼	öpüş böyük böyük orta dəri tonu orta-açıq dəri tonu
-🧑🏽‍❤‍💋‍🧑🏾	öpüş böyük böyük orta dəri tonu orta-tünd dəri tonu
-🧑🏽‍❤‍💋‍🧑🏿	öpüş böyük böyük orta dəri tonu tünd dəri tonu
-🧑🏽‍❤‍🧑🏻	ürəkli cütlük böyük böyük orta dəri tonu açıq dəri tonu
-🧑🏽‍❤‍🧑🏼	ürəkli cütlük böyük böyük orta dəri tonu orta-açıq dəri tonu
-🧑🏽‍❤‍🧑🏾	ürəkli cütlük böyük böyük orta dəri tonu orta-tünd dəri tonu
-🧑🏽‍❤‍🧑🏿	ürəkli cütlük böyük böyük orta dəri tonu tünd dəri tonu
-🧑🏽‍⚕	tibb işçisi orta dəri tonu
-🧑🏽‍⚖	hakim orta dəri tonu
-🧑🏽‍🌾	fermer orta dəri tonu
-🧑🏽‍🍳	aşpaz orta dəri tonu
-🧑🏽‍🍼	körpə əmizdirən şəxs orta dəri tonu
-🧑🏽‍🎄	mx klaus orta dəri tonu
-🧑🏽‍🎓	tələbə orta dəri tonu
-🧑🏽‍🎤	müğənni orta dəri tonu
-🧑🏽‍🎨	aktyor orta dəri tonu
-🧑🏽‍🏫	müəllim orta dəri tonu
-🧑🏽‍🏭	fabrik işçisi orta dəri tonu
-🧑🏽‍🐰‍🧑🏻	şənlənən qadınlar orta dəri tonu açıq dəri tonu
-🧑🏽‍🐰‍🧑🏼	şənlənən qadınlar orta dəri tonu orta-açıq dəri tonu
-🧑🏽‍🐰‍🧑🏾	şənlənən qadınlar orta dəri tonu orta-tünd dəri tonu
-🧑🏽‍🐰‍🧑🏿	şənlənən qadınlar orta dəri tonu tünd dəri tonu
-🧑🏽‍💻	texnoloq orta dəri tonu
-🧑🏽‍💼	ofis işçisi orta dəri tonu
-🧑🏽‍🔧	mexanik orta dəri tonu
-🧑🏽‍🔬	alim orta dəri tonu
-🧑🏽‍🚀	astronavt orta dəri tonu
-🧑🏽‍🚒	yanğınsöndürən maşın orta dəri tonu
-🧑🏽‍🤝‍🧑🏻	əl-ələ tutan adamlar orta dəri tonu açıq dəri tonu
-🧑🏽‍🤝‍🧑🏼	əl-ələ tutan adamlar orta dəri tonu orta-açıq dəri tonu
-🧑🏽‍🤝‍🧑🏽	əl-ələ tutan adamlar orta dəri tonu
-🧑🏽‍🤝‍🧑🏾	əl-ələ tutan adamlar orta dəri tonu orta-tünd dəri tonu
-🧑🏽‍🤝‍🧑🏿	əl-ələ tutan adamlar orta dəri tonu tünd dəri tonu
-🧑🏽‍🦯	zondlayan çəlikli adam orta dəri tonu
-🧑🏽‍🦯‍➡	zondlayan çəlikli adam orta dəri tonu sağa baxan
-🧑🏽‍🦰	böyük orta dəri tonu qırmızı saç
-🧑🏽‍🦱	böyük orta dəri tonu buruq saç
-🧑🏽‍🦲	böyük orta dəri tonu keçəl
-🧑🏽‍🦳	böyük orta dəri tonu ağ saç
-🧑🏽‍🦼	motorlu kresloda oturmuş adam orta dəri tonu
-🧑🏽‍🦼‍➡	motorlu kresloda oturmuş adam orta dəri tonu sağa baxan
-🧑🏽‍🦽	əl arabasında adam orta dəri tonu
-🧑🏽‍🦽‍➡	əl arabasında adam orta dəri tonu sağa baxan
-🧑🏽‍🩰	balet rəqqası orta dəri tonu
-🧑🏽‍🫯‍🧑🏻	güləş orta dəri tonu açıq dəri tonu
-🧑🏽‍🫯‍🧑🏼	güləş orta dəri tonu orta-açıq dəri tonu
-🧑🏽‍🫯‍🧑🏾	güləş orta dəri tonu orta-tünd dəri tonu
-🧑🏽‍🫯‍🧑🏿	güləş orta dəri tonu tünd dəri tonu
+🧑🏽✈	pilot orta dəri tonu
+🧑🏽❤💋🧑🏻	öpüş böyük böyük orta dəri tonu açıq dəri tonu
+🧑🏽❤💋🧑🏼	öpüş böyük böyük orta dəri tonu orta-açıq dəri tonu
+🧑🏽❤💋🧑🏾	öpüş böyük böyük orta dəri tonu orta-tünd dəri tonu
+🧑🏽❤💋🧑🏿	öpüş böyük böyük orta dəri tonu tünd dəri tonu
+🧑🏽❤🧑🏻	ürəkli cütlük böyük böyük orta dəri tonu açıq dəri tonu
+🧑🏽❤🧑🏼	ürəkli cütlük böyük böyük orta dəri tonu orta-açıq dəri tonu
+🧑🏽❤🧑🏾	ürəkli cütlük böyük böyük orta dəri tonu orta-tünd dəri tonu
+🧑🏽❤🧑🏿	ürəkli cütlük böyük böyük orta dəri tonu tünd dəri tonu
+🧑🏽⚕	tibb işçisi orta dəri tonu
+🧑🏽⚖	hakim orta dəri tonu
+🧑🏽🌾	fermer orta dəri tonu
+🧑🏽🍳	aşpaz orta dəri tonu
+🧑🏽🍼	körpə əmizdirən şəxs orta dəri tonu
+🧑🏽🎄	mx klaus orta dəri tonu
+🧑🏽🎓	tələbə orta dəri tonu
+🧑🏽🎤	müğənni orta dəri tonu
+🧑🏽🎨	aktyor orta dəri tonu
+🧑🏽🏫	müəllim orta dəri tonu
+🧑🏽🏭	fabrik işçisi orta dəri tonu
+🧑🏽🐰🧑🏻	şənlənən qadınlar orta dəri tonu açıq dəri tonu
+🧑🏽🐰🧑🏼	şənlənən qadınlar orta dəri tonu orta-açıq dəri tonu
+🧑🏽🐰🧑🏾	şənlənən qadınlar orta dəri tonu orta-tünd dəri tonu
+🧑🏽🐰🧑🏿	şənlənən qadınlar orta dəri tonu tünd dəri tonu
+🧑🏽💻	texnoloq orta dəri tonu
+🧑🏽💼	ofis işçisi orta dəri tonu
+🧑🏽🔧	mexanik orta dəri tonu
+🧑🏽🔬	alim orta dəri tonu
+🧑🏽🚀	astronavt orta dəri tonu
+🧑🏽🚒	yanğınsöndürən maşın orta dəri tonu
+🧑🏽🤝🧑🏻	əl-ələ tutan adamlar orta dəri tonu açıq dəri tonu
+🧑🏽🤝🧑🏼	əl-ələ tutan adamlar orta dəri tonu orta-açıq dəri tonu
+🧑🏽🤝🧑🏽	əl-ələ tutan adamlar orta dəri tonu
+🧑🏽🤝🧑🏾	əl-ələ tutan adamlar orta dəri tonu orta-tünd dəri tonu
+🧑🏽🤝🧑🏿	əl-ələ tutan adamlar orta dəri tonu tünd dəri tonu
+🧑🏽🦯	zondlayan çəlikli adam orta dəri tonu
+🧑🏽🦯➡	zondlayan çəlikli adam orta dəri tonu sağa baxan
+🧑🏽🦰	böyük orta dəri tonu qırmızı saç
+🧑🏽🦱	böyük orta dəri tonu buruq saç
+🧑🏽🦲	böyük orta dəri tonu keçəl
+🧑🏽🦳	böyük orta dəri tonu ağ saç
+🧑🏽🦼	motorlu kresloda oturmuş adam orta dəri tonu
+🧑🏽🦼➡	motorlu kresloda oturmuş adam orta dəri tonu sağa baxan
+🧑🏽🦽	əl arabasında adam orta dəri tonu
+🧑🏽🦽➡	əl arabasında adam orta dəri tonu sağa baxan
+🧑🏽🩰	balet rəqqası orta dəri tonu
+🧑🏽🫯🧑🏻	güləş orta dəri tonu açıq dəri tonu
+🧑🏽🫯🧑🏼	güləş orta dəri tonu orta-açıq dəri tonu
+🧑🏽🫯🧑🏾	güləş orta dəri tonu orta-tünd dəri tonu
+🧑🏽🫯🧑🏿	güləş orta dəri tonu tünd dəri tonu
 🧑🏾	böyük orta-tünd dəri tonu
-🧑🏾‍✈	pilot orta-tünd dəri tonu
-🧑🏾‍❤‍💋‍🧑🏻	öpüş böyük böyük orta-tünd dəri tonu açıq dəri tonu
-🧑🏾‍❤‍💋‍🧑🏼	öpüş böyük böyük orta-tünd dəri tonu orta-açıq dəri tonu
-🧑🏾‍❤‍💋‍🧑🏽	öpüş böyük böyük orta-tünd dəri tonu orta dəri tonu
-🧑🏾‍❤‍💋‍🧑🏿	öpüş böyük böyük orta-tünd dəri tonu tünd dəri tonu
-🧑🏾‍❤‍🧑🏻	ürəkli cütlük böyük böyük orta-tünd dəri tonu açıq dəri tonu
-🧑🏾‍❤‍🧑🏼	ürəkli cütlük böyük böyük orta-tünd dəri tonu orta-açıq dəri tonu
-🧑🏾‍❤‍🧑🏽	ürəkli cütlük böyük böyük orta-tünd dəri tonu orta dəri tonu
-🧑🏾‍❤‍🧑🏿	ürəkli cütlük böyük böyük orta-tünd dəri tonu tünd dəri tonu
-🧑🏾‍⚕	tibb işçisi orta-tünd dəri tonu
-🧑🏾‍⚖	hakim orta-tünd dəri tonu
-🧑🏾‍🌾	fermer orta-tünd dəri tonu
-🧑🏾‍🍳	aşpaz orta-tünd dəri tonu
-🧑🏾‍🍼	körpə əmizdirən şəxs orta-tünd dəri tonu
-🧑🏾‍🎄	mx klaus orta-tünd dəri tonu
-🧑🏾‍🎓	tələbə orta-tünd dəri tonu
-🧑🏾‍🎤	müğənni orta-tünd dəri tonu
-🧑🏾‍🎨	aktyor orta-tünd dəri tonu
-🧑🏾‍🏫	müəllim orta-tünd dəri tonu
-🧑🏾‍🏭	fabrik işçisi orta-tünd dəri tonu
-🧑🏾‍🐰‍🧑🏻	şənlənən qadınlar orta-tünd dəri tonu açıq dəri tonu
-🧑🏾‍🐰‍🧑🏼	şənlənən qadınlar orta-tünd dəri tonu orta-açıq dəri tonu
-🧑🏾‍🐰‍🧑🏽	şənlənən qadınlar orta-tünd dəri tonu orta dəri tonu
-🧑🏾‍🐰‍🧑🏿	şənlənən qadınlar orta-tünd dəri tonu tünd dəri tonu
-🧑🏾‍💻	texnoloq orta-tünd dəri tonu
-🧑🏾‍💼	ofis işçisi orta-tünd dəri tonu
-🧑🏾‍🔧	mexanik orta-tünd dəri tonu
-🧑🏾‍🔬	alim orta-tünd dəri tonu
-🧑🏾‍🚀	astronavt orta-tünd dəri tonu
-🧑🏾‍🚒	yanğınsöndürən maşın orta-tünd dəri tonu
-🧑🏾‍🤝‍🧑🏻	əl-ələ tutan adamlar orta-tünd dəri tonu açıq dəri tonu
-🧑🏾‍🤝‍🧑🏼	əl-ələ tutan adamlar orta-tünd dəri tonu orta-açıq dəri tonu
-🧑🏾‍🤝‍🧑🏽	əl-ələ tutan adamlar orta-tünd dəri tonu orta dəri tonu
-🧑🏾‍🤝‍🧑🏾	əl-ələ tutan adamlar orta-tünd dəri tonu
-🧑🏾‍🤝‍🧑🏿	əl-ələ tutan adamlar orta-tünd dəri tonu tünd dəri tonu
-🧑🏾‍🦯	zondlayan çəlikli adam orta-tünd dəri tonu
-🧑🏾‍🦯‍➡	zondlayan çəlikli adam orta-tünd dəri tonu sağa baxan
-🧑🏾‍🦰	böyük orta-tünd dəri tonu qırmızı saç
-🧑🏾‍🦱	böyük orta-tünd dəri tonu buruq saç
-🧑🏾‍🦲	böyük orta-tünd dəri tonu keçəl
-🧑🏾‍🦳	böyük orta-tünd dəri tonu ağ saç
-🧑🏾‍🦼	motorlu kresloda oturmuş adam orta-tünd dəri tonu
-🧑🏾‍🦼‍➡	motorlu kresloda oturmuş adam orta-tünd dəri tonu sağa baxan
-🧑🏾‍🦽	əl arabasında adam orta-tünd dəri tonu
-🧑🏾‍🦽‍➡	əl arabasında adam orta-tünd dəri tonu sağa baxan
-🧑🏾‍🩰	balet rəqqası orta-tünd dəri tonu
-🧑🏾‍🫯‍🧑🏻	güləş orta-tünd dəri tonu açıq dəri tonu
-🧑🏾‍🫯‍🧑🏼	güləş orta-tünd dəri tonu orta-açıq dəri tonu
-🧑🏾‍🫯‍🧑🏽	güləş orta-tünd dəri tonu orta dəri tonu
-🧑🏾‍🫯‍🧑🏿	güləş orta-tünd dəri tonu tünd dəri tonu
+🧑🏾✈	pilot orta-tünd dəri tonu
+🧑🏾❤💋🧑🏻	öpüş böyük böyük orta-tünd dəri tonu açıq dəri tonu
+🧑🏾❤💋🧑🏼	öpüş böyük böyük orta-tünd dəri tonu orta-açıq dəri tonu
+🧑🏾❤💋🧑🏽	öpüş böyük böyük orta-tünd dəri tonu orta dəri tonu
+🧑🏾❤💋🧑🏿	öpüş böyük böyük orta-tünd dəri tonu tünd dəri tonu
+🧑🏾❤🧑🏻	ürəkli cütlük böyük böyük orta-tünd dəri tonu açıq dəri tonu
+🧑🏾❤🧑🏼	ürəkli cütlük böyük böyük orta-tünd dəri tonu orta-açıq dəri tonu
+🧑🏾❤🧑🏽	ürəkli cütlük böyük böyük orta-tünd dəri tonu orta dəri tonu
+🧑🏾❤🧑🏿	ürəkli cütlük böyük böyük orta-tünd dəri tonu tünd dəri tonu
+🧑🏾⚕	tibb işçisi orta-tünd dəri tonu
+🧑🏾⚖	hakim orta-tünd dəri tonu
+🧑🏾🌾	fermer orta-tünd dəri tonu
+🧑🏾🍳	aşpaz orta-tünd dəri tonu
+🧑🏾🍼	körpə əmizdirən şəxs orta-tünd dəri tonu
+🧑🏾🎄	mx klaus orta-tünd dəri tonu
+🧑🏾🎓	tələbə orta-tünd dəri tonu
+🧑🏾🎤	müğənni orta-tünd dəri tonu
+🧑🏾🎨	aktyor orta-tünd dəri tonu
+🧑🏾🏫	müəllim orta-tünd dəri tonu
+🧑🏾🏭	fabrik işçisi orta-tünd dəri tonu
+🧑🏾🐰🧑🏻	şənlənən qadınlar orta-tünd dəri tonu açıq dəri tonu
+🧑🏾🐰🧑🏼	şənlənən qadınlar orta-tünd dəri tonu orta-açıq dəri tonu
+🧑🏾🐰🧑🏽	şənlənən qadınlar orta-tünd dəri tonu orta dəri tonu
+🧑🏾🐰🧑🏿	şənlənən qadınlar orta-tünd dəri tonu tünd dəri tonu
+🧑🏾💻	texnoloq orta-tünd dəri tonu
+🧑🏾💼	ofis işçisi orta-tünd dəri tonu
+🧑🏾🔧	mexanik orta-tünd dəri tonu
+🧑🏾🔬	alim orta-tünd dəri tonu
+🧑🏾🚀	astronavt orta-tünd dəri tonu
+🧑🏾🚒	yanğınsöndürən maşın orta-tünd dəri tonu
+🧑🏾🤝🧑🏻	əl-ələ tutan adamlar orta-tünd dəri tonu açıq dəri tonu
+🧑🏾🤝🧑🏼	əl-ələ tutan adamlar orta-tünd dəri tonu orta-açıq dəri tonu
+🧑🏾🤝🧑🏽	əl-ələ tutan adamlar orta-tünd dəri tonu orta dəri tonu
+🧑🏾🤝🧑🏾	əl-ələ tutan adamlar orta-tünd dəri tonu
+🧑🏾🤝🧑🏿	əl-ələ tutan adamlar orta-tünd dəri tonu tünd dəri tonu
+🧑🏾🦯	zondlayan çəlikli adam orta-tünd dəri tonu
+🧑🏾🦯➡	zondlayan çəlikli adam orta-tünd dəri tonu sağa baxan
+🧑🏾🦰	böyük orta-tünd dəri tonu qırmızı saç
+🧑🏾🦱	böyük orta-tünd dəri tonu buruq saç
+🧑🏾🦲	böyük orta-tünd dəri tonu keçəl
+🧑🏾🦳	böyük orta-tünd dəri tonu ağ saç
+🧑🏾🦼	motorlu kresloda oturmuş adam orta-tünd dəri tonu
+🧑🏾🦼➡	motorlu kresloda oturmuş adam orta-tünd dəri tonu sağa baxan
+🧑🏾🦽	əl arabasında adam orta-tünd dəri tonu
+🧑🏾🦽➡	əl arabasında adam orta-tünd dəri tonu sağa baxan
+🧑🏾🩰	balet rəqqası orta-tünd dəri tonu
+🧑🏾🫯🧑🏻	güləş orta-tünd dəri tonu açıq dəri tonu
+🧑🏾🫯🧑🏼	güləş orta-tünd dəri tonu orta-açıq dəri tonu
+🧑🏾🫯🧑🏽	güləş orta-tünd dəri tonu orta dəri tonu
+🧑🏾🫯🧑🏿	güləş orta-tünd dəri tonu tünd dəri tonu
 🧑🏿	böyük tünd dəri tonu
-🧑🏿‍✈	pilot tünd dəri tonu
-🧑🏿‍❤‍💋‍🧑🏻	öpüş böyük böyük tünd dəri tonu açıq dəri tonu
-🧑🏿‍❤‍💋‍🧑🏼	öpüş böyük böyük tünd dəri tonu orta-açıq dəri tonu
-🧑🏿‍❤‍💋‍🧑🏽	öpüş böyük böyük tünd dəri tonu orta dəri tonu
-🧑🏿‍❤‍💋‍🧑🏾	öpüş böyük böyük tünd dəri tonu orta-tünd dəri tonu
-🧑🏿‍❤‍🧑🏻	ürəkli cütlük böyük böyük tünd dəri tonu açıq dəri tonu
-🧑🏿‍❤‍🧑🏼	ürəkli cütlük böyük böyük tünd dəri tonu orta-açıq dəri tonu
-🧑🏿‍❤‍🧑🏽	ürəkli cütlük böyük böyük tünd dəri tonu orta dəri tonu
-🧑🏿‍❤‍🧑🏾	ürəkli cütlük böyük böyük tünd dəri tonu orta-tünd dəri tonu
-🧑🏿‍⚕	tibb işçisi tünd dəri tonu
-🧑🏿‍⚖	hakim tünd dəri tonu
-🧑🏿‍🌾	fermer tünd dəri tonu
-🧑🏿‍🍳	aşpaz tünd dəri tonu
-🧑🏿‍🍼	körpə əmizdirən şəxs tünd dəri tonu
-🧑🏿‍🎄	mx klaus tünd dəri tonu
-🧑🏿‍🎓	tələbə tünd dəri tonu
-🧑🏿‍🎤	müğənni tünd dəri tonu
-🧑🏿‍🎨	aktyor tünd dəri tonu
-🧑🏿‍🏫	müəllim tünd dəri tonu
-🧑🏿‍🏭	fabrik işçisi tünd dəri tonu
-🧑🏿‍🐰‍🧑🏻	şənlənən qadınlar tünd dəri tonu açıq dəri tonu
-🧑🏿‍🐰‍🧑🏼	şənlənən qadınlar tünd dəri tonu orta-açıq dəri tonu
-🧑🏿‍🐰‍🧑🏽	şənlənən qadınlar tünd dəri tonu orta dəri tonu
-🧑🏿‍🐰‍🧑🏾	şənlənən qadınlar tünd dəri tonu orta-tünd dəri tonu
-🧑🏿‍💻	texnoloq tünd dəri tonu
-🧑🏿‍💼	ofis işçisi tünd dəri tonu
-🧑🏿‍🔧	mexanik tünd dəri tonu
-🧑🏿‍🔬	alim tünd dəri tonu
-🧑🏿‍🚀	astronavt tünd dəri tonu
-🧑🏿‍🚒	yanğınsöndürən maşın tünd dəri tonu
-🧑🏿‍🤝‍🧑🏻	əl-ələ tutan adamlar tünd dəri tonu açıq dəri tonu
-🧑🏿‍🤝‍🧑🏼	əl-ələ tutan adamlar tünd dəri tonu orta-açıq dəri tonu
-🧑🏿‍🤝‍🧑🏽	əl-ələ tutan adamlar tünd dəri tonu orta dəri tonu
-🧑🏿‍🤝‍🧑🏾	əl-ələ tutan adamlar tünd dəri tonu orta-tünd dəri tonu
-🧑🏿‍🤝‍🧑🏿	əl-ələ tutan adamlar tünd dəri tonu
-🧑🏿‍🦯	zondlayan çəlikli adam tünd dəri tonu
-🧑🏿‍🦯‍➡	zondlayan çəlikli adam tünd dəri tonu sağa baxan
-🧑🏿‍🦰	böyük tünd dəri tonu qırmızı saç
-🧑🏿‍🦱	böyük tünd dəri tonu buruq saç
-🧑🏿‍🦲	böyük tünd dəri tonu keçəl
-🧑🏿‍🦳	böyük tünd dəri tonu ağ saç
-🧑🏿‍🦼	motorlu kresloda oturmuş adam tünd dəri tonu
-🧑🏿‍🦼‍➡	motorlu kresloda oturmuş adam tünd dəri tonu sağa baxan
-🧑🏿‍🦽	əl arabasında adam tünd dəri tonu
-🧑🏿‍🦽‍➡	əl arabasında adam tünd dəri tonu sağa baxan
-🧑🏿‍🩰	balet rəqqası tünd dəri tonu
-🧑🏿‍🫯‍🧑🏻	güləş tünd dəri tonu açıq dəri tonu
-🧑🏿‍🫯‍🧑🏼	güləş tünd dəri tonu orta-açıq dəri tonu
-🧑🏿‍🫯‍🧑🏽	güləş tünd dəri tonu orta dəri tonu
-🧑🏿‍🫯‍🧑🏾	güləş tünd dəri tonu orta-tünd dəri tonu
-🧑‍💻	texnoloq
-🧑‍💼	ofis işçisi
-🧑‍🔧	mexanik
-🧑‍🔬	alim
-🧑‍🚀	astronavt
-🧑‍🚒	yanğınsöndürən maşın
-🧑‍🤝‍🧑	əl-ələ tutan adamlar
-🧑‍🦯	zondlayan çəlikli adam
-🧑‍🦯‍➡	zondlayan çəlikli adam sağa baxan
-🧑‍🦰	böyük qırmızı saç
-🧑‍🦱	böyük buruq saç
-🧑‍🦲	böyük keçəl
-🧑‍🦳	böyük ağ saç
-🧑‍🦼	motorlu kresloda oturmuş adam
-🧑‍🦼‍➡	motorlu kresloda oturmuş adam sağa baxan
-🧑‍🦽	əl arabasında adam
-🧑‍🦽‍➡	əl arabasında adam sağa baxan
-🧑‍🧑‍🧒	ailə yetkin yetkin uşaq
-🧑‍🧑‍🧒‍🧒	ailə yetkin yetkin uşaq uşaq
-🧑‍🧒	ailə yetkin uşaq
-🧑‍🧒‍🧒	ailə yetkin uşaq uşaq
-🧑‍🩰	balet rəqqası
+🧑🏿✈	pilot tünd dəri tonu
+🧑🏿❤💋🧑🏻	öpüş böyük böyük tünd dəri tonu açıq dəri tonu
+🧑🏿❤💋🧑🏼	öpüş böyük böyük tünd dəri tonu orta-açıq dəri tonu
+🧑🏿❤💋🧑🏽	öpüş böyük böyük tünd dəri tonu orta dəri tonu
+🧑🏿❤💋🧑🏾	öpüş böyük böyük tünd dəri tonu orta-tünd dəri tonu
+🧑🏿❤🧑🏻	ürəkli cütlük böyük böyük tünd dəri tonu açıq dəri tonu
+🧑🏿❤🧑🏼	ürəkli cütlük böyük böyük tünd dəri tonu orta-açıq dəri tonu
+🧑🏿❤🧑🏽	ürəkli cütlük böyük böyük tünd dəri tonu orta dəri tonu
+🧑🏿❤🧑🏾	ürəkli cütlük böyük böyük tünd dəri tonu orta-tünd dəri tonu
+🧑🏿⚕	tibb işçisi tünd dəri tonu
+🧑🏿⚖	hakim tünd dəri tonu
+🧑🏿🌾	fermer tünd dəri tonu
+🧑🏿🍳	aşpaz tünd dəri tonu
+🧑🏿🍼	körpə əmizdirən şəxs tünd dəri tonu
+🧑🏿🎄	mx klaus tünd dəri tonu
+🧑🏿🎓	tələbə tünd dəri tonu
+🧑🏿🎤	müğənni tünd dəri tonu
+🧑🏿🎨	aktyor tünd dəri tonu
+🧑🏿🏫	müəllim tünd dəri tonu
+🧑🏿🏭	fabrik işçisi tünd dəri tonu
+🧑🏿🐰🧑🏻	şənlənən qadınlar tünd dəri tonu açıq dəri tonu
+🧑🏿🐰🧑🏼	şənlənən qadınlar tünd dəri tonu orta-açıq dəri tonu
+🧑🏿🐰🧑🏽	şənlənən qadınlar tünd dəri tonu orta dəri tonu
+🧑🏿🐰🧑🏾	şənlənən qadınlar tünd dəri tonu orta-tünd dəri tonu
+🧑🏿💻	texnoloq tünd dəri tonu
+🧑🏿💼	ofis işçisi tünd dəri tonu
+🧑🏿🔧	mexanik tünd dəri tonu
+🧑🏿🔬	alim tünd dəri tonu
+🧑🏿🚀	astronavt tünd dəri tonu
+🧑🏿🚒	yanğınsöndürən maşın tünd dəri tonu
+🧑🏿🤝🧑🏻	əl-ələ tutan adamlar tünd dəri tonu açıq dəri tonu
+🧑🏿🤝🧑🏼	əl-ələ tutan adamlar tünd dəri tonu orta-açıq dəri tonu
+🧑🏿🤝🧑🏽	əl-ələ tutan adamlar tünd dəri tonu orta dəri tonu
+🧑🏿🤝🧑🏾	əl-ələ tutan adamlar tünd dəri tonu orta-tünd dəri tonu
+🧑🏿🤝🧑🏿	əl-ələ tutan adamlar tünd dəri tonu
+🧑🏿🦯	zondlayan çəlikli adam tünd dəri tonu
+🧑🏿🦯➡	zondlayan çəlikli adam tünd dəri tonu sağa baxan
+🧑🏿🦰	böyük tünd dəri tonu qırmızı saç
+🧑🏿🦱	böyük tünd dəri tonu buruq saç
+🧑🏿🦲	böyük tünd dəri tonu keçəl
+🧑🏿🦳	böyük tünd dəri tonu ağ saç
+🧑🏿🦼	motorlu kresloda oturmuş adam tünd dəri tonu
+🧑🏿🦼➡	motorlu kresloda oturmuş adam tünd dəri tonu sağa baxan
+🧑🏿🦽	əl arabasında adam tünd dəri tonu
+🧑🏿🦽➡	əl arabasında adam tünd dəri tonu sağa baxan
+🧑🏿🩰	balet rəqqası tünd dəri tonu
+🧑🏿🫯🧑🏻	güləş tünd dəri tonu açıq dəri tonu
+🧑🏿🫯🧑🏼	güləş tünd dəri tonu orta-açıq dəri tonu
+🧑🏿🫯🧑🏽	güləş tünd dəri tonu orta dəri tonu
+🧑🏿🫯🧑🏾	güləş tünd dəri tonu orta-tünd dəri tonu
+🧑💻	texnoloq
+🧑💼	ofis işçisi
+🧑🔧	mexanik
+🧑🔬	alim
+🧑🚀	astronavt
+🧑🚒	yanğınsöndürən maşın
+🧑🤝🧑	əl-ələ tutan adamlar
+🧑🦯	zondlayan çəlikli adam
+🧑🦯➡	zondlayan çəlikli adam sağa baxan
+🧑🦰	böyük qırmızı saç
+🧑🦱	böyük buruq saç
+🧑🦲	böyük keçəl
+🧑🦳	böyük ağ saç
+🧑🦼	motorlu kresloda oturmuş adam
+🧑🦼➡	motorlu kresloda oturmuş adam sağa baxan
+🧑🦽	əl arabasında adam
+🧑🦽➡	əl arabasında adam sağa baxan
+🧑🧑🧒	ailə yetkin yetkin uşaq
+🧑🧑🧒🧒	ailə yetkin yetkin uşaq uşaq
+🧑🧒	ailə yetkin uşaq
+🧑🧒🧒	ailə yetkin uşaq uşaq
+🧑🩰	balet rəqqası
 🧒	uşaq
 🧒🏻	uşaq açıq dəri tonu
 🧒🏼	uşaq orta-açıq dəri tonu
@@ -3804,23 +3805,23 @@ $textwords
 🧓🏾	yaşlı böyük orta-tünd dəri tonu
 🧓🏿	yaşlı böyük tünd dəri tonu
 🧔	saqqallı şəxs
-🧔‍♀	qadın saqqal
-🧔‍♂	kişi
+🧔♀	qadın saqqal
+🧔♂	kişi
 🧔🏻	saqqallı şəxs açıq dəri tonu
-🧔🏻‍♀	qadın açıq dəri tonu saqqal
-🧔🏻‍♂	kişi
+🧔🏻♀	qadın açıq dəri tonu saqqal
+🧔🏻♂	kişi
 🧔🏼	saqqallı şəxs orta-açıq dəri tonu
-🧔🏼‍♀	qadın orta-açıq dəri tonu saqqal
-🧔🏼‍♂	kişi
+🧔🏼♀	qadın orta-açıq dəri tonu saqqal
+🧔🏼♂	kişi
 🧔🏽	saqqallı şəxs orta dəri tonu
-🧔🏽‍♀	qadın orta dəri tonu saqqal
-🧔🏽‍♂	kişi
+🧔🏽♀	qadın orta dəri tonu saqqal
+🧔🏽♂	kişi
 🧔🏾	saqqallı şəxs orta-tünd dəri tonu
-🧔🏾‍♀	qadın orta-tünd dəri tonu saqqal
-🧔🏾‍♂	kişi
+🧔🏾♀	qadın orta-tünd dəri tonu saqqal
+🧔🏾♂	kişi
 🧔🏿	saqqallı şəxs tünd dəri tonu
-🧔🏿‍♀	qadın tünd dəri tonu saqqal
-🧔🏿‍♂	kişi
+🧔🏿♀	qadın tünd dəri tonu saqqal
+🧔🏿♂	kişi
 🧕	şərfli qadın
 🧕🏻	şərfli qadın açıq dəri tonu
 🧕🏼	şərfli qadın orta-açıq dəri tonu
@@ -3828,155 +3829,155 @@ $textwords
 🧕🏾	şərfli qadın orta-tünd dəri tonu
 🧕🏿	şərfli qadın tünd dəri tonu
 🧖	buxarlı otaqda adam
-🧖‍♀	buxarlı otaqda qadın
-🧖‍♂	buxarlı otaqda kişi
+🧖♀	buxarlı otaqda qadın
+🧖♂	buxarlı otaqda kişi
 🧖🏻	buxarlı otaqda adam açıq dəri tonu
-🧖🏻‍♀	buxarlı otaqda qadın açıq dəri tonu
-🧖🏻‍♂	buxarlı otaqda kişi açıq dəri tonu
+🧖🏻♀	buxarlı otaqda qadın açıq dəri tonu
+🧖🏻♂	buxarlı otaqda kişi açıq dəri tonu
 🧖🏼	buxarlı otaqda adam orta-açıq dəri tonu
-🧖🏼‍♀	buxarlı otaqda qadın orta-açıq dəri tonu
-🧖🏼‍♂	buxarlı otaqda kişi orta-açıq dəri tonu
+🧖🏼♀	buxarlı otaqda qadın orta-açıq dəri tonu
+🧖🏼♂	buxarlı otaqda kişi orta-açıq dəri tonu
 🧖🏽	buxarlı otaqda adam orta dəri tonu
-🧖🏽‍♀	buxarlı otaqda qadın orta dəri tonu
-🧖🏽‍♂	buxarlı otaqda kişi orta dəri tonu
+🧖🏽♀	buxarlı otaqda qadın orta dəri tonu
+🧖🏽♂	buxarlı otaqda kişi orta dəri tonu
 🧖🏾	buxarlı otaqda adam orta-tünd dəri tonu
-🧖🏾‍♀	buxarlı otaqda qadın orta-tünd dəri tonu
-🧖🏾‍♂	buxarlı otaqda kişi orta-tünd dəri tonu
+🧖🏾♀	buxarlı otaqda qadın orta-tünd dəri tonu
+🧖🏾♂	buxarlı otaqda kişi orta-tünd dəri tonu
 🧖🏿	buxarlı otaqda adam tünd dəri tonu
-🧖🏿‍♀	buxarlı otaqda qadın tünd dəri tonu
-🧖🏿‍♂	buxarlı otaqda kişi tünd dəri tonu
+🧖🏿♀	buxarlı otaqda qadın tünd dəri tonu
+🧖🏿♂	buxarlı otaqda kişi tünd dəri tonu
 🧗	dırmaşan adam
-🧗‍♀	dırmaşan qadın
-🧗‍♂	dırmaşan kişi
+🧗♀	dırmaşan qadın
+🧗♂	dırmaşan kişi
 🧗🏻	dırmaşan adam açıq dəri tonu
-🧗🏻‍♀	dırmaşan qadın açıq dəri tonu
-🧗🏻‍♂	dırmaşan kişi açıq dəri tonu
+🧗🏻♀	dırmaşan qadın açıq dəri tonu
+🧗🏻♂	dırmaşan kişi açıq dəri tonu
 🧗🏼	dırmaşan adam orta-açıq dəri tonu
-🧗🏼‍♀	dırmaşan qadın orta-açıq dəri tonu
-🧗🏼‍♂	dırmaşan kişi orta-açıq dəri tonu
+🧗🏼♀	dırmaşan qadın orta-açıq dəri tonu
+🧗🏼♂	dırmaşan kişi orta-açıq dəri tonu
 🧗🏽	dırmaşan adam orta dəri tonu
-🧗🏽‍♀	dırmaşan qadın orta dəri tonu
-🧗🏽‍♂	dırmaşan kişi orta dəri tonu
+🧗🏽♀	dırmaşan qadın orta dəri tonu
+🧗🏽♂	dırmaşan kişi orta dəri tonu
 🧗🏾	dırmaşan adam orta-tünd dəri tonu
-🧗🏾‍♀	dırmaşan qadın orta-tünd dəri tonu
-🧗🏾‍♂	dırmaşan kişi orta-tünd dəri tonu
+🧗🏾♀	dırmaşan qadın orta-tünd dəri tonu
+🧗🏾♂	dırmaşan kişi orta-tünd dəri tonu
 🧗🏿	dırmaşan adam tünd dəri tonu
-🧗🏿‍♀	dırmaşan qadın tünd dəri tonu
-🧗🏿‍♂	dırmaşan kişi tünd dəri tonu
+🧗🏿♀	dırmaşan qadın tünd dəri tonu
+🧗🏿♂	dırmaşan kişi tünd dəri tonu
 🧘	lotus pozisiyasında adam
-🧘‍♀	lotus pozisiyasında qadın
-🧘‍♂	lotus pozisiyasında kişi
+🧘♀	lotus pozisiyasında qadın
+🧘♂	lotus pozisiyasında kişi
 🧘🏻	lotus pozisiyasında adam açıq dəri tonu
-🧘🏻‍♀	lotus pozisiyasında qadın açıq dəri tonu
-🧘🏻‍♂	lotus pozisiyasında kişi açıq dəri tonu
+🧘🏻♀	lotus pozisiyasında qadın açıq dəri tonu
+🧘🏻♂	lotus pozisiyasında kişi açıq dəri tonu
 🧘🏼	lotus pozisiyasında adam orta-açıq dəri tonu
-🧘🏼‍♀	lotus pozisiyasında qadın orta-açıq dəri tonu
-🧘🏼‍♂	lotus pozisiyasında kişi orta-açıq dəri tonu
+🧘🏼♀	lotus pozisiyasında qadın orta-açıq dəri tonu
+🧘🏼♂	lotus pozisiyasında kişi orta-açıq dəri tonu
 🧘🏽	lotus pozisiyasında adam orta dəri tonu
-🧘🏽‍♀	lotus pozisiyasında qadın orta dəri tonu
-🧘🏽‍♂	lotus pozisiyasında kişi orta dəri tonu
+🧘🏽♀	lotus pozisiyasında qadın orta dəri tonu
+🧘🏽♂	lotus pozisiyasında kişi orta dəri tonu
 🧘🏾	lotus pozisiyasında adam orta-tünd dəri tonu
-🧘🏾‍♀	lotus pozisiyasında qadın orta-tünd dəri tonu
-🧘🏾‍♂	lotus pozisiyasında kişi orta-tünd dəri tonu
+🧘🏾♀	lotus pozisiyasında qadın orta-tünd dəri tonu
+🧘🏾♂	lotus pozisiyasında kişi orta-tünd dəri tonu
 🧘🏿	lotus pozisiyasında adam tünd dəri tonu
-🧘🏿‍♀	lotus pozisiyasında qadın tünd dəri tonu
-🧘🏿‍♂	lotus pozisiyasında kişi tünd dəri tonu
+🧘🏿♀	lotus pozisiyasında qadın tünd dəri tonu
+🧘🏿♂	lotus pozisiyasında kişi tünd dəri tonu
 🧙	maq
-🧙‍♀	qadın maq
-🧙‍♂	kişi maq
+🧙♀	qadın maq
+🧙♂	kişi maq
 🧙🏻	maq açıq dəri tonu
-🧙🏻‍♀	qadın maq açıq dəri tonu
-🧙🏻‍♂	kişi maq açıq dəri tonu
+🧙🏻♀	qadın maq açıq dəri tonu
+🧙🏻♂	kişi maq açıq dəri tonu
 🧙🏼	maq orta-açıq dəri tonu
-🧙🏼‍♀	qadın maq orta-açıq dəri tonu
-🧙🏼‍♂	kişi maq orta-açıq dəri tonu
+🧙🏼♀	qadın maq orta-açıq dəri tonu
+🧙🏼♂	kişi maq orta-açıq dəri tonu
 🧙🏽	maq orta dəri tonu
-🧙🏽‍♀	qadın maq orta dəri tonu
-🧙🏽‍♂	kişi maq orta dəri tonu
+🧙🏽♀	qadın maq orta dəri tonu
+🧙🏽♂	kişi maq orta dəri tonu
 🧙🏾	maq orta-tünd dəri tonu
-🧙🏾‍♀	qadın maq orta-tünd dəri tonu
-🧙🏾‍♂	kişi maq orta-tünd dəri tonu
+🧙🏾♀	qadın maq orta-tünd dəri tonu
+🧙🏾♂	kişi maq orta-tünd dəri tonu
 🧙🏿	maq tünd dəri tonu
-🧙🏿‍♀	qadın maq tünd dəri tonu
-🧙🏿‍♂	kişi maq tünd dəri tonu
+🧙🏿♀	qadın maq tünd dəri tonu
+🧙🏿♂	kişi maq tünd dəri tonu
 🧚	pəri
-🧚‍♀	qadın pəri
-🧚‍♂	kişi pəri
+🧚♀	qadın pəri
+🧚♂	kişi pəri
 🧚🏻	pəri açıq dəri tonu
-🧚🏻‍♀	qadın pəri açıq dəri tonu
-🧚🏻‍♂	kişi pəri açıq dəri tonu
+🧚🏻♀	qadın pəri açıq dəri tonu
+🧚🏻♂	kişi pəri açıq dəri tonu
 🧚🏼	pəri orta-açıq dəri tonu
-🧚🏼‍♀	qadın pəri orta-açıq dəri tonu
-🧚🏼‍♂	kişi pəri orta-açıq dəri tonu
+🧚🏼♀	qadın pəri orta-açıq dəri tonu
+🧚🏼♂	kişi pəri orta-açıq dəri tonu
 🧚🏽	pəri orta dəri tonu
-🧚🏽‍♀	qadın pəri orta dəri tonu
-🧚🏽‍♂	kişi pəri orta dəri tonu
+🧚🏽♀	qadın pəri orta dəri tonu
+🧚🏽♂	kişi pəri orta dəri tonu
 🧚🏾	pəri orta-tünd dəri tonu
-🧚🏾‍♀	qadın pəri orta-tünd dəri tonu
-🧚🏾‍♂	kişi pəri orta-tünd dəri tonu
+🧚🏾♀	qadın pəri orta-tünd dəri tonu
+🧚🏾♂	kişi pəri orta-tünd dəri tonu
 🧚🏿	pəri tünd dəri tonu
-🧚🏿‍♀	qadın pəri tünd dəri tonu
-🧚🏿‍♂	kişi pəri tünd dəri tonu
+🧚🏿♀	qadın pəri tünd dəri tonu
+🧚🏿♂	kişi pəri tünd dəri tonu
 🧛	vampir
-🧛‍♀	qadın vampir
-🧛‍♂	kişi vampir
+🧛♀	qadın vampir
+🧛♂	kişi vampir
 🧛🏻	vampir açıq dəri tonu
-🧛🏻‍♀	qadın vampir açıq dəri tonu
-🧛🏻‍♂	kişi vampir açıq dəri tonu
+🧛🏻♀	qadın vampir açıq dəri tonu
+🧛🏻♂	kişi vampir açıq dəri tonu
 🧛🏼	vampir orta-açıq dəri tonu
-🧛🏼‍♀	qadın vampir orta-açıq dəri tonu
-🧛🏼‍♂	kişi vampir orta-açıq dəri tonu
+🧛🏼♀	qadın vampir orta-açıq dəri tonu
+🧛🏼♂	kişi vampir orta-açıq dəri tonu
 🧛🏽	vampir orta dəri tonu
-🧛🏽‍♀	qadın vampir orta dəri tonu
-🧛🏽‍♂	kişi vampir orta dəri tonu
+🧛🏽♀	qadın vampir orta dəri tonu
+🧛🏽♂	kişi vampir orta dəri tonu
 🧛🏾	vampir orta-tünd dəri tonu
-🧛🏾‍♀	qadın vampir orta-tünd dəri tonu
-🧛🏾‍♂	kişi vampir orta-tünd dəri tonu
+🧛🏾♀	qadın vampir orta-tünd dəri tonu
+🧛🏾♂	kişi vampir orta-tünd dəri tonu
 🧛🏿	vampir tünd dəri tonu
-🧛🏿‍♀	qadın vampir tünd dəri tonu
-🧛🏿‍♂	kişi vampir tünd dəri tonu
+🧛🏿♀	qadın vampir tünd dəri tonu
+🧛🏿♂	kişi vampir tünd dəri tonu
 🧜	dəniz adamı
-🧜‍♀	su pərisi
-🧜‍♂	dəniz kişisi
+🧜♀	su pərisi
+🧜♂	dəniz kişisi
 🧜🏻	dəniz adamı açıq dəri tonu
-🧜🏻‍♀	su pərisi açıq dəri tonu
-🧜🏻‍♂	dəniz kişisi açıq dəri tonu
+🧜🏻♀	su pərisi açıq dəri tonu
+🧜🏻♂	dəniz kişisi açıq dəri tonu
 🧜🏼	dəniz adamı orta-açıq dəri tonu
-🧜🏼‍♀	su pərisi orta-açıq dəri tonu
-🧜🏼‍♂	dəniz kişisi orta-açıq dəri tonu
+🧜🏼♀	su pərisi orta-açıq dəri tonu
+🧜🏼♂	dəniz kişisi orta-açıq dəri tonu
 🧜🏽	dəniz adamı orta dəri tonu
-🧜🏽‍♀	su pərisi orta dəri tonu
-🧜🏽‍♂	dəniz kişisi orta dəri tonu
+🧜🏽♀	su pərisi orta dəri tonu
+🧜🏽♂	dəniz kişisi orta dəri tonu
 🧜🏾	dəniz adamı orta-tünd dəri tonu
-🧜🏾‍♀	su pərisi orta-tünd dəri tonu
-🧜🏾‍♂	dəniz kişisi orta-tünd dəri tonu
+🧜🏾♀	su pərisi orta-tünd dəri tonu
+🧜🏾♂	dəniz kişisi orta-tünd dəri tonu
 🧜🏿	dəniz adamı tünd dəri tonu
-🧜🏿‍♀	su pərisi tünd dəri tonu
-🧜🏿‍♂	dəniz kişisi tünd dəri tonu
+🧜🏿♀	su pərisi tünd dəri tonu
+🧜🏿♂	dəniz kişisi tünd dəri tonu
 🧝	elf
-🧝‍♀	qadın elf
-🧝‍♂	kişi elf
+🧝♀	qadın elf
+🧝♂	kişi elf
 🧝🏻	elf açıq dəri tonu
-🧝🏻‍♀	qadın elf açıq dəri tonu
-🧝🏻‍♂	kişi elf açıq dəri tonu
+🧝🏻♀	qadın elf açıq dəri tonu
+🧝🏻♂	kişi elf açıq dəri tonu
 🧝🏼	elf orta-açıq dəri tonu
-🧝🏼‍♀	qadın elf orta-açıq dəri tonu
-🧝🏼‍♂	kişi elf orta-açıq dəri tonu
+🧝🏼♀	qadın elf orta-açıq dəri tonu
+🧝🏼♂	kişi elf orta-açıq dəri tonu
 🧝🏽	elf orta dəri tonu
-🧝🏽‍♀	qadın elf orta dəri tonu
-🧝🏽‍♂	kişi elf orta dəri tonu
+🧝🏽♀	qadın elf orta dəri tonu
+🧝🏽♂	kişi elf orta dəri tonu
 🧝🏾	elf orta-tünd dəri tonu
-🧝🏾‍♀	qadın elf orta-tünd dəri tonu
-🧝🏾‍♂	kişi elf orta-tünd dəri tonu
+🧝🏾♀	qadın elf orta-tünd dəri tonu
+🧝🏾♂	kişi elf orta-tünd dəri tonu
 🧝🏿	elf tünd dəri tonu
-🧝🏿‍♀	qadın elf tünd dəri tonu
-🧝🏿‍♂	kişi elf tünd dəri tonu
+🧝🏿♀	qadın elf tünd dəri tonu
+🧝🏿♂	kişi elf tünd dəri tonu
 🧞	cin
-🧞‍♀	qadın cin
-🧞‍♂	kişi cin
+🧞♀	qadın cin
+🧞♂	kişi cin
 🧟	zombi
-🧟‍♀	qadın zombi
-🧟‍♂	kişi zombi
+🧟♀	qadın zombi
+🧟♂	kişi zombi
 🧠	beyin
 🧡	narıncı ürək
 🧢	kepka
@@ -4149,30 +4150,30 @@ $textwords
 🫰🏿	əl barmağı və baş barmağı çarpazlanmış vəziyyətdə tünd dəri tonu
 🫱	sağ əl
 🫱🏻	sağ əl açıq dəri tonu
-🫱🏻‍🫲🏼	salamlaşmaq açıq dəri tonu orta-açıq dəri tonu
-🫱🏻‍🫲🏽	salamlaşmaq açıq dəri tonu orta dəri tonu
-🫱🏻‍🫲🏾	salamlaşmaq açıq dəri tonu orta-tünd dəri tonu
-🫱🏻‍🫲🏿	salamlaşmaq açıq dəri tonu tünd dəri tonu
+🫱🏻🫲🏼	salamlaşmaq açıq dəri tonu orta-açıq dəri tonu
+🫱🏻🫲🏽	salamlaşmaq açıq dəri tonu orta dəri tonu
+🫱🏻🫲🏾	salamlaşmaq açıq dəri tonu orta-tünd dəri tonu
+🫱🏻🫲🏿	salamlaşmaq açıq dəri tonu tünd dəri tonu
 🫱🏼	sağ əl orta-açıq dəri tonu
-🫱🏼‍🫲🏻	salamlaşmaq orta-açıq dəri tonu açıq dəri tonu
-🫱🏼‍🫲🏽	salamlaşmaq orta-açıq dəri tonu orta dəri tonu
-🫱🏼‍🫲🏾	salamlaşmaq orta-açıq dəri tonu orta-tünd dəri tonu
-🫱🏼‍🫲🏿	salamlaşmaq orta-açıq dəri tonu tünd dəri tonu
+🫱🏼🫲🏻	salamlaşmaq orta-açıq dəri tonu açıq dəri tonu
+🫱🏼🫲🏽	salamlaşmaq orta-açıq dəri tonu orta dəri tonu
+🫱🏼🫲🏾	salamlaşmaq orta-açıq dəri tonu orta-tünd dəri tonu
+🫱🏼🫲🏿	salamlaşmaq orta-açıq dəri tonu tünd dəri tonu
 🫱🏽	sağ əl orta dəri tonu
-🫱🏽‍🫲🏻	salamlaşmaq orta dəri tonu açıq dəri tonu
-🫱🏽‍🫲🏼	salamlaşmaq orta dəri tonu orta-açıq dəri tonu
-🫱🏽‍🫲🏾	salamlaşmaq orta dəri tonu orta-tünd dəri tonu
-🫱🏽‍🫲🏿	salamlaşmaq orta dəri tonu tünd dəri tonu
+🫱🏽🫲🏻	salamlaşmaq orta dəri tonu açıq dəri tonu
+🫱🏽🫲🏼	salamlaşmaq orta dəri tonu orta-açıq dəri tonu
+🫱🏽🫲🏾	salamlaşmaq orta dəri tonu orta-tünd dəri tonu
+🫱🏽🫲🏿	salamlaşmaq orta dəri tonu tünd dəri tonu
 🫱🏾	sağ əl orta-tünd dəri tonu
-🫱🏾‍🫲🏻	salamlaşmaq orta-tünd dəri tonu açıq dəri tonu
-🫱🏾‍🫲🏼	salamlaşmaq orta-tünd dəri tonu orta-açıq dəri tonu
-🫱🏾‍🫲🏽	salamlaşmaq orta-tünd dəri tonu orta dəri tonu
-🫱🏾‍🫲🏿	salamlaşmaq orta-tünd dəri tonu tünd dəri tonu
+🫱🏾🫲🏻	salamlaşmaq orta-tünd dəri tonu açıq dəri tonu
+🫱🏾🫲🏼	salamlaşmaq orta-tünd dəri tonu orta-açıq dəri tonu
+🫱🏾🫲🏽	salamlaşmaq orta-tünd dəri tonu orta dəri tonu
+🫱🏾🫲🏿	salamlaşmaq orta-tünd dəri tonu tünd dəri tonu
 🫱🏿	sağ əl tünd dəri tonu
-🫱🏿‍🫲🏻	salamlaşmaq tünd dəri tonu açıq dəri tonu
-🫱🏿‍🫲🏼	salamlaşmaq tünd dəri tonu orta-açıq dəri tonu
-🫱🏿‍🫲🏽	salamlaşmaq tünd dəri tonu orta dəri tonu
-🫱🏿‍🫲🏾	salamlaşmaq tünd dəri tonu orta-tünd dəri tonu
+🫱🏿🫲🏻	salamlaşmaq tünd dəri tonu açıq dəri tonu
+🫱🏿🫲🏼	salamlaşmaq tünd dəri tonu orta-açıq dəri tonu
+🫱🏿🫲🏽	salamlaşmaq tünd dəri tonu orta dəri tonu
+🫱🏿🫲🏾	salamlaşmaq tünd dəri tonu orta-tünd dəri tonu
 🫲	sol əl
 🫲🏻	sol əl açıq dəri tonu
 🫲🏼	sol əl orta-açıq dəri tonu

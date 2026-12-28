@@ -392,8 +392,8 @@ $textwords
 ❗	exclamación roja
 ❣	exclamación de corazón
 ❤	corazón rojo
-❤‍🔥	corazón en llamas
-❤‍🩹	corazón vendado
+❤🔥	corazón en llamas
+❤🩹	corazón vendado
 ℗	copyright de grabación de sonido
 ✅	botón de marca de verificación
 ✊	puño en alto
@@ -461,24 +461,24 @@ $textwords
 ⛹	persona botando un balón
 ⛺	tienda de campaña
 ⛽	surtidor de gasolina
-⛹‍♀	mujer botando un balón
-⛹‍♂	hombre botando un balón
+⛹♀	mujer botando un balón
+⛹♂	hombre botando un balón
 ⛹🏻	persona botando un balón tono de piel claro
-⛹🏻‍♀	mujer botando un balón tono de piel claro
-⛹🏻‍♂	hombre botando un balón tono de piel claro
+⛹🏻♀	mujer botando un balón tono de piel claro
+⛹🏻♂	hombre botando un balón tono de piel claro
 ⛹🏼	persona botando un balón tono de piel claro medio
-⛹🏼‍♀	mujer botando un balón tono de piel claro medio
-⛹🏼‍♂	hombre botando un balón tono de piel claro medio
+⛹🏼♀	mujer botando un balón tono de piel claro medio
+⛹🏼♂	hombre botando un balón tono de piel claro medio
 ⛹🏽	persona botando un balón tono de piel medio
-⛹🏽‍♀	mujer botando un balón tono de piel medio
-⛹🏽‍♂	hombre botando un balón tono de piel medio
+⛹🏽♀	mujer botando un balón tono de piel medio
+⛹🏽♂	hombre botando un balón tono de piel medio
 ⛹🏾	persona botando un balón tono de piel oscuro medio
-⛹🏾‍♀	mujer botando un balón tono de piel oscuro medio
-⛹🏾‍♂	hombre botando un balón tono de piel oscuro medio
+⛹🏾♀	mujer botando un balón tono de piel oscuro medio
+⛹🏾♂	hombre botando un balón tono de piel oscuro medio
 ⛹🏿	persona botando un balón tono de piel oscuro
-⛹🏿‍♀	mujer botando un balón tono de piel oscuro
-⛹🏿‍♂	hombre botando un balón tono de piel oscuro
-⛓‍💥	cadena rota
+⛹🏿♀	mujer botando un balón tono de piel oscuro
+⛹🏿♂	hombre botando un balón tono de piel oscuro
+⛓💥	cadena rota
 ⭐	estrella
 ⭕	círculo rojo hueco
 ∞	signo de infinito
@@ -842,7 +842,7 @@ $textwords
 🍂	hojas caídas
 🍃	hojas revoloteando al viento
 🍄	champiñón
-🍄‍🟫	champiñón marrón
+🍄🟫	champiñón marrón
 🍅	tomate
 🍆	berenjena
 🍇	uvas
@@ -850,7 +850,7 @@ $textwords
 🍉	sandía
 🍊	mandarina
 🍋	limón
-🍋‍🟩	lima
+🍋🟩	lima
 🍌	plátano
 🍍	piña
 🍎	manzana roja
@@ -976,59 +976,59 @@ $textwords
 🏂🏾	practicante de snowboard tono de piel oscuro medio
 🏂🏿	practicante de snowboard tono de piel oscuro
 🏃	persona corriendo
-🏃‍➡	persona corriendo hacia la derecha
-🏃‍♀	mujer corriendo
-🏃‍♀‍➡	mujer corriendo hacia la derecha
-🏃‍♂	hombre corriendo
-🏃‍♂‍➡	hombre corriendo hacia la derecha
+🏃➡	persona corriendo hacia la derecha
+🏃♀	mujer corriendo
+🏃♀➡	mujer corriendo hacia la derecha
+🏃♂	hombre corriendo
+🏃♂➡	hombre corriendo hacia la derecha
 🏃🏻	persona corriendo tono de piel claro
-🏃🏻‍➡	persona corriendo tono de piel claro y hacia la derecha
-🏃🏻‍♀	mujer corriendo tono de piel claro
-🏃🏻‍♀‍➡	mujer corriendo tono de piel claro y hacia la derecha
-🏃🏻‍♂	hombre corriendo tono de piel claro
-🏃🏻‍♂‍➡	hombre corriendo tono de piel claro y hacia la derecha
+🏃🏻➡	persona corriendo tono de piel claro y hacia la derecha
+🏃🏻♀	mujer corriendo tono de piel claro
+🏃🏻♀➡	mujer corriendo tono de piel claro y hacia la derecha
+🏃🏻♂	hombre corriendo tono de piel claro
+🏃🏻♂➡	hombre corriendo tono de piel claro y hacia la derecha
 🏃🏼	persona corriendo tono de piel claro medio
-🏃🏼‍➡	persona corriendo tono de piel claro medio y hacia la derecha
-🏃🏼‍♀	mujer corriendo tono de piel claro medio
-🏃🏼‍♀‍➡	mujer corriendo tono de piel claro medio y hacia la derecha
-🏃🏼‍♂	hombre corriendo tono de piel claro medio
-🏃🏼‍♂‍➡	hombre corriendo tono de piel claro medio y hacia la derecha
+🏃🏼➡	persona corriendo tono de piel claro medio y hacia la derecha
+🏃🏼♀	mujer corriendo tono de piel claro medio
+🏃🏼♀➡	mujer corriendo tono de piel claro medio y hacia la derecha
+🏃🏼♂	hombre corriendo tono de piel claro medio
+🏃🏼♂➡	hombre corriendo tono de piel claro medio y hacia la derecha
 🏃🏽	persona corriendo tono de piel medio
-🏃🏽‍➡	persona corriendo tono de piel medio y hacia la derecha
-🏃🏽‍♀	mujer corriendo tono de piel medio
-🏃🏽‍♀‍➡	mujer corriendo tono de piel medio y hacia la derecha
-🏃🏽‍♂	hombre corriendo tono de piel medio
-🏃🏽‍♂‍➡	hombre corriendo tono de piel medio y hacia la derecha
+🏃🏽➡	persona corriendo tono de piel medio y hacia la derecha
+🏃🏽♀	mujer corriendo tono de piel medio
+🏃🏽♀➡	mujer corriendo tono de piel medio y hacia la derecha
+🏃🏽♂	hombre corriendo tono de piel medio
+🏃🏽♂➡	hombre corriendo tono de piel medio y hacia la derecha
 🏃🏾	persona corriendo tono de piel oscuro medio
-🏃🏾‍➡	persona corriendo tono de piel oscuro medio y hacia la derecha
-🏃🏾‍♀	mujer corriendo tono de piel oscuro medio
-🏃🏾‍♀‍➡	mujer corriendo tono de piel oscuro medio y hacia la derecha
-🏃🏾‍♂	hombre corriendo tono de piel oscuro medio
-🏃🏾‍♂‍➡	hombre corriendo tono de piel oscuro medio y hacia la derecha
+🏃🏾➡	persona corriendo tono de piel oscuro medio y hacia la derecha
+🏃🏾♀	mujer corriendo tono de piel oscuro medio
+🏃🏾♀➡	mujer corriendo tono de piel oscuro medio y hacia la derecha
+🏃🏾♂	hombre corriendo tono de piel oscuro medio
+🏃🏾♂➡	hombre corriendo tono de piel oscuro medio y hacia la derecha
 🏃🏿	persona corriendo tono de piel oscuro
-🏃🏿‍➡	persona corriendo tono de piel oscuro y hacia la derecha
-🏃🏿‍♀	mujer corriendo tono de piel oscuro
-🏃🏿‍♀‍➡	mujer corriendo tono de piel oscuro y hacia la derecha
-🏃🏿‍♂	hombre corriendo tono de piel oscuro
-🏃🏿‍♂‍➡	hombre corriendo tono de piel oscuro y hacia la derecha
+🏃🏿➡	persona corriendo tono de piel oscuro y hacia la derecha
+🏃🏿♀	mujer corriendo tono de piel oscuro
+🏃🏿♀➡	mujer corriendo tono de piel oscuro y hacia la derecha
+🏃🏿♂	hombre corriendo tono de piel oscuro
+🏃🏿♂➡	hombre corriendo tono de piel oscuro y hacia la derecha
 🏄	persona haciendo surf
-🏄‍♀	mujer haciendo surf
-🏄‍♂	hombre haciendo surf
+🏄♀	mujer haciendo surf
+🏄♂	hombre haciendo surf
 🏄🏻	persona haciendo surf tono de piel claro
-🏄🏻‍♀	mujer haciendo surf tono de piel claro
-🏄🏻‍♂	hombre haciendo surf tono de piel claro
+🏄🏻♀	mujer haciendo surf tono de piel claro
+🏄🏻♂	hombre haciendo surf tono de piel claro
 🏄🏼	persona haciendo surf tono de piel claro medio
-🏄🏼‍♀	mujer haciendo surf tono de piel claro medio
-🏄🏼‍♂	hombre haciendo surf tono de piel claro medio
+🏄🏼♀	mujer haciendo surf tono de piel claro medio
+🏄🏼♂	hombre haciendo surf tono de piel claro medio
 🏄🏽	persona haciendo surf tono de piel medio
-🏄🏽‍♀	mujer haciendo surf tono de piel medio
-🏄🏽‍♂	hombre haciendo surf tono de piel medio
+🏄🏽♀	mujer haciendo surf tono de piel medio
+🏄🏽♂	hombre haciendo surf tono de piel medio
 🏄🏾	persona haciendo surf tono de piel oscuro medio
-🏄🏾‍♀	mujer haciendo surf tono de piel oscuro medio
-🏄🏾‍♂	hombre haciendo surf tono de piel oscuro medio
+🏄🏾♀	mujer haciendo surf tono de piel oscuro medio
+🏄🏾♂	hombre haciendo surf tono de piel oscuro medio
 🏄🏿	persona haciendo surf tono de piel oscuro
-🏄🏿‍♀	mujer haciendo surf tono de piel oscuro
-🏄🏿‍♂	hombre haciendo surf tono de piel oscuro
+🏄🏿♀	mujer haciendo surf tono de piel oscuro
+🏄🏿♂	hombre haciendo surf tono de piel oscuro
 🏅	medalla deportiva
 🏆	trofeo
 🏇	carrera de caballos
@@ -1040,59 +1040,59 @@ $textwords
 🏈	balón de fútbol americano
 🏉	balón de rugby
 🏊	persona nadando
-🏊‍♀	mujer nadando
-🏊‍♂	hombre nadando
+🏊♀	mujer nadando
+🏊♂	hombre nadando
 🏊🏻	persona nadando tono de piel claro
-🏊🏻‍♀	mujer nadando tono de piel claro
-🏊🏻‍♂	hombre nadando tono de piel claro
+🏊🏻♀	mujer nadando tono de piel claro
+🏊🏻♂	hombre nadando tono de piel claro
 🏊🏼	persona nadando tono de piel claro medio
-🏊🏼‍♀	mujer nadando tono de piel claro medio
-🏊🏼‍♂	hombre nadando tono de piel claro medio
+🏊🏼♀	mujer nadando tono de piel claro medio
+🏊🏼♂	hombre nadando tono de piel claro medio
 🏊🏽	persona nadando tono de piel medio
-🏊🏽‍♀	mujer nadando tono de piel medio
-🏊🏽‍♂	hombre nadando tono de piel medio
+🏊🏽♀	mujer nadando tono de piel medio
+🏊🏽♂	hombre nadando tono de piel medio
 🏊🏾	persona nadando tono de piel oscuro medio
-🏊🏾‍♀	mujer nadando tono de piel oscuro medio
-🏊🏾‍♂	hombre nadando tono de piel oscuro medio
+🏊🏾♀	mujer nadando tono de piel oscuro medio
+🏊🏾♂	hombre nadando tono de piel oscuro medio
 🏊🏿	persona nadando tono de piel oscuro
-🏊🏿‍♀	mujer nadando tono de piel oscuro
-🏊🏿‍♂	hombre nadando tono de piel oscuro
+🏊🏿♀	mujer nadando tono de piel oscuro
+🏊🏿♂	hombre nadando tono de piel oscuro
 🏋	persona levantando pesas
-🏋‍♀	mujer levantando pesas
-🏋‍♂	hombre levantando pesas
+🏋♀	mujer levantando pesas
+🏋♂	hombre levantando pesas
 🏋🏻	persona levantando pesas tono de piel claro
-🏋🏻‍♀	mujer levantando pesas tono de piel claro
-🏋🏻‍♂	hombre levantando pesas tono de piel claro
+🏋🏻♀	mujer levantando pesas tono de piel claro
+🏋🏻♂	hombre levantando pesas tono de piel claro
 🏋🏼	persona levantando pesas tono de piel claro medio
-🏋🏼‍♀	mujer levantando pesas tono de piel claro medio
-🏋🏼‍♂	hombre levantando pesas tono de piel claro medio
+🏋🏼♀	mujer levantando pesas tono de piel claro medio
+🏋🏼♂	hombre levantando pesas tono de piel claro medio
 🏋🏽	persona levantando pesas tono de piel medio
-🏋🏽‍♀	mujer levantando pesas tono de piel medio
-🏋🏽‍♂	hombre levantando pesas tono de piel medio
+🏋🏽♀	mujer levantando pesas tono de piel medio
+🏋🏽♂	hombre levantando pesas tono de piel medio
 🏋🏾	persona levantando pesas tono de piel oscuro medio
-🏋🏾‍♀	mujer levantando pesas tono de piel oscuro medio
-🏋🏾‍♂	hombre levantando pesas tono de piel oscuro medio
+🏋🏾♀	mujer levantando pesas tono de piel oscuro medio
+🏋🏾♂	hombre levantando pesas tono de piel oscuro medio
 🏋🏿	persona levantando pesas tono de piel oscuro
-🏋🏿‍♀	mujer levantando pesas tono de piel oscuro
-🏋🏿‍♂	hombre levantando pesas tono de piel oscuro
+🏋🏿♀	mujer levantando pesas tono de piel oscuro
+🏋🏿♂	hombre levantando pesas tono de piel oscuro
 🏌	persona jugando al golf
-🏌‍♀	mujer jugando al golf
-🏌‍♂	hombre jugando al golf
+🏌♀	mujer jugando al golf
+🏌♂	hombre jugando al golf
 🏌🏻	persona jugando al golf tono de piel claro
-🏌🏻‍♀	mujer jugando al golf tono de piel claro
-🏌🏻‍♂	hombre jugando al golf tono de piel claro
+🏌🏻♀	mujer jugando al golf tono de piel claro
+🏌🏻♂	hombre jugando al golf tono de piel claro
 🏌🏼	persona jugando al golf tono de piel claro medio
-🏌🏼‍♀	mujer jugando al golf tono de piel claro medio
-🏌🏼‍♂	hombre jugando al golf tono de piel claro medio
+🏌🏼♀	mujer jugando al golf tono de piel claro medio
+🏌🏼♂	hombre jugando al golf tono de piel claro medio
 🏌🏽	persona jugando al golf tono de piel medio
-🏌🏽‍♀	mujer jugando al golf tono de piel medio
-🏌🏽‍♂	hombre jugando al golf tono de piel medio
+🏌🏽♀	mujer jugando al golf tono de piel medio
+🏌🏽♂	hombre jugando al golf tono de piel medio
 🏌🏾	persona jugando al golf tono de piel oscuro medio
-🏌🏾‍♀	mujer jugando al golf tono de piel oscuro medio
-🏌🏾‍♂	hombre jugando al golf tono de piel oscuro medio
+🏌🏾♀	mujer jugando al golf tono de piel oscuro medio
+🏌🏾♂	hombre jugando al golf tono de piel oscuro medio
 🏌🏿	persona jugando al golf tono de piel oscuro
-🏌🏿‍♀	mujer jugando al golf tono de piel oscuro
-🏌🏿‍♂	hombre jugando al golf tono de piel oscuro
+🏌🏿♀	mujer jugando al golf tono de piel oscuro
+🏌🏿♂	hombre jugando al golf tono de piel oscuro
 🏍	moto
 🏎	coche de carreras
 🏏	críquet
@@ -1130,10 +1130,10 @@ $textwords
 🏯	castillo japonés
 🏰	castillo europeo
 🏳	bandera blanca
-🏳‍⚧	bandera transgénero
-🏳‍🌈	bandera del arcoíris
+🏳⚧	bandera transgénero
+🏳🌈	bandera del arcoíris
 🏴	bandera negra
-🏴‍☠	bandera pirata
+🏴☠	bandera pirata
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	Bandera Inglaterra
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	Bandera Escocia
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	Bandera Gales
@@ -1151,7 +1151,7 @@ $textwords
 🐆	leopardo
 🐇	conejo
 🐈	gato
-🐈‍⬛	gato negro
+🐈⬛	gato negro
 🐉	dragón
 🐊	cocodrilo
 🐋	ballena
@@ -1165,7 +1165,7 @@ $textwords
 🐓	gallo
 🐔	gallina
 🐕	perro
-🐕‍🦺	perro de servicio
+🐕🦺	perro de servicio
 🐖	cerdo
 🐗	jabalí
 🐘	elefante
@@ -1183,8 +1183,8 @@ $textwords
 🐤	pollito
 🐥	pollito de frente
 🐦	pájaro
-🐦‍⬛	pájaro negro
-🐦‍🔥	fénix
+🐦⬛	pájaro negro
+🐦🔥	fénix
 🐧	pingüino
 🐨	koala
 🐩	caniche
@@ -1206,14 +1206,14 @@ $textwords
 🐹	hámster
 🐺	lobo
 🐻	oso
-🐻‍❄	oso polar
+🐻❄	oso polar
 🐼	panda
 🐽	nariz de cerdo
 🐾	huellas de pezuñas
 🐿	ardilla
 👀	ojos
 👁	ojo
-👁‍🗨	ojo en bocadillo de texto
+👁🗨	ojo en bocadillo de texto
 👂	oreja
 👂🏻	oreja tono de piel claro
 👂🏼	oreja tono de piel claro medio
@@ -1328,662 +1328,662 @@ $textwords
 👧🏾	niña tono de piel oscuro medio
 👧🏿	niña tono de piel oscuro
 👨	hombre
-👨‍✈	piloto hombre
-👨‍❤‍👨	pareja enamorada hombre y hombre
-👨‍❤‍💋‍👨	beso hombre y hombre
-👨‍⚕	profesional sanitario hombre
-👨‍⚖	fiscal hombre
-👨‍🌾	profesional de la agricultura hombre
-👨‍🍳	chef hombre
-👨‍🍼	hombre alimentando a bebé
-👨‍🎓	estudiante hombre
-👨‍🎤	cantante hombre
-👨‍🎨	artista hombre
-👨‍🏫	docente hombre
-👨‍🏭	profesional industrial hombre
+👨✈	piloto hombre
+👨❤👨	pareja enamorada hombre y hombre
+👨❤💋👨	beso hombre y hombre
+👨⚕	profesional sanitario hombre
+👨⚖	fiscal hombre
+👨🌾	profesional de la agricultura hombre
+👨🍳	chef hombre
+👨🍼	hombre alimentando a bebé
+👨🎓	estudiante hombre
+👨🎤	cantante hombre
+👨🎨	artista hombre
+👨🏫	docente hombre
+👨🏭	profesional industrial hombre
 👨🏻	hombre tono de piel claro
-👨🏻‍✈	piloto hombre tono de piel claro
-👨🏻‍❤‍👨🏻	pareja enamorada hombre hombre tono de piel claro
-👨🏻‍❤‍👨🏼	pareja enamorada hombre hombre tono de piel claro tono de piel claro medio
-👨🏻‍❤‍👨🏽	pareja enamorada hombre hombre tono de piel claro tono de piel medio
-👨🏻‍❤‍👨🏾	pareja enamorada hombre hombre tono de piel claro tono de piel oscuro medio
-👨🏻‍❤‍👨🏿	pareja enamorada hombre hombre tono de piel claro tono de piel oscuro
-👨🏻‍❤‍💋‍👨🏻	beso hombre hombre tono de piel claro
-👨🏻‍❤‍💋‍👨🏼	beso hombre hombre tono de piel claro tono de piel claro medio
-👨🏻‍❤‍💋‍👨🏽	beso hombre hombre tono de piel claro tono de piel medio
-👨🏻‍❤‍💋‍👨🏾	beso hombre hombre tono de piel claro tono de piel oscuro medio
-👨🏻‍❤‍💋‍👨🏿	beso hombre hombre tono de piel claro tono de piel oscuro
-👨🏻‍⚕	profesional sanitario hombre tono de piel claro
-👨🏻‍⚖	fiscal hombre tono de piel claro
-👨🏻‍🌾	profesional de la agricultura hombre tono de piel claro
-👨🏻‍🍳	chef hombre tono de piel claro
-👨🏻‍🍼	hombre alimentando a bebé tono de piel claro
-👨🏻‍🎓	estudiante hombre tono de piel claro
-👨🏻‍🎤	cantante hombre tono de piel claro
-👨🏻‍🎨	artista hombre tono de piel claro
-👨🏻‍🏫	docente hombre tono de piel claro
-👨🏻‍🏭	profesional industrial hombre tono de piel claro
-👨🏻‍🐰‍👨🏼	hombres con orejas de conejo tono de piel claro y tono de piel claro medio
-👨🏻‍🐰‍👨🏽	hombres con orejas de conejo tono de piel claro y tono de piel medio
-👨🏻‍🐰‍👨🏾	hombres con orejas de conejo tono de piel claro y tono de piel oscuro medio
-👨🏻‍🐰‍👨🏿	hombres con orejas de conejo tono de piel claro y tono de piel oscuro
-👨🏻‍💻	profesional de la tecnología hombre tono de piel claro
-👨🏻‍💼	oficinista hombre tono de piel claro
-👨🏻‍🔧	profesional de la mecánica hombre tono de piel claro
-👨🏻‍🔬	profesional de la ciencia hombre tono de piel claro
-👨🏻‍🚀	astronauta hombre tono de piel claro
-👨🏻‍🚒	bombero hombre tono de piel claro
-👨🏻‍🤝‍👨🏼	hombres de la mano tono de piel claro y tono de piel claro medio
-👨🏻‍🤝‍👨🏽	hombres de la mano tono de piel claro y tono de piel medio
-👨🏻‍🤝‍👨🏾	hombres de la mano tono de piel claro y tono de piel oscuro medio
-👨🏻‍🤝‍👨🏿	hombres de la mano tono de piel claro y tono de piel oscuro
-👨🏻‍🦯	hombre con bastón tono de piel claro
-👨🏻‍🦯‍➡	hombre con bastón tono de piel claro y hacia la derecha
-👨🏻‍🦰	hombre tono de piel claro y pelo pelirrojo
-👨🏻‍🦱	hombre tono de piel claro y pelo rizado
-👨🏻‍🦲	hombre tono de piel claro y sin pelo
-👨🏻‍🦳	hombre tono de piel claro y pelo blanco
-👨🏻‍🦼	hombre en silla de ruedas eléctrica tono de piel claro
-👨🏻‍🦼‍➡	hombre en silla de ruedas eléctrica tono de piel claro y hacia la derecha
-👨🏻‍🦽	hombre en silla de ruedas manual tono de piel claro
-👨🏻‍🦽‍➡	hombre en silla de ruedas manual tono de piel claro y hacia la derecha
-👨🏻‍🫯‍👨🏼	hombres luchando tono de piel claro y tono de piel claro medio
-👨🏻‍🫯‍👨🏽	hombres luchando tono de piel claro y tono de piel medio
-👨🏻‍🫯‍👨🏾	hombres luchando tono de piel claro y tono de piel oscuro medio
-👨🏻‍🫯‍👨🏿	hombres luchando tono de piel claro y tono de piel oscuro
+👨🏻✈	piloto hombre tono de piel claro
+👨🏻❤👨🏻	pareja enamorada hombre hombre tono de piel claro
+👨🏻❤👨🏼	pareja enamorada hombre hombre tono de piel claro tono de piel claro medio
+👨🏻❤👨🏽	pareja enamorada hombre hombre tono de piel claro tono de piel medio
+👨🏻❤👨🏾	pareja enamorada hombre hombre tono de piel claro tono de piel oscuro medio
+👨🏻❤👨🏿	pareja enamorada hombre hombre tono de piel claro tono de piel oscuro
+👨🏻❤💋👨🏻	beso hombre hombre tono de piel claro
+👨🏻❤💋👨🏼	beso hombre hombre tono de piel claro tono de piel claro medio
+👨🏻❤💋👨🏽	beso hombre hombre tono de piel claro tono de piel medio
+👨🏻❤💋👨🏾	beso hombre hombre tono de piel claro tono de piel oscuro medio
+👨🏻❤💋👨🏿	beso hombre hombre tono de piel claro tono de piel oscuro
+👨🏻⚕	profesional sanitario hombre tono de piel claro
+👨🏻⚖	fiscal hombre tono de piel claro
+👨🏻🌾	profesional de la agricultura hombre tono de piel claro
+👨🏻🍳	chef hombre tono de piel claro
+👨🏻🍼	hombre alimentando a bebé tono de piel claro
+👨🏻🎓	estudiante hombre tono de piel claro
+👨🏻🎤	cantante hombre tono de piel claro
+👨🏻🎨	artista hombre tono de piel claro
+👨🏻🏫	docente hombre tono de piel claro
+👨🏻🏭	profesional industrial hombre tono de piel claro
+👨🏻🐰👨🏼	hombres con orejas de conejo tono de piel claro y tono de piel claro medio
+👨🏻🐰👨🏽	hombres con orejas de conejo tono de piel claro y tono de piel medio
+👨🏻🐰👨🏾	hombres con orejas de conejo tono de piel claro y tono de piel oscuro medio
+👨🏻🐰👨🏿	hombres con orejas de conejo tono de piel claro y tono de piel oscuro
+👨🏻💻	profesional de la tecnología hombre tono de piel claro
+👨🏻💼	oficinista hombre tono de piel claro
+👨🏻🔧	profesional de la mecánica hombre tono de piel claro
+👨🏻🔬	profesional de la ciencia hombre tono de piel claro
+👨🏻🚀	astronauta hombre tono de piel claro
+👨🏻🚒	bombero hombre tono de piel claro
+👨🏻🤝👨🏼	hombres de la mano tono de piel claro y tono de piel claro medio
+👨🏻🤝👨🏽	hombres de la mano tono de piel claro y tono de piel medio
+👨🏻🤝👨🏾	hombres de la mano tono de piel claro y tono de piel oscuro medio
+👨🏻🤝👨🏿	hombres de la mano tono de piel claro y tono de piel oscuro
+👨🏻🦯	hombre con bastón tono de piel claro
+👨🏻🦯➡	hombre con bastón tono de piel claro y hacia la derecha
+👨🏻🦰	hombre tono de piel claro y pelo pelirrojo
+👨🏻🦱	hombre tono de piel claro y pelo rizado
+👨🏻🦲	hombre tono de piel claro y sin pelo
+👨🏻🦳	hombre tono de piel claro y pelo blanco
+👨🏻🦼	hombre en silla de ruedas eléctrica tono de piel claro
+👨🏻🦼➡	hombre en silla de ruedas eléctrica tono de piel claro y hacia la derecha
+👨🏻🦽	hombre en silla de ruedas manual tono de piel claro
+👨🏻🦽➡	hombre en silla de ruedas manual tono de piel claro y hacia la derecha
+👨🏻🫯👨🏼	hombres luchando tono de piel claro y tono de piel claro medio
+👨🏻🫯👨🏽	hombres luchando tono de piel claro y tono de piel medio
+👨🏻🫯👨🏾	hombres luchando tono de piel claro y tono de piel oscuro medio
+👨🏻🫯👨🏿	hombres luchando tono de piel claro y tono de piel oscuro
 👨🏼	hombre tono de piel claro medio
-👨🏼‍✈	piloto hombre tono de piel claro medio
-👨🏼‍❤‍👨🏻	pareja enamorada hombre hombre tono de piel claro medio tono de piel claro
-👨🏼‍❤‍👨🏼	pareja enamorada hombre hombre tono de piel claro medio
-👨🏼‍❤‍👨🏽	pareja enamorada hombre hombre tono de piel claro medio tono de piel medio
-👨🏼‍❤‍👨🏾	pareja enamorada hombre hombre tono de piel claro medio tono de piel oscuro medio
-👨🏼‍❤‍👨🏿	pareja enamorada hombre hombre tono de piel claro medio tono de piel oscuro
-👨🏼‍❤‍💋‍👨🏻	beso hombre hombre tono de piel claro medio tono de piel claro
-👨🏼‍❤‍💋‍👨🏼	beso hombre hombre tono de piel claro medio
-👨🏼‍❤‍💋‍👨🏽	beso hombre hombre tono de piel claro medio tono de piel medio
-👨🏼‍❤‍💋‍👨🏾	beso hombre hombre tono de piel claro medio tono de piel oscuro medio
-👨🏼‍❤‍💋‍👨🏿	beso hombre hombre tono de piel claro medio tono de piel oscuro
-👨🏼‍⚕	profesional sanitario hombre tono de piel claro medio
-👨🏼‍⚖	fiscal hombre tono de piel claro medio
-👨🏼‍🌾	profesional de la agricultura hombre tono de piel claro medio
-👨🏼‍🍳	chef hombre tono de piel claro medio
-👨🏼‍🍼	hombre alimentando a bebé tono de piel claro medio
-👨🏼‍🎓	estudiante hombre tono de piel claro medio
-👨🏼‍🎤	cantante hombre tono de piel claro medio
-👨🏼‍🎨	artista hombre tono de piel claro medio
-👨🏼‍🏫	docente hombre tono de piel claro medio
-👨🏼‍🏭	profesional industrial hombre tono de piel claro medio
-👨🏼‍🐰‍👨🏻	hombres con orejas de conejo tono de piel claro medio y tono de piel claro
-👨🏼‍🐰‍👨🏽	hombres con orejas de conejo tono de piel claro medio y tono de piel medio
-👨🏼‍🐰‍👨🏾	hombres con orejas de conejo tono de piel claro medio y tono de piel oscuro medio
-👨🏼‍🐰‍👨🏿	hombres con orejas de conejo tono de piel claro medio y tono de piel oscuro
-👨🏼‍💻	profesional de la tecnología hombre tono de piel claro medio
-👨🏼‍💼	oficinista hombre tono de piel claro medio
-👨🏼‍🔧	profesional de la mecánica hombre tono de piel claro medio
-👨🏼‍🔬	profesional de la ciencia hombre tono de piel claro medio
-👨🏼‍🚀	astronauta hombre tono de piel claro medio
-👨🏼‍🚒	bombero hombre tono de piel claro medio
-👨🏼‍🤝‍👨🏻	hombres de la mano tono de piel claro medio y tono de piel claro
-👨🏼‍🤝‍👨🏽	hombres de la mano tono de piel claro medio y tono de piel medio
-👨🏼‍🤝‍👨🏾	hombres de la mano tono de piel claro medio y tono de piel oscuro medio
-👨🏼‍🤝‍👨🏿	hombres de la mano tono de piel claro medio y tono de piel oscuro
-👨🏼‍🦯	hombre con bastón tono de piel claro medio
-👨🏼‍🦯‍➡	hombre con bastón tono de piel claro medio y hacia la derecha
-👨🏼‍🦰	hombre tono de piel claro medio y pelo pelirrojo
-👨🏼‍🦱	hombre tono de piel claro medio y pelo rizado
-👨🏼‍🦲	hombre tono de piel claro medio y sin pelo
-👨🏼‍🦳	hombre tono de piel claro medio y pelo blanco
-👨🏼‍🦼	hombre en silla de ruedas eléctrica tono de piel claro medio
-👨🏼‍🦼‍➡	hombre en silla de ruedas eléctrica tono de piel claro medio y hacia la derecha
-👨🏼‍🦽	hombre en silla de ruedas manual tono de piel claro medio
-👨🏼‍🦽‍➡	hombre en silla de ruedas manual tono de piel claro medio y hacia la derecha
-👨🏼‍🫯‍👨🏻	hombres luchando tono de piel claro medio y tono de piel claro
-👨🏼‍🫯‍👨🏽	hombres luchando tono de piel claro medio y tono de piel medio
-👨🏼‍🫯‍👨🏾	hombres luchando tono de piel claro medio y tono de piel oscuro medio
-👨🏼‍🫯‍👨🏿	hombres luchando tono de piel claro medio y tono de piel oscuro
+👨🏼✈	piloto hombre tono de piel claro medio
+👨🏼❤👨🏻	pareja enamorada hombre hombre tono de piel claro medio tono de piel claro
+👨🏼❤👨🏼	pareja enamorada hombre hombre tono de piel claro medio
+👨🏼❤👨🏽	pareja enamorada hombre hombre tono de piel claro medio tono de piel medio
+👨🏼❤👨🏾	pareja enamorada hombre hombre tono de piel claro medio tono de piel oscuro medio
+👨🏼❤👨🏿	pareja enamorada hombre hombre tono de piel claro medio tono de piel oscuro
+👨🏼❤💋👨🏻	beso hombre hombre tono de piel claro medio tono de piel claro
+👨🏼❤💋👨🏼	beso hombre hombre tono de piel claro medio
+👨🏼❤💋👨🏽	beso hombre hombre tono de piel claro medio tono de piel medio
+👨🏼❤💋👨🏾	beso hombre hombre tono de piel claro medio tono de piel oscuro medio
+👨🏼❤💋👨🏿	beso hombre hombre tono de piel claro medio tono de piel oscuro
+👨🏼⚕	profesional sanitario hombre tono de piel claro medio
+👨🏼⚖	fiscal hombre tono de piel claro medio
+👨🏼🌾	profesional de la agricultura hombre tono de piel claro medio
+👨🏼🍳	chef hombre tono de piel claro medio
+👨🏼🍼	hombre alimentando a bebé tono de piel claro medio
+👨🏼🎓	estudiante hombre tono de piel claro medio
+👨🏼🎤	cantante hombre tono de piel claro medio
+👨🏼🎨	artista hombre tono de piel claro medio
+👨🏼🏫	docente hombre tono de piel claro medio
+👨🏼🏭	profesional industrial hombre tono de piel claro medio
+👨🏼🐰👨🏻	hombres con orejas de conejo tono de piel claro medio y tono de piel claro
+👨🏼🐰👨🏽	hombres con orejas de conejo tono de piel claro medio y tono de piel medio
+👨🏼🐰👨🏾	hombres con orejas de conejo tono de piel claro medio y tono de piel oscuro medio
+👨🏼🐰👨🏿	hombres con orejas de conejo tono de piel claro medio y tono de piel oscuro
+👨🏼💻	profesional de la tecnología hombre tono de piel claro medio
+👨🏼💼	oficinista hombre tono de piel claro medio
+👨🏼🔧	profesional de la mecánica hombre tono de piel claro medio
+👨🏼🔬	profesional de la ciencia hombre tono de piel claro medio
+👨🏼🚀	astronauta hombre tono de piel claro medio
+👨🏼🚒	bombero hombre tono de piel claro medio
+👨🏼🤝👨🏻	hombres de la mano tono de piel claro medio y tono de piel claro
+👨🏼🤝👨🏽	hombres de la mano tono de piel claro medio y tono de piel medio
+👨🏼🤝👨🏾	hombres de la mano tono de piel claro medio y tono de piel oscuro medio
+👨🏼🤝👨🏿	hombres de la mano tono de piel claro medio y tono de piel oscuro
+👨🏼🦯	hombre con bastón tono de piel claro medio
+👨🏼🦯➡	hombre con bastón tono de piel claro medio y hacia la derecha
+👨🏼🦰	hombre tono de piel claro medio y pelo pelirrojo
+👨🏼🦱	hombre tono de piel claro medio y pelo rizado
+👨🏼🦲	hombre tono de piel claro medio y sin pelo
+👨🏼🦳	hombre tono de piel claro medio y pelo blanco
+👨🏼🦼	hombre en silla de ruedas eléctrica tono de piel claro medio
+👨🏼🦼➡	hombre en silla de ruedas eléctrica tono de piel claro medio y hacia la derecha
+👨🏼🦽	hombre en silla de ruedas manual tono de piel claro medio
+👨🏼🦽➡	hombre en silla de ruedas manual tono de piel claro medio y hacia la derecha
+👨🏼🫯👨🏻	hombres luchando tono de piel claro medio y tono de piel claro
+👨🏼🫯👨🏽	hombres luchando tono de piel claro medio y tono de piel medio
+👨🏼🫯👨🏾	hombres luchando tono de piel claro medio y tono de piel oscuro medio
+👨🏼🫯👨🏿	hombres luchando tono de piel claro medio y tono de piel oscuro
 👨🏽	hombre tono de piel medio
-👨🏽‍✈	piloto hombre tono de piel medio
-👨🏽‍❤‍👨🏻	pareja enamorada hombre hombre tono de piel medio tono de piel claro
-👨🏽‍❤‍👨🏼	pareja enamorada hombre hombre tono de piel medio tono de piel claro medio
-👨🏽‍❤‍👨🏽	pareja enamorada hombre hombre tono de piel medio
-👨🏽‍❤‍👨🏾	pareja enamorada hombre hombre tono de piel medio tono de piel oscuro medio
-👨🏽‍❤‍👨🏿	pareja enamorada hombre hombre tono de piel medio tono de piel oscuro
-👨🏽‍❤‍💋‍👨🏻	beso hombre hombre tono de piel medio tono de piel claro
-👨🏽‍❤‍💋‍👨🏼	beso hombre hombre tono de piel medio tono de piel claro medio
-👨🏽‍❤‍💋‍👨🏽	beso hombre hombre tono de piel medio
-👨🏽‍❤‍💋‍👨🏾	beso hombre hombre tono de piel medio tono de piel oscuro medio
-👨🏽‍❤‍💋‍👨🏿	beso hombre hombre tono de piel medio tono de piel oscuro
-👨🏽‍⚕	profesional sanitario hombre tono de piel medio
-👨🏽‍⚖	fiscal hombre tono de piel medio
-👨🏽‍🌾	profesional de la agricultura hombre tono de piel medio
-👨🏽‍🍳	chef hombre tono de piel medio
-👨🏽‍🍼	hombre alimentando a bebé tono de piel medio
-👨🏽‍🎓	estudiante hombre tono de piel medio
-👨🏽‍🎤	cantante hombre tono de piel medio
-👨🏽‍🎨	artista hombre tono de piel medio
-👨🏽‍🏫	docente hombre tono de piel medio
-👨🏽‍🏭	profesional industrial hombre tono de piel medio
-👨🏽‍🐰‍👨🏻	hombres con orejas de conejo tono de piel medio y tono de piel claro
-👨🏽‍🐰‍👨🏼	hombres con orejas de conejo tono de piel medio y tono de piel claro medio
-👨🏽‍🐰‍👨🏾	hombres con orejas de conejo tono de piel medio y tono de piel oscuro medio
-👨🏽‍🐰‍👨🏿	hombres con orejas de conejo tono de piel medio y tono de piel oscuro
-👨🏽‍💻	profesional de la tecnología hombre tono de piel medio
-👨🏽‍💼	oficinista hombre tono de piel medio
-👨🏽‍🔧	profesional de la mecánica hombre tono de piel medio
-👨🏽‍🔬	profesional de la ciencia hombre tono de piel medio
-👨🏽‍🚀	astronauta hombre tono de piel medio
-👨🏽‍🚒	bombero hombre tono de piel medio
-👨🏽‍🤝‍👨🏻	hombres de la mano tono de piel medio y tono de piel claro
-👨🏽‍🤝‍👨🏼	hombres de la mano tono de piel medio y tono de piel claro medio
-👨🏽‍🤝‍👨🏾	hombres de la mano tono de piel medio y tono de piel oscuro medio
-👨🏽‍🤝‍👨🏿	hombres de la mano tono de piel medio y tono de piel oscuro
-👨🏽‍🦯	hombre con bastón tono de piel medio
-👨🏽‍🦯‍➡	hombre con bastón tono de piel medio y hacia la derecha
-👨🏽‍🦰	hombre tono de piel medio y pelo pelirrojo
-👨🏽‍🦱	hombre tono de piel medio y pelo rizado
-👨🏽‍🦲	hombre tono de piel medio y sin pelo
-👨🏽‍🦳	hombre tono de piel medio y pelo blanco
-👨🏽‍🦼	hombre en silla de ruedas eléctrica tono de piel medio
-👨🏽‍🦼‍➡	hombre en silla de ruedas eléctrica tono de piel medio y hacia la derecha
-👨🏽‍🦽	hombre en silla de ruedas manual tono de piel medio
-👨🏽‍🦽‍➡	hombre en silla de ruedas manual tono de piel medio y hacia la derecha
-👨🏽‍🫯‍👨🏻	hombres luchando tono de piel medio y tono de piel claro
-👨🏽‍🫯‍👨🏼	hombres luchando tono de piel medio y tono de piel claro medio
-👨🏽‍🫯‍👨🏾	hombres luchando tono de piel medio y tono de piel oscuro medio
-👨🏽‍🫯‍👨🏿	hombres luchando tono de piel medio y tono de piel oscuro
+👨🏽✈	piloto hombre tono de piel medio
+👨🏽❤👨🏻	pareja enamorada hombre hombre tono de piel medio tono de piel claro
+👨🏽❤👨🏼	pareja enamorada hombre hombre tono de piel medio tono de piel claro medio
+👨🏽❤👨🏽	pareja enamorada hombre hombre tono de piel medio
+👨🏽❤👨🏾	pareja enamorada hombre hombre tono de piel medio tono de piel oscuro medio
+👨🏽❤👨🏿	pareja enamorada hombre hombre tono de piel medio tono de piel oscuro
+👨🏽❤💋👨🏻	beso hombre hombre tono de piel medio tono de piel claro
+👨🏽❤💋👨🏼	beso hombre hombre tono de piel medio tono de piel claro medio
+👨🏽❤💋👨🏽	beso hombre hombre tono de piel medio
+👨🏽❤💋👨🏾	beso hombre hombre tono de piel medio tono de piel oscuro medio
+👨🏽❤💋👨🏿	beso hombre hombre tono de piel medio tono de piel oscuro
+👨🏽⚕	profesional sanitario hombre tono de piel medio
+👨🏽⚖	fiscal hombre tono de piel medio
+👨🏽🌾	profesional de la agricultura hombre tono de piel medio
+👨🏽🍳	chef hombre tono de piel medio
+👨🏽🍼	hombre alimentando a bebé tono de piel medio
+👨🏽🎓	estudiante hombre tono de piel medio
+👨🏽🎤	cantante hombre tono de piel medio
+👨🏽🎨	artista hombre tono de piel medio
+👨🏽🏫	docente hombre tono de piel medio
+👨🏽🏭	profesional industrial hombre tono de piel medio
+👨🏽🐰👨🏻	hombres con orejas de conejo tono de piel medio y tono de piel claro
+👨🏽🐰👨🏼	hombres con orejas de conejo tono de piel medio y tono de piel claro medio
+👨🏽🐰👨🏾	hombres con orejas de conejo tono de piel medio y tono de piel oscuro medio
+👨🏽🐰👨🏿	hombres con orejas de conejo tono de piel medio y tono de piel oscuro
+👨🏽💻	profesional de la tecnología hombre tono de piel medio
+👨🏽💼	oficinista hombre tono de piel medio
+👨🏽🔧	profesional de la mecánica hombre tono de piel medio
+👨🏽🔬	profesional de la ciencia hombre tono de piel medio
+👨🏽🚀	astronauta hombre tono de piel medio
+👨🏽🚒	bombero hombre tono de piel medio
+👨🏽🤝👨🏻	hombres de la mano tono de piel medio y tono de piel claro
+👨🏽🤝👨🏼	hombres de la mano tono de piel medio y tono de piel claro medio
+👨🏽🤝👨🏾	hombres de la mano tono de piel medio y tono de piel oscuro medio
+👨🏽🤝👨🏿	hombres de la mano tono de piel medio y tono de piel oscuro
+👨🏽🦯	hombre con bastón tono de piel medio
+👨🏽🦯➡	hombre con bastón tono de piel medio y hacia la derecha
+👨🏽🦰	hombre tono de piel medio y pelo pelirrojo
+👨🏽🦱	hombre tono de piel medio y pelo rizado
+👨🏽🦲	hombre tono de piel medio y sin pelo
+👨🏽🦳	hombre tono de piel medio y pelo blanco
+👨🏽🦼	hombre en silla de ruedas eléctrica tono de piel medio
+👨🏽🦼➡	hombre en silla de ruedas eléctrica tono de piel medio y hacia la derecha
+👨🏽🦽	hombre en silla de ruedas manual tono de piel medio
+👨🏽🦽➡	hombre en silla de ruedas manual tono de piel medio y hacia la derecha
+👨🏽🫯👨🏻	hombres luchando tono de piel medio y tono de piel claro
+👨🏽🫯👨🏼	hombres luchando tono de piel medio y tono de piel claro medio
+👨🏽🫯👨🏾	hombres luchando tono de piel medio y tono de piel oscuro medio
+👨🏽🫯👨🏿	hombres luchando tono de piel medio y tono de piel oscuro
 👨🏾	hombre tono de piel oscuro medio
-👨🏾‍✈	piloto hombre tono de piel oscuro medio
-👨🏾‍❤‍👨🏻	pareja enamorada hombre hombre tono de piel oscuro medio tono de piel claro
-👨🏾‍❤‍👨🏼	pareja enamorada hombre hombre tono de piel oscuro medio tono de piel claro medio
-👨🏾‍❤‍👨🏽	pareja enamorada hombre hombre tono de piel oscuro medio tono de piel medio
-👨🏾‍❤‍👨🏾	pareja enamorada hombre hombre tono de piel oscuro medio
-👨🏾‍❤‍👨🏿	pareja enamorada hombre hombre tono de piel oscuro medio tono de piel oscuro
-👨🏾‍❤‍💋‍👨🏻	beso hombre hombre tono de piel oscuro medio tono de piel claro
-👨🏾‍❤‍💋‍👨🏼	beso hombre hombre tono de piel oscuro medio tono de piel claro medio
-👨🏾‍❤‍💋‍👨🏽	beso hombre hombre tono de piel oscuro medio tono de piel medio
-👨🏾‍❤‍💋‍👨🏾	beso hombre hombre tono de piel oscuro medio
-👨🏾‍❤‍💋‍👨🏿	beso hombre hombre tono de piel oscuro medio tono de piel oscuro
-👨🏾‍⚕	profesional sanitario hombre tono de piel oscuro medio
-👨🏾‍⚖	fiscal hombre tono de piel oscuro medio
-👨🏾‍🌾	profesional de la agricultura hombre tono de piel oscuro medio
-👨🏾‍🍳	chef hombre tono de piel oscuro medio
-👨🏾‍🍼	hombre alimentando a bebé tono de piel oscuro medio
-👨🏾‍🎓	estudiante hombre tono de piel oscuro medio
-👨🏾‍🎤	cantante hombre tono de piel oscuro medio
-👨🏾‍🎨	artista hombre tono de piel oscuro medio
-👨🏾‍🏫	docente hombre tono de piel oscuro medio
-👨🏾‍🏭	profesional industrial hombre tono de piel oscuro medio
-👨🏾‍🐰‍👨🏻	hombres con orejas de conejo tono de piel oscuro medio y tono de piel claro
-👨🏾‍🐰‍👨🏼	hombres con orejas de conejo tono de piel oscuro medio y tono de piel claro medio
-👨🏾‍🐰‍👨🏽	hombres con orejas de conejo tono de piel oscuro medio y tono de piel medio
-👨🏾‍🐰‍👨🏿	hombres con orejas de conejo tono de piel oscuro medio y tono de piel oscuro
-👨🏾‍💻	profesional de la tecnología hombre tono de piel oscuro medio
-👨🏾‍💼	oficinista hombre tono de piel oscuro medio
-👨🏾‍🔧	profesional de la mecánica hombre tono de piel oscuro medio
-👨🏾‍🔬	profesional de la ciencia hombre tono de piel oscuro medio
-👨🏾‍🚀	astronauta hombre tono de piel oscuro medio
-👨🏾‍🚒	bombero hombre tono de piel oscuro medio
-👨🏾‍🤝‍👨🏻	hombres de la mano tono de piel oscuro medio y tono de piel claro
-👨🏾‍🤝‍👨🏼	hombres de la mano tono de piel oscuro medio y tono de piel claro medio
-👨🏾‍🤝‍👨🏽	hombres de la mano tono de piel oscuro medio y tono de piel medio
-👨🏾‍🤝‍👨🏿	hombres de la mano tono de piel oscuro medio y tono de piel oscuro
-👨🏾‍🦯	hombre con bastón tono de piel oscuro medio
-👨🏾‍🦯‍➡	hombre con bastón tono de piel oscuro medio y hacia la derecha
-👨🏾‍🦰	hombre tono de piel oscuro medio y pelo pelirrojo
-👨🏾‍🦱	hombre tono de piel oscuro medio y pelo rizado
-👨🏾‍🦲	hombre tono de piel oscuro medio y sin pelo
-👨🏾‍🦳	hombre tono de piel oscuro medio y pelo blanco
-👨🏾‍🦼	hombre en silla de ruedas eléctrica tono de piel oscuro medio
-👨🏾‍🦼‍➡	hombre en silla de ruedas eléctrica tono de piel oscuro medio y hacia la derecha
-👨🏾‍🦽	hombre en silla de ruedas manual tono de piel oscuro medio
-👨🏾‍🦽‍➡	hombre en silla de ruedas manual tono de piel oscuro medio y hacia la derecha
-👨🏾‍🫯‍👨🏻	hombres luchando tono de piel oscuro medio y tono de piel claro
-👨🏾‍🫯‍👨🏼	hombres luchando tono de piel oscuro medio y tono de piel claro medio
-👨🏾‍🫯‍👨🏽	hombres luchando tono de piel oscuro medio y tono de piel medio
-👨🏾‍🫯‍👨🏿	hombres luchando tono de piel oscuro medio y tono de piel oscuro
+👨🏾✈	piloto hombre tono de piel oscuro medio
+👨🏾❤👨🏻	pareja enamorada hombre hombre tono de piel oscuro medio tono de piel claro
+👨🏾❤👨🏼	pareja enamorada hombre hombre tono de piel oscuro medio tono de piel claro medio
+👨🏾❤👨🏽	pareja enamorada hombre hombre tono de piel oscuro medio tono de piel medio
+👨🏾❤👨🏾	pareja enamorada hombre hombre tono de piel oscuro medio
+👨🏾❤👨🏿	pareja enamorada hombre hombre tono de piel oscuro medio tono de piel oscuro
+👨🏾❤💋👨🏻	beso hombre hombre tono de piel oscuro medio tono de piel claro
+👨🏾❤💋👨🏼	beso hombre hombre tono de piel oscuro medio tono de piel claro medio
+👨🏾❤💋👨🏽	beso hombre hombre tono de piel oscuro medio tono de piel medio
+👨🏾❤💋👨🏾	beso hombre hombre tono de piel oscuro medio
+👨🏾❤💋👨🏿	beso hombre hombre tono de piel oscuro medio tono de piel oscuro
+👨🏾⚕	profesional sanitario hombre tono de piel oscuro medio
+👨🏾⚖	fiscal hombre tono de piel oscuro medio
+👨🏾🌾	profesional de la agricultura hombre tono de piel oscuro medio
+👨🏾🍳	chef hombre tono de piel oscuro medio
+👨🏾🍼	hombre alimentando a bebé tono de piel oscuro medio
+👨🏾🎓	estudiante hombre tono de piel oscuro medio
+👨🏾🎤	cantante hombre tono de piel oscuro medio
+👨🏾🎨	artista hombre tono de piel oscuro medio
+👨🏾🏫	docente hombre tono de piel oscuro medio
+👨🏾🏭	profesional industrial hombre tono de piel oscuro medio
+👨🏾🐰👨🏻	hombres con orejas de conejo tono de piel oscuro medio y tono de piel claro
+👨🏾🐰👨🏼	hombres con orejas de conejo tono de piel oscuro medio y tono de piel claro medio
+👨🏾🐰👨🏽	hombres con orejas de conejo tono de piel oscuro medio y tono de piel medio
+👨🏾🐰👨🏿	hombres con orejas de conejo tono de piel oscuro medio y tono de piel oscuro
+👨🏾💻	profesional de la tecnología hombre tono de piel oscuro medio
+👨🏾💼	oficinista hombre tono de piel oscuro medio
+👨🏾🔧	profesional de la mecánica hombre tono de piel oscuro medio
+👨🏾🔬	profesional de la ciencia hombre tono de piel oscuro medio
+👨🏾🚀	astronauta hombre tono de piel oscuro medio
+👨🏾🚒	bombero hombre tono de piel oscuro medio
+👨🏾🤝👨🏻	hombres de la mano tono de piel oscuro medio y tono de piel claro
+👨🏾🤝👨🏼	hombres de la mano tono de piel oscuro medio y tono de piel claro medio
+👨🏾🤝👨🏽	hombres de la mano tono de piel oscuro medio y tono de piel medio
+👨🏾🤝👨🏿	hombres de la mano tono de piel oscuro medio y tono de piel oscuro
+👨🏾🦯	hombre con bastón tono de piel oscuro medio
+👨🏾🦯➡	hombre con bastón tono de piel oscuro medio y hacia la derecha
+👨🏾🦰	hombre tono de piel oscuro medio y pelo pelirrojo
+👨🏾🦱	hombre tono de piel oscuro medio y pelo rizado
+👨🏾🦲	hombre tono de piel oscuro medio y sin pelo
+👨🏾🦳	hombre tono de piel oscuro medio y pelo blanco
+👨🏾🦼	hombre en silla de ruedas eléctrica tono de piel oscuro medio
+👨🏾🦼➡	hombre en silla de ruedas eléctrica tono de piel oscuro medio y hacia la derecha
+👨🏾🦽	hombre en silla de ruedas manual tono de piel oscuro medio
+👨🏾🦽➡	hombre en silla de ruedas manual tono de piel oscuro medio y hacia la derecha
+👨🏾🫯👨🏻	hombres luchando tono de piel oscuro medio y tono de piel claro
+👨🏾🫯👨🏼	hombres luchando tono de piel oscuro medio y tono de piel claro medio
+👨🏾🫯👨🏽	hombres luchando tono de piel oscuro medio y tono de piel medio
+👨🏾🫯👨🏿	hombres luchando tono de piel oscuro medio y tono de piel oscuro
 👨🏿	hombre tono de piel oscuro
-👨🏿‍✈	piloto hombre tono de piel oscuro
-👨🏿‍❤‍👨🏻	pareja enamorada hombre hombre tono de piel oscuro tono de piel claro
-👨🏿‍❤‍👨🏼	pareja enamorada hombre hombre tono de piel oscuro tono de piel claro medio
-👨🏿‍❤‍👨🏽	pareja enamorada hombre hombre tono de piel oscuro tono de piel medio
-👨🏿‍❤‍👨🏾	pareja enamorada hombre hombre tono de piel oscuro tono de piel oscuro medio
-👨🏿‍❤‍👨🏿	pareja enamorada hombre hombre tono de piel oscuro
-👨🏿‍❤‍💋‍👨🏻	beso hombre hombre tono de piel oscuro tono de piel claro
-👨🏿‍❤‍💋‍👨🏼	beso hombre hombre tono de piel oscuro tono de piel claro medio
-👨🏿‍❤‍💋‍👨🏽	beso hombre hombre tono de piel oscuro tono de piel medio
-👨🏿‍❤‍💋‍👨🏾	beso hombre hombre tono de piel oscuro tono de piel oscuro medio
-👨🏿‍❤‍💋‍👨🏿	beso hombre hombre tono de piel oscuro
-👨🏿‍⚕	profesional sanitario hombre tono de piel oscuro
-👨🏿‍⚖	fiscal hombre tono de piel oscuro
-👨🏿‍🌾	profesional de la agricultura hombre tono de piel oscuro
-👨🏿‍🍳	chef hombre tono de piel oscuro
-👨🏿‍🍼	hombre alimentando a bebé tono de piel oscuro
-👨🏿‍🎓	estudiante hombre tono de piel oscuro
-👨🏿‍🎤	cantante hombre tono de piel oscuro
-👨🏿‍🎨	artista hombre tono de piel oscuro
-👨🏿‍🏫	docente hombre tono de piel oscuro
-👨🏿‍🏭	profesional industrial hombre tono de piel oscuro
-👨🏿‍🐰‍👨🏻	hombres con orejas de conejo tono de piel oscuro y tono de piel claro
-👨🏿‍🐰‍👨🏼	hombres con orejas de conejo tono de piel oscuro y tono de piel claro medio
-👨🏿‍🐰‍👨🏽	hombres con orejas de conejo tono de piel oscuro y tono de piel medio
-👨🏿‍🐰‍👨🏾	hombres con orejas de conejo tono de piel oscuro y tono de piel oscuro medio
-👨🏿‍💻	profesional de la tecnología hombre tono de piel oscuro
-👨🏿‍💼	oficinista hombre tono de piel oscuro
-👨🏿‍🔧	profesional de la mecánica hombre tono de piel oscuro
-👨🏿‍🔬	profesional de la ciencia hombre tono de piel oscuro
-👨🏿‍🚀	astronauta hombre tono de piel oscuro
-👨🏿‍🚒	bombero hombre tono de piel oscuro
-👨🏿‍🤝‍👨🏻	hombres de la mano tono de piel oscuro y tono de piel claro
-👨🏿‍🤝‍👨🏼	hombres de la mano tono de piel oscuro y tono de piel claro medio
-👨🏿‍🤝‍👨🏽	hombres de la mano tono de piel oscuro y tono de piel medio
-👨🏿‍🤝‍👨🏾	hombres de la mano tono de piel oscuro y tono de piel oscuro medio
-👨🏿‍🦯	hombre con bastón tono de piel oscuro
-👨🏿‍🦯‍➡	hombre con bastón tono de piel oscuro y hacia la derecha
-👨🏿‍🦰	hombre tono de piel oscuro y pelo pelirrojo
-👨🏿‍🦱	hombre tono de piel oscuro y pelo rizado
-👨🏿‍🦲	hombre tono de piel oscuro y sin pelo
-👨🏿‍🦳	hombre tono de piel oscuro y pelo blanco
-👨🏿‍🦼	hombre en silla de ruedas eléctrica tono de piel oscuro
-👨🏿‍🦼‍➡	hombre en silla de ruedas eléctrica tono de piel oscuro y hacia la derecha
-👨🏿‍🦽	hombre en silla de ruedas manual tono de piel oscuro
-👨🏿‍🦽‍➡	hombre en silla de ruedas manual tono de piel oscuro y hacia la derecha
-👨🏿‍🫯‍👨🏻	hombres luchando tono de piel oscuro y tono de piel claro
-👨🏿‍🫯‍👨🏼	hombres luchando tono de piel oscuro y tono de piel claro medio
-👨🏿‍🫯‍👨🏽	hombres luchando tono de piel oscuro y tono de piel medio
-👨🏿‍🫯‍👨🏾	hombres luchando tono de piel oscuro y tono de piel oscuro medio
-👨‍👦	familia hombre y niño
-👨‍👦‍👦	familia hombre niño niño
-👨‍👧	familia hombre y niña
-👨‍👧‍👦	familia hombre niña niño
-👨‍👧‍👧	familia hombre niña niña
-👨‍👨‍👦	familia hombre hombre niño
-👨‍👨‍👦‍👦	familia hombre hombre niño niño
-👨‍👨‍👧	familia hombre hombre niña
-👨‍👨‍👧‍👦	familia hombre hombre niña niño
-👨‍👨‍👧‍👧	familia hombre hombre niña niña
-👨‍👩‍👦	familia hombre mujer niño
-👨‍👩‍👦‍👦	familia hombre mujer niño niño
-👨‍👩‍👧	familia hombre mujer niña
-👨‍👩‍👧‍👦	familia hombre mujer niña niño
-👨‍👩‍👧‍👧	familia hombre mujer niña niña
-👨‍💻	profesional de la tecnología hombre
-👨‍💼	oficinista hombre
-👨‍🔧	profesional de la mecánica hombre
-👨‍🔬	profesional de la ciencia hombre
-👨‍🚀	astronauta hombre
-👨‍🚒	bombero hombre
-👨‍🦯	hombre con bastón
-👨‍🦯‍➡	hombre con bastón hacia la derecha
-👨‍🦰	hombre pelo pelirrojo
-👨‍🦱	hombre pelo rizado
-👨‍🦲	hombre sin pelo
-👨‍🦳	hombre pelo blanco
-👨‍🦼	hombre en silla de ruedas eléctrica
-👨‍🦼‍➡	hombre en silla de ruedas eléctrica hacia la derecha
-👨‍🦽	hombre en silla de ruedas manual
-👨‍🦽‍➡	hombre en silla de ruedas manual hacia la derecha
+👨🏿✈	piloto hombre tono de piel oscuro
+👨🏿❤👨🏻	pareja enamorada hombre hombre tono de piel oscuro tono de piel claro
+👨🏿❤👨🏼	pareja enamorada hombre hombre tono de piel oscuro tono de piel claro medio
+👨🏿❤👨🏽	pareja enamorada hombre hombre tono de piel oscuro tono de piel medio
+👨🏿❤👨🏾	pareja enamorada hombre hombre tono de piel oscuro tono de piel oscuro medio
+👨🏿❤👨🏿	pareja enamorada hombre hombre tono de piel oscuro
+👨🏿❤💋👨🏻	beso hombre hombre tono de piel oscuro tono de piel claro
+👨🏿❤💋👨🏼	beso hombre hombre tono de piel oscuro tono de piel claro medio
+👨🏿❤💋👨🏽	beso hombre hombre tono de piel oscuro tono de piel medio
+👨🏿❤💋👨🏾	beso hombre hombre tono de piel oscuro tono de piel oscuro medio
+👨🏿❤💋👨🏿	beso hombre hombre tono de piel oscuro
+👨🏿⚕	profesional sanitario hombre tono de piel oscuro
+👨🏿⚖	fiscal hombre tono de piel oscuro
+👨🏿🌾	profesional de la agricultura hombre tono de piel oscuro
+👨🏿🍳	chef hombre tono de piel oscuro
+👨🏿🍼	hombre alimentando a bebé tono de piel oscuro
+👨🏿🎓	estudiante hombre tono de piel oscuro
+👨🏿🎤	cantante hombre tono de piel oscuro
+👨🏿🎨	artista hombre tono de piel oscuro
+👨🏿🏫	docente hombre tono de piel oscuro
+👨🏿🏭	profesional industrial hombre tono de piel oscuro
+👨🏿🐰👨🏻	hombres con orejas de conejo tono de piel oscuro y tono de piel claro
+👨🏿🐰👨🏼	hombres con orejas de conejo tono de piel oscuro y tono de piel claro medio
+👨🏿🐰👨🏽	hombres con orejas de conejo tono de piel oscuro y tono de piel medio
+👨🏿🐰👨🏾	hombres con orejas de conejo tono de piel oscuro y tono de piel oscuro medio
+👨🏿💻	profesional de la tecnología hombre tono de piel oscuro
+👨🏿💼	oficinista hombre tono de piel oscuro
+👨🏿🔧	profesional de la mecánica hombre tono de piel oscuro
+👨🏿🔬	profesional de la ciencia hombre tono de piel oscuro
+👨🏿🚀	astronauta hombre tono de piel oscuro
+👨🏿🚒	bombero hombre tono de piel oscuro
+👨🏿🤝👨🏻	hombres de la mano tono de piel oscuro y tono de piel claro
+👨🏿🤝👨🏼	hombres de la mano tono de piel oscuro y tono de piel claro medio
+👨🏿🤝👨🏽	hombres de la mano tono de piel oscuro y tono de piel medio
+👨🏿🤝👨🏾	hombres de la mano tono de piel oscuro y tono de piel oscuro medio
+👨🏿🦯	hombre con bastón tono de piel oscuro
+👨🏿🦯➡	hombre con bastón tono de piel oscuro y hacia la derecha
+👨🏿🦰	hombre tono de piel oscuro y pelo pelirrojo
+👨🏿🦱	hombre tono de piel oscuro y pelo rizado
+👨🏿🦲	hombre tono de piel oscuro y sin pelo
+👨🏿🦳	hombre tono de piel oscuro y pelo blanco
+👨🏿🦼	hombre en silla de ruedas eléctrica tono de piel oscuro
+👨🏿🦼➡	hombre en silla de ruedas eléctrica tono de piel oscuro y hacia la derecha
+👨🏿🦽	hombre en silla de ruedas manual tono de piel oscuro
+👨🏿🦽➡	hombre en silla de ruedas manual tono de piel oscuro y hacia la derecha
+👨🏿🫯👨🏻	hombres luchando tono de piel oscuro y tono de piel claro
+👨🏿🫯👨🏼	hombres luchando tono de piel oscuro y tono de piel claro medio
+👨🏿🫯👨🏽	hombres luchando tono de piel oscuro y tono de piel medio
+👨🏿🫯👨🏾	hombres luchando tono de piel oscuro y tono de piel oscuro medio
+👨👦	familia hombre y niño
+👨👦👦	familia hombre niño niño
+👨👧	familia hombre y niña
+👨👧👦	familia hombre niña niño
+👨👧👧	familia hombre niña niña
+👨👨👦	familia hombre hombre niño
+👨👨👦👦	familia hombre hombre niño niño
+👨👨👧	familia hombre hombre niña
+👨👨👧👦	familia hombre hombre niña niño
+👨👨👧👧	familia hombre hombre niña niña
+👨👩👦	familia hombre mujer niño
+👨👩👦👦	familia hombre mujer niño niño
+👨👩👧	familia hombre mujer niña
+👨👩👧👦	familia hombre mujer niña niño
+👨👩👧👧	familia hombre mujer niña niña
+👨💻	profesional de la tecnología hombre
+👨💼	oficinista hombre
+👨🔧	profesional de la mecánica hombre
+👨🔬	profesional de la ciencia hombre
+👨🚀	astronauta hombre
+👨🚒	bombero hombre
+👨🦯	hombre con bastón
+👨🦯➡	hombre con bastón hacia la derecha
+👨🦰	hombre pelo pelirrojo
+👨🦱	hombre pelo rizado
+👨🦲	hombre sin pelo
+👨🦳	hombre pelo blanco
+👨🦼	hombre en silla de ruedas eléctrica
+👨🦼➡	hombre en silla de ruedas eléctrica hacia la derecha
+👨🦽	hombre en silla de ruedas manual
+👨🦽➡	hombre en silla de ruedas manual hacia la derecha
 👩	mujer
-👩‍✈	piloto mujer
-👩‍❤‍👨	pareja enamorada mujer y hombre
-👩‍❤‍👩	pareja enamorada mujer y mujer
-👩‍❤‍💋‍👨	beso mujer y hombre
-👩‍❤‍💋‍👩	beso mujer y mujer
-👩‍⚕	profesional sanitario mujer
-👩‍⚖	fiscal mujer
-👩‍🌾	profesional de la agricultura mujer
-👩‍🍳	chef mujer
-👩‍🍼	mujer alimentando a bebé
-👩‍🎓	estudiante mujer
-👩‍🎤	cantante mujer
-👩‍🎨	artista mujer
-👩‍🏫	docente mujer
-👩‍🏭	profesional industrial mujer
+👩✈	piloto mujer
+👩❤👨	pareja enamorada mujer y hombre
+👩❤👩	pareja enamorada mujer y mujer
+👩❤💋👨	beso mujer y hombre
+👩❤💋👩	beso mujer y mujer
+👩⚕	profesional sanitario mujer
+👩⚖	fiscal mujer
+👩🌾	profesional de la agricultura mujer
+👩🍳	chef mujer
+👩🍼	mujer alimentando a bebé
+👩🎓	estudiante mujer
+👩🎤	cantante mujer
+👩🎨	artista mujer
+👩🏫	docente mujer
+👩🏭	profesional industrial mujer
 👩🏻	mujer tono de piel claro
-👩🏻‍✈	piloto mujer tono de piel claro
-👩🏻‍❤‍👨🏻	pareja enamorada mujer hombre tono de piel claro
-👩🏻‍❤‍👨🏼	pareja enamorada mujer hombre tono de piel claro tono de piel claro medio
-👩🏻‍❤‍👨🏽	pareja enamorada mujer hombre tono de piel claro tono de piel medio
-👩🏻‍❤‍👨🏾	pareja enamorada mujer hombre tono de piel claro tono de piel oscuro medio
-👩🏻‍❤‍👨🏿	pareja enamorada mujer hombre tono de piel claro tono de piel oscuro
-👩🏻‍❤‍👩🏻	pareja enamorada mujer mujer tono de piel claro
-👩🏻‍❤‍👩🏼	pareja enamorada mujer mujer tono de piel claro tono de piel claro medio
-👩🏻‍❤‍👩🏽	pareja enamorada mujer mujer tono de piel claro tono de piel medio
-👩🏻‍❤‍👩🏾	pareja enamorada mujer mujer tono de piel claro tono de piel oscuro medio
-👩🏻‍❤‍👩🏿	pareja enamorada mujer mujer tono de piel claro tono de piel oscuro
-👩🏻‍❤‍💋‍👨🏻	beso mujer hombre tono de piel claro
-👩🏻‍❤‍💋‍👨🏼	beso mujer hombre tono de piel claro tono de piel claro medio
-👩🏻‍❤‍💋‍👨🏽	beso mujer hombre tono de piel claro tono de piel medio
-👩🏻‍❤‍💋‍👨🏾	beso mujer hombre tono de piel claro tono de piel oscuro medio
-👩🏻‍❤‍💋‍👨🏿	beso mujer hombre tono de piel claro tono de piel oscuro
-👩🏻‍❤‍💋‍👩🏻	beso mujer mujer tono de piel claro
-👩🏻‍❤‍💋‍👩🏼	beso mujer mujer tono de piel claro tono de piel claro medio
-👩🏻‍❤‍💋‍👩🏽	beso mujer mujer tono de piel claro tono de piel medio
-👩🏻‍❤‍💋‍👩🏾	beso mujer mujer tono de piel claro tono de piel oscuro medio
-👩🏻‍❤‍💋‍👩🏿	beso mujer mujer tono de piel claro tono de piel oscuro
-👩🏻‍⚕	profesional sanitario mujer tono de piel claro
-👩🏻‍⚖	fiscal mujer tono de piel claro
-👩🏻‍🌾	profesional de la agricultura mujer tono de piel claro
-👩🏻‍🍳	chef mujer tono de piel claro
-👩🏻‍🍼	mujer alimentando a bebé tono de piel claro
-👩🏻‍🎓	estudiante mujer tono de piel claro
-👩🏻‍🎤	cantante mujer tono de piel claro
-👩🏻‍🎨	artista mujer tono de piel claro
-👩🏻‍🏫	docente mujer tono de piel claro
-👩🏻‍🏭	profesional industrial mujer tono de piel claro
-👩🏻‍🐰‍👩🏼	mujeres con orejas de conejo tono de piel claro y tono de piel claro medio
-👩🏻‍🐰‍👩🏽	mujeres con orejas de conejo tono de piel claro y tono de piel medio
-👩🏻‍🐰‍👩🏾	mujeres con orejas de conejo tono de piel claro y tono de piel oscuro medio
-👩🏻‍🐰‍👩🏿	mujeres con orejas de conejo tono de piel claro y tono de piel oscuro
-👩🏻‍💻	profesional de la tecnología mujer tono de piel claro
-👩🏻‍💼	oficinista mujer tono de piel claro
-👩🏻‍🔧	profesional de la mecánica mujer tono de piel claro
-👩🏻‍🔬	profesional de la ciencia mujer tono de piel claro
-👩🏻‍🚀	astronauta mujer tono de piel claro
-👩🏻‍🚒	bombera tono de piel claro
-👩🏻‍🤝‍👨🏼	mujer y hombre de la mano tono de piel claro y tono de piel claro medio
-👩🏻‍🤝‍👨🏽	mujer y hombre de la mano tono de piel claro y tono de piel medio
-👩🏻‍🤝‍👨🏾	mujer y hombre de la mano tono de piel claro y tono de piel oscuro medio
-👩🏻‍🤝‍👨🏿	mujer y hombre de la mano tono de piel claro y tono de piel oscuro
-👩🏻‍🤝‍👩🏼	mujeres de la mano tono de piel claro y tono de piel claro medio
-👩🏻‍🤝‍👩🏽	mujeres de la mano tono de piel claro y tono de piel medio
-👩🏻‍🤝‍👩🏾	mujeres de la mano tono de piel claro y tono de piel oscuro medio
-👩🏻‍🤝‍👩🏿	mujeres de la mano tono de piel claro y tono de piel oscuro
-👩🏻‍🦯	mujer con bastón tono de piel claro
-👩🏻‍🦯‍➡	mujer con bastón tono de piel claro y hacia la derecha
-👩🏻‍🦰	mujer tono de piel claro y pelo pelirrojo
-👩🏻‍🦱	mujer tono de piel claro y pelo rizado
-👩🏻‍🦲	mujer tono de piel claro y sin pelo
-👩🏻‍🦳	mujer tono de piel claro y pelo blanco
-👩🏻‍🦼	mujer en silla de ruedas eléctrica tono de piel claro
-👩🏻‍🦼‍➡	mujer en silla de ruedas eléctrica tono de piel claro y hacia la derecha
-👩🏻‍🦽	mujer en silla de ruedas manual tono de piel claro
-👩🏻‍🦽‍➡	mujer en silla de ruedas manual tono de piel claro y hacia la derecha
-👩🏻‍🫯‍👩🏼	mujeres luchando tono de piel claro y tono de piel claro medio
-👩🏻‍🫯‍👩🏽	mujeres luchando tono de piel claro y tono de piel medio
-👩🏻‍🫯‍👩🏾	mujeres luchando tono de piel claro y tono de piel oscuro medio
-👩🏻‍🫯‍👩🏿	mujeres luchando tono de piel claro y tono de piel oscuro
+👩🏻✈	piloto mujer tono de piel claro
+👩🏻❤👨🏻	pareja enamorada mujer hombre tono de piel claro
+👩🏻❤👨🏼	pareja enamorada mujer hombre tono de piel claro tono de piel claro medio
+👩🏻❤👨🏽	pareja enamorada mujer hombre tono de piel claro tono de piel medio
+👩🏻❤👨🏾	pareja enamorada mujer hombre tono de piel claro tono de piel oscuro medio
+👩🏻❤👨🏿	pareja enamorada mujer hombre tono de piel claro tono de piel oscuro
+👩🏻❤👩🏻	pareja enamorada mujer mujer tono de piel claro
+👩🏻❤👩🏼	pareja enamorada mujer mujer tono de piel claro tono de piel claro medio
+👩🏻❤👩🏽	pareja enamorada mujer mujer tono de piel claro tono de piel medio
+👩🏻❤👩🏾	pareja enamorada mujer mujer tono de piel claro tono de piel oscuro medio
+👩🏻❤👩🏿	pareja enamorada mujer mujer tono de piel claro tono de piel oscuro
+👩🏻❤💋👨🏻	beso mujer hombre tono de piel claro
+👩🏻❤💋👨🏼	beso mujer hombre tono de piel claro tono de piel claro medio
+👩🏻❤💋👨🏽	beso mujer hombre tono de piel claro tono de piel medio
+👩🏻❤💋👨🏾	beso mujer hombre tono de piel claro tono de piel oscuro medio
+👩🏻❤💋👨🏿	beso mujer hombre tono de piel claro tono de piel oscuro
+👩🏻❤💋👩🏻	beso mujer mujer tono de piel claro
+👩🏻❤💋👩🏼	beso mujer mujer tono de piel claro tono de piel claro medio
+👩🏻❤💋👩🏽	beso mujer mujer tono de piel claro tono de piel medio
+👩🏻❤💋👩🏾	beso mujer mujer tono de piel claro tono de piel oscuro medio
+👩🏻❤💋👩🏿	beso mujer mujer tono de piel claro tono de piel oscuro
+👩🏻⚕	profesional sanitario mujer tono de piel claro
+👩🏻⚖	fiscal mujer tono de piel claro
+👩🏻🌾	profesional de la agricultura mujer tono de piel claro
+👩🏻🍳	chef mujer tono de piel claro
+👩🏻🍼	mujer alimentando a bebé tono de piel claro
+👩🏻🎓	estudiante mujer tono de piel claro
+👩🏻🎤	cantante mujer tono de piel claro
+👩🏻🎨	artista mujer tono de piel claro
+👩🏻🏫	docente mujer tono de piel claro
+👩🏻🏭	profesional industrial mujer tono de piel claro
+👩🏻🐰👩🏼	mujeres con orejas de conejo tono de piel claro y tono de piel claro medio
+👩🏻🐰👩🏽	mujeres con orejas de conejo tono de piel claro y tono de piel medio
+👩🏻🐰👩🏾	mujeres con orejas de conejo tono de piel claro y tono de piel oscuro medio
+👩🏻🐰👩🏿	mujeres con orejas de conejo tono de piel claro y tono de piel oscuro
+👩🏻💻	profesional de la tecnología mujer tono de piel claro
+👩🏻💼	oficinista mujer tono de piel claro
+👩🏻🔧	profesional de la mecánica mujer tono de piel claro
+👩🏻🔬	profesional de la ciencia mujer tono de piel claro
+👩🏻🚀	astronauta mujer tono de piel claro
+👩🏻🚒	bombera tono de piel claro
+👩🏻🤝👨🏼	mujer y hombre de la mano tono de piel claro y tono de piel claro medio
+👩🏻🤝👨🏽	mujer y hombre de la mano tono de piel claro y tono de piel medio
+👩🏻🤝👨🏾	mujer y hombre de la mano tono de piel claro y tono de piel oscuro medio
+👩🏻🤝👨🏿	mujer y hombre de la mano tono de piel claro y tono de piel oscuro
+👩🏻🤝👩🏼	mujeres de la mano tono de piel claro y tono de piel claro medio
+👩🏻🤝👩🏽	mujeres de la mano tono de piel claro y tono de piel medio
+👩🏻🤝👩🏾	mujeres de la mano tono de piel claro y tono de piel oscuro medio
+👩🏻🤝👩🏿	mujeres de la mano tono de piel claro y tono de piel oscuro
+👩🏻🦯	mujer con bastón tono de piel claro
+👩🏻🦯➡	mujer con bastón tono de piel claro y hacia la derecha
+👩🏻🦰	mujer tono de piel claro y pelo pelirrojo
+👩🏻🦱	mujer tono de piel claro y pelo rizado
+👩🏻🦲	mujer tono de piel claro y sin pelo
+👩🏻🦳	mujer tono de piel claro y pelo blanco
+👩🏻🦼	mujer en silla de ruedas eléctrica tono de piel claro
+👩🏻🦼➡	mujer en silla de ruedas eléctrica tono de piel claro y hacia la derecha
+👩🏻🦽	mujer en silla de ruedas manual tono de piel claro
+👩🏻🦽➡	mujer en silla de ruedas manual tono de piel claro y hacia la derecha
+👩🏻🫯👩🏼	mujeres luchando tono de piel claro y tono de piel claro medio
+👩🏻🫯👩🏽	mujeres luchando tono de piel claro y tono de piel medio
+👩🏻🫯👩🏾	mujeres luchando tono de piel claro y tono de piel oscuro medio
+👩🏻🫯👩🏿	mujeres luchando tono de piel claro y tono de piel oscuro
 👩🏼	mujer tono de piel claro medio
-👩🏼‍✈	piloto mujer tono de piel claro medio
-👩🏼‍❤‍👨🏻	pareja enamorada mujer hombre tono de piel claro medio tono de piel claro
-👩🏼‍❤‍👨🏼	pareja enamorada mujer hombre tono de piel claro medio
-👩🏼‍❤‍👨🏽	pareja enamorada mujer hombre tono de piel claro medio tono de piel medio
-👩🏼‍❤‍👨🏾	pareja enamorada mujer hombre tono de piel claro medio tono de piel oscuro medio
-👩🏼‍❤‍👨🏿	pareja enamorada mujer hombre tono de piel claro medio tono de piel oscuro
-👩🏼‍❤‍👩🏻	pareja enamorada mujer mujer tono de piel claro medio tono de piel claro
-👩🏼‍❤‍👩🏼	pareja enamorada mujer mujer tono de piel claro medio
-👩🏼‍❤‍👩🏽	pareja enamorada mujer mujer tono de piel claro medio tono de piel medio
-👩🏼‍❤‍👩🏾	pareja enamorada mujer mujer tono de piel claro medio tono de piel oscuro medio
-👩🏼‍❤‍👩🏿	pareja enamorada mujer mujer tono de piel claro medio tono de piel oscuro
-👩🏼‍❤‍💋‍👨🏻	beso mujer hombre tono de piel claro medio tono de piel claro
-👩🏼‍❤‍💋‍👨🏼	beso mujer hombre tono de piel claro medio
-👩🏼‍❤‍💋‍👨🏽	beso mujer hombre tono de piel claro medio tono de piel medio
-👩🏼‍❤‍💋‍👨🏾	beso mujer hombre tono de piel claro medio tono de piel oscuro medio
-👩🏼‍❤‍💋‍👨🏿	beso mujer hombre tono de piel claro medio tono de piel oscuro
-👩🏼‍❤‍💋‍👩🏻	beso mujer mujer tono de piel claro medio tono de piel claro
-👩🏼‍❤‍💋‍👩🏼	beso mujer mujer tono de piel claro medio
-👩🏼‍❤‍💋‍👩🏽	beso mujer mujer tono de piel claro medio tono de piel medio
-👩🏼‍❤‍💋‍👩🏾	beso mujer mujer tono de piel claro medio tono de piel oscuro medio
-👩🏼‍❤‍💋‍👩🏿	beso mujer mujer tono de piel claro medio tono de piel oscuro
-👩🏼‍⚕	profesional sanitario mujer tono de piel claro medio
-👩🏼‍⚖	fiscal mujer tono de piel claro medio
-👩🏼‍🌾	profesional de la agricultura mujer tono de piel claro medio
-👩🏼‍🍳	chef mujer tono de piel claro medio
-👩🏼‍🍼	mujer alimentando a bebé tono de piel claro medio
-👩🏼‍🎓	estudiante mujer tono de piel claro medio
-👩🏼‍🎤	cantante mujer tono de piel claro medio
-👩🏼‍🎨	artista mujer tono de piel claro medio
-👩🏼‍🏫	docente mujer tono de piel claro medio
-👩🏼‍🏭	profesional industrial mujer tono de piel claro medio
-👩🏼‍🐰‍👩🏻	mujeres con orejas de conejo tono de piel claro medio y tono de piel claro
-👩🏼‍🐰‍👩🏽	mujeres con orejas de conejo tono de piel claro medio y tono de piel medio
-👩🏼‍🐰‍👩🏾	mujeres con orejas de conejo tono de piel claro medio y tono de piel oscuro medio
-👩🏼‍🐰‍👩🏿	mujeres con orejas de conejo tono de piel claro medio y tono de piel oscuro
-👩🏼‍💻	profesional de la tecnología mujer tono de piel claro medio
-👩🏼‍💼	oficinista mujer tono de piel claro medio
-👩🏼‍🔧	profesional de la mecánica mujer tono de piel claro medio
-👩🏼‍🔬	profesional de la ciencia mujer tono de piel claro medio
-👩🏼‍🚀	astronauta mujer tono de piel claro medio
-👩🏼‍🚒	bombera tono de piel claro medio
-👩🏼‍🤝‍👨🏻	mujer y hombre de la mano tono de piel claro medio y tono de piel claro
-👩🏼‍🤝‍👨🏽	mujer y hombre de la mano tono de piel claro medio y tono de piel medio
-👩🏼‍🤝‍👨🏾	mujer y hombre de la mano tono de piel claro medio y tono de piel oscuro medio
-👩🏼‍🤝‍👨🏿	mujer y hombre de la mano tono de piel claro medio y tono de piel oscuro
-👩🏼‍🤝‍👩🏻	mujeres de la mano tono de piel claro medio y tono de piel claro
-👩🏼‍🤝‍👩🏽	mujeres de la mano tono de piel claro medio y tono de piel medio
-👩🏼‍🤝‍👩🏾	mujeres de la mano tono de piel claro medio y tono de piel oscuro medio
-👩🏼‍🤝‍👩🏿	mujeres de la mano tono de piel claro medio y tono de piel oscuro
-👩🏼‍🦯	mujer con bastón tono de piel claro medio
-👩🏼‍🦯‍➡	mujer con bastón tono de piel claro medio y hacia la derecha
-👩🏼‍🦰	mujer tono de piel claro medio y pelo pelirrojo
-👩🏼‍🦱	mujer tono de piel claro medio y pelo rizado
-👩🏼‍🦲	mujer tono de piel claro medio y sin pelo
-👩🏼‍🦳	mujer tono de piel claro medio y pelo blanco
-👩🏼‍🦼	mujer en silla de ruedas eléctrica tono de piel claro medio
-👩🏼‍🦼‍➡	mujer en silla de ruedas eléctrica tono de piel claro medio y hacia la derecha
-👩🏼‍🦽	mujer en silla de ruedas manual tono de piel claro medio
-👩🏼‍🦽‍➡	mujer en silla de ruedas manual tono de piel claro medio y hacia la derecha
-👩🏼‍🫯‍👩🏻	mujeres luchando tono de piel claro medio y tono de piel claro
-👩🏼‍🫯‍👩🏽	mujeres luchando tono de piel claro medio y tono de piel medio
-👩🏼‍🫯‍👩🏾	mujeres luchando tono de piel claro medio y tono de piel oscuro medio
-👩🏼‍🫯‍👩🏿	mujeres luchando tono de piel claro medio y tono de piel oscuro
+👩🏼✈	piloto mujer tono de piel claro medio
+👩🏼❤👨🏻	pareja enamorada mujer hombre tono de piel claro medio tono de piel claro
+👩🏼❤👨🏼	pareja enamorada mujer hombre tono de piel claro medio
+👩🏼❤👨🏽	pareja enamorada mujer hombre tono de piel claro medio tono de piel medio
+👩🏼❤👨🏾	pareja enamorada mujer hombre tono de piel claro medio tono de piel oscuro medio
+👩🏼❤👨🏿	pareja enamorada mujer hombre tono de piel claro medio tono de piel oscuro
+👩🏼❤👩🏻	pareja enamorada mujer mujer tono de piel claro medio tono de piel claro
+👩🏼❤👩🏼	pareja enamorada mujer mujer tono de piel claro medio
+👩🏼❤👩🏽	pareja enamorada mujer mujer tono de piel claro medio tono de piel medio
+👩🏼❤👩🏾	pareja enamorada mujer mujer tono de piel claro medio tono de piel oscuro medio
+👩🏼❤👩🏿	pareja enamorada mujer mujer tono de piel claro medio tono de piel oscuro
+👩🏼❤💋👨🏻	beso mujer hombre tono de piel claro medio tono de piel claro
+👩🏼❤💋👨🏼	beso mujer hombre tono de piel claro medio
+👩🏼❤💋👨🏽	beso mujer hombre tono de piel claro medio tono de piel medio
+👩🏼❤💋👨🏾	beso mujer hombre tono de piel claro medio tono de piel oscuro medio
+👩🏼❤💋👨🏿	beso mujer hombre tono de piel claro medio tono de piel oscuro
+👩🏼❤💋👩🏻	beso mujer mujer tono de piel claro medio tono de piel claro
+👩🏼❤💋👩🏼	beso mujer mujer tono de piel claro medio
+👩🏼❤💋👩🏽	beso mujer mujer tono de piel claro medio tono de piel medio
+👩🏼❤💋👩🏾	beso mujer mujer tono de piel claro medio tono de piel oscuro medio
+👩🏼❤💋👩🏿	beso mujer mujer tono de piel claro medio tono de piel oscuro
+👩🏼⚕	profesional sanitario mujer tono de piel claro medio
+👩🏼⚖	fiscal mujer tono de piel claro medio
+👩🏼🌾	profesional de la agricultura mujer tono de piel claro medio
+👩🏼🍳	chef mujer tono de piel claro medio
+👩🏼🍼	mujer alimentando a bebé tono de piel claro medio
+👩🏼🎓	estudiante mujer tono de piel claro medio
+👩🏼🎤	cantante mujer tono de piel claro medio
+👩🏼🎨	artista mujer tono de piel claro medio
+👩🏼🏫	docente mujer tono de piel claro medio
+👩🏼🏭	profesional industrial mujer tono de piel claro medio
+👩🏼🐰👩🏻	mujeres con orejas de conejo tono de piel claro medio y tono de piel claro
+👩🏼🐰👩🏽	mujeres con orejas de conejo tono de piel claro medio y tono de piel medio
+👩🏼🐰👩🏾	mujeres con orejas de conejo tono de piel claro medio y tono de piel oscuro medio
+👩🏼🐰👩🏿	mujeres con orejas de conejo tono de piel claro medio y tono de piel oscuro
+👩🏼💻	profesional de la tecnología mujer tono de piel claro medio
+👩🏼💼	oficinista mujer tono de piel claro medio
+👩🏼🔧	profesional de la mecánica mujer tono de piel claro medio
+👩🏼🔬	profesional de la ciencia mujer tono de piel claro medio
+👩🏼🚀	astronauta mujer tono de piel claro medio
+👩🏼🚒	bombera tono de piel claro medio
+👩🏼🤝👨🏻	mujer y hombre de la mano tono de piel claro medio y tono de piel claro
+👩🏼🤝👨🏽	mujer y hombre de la mano tono de piel claro medio y tono de piel medio
+👩🏼🤝👨🏾	mujer y hombre de la mano tono de piel claro medio y tono de piel oscuro medio
+👩🏼🤝👨🏿	mujer y hombre de la mano tono de piel claro medio y tono de piel oscuro
+👩🏼🤝👩🏻	mujeres de la mano tono de piel claro medio y tono de piel claro
+👩🏼🤝👩🏽	mujeres de la mano tono de piel claro medio y tono de piel medio
+👩🏼🤝👩🏾	mujeres de la mano tono de piel claro medio y tono de piel oscuro medio
+👩🏼🤝👩🏿	mujeres de la mano tono de piel claro medio y tono de piel oscuro
+👩🏼🦯	mujer con bastón tono de piel claro medio
+👩🏼🦯➡	mujer con bastón tono de piel claro medio y hacia la derecha
+👩🏼🦰	mujer tono de piel claro medio y pelo pelirrojo
+👩🏼🦱	mujer tono de piel claro medio y pelo rizado
+👩🏼🦲	mujer tono de piel claro medio y sin pelo
+👩🏼🦳	mujer tono de piel claro medio y pelo blanco
+👩🏼🦼	mujer en silla de ruedas eléctrica tono de piel claro medio
+👩🏼🦼➡	mujer en silla de ruedas eléctrica tono de piel claro medio y hacia la derecha
+👩🏼🦽	mujer en silla de ruedas manual tono de piel claro medio
+👩🏼🦽➡	mujer en silla de ruedas manual tono de piel claro medio y hacia la derecha
+👩🏼🫯👩🏻	mujeres luchando tono de piel claro medio y tono de piel claro
+👩🏼🫯👩🏽	mujeres luchando tono de piel claro medio y tono de piel medio
+👩🏼🫯👩🏾	mujeres luchando tono de piel claro medio y tono de piel oscuro medio
+👩🏼🫯👩🏿	mujeres luchando tono de piel claro medio y tono de piel oscuro
 👩🏽	mujer tono de piel medio
-👩🏽‍✈	piloto mujer tono de piel medio
-👩🏽‍❤‍👨🏻	pareja enamorada mujer hombre tono de piel medio tono de piel claro
-👩🏽‍❤‍👨🏼	pareja enamorada mujer hombre tono de piel medio tono de piel claro medio
-👩🏽‍❤‍👨🏽	pareja enamorada mujer hombre tono de piel medio
-👩🏽‍❤‍👨🏾	pareja enamorada mujer hombre tono de piel medio tono de piel oscuro medio
-👩🏽‍❤‍👨🏿	pareja enamorada mujer hombre tono de piel medio tono de piel oscuro
-👩🏽‍❤‍👩🏻	pareja enamorada mujer mujer tono de piel medio tono de piel claro
-👩🏽‍❤‍👩🏼	pareja enamorada mujer mujer tono de piel medio tono de piel claro medio
-👩🏽‍❤‍👩🏽	pareja enamorada mujer mujer tono de piel medio
-👩🏽‍❤‍👩🏾	pareja enamorada mujer mujer tono de piel medio tono de piel oscuro medio
-👩🏽‍❤‍👩🏿	pareja enamorada mujer mujer tono de piel medio tono de piel oscuro
-👩🏽‍❤‍💋‍👨🏻	beso mujer hombre tono de piel medio tono de piel claro
-👩🏽‍❤‍💋‍👨🏼	beso mujer hombre tono de piel medio tono de piel claro medio
-👩🏽‍❤‍💋‍👨🏽	beso mujer hombre tono de piel medio
-👩🏽‍❤‍💋‍👨🏾	beso mujer hombre tono de piel medio tono de piel oscuro medio
-👩🏽‍❤‍💋‍👨🏿	beso mujer hombre tono de piel medio tono de piel oscuro
-👩🏽‍❤‍💋‍👩🏻	beso mujer mujer tono de piel medio tono de piel claro
-👩🏽‍❤‍💋‍👩🏼	beso mujer mujer tono de piel medio tono de piel claro medio
-👩🏽‍❤‍💋‍👩🏽	beso mujer mujer tono de piel medio
-👩🏽‍❤‍💋‍👩🏾	beso mujer mujer tono de piel medio tono de piel oscuro medio
-👩🏽‍❤‍💋‍👩🏿	beso mujer mujer tono de piel medio tono de piel oscuro
-👩🏽‍⚕	profesional sanitario mujer tono de piel medio
-👩🏽‍⚖	fiscal mujer tono de piel medio
-👩🏽‍🌾	profesional de la agricultura mujer tono de piel medio
-👩🏽‍🍳	chef mujer tono de piel medio
-👩🏽‍🍼	mujer alimentando a bebé tono de piel medio
-👩🏽‍🎓	estudiante mujer tono de piel medio
-👩🏽‍🎤	cantante mujer tono de piel medio
-👩🏽‍🎨	artista mujer tono de piel medio
-👩🏽‍🏫	docente mujer tono de piel medio
-👩🏽‍🏭	profesional industrial mujer tono de piel medio
-👩🏽‍🐰‍👩🏻	mujeres con orejas de conejo tono de piel medio y tono de piel claro
-👩🏽‍🐰‍👩🏼	mujeres con orejas de conejo tono de piel medio y tono de piel claro medio
-👩🏽‍🐰‍👩🏾	mujeres con orejas de conejo tono de piel medio y tono de piel oscuro medio
-👩🏽‍🐰‍👩🏿	mujeres con orejas de conejo tono de piel medio y tono de piel oscuro
-👩🏽‍💻	profesional de la tecnología mujer tono de piel medio
-👩🏽‍💼	oficinista mujer tono de piel medio
-👩🏽‍🔧	profesional de la mecánica mujer tono de piel medio
-👩🏽‍🔬	profesional de la ciencia mujer tono de piel medio
-👩🏽‍🚀	astronauta mujer tono de piel medio
-👩🏽‍🚒	bombera tono de piel medio
-👩🏽‍🤝‍👨🏻	mujer y hombre de la mano tono de piel medio y tono de piel claro
-👩🏽‍🤝‍👨🏼	mujer y hombre de la mano tono de piel medio y tono de piel claro medio
-👩🏽‍🤝‍👨🏾	mujer y hombre de la mano tono de piel medio y tono de piel oscuro medio
-👩🏽‍🤝‍👨🏿	mujer y hombre de la mano tono de piel medio y tono de piel oscuro
-👩🏽‍🤝‍👩🏻	mujeres de la mano tono de piel medio y tono de piel claro
-👩🏽‍🤝‍👩🏼	mujeres de la mano tono de piel medio y tono de piel claro medio
-👩🏽‍🤝‍👩🏾	mujeres de la mano tono de piel medio y tono de piel oscuro medio
-👩🏽‍🤝‍👩🏿	mujeres de la mano tono de piel medio y tono de piel oscuro
-👩🏽‍🦯	mujer con bastón tono de piel medio
-👩🏽‍🦯‍➡	mujer con bastón tono de piel medio y hacia la derecha
-👩🏽‍🦰	mujer tono de piel medio y pelo pelirrojo
-👩🏽‍🦱	mujer tono de piel medio y pelo rizado
-👩🏽‍🦲	mujer tono de piel medio y sin pelo
-👩🏽‍🦳	mujer tono de piel medio y pelo blanco
-👩🏽‍🦼	mujer en silla de ruedas eléctrica tono de piel medio
-👩🏽‍🦼‍➡	mujer en silla de ruedas eléctrica tono de piel medio y hacia la derecha
-👩🏽‍🦽	mujer en silla de ruedas manual tono de piel medio
-👩🏽‍🦽‍➡	mujer en silla de ruedas manual tono de piel medio y hacia la derecha
-👩🏽‍🫯‍👩🏻	mujeres luchando tono de piel medio y tono de piel claro
-👩🏽‍🫯‍👩🏼	mujeres luchando tono de piel medio y tono de piel claro medio
-👩🏽‍🫯‍👩🏾	mujeres luchando tono de piel medio y tono de piel oscuro medio
-👩🏽‍🫯‍👩🏿	mujeres luchando tono de piel medio y tono de piel oscuro
+👩🏽✈	piloto mujer tono de piel medio
+👩🏽❤👨🏻	pareja enamorada mujer hombre tono de piel medio tono de piel claro
+👩🏽❤👨🏼	pareja enamorada mujer hombre tono de piel medio tono de piel claro medio
+👩🏽❤👨🏽	pareja enamorada mujer hombre tono de piel medio
+👩🏽❤👨🏾	pareja enamorada mujer hombre tono de piel medio tono de piel oscuro medio
+👩🏽❤👨🏿	pareja enamorada mujer hombre tono de piel medio tono de piel oscuro
+👩🏽❤👩🏻	pareja enamorada mujer mujer tono de piel medio tono de piel claro
+👩🏽❤👩🏼	pareja enamorada mujer mujer tono de piel medio tono de piel claro medio
+👩🏽❤👩🏽	pareja enamorada mujer mujer tono de piel medio
+👩🏽❤👩🏾	pareja enamorada mujer mujer tono de piel medio tono de piel oscuro medio
+👩🏽❤👩🏿	pareja enamorada mujer mujer tono de piel medio tono de piel oscuro
+👩🏽❤💋👨🏻	beso mujer hombre tono de piel medio tono de piel claro
+👩🏽❤💋👨🏼	beso mujer hombre tono de piel medio tono de piel claro medio
+👩🏽❤💋👨🏽	beso mujer hombre tono de piel medio
+👩🏽❤💋👨🏾	beso mujer hombre tono de piel medio tono de piel oscuro medio
+👩🏽❤💋👨🏿	beso mujer hombre tono de piel medio tono de piel oscuro
+👩🏽❤💋👩🏻	beso mujer mujer tono de piel medio tono de piel claro
+👩🏽❤💋👩🏼	beso mujer mujer tono de piel medio tono de piel claro medio
+👩🏽❤💋👩🏽	beso mujer mujer tono de piel medio
+👩🏽❤💋👩🏾	beso mujer mujer tono de piel medio tono de piel oscuro medio
+👩🏽❤💋👩🏿	beso mujer mujer tono de piel medio tono de piel oscuro
+👩🏽⚕	profesional sanitario mujer tono de piel medio
+👩🏽⚖	fiscal mujer tono de piel medio
+👩🏽🌾	profesional de la agricultura mujer tono de piel medio
+👩🏽🍳	chef mujer tono de piel medio
+👩🏽🍼	mujer alimentando a bebé tono de piel medio
+👩🏽🎓	estudiante mujer tono de piel medio
+👩🏽🎤	cantante mujer tono de piel medio
+👩🏽🎨	artista mujer tono de piel medio
+👩🏽🏫	docente mujer tono de piel medio
+👩🏽🏭	profesional industrial mujer tono de piel medio
+👩🏽🐰👩🏻	mujeres con orejas de conejo tono de piel medio y tono de piel claro
+👩🏽🐰👩🏼	mujeres con orejas de conejo tono de piel medio y tono de piel claro medio
+👩🏽🐰👩🏾	mujeres con orejas de conejo tono de piel medio y tono de piel oscuro medio
+👩🏽🐰👩🏿	mujeres con orejas de conejo tono de piel medio y tono de piel oscuro
+👩🏽💻	profesional de la tecnología mujer tono de piel medio
+👩🏽💼	oficinista mujer tono de piel medio
+👩🏽🔧	profesional de la mecánica mujer tono de piel medio
+👩🏽🔬	profesional de la ciencia mujer tono de piel medio
+👩🏽🚀	astronauta mujer tono de piel medio
+👩🏽🚒	bombera tono de piel medio
+👩🏽🤝👨🏻	mujer y hombre de la mano tono de piel medio y tono de piel claro
+👩🏽🤝👨🏼	mujer y hombre de la mano tono de piel medio y tono de piel claro medio
+👩🏽🤝👨🏾	mujer y hombre de la mano tono de piel medio y tono de piel oscuro medio
+👩🏽🤝👨🏿	mujer y hombre de la mano tono de piel medio y tono de piel oscuro
+👩🏽🤝👩🏻	mujeres de la mano tono de piel medio y tono de piel claro
+👩🏽🤝👩🏼	mujeres de la mano tono de piel medio y tono de piel claro medio
+👩🏽🤝👩🏾	mujeres de la mano tono de piel medio y tono de piel oscuro medio
+👩🏽🤝👩🏿	mujeres de la mano tono de piel medio y tono de piel oscuro
+👩🏽🦯	mujer con bastón tono de piel medio
+👩🏽🦯➡	mujer con bastón tono de piel medio y hacia la derecha
+👩🏽🦰	mujer tono de piel medio y pelo pelirrojo
+👩🏽🦱	mujer tono de piel medio y pelo rizado
+👩🏽🦲	mujer tono de piel medio y sin pelo
+👩🏽🦳	mujer tono de piel medio y pelo blanco
+👩🏽🦼	mujer en silla de ruedas eléctrica tono de piel medio
+👩🏽🦼➡	mujer en silla de ruedas eléctrica tono de piel medio y hacia la derecha
+👩🏽🦽	mujer en silla de ruedas manual tono de piel medio
+👩🏽🦽➡	mujer en silla de ruedas manual tono de piel medio y hacia la derecha
+👩🏽🫯👩🏻	mujeres luchando tono de piel medio y tono de piel claro
+👩🏽🫯👩🏼	mujeres luchando tono de piel medio y tono de piel claro medio
+👩🏽🫯👩🏾	mujeres luchando tono de piel medio y tono de piel oscuro medio
+👩🏽🫯👩🏿	mujeres luchando tono de piel medio y tono de piel oscuro
 👩🏾	mujer tono de piel oscuro medio
-👩🏾‍✈	piloto mujer tono de piel oscuro medio
-👩🏾‍❤‍👨🏻	pareja enamorada mujer hombre tono de piel oscuro medio tono de piel claro
-👩🏾‍❤‍👨🏼	pareja enamorada mujer hombre tono de piel oscuro medio tono de piel claro medio
-👩🏾‍❤‍👨🏽	pareja enamorada mujer hombre tono de piel oscuro medio tono de piel medio
-👩🏾‍❤‍👨🏾	pareja enamorada mujer hombre tono de piel oscuro medio
-👩🏾‍❤‍👨🏿	pareja enamorada mujer hombre tono de piel oscuro medio tono de piel oscuro
-👩🏾‍❤‍👩🏻	pareja enamorada mujer mujer tono de piel oscuro medio tono de piel claro
-👩🏾‍❤‍👩🏼	pareja enamorada mujer mujer tono de piel oscuro medio tono de piel claro medio
-👩🏾‍❤‍👩🏽	pareja enamorada mujer mujer tono de piel oscuro medio tono de piel medio
-👩🏾‍❤‍👩🏾	pareja enamorada mujer mujer tono de piel oscuro medio
-👩🏾‍❤‍👩🏿	pareja enamorada mujer mujer tono de piel oscuro medio tono de piel oscuro
-👩🏾‍❤‍💋‍👨🏻	beso mujer hombre tono de piel oscuro medio tono de piel claro
-👩🏾‍❤‍💋‍👨🏼	beso mujer hombre tono de piel oscuro medio tono de piel claro medio
-👩🏾‍❤‍💋‍👨🏽	beso mujer hombre tono de piel oscuro medio tono de piel medio
-👩🏾‍❤‍💋‍👨🏾	beso mujer hombre tono de piel oscuro medio
-👩🏾‍❤‍💋‍👨🏿	beso mujer hombre tono de piel oscuro medio tono de piel oscuro
-👩🏾‍❤‍💋‍👩🏻	beso mujer mujer tono de piel oscuro medio tono de piel claro
-👩🏾‍❤‍💋‍👩🏼	beso mujer mujer tono de piel oscuro medio tono de piel claro medio
-👩🏾‍❤‍💋‍👩🏽	beso mujer mujer tono de piel oscuro medio tono de piel medio
-👩🏾‍❤‍💋‍👩🏾	beso mujer mujer tono de piel oscuro medio
-👩🏾‍❤‍💋‍👩🏿	beso mujer mujer tono de piel oscuro medio tono de piel oscuro
-👩🏾‍⚕	profesional sanitario mujer tono de piel oscuro medio
-👩🏾‍⚖	fiscal mujer tono de piel oscuro medio
-👩🏾‍🌾	profesional de la agricultura mujer tono de piel oscuro medio
-👩🏾‍🍳	chef mujer tono de piel oscuro medio
-👩🏾‍🍼	mujer alimentando a bebé tono de piel oscuro medio
-👩🏾‍🎓	estudiante mujer tono de piel oscuro medio
-👩🏾‍🎤	cantante mujer tono de piel oscuro medio
-👩🏾‍🎨	artista mujer tono de piel oscuro medio
-👩🏾‍🏫	docente mujer tono de piel oscuro medio
-👩🏾‍🏭	profesional industrial mujer tono de piel oscuro medio
-👩🏾‍🐰‍👩🏻	mujeres con orejas de conejo tono de piel oscuro medio y tono de piel claro
-👩🏾‍🐰‍👩🏼	mujeres con orejas de conejo tono de piel oscuro medio y tono de piel claro medio
-👩🏾‍🐰‍👩🏽	mujeres con orejas de conejo tono de piel oscuro medio y tono de piel medio
-👩🏾‍🐰‍👩🏿	mujeres con orejas de conejo tono de piel oscuro medio y tono de piel oscuro
-👩🏾‍💻	profesional de la tecnología mujer tono de piel oscuro medio
-👩🏾‍💼	oficinista mujer tono de piel oscuro medio
-👩🏾‍🔧	profesional de la mecánica mujer tono de piel oscuro medio
-👩🏾‍🔬	profesional de la ciencia mujer tono de piel oscuro medio
-👩🏾‍🚀	astronauta mujer tono de piel oscuro medio
-👩🏾‍🚒	bombera tono de piel oscuro medio
-👩🏾‍🤝‍👨🏻	mujer y hombre de la mano tono de piel oscuro medio y tono de piel claro
-👩🏾‍🤝‍👨🏼	mujer y hombre de la mano tono de piel oscuro medio y tono de piel claro medio
-👩🏾‍🤝‍👨🏽	mujer y hombre de la mano tono de piel oscuro medio y tono de piel medio
-👩🏾‍🤝‍👨🏿	mujer y hombre de la mano tono de piel oscuro medio y tono de piel oscuro
-👩🏾‍🤝‍👩🏻	mujeres de la mano tono de piel oscuro medio y tono de piel claro
-👩🏾‍🤝‍👩🏼	mujeres de la mano tono de piel oscuro medio y tono de piel claro medio
-👩🏾‍🤝‍👩🏽	mujeres de la mano tono de piel oscuro medio y tono de piel medio
-👩🏾‍🤝‍👩🏿	mujeres de la mano tono de piel oscuro medio y tono de piel oscuro
-👩🏾‍🦯	mujer con bastón tono de piel oscuro medio
-👩🏾‍🦯‍➡	mujer con bastón tono de piel oscuro medio y hacia la derecha
-👩🏾‍🦰	mujer tono de piel oscuro medio y pelo pelirrojo
-👩🏾‍🦱	mujer tono de piel oscuro medio y pelo rizado
-👩🏾‍🦲	mujer tono de piel oscuro medio y sin pelo
-👩🏾‍🦳	mujer tono de piel oscuro medio y pelo blanco
-👩🏾‍🦼	mujer en silla de ruedas eléctrica tono de piel oscuro medio
-👩🏾‍🦼‍➡	mujer en silla de ruedas eléctrica tono de piel oscuro medio y hacia la derecha
-👩🏾‍🦽	mujer en silla de ruedas manual tono de piel oscuro medio
-👩🏾‍🦽‍➡	mujer en silla de ruedas manual tono de piel oscuro medio y hacia la derecha
-👩🏾‍🫯‍👩🏻	mujeres luchando tono de piel oscuro medio y tono de piel claro
-👩🏾‍🫯‍👩🏼	mujeres luchando tono de piel oscuro medio y tono de piel claro medio
-👩🏾‍🫯‍👩🏽	mujeres luchando tono de piel oscuro medio y tono de piel medio
-👩🏾‍🫯‍👩🏿	mujeres luchando tono de piel oscuro medio y tono de piel oscuro
+👩🏾✈	piloto mujer tono de piel oscuro medio
+👩🏾❤👨🏻	pareja enamorada mujer hombre tono de piel oscuro medio tono de piel claro
+👩🏾❤👨🏼	pareja enamorada mujer hombre tono de piel oscuro medio tono de piel claro medio
+👩🏾❤👨🏽	pareja enamorada mujer hombre tono de piel oscuro medio tono de piel medio
+👩🏾❤👨🏾	pareja enamorada mujer hombre tono de piel oscuro medio
+👩🏾❤👨🏿	pareja enamorada mujer hombre tono de piel oscuro medio tono de piel oscuro
+👩🏾❤👩🏻	pareja enamorada mujer mujer tono de piel oscuro medio tono de piel claro
+👩🏾❤👩🏼	pareja enamorada mujer mujer tono de piel oscuro medio tono de piel claro medio
+👩🏾❤👩🏽	pareja enamorada mujer mujer tono de piel oscuro medio tono de piel medio
+👩🏾❤👩🏾	pareja enamorada mujer mujer tono de piel oscuro medio
+👩🏾❤👩🏿	pareja enamorada mujer mujer tono de piel oscuro medio tono de piel oscuro
+👩🏾❤💋👨🏻	beso mujer hombre tono de piel oscuro medio tono de piel claro
+👩🏾❤💋👨🏼	beso mujer hombre tono de piel oscuro medio tono de piel claro medio
+👩🏾❤💋👨🏽	beso mujer hombre tono de piel oscuro medio tono de piel medio
+👩🏾❤💋👨🏾	beso mujer hombre tono de piel oscuro medio
+👩🏾❤💋👨🏿	beso mujer hombre tono de piel oscuro medio tono de piel oscuro
+👩🏾❤💋👩🏻	beso mujer mujer tono de piel oscuro medio tono de piel claro
+👩🏾❤💋👩🏼	beso mujer mujer tono de piel oscuro medio tono de piel claro medio
+👩🏾❤💋👩🏽	beso mujer mujer tono de piel oscuro medio tono de piel medio
+👩🏾❤💋👩🏾	beso mujer mujer tono de piel oscuro medio
+👩🏾❤💋👩🏿	beso mujer mujer tono de piel oscuro medio tono de piel oscuro
+👩🏾⚕	profesional sanitario mujer tono de piel oscuro medio
+👩🏾⚖	fiscal mujer tono de piel oscuro medio
+👩🏾🌾	profesional de la agricultura mujer tono de piel oscuro medio
+👩🏾🍳	chef mujer tono de piel oscuro medio
+👩🏾🍼	mujer alimentando a bebé tono de piel oscuro medio
+👩🏾🎓	estudiante mujer tono de piel oscuro medio
+👩🏾🎤	cantante mujer tono de piel oscuro medio
+👩🏾🎨	artista mujer tono de piel oscuro medio
+👩🏾🏫	docente mujer tono de piel oscuro medio
+👩🏾🏭	profesional industrial mujer tono de piel oscuro medio
+👩🏾🐰👩🏻	mujeres con orejas de conejo tono de piel oscuro medio y tono de piel claro
+👩🏾🐰👩🏼	mujeres con orejas de conejo tono de piel oscuro medio y tono de piel claro medio
+👩🏾🐰👩🏽	mujeres con orejas de conejo tono de piel oscuro medio y tono de piel medio
+👩🏾🐰👩🏿	mujeres con orejas de conejo tono de piel oscuro medio y tono de piel oscuro
+👩🏾💻	profesional de la tecnología mujer tono de piel oscuro medio
+👩🏾💼	oficinista mujer tono de piel oscuro medio
+👩🏾🔧	profesional de la mecánica mujer tono de piel oscuro medio
+👩🏾🔬	profesional de la ciencia mujer tono de piel oscuro medio
+👩🏾🚀	astronauta mujer tono de piel oscuro medio
+👩🏾🚒	bombera tono de piel oscuro medio
+👩🏾🤝👨🏻	mujer y hombre de la mano tono de piel oscuro medio y tono de piel claro
+👩🏾🤝👨🏼	mujer y hombre de la mano tono de piel oscuro medio y tono de piel claro medio
+👩🏾🤝👨🏽	mujer y hombre de la mano tono de piel oscuro medio y tono de piel medio
+👩🏾🤝👨🏿	mujer y hombre de la mano tono de piel oscuro medio y tono de piel oscuro
+👩🏾🤝👩🏻	mujeres de la mano tono de piel oscuro medio y tono de piel claro
+👩🏾🤝👩🏼	mujeres de la mano tono de piel oscuro medio y tono de piel claro medio
+👩🏾🤝👩🏽	mujeres de la mano tono de piel oscuro medio y tono de piel medio
+👩🏾🤝👩🏿	mujeres de la mano tono de piel oscuro medio y tono de piel oscuro
+👩🏾🦯	mujer con bastón tono de piel oscuro medio
+👩🏾🦯➡	mujer con bastón tono de piel oscuro medio y hacia la derecha
+👩🏾🦰	mujer tono de piel oscuro medio y pelo pelirrojo
+👩🏾🦱	mujer tono de piel oscuro medio y pelo rizado
+👩🏾🦲	mujer tono de piel oscuro medio y sin pelo
+👩🏾🦳	mujer tono de piel oscuro medio y pelo blanco
+👩🏾🦼	mujer en silla de ruedas eléctrica tono de piel oscuro medio
+👩🏾🦼➡	mujer en silla de ruedas eléctrica tono de piel oscuro medio y hacia la derecha
+👩🏾🦽	mujer en silla de ruedas manual tono de piel oscuro medio
+👩🏾🦽➡	mujer en silla de ruedas manual tono de piel oscuro medio y hacia la derecha
+👩🏾🫯👩🏻	mujeres luchando tono de piel oscuro medio y tono de piel claro
+👩🏾🫯👩🏼	mujeres luchando tono de piel oscuro medio y tono de piel claro medio
+👩🏾🫯👩🏽	mujeres luchando tono de piel oscuro medio y tono de piel medio
+👩🏾🫯👩🏿	mujeres luchando tono de piel oscuro medio y tono de piel oscuro
 👩🏿	mujer tono de piel oscuro
-👩🏿‍✈	piloto mujer tono de piel oscuro
-👩🏿‍❤‍👨🏻	pareja enamorada mujer hombre tono de piel oscuro tono de piel claro
-👩🏿‍❤‍👨🏼	pareja enamorada mujer hombre tono de piel oscuro tono de piel claro medio
-👩🏿‍❤‍👨🏽	pareja enamorada mujer hombre tono de piel oscuro tono de piel medio
-👩🏿‍❤‍👨🏾	pareja enamorada mujer hombre tono de piel oscuro tono de piel oscuro medio
-👩🏿‍❤‍👨🏿	pareja enamorada mujer hombre tono de piel oscuro
-👩🏿‍❤‍👩🏻	pareja enamorada mujer mujer tono de piel oscuro tono de piel claro
-👩🏿‍❤‍👩🏼	pareja enamorada mujer mujer tono de piel oscuro tono de piel claro medio
-👩🏿‍❤‍👩🏽	pareja enamorada mujer mujer tono de piel oscuro tono de piel medio
-👩🏿‍❤‍👩🏾	pareja enamorada mujer mujer tono de piel oscuro tono de piel oscuro medio
-👩🏿‍❤‍👩🏿	pareja enamorada mujer mujer tono de piel oscuro
-👩🏿‍❤‍💋‍👨🏻	beso mujer hombre tono de piel oscuro tono de piel claro
-👩🏿‍❤‍💋‍👨🏼	beso mujer hombre tono de piel oscuro tono de piel claro medio
-👩🏿‍❤‍💋‍👨🏽	beso mujer hombre tono de piel oscuro tono de piel medio
-👩🏿‍❤‍💋‍👨🏾	beso mujer hombre tono de piel oscuro tono de piel oscuro medio
-👩🏿‍❤‍💋‍👨🏿	beso mujer hombre tono de piel oscuro
-👩🏿‍❤‍💋‍👩🏻	beso mujer mujer tono de piel oscuro tono de piel claro
-👩🏿‍❤‍💋‍👩🏼	beso mujer mujer tono de piel oscuro tono de piel claro medio
-👩🏿‍❤‍💋‍👩🏽	beso mujer mujer tono de piel oscuro tono de piel medio
-👩🏿‍❤‍💋‍👩🏾	beso mujer mujer tono de piel oscuro tono de piel oscuro medio
-👩🏿‍❤‍💋‍👩🏿	beso mujer mujer tono de piel oscuro
-👩🏿‍⚕	profesional sanitario mujer tono de piel oscuro
-👩🏿‍⚖	fiscal mujer tono de piel oscuro
-👩🏿‍🌾	profesional de la agricultura mujer tono de piel oscuro
-👩🏿‍🍳	chef mujer tono de piel oscuro
-👩🏿‍🍼	mujer alimentando a bebé tono de piel oscuro
-👩🏿‍🎓	estudiante mujer tono de piel oscuro
-👩🏿‍🎤	cantante mujer tono de piel oscuro
-👩🏿‍🎨	artista mujer tono de piel oscuro
-👩🏿‍🏫	docente mujer tono de piel oscuro
-👩🏿‍🏭	profesional industrial mujer tono de piel oscuro
-👩🏿‍🐰‍👩🏻	mujeres con orejas de conejo tono de piel oscuro y tono de piel claro
-👩🏿‍🐰‍👩🏼	mujeres con orejas de conejo tono de piel oscuro y tono de piel claro medio
-👩🏿‍🐰‍👩🏽	mujeres con orejas de conejo tono de piel oscuro y tono de piel medio
-👩🏿‍🐰‍👩🏾	mujeres con orejas de conejo tono de piel oscuro y tono de piel oscuro medio
-👩🏿‍💻	profesional de la tecnología mujer tono de piel oscuro
-👩🏿‍💼	oficinista mujer tono de piel oscuro
-👩🏿‍🔧	profesional de la mecánica mujer tono de piel oscuro
-👩🏿‍🔬	profesional de la ciencia mujer tono de piel oscuro
-👩🏿‍🚀	astronauta mujer tono de piel oscuro
-👩🏿‍🚒	bombera tono de piel oscuro
-👩🏿‍🤝‍👨🏻	mujer y hombre de la mano tono de piel oscuro y tono de piel claro
-👩🏿‍🤝‍👨🏼	mujer y hombre de la mano tono de piel oscuro y tono de piel claro medio
-👩🏿‍🤝‍👨🏽	mujer y hombre de la mano tono de piel oscuro y tono de piel medio
-👩🏿‍🤝‍👨🏾	mujer y hombre de la mano tono de piel oscuro y tono de piel oscuro medio
-👩🏿‍🤝‍👩🏻	mujeres de la mano tono de piel oscuro y tono de piel claro
-👩🏿‍🤝‍👩🏼	mujeres de la mano tono de piel oscuro y tono de piel claro medio
-👩🏿‍🤝‍👩🏽	mujeres de la mano tono de piel oscuro y tono de piel medio
-👩🏿‍🤝‍👩🏾	mujeres de la mano tono de piel oscuro y tono de piel oscuro medio
-👩🏿‍🦯	mujer con bastón tono de piel oscuro
-👩🏿‍🦯‍➡	mujer con bastón tono de piel oscuro y hacia la derecha
-👩🏿‍🦰	mujer tono de piel oscuro y pelo pelirrojo
-👩🏿‍🦱	mujer tono de piel oscuro y pelo rizado
-👩🏿‍🦲	mujer tono de piel oscuro y sin pelo
-👩🏿‍🦳	mujer tono de piel oscuro y pelo blanco
-👩🏿‍🦼	mujer en silla de ruedas eléctrica tono de piel oscuro
-👩🏿‍🦼‍➡	mujer en silla de ruedas eléctrica tono de piel oscuro y hacia la derecha
-👩🏿‍🦽	mujer en silla de ruedas manual tono de piel oscuro
-👩🏿‍🦽‍➡	mujer en silla de ruedas manual tono de piel oscuro y hacia la derecha
-👩🏿‍🫯‍👩🏻	mujeres luchando tono de piel oscuro y tono de piel claro
-👩🏿‍🫯‍👩🏼	mujeres luchando tono de piel oscuro y tono de piel claro medio
-👩🏿‍🫯‍👩🏽	mujeres luchando tono de piel oscuro y tono de piel medio
-👩🏿‍🫯‍👩🏾	mujeres luchando tono de piel oscuro y tono de piel oscuro medio
-👩‍👦	familia mujer y niño
-👩‍👦‍👦	familia mujer niño niño
-👩‍👧	familia mujer y niña
-👩‍👧‍👦	familia mujer niña niño
-👩‍👧‍👧	familia mujer niña niña
-👩‍👩‍👦	familia mujer mujer niño
-👩‍👩‍👦‍👦	familia mujer mujer niño niño
-👩‍👩‍👧	familia mujer mujer niña
-👩‍👩‍👧‍👦	familia mujer mujer niña niño
-👩‍👩‍👧‍👧	familia mujer mujer niña niña
-👩‍💻	profesional de la tecnología mujer
-👩‍💼	oficinista mujer
-👩‍🔧	profesional de la mecánica mujer
-👩‍🔬	profesional de la ciencia mujer
-👩‍🚀	astronauta mujer
-👩‍🚒	bombera
-👩‍🦯	mujer con bastón
-👩‍🦯‍➡	mujer con bastón hacia la derecha
-👩‍🦰	mujer pelo pelirrojo
-👩‍🦱	mujer pelo rizado
-👩‍🦲	mujer sin pelo
-👩‍🦳	mujer pelo blanco
-👩‍🦼	mujer en silla de ruedas eléctrica
-👩‍🦼‍➡	mujer en silla de ruedas eléctrica hacia la derecha
-👩‍🦽	mujer en silla de ruedas manual
-👩‍🦽‍➡	mujer en silla de ruedas manual hacia la derecha
+👩🏿✈	piloto mujer tono de piel oscuro
+👩🏿❤👨🏻	pareja enamorada mujer hombre tono de piel oscuro tono de piel claro
+👩🏿❤👨🏼	pareja enamorada mujer hombre tono de piel oscuro tono de piel claro medio
+👩🏿❤👨🏽	pareja enamorada mujer hombre tono de piel oscuro tono de piel medio
+👩🏿❤👨🏾	pareja enamorada mujer hombre tono de piel oscuro tono de piel oscuro medio
+👩🏿❤👨🏿	pareja enamorada mujer hombre tono de piel oscuro
+👩🏿❤👩🏻	pareja enamorada mujer mujer tono de piel oscuro tono de piel claro
+👩🏿❤👩🏼	pareja enamorada mujer mujer tono de piel oscuro tono de piel claro medio
+👩🏿❤👩🏽	pareja enamorada mujer mujer tono de piel oscuro tono de piel medio
+👩🏿❤👩🏾	pareja enamorada mujer mujer tono de piel oscuro tono de piel oscuro medio
+👩🏿❤👩🏿	pareja enamorada mujer mujer tono de piel oscuro
+👩🏿❤💋👨🏻	beso mujer hombre tono de piel oscuro tono de piel claro
+👩🏿❤💋👨🏼	beso mujer hombre tono de piel oscuro tono de piel claro medio
+👩🏿❤💋👨🏽	beso mujer hombre tono de piel oscuro tono de piel medio
+👩🏿❤💋👨🏾	beso mujer hombre tono de piel oscuro tono de piel oscuro medio
+👩🏿❤💋👨🏿	beso mujer hombre tono de piel oscuro
+👩🏿❤💋👩🏻	beso mujer mujer tono de piel oscuro tono de piel claro
+👩🏿❤💋👩🏼	beso mujer mujer tono de piel oscuro tono de piel claro medio
+👩🏿❤💋👩🏽	beso mujer mujer tono de piel oscuro tono de piel medio
+👩🏿❤💋👩🏾	beso mujer mujer tono de piel oscuro tono de piel oscuro medio
+👩🏿❤💋👩🏿	beso mujer mujer tono de piel oscuro
+👩🏿⚕	profesional sanitario mujer tono de piel oscuro
+👩🏿⚖	fiscal mujer tono de piel oscuro
+👩🏿🌾	profesional de la agricultura mujer tono de piel oscuro
+👩🏿🍳	chef mujer tono de piel oscuro
+👩🏿🍼	mujer alimentando a bebé tono de piel oscuro
+👩🏿🎓	estudiante mujer tono de piel oscuro
+👩🏿🎤	cantante mujer tono de piel oscuro
+👩🏿🎨	artista mujer tono de piel oscuro
+👩🏿🏫	docente mujer tono de piel oscuro
+👩🏿🏭	profesional industrial mujer tono de piel oscuro
+👩🏿🐰👩🏻	mujeres con orejas de conejo tono de piel oscuro y tono de piel claro
+👩🏿🐰👩🏼	mujeres con orejas de conejo tono de piel oscuro y tono de piel claro medio
+👩🏿🐰👩🏽	mujeres con orejas de conejo tono de piel oscuro y tono de piel medio
+👩🏿🐰👩🏾	mujeres con orejas de conejo tono de piel oscuro y tono de piel oscuro medio
+👩🏿💻	profesional de la tecnología mujer tono de piel oscuro
+👩🏿💼	oficinista mujer tono de piel oscuro
+👩🏿🔧	profesional de la mecánica mujer tono de piel oscuro
+👩🏿🔬	profesional de la ciencia mujer tono de piel oscuro
+👩🏿🚀	astronauta mujer tono de piel oscuro
+👩🏿🚒	bombera tono de piel oscuro
+👩🏿🤝👨🏻	mujer y hombre de la mano tono de piel oscuro y tono de piel claro
+👩🏿🤝👨🏼	mujer y hombre de la mano tono de piel oscuro y tono de piel claro medio
+👩🏿🤝👨🏽	mujer y hombre de la mano tono de piel oscuro y tono de piel medio
+👩🏿🤝👨🏾	mujer y hombre de la mano tono de piel oscuro y tono de piel oscuro medio
+👩🏿🤝👩🏻	mujeres de la mano tono de piel oscuro y tono de piel claro
+👩🏿🤝👩🏼	mujeres de la mano tono de piel oscuro y tono de piel claro medio
+👩🏿🤝👩🏽	mujeres de la mano tono de piel oscuro y tono de piel medio
+👩🏿🤝👩🏾	mujeres de la mano tono de piel oscuro y tono de piel oscuro medio
+👩🏿🦯	mujer con bastón tono de piel oscuro
+👩🏿🦯➡	mujer con bastón tono de piel oscuro y hacia la derecha
+👩🏿🦰	mujer tono de piel oscuro y pelo pelirrojo
+👩🏿🦱	mujer tono de piel oscuro y pelo rizado
+👩🏿🦲	mujer tono de piel oscuro y sin pelo
+👩🏿🦳	mujer tono de piel oscuro y pelo blanco
+👩🏿🦼	mujer en silla de ruedas eléctrica tono de piel oscuro
+👩🏿🦼➡	mujer en silla de ruedas eléctrica tono de piel oscuro y hacia la derecha
+👩🏿🦽	mujer en silla de ruedas manual tono de piel oscuro
+👩🏿🦽➡	mujer en silla de ruedas manual tono de piel oscuro y hacia la derecha
+👩🏿🫯👩🏻	mujeres luchando tono de piel oscuro y tono de piel claro
+👩🏿🫯👩🏼	mujeres luchando tono de piel oscuro y tono de piel claro medio
+👩🏿🫯👩🏽	mujeres luchando tono de piel oscuro y tono de piel medio
+👩🏿🫯👩🏾	mujeres luchando tono de piel oscuro y tono de piel oscuro medio
+👩👦	familia mujer y niño
+👩👦👦	familia mujer niño niño
+👩👧	familia mujer y niña
+👩👧👦	familia mujer niña niño
+👩👧👧	familia mujer niña niña
+👩👩👦	familia mujer mujer niño
+👩👩👦👦	familia mujer mujer niño niño
+👩👩👧	familia mujer mujer niña
+👩👩👧👦	familia mujer mujer niña niño
+👩👩👧👧	familia mujer mujer niña niña
+👩💻	profesional de la tecnología mujer
+👩💼	oficinista mujer
+👩🔧	profesional de la mecánica mujer
+👩🔬	profesional de la ciencia mujer
+👩🚀	astronauta mujer
+👩🚒	bombera
+👩🦯	mujer con bastón
+👩🦯➡	mujer con bastón hacia la derecha
+👩🦰	mujer pelo pelirrojo
+👩🦱	mujer pelo rizado
+👩🦲	mujer sin pelo
+👩🦳	mujer pelo blanco
+👩🦼	mujer en silla de ruedas eléctrica
+👩🦼➡	mujer en silla de ruedas eléctrica hacia la derecha
+👩🦽	mujer en silla de ruedas manual
+👩🦽➡	mujer en silla de ruedas manual hacia la derecha
 👪	familia
 👫	mujer y hombre de la mano
 👫🏻	mujer y hombre de la mano tono de piel claro
@@ -2004,77 +2004,77 @@ $textwords
 👭🏾	mujeres de la mano tono de piel oscuro medio
 👭🏿	mujeres de la mano tono de piel oscuro
 👮	agente de policía
-👮‍♀	agente de policía mujer
-👮‍♂	agente de policía hombre
+👮♀	agente de policía mujer
+👮♂	agente de policía hombre
 👮🏻	agente de policía tono de piel claro
-👮🏻‍♀	agente de policía mujer tono de piel claro
-👮🏻‍♂	agente de policía hombre tono de piel claro
+👮🏻♀	agente de policía mujer tono de piel claro
+👮🏻♂	agente de policía hombre tono de piel claro
 👮🏼	agente de policía tono de piel claro medio
-👮🏼‍♀	agente de policía mujer tono de piel claro medio
-👮🏼‍♂	agente de policía hombre tono de piel claro medio
+👮🏼♀	agente de policía mujer tono de piel claro medio
+👮🏼♂	agente de policía hombre tono de piel claro medio
 👮🏽	agente de policía tono de piel medio
-👮🏽‍♀	agente de policía mujer tono de piel medio
-👮🏽‍♂	agente de policía hombre tono de piel medio
+👮🏽♀	agente de policía mujer tono de piel medio
+👮🏽♂	agente de policía hombre tono de piel medio
 👮🏾	agente de policía tono de piel oscuro medio
-👮🏾‍♀	agente de policía mujer tono de piel oscuro medio
-👮🏾‍♂	agente de policía hombre tono de piel oscuro medio
+👮🏾♀	agente de policía mujer tono de piel oscuro medio
+👮🏾♂	agente de policía hombre tono de piel oscuro medio
 👮🏿	agente de policía tono de piel oscuro
-👮🏿‍♀	agente de policía mujer tono de piel oscuro
-👮🏿‍♂	agente de policía hombre tono de piel oscuro
+👮🏿♀	agente de policía mujer tono de piel oscuro
+👮🏿♂	agente de policía hombre tono de piel oscuro
 👯	personas con orejas de conejo
-👯‍♀	mujeres con orejas de conejo
-👯‍♂	hombres con orejas de conejo
+👯♀	mujeres con orejas de conejo
+👯♂	hombres con orejas de conejo
 👯🏻	personas con orejas de conejo tono de piel claro
-👯🏻‍♀	mujeres con orejas de conejo tono de piel claro
-👯🏻‍♂	hombres con orejas de conejo tono de piel claro
+👯🏻♀	mujeres con orejas de conejo tono de piel claro
+👯🏻♂	hombres con orejas de conejo tono de piel claro
 👯🏼	personas con orejas de conejo tono de piel claro medio
-👯🏼‍♀	mujeres con orejas de conejo tono de piel claro medio
-👯🏼‍♂	hombres con orejas de conejo tono de piel claro medio
+👯🏼♀	mujeres con orejas de conejo tono de piel claro medio
+👯🏼♂	hombres con orejas de conejo tono de piel claro medio
 👯🏽	personas con orejas de conejo tono de piel medio
-👯🏽‍♀	mujeres con orejas de conejo tono de piel medio
-👯🏽‍♂	hombres con orejas de conejo tono de piel medio
+👯🏽♀	mujeres con orejas de conejo tono de piel medio
+👯🏽♂	hombres con orejas de conejo tono de piel medio
 👯🏾	personas con orejas de conejo tono de piel oscuro medio
-👯🏾‍♀	mujeres con orejas de conejo tono de piel oscuro medio
-👯🏾‍♂	hombres con orejas de conejo tono de piel oscuro medio
+👯🏾♀	mujeres con orejas de conejo tono de piel oscuro medio
+👯🏾♂	hombres con orejas de conejo tono de piel oscuro medio
 👯🏿	personas con orejas de conejo tono de piel oscuro
-👯🏿‍♀	mujeres con orejas de conejo tono de piel oscuro
-👯🏿‍♂	hombres con orejas de conejo tono de piel oscuro
+👯🏿♀	mujeres con orejas de conejo tono de piel oscuro
+👯🏿♂	hombres con orejas de conejo tono de piel oscuro
 👰	persona con velo
-👰‍♀	mujer con velo
-👰‍♂	hombre con velo
+👰♀	mujer con velo
+👰♂	hombre con velo
 👰🏻	persona con velo tono de piel claro
-👰🏻‍♀	mujer con velo tono de piel claro
-👰🏻‍♂	hombre con velo tono de piel claro
+👰🏻♀	mujer con velo tono de piel claro
+👰🏻♂	hombre con velo tono de piel claro
 👰🏼	persona con velo tono de piel claro medio
-👰🏼‍♀	mujer con velo tono de piel claro medio
-👰🏼‍♂	hombre con velo tono de piel claro medio
+👰🏼♀	mujer con velo tono de piel claro medio
+👰🏼♂	hombre con velo tono de piel claro medio
 👰🏽	persona con velo tono de piel medio
-👰🏽‍♀	mujer con velo tono de piel medio
-👰🏽‍♂	hombre con velo tono de piel medio
+👰🏽♀	mujer con velo tono de piel medio
+👰🏽♂	hombre con velo tono de piel medio
 👰🏾	persona con velo tono de piel oscuro medio
-👰🏾‍♀	mujer con velo tono de piel oscuro medio
-👰🏾‍♂	hombre con velo tono de piel oscuro medio
+👰🏾♀	mujer con velo tono de piel oscuro medio
+👰🏾♂	hombre con velo tono de piel oscuro medio
 👰🏿	persona con velo tono de piel oscuro
-👰🏿‍♀	mujer con velo tono de piel oscuro
-👰🏿‍♂	hombre con velo tono de piel oscuro
+👰🏿♀	mujer con velo tono de piel oscuro
+👰🏿♂	hombre con velo tono de piel oscuro
 👱	persona adulta rubia
-👱‍♀	mujer rubia
-👱‍♂	hombre rubio
+👱♀	mujer rubia
+👱♂	hombre rubio
 👱🏻	persona adulta rubia tono de piel claro
-👱🏻‍♀	mujer rubia tono de piel claro
-👱🏻‍♂	hombre rubio tono de piel claro
+👱🏻♀	mujer rubia tono de piel claro
+👱🏻♂	hombre rubio tono de piel claro
 👱🏼	persona adulta rubia tono de piel claro medio
-👱🏼‍♀	mujer rubia tono de piel claro medio
-👱🏼‍♂	hombre rubio tono de piel claro medio
+👱🏼♀	mujer rubia tono de piel claro medio
+👱🏼♂	hombre rubio tono de piel claro medio
 👱🏽	persona adulta rubia tono de piel medio
-👱🏽‍♀	mujer rubia tono de piel medio
-👱🏽‍♂	hombre rubio tono de piel medio
+👱🏽♀	mujer rubia tono de piel medio
+👱🏽♂	hombre rubio tono de piel medio
 👱🏾	persona adulta rubia tono de piel oscuro medio
-👱🏾‍♀	mujer rubia tono de piel oscuro medio
-👱🏾‍♂	hombre rubio tono de piel oscuro medio
+👱🏾♀	mujer rubia tono de piel oscuro medio
+👱🏾♂	hombre rubio tono de piel oscuro medio
 👱🏿	persona adulta rubia tono de piel oscuro
-👱🏿‍♀	mujer rubia tono de piel oscuro
-👱🏿‍♂	hombre rubio tono de piel oscuro
+👱🏿♀	mujer rubia tono de piel oscuro
+👱🏿♂	hombre rubio tono de piel oscuro
 👲	persona con gorro chino
 👲🏻	persona con gorro chino tono de piel claro
 👲🏼	persona con gorro chino tono de piel claro medio
@@ -2082,23 +2082,23 @@ $textwords
 👲🏾	persona con gorro chino tono de piel oscuro medio
 👲🏿	persona con gorro chino tono de piel oscuro
 👳	persona con turbante
-👳‍♀	mujer con turbante
-👳‍♂	hombre con turbante
+👳♀	mujer con turbante
+👳♂	hombre con turbante
 👳🏻	persona con turbante tono de piel claro
-👳🏻‍♀	mujer con turbante tono de piel claro
-👳🏻‍♂	hombre con turbante tono de piel claro
+👳🏻♀	mujer con turbante tono de piel claro
+👳🏻♂	hombre con turbante tono de piel claro
 👳🏼	persona con turbante tono de piel claro medio
-👳🏼‍♀	mujer con turbante tono de piel claro medio
-👳🏼‍♂	hombre con turbante tono de piel claro medio
+👳🏼♀	mujer con turbante tono de piel claro medio
+👳🏼♂	hombre con turbante tono de piel claro medio
 👳🏽	persona con turbante tono de piel medio
-👳🏽‍♀	mujer con turbante tono de piel medio
-👳🏽‍♂	hombre con turbante tono de piel medio
+👳🏽♀	mujer con turbante tono de piel medio
+👳🏽♂	hombre con turbante tono de piel medio
 👳🏾	persona con turbante tono de piel oscuro medio
-👳🏾‍♀	mujer con turbante tono de piel oscuro medio
-👳🏾‍♂	hombre con turbante tono de piel oscuro medio
+👳🏾♀	mujer con turbante tono de piel oscuro medio
+👳🏾♂	hombre con turbante tono de piel oscuro medio
 👳🏿	persona con turbante tono de piel oscuro
-👳🏿‍♀	mujer con turbante tono de piel oscuro
-👳🏿‍♂	hombre con turbante tono de piel oscuro
+👳🏿♀	mujer con turbante tono de piel oscuro
+👳🏿♂	hombre con turbante tono de piel oscuro
 👴	anciano
 👴🏻	anciano tono de piel claro
 👴🏼	anciano tono de piel claro medio
@@ -2118,23 +2118,23 @@ $textwords
 👶🏾	bebé tono de piel oscuro medio
 👶🏿	bebé tono de piel oscuro
 👷	profesional de la construcción
-👷‍♀	profesional de la construcción mujer
-👷‍♂	profesional de la construcción hombre
+👷♀	profesional de la construcción mujer
+👷♂	profesional de la construcción hombre
 👷🏻	profesional de la construcción tono de piel claro
-👷🏻‍♀	profesional de la construcción mujer tono de piel claro
-👷🏻‍♂	profesional de la construcción hombre tono de piel claro
+👷🏻♀	profesional de la construcción mujer tono de piel claro
+👷🏻♂	profesional de la construcción hombre tono de piel claro
 👷🏼	profesional de la construcción tono de piel claro medio
-👷🏼‍♀	profesional de la construcción mujer tono de piel claro medio
-👷🏼‍♂	profesional de la construcción hombre tono de piel claro medio
+👷🏼♀	profesional de la construcción mujer tono de piel claro medio
+👷🏼♂	profesional de la construcción hombre tono de piel claro medio
 👷🏽	profesional de la construcción tono de piel medio
-👷🏽‍♀	profesional de la construcción mujer tono de piel medio
-👷🏽‍♂	profesional de la construcción hombre tono de piel medio
+👷🏽♀	profesional de la construcción mujer tono de piel medio
+👷🏽♂	profesional de la construcción hombre tono de piel medio
 👷🏾	profesional de la construcción tono de piel oscuro medio
-👷🏾‍♀	profesional de la construcción mujer tono de piel oscuro medio
-👷🏾‍♂	profesional de la construcción hombre tono de piel oscuro medio
+👷🏾♀	profesional de la construcción mujer tono de piel oscuro medio
+👷🏾♂	profesional de la construcción hombre tono de piel oscuro medio
 👷🏿	profesional de la construcción tono de piel oscuro
-👷🏿‍♀	profesional de la construcción mujer tono de piel oscuro
-👷🏿‍♂	profesional de la construcción hombre tono de piel oscuro
+👷🏿♀	profesional de la construcción mujer tono de piel oscuro
+👷🏿♂	profesional de la construcción hombre tono de piel oscuro
 👸	princesa
 👸🏻	princesa tono de piel claro
 👸🏼	princesa tono de piel claro medio
@@ -2155,41 +2155,41 @@ $textwords
 👿	cara enfadada con cuernos
 💀	calavera
 💁	persona de mostrador de información
-💁‍♀	empleada de mostrador de información
-💁‍♂	empleado de mostrador de información
+💁♀	empleada de mostrador de información
+💁♂	empleado de mostrador de información
 💁🏻	persona de mostrador de información tono de piel claro
-💁🏻‍♀	empleada de mostrador de información tono de piel claro
-💁🏻‍♂	empleado de mostrador de información tono de piel claro
+💁🏻♀	empleada de mostrador de información tono de piel claro
+💁🏻♂	empleado de mostrador de información tono de piel claro
 💁🏼	persona de mostrador de información tono de piel claro medio
-💁🏼‍♀	empleada de mostrador de información tono de piel claro medio
-💁🏼‍♂	empleado de mostrador de información tono de piel claro medio
+💁🏼♀	empleada de mostrador de información tono de piel claro medio
+💁🏼♂	empleado de mostrador de información tono de piel claro medio
 💁🏽	persona de mostrador de información tono de piel medio
-💁🏽‍♀	empleada de mostrador de información tono de piel medio
-💁🏽‍♂	empleado de mostrador de información tono de piel medio
+💁🏽♀	empleada de mostrador de información tono de piel medio
+💁🏽♂	empleado de mostrador de información tono de piel medio
 💁🏾	persona de mostrador de información tono de piel oscuro medio
-💁🏾‍♀	empleada de mostrador de información tono de piel oscuro medio
-💁🏾‍♂	empleado de mostrador de información tono de piel oscuro medio
+💁🏾♀	empleada de mostrador de información tono de piel oscuro medio
+💁🏾♂	empleado de mostrador de información tono de piel oscuro medio
 💁🏿	persona de mostrador de información tono de piel oscuro
-💁🏿‍♀	empleada de mostrador de información tono de piel oscuro
-💁🏿‍♂	empleado de mostrador de información tono de piel oscuro
+💁🏿♀	empleada de mostrador de información tono de piel oscuro
+💁🏿♂	empleado de mostrador de información tono de piel oscuro
 💂	guardia
-💂‍♀	guardia mujer
-💂‍♂	guardia hombre
+💂♀	guardia mujer
+💂♂	guardia hombre
 💂🏻	guardia tono de piel claro
-💂🏻‍♀	guardia mujer tono de piel claro
-💂🏻‍♂	guardia hombre tono de piel claro
+💂🏻♀	guardia mujer tono de piel claro
+💂🏻♂	guardia hombre tono de piel claro
 💂🏼	guardia tono de piel claro medio
-💂🏼‍♀	guardia mujer tono de piel claro medio
-💂🏼‍♂	guardia hombre tono de piel claro medio
+💂🏼♀	guardia mujer tono de piel claro medio
+💂🏼♂	guardia hombre tono de piel claro medio
 💂🏽	guardia tono de piel medio
-💂🏽‍♀	guardia mujer tono de piel medio
-💂🏽‍♂	guardia hombre tono de piel medio
+💂🏽♀	guardia mujer tono de piel medio
+💂🏽♂	guardia hombre tono de piel medio
 💂🏾	guardia tono de piel oscuro medio
-💂🏾‍♀	guardia mujer tono de piel oscuro medio
-💂🏾‍♂	guardia hombre tono de piel oscuro medio
+💂🏾♀	guardia mujer tono de piel oscuro medio
+💂🏾♂	guardia hombre tono de piel oscuro medio
 💂🏿	guardia tono de piel oscuro
-💂🏿‍♀	guardia mujer tono de piel oscuro
-💂🏿‍♂	guardia hombre tono de piel oscuro
+💂🏿♀	guardia mujer tono de piel oscuro
+💂🏿♂	guardia hombre tono de piel oscuro
 💃	mujer bailando
 💃🏻	mujer bailando tono de piel claro
 💃🏼	mujer bailando tono de piel claro medio
@@ -2204,41 +2204,41 @@ $textwords
 💅🏾	pintarse las uñas tono de piel oscuro medio
 💅🏿	pintarse las uñas tono de piel oscuro
 💆	persona recibiendo masaje
-💆‍♀	mujer recibiendo masaje
-💆‍♂	hombre recibiendo masaje
+💆♀	mujer recibiendo masaje
+💆♂	hombre recibiendo masaje
 💆🏻	persona recibiendo masaje tono de piel claro
-💆🏻‍♀	mujer recibiendo masaje tono de piel claro
-💆🏻‍♂	hombre recibiendo masaje tono de piel claro
+💆🏻♀	mujer recibiendo masaje tono de piel claro
+💆🏻♂	hombre recibiendo masaje tono de piel claro
 💆🏼	persona recibiendo masaje tono de piel claro medio
-💆🏼‍♀	mujer recibiendo masaje tono de piel claro medio
-💆🏼‍♂	hombre recibiendo masaje tono de piel claro medio
+💆🏼♀	mujer recibiendo masaje tono de piel claro medio
+💆🏼♂	hombre recibiendo masaje tono de piel claro medio
 💆🏽	persona recibiendo masaje tono de piel medio
-💆🏽‍♀	mujer recibiendo masaje tono de piel medio
-💆🏽‍♂	hombre recibiendo masaje tono de piel medio
+💆🏽♀	mujer recibiendo masaje tono de piel medio
+💆🏽♂	hombre recibiendo masaje tono de piel medio
 💆🏾	persona recibiendo masaje tono de piel oscuro medio
-💆🏾‍♀	mujer recibiendo masaje tono de piel oscuro medio
-💆🏾‍♂	hombre recibiendo masaje tono de piel oscuro medio
+💆🏾♀	mujer recibiendo masaje tono de piel oscuro medio
+💆🏾♂	hombre recibiendo masaje tono de piel oscuro medio
 💆🏿	persona recibiendo masaje tono de piel oscuro
-💆🏿‍♀	mujer recibiendo masaje tono de piel oscuro
-💆🏿‍♂	hombre recibiendo masaje tono de piel oscuro
+💆🏿♀	mujer recibiendo masaje tono de piel oscuro
+💆🏿♂	hombre recibiendo masaje tono de piel oscuro
 💇	persona cortándose el pelo
-💇‍♀	mujer cortándose el pelo
-💇‍♂	hombre cortándose el pelo
+💇♀	mujer cortándose el pelo
+💇♂	hombre cortándose el pelo
 💇🏻	persona cortándose el pelo tono de piel claro
-💇🏻‍♀	mujer cortándose el pelo tono de piel claro
-💇🏻‍♂	hombre cortándose el pelo tono de piel claro
+💇🏻♀	mujer cortándose el pelo tono de piel claro
+💇🏻♂	hombre cortándose el pelo tono de piel claro
 💇🏼	persona cortándose el pelo tono de piel claro medio
-💇🏼‍♀	mujer cortándose el pelo tono de piel claro medio
-💇🏼‍♂	hombre cortándose el pelo tono de piel claro medio
+💇🏼♀	mujer cortándose el pelo tono de piel claro medio
+💇🏼♂	hombre cortándose el pelo tono de piel claro medio
 💇🏽	persona cortándose el pelo tono de piel medio
-💇🏽‍♀	mujer cortándose el pelo tono de piel medio
-💇🏽‍♂	hombre cortándose el pelo tono de piel medio
+💇🏽♀	mujer cortándose el pelo tono de piel medio
+💇🏽♂	hombre cortándose el pelo tono de piel medio
 💇🏾	persona cortándose el pelo tono de piel oscuro medio
-💇🏾‍♀	mujer cortándose el pelo tono de piel oscuro medio
-💇🏾‍♂	hombre cortándose el pelo tono de piel oscuro medio
+💇🏾♀	mujer cortándose el pelo tono de piel oscuro medio
+💇🏾♂	hombre cortándose el pelo tono de piel oscuro medio
 💇🏿	persona cortándose el pelo tono de piel oscuro
-💇🏿‍♀	mujer cortándose el pelo tono de piel oscuro
-💇🏿‍♂	hombre cortándose el pelo tono de piel oscuro
+💇🏿♀	mujer cortándose el pelo tono de piel oscuro
+💇🏿♂	hombre cortándose el pelo tono de piel oscuro
 💈	poste de barbero
 💉	jeringuilla
 💊	píldora
@@ -2475,23 +2475,23 @@ $textwords
 🕴🏾	persona trajeada levitando tono de piel oscuro medio
 🕴🏿	persona trajeada levitando tono de piel oscuro
 🕵	detective
-🕵‍♀	detective mujer
-🕵‍♂	detective hombre
+🕵♀	detective mujer
+🕵♂	detective hombre
 🕵🏻	detective tono de piel claro
-🕵🏻‍♀	detective mujer tono de piel claro
-🕵🏻‍♂	detective hombre tono de piel claro
+🕵🏻♀	detective mujer tono de piel claro
+🕵🏻♂	detective hombre tono de piel claro
 🕵🏼	detective tono de piel claro medio
-🕵🏼‍♀	detective mujer tono de piel claro medio
-🕵🏼‍♂	detective hombre tono de piel claro medio
+🕵🏼♀	detective mujer tono de piel claro medio
+🕵🏼♂	detective hombre tono de piel claro medio
 🕵🏽	detective tono de piel medio
-🕵🏽‍♀	detective mujer tono de piel medio
-🕵🏽‍♂	detective hombre tono de piel medio
+🕵🏽♀	detective mujer tono de piel medio
+🕵🏽♂	detective hombre tono de piel medio
 🕵🏾	detective tono de piel oscuro medio
-🕵🏾‍♀	detective mujer tono de piel oscuro medio
-🕵🏾‍♂	detective hombre tono de piel oscuro medio
+🕵🏾♀	detective mujer tono de piel oscuro medio
+🕵🏾♂	detective hombre tono de piel oscuro medio
 🕵🏿	detective tono de piel oscuro
-🕵🏿‍♀	detective mujer tono de piel oscuro
-🕵🏿‍♂	detective hombre tono de piel oscuro
+🕵🏿♀	detective mujer tono de piel oscuro
+🕵🏿♂	detective hombre tono de piel oscuro
 🕶	gafas de sol
 🕷	araña
 🕸	tela de araña
@@ -2598,7 +2598,7 @@ $textwords
 😬	cara haciendo una mueca
 😭	cara llorando fuerte
 😮	cara con la boca abierta
-😮‍💨	cara exhalando
+😮💨	cara exhalando
 😯	cara estupefacta
 😰	cara con ansiedad y sudor
 😱	cara gritando de miedo
@@ -2606,9 +2606,9 @@ $textwords
 😳	cara sonrojada
 😴	cara durmiendo
 😵	cara mareada
-😵‍💫	cara con ojos en espiral
+😵💫	cara con ojos en espiral
 😶	cara sin boca
-😶‍🌫	cara entre las nubes
+😶🌫	cara entre las nubes
 😷	cara con mascarilla médica
 😸	gato sonriendo con ojos sonrientes
 😹	gato llorando de risa
@@ -2621,85 +2621,85 @@ $textwords
 🙀	gato asustado
 🙁	cara con el ceño ligeramente fruncido
 🙂	cara sonriendo ligeramente
-🙂‍↔	cabeza negando
-🙂‍↕	cabeza asintiendo
+🙂↔	cabeza negando
+🙂↕	cabeza asintiendo
 🙃	cara al revés
 🙄	cara con ojos en blanco
 🙅	persona haciendo el gesto de no
-🙅‍♀	mujer haciendo el gesto de no
-🙅‍♂	hombre haciendo el gesto de no
+🙅♀	mujer haciendo el gesto de no
+🙅♂	hombre haciendo el gesto de no
 🙅🏻	persona haciendo el gesto de no tono de piel claro
-🙅🏻‍♀	mujer haciendo el gesto de no tono de piel claro
-🙅🏻‍♂	hombre haciendo el gesto de no tono de piel claro
+🙅🏻♀	mujer haciendo el gesto de no tono de piel claro
+🙅🏻♂	hombre haciendo el gesto de no tono de piel claro
 🙅🏼	persona haciendo el gesto de no tono de piel claro medio
-🙅🏼‍♀	mujer haciendo el gesto de no tono de piel claro medio
-🙅🏼‍♂	hombre haciendo el gesto de no tono de piel claro medio
+🙅🏼♀	mujer haciendo el gesto de no tono de piel claro medio
+🙅🏼♂	hombre haciendo el gesto de no tono de piel claro medio
 🙅🏽	persona haciendo el gesto de no tono de piel medio
-🙅🏽‍♀	mujer haciendo el gesto de no tono de piel medio
-🙅🏽‍♂	hombre haciendo el gesto de no tono de piel medio
+🙅🏽♀	mujer haciendo el gesto de no tono de piel medio
+🙅🏽♂	hombre haciendo el gesto de no tono de piel medio
 🙅🏾	persona haciendo el gesto de no tono de piel oscuro medio
-🙅🏾‍♀	mujer haciendo el gesto de no tono de piel oscuro medio
-🙅🏾‍♂	hombre haciendo el gesto de no tono de piel oscuro medio
+🙅🏾♀	mujer haciendo el gesto de no tono de piel oscuro medio
+🙅🏾♂	hombre haciendo el gesto de no tono de piel oscuro medio
 🙅🏿	persona haciendo el gesto de no tono de piel oscuro
-🙅🏿‍♀	mujer haciendo el gesto de no tono de piel oscuro
-🙅🏿‍♂	hombre haciendo el gesto de no tono de piel oscuro
+🙅🏿♀	mujer haciendo el gesto de no tono de piel oscuro
+🙅🏿♂	hombre haciendo el gesto de no tono de piel oscuro
 🙆	persona haciendo el gesto de de acuerdo
-🙆‍♀	mujer haciendo el gesto de de acuerdo
-🙆‍♂	hombre haciendo el gesto de de acuerdo
+🙆♀	mujer haciendo el gesto de de acuerdo
+🙆♂	hombre haciendo el gesto de de acuerdo
 🙆🏻	persona haciendo el gesto de de acuerdo tono de piel claro
-🙆🏻‍♀	mujer haciendo el gesto de de acuerdo tono de piel claro
-🙆🏻‍♂	hombre haciendo el gesto de de acuerdo tono de piel claro
+🙆🏻♀	mujer haciendo el gesto de de acuerdo tono de piel claro
+🙆🏻♂	hombre haciendo el gesto de de acuerdo tono de piel claro
 🙆🏼	persona haciendo el gesto de de acuerdo tono de piel claro medio
-🙆🏼‍♀	mujer haciendo el gesto de de acuerdo tono de piel claro medio
-🙆🏼‍♂	hombre haciendo el gesto de de acuerdo tono de piel claro medio
+🙆🏼♀	mujer haciendo el gesto de de acuerdo tono de piel claro medio
+🙆🏼♂	hombre haciendo el gesto de de acuerdo tono de piel claro medio
 🙆🏽	persona haciendo el gesto de de acuerdo tono de piel medio
-🙆🏽‍♀	mujer haciendo el gesto de de acuerdo tono de piel medio
-🙆🏽‍♂	hombre haciendo el gesto de de acuerdo tono de piel medio
+🙆🏽♀	mujer haciendo el gesto de de acuerdo tono de piel medio
+🙆🏽♂	hombre haciendo el gesto de de acuerdo tono de piel medio
 🙆🏾	persona haciendo el gesto de de acuerdo tono de piel oscuro medio
-🙆🏾‍♀	mujer haciendo el gesto de de acuerdo tono de piel oscuro medio
-🙆🏾‍♂	hombre haciendo el gesto de de acuerdo tono de piel oscuro medio
+🙆🏾♀	mujer haciendo el gesto de de acuerdo tono de piel oscuro medio
+🙆🏾♂	hombre haciendo el gesto de de acuerdo tono de piel oscuro medio
 🙆🏿	persona haciendo el gesto de de acuerdo tono de piel oscuro
-🙆🏿‍♀	mujer haciendo el gesto de de acuerdo tono de piel oscuro
-🙆🏿‍♂	hombre haciendo el gesto de de acuerdo tono de piel oscuro
+🙆🏿♀	mujer haciendo el gesto de de acuerdo tono de piel oscuro
+🙆🏿♂	hombre haciendo el gesto de de acuerdo tono de piel oscuro
 🙇	persona haciendo una reverencia
-🙇‍♀	mujer haciendo una reverencia
-🙇‍♂	hombre haciendo una reverencia
+🙇♀	mujer haciendo una reverencia
+🙇♂	hombre haciendo una reverencia
 🙇🏻	persona haciendo una reverencia tono de piel claro
-🙇🏻‍♀	mujer haciendo una reverencia tono de piel claro
-🙇🏻‍♂	hombre haciendo una reverencia tono de piel claro
+🙇🏻♀	mujer haciendo una reverencia tono de piel claro
+🙇🏻♂	hombre haciendo una reverencia tono de piel claro
 🙇🏼	persona haciendo una reverencia tono de piel claro medio
-🙇🏼‍♀	mujer haciendo una reverencia tono de piel claro medio
-🙇🏼‍♂	hombre haciendo una reverencia tono de piel claro medio
+🙇🏼♀	mujer haciendo una reverencia tono de piel claro medio
+🙇🏼♂	hombre haciendo una reverencia tono de piel claro medio
 🙇🏽	persona haciendo una reverencia tono de piel medio
-🙇🏽‍♀	mujer haciendo una reverencia tono de piel medio
-🙇🏽‍♂	hombre haciendo una reverencia tono de piel medio
+🙇🏽♀	mujer haciendo una reverencia tono de piel medio
+🙇🏽♂	hombre haciendo una reverencia tono de piel medio
 🙇🏾	persona haciendo una reverencia tono de piel oscuro medio
-🙇🏾‍♀	mujer haciendo una reverencia tono de piel oscuro medio
-🙇🏾‍♂	hombre haciendo una reverencia tono de piel oscuro medio
+🙇🏾♀	mujer haciendo una reverencia tono de piel oscuro medio
+🙇🏾♂	hombre haciendo una reverencia tono de piel oscuro medio
 🙇🏿	persona haciendo una reverencia tono de piel oscuro
-🙇🏿‍♀	mujer haciendo una reverencia tono de piel oscuro
-🙇🏿‍♂	hombre haciendo una reverencia tono de piel oscuro
+🙇🏿♀	mujer haciendo una reverencia tono de piel oscuro
+🙇🏿♂	hombre haciendo una reverencia tono de piel oscuro
 🙈	mono con los ojos tapados
 🙉	mono con los oídos tapados
 🙊	mono con la boca tapada
 🙋	persona con la mano levantada
-🙋‍♀	mujer con la mano levantada
-🙋‍♂	hombre con la mano levantada
+🙋♀	mujer con la mano levantada
+🙋♂	hombre con la mano levantada
 🙋🏻	persona con la mano levantada tono de piel claro
-🙋🏻‍♀	mujer con la mano levantada tono de piel claro
-🙋🏻‍♂	hombre con la mano levantada tono de piel claro
+🙋🏻♀	mujer con la mano levantada tono de piel claro
+🙋🏻♂	hombre con la mano levantada tono de piel claro
 🙋🏼	persona con la mano levantada tono de piel claro medio
-🙋🏼‍♀	mujer con la mano levantada tono de piel claro medio
-🙋🏼‍♂	hombre con la mano levantada tono de piel claro medio
+🙋🏼♀	mujer con la mano levantada tono de piel claro medio
+🙋🏼♂	hombre con la mano levantada tono de piel claro medio
 🙋🏽	persona con la mano levantada tono de piel medio
-🙋🏽‍♀	mujer con la mano levantada tono de piel medio
-🙋🏽‍♂	hombre con la mano levantada tono de piel medio
+🙋🏽♀	mujer con la mano levantada tono de piel medio
+🙋🏽♂	hombre con la mano levantada tono de piel medio
 🙋🏾	persona con la mano levantada tono de piel oscuro medio
-🙋🏾‍♀	mujer con la mano levantada tono de piel oscuro medio
-🙋🏾‍♂	hombre con la mano levantada tono de piel oscuro medio
+🙋🏾♀	mujer con la mano levantada tono de piel oscuro medio
+🙋🏾♂	hombre con la mano levantada tono de piel oscuro medio
 🙋🏿	persona con la mano levantada tono de piel oscuro
-🙋🏿‍♀	mujer con la mano levantada tono de piel oscuro
-🙋🏿‍♂	hombre con la mano levantada tono de piel oscuro
+🙋🏿♀	mujer con la mano levantada tono de piel oscuro
+🙋🏿♂	hombre con la mano levantada tono de piel oscuro
 🙌	manos levantadas celebrando
 🙌🏻	manos levantadas celebrando tono de piel claro
 🙌🏼	manos levantadas celebrando tono de piel claro medio
@@ -2707,41 +2707,41 @@ $textwords
 🙌🏾	manos levantadas celebrando tono de piel oscuro medio
 🙌🏿	manos levantadas celebrando tono de piel oscuro
 🙍	persona frunciendo el ceño
-🙍‍♀	mujer frunciendo el ceño
-🙍‍♂	hombre frunciendo el ceño
+🙍♀	mujer frunciendo el ceño
+🙍♂	hombre frunciendo el ceño
 🙍🏻	persona frunciendo el ceño tono de piel claro
-🙍🏻‍♀	mujer frunciendo el ceño tono de piel claro
-🙍🏻‍♂	hombre frunciendo el ceño tono de piel claro
+🙍🏻♀	mujer frunciendo el ceño tono de piel claro
+🙍🏻♂	hombre frunciendo el ceño tono de piel claro
 🙍🏼	persona frunciendo el ceño tono de piel claro medio
-🙍🏼‍♀	mujer frunciendo el ceño tono de piel claro medio
-🙍🏼‍♂	hombre frunciendo el ceño tono de piel claro medio
+🙍🏼♀	mujer frunciendo el ceño tono de piel claro medio
+🙍🏼♂	hombre frunciendo el ceño tono de piel claro medio
 🙍🏽	persona frunciendo el ceño tono de piel medio
-🙍🏽‍♀	mujer frunciendo el ceño tono de piel medio
-🙍🏽‍♂	hombre frunciendo el ceño tono de piel medio
+🙍🏽♀	mujer frunciendo el ceño tono de piel medio
+🙍🏽♂	hombre frunciendo el ceño tono de piel medio
 🙍🏾	persona frunciendo el ceño tono de piel oscuro medio
-🙍🏾‍♀	mujer frunciendo el ceño tono de piel oscuro medio
-🙍🏾‍♂	hombre frunciendo el ceño tono de piel oscuro medio
+🙍🏾♀	mujer frunciendo el ceño tono de piel oscuro medio
+🙍🏾♂	hombre frunciendo el ceño tono de piel oscuro medio
 🙍🏿	persona frunciendo el ceño tono de piel oscuro
-🙍🏿‍♀	mujer frunciendo el ceño tono de piel oscuro
-🙍🏿‍♂	hombre frunciendo el ceño tono de piel oscuro
+🙍🏿♀	mujer frunciendo el ceño tono de piel oscuro
+🙍🏿♂	hombre frunciendo el ceño tono de piel oscuro
 🙎	persona haciendo pucheros
-🙎‍♀	mujer haciendo pucheros
-🙎‍♂	hombre haciendo pucheros
+🙎♀	mujer haciendo pucheros
+🙎♂	hombre haciendo pucheros
 🙎🏻	persona haciendo pucheros tono de piel claro
-🙎🏻‍♀	mujer haciendo pucheros tono de piel claro
-🙎🏻‍♂	hombre haciendo pucheros tono de piel claro
+🙎🏻♀	mujer haciendo pucheros tono de piel claro
+🙎🏻♂	hombre haciendo pucheros tono de piel claro
 🙎🏼	persona haciendo pucheros tono de piel claro medio
-🙎🏼‍♀	mujer haciendo pucheros tono de piel claro medio
-🙎🏼‍♂	hombre haciendo pucheros tono de piel claro medio
+🙎🏼♀	mujer haciendo pucheros tono de piel claro medio
+🙎🏼♂	hombre haciendo pucheros tono de piel claro medio
 🙎🏽	persona haciendo pucheros tono de piel medio
-🙎🏽‍♀	mujer haciendo pucheros tono de piel medio
-🙎🏽‍♂	hombre haciendo pucheros tono de piel medio
+🙎🏽♀	mujer haciendo pucheros tono de piel medio
+🙎🏽♂	hombre haciendo pucheros tono de piel medio
 🙎🏾	persona haciendo pucheros tono de piel oscuro medio
-🙎🏾‍♀	mujer haciendo pucheros tono de piel oscuro medio
-🙎🏾‍♂	hombre haciendo pucheros tono de piel oscuro medio
+🙎🏾♀	mujer haciendo pucheros tono de piel oscuro medio
+🙎🏾♂	hombre haciendo pucheros tono de piel oscuro medio
 🙎🏿	persona haciendo pucheros tono de piel oscuro
-🙎🏿‍♀	mujer haciendo pucheros tono de piel oscuro
-🙎🏿‍♂	hombre haciendo pucheros tono de piel oscuro
+🙎🏿♀	mujer haciendo pucheros tono de piel oscuro
+🙎🏿♂	hombre haciendo pucheros tono de piel oscuro
 🙏	manos en oración
 🙏🏻	manos en oración tono de piel claro
 🙏🏼	manos en oración tono de piel claro medio
@@ -2784,23 +2784,23 @@ $textwords
 🚡	teleférico
 🚢	barco
 🚣	persona remando en un bote
-🚣‍♀	mujer remando en un bote
-🚣‍♂	hombre remando en un bote
+🚣♀	mujer remando en un bote
+🚣♂	hombre remando en un bote
 🚣🏻	persona remando en un bote tono de piel claro
-🚣🏻‍♀	mujer remando en un bote tono de piel claro
-🚣🏻‍♂	hombre remando en un bote tono de piel claro
+🚣🏻♀	mujer remando en un bote tono de piel claro
+🚣🏻♂	hombre remando en un bote tono de piel claro
 🚣🏼	persona remando en un bote tono de piel claro medio
-🚣🏼‍♀	mujer remando en un bote tono de piel claro medio
-🚣🏼‍♂	hombre remando en un bote tono de piel claro medio
+🚣🏼♀	mujer remando en un bote tono de piel claro medio
+🚣🏼♂	hombre remando en un bote tono de piel claro medio
 🚣🏽	persona remando en un bote tono de piel medio
-🚣🏽‍♀	mujer remando en un bote tono de piel medio
-🚣🏽‍♂	hombre remando en un bote tono de piel medio
+🚣🏽♀	mujer remando en un bote tono de piel medio
+🚣🏽♂	hombre remando en un bote tono de piel medio
 🚣🏾	persona remando en un bote tono de piel oscuro medio
-🚣🏾‍♀	mujer remando en un bote tono de piel oscuro medio
-🚣🏾‍♂	hombre remando en un bote tono de piel oscuro medio
+🚣🏾♀	mujer remando en un bote tono de piel oscuro medio
+🚣🏾♂	hombre remando en un bote tono de piel oscuro medio
 🚣🏿	persona remando en un bote tono de piel oscuro
-🚣🏿‍♀	mujer remando en un bote tono de piel oscuro
-🚣🏿‍♂	hombre remando en un bote tono de piel oscuro
+🚣🏿♀	mujer remando en un bote tono de piel oscuro
+🚣🏿♂	hombre remando en un bote tono de piel oscuro
 🚤	lancha motora
 🚥	semáforo horizontal
 🚦	semáforo
@@ -2818,77 +2818,77 @@ $textwords
 🚲	bicicleta
 🚳	bicicletas prohibidas
 🚴	persona en bicicleta
-🚴‍♀	mujer en bicicleta
-🚴‍♂	hombre en bicicleta
+🚴♀	mujer en bicicleta
+🚴♂	hombre en bicicleta
 🚴🏻	persona en bicicleta tono de piel claro
-🚴🏻‍♀	mujer en bicicleta tono de piel claro
-🚴🏻‍♂	hombre en bicicleta tono de piel claro
+🚴🏻♀	mujer en bicicleta tono de piel claro
+🚴🏻♂	hombre en bicicleta tono de piel claro
 🚴🏼	persona en bicicleta tono de piel claro medio
-🚴🏼‍♀	mujer en bicicleta tono de piel claro medio
-🚴🏼‍♂	hombre en bicicleta tono de piel claro medio
+🚴🏼♀	mujer en bicicleta tono de piel claro medio
+🚴🏼♂	hombre en bicicleta tono de piel claro medio
 🚴🏽	persona en bicicleta tono de piel medio
-🚴🏽‍♀	mujer en bicicleta tono de piel medio
-🚴🏽‍♂	hombre en bicicleta tono de piel medio
+🚴🏽♀	mujer en bicicleta tono de piel medio
+🚴🏽♂	hombre en bicicleta tono de piel medio
 🚴🏾	persona en bicicleta tono de piel oscuro medio
-🚴🏾‍♀	mujer en bicicleta tono de piel oscuro medio
-🚴🏾‍♂	hombre en bicicleta tono de piel oscuro medio
+🚴🏾♀	mujer en bicicleta tono de piel oscuro medio
+🚴🏾♂	hombre en bicicleta tono de piel oscuro medio
 🚴🏿	persona en bicicleta tono de piel oscuro
-🚴🏿‍♀	mujer en bicicleta tono de piel oscuro
-🚴🏿‍♂	hombre en bicicleta tono de piel oscuro
+🚴🏿♀	mujer en bicicleta tono de piel oscuro
+🚴🏿♂	hombre en bicicleta tono de piel oscuro
 🚵	persona en bicicleta de montaña
-🚵‍♀	mujer en bicicleta de montaña
-🚵‍♂	hombre en bicicleta de montaña
+🚵♀	mujer en bicicleta de montaña
+🚵♂	hombre en bicicleta de montaña
 🚵🏻	persona en bicicleta de montaña tono de piel claro
-🚵🏻‍♀	mujer en bicicleta de montaña tono de piel claro
-🚵🏻‍♂	hombre en bicicleta de montaña tono de piel claro
+🚵🏻♀	mujer en bicicleta de montaña tono de piel claro
+🚵🏻♂	hombre en bicicleta de montaña tono de piel claro
 🚵🏼	persona en bicicleta de montaña tono de piel claro medio
-🚵🏼‍♀	mujer en bicicleta de montaña tono de piel claro medio
-🚵🏼‍♂	hombre en bicicleta de montaña tono de piel claro medio
+🚵🏼♀	mujer en bicicleta de montaña tono de piel claro medio
+🚵🏼♂	hombre en bicicleta de montaña tono de piel claro medio
 🚵🏽	persona en bicicleta de montaña tono de piel medio
-🚵🏽‍♀	mujer en bicicleta de montaña tono de piel medio
-🚵🏽‍♂	hombre en bicicleta de montaña tono de piel medio
+🚵🏽♀	mujer en bicicleta de montaña tono de piel medio
+🚵🏽♂	hombre en bicicleta de montaña tono de piel medio
 🚵🏾	persona en bicicleta de montaña tono de piel oscuro medio
-🚵🏾‍♀	mujer en bicicleta de montaña tono de piel oscuro medio
-🚵🏾‍♂	hombre en bicicleta de montaña tono de piel oscuro medio
+🚵🏾♀	mujer en bicicleta de montaña tono de piel oscuro medio
+🚵🏾♂	hombre en bicicleta de montaña tono de piel oscuro medio
 🚵🏿	persona en bicicleta de montaña tono de piel oscuro
-🚵🏿‍♀	mujer en bicicleta de montaña tono de piel oscuro
-🚵🏿‍♂	hombre en bicicleta de montaña tono de piel oscuro
+🚵🏿♀	mujer en bicicleta de montaña tono de piel oscuro
+🚵🏿♂	hombre en bicicleta de montaña tono de piel oscuro
 🚶	persona caminando
-🚶‍➡	persona caminando hacia la derecha
-🚶‍♀	mujer caminando
-🚶‍♀‍➡	mujer caminando hacia la derecha
-🚶‍♂	hombre caminando
-🚶‍♂‍➡	hombre caminando hacia la derecha
+🚶➡	persona caminando hacia la derecha
+🚶♀	mujer caminando
+🚶♀➡	mujer caminando hacia la derecha
+🚶♂	hombre caminando
+🚶♂➡	hombre caminando hacia la derecha
 🚶🏻	persona caminando tono de piel claro
-🚶🏻‍➡	persona caminando tono de piel claro y hacia la derecha
-🚶🏻‍♀	mujer caminando tono de piel claro
-🚶🏻‍♀‍➡	mujer caminando tono de piel claro y hacia la derecha
-🚶🏻‍♂	hombre caminando tono de piel claro
-🚶🏻‍♂‍➡	hombre caminando tono de piel claro y hacia la derecha
+🚶🏻➡	persona caminando tono de piel claro y hacia la derecha
+🚶🏻♀	mujer caminando tono de piel claro
+🚶🏻♀➡	mujer caminando tono de piel claro y hacia la derecha
+🚶🏻♂	hombre caminando tono de piel claro
+🚶🏻♂➡	hombre caminando tono de piel claro y hacia la derecha
 🚶🏼	persona caminando tono de piel claro medio
-🚶🏼‍➡	persona caminando tono de piel claro medio y hacia la derecha
-🚶🏼‍♀	mujer caminando tono de piel claro medio
-🚶🏼‍♀‍➡	mujer caminando tono de piel claro medio y hacia la derecha
-🚶🏼‍♂	hombre caminando tono de piel claro medio
-🚶🏼‍♂‍➡	hombre caminando tono de piel claro medio y hacia la derecha
+🚶🏼➡	persona caminando tono de piel claro medio y hacia la derecha
+🚶🏼♀	mujer caminando tono de piel claro medio
+🚶🏼♀➡	mujer caminando tono de piel claro medio y hacia la derecha
+🚶🏼♂	hombre caminando tono de piel claro medio
+🚶🏼♂➡	hombre caminando tono de piel claro medio y hacia la derecha
 🚶🏽	persona caminando tono de piel medio
-🚶🏽‍➡	persona caminando tono de piel medio y hacia la derecha
-🚶🏽‍♀	mujer caminando tono de piel medio
-🚶🏽‍♀‍➡	mujer caminando tono de piel medio y hacia la derecha
-🚶🏽‍♂	hombre caminando tono de piel medio
-🚶🏽‍♂‍➡	hombre caminando tono de piel medio y hacia la derecha
+🚶🏽➡	persona caminando tono de piel medio y hacia la derecha
+🚶🏽♀	mujer caminando tono de piel medio
+🚶🏽♀➡	mujer caminando tono de piel medio y hacia la derecha
+🚶🏽♂	hombre caminando tono de piel medio
+🚶🏽♂➡	hombre caminando tono de piel medio y hacia la derecha
 🚶🏾	persona caminando tono de piel oscuro medio
-🚶🏾‍➡	persona caminando tono de piel oscuro medio y hacia la derecha
-🚶🏾‍♀	mujer caminando tono de piel oscuro medio
-🚶🏾‍♀‍➡	mujer caminando tono de piel oscuro medio y hacia la derecha
-🚶🏾‍♂	hombre caminando tono de piel oscuro medio
-🚶🏾‍♂‍➡	hombre caminando tono de piel oscuro medio y hacia la derecha
+🚶🏾➡	persona caminando tono de piel oscuro medio y hacia la derecha
+🚶🏾♀	mujer caminando tono de piel oscuro medio
+🚶🏾♀➡	mujer caminando tono de piel oscuro medio y hacia la derecha
+🚶🏾♂	hombre caminando tono de piel oscuro medio
+🚶🏾♂➡	hombre caminando tono de piel oscuro medio y hacia la derecha
 🚶🏿	persona caminando tono de piel oscuro
-🚶🏿‍➡	persona caminando tono de piel oscuro y hacia la derecha
-🚶🏿‍♀	mujer caminando tono de piel oscuro
-🚶🏿‍♀‍➡	mujer caminando tono de piel oscuro y hacia la derecha
-🚶🏿‍♂	hombre caminando tono de piel oscuro
-🚶🏿‍♂‍➡	hombre caminando tono de piel oscuro y hacia la derecha
+🚶🏿➡	persona caminando tono de piel oscuro y hacia la derecha
+🚶🏿♀	mujer caminando tono de piel oscuro
+🚶🏿♀➡	mujer caminando tono de piel oscuro y hacia la derecha
+🚶🏿♂	hombre caminando tono de piel oscuro
+🚶🏿♂➡	hombre caminando tono de piel oscuro y hacia la derecha
 🚷	prohibido el paso de peatones
 🚸	niños cruzando
 🚹	aseo para hombres
@@ -3041,23 +3041,23 @@ $textwords
 🤤	cara babeando
 🤥	cara de mentiroso
 🤦	persona con la mano en la frente
-🤦‍♀	mujer con la mano en la frente
-🤦‍♂	hombre con la mano en la frente
+🤦♀	mujer con la mano en la frente
+🤦♂	hombre con la mano en la frente
 🤦🏻	persona con la mano en la frente tono de piel claro
-🤦🏻‍♀	mujer con la mano en la frente tono de piel claro
-🤦🏻‍♂	hombre con la mano en la frente tono de piel claro
+🤦🏻♀	mujer con la mano en la frente tono de piel claro
+🤦🏻♂	hombre con la mano en la frente tono de piel claro
 🤦🏼	persona con la mano en la frente tono de piel claro medio
-🤦🏼‍♀	mujer con la mano en la frente tono de piel claro medio
-🤦🏼‍♂	hombre con la mano en la frente tono de piel claro medio
+🤦🏼♀	mujer con la mano en la frente tono de piel claro medio
+🤦🏼♂	hombre con la mano en la frente tono de piel claro medio
 🤦🏽	persona con la mano en la frente tono de piel medio
-🤦🏽‍♀	mujer con la mano en la frente tono de piel medio
-🤦🏽‍♂	hombre con la mano en la frente tono de piel medio
+🤦🏽♀	mujer con la mano en la frente tono de piel medio
+🤦🏽♂	hombre con la mano en la frente tono de piel medio
 🤦🏾	persona con la mano en la frente tono de piel oscuro medio
-🤦🏾‍♀	mujer con la mano en la frente tono de piel oscuro medio
-🤦🏾‍♂	hombre con la mano en la frente tono de piel oscuro medio
+🤦🏾♀	mujer con la mano en la frente tono de piel oscuro medio
+🤦🏾♂	hombre con la mano en la frente tono de piel oscuro medio
 🤦🏿	persona con la mano en la frente tono de piel oscuro
-🤦🏿‍♀	mujer con la mano en la frente tono de piel oscuro
-🤦🏿‍♂	hombre con la mano en la frente tono de piel oscuro
+🤦🏿♀	mujer con la mano en la frente tono de piel oscuro
+🤦🏿♂	hombre con la mano en la frente tono de piel oscuro
 🤧	cara estornudando
 🤨	cara con ceja alzada
 🤩	cara sonriendo con estrellas
@@ -3098,23 +3098,23 @@ $textwords
 🤴🏾	príncipe tono de piel oscuro medio
 🤴🏿	príncipe tono de piel oscuro
 🤵	persona con esmoquin
-🤵‍♀	mujer con esmoquin
-🤵‍♂	hombre con esmoquin
+🤵♀	mujer con esmoquin
+🤵♂	hombre con esmoquin
 🤵🏻	persona con esmoquin tono de piel claro
-🤵🏻‍♀	mujer con esmoquin tono de piel claro
-🤵🏻‍♂	hombre con esmoquin tono de piel claro
+🤵🏻♀	mujer con esmoquin tono de piel claro
+🤵🏻♂	hombre con esmoquin tono de piel claro
 🤵🏼	persona con esmoquin tono de piel claro medio
-🤵🏼‍♀	mujer con esmoquin tono de piel claro medio
-🤵🏼‍♂	hombre con esmoquin tono de piel claro medio
+🤵🏼♀	mujer con esmoquin tono de piel claro medio
+🤵🏼♂	hombre con esmoquin tono de piel claro medio
 🤵🏽	persona con esmoquin tono de piel medio
-🤵🏽‍♀	mujer con esmoquin tono de piel medio
-🤵🏽‍♂	hombre con esmoquin tono de piel medio
+🤵🏽♀	mujer con esmoquin tono de piel medio
+🤵🏽♂	hombre con esmoquin tono de piel medio
 🤵🏾	persona con esmoquin tono de piel oscuro medio
-🤵🏾‍♀	mujer con esmoquin tono de piel oscuro medio
-🤵🏾‍♂	hombre con esmoquin tono de piel oscuro medio
+🤵🏾♀	mujer con esmoquin tono de piel oscuro medio
+🤵🏾♂	hombre con esmoquin tono de piel oscuro medio
 🤵🏿	persona con esmoquin tono de piel oscuro
-🤵🏿‍♀	mujer con esmoquin tono de piel oscuro
-🤵🏿‍♂	hombre con esmoquin tono de piel oscuro
+🤵🏿♀	mujer con esmoquin tono de piel oscuro
+🤵🏿♂	hombre con esmoquin tono de piel oscuro
 🤶	Mamá Noel
 🤶🏻	Mamá Noel tono de piel claro
 🤶🏼	Mamá Noel tono de piel claro medio
@@ -3122,114 +3122,114 @@ $textwords
 🤶🏾	Mamá Noel tono de piel oscuro medio
 🤶🏿	Mamá Noel tono de piel oscuro
 🤷	persona encogida de hombros
-🤷‍♀	mujer encogida de hombros
-🤷‍♂	hombre encogido de hombros
+🤷♀	mujer encogida de hombros
+🤷♂	hombre encogido de hombros
 🤷🏻	persona encogida de hombros tono de piel claro
-🤷🏻‍♀	mujer encogida de hombros tono de piel claro
-🤷🏻‍♂	hombre encogido de hombros tono de piel claro
+🤷🏻♀	mujer encogida de hombros tono de piel claro
+🤷🏻♂	hombre encogido de hombros tono de piel claro
 🤷🏼	persona encogida de hombros tono de piel claro medio
-🤷🏼‍♀	mujer encogida de hombros tono de piel claro medio
-🤷🏼‍♂	hombre encogido de hombros tono de piel claro medio
+🤷🏼♀	mujer encogida de hombros tono de piel claro medio
+🤷🏼♂	hombre encogido de hombros tono de piel claro medio
 🤷🏽	persona encogida de hombros tono de piel medio
-🤷🏽‍♀	mujer encogida de hombros tono de piel medio
-🤷🏽‍♂	hombre encogido de hombros tono de piel medio
+🤷🏽♀	mujer encogida de hombros tono de piel medio
+🤷🏽♂	hombre encogido de hombros tono de piel medio
 🤷🏾	persona encogida de hombros tono de piel oscuro medio
-🤷🏾‍♀	mujer encogida de hombros tono de piel oscuro medio
-🤷🏾‍♂	hombre encogido de hombros tono de piel oscuro medio
+🤷🏾♀	mujer encogida de hombros tono de piel oscuro medio
+🤷🏾♂	hombre encogido de hombros tono de piel oscuro medio
 🤷🏿	persona encogida de hombros tono de piel oscuro
-🤷🏿‍♀	mujer encogida de hombros tono de piel oscuro
-🤷🏿‍♂	hombre encogido de hombros tono de piel oscuro
+🤷🏿♀	mujer encogida de hombros tono de piel oscuro
+🤷🏿♂	hombre encogido de hombros tono de piel oscuro
 🤸	persona haciendo voltereta lateral
-🤸‍♀	mujer dando una voltereta lateral
-🤸‍♂	hombre dando una voltereta lateral
+🤸♀	mujer dando una voltereta lateral
+🤸♂	hombre dando una voltereta lateral
 🤸🏻	persona haciendo voltereta lateral tono de piel claro
-🤸🏻‍♀	mujer dando una voltereta lateral tono de piel claro
-🤸🏻‍♂	hombre dando una voltereta lateral tono de piel claro
+🤸🏻♀	mujer dando una voltereta lateral tono de piel claro
+🤸🏻♂	hombre dando una voltereta lateral tono de piel claro
 🤸🏼	persona haciendo voltereta lateral tono de piel claro medio
-🤸🏼‍♀	mujer dando una voltereta lateral tono de piel claro medio
-🤸🏼‍♂	hombre dando una voltereta lateral tono de piel claro medio
+🤸🏼♀	mujer dando una voltereta lateral tono de piel claro medio
+🤸🏼♂	hombre dando una voltereta lateral tono de piel claro medio
 🤸🏽	persona haciendo voltereta lateral tono de piel medio
-🤸🏽‍♀	mujer dando una voltereta lateral tono de piel medio
-🤸🏽‍♂	hombre dando una voltereta lateral tono de piel medio
+🤸🏽♀	mujer dando una voltereta lateral tono de piel medio
+🤸🏽♂	hombre dando una voltereta lateral tono de piel medio
 🤸🏾	persona haciendo voltereta lateral tono de piel oscuro medio
-🤸🏾‍♀	mujer dando una voltereta lateral tono de piel oscuro medio
-🤸🏾‍♂	hombre dando una voltereta lateral tono de piel oscuro medio
+🤸🏾♀	mujer dando una voltereta lateral tono de piel oscuro medio
+🤸🏾♂	hombre dando una voltereta lateral tono de piel oscuro medio
 🤸🏿	persona haciendo voltereta lateral tono de piel oscuro
-🤸🏿‍♀	mujer dando una voltereta lateral tono de piel oscuro
-🤸🏿‍♂	hombre dando una voltereta lateral tono de piel oscuro
+🤸🏿♀	mujer dando una voltereta lateral tono de piel oscuro
+🤸🏿♂	hombre dando una voltereta lateral tono de piel oscuro
 🤹	persona haciendo malabares
-🤹‍♀	mujer haciendo malabares
-🤹‍♂	hombre haciendo malabares
+🤹♀	mujer haciendo malabares
+🤹♂	hombre haciendo malabares
 🤹🏻	persona haciendo malabares tono de piel claro
-🤹🏻‍♀	mujer haciendo malabares tono de piel claro
-🤹🏻‍♂	hombre haciendo malabares tono de piel claro
+🤹🏻♀	mujer haciendo malabares tono de piel claro
+🤹🏻♂	hombre haciendo malabares tono de piel claro
 🤹🏼	persona haciendo malabares tono de piel claro medio
-🤹🏼‍♀	mujer haciendo malabares tono de piel claro medio
-🤹🏼‍♂	hombre haciendo malabares tono de piel claro medio
+🤹🏼♀	mujer haciendo malabares tono de piel claro medio
+🤹🏼♂	hombre haciendo malabares tono de piel claro medio
 🤹🏽	persona haciendo malabares tono de piel medio
-🤹🏽‍♀	mujer haciendo malabares tono de piel medio
-🤹🏽‍♂	hombre haciendo malabares tono de piel medio
+🤹🏽♀	mujer haciendo malabares tono de piel medio
+🤹🏽♂	hombre haciendo malabares tono de piel medio
 🤹🏾	persona haciendo malabares tono de piel oscuro medio
-🤹🏾‍♀	mujer haciendo malabares tono de piel oscuro medio
-🤹🏾‍♂	hombre haciendo malabares tono de piel oscuro medio
+🤹🏾♀	mujer haciendo malabares tono de piel oscuro medio
+🤹🏾♂	hombre haciendo malabares tono de piel oscuro medio
 🤹🏿	persona haciendo malabares tono de piel oscuro
-🤹🏿‍♀	mujer haciendo malabares tono de piel oscuro
-🤹🏿‍♂	hombre haciendo malabares tono de piel oscuro
+🤹🏿♀	mujer haciendo malabares tono de piel oscuro
+🤹🏿♂	hombre haciendo malabares tono de piel oscuro
 🤺	persona haciendo esgrima
 🤼	personas luchando
-🤼‍♀	mujeres luchando
-🤼‍♂	hombres luchando
+🤼♀	mujeres luchando
+🤼♂	hombres luchando
 🤼🏻	personas luchando tono de piel claro
-🤼🏻‍♀	mujeres luchando tono de piel claro
-🤼🏻‍♂	hombres luchando tono de piel claro
+🤼🏻♀	mujeres luchando tono de piel claro
+🤼🏻♂	hombres luchando tono de piel claro
 🤼🏼	personas luchando tono de piel claro medio
-🤼🏼‍♀	mujeres luchando tono de piel claro medio
-🤼🏼‍♂	hombres luchando tono de piel claro medio
+🤼🏼♀	mujeres luchando tono de piel claro medio
+🤼🏼♂	hombres luchando tono de piel claro medio
 🤼🏽	personas luchando tono de piel medio
-🤼🏽‍♀	mujeres luchando tono de piel medio
-🤼🏽‍♂	hombres luchando tono de piel medio
+🤼🏽♀	mujeres luchando tono de piel medio
+🤼🏽♂	hombres luchando tono de piel medio
 🤼🏾	personas luchando tono de piel oscuro medio
-🤼🏾‍♀	mujeres luchando tono de piel oscuro medio
-🤼🏾‍♂	hombres luchando tono de piel oscuro medio
+🤼🏾♀	mujeres luchando tono de piel oscuro medio
+🤼🏾♂	hombres luchando tono de piel oscuro medio
 🤼🏿	personas luchando tono de piel oscuro
-🤼🏿‍♀	mujeres luchando tono de piel oscuro
-🤼🏿‍♂	hombres luchando tono de piel oscuro
+🤼🏿♀	mujeres luchando tono de piel oscuro
+🤼🏿♂	hombres luchando tono de piel oscuro
 🤽	persona jugando al waterpolo
-🤽‍♀	mujer jugando al waterpolo
-🤽‍♂	hombre jugando al waterpolo
+🤽♀	mujer jugando al waterpolo
+🤽♂	hombre jugando al waterpolo
 🤽🏻	persona jugando al waterpolo tono de piel claro
-🤽🏻‍♀	mujer jugando al waterpolo tono de piel claro
-🤽🏻‍♂	hombre jugando al waterpolo tono de piel claro
+🤽🏻♀	mujer jugando al waterpolo tono de piel claro
+🤽🏻♂	hombre jugando al waterpolo tono de piel claro
 🤽🏼	persona jugando al waterpolo tono de piel claro medio
-🤽🏼‍♀	mujer jugando al waterpolo tono de piel claro medio
-🤽🏼‍♂	hombre jugando al waterpolo tono de piel claro medio
+🤽🏼♀	mujer jugando al waterpolo tono de piel claro medio
+🤽🏼♂	hombre jugando al waterpolo tono de piel claro medio
 🤽🏽	persona jugando al waterpolo tono de piel medio
-🤽🏽‍♀	mujer jugando al waterpolo tono de piel medio
-🤽🏽‍♂	hombre jugando al waterpolo tono de piel medio
+🤽🏽♀	mujer jugando al waterpolo tono de piel medio
+🤽🏽♂	hombre jugando al waterpolo tono de piel medio
 🤽🏾	persona jugando al waterpolo tono de piel oscuro medio
-🤽🏾‍♀	mujer jugando al waterpolo tono de piel oscuro medio
-🤽🏾‍♂	hombre jugando al waterpolo tono de piel oscuro medio
+🤽🏾♀	mujer jugando al waterpolo tono de piel oscuro medio
+🤽🏾♂	hombre jugando al waterpolo tono de piel oscuro medio
 🤽🏿	persona jugando al waterpolo tono de piel oscuro
-🤽🏿‍♀	mujer jugando al waterpolo tono de piel oscuro
-🤽🏿‍♂	hombre jugando al waterpolo tono de piel oscuro
+🤽🏿♀	mujer jugando al waterpolo tono de piel oscuro
+🤽🏿♂	hombre jugando al waterpolo tono de piel oscuro
 🤾	persona jugando al balonmano
-🤾‍♀	mujer jugando al balonmano
-🤾‍♂	hombre jugando al balonmano
+🤾♀	mujer jugando al balonmano
+🤾♂	hombre jugando al balonmano
 🤾🏻	persona jugando al balonmano tono de piel claro
-🤾🏻‍♀	mujer jugando al balonmano tono de piel claro
-🤾🏻‍♂	hombre jugando al balonmano tono de piel claro
+🤾🏻♀	mujer jugando al balonmano tono de piel claro
+🤾🏻♂	hombre jugando al balonmano tono de piel claro
 🤾🏼	persona jugando al balonmano tono de piel claro medio
-🤾🏼‍♀	mujer jugando al balonmano tono de piel claro medio
-🤾🏼‍♂	hombre jugando al balonmano tono de piel claro medio
+🤾🏼♀	mujer jugando al balonmano tono de piel claro medio
+🤾🏼♂	hombre jugando al balonmano tono de piel claro medio
 🤾🏽	persona jugando al balonmano tono de piel medio
-🤾🏽‍♀	mujer jugando al balonmano tono de piel medio
-🤾🏽‍♂	hombre jugando al balonmano tono de piel medio
+🤾🏽♀	mujer jugando al balonmano tono de piel medio
+🤾🏽♂	hombre jugando al balonmano tono de piel medio
 🤾🏾	persona jugando al balonmano tono de piel oscuro medio
-🤾🏾‍♀	mujer jugando al balonmano tono de piel oscuro medio
-🤾🏾‍♂	hombre jugando al balonmano tono de piel oscuro medio
+🤾🏾♀	mujer jugando al balonmano tono de piel oscuro medio
+🤾🏾♂	hombre jugando al balonmano tono de piel oscuro medio
 🤾🏿	persona jugando al balonmano tono de piel oscuro
-🤾🏿‍♀	mujer jugando al balonmano tono de piel oscuro
-🤾🏿‍♂	hombre jugando al balonmano tono de piel oscuro
+🤾🏿♀	mujer jugando al balonmano tono de piel oscuro
+🤾🏿♂	hombre jugando al balonmano tono de piel oscuro
 🤿	máscara de buceo
 🥀	flor marchita
 🥁	tambor
@@ -3366,41 +3366,41 @@ $textwords
 🦶🏿	pie tono de piel oscuro
 🦷	diente
 🦸	personaje de superhéroe
-🦸‍♀	superheroína
-🦸‍♂	superhéroe
+🦸♀	superheroína
+🦸♂	superhéroe
 🦸🏻	personaje de superhéroe tono de piel claro
-🦸🏻‍♀	superheroína tono de piel claro
-🦸🏻‍♂	superhéroe tono de piel claro
+🦸🏻♀	superheroína tono de piel claro
+🦸🏻♂	superhéroe tono de piel claro
 🦸🏼	personaje de superhéroe tono de piel claro medio
-🦸🏼‍♀	superheroína tono de piel claro medio
-🦸🏼‍♂	superhéroe tono de piel claro medio
+🦸🏼♀	superheroína tono de piel claro medio
+🦸🏼♂	superhéroe tono de piel claro medio
 🦸🏽	personaje de superhéroe tono de piel medio
-🦸🏽‍♀	superheroína tono de piel medio
-🦸🏽‍♂	superhéroe tono de piel medio
+🦸🏽♀	superheroína tono de piel medio
+🦸🏽♂	superhéroe tono de piel medio
 🦸🏾	personaje de superhéroe tono de piel oscuro medio
-🦸🏾‍♀	superheroína tono de piel oscuro medio
-🦸🏾‍♂	superhéroe tono de piel oscuro medio
+🦸🏾♀	superheroína tono de piel oscuro medio
+🦸🏾♂	superhéroe tono de piel oscuro medio
 🦸🏿	personaje de superhéroe tono de piel oscuro
-🦸🏿‍♀	superheroína tono de piel oscuro
-🦸🏿‍♂	superhéroe tono de piel oscuro
+🦸🏿♀	superheroína tono de piel oscuro
+🦸🏿♂	superhéroe tono de piel oscuro
 🦹	personaje de supervillano
-🦹‍♀	supervillana
-🦹‍♂	supervillano
+🦹♀	supervillana
+🦹♂	supervillano
 🦹🏻	personaje de supervillano tono de piel claro
-🦹🏻‍♀	supervillana tono de piel claro
-🦹🏻‍♂	supervillano tono de piel claro
+🦹🏻♀	supervillana tono de piel claro
+🦹🏻♂	supervillano tono de piel claro
 🦹🏼	personaje de supervillano tono de piel claro medio
-🦹🏼‍♀	supervillana tono de piel claro medio
-🦹🏼‍♂	supervillano tono de piel claro medio
+🦹🏼♀	supervillana tono de piel claro medio
+🦹🏼♂	supervillano tono de piel claro medio
 🦹🏽	personaje de supervillano tono de piel medio
-🦹🏽‍♀	supervillana tono de piel medio
-🦹🏽‍♂	supervillano tono de piel medio
+🦹🏽♀	supervillana tono de piel medio
+🦹🏽♂	supervillano tono de piel medio
 🦹🏾	personaje de supervillano tono de piel oscuro medio
-🦹🏾‍♀	supervillana tono de piel oscuro medio
-🦹🏾‍♂	supervillano tono de piel oscuro medio
+🦹🏾♀	supervillana tono de piel oscuro medio
+🦹🏾♂	supervillano tono de piel oscuro medio
 🦹🏿	personaje de supervillano tono de piel oscuro
-🦹🏿‍♀	supervillana tono de piel oscuro
-🦹🏿‍♂	supervillano tono de piel oscuro
+🦹🏿♀	supervillana tono de piel oscuro
+🦹🏿♂	supervillano tono de piel oscuro
 🦺	chaleco de seguridad
 🦻	oreja con audífono
 🦻🏻	oreja con audífono tono de piel claro
@@ -3426,368 +3426,368 @@ $textwords
 🧋	té de burbujas
 🧌	trol
 🧍	persona de pie
-🧍‍♀	mujer de pie
-🧍‍♂	hombre de pie
+🧍♀	mujer de pie
+🧍♂	hombre de pie
 🧍🏻	persona de pie tono de piel claro
-🧍🏻‍♀	mujer de pie tono de piel claro
-🧍🏻‍♂	hombre de pie tono de piel claro
+🧍🏻♀	mujer de pie tono de piel claro
+🧍🏻♂	hombre de pie tono de piel claro
 🧍🏼	persona de pie tono de piel claro medio
-🧍🏼‍♀	mujer de pie tono de piel claro medio
-🧍🏼‍♂	hombre de pie tono de piel claro medio
+🧍🏼♀	mujer de pie tono de piel claro medio
+🧍🏼♂	hombre de pie tono de piel claro medio
 🧍🏽	persona de pie tono de piel medio
-🧍🏽‍♀	mujer de pie tono de piel medio
-🧍🏽‍♂	hombre de pie tono de piel medio
+🧍🏽♀	mujer de pie tono de piel medio
+🧍🏽♂	hombre de pie tono de piel medio
 🧍🏾	persona de pie tono de piel oscuro medio
-🧍🏾‍♀	mujer de pie tono de piel oscuro medio
-🧍🏾‍♂	hombre de pie tono de piel oscuro medio
+🧍🏾♀	mujer de pie tono de piel oscuro medio
+🧍🏾♂	hombre de pie tono de piel oscuro medio
 🧍🏿	persona de pie tono de piel oscuro
-🧍🏿‍♀	mujer de pie tono de piel oscuro
-🧍🏿‍♂	hombre de pie tono de piel oscuro
+🧍🏿♀	mujer de pie tono de piel oscuro
+🧍🏿♂	hombre de pie tono de piel oscuro
 🧎	persona de rodillas
-🧎‍➡	persona de rodillas hacia la derecha
-🧎‍♀	mujer de rodillas
-🧎‍♀‍➡	mujer de rodillas hacia la derecha
-🧎‍♂	hombre de rodillas
-🧎‍♂‍➡	hombre de rodillas hacia la derecha
+🧎➡	persona de rodillas hacia la derecha
+🧎♀	mujer de rodillas
+🧎♀➡	mujer de rodillas hacia la derecha
+🧎♂	hombre de rodillas
+🧎♂➡	hombre de rodillas hacia la derecha
 🧎🏻	persona de rodillas tono de piel claro
-🧎🏻‍➡	persona de rodillas tono de piel claro y hacia la derecha
-🧎🏻‍♀	mujer de rodillas tono de piel claro
-🧎🏻‍♀‍➡	mujer de rodillas tono de piel claro y hacia la derecha
-🧎🏻‍♂	hombre de rodillas tono de piel claro
-🧎🏻‍♂‍➡	hombre de rodillas tono de piel claro y hacia la derecha
+🧎🏻➡	persona de rodillas tono de piel claro y hacia la derecha
+🧎🏻♀	mujer de rodillas tono de piel claro
+🧎🏻♀➡	mujer de rodillas tono de piel claro y hacia la derecha
+🧎🏻♂	hombre de rodillas tono de piel claro
+🧎🏻♂➡	hombre de rodillas tono de piel claro y hacia la derecha
 🧎🏼	persona de rodillas tono de piel claro medio
-🧎🏼‍➡	persona de rodillas tono de piel claro medio y hacia la derecha
-🧎🏼‍♀	mujer de rodillas tono de piel claro medio
-🧎🏼‍♀‍➡	mujer de rodillas tono de piel claro medio y hacia la derecha
-🧎🏼‍♂	hombre de rodillas tono de piel claro medio
-🧎🏼‍♂‍➡	hombre de rodillas tono de piel claro medio y hacia la derecha
+🧎🏼➡	persona de rodillas tono de piel claro medio y hacia la derecha
+🧎🏼♀	mujer de rodillas tono de piel claro medio
+🧎🏼♀➡	mujer de rodillas tono de piel claro medio y hacia la derecha
+🧎🏼♂	hombre de rodillas tono de piel claro medio
+🧎🏼♂➡	hombre de rodillas tono de piel claro medio y hacia la derecha
 🧎🏽	persona de rodillas tono de piel medio
-🧎🏽‍➡	persona de rodillas tono de piel medio y hacia la derecha
-🧎🏽‍♀	mujer de rodillas tono de piel medio
-🧎🏽‍♀‍➡	mujer de rodillas tono de piel medio y hacia la derecha
-🧎🏽‍♂	hombre de rodillas tono de piel medio
-🧎🏽‍♂‍➡	hombre de rodillas tono de piel medio y hacia la derecha
+🧎🏽➡	persona de rodillas tono de piel medio y hacia la derecha
+🧎🏽♀	mujer de rodillas tono de piel medio
+🧎🏽♀➡	mujer de rodillas tono de piel medio y hacia la derecha
+🧎🏽♂	hombre de rodillas tono de piel medio
+🧎🏽♂➡	hombre de rodillas tono de piel medio y hacia la derecha
 🧎🏾	persona de rodillas tono de piel oscuro medio
-🧎🏾‍➡	persona de rodillas tono de piel oscuro medio y hacia la derecha
-🧎🏾‍♀	mujer de rodillas tono de piel oscuro medio
-🧎🏾‍♀‍➡	mujer de rodillas tono de piel oscuro medio y hacia la derecha
-🧎🏾‍♂	hombre de rodillas tono de piel oscuro medio
-🧎🏾‍♂‍➡	hombre de rodillas tono de piel oscuro medio y hacia la derecha
+🧎🏾➡	persona de rodillas tono de piel oscuro medio y hacia la derecha
+🧎🏾♀	mujer de rodillas tono de piel oscuro medio
+🧎🏾♀➡	mujer de rodillas tono de piel oscuro medio y hacia la derecha
+🧎🏾♂	hombre de rodillas tono de piel oscuro medio
+🧎🏾♂➡	hombre de rodillas tono de piel oscuro medio y hacia la derecha
 🧎🏿	persona de rodillas tono de piel oscuro
-🧎🏿‍➡	persona de rodillas tono de piel oscuro y hacia la derecha
-🧎🏿‍♀	mujer de rodillas tono de piel oscuro
-🧎🏿‍♀‍➡	mujer de rodillas tono de piel oscuro y hacia la derecha
-🧎🏿‍♂	hombre de rodillas tono de piel oscuro
-🧎🏿‍♂‍➡	hombre de rodillas tono de piel oscuro y hacia la derecha
+🧎🏿➡	persona de rodillas tono de piel oscuro y hacia la derecha
+🧎🏿♀	mujer de rodillas tono de piel oscuro
+🧎🏿♀➡	mujer de rodillas tono de piel oscuro y hacia la derecha
+🧎🏿♂	hombre de rodillas tono de piel oscuro
+🧎🏿♂➡	hombre de rodillas tono de piel oscuro y hacia la derecha
 🧏	persona sorda
-🧏‍♀	mujer sorda
-🧏‍♂	hombre sordo
+🧏♀	mujer sorda
+🧏♂	hombre sordo
 🧏🏻	persona sorda tono de piel claro
-🧏🏻‍♀	mujer sorda tono de piel claro
-🧏🏻‍♂	hombre sordo tono de piel claro
+🧏🏻♀	mujer sorda tono de piel claro
+🧏🏻♂	hombre sordo tono de piel claro
 🧏🏼	persona sorda tono de piel claro medio
-🧏🏼‍♀	mujer sorda tono de piel claro medio
-🧏🏼‍♂	hombre sordo tono de piel claro medio
+🧏🏼♀	mujer sorda tono de piel claro medio
+🧏🏼♂	hombre sordo tono de piel claro medio
 🧏🏽	persona sorda tono de piel medio
-🧏🏽‍♀	mujer sorda tono de piel medio
-🧏🏽‍♂	hombre sordo tono de piel medio
+🧏🏽♀	mujer sorda tono de piel medio
+🧏🏽♂	hombre sordo tono de piel medio
 🧏🏾	persona sorda tono de piel oscuro medio
-🧏🏾‍♀	mujer sorda tono de piel oscuro medio
-🧏🏾‍♂	hombre sordo tono de piel oscuro medio
+🧏🏾♀	mujer sorda tono de piel oscuro medio
+🧏🏾♂	hombre sordo tono de piel oscuro medio
 🧏🏿	persona sorda tono de piel oscuro
-🧏🏿‍♀	mujer sorda tono de piel oscuro
-🧏🏿‍♂	hombre sordo tono de piel oscuro
+🧏🏿♀	mujer sorda tono de piel oscuro
+🧏🏿♂	hombre sordo tono de piel oscuro
 🧐	cara con monóculo
 🧑	persona adulta
-🧑‍✈	piloto
-🧑‍⚕	profesional sanitario
-🧑‍⚖	fiscal
-🧑‍🌾	profesional de la agricultura
-🧑‍🍳	chef
-🧑‍🍼	persona alimentando a bebé
-🧑‍🎄	Noel
-🧑‍🎓	estudiante
-🧑‍🎤	cantante
-🧑‍🎨	artista
-🧑‍🏫	docente
-🧑‍🏭	profesional industrial
+🧑✈	piloto
+🧑⚕	profesional sanitario
+🧑⚖	fiscal
+🧑🌾	profesional de la agricultura
+🧑🍳	chef
+🧑🍼	persona alimentando a bebé
+🧑🎄	Noel
+🧑🎓	estudiante
+🧑🎤	cantante
+🧑🎨	artista
+🧑🏫	docente
+🧑🏭	profesional industrial
 🧑🏻	persona adulta tono de piel claro
-🧑🏻‍✈	piloto tono de piel claro
-🧑🏻‍❤‍💋‍🧑🏼	beso persona adulta persona adulta tono de piel claro tono de piel claro medio
-🧑🏻‍❤‍💋‍🧑🏽	beso persona adulta persona adulta tono de piel claro tono de piel medio
-🧑🏻‍❤‍💋‍🧑🏾	beso persona adulta persona adulta tono de piel claro tono de piel oscuro medio
-🧑🏻‍❤‍💋‍🧑🏿	beso persona adulta persona adulta tono de piel claro tono de piel oscuro
-🧑🏻‍❤‍🧑🏼	pareja enamorada persona adulta persona adulta tono de piel claro tono de piel claro medio
-🧑🏻‍❤‍🧑🏽	pareja enamorada persona adulta persona adulta tono de piel claro tono de piel medio
-🧑🏻‍❤‍🧑🏾	pareja enamorada persona adulta persona adulta tono de piel claro tono de piel oscuro medio
-🧑🏻‍❤‍🧑🏿	pareja enamorada persona adulta persona adulta tono de piel claro tono de piel oscuro
-🧑🏻‍⚕	profesional sanitario tono de piel claro
-🧑🏻‍⚖	fiscal tono de piel claro
-🧑🏻‍🌾	profesional de la agricultura tono de piel claro
-🧑🏻‍🍳	chef tono de piel claro
-🧑🏻‍🍼	persona alimentando a bebé tono de piel claro
-🧑🏻‍🎄	Noel tono de piel claro
-🧑🏻‍🎓	estudiante tono de piel claro
-🧑🏻‍🎤	cantante tono de piel claro
-🧑🏻‍🎨	artista tono de piel claro
-🧑🏻‍🏫	docente tono de piel claro
-🧑🏻‍🏭	profesional industrial tono de piel claro
-🧑🏻‍🐰‍🧑🏼	personas con orejas de conejo tono de piel claro y tono de piel claro medio
-🧑🏻‍🐰‍🧑🏽	personas con orejas de conejo tono de piel claro y tono de piel medio
-🧑🏻‍🐰‍🧑🏾	personas con orejas de conejo tono de piel claro y tono de piel oscuro medio
-🧑🏻‍🐰‍🧑🏿	personas con orejas de conejo tono de piel claro y tono de piel oscuro
-🧑🏻‍💻	profesional de la tecnología tono de piel claro
-🧑🏻‍💼	oficinista tono de piel claro
-🧑🏻‍🔧	profesional de la mecánica tono de piel claro
-🧑🏻‍🔬	profesional de la ciencia tono de piel claro
-🧑🏻‍🚀	astronauta tono de piel claro
-🧑🏻‍🚒	bombero tono de piel claro
-🧑🏻‍🤝‍🧑🏻	dos personas de la mano tono de piel claro
-🧑🏻‍🤝‍🧑🏼	dos personas de la mano tono de piel claro y tono de piel claro medio
-🧑🏻‍🤝‍🧑🏽	dos personas de la mano tono de piel claro y tono de piel medio
-🧑🏻‍🤝‍🧑🏾	dos personas de la mano tono de piel claro y tono de piel oscuro medio
-🧑🏻‍🤝‍🧑🏿	dos personas de la mano tono de piel claro y tono de piel oscuro
-🧑🏻‍🦯	persona con bastón tono de piel claro
-🧑🏻‍🦯‍➡	persona con bastón tono de piel claro y hacia la derecha
-🧑🏻‍🦰	persona adulta tono de piel claro y pelo pelirrojo
-🧑🏻‍🦱	persona adulta tono de piel claro y pelo rizado
-🧑🏻‍🦲	persona adulta tono de piel claro y sin pelo
-🧑🏻‍🦳	persona adulta tono de piel claro y pelo blanco
-🧑🏻‍🦼	persona en silla de ruedas eléctrica tono de piel claro
-🧑🏻‍🦼‍➡	persona en silla de ruedas eléctrica tono de piel claro y hacia la derecha
-🧑🏻‍🦽	persona en silla de ruedas manual tono de piel claro
-🧑🏻‍🦽‍➡	persona en silla de ruedas manual tono de piel claro y hacia la derecha
-🧑🏻‍🩰	bailarina de ballet tono de piel claro
-🧑🏻‍🫯‍🧑🏼	personas luchando tono de piel claro y tono de piel claro medio
-🧑🏻‍🫯‍🧑🏽	personas luchando tono de piel claro y tono de piel medio
-🧑🏻‍🫯‍🧑🏾	personas luchando tono de piel claro y tono de piel oscuro medio
-🧑🏻‍🫯‍🧑🏿	personas luchando tono de piel claro y tono de piel oscuro
+🧑🏻✈	piloto tono de piel claro
+🧑🏻❤💋🧑🏼	beso persona adulta persona adulta tono de piel claro tono de piel claro medio
+🧑🏻❤💋🧑🏽	beso persona adulta persona adulta tono de piel claro tono de piel medio
+🧑🏻❤💋🧑🏾	beso persona adulta persona adulta tono de piel claro tono de piel oscuro medio
+🧑🏻❤💋🧑🏿	beso persona adulta persona adulta tono de piel claro tono de piel oscuro
+🧑🏻❤🧑🏼	pareja enamorada persona adulta persona adulta tono de piel claro tono de piel claro medio
+🧑🏻❤🧑🏽	pareja enamorada persona adulta persona adulta tono de piel claro tono de piel medio
+🧑🏻❤🧑🏾	pareja enamorada persona adulta persona adulta tono de piel claro tono de piel oscuro medio
+🧑🏻❤🧑🏿	pareja enamorada persona adulta persona adulta tono de piel claro tono de piel oscuro
+🧑🏻⚕	profesional sanitario tono de piel claro
+🧑🏻⚖	fiscal tono de piel claro
+🧑🏻🌾	profesional de la agricultura tono de piel claro
+🧑🏻🍳	chef tono de piel claro
+🧑🏻🍼	persona alimentando a bebé tono de piel claro
+🧑🏻🎄	Noel tono de piel claro
+🧑🏻🎓	estudiante tono de piel claro
+🧑🏻🎤	cantante tono de piel claro
+🧑🏻🎨	artista tono de piel claro
+🧑🏻🏫	docente tono de piel claro
+🧑🏻🏭	profesional industrial tono de piel claro
+🧑🏻🐰🧑🏼	personas con orejas de conejo tono de piel claro y tono de piel claro medio
+🧑🏻🐰🧑🏽	personas con orejas de conejo tono de piel claro y tono de piel medio
+🧑🏻🐰🧑🏾	personas con orejas de conejo tono de piel claro y tono de piel oscuro medio
+🧑🏻🐰🧑🏿	personas con orejas de conejo tono de piel claro y tono de piel oscuro
+🧑🏻💻	profesional de la tecnología tono de piel claro
+🧑🏻💼	oficinista tono de piel claro
+🧑🏻🔧	profesional de la mecánica tono de piel claro
+🧑🏻🔬	profesional de la ciencia tono de piel claro
+🧑🏻🚀	astronauta tono de piel claro
+🧑🏻🚒	bombero tono de piel claro
+🧑🏻🤝🧑🏻	dos personas de la mano tono de piel claro
+🧑🏻🤝🧑🏼	dos personas de la mano tono de piel claro y tono de piel claro medio
+🧑🏻🤝🧑🏽	dos personas de la mano tono de piel claro y tono de piel medio
+🧑🏻🤝🧑🏾	dos personas de la mano tono de piel claro y tono de piel oscuro medio
+🧑🏻🤝🧑🏿	dos personas de la mano tono de piel claro y tono de piel oscuro
+🧑🏻🦯	persona con bastón tono de piel claro
+🧑🏻🦯➡	persona con bastón tono de piel claro y hacia la derecha
+🧑🏻🦰	persona adulta tono de piel claro y pelo pelirrojo
+🧑🏻🦱	persona adulta tono de piel claro y pelo rizado
+🧑🏻🦲	persona adulta tono de piel claro y sin pelo
+🧑🏻🦳	persona adulta tono de piel claro y pelo blanco
+🧑🏻🦼	persona en silla de ruedas eléctrica tono de piel claro
+🧑🏻🦼➡	persona en silla de ruedas eléctrica tono de piel claro y hacia la derecha
+🧑🏻🦽	persona en silla de ruedas manual tono de piel claro
+🧑🏻🦽➡	persona en silla de ruedas manual tono de piel claro y hacia la derecha
+🧑🏻🩰	bailarina de ballet tono de piel claro
+🧑🏻🫯🧑🏼	personas luchando tono de piel claro y tono de piel claro medio
+🧑🏻🫯🧑🏽	personas luchando tono de piel claro y tono de piel medio
+🧑🏻🫯🧑🏾	personas luchando tono de piel claro y tono de piel oscuro medio
+🧑🏻🫯🧑🏿	personas luchando tono de piel claro y tono de piel oscuro
 🧑🏼	persona adulta tono de piel claro medio
-🧑🏼‍✈	piloto tono de piel claro medio
-🧑🏼‍❤‍💋‍🧑🏻	beso persona adulta persona adulta tono de piel claro medio tono de piel claro
-🧑🏼‍❤‍💋‍🧑🏽	beso persona adulta persona adulta tono de piel claro medio tono de piel medio
-🧑🏼‍❤‍💋‍🧑🏾	beso persona adulta persona adulta tono de piel claro medio tono de piel oscuro medio
-🧑🏼‍❤‍💋‍🧑🏿	beso persona adulta persona adulta tono de piel claro medio tono de piel oscuro
-🧑🏼‍❤‍🧑🏻	pareja enamorada persona adulta persona adulta tono de piel claro medio tono de piel claro
-🧑🏼‍❤‍🧑🏽	pareja enamorada persona adulta persona adulta tono de piel claro medio tono de piel medio
-🧑🏼‍❤‍🧑🏾	pareja enamorada persona adulta persona adulta tono de piel claro medio tono de piel oscuro medio
-🧑🏼‍❤‍🧑🏿	pareja enamorada persona adulta persona adulta tono de piel claro medio tono de piel oscuro
-🧑🏼‍⚕	profesional sanitario tono de piel claro medio
-🧑🏼‍⚖	fiscal tono de piel claro medio
-🧑🏼‍🌾	profesional de la agricultura tono de piel claro medio
-🧑🏼‍🍳	chef tono de piel claro medio
-🧑🏼‍🍼	persona alimentando a bebé tono de piel claro medio
-🧑🏼‍🎄	Noel tono de piel claro medio
-🧑🏼‍🎓	estudiante tono de piel claro medio
-🧑🏼‍🎤	cantante tono de piel claro medio
-🧑🏼‍🎨	artista tono de piel claro medio
-🧑🏼‍🏫	docente tono de piel claro medio
-🧑🏼‍🏭	profesional industrial tono de piel claro medio
-🧑🏼‍🐰‍🧑🏻	personas con orejas de conejo tono de piel claro medio y tono de piel claro
-🧑🏼‍🐰‍🧑🏽	personas con orejas de conejo tono de piel claro medio y tono de piel medio
-🧑🏼‍🐰‍🧑🏾	personas con orejas de conejo tono de piel claro medio y tono de piel oscuro medio
-🧑🏼‍🐰‍🧑🏿	personas con orejas de conejo tono de piel claro medio y tono de piel oscuro
-🧑🏼‍💻	profesional de la tecnología tono de piel claro medio
-🧑🏼‍💼	oficinista tono de piel claro medio
-🧑🏼‍🔧	profesional de la mecánica tono de piel claro medio
-🧑🏼‍🔬	profesional de la ciencia tono de piel claro medio
-🧑🏼‍🚀	astronauta tono de piel claro medio
-🧑🏼‍🚒	bombero tono de piel claro medio
-🧑🏼‍🤝‍🧑🏻	dos personas de la mano tono de piel claro medio y tono de piel claro
-🧑🏼‍🤝‍🧑🏼	dos personas de la mano tono de piel claro medio
-🧑🏼‍🤝‍🧑🏽	dos personas de la mano tono de piel claro medio y tono de piel medio
-🧑🏼‍🤝‍🧑🏾	dos personas de la mano tono de piel claro medio y tono de piel oscuro medio
-🧑🏼‍🤝‍🧑🏿	dos personas de la mano tono de piel claro medio y tono de piel oscuro
-🧑🏼‍🦯	persona con bastón tono de piel claro medio
-🧑🏼‍🦯‍➡	persona con bastón tono de piel claro medio y hacia la derecha
-🧑🏼‍🦰	persona adulta tono de piel claro medio y pelo pelirrojo
-🧑🏼‍🦱	persona adulta tono de piel claro medio y pelo rizado
-🧑🏼‍🦲	persona adulta tono de piel claro medio y sin pelo
-🧑🏼‍🦳	persona adulta tono de piel claro medio y pelo blanco
-🧑🏼‍🦼	persona en silla de ruedas eléctrica tono de piel claro medio
-🧑🏼‍🦼‍➡	persona en silla de ruedas eléctrica tono de piel claro medio y hacia la derecha
-🧑🏼‍🦽	persona en silla de ruedas manual tono de piel claro medio
-🧑🏼‍🦽‍➡	persona en silla de ruedas manual tono de piel claro medio y hacia la derecha
-🧑🏼‍🩰	bailarina de ballet tono de piel claro medio
-🧑🏼‍🫯‍🧑🏻	personas luchando tono de piel claro medio y tono de piel claro
-🧑🏼‍🫯‍🧑🏽	personas luchando tono de piel claro medio y tono de piel medio
-🧑🏼‍🫯‍🧑🏾	personas luchando tono de piel claro medio y tono de piel oscuro medio
-🧑🏼‍🫯‍🧑🏿	personas luchando tono de piel claro medio y tono de piel oscuro
+🧑🏼✈	piloto tono de piel claro medio
+🧑🏼❤💋🧑🏻	beso persona adulta persona adulta tono de piel claro medio tono de piel claro
+🧑🏼❤💋🧑🏽	beso persona adulta persona adulta tono de piel claro medio tono de piel medio
+🧑🏼❤💋🧑🏾	beso persona adulta persona adulta tono de piel claro medio tono de piel oscuro medio
+🧑🏼❤💋🧑🏿	beso persona adulta persona adulta tono de piel claro medio tono de piel oscuro
+🧑🏼❤🧑🏻	pareja enamorada persona adulta persona adulta tono de piel claro medio tono de piel claro
+🧑🏼❤🧑🏽	pareja enamorada persona adulta persona adulta tono de piel claro medio tono de piel medio
+🧑🏼❤🧑🏾	pareja enamorada persona adulta persona adulta tono de piel claro medio tono de piel oscuro medio
+🧑🏼❤🧑🏿	pareja enamorada persona adulta persona adulta tono de piel claro medio tono de piel oscuro
+🧑🏼⚕	profesional sanitario tono de piel claro medio
+🧑🏼⚖	fiscal tono de piel claro medio
+🧑🏼🌾	profesional de la agricultura tono de piel claro medio
+🧑🏼🍳	chef tono de piel claro medio
+🧑🏼🍼	persona alimentando a bebé tono de piel claro medio
+🧑🏼🎄	Noel tono de piel claro medio
+🧑🏼🎓	estudiante tono de piel claro medio
+🧑🏼🎤	cantante tono de piel claro medio
+🧑🏼🎨	artista tono de piel claro medio
+🧑🏼🏫	docente tono de piel claro medio
+🧑🏼🏭	profesional industrial tono de piel claro medio
+🧑🏼🐰🧑🏻	personas con orejas de conejo tono de piel claro medio y tono de piel claro
+🧑🏼🐰🧑🏽	personas con orejas de conejo tono de piel claro medio y tono de piel medio
+🧑🏼🐰🧑🏾	personas con orejas de conejo tono de piel claro medio y tono de piel oscuro medio
+🧑🏼🐰🧑🏿	personas con orejas de conejo tono de piel claro medio y tono de piel oscuro
+🧑🏼💻	profesional de la tecnología tono de piel claro medio
+🧑🏼💼	oficinista tono de piel claro medio
+🧑🏼🔧	profesional de la mecánica tono de piel claro medio
+🧑🏼🔬	profesional de la ciencia tono de piel claro medio
+🧑🏼🚀	astronauta tono de piel claro medio
+🧑🏼🚒	bombero tono de piel claro medio
+🧑🏼🤝🧑🏻	dos personas de la mano tono de piel claro medio y tono de piel claro
+🧑🏼🤝🧑🏼	dos personas de la mano tono de piel claro medio
+🧑🏼🤝🧑🏽	dos personas de la mano tono de piel claro medio y tono de piel medio
+🧑🏼🤝🧑🏾	dos personas de la mano tono de piel claro medio y tono de piel oscuro medio
+🧑🏼🤝🧑🏿	dos personas de la mano tono de piel claro medio y tono de piel oscuro
+🧑🏼🦯	persona con bastón tono de piel claro medio
+🧑🏼🦯➡	persona con bastón tono de piel claro medio y hacia la derecha
+🧑🏼🦰	persona adulta tono de piel claro medio y pelo pelirrojo
+🧑🏼🦱	persona adulta tono de piel claro medio y pelo rizado
+🧑🏼🦲	persona adulta tono de piel claro medio y sin pelo
+🧑🏼🦳	persona adulta tono de piel claro medio y pelo blanco
+🧑🏼🦼	persona en silla de ruedas eléctrica tono de piel claro medio
+🧑🏼🦼➡	persona en silla de ruedas eléctrica tono de piel claro medio y hacia la derecha
+🧑🏼🦽	persona en silla de ruedas manual tono de piel claro medio
+🧑🏼🦽➡	persona en silla de ruedas manual tono de piel claro medio y hacia la derecha
+🧑🏼🩰	bailarina de ballet tono de piel claro medio
+🧑🏼🫯🧑🏻	personas luchando tono de piel claro medio y tono de piel claro
+🧑🏼🫯🧑🏽	personas luchando tono de piel claro medio y tono de piel medio
+🧑🏼🫯🧑🏾	personas luchando tono de piel claro medio y tono de piel oscuro medio
+🧑🏼🫯🧑🏿	personas luchando tono de piel claro medio y tono de piel oscuro
 🧑🏽	persona adulta tono de piel medio
-🧑🏽‍✈	piloto tono de piel medio
-🧑🏽‍❤‍💋‍🧑🏻	beso persona adulta persona adulta tono de piel medio tono de piel claro
-🧑🏽‍❤‍💋‍🧑🏼	beso persona adulta persona adulta tono de piel medio tono de piel claro medio
-🧑🏽‍❤‍💋‍🧑🏾	beso persona adulta persona adulta tono de piel medio tono de piel oscuro medio
-🧑🏽‍❤‍💋‍🧑🏿	beso persona adulta persona adulta tono de piel medio tono de piel oscuro
-🧑🏽‍❤‍🧑🏻	pareja enamorada persona adulta persona adulta tono de piel medio tono de piel claro
-🧑🏽‍❤‍🧑🏼	pareja enamorada persona adulta persona adulta tono de piel medio tono de piel claro medio
-🧑🏽‍❤‍🧑🏾	pareja enamorada persona adulta persona adulta tono de piel medio tono de piel oscuro medio
-🧑🏽‍❤‍🧑🏿	pareja enamorada persona adulta persona adulta tono de piel medio tono de piel oscuro
-🧑🏽‍⚕	profesional sanitario tono de piel medio
-🧑🏽‍⚖	fiscal tono de piel medio
-🧑🏽‍🌾	profesional de la agricultura tono de piel medio
-🧑🏽‍🍳	chef tono de piel medio
-🧑🏽‍🍼	persona alimentando a bebé tono de piel medio
-🧑🏽‍🎄	Noel tono de piel medio
-🧑🏽‍🎓	estudiante tono de piel medio
-🧑🏽‍🎤	cantante tono de piel medio
-🧑🏽‍🎨	artista tono de piel medio
-🧑🏽‍🏫	docente tono de piel medio
-🧑🏽‍🏭	profesional industrial tono de piel medio
-🧑🏽‍🐰‍🧑🏻	personas con orejas de conejo tono de piel medio y tono de piel claro
-🧑🏽‍🐰‍🧑🏼	personas con orejas de conejo tono de piel medio y tono de piel claro medio
-🧑🏽‍🐰‍🧑🏾	personas con orejas de conejo tono de piel medio y tono de piel oscuro medio
-🧑🏽‍🐰‍🧑🏿	personas con orejas de conejo tono de piel medio y tono de piel oscuro
-🧑🏽‍💻	profesional de la tecnología tono de piel medio
-🧑🏽‍💼	oficinista tono de piel medio
-🧑🏽‍🔧	profesional de la mecánica tono de piel medio
-🧑🏽‍🔬	profesional de la ciencia tono de piel medio
-🧑🏽‍🚀	astronauta tono de piel medio
-🧑🏽‍🚒	bombero tono de piel medio
-🧑🏽‍🤝‍🧑🏻	dos personas de la mano tono de piel medio y tono de piel claro
-🧑🏽‍🤝‍🧑🏼	dos personas de la mano tono de piel medio y tono de piel claro medio
-🧑🏽‍🤝‍🧑🏽	dos personas de la mano tono de piel medio
-🧑🏽‍🤝‍🧑🏾	dos personas de la mano tono de piel medio y tono de piel oscuro medio
-🧑🏽‍🤝‍🧑🏿	dos personas de la mano tono de piel medio y tono de piel oscuro
-🧑🏽‍🦯	persona con bastón tono de piel medio
-🧑🏽‍🦯‍➡	persona con bastón tono de piel medio y hacia la derecha
-🧑🏽‍🦰	persona adulta tono de piel medio y pelo pelirrojo
-🧑🏽‍🦱	persona adulta tono de piel medio y pelo rizado
-🧑🏽‍🦲	persona adulta tono de piel medio y sin pelo
-🧑🏽‍🦳	persona adulta tono de piel medio y pelo blanco
-🧑🏽‍🦼	persona en silla de ruedas eléctrica tono de piel medio
-🧑🏽‍🦼‍➡	persona en silla de ruedas eléctrica tono de piel medio y hacia la derecha
-🧑🏽‍🦽	persona en silla de ruedas manual tono de piel medio
-🧑🏽‍🦽‍➡	persona en silla de ruedas manual tono de piel medio y hacia la derecha
-🧑🏽‍🩰	bailarina de ballet tono de piel medio
-🧑🏽‍🫯‍🧑🏻	personas luchando tono de piel medio y tono de piel claro
-🧑🏽‍🫯‍🧑🏼	personas luchando tono de piel medio y tono de piel claro medio
-🧑🏽‍🫯‍🧑🏾	personas luchando tono de piel medio y tono de piel oscuro medio
-🧑🏽‍🫯‍🧑🏿	personas luchando tono de piel medio y tono de piel oscuro
+🧑🏽✈	piloto tono de piel medio
+🧑🏽❤💋🧑🏻	beso persona adulta persona adulta tono de piel medio tono de piel claro
+🧑🏽❤💋🧑🏼	beso persona adulta persona adulta tono de piel medio tono de piel claro medio
+🧑🏽❤💋🧑🏾	beso persona adulta persona adulta tono de piel medio tono de piel oscuro medio
+🧑🏽❤💋🧑🏿	beso persona adulta persona adulta tono de piel medio tono de piel oscuro
+🧑🏽❤🧑🏻	pareja enamorada persona adulta persona adulta tono de piel medio tono de piel claro
+🧑🏽❤🧑🏼	pareja enamorada persona adulta persona adulta tono de piel medio tono de piel claro medio
+🧑🏽❤🧑🏾	pareja enamorada persona adulta persona adulta tono de piel medio tono de piel oscuro medio
+🧑🏽❤🧑🏿	pareja enamorada persona adulta persona adulta tono de piel medio tono de piel oscuro
+🧑🏽⚕	profesional sanitario tono de piel medio
+🧑🏽⚖	fiscal tono de piel medio
+🧑🏽🌾	profesional de la agricultura tono de piel medio
+🧑🏽🍳	chef tono de piel medio
+🧑🏽🍼	persona alimentando a bebé tono de piel medio
+🧑🏽🎄	Noel tono de piel medio
+🧑🏽🎓	estudiante tono de piel medio
+🧑🏽🎤	cantante tono de piel medio
+🧑🏽🎨	artista tono de piel medio
+🧑🏽🏫	docente tono de piel medio
+🧑🏽🏭	profesional industrial tono de piel medio
+🧑🏽🐰🧑🏻	personas con orejas de conejo tono de piel medio y tono de piel claro
+🧑🏽🐰🧑🏼	personas con orejas de conejo tono de piel medio y tono de piel claro medio
+🧑🏽🐰🧑🏾	personas con orejas de conejo tono de piel medio y tono de piel oscuro medio
+🧑🏽🐰🧑🏿	personas con orejas de conejo tono de piel medio y tono de piel oscuro
+🧑🏽💻	profesional de la tecnología tono de piel medio
+🧑🏽💼	oficinista tono de piel medio
+🧑🏽🔧	profesional de la mecánica tono de piel medio
+🧑🏽🔬	profesional de la ciencia tono de piel medio
+🧑🏽🚀	astronauta tono de piel medio
+🧑🏽🚒	bombero tono de piel medio
+🧑🏽🤝🧑🏻	dos personas de la mano tono de piel medio y tono de piel claro
+🧑🏽🤝🧑🏼	dos personas de la mano tono de piel medio y tono de piel claro medio
+🧑🏽🤝🧑🏽	dos personas de la mano tono de piel medio
+🧑🏽🤝🧑🏾	dos personas de la mano tono de piel medio y tono de piel oscuro medio
+🧑🏽🤝🧑🏿	dos personas de la mano tono de piel medio y tono de piel oscuro
+🧑🏽🦯	persona con bastón tono de piel medio
+🧑🏽🦯➡	persona con bastón tono de piel medio y hacia la derecha
+🧑🏽🦰	persona adulta tono de piel medio y pelo pelirrojo
+🧑🏽🦱	persona adulta tono de piel medio y pelo rizado
+🧑🏽🦲	persona adulta tono de piel medio y sin pelo
+🧑🏽🦳	persona adulta tono de piel medio y pelo blanco
+🧑🏽🦼	persona en silla de ruedas eléctrica tono de piel medio
+🧑🏽🦼➡	persona en silla de ruedas eléctrica tono de piel medio y hacia la derecha
+🧑🏽🦽	persona en silla de ruedas manual tono de piel medio
+🧑🏽🦽➡	persona en silla de ruedas manual tono de piel medio y hacia la derecha
+🧑🏽🩰	bailarina de ballet tono de piel medio
+🧑🏽🫯🧑🏻	personas luchando tono de piel medio y tono de piel claro
+🧑🏽🫯🧑🏼	personas luchando tono de piel medio y tono de piel claro medio
+🧑🏽🫯🧑🏾	personas luchando tono de piel medio y tono de piel oscuro medio
+🧑🏽🫯🧑🏿	personas luchando tono de piel medio y tono de piel oscuro
 🧑🏾	persona adulta tono de piel oscuro medio
-🧑🏾‍✈	piloto tono de piel oscuro medio
-🧑🏾‍❤‍💋‍🧑🏻	beso persona adulta persona adulta tono de piel oscuro medio tono de piel claro
-🧑🏾‍❤‍💋‍🧑🏼	beso persona adulta persona adulta tono de piel oscuro medio tono de piel claro medio
-🧑🏾‍❤‍💋‍🧑🏽	beso persona adulta persona adulta tono de piel oscuro medio tono de piel medio
-🧑🏾‍❤‍💋‍🧑🏿	beso persona adulta persona adulta tono de piel oscuro medio tono de piel oscuro
-🧑🏾‍❤‍🧑🏻	pareja enamorada persona adulta persona adulta tono de piel oscuro medio tono de piel claro
-🧑🏾‍❤‍🧑🏼	pareja enamorada persona adulta persona adulta tono de piel oscuro medio tono de piel claro medio
-🧑🏾‍❤‍🧑🏽	pareja enamorada persona adulta persona adulta tono de piel oscuro medio tono de piel medio
-🧑🏾‍❤‍🧑🏿	pareja enamorada persona adulta persona adulta tono de piel oscuro medio tono de piel oscuro
-🧑🏾‍⚕	profesional sanitario tono de piel oscuro medio
-🧑🏾‍⚖	fiscal tono de piel oscuro medio
-🧑🏾‍🌾	profesional de la agricultura tono de piel oscuro medio
-🧑🏾‍🍳	chef tono de piel oscuro medio
-🧑🏾‍🍼	persona alimentando a bebé tono de piel oscuro medio
-🧑🏾‍🎄	Noel tono de piel oscuro medio
-🧑🏾‍🎓	estudiante tono de piel oscuro medio
-🧑🏾‍🎤	cantante tono de piel oscuro medio
-🧑🏾‍🎨	artista tono de piel oscuro medio
-🧑🏾‍🏫	docente tono de piel oscuro medio
-🧑🏾‍🏭	profesional industrial tono de piel oscuro medio
-🧑🏾‍🐰‍🧑🏻	personas con orejas de conejo tono de piel oscuro medio y tono de piel claro
-🧑🏾‍🐰‍🧑🏼	personas con orejas de conejo tono de piel oscuro medio y tono de piel claro medio
-🧑🏾‍🐰‍🧑🏽	personas con orejas de conejo tono de piel oscuro medio y tono de piel medio
-🧑🏾‍🐰‍🧑🏿	personas con orejas de conejo tono de piel oscuro medio y tono de piel oscuro
-🧑🏾‍💻	profesional de la tecnología tono de piel oscuro medio
-🧑🏾‍💼	oficinista tono de piel oscuro medio
-🧑🏾‍🔧	profesional de la mecánica tono de piel oscuro medio
-🧑🏾‍🔬	profesional de la ciencia tono de piel oscuro medio
-🧑🏾‍🚀	astronauta tono de piel oscuro medio
-🧑🏾‍🚒	bombero tono de piel oscuro medio
-🧑🏾‍🤝‍🧑🏻	dos personas de la mano tono de piel oscuro medio y tono de piel claro
-🧑🏾‍🤝‍🧑🏼	dos personas de la mano tono de piel oscuro medio y tono de piel claro medio
-🧑🏾‍🤝‍🧑🏽	dos personas de la mano tono de piel oscuro medio y tono de piel medio
-🧑🏾‍🤝‍🧑🏾	dos personas de la mano tono de piel oscuro medio
-🧑🏾‍🤝‍🧑🏿	dos personas de la mano tono de piel oscuro medio y tono de piel oscuro
-🧑🏾‍🦯	persona con bastón tono de piel oscuro medio
-🧑🏾‍🦯‍➡	persona con bastón tono de piel oscuro medio y hacia la derecha
-🧑🏾‍🦰	persona adulta tono de piel oscuro medio y pelo pelirrojo
-🧑🏾‍🦱	persona adulta tono de piel oscuro medio y pelo rizado
-🧑🏾‍🦲	persona adulta tono de piel oscuro medio y sin pelo
-🧑🏾‍🦳	persona adulta tono de piel oscuro medio y pelo blanco
-🧑🏾‍🦼	persona en silla de ruedas eléctrica tono de piel oscuro medio
-🧑🏾‍🦼‍➡	persona en silla de ruedas eléctrica tono de piel oscuro medio y hacia la derecha
-🧑🏾‍🦽	persona en silla de ruedas manual tono de piel oscuro medio
-🧑🏾‍🦽‍➡	persona en silla de ruedas manual tono de piel oscuro medio y hacia la derecha
-🧑🏾‍🩰	bailarina de ballet tono de piel oscuro medio
-🧑🏾‍🫯‍🧑🏻	personas luchando tono de piel oscuro medio y tono de piel claro
-🧑🏾‍🫯‍🧑🏼	personas luchando tono de piel oscuro medio y tono de piel claro medio
-🧑🏾‍🫯‍🧑🏽	personas luchando tono de piel oscuro medio y tono de piel medio
-🧑🏾‍🫯‍🧑🏿	personas luchando tono de piel oscuro medio y tono de piel oscuro
+🧑🏾✈	piloto tono de piel oscuro medio
+🧑🏾❤💋🧑🏻	beso persona adulta persona adulta tono de piel oscuro medio tono de piel claro
+🧑🏾❤💋🧑🏼	beso persona adulta persona adulta tono de piel oscuro medio tono de piel claro medio
+🧑🏾❤💋🧑🏽	beso persona adulta persona adulta tono de piel oscuro medio tono de piel medio
+🧑🏾❤💋🧑🏿	beso persona adulta persona adulta tono de piel oscuro medio tono de piel oscuro
+🧑🏾❤🧑🏻	pareja enamorada persona adulta persona adulta tono de piel oscuro medio tono de piel claro
+🧑🏾❤🧑🏼	pareja enamorada persona adulta persona adulta tono de piel oscuro medio tono de piel claro medio
+🧑🏾❤🧑🏽	pareja enamorada persona adulta persona adulta tono de piel oscuro medio tono de piel medio
+🧑🏾❤🧑🏿	pareja enamorada persona adulta persona adulta tono de piel oscuro medio tono de piel oscuro
+🧑🏾⚕	profesional sanitario tono de piel oscuro medio
+🧑🏾⚖	fiscal tono de piel oscuro medio
+🧑🏾🌾	profesional de la agricultura tono de piel oscuro medio
+🧑🏾🍳	chef tono de piel oscuro medio
+🧑🏾🍼	persona alimentando a bebé tono de piel oscuro medio
+🧑🏾🎄	Noel tono de piel oscuro medio
+🧑🏾🎓	estudiante tono de piel oscuro medio
+🧑🏾🎤	cantante tono de piel oscuro medio
+🧑🏾🎨	artista tono de piel oscuro medio
+🧑🏾🏫	docente tono de piel oscuro medio
+🧑🏾🏭	profesional industrial tono de piel oscuro medio
+🧑🏾🐰🧑🏻	personas con orejas de conejo tono de piel oscuro medio y tono de piel claro
+🧑🏾🐰🧑🏼	personas con orejas de conejo tono de piel oscuro medio y tono de piel claro medio
+🧑🏾🐰🧑🏽	personas con orejas de conejo tono de piel oscuro medio y tono de piel medio
+🧑🏾🐰🧑🏿	personas con orejas de conejo tono de piel oscuro medio y tono de piel oscuro
+🧑🏾💻	profesional de la tecnología tono de piel oscuro medio
+🧑🏾💼	oficinista tono de piel oscuro medio
+🧑🏾🔧	profesional de la mecánica tono de piel oscuro medio
+🧑🏾🔬	profesional de la ciencia tono de piel oscuro medio
+🧑🏾🚀	astronauta tono de piel oscuro medio
+🧑🏾🚒	bombero tono de piel oscuro medio
+🧑🏾🤝🧑🏻	dos personas de la mano tono de piel oscuro medio y tono de piel claro
+🧑🏾🤝🧑🏼	dos personas de la mano tono de piel oscuro medio y tono de piel claro medio
+🧑🏾🤝🧑🏽	dos personas de la mano tono de piel oscuro medio y tono de piel medio
+🧑🏾🤝🧑🏾	dos personas de la mano tono de piel oscuro medio
+🧑🏾🤝🧑🏿	dos personas de la mano tono de piel oscuro medio y tono de piel oscuro
+🧑🏾🦯	persona con bastón tono de piel oscuro medio
+🧑🏾🦯➡	persona con bastón tono de piel oscuro medio y hacia la derecha
+🧑🏾🦰	persona adulta tono de piel oscuro medio y pelo pelirrojo
+🧑🏾🦱	persona adulta tono de piel oscuro medio y pelo rizado
+🧑🏾🦲	persona adulta tono de piel oscuro medio y sin pelo
+🧑🏾🦳	persona adulta tono de piel oscuro medio y pelo blanco
+🧑🏾🦼	persona en silla de ruedas eléctrica tono de piel oscuro medio
+🧑🏾🦼➡	persona en silla de ruedas eléctrica tono de piel oscuro medio y hacia la derecha
+🧑🏾🦽	persona en silla de ruedas manual tono de piel oscuro medio
+🧑🏾🦽➡	persona en silla de ruedas manual tono de piel oscuro medio y hacia la derecha
+🧑🏾🩰	bailarina de ballet tono de piel oscuro medio
+🧑🏾🫯🧑🏻	personas luchando tono de piel oscuro medio y tono de piel claro
+🧑🏾🫯🧑🏼	personas luchando tono de piel oscuro medio y tono de piel claro medio
+🧑🏾🫯🧑🏽	personas luchando tono de piel oscuro medio y tono de piel medio
+🧑🏾🫯🧑🏿	personas luchando tono de piel oscuro medio y tono de piel oscuro
 🧑🏿	persona adulta tono de piel oscuro
-🧑🏿‍✈	piloto tono de piel oscuro
-🧑🏿‍❤‍💋‍🧑🏻	beso persona adulta persona adulta tono de piel oscuro tono de piel claro
-🧑🏿‍❤‍💋‍🧑🏼	beso persona adulta persona adulta tono de piel oscuro tono de piel claro medio
-🧑🏿‍❤‍💋‍🧑🏽	beso persona adulta persona adulta tono de piel oscuro tono de piel medio
-🧑🏿‍❤‍💋‍🧑🏾	beso persona adulta persona adulta tono de piel oscuro tono de piel oscuro medio
-🧑🏿‍❤‍🧑🏻	pareja enamorada persona adulta persona adulta tono de piel oscuro tono de piel claro
-🧑🏿‍❤‍🧑🏼	pareja enamorada persona adulta persona adulta tono de piel oscuro tono de piel claro medio
-🧑🏿‍❤‍🧑🏽	pareja enamorada persona adulta persona adulta tono de piel oscuro tono de piel medio
-🧑🏿‍❤‍🧑🏾	pareja enamorada persona adulta persona adulta tono de piel oscuro tono de piel oscuro medio
-🧑🏿‍⚕	profesional sanitario tono de piel oscuro
-🧑🏿‍⚖	fiscal tono de piel oscuro
-🧑🏿‍🌾	profesional de la agricultura tono de piel oscuro
-🧑🏿‍🍳	chef tono de piel oscuro
-🧑🏿‍🍼	persona alimentando a bebé tono de piel oscuro
-🧑🏿‍🎄	Noel tono de piel oscuro
-🧑🏿‍🎓	estudiante tono de piel oscuro
-🧑🏿‍🎤	cantante tono de piel oscuro
-🧑🏿‍🎨	artista tono de piel oscuro
-🧑🏿‍🏫	docente tono de piel oscuro
-🧑🏿‍🏭	profesional industrial tono de piel oscuro
-🧑🏿‍🐰‍🧑🏻	personas con orejas de conejo tono de piel oscuro y tono de piel claro
-🧑🏿‍🐰‍🧑🏼	personas con orejas de conejo tono de piel oscuro y tono de piel claro medio
-🧑🏿‍🐰‍🧑🏽	personas con orejas de conejo tono de piel oscuro y tono de piel medio
-🧑🏿‍🐰‍🧑🏾	personas con orejas de conejo tono de piel oscuro y tono de piel oscuro medio
-🧑🏿‍💻	profesional de la tecnología tono de piel oscuro
-🧑🏿‍💼	oficinista tono de piel oscuro
-🧑🏿‍🔧	profesional de la mecánica tono de piel oscuro
-🧑🏿‍🔬	profesional de la ciencia tono de piel oscuro
-🧑🏿‍🚀	astronauta tono de piel oscuro
-🧑🏿‍🚒	bombero tono de piel oscuro
-🧑🏿‍🤝‍🧑🏻	dos personas de la mano tono de piel oscuro y tono de piel claro
-🧑🏿‍🤝‍🧑🏼	dos personas de la mano tono de piel oscuro y tono de piel claro medio
-🧑🏿‍🤝‍🧑🏽	dos personas de la mano tono de piel oscuro y tono de piel medio
-🧑🏿‍🤝‍🧑🏾	dos personas de la mano tono de piel oscuro y tono de piel oscuro medio
-🧑🏿‍🤝‍🧑🏿	dos personas de la mano tono de piel oscuro
-🧑🏿‍🦯	persona con bastón tono de piel oscuro
-🧑🏿‍🦯‍➡	persona con bastón tono de piel oscuro y hacia la derecha
-🧑🏿‍🦰	persona adulta tono de piel oscuro y pelo pelirrojo
-🧑🏿‍🦱	persona adulta tono de piel oscuro y pelo rizado
-🧑🏿‍🦲	persona adulta tono de piel oscuro y sin pelo
-🧑🏿‍🦳	persona adulta tono de piel oscuro y pelo blanco
-🧑🏿‍🦼	persona en silla de ruedas eléctrica tono de piel oscuro
-🧑🏿‍🦼‍➡	persona en silla de ruedas eléctrica tono de piel oscuro y hacia la derecha
-🧑🏿‍🦽	persona en silla de ruedas manual tono de piel oscuro
-🧑🏿‍🦽‍➡	persona en silla de ruedas manual tono de piel oscuro y hacia la derecha
-🧑🏿‍🩰	bailarina de ballet tono de piel oscuro
-🧑🏿‍🫯‍🧑🏻	personas luchando tono de piel oscuro y tono de piel claro
-🧑🏿‍🫯‍🧑🏼	personas luchando tono de piel oscuro y tono de piel claro medio
-🧑🏿‍🫯‍🧑🏽	personas luchando tono de piel oscuro y tono de piel medio
-🧑🏿‍🫯‍🧑🏾	personas luchando tono de piel oscuro y tono de piel oscuro medio
-🧑‍💻	profesional de la tecnología
-🧑‍💼	oficinista
-🧑‍🔧	profesional de la mecánica
-🧑‍🔬	profesional de la ciencia
-🧑‍🚀	astronauta
-🧑‍🚒	bombero
-🧑‍🤝‍🧑	dos personas de la mano
-🧑‍🦯	persona con bastón
-🧑‍🦯‍➡	persona con bastón hacia la derecha
-🧑‍🦰	persona adulta pelo pelirrojo
-🧑‍🦱	persona adulta pelo rizado
-🧑‍🦲	persona adulta sin pelo
-🧑‍🦳	persona adulta pelo blanco
-🧑‍🦼	persona en silla de ruedas eléctrica
-🧑‍🦼‍➡	persona en silla de ruedas eléctrica hacia la derecha
-🧑‍🦽	persona en silla de ruedas manual
-🧑‍🦽‍➡	persona en silla de ruedas manual hacia la derecha
-🧑‍🧑‍🧒	familia adulto adulto niño
-🧑‍🧑‍🧒‍🧒	familia adulto adulto niño niño
-🧑‍🧒	familia adulto niño
-🧑‍🧒‍🧒	familia adulto niño niño
-🧑‍🩰	bailarina de ballet
+🧑🏿✈	piloto tono de piel oscuro
+🧑🏿❤💋🧑🏻	beso persona adulta persona adulta tono de piel oscuro tono de piel claro
+🧑🏿❤💋🧑🏼	beso persona adulta persona adulta tono de piel oscuro tono de piel claro medio
+🧑🏿❤💋🧑🏽	beso persona adulta persona adulta tono de piel oscuro tono de piel medio
+🧑🏿❤💋🧑🏾	beso persona adulta persona adulta tono de piel oscuro tono de piel oscuro medio
+🧑🏿❤🧑🏻	pareja enamorada persona adulta persona adulta tono de piel oscuro tono de piel claro
+🧑🏿❤🧑🏼	pareja enamorada persona adulta persona adulta tono de piel oscuro tono de piel claro medio
+🧑🏿❤🧑🏽	pareja enamorada persona adulta persona adulta tono de piel oscuro tono de piel medio
+🧑🏿❤🧑🏾	pareja enamorada persona adulta persona adulta tono de piel oscuro tono de piel oscuro medio
+🧑🏿⚕	profesional sanitario tono de piel oscuro
+🧑🏿⚖	fiscal tono de piel oscuro
+🧑🏿🌾	profesional de la agricultura tono de piel oscuro
+🧑🏿🍳	chef tono de piel oscuro
+🧑🏿🍼	persona alimentando a bebé tono de piel oscuro
+🧑🏿🎄	Noel tono de piel oscuro
+🧑🏿🎓	estudiante tono de piel oscuro
+🧑🏿🎤	cantante tono de piel oscuro
+🧑🏿🎨	artista tono de piel oscuro
+🧑🏿🏫	docente tono de piel oscuro
+🧑🏿🏭	profesional industrial tono de piel oscuro
+🧑🏿🐰🧑🏻	personas con orejas de conejo tono de piel oscuro y tono de piel claro
+🧑🏿🐰🧑🏼	personas con orejas de conejo tono de piel oscuro y tono de piel claro medio
+🧑🏿🐰🧑🏽	personas con orejas de conejo tono de piel oscuro y tono de piel medio
+🧑🏿🐰🧑🏾	personas con orejas de conejo tono de piel oscuro y tono de piel oscuro medio
+🧑🏿💻	profesional de la tecnología tono de piel oscuro
+🧑🏿💼	oficinista tono de piel oscuro
+🧑🏿🔧	profesional de la mecánica tono de piel oscuro
+🧑🏿🔬	profesional de la ciencia tono de piel oscuro
+🧑🏿🚀	astronauta tono de piel oscuro
+🧑🏿🚒	bombero tono de piel oscuro
+🧑🏿🤝🧑🏻	dos personas de la mano tono de piel oscuro y tono de piel claro
+🧑🏿🤝🧑🏼	dos personas de la mano tono de piel oscuro y tono de piel claro medio
+🧑🏿🤝🧑🏽	dos personas de la mano tono de piel oscuro y tono de piel medio
+🧑🏿🤝🧑🏾	dos personas de la mano tono de piel oscuro y tono de piel oscuro medio
+🧑🏿🤝🧑🏿	dos personas de la mano tono de piel oscuro
+🧑🏿🦯	persona con bastón tono de piel oscuro
+🧑🏿🦯➡	persona con bastón tono de piel oscuro y hacia la derecha
+🧑🏿🦰	persona adulta tono de piel oscuro y pelo pelirrojo
+🧑🏿🦱	persona adulta tono de piel oscuro y pelo rizado
+🧑🏿🦲	persona adulta tono de piel oscuro y sin pelo
+🧑🏿🦳	persona adulta tono de piel oscuro y pelo blanco
+🧑🏿🦼	persona en silla de ruedas eléctrica tono de piel oscuro
+🧑🏿🦼➡	persona en silla de ruedas eléctrica tono de piel oscuro y hacia la derecha
+🧑🏿🦽	persona en silla de ruedas manual tono de piel oscuro
+🧑🏿🦽➡	persona en silla de ruedas manual tono de piel oscuro y hacia la derecha
+🧑🏿🩰	bailarina de ballet tono de piel oscuro
+🧑🏿🫯🧑🏻	personas luchando tono de piel oscuro y tono de piel claro
+🧑🏿🫯🧑🏼	personas luchando tono de piel oscuro y tono de piel claro medio
+🧑🏿🫯🧑🏽	personas luchando tono de piel oscuro y tono de piel medio
+🧑🏿🫯🧑🏾	personas luchando tono de piel oscuro y tono de piel oscuro medio
+🧑💻	profesional de la tecnología
+🧑💼	oficinista
+🧑🔧	profesional de la mecánica
+🧑🔬	profesional de la ciencia
+🧑🚀	astronauta
+🧑🚒	bombero
+🧑🤝🧑	dos personas de la mano
+🧑🦯	persona con bastón
+🧑🦯➡	persona con bastón hacia la derecha
+🧑🦰	persona adulta pelo pelirrojo
+🧑🦱	persona adulta pelo rizado
+🧑🦲	persona adulta sin pelo
+🧑🦳	persona adulta pelo blanco
+🧑🦼	persona en silla de ruedas eléctrica
+🧑🦼➡	persona en silla de ruedas eléctrica hacia la derecha
+🧑🦽	persona en silla de ruedas manual
+🧑🦽➡	persona en silla de ruedas manual hacia la derecha
+🧑🧑🧒	familia adulto adulto niño
+🧑🧑🧒🧒	familia adulto adulto niño niño
+🧑🧒	familia adulto niño
+🧑🧒🧒	familia adulto niño niño
+🧑🩰	bailarina de ballet
 🧒	infante
 🧒🏻	infante tono de piel claro
 🧒🏼	infante tono de piel claro medio
@@ -3801,23 +3801,23 @@ $textwords
 🧓🏾	persona mayor tono de piel oscuro medio
 🧓🏿	persona mayor tono de piel oscuro
 🧔	persona con barba
-🧔‍♀	mujer barba
-🧔‍♂	hombre barba
+🧔♀	mujer barba
+🧔♂	hombre barba
 🧔🏻	persona con barba tono de piel claro
-🧔🏻‍♀	mujer tono de piel claro y barba
-🧔🏻‍♂	hombre tono de piel claro y barba
+🧔🏻♀	mujer tono de piel claro y barba
+🧔🏻♂	hombre tono de piel claro y barba
 🧔🏼	persona con barba tono de piel claro medio
-🧔🏼‍♀	mujer tono de piel claro medio y barba
-🧔🏼‍♂	hombre tono de piel claro medio y barba
+🧔🏼♀	mujer tono de piel claro medio y barba
+🧔🏼♂	hombre tono de piel claro medio y barba
 🧔🏽	persona con barba tono de piel medio
-🧔🏽‍♀	mujer tono de piel medio y barba
-🧔🏽‍♂	hombre tono de piel medio y barba
+🧔🏽♀	mujer tono de piel medio y barba
+🧔🏽♂	hombre tono de piel medio y barba
 🧔🏾	persona con barba tono de piel oscuro medio
-🧔🏾‍♀	mujer tono de piel oscuro medio y barba
-🧔🏾‍♂	hombre tono de piel oscuro medio y barba
+🧔🏾♀	mujer tono de piel oscuro medio y barba
+🧔🏾♂	hombre tono de piel oscuro medio y barba
 🧔🏿	persona con barba tono de piel oscuro
-🧔🏿‍♀	mujer tono de piel oscuro y barba
-🧔🏿‍♂	hombre tono de piel oscuro y barba
+🧔🏿♀	mujer tono de piel oscuro y barba
+🧔🏿♂	hombre tono de piel oscuro y barba
 🧕	mujer con hiyab
 🧕🏻	mujer con hiyab tono de piel claro
 🧕🏼	mujer con hiyab tono de piel claro medio
@@ -3825,155 +3825,155 @@ $textwords
 🧕🏾	mujer con hiyab tono de piel oscuro medio
 🧕🏿	mujer con hiyab tono de piel oscuro
 🧖	persona en una sauna
-🧖‍♀	mujer en una sauna
-🧖‍♂	hombre en una sauna
+🧖♀	mujer en una sauna
+🧖♂	hombre en una sauna
 🧖🏻	persona en una sauna tono de piel claro
-🧖🏻‍♀	mujer en una sauna tono de piel claro
-🧖🏻‍♂	hombre en una sauna tono de piel claro
+🧖🏻♀	mujer en una sauna tono de piel claro
+🧖🏻♂	hombre en una sauna tono de piel claro
 🧖🏼	persona en una sauna tono de piel claro medio
-🧖🏼‍♀	mujer en una sauna tono de piel claro medio
-🧖🏼‍♂	hombre en una sauna tono de piel claro medio
+🧖🏼♀	mujer en una sauna tono de piel claro medio
+🧖🏼♂	hombre en una sauna tono de piel claro medio
 🧖🏽	persona en una sauna tono de piel medio
-🧖🏽‍♀	mujer en una sauna tono de piel medio
-🧖🏽‍♂	hombre en una sauna tono de piel medio
+🧖🏽♀	mujer en una sauna tono de piel medio
+🧖🏽♂	hombre en una sauna tono de piel medio
 🧖🏾	persona en una sauna tono de piel oscuro medio
-🧖🏾‍♀	mujer en una sauna tono de piel oscuro medio
-🧖🏾‍♂	hombre en una sauna tono de piel oscuro medio
+🧖🏾♀	mujer en una sauna tono de piel oscuro medio
+🧖🏾♂	hombre en una sauna tono de piel oscuro medio
 🧖🏿	persona en una sauna tono de piel oscuro
-🧖🏿‍♀	mujer en una sauna tono de piel oscuro
-🧖🏿‍♂	hombre en una sauna tono de piel oscuro
+🧖🏿♀	mujer en una sauna tono de piel oscuro
+🧖🏿♂	hombre en una sauna tono de piel oscuro
 🧗	persona escalando
-🧗‍♀	mujer escalando
-🧗‍♂	hombre escalando
+🧗♀	mujer escalando
+🧗♂	hombre escalando
 🧗🏻	persona escalando tono de piel claro
-🧗🏻‍♀	mujer escalando tono de piel claro
-🧗🏻‍♂	hombre escalando tono de piel claro
+🧗🏻♀	mujer escalando tono de piel claro
+🧗🏻♂	hombre escalando tono de piel claro
 🧗🏼	persona escalando tono de piel claro medio
-🧗🏼‍♀	mujer escalando tono de piel claro medio
-🧗🏼‍♂	hombre escalando tono de piel claro medio
+🧗🏼♀	mujer escalando tono de piel claro medio
+🧗🏼♂	hombre escalando tono de piel claro medio
 🧗🏽	persona escalando tono de piel medio
-🧗🏽‍♀	mujer escalando tono de piel medio
-🧗🏽‍♂	hombre escalando tono de piel medio
+🧗🏽♀	mujer escalando tono de piel medio
+🧗🏽♂	hombre escalando tono de piel medio
 🧗🏾	persona escalando tono de piel oscuro medio
-🧗🏾‍♀	mujer escalando tono de piel oscuro medio
-🧗🏾‍♂	hombre escalando tono de piel oscuro medio
+🧗🏾♀	mujer escalando tono de piel oscuro medio
+🧗🏾♂	hombre escalando tono de piel oscuro medio
 🧗🏿	persona escalando tono de piel oscuro
-🧗🏿‍♀	mujer escalando tono de piel oscuro
-🧗🏿‍♂	hombre escalando tono de piel oscuro
+🧗🏿♀	mujer escalando tono de piel oscuro
+🧗🏿♂	hombre escalando tono de piel oscuro
 🧘	persona en posición de loto
-🧘‍♀	mujer en posición de loto
-🧘‍♂	hombre en posición de loto
+🧘♀	mujer en posición de loto
+🧘♂	hombre en posición de loto
 🧘🏻	persona en posición de loto tono de piel claro
-🧘🏻‍♀	mujer en posición de loto tono de piel claro
-🧘🏻‍♂	hombre en posición de loto tono de piel claro
+🧘🏻♀	mujer en posición de loto tono de piel claro
+🧘🏻♂	hombre en posición de loto tono de piel claro
 🧘🏼	persona en posición de loto tono de piel claro medio
-🧘🏼‍♀	mujer en posición de loto tono de piel claro medio
-🧘🏼‍♂	hombre en posición de loto tono de piel claro medio
+🧘🏼♀	mujer en posición de loto tono de piel claro medio
+🧘🏼♂	hombre en posición de loto tono de piel claro medio
 🧘🏽	persona en posición de loto tono de piel medio
-🧘🏽‍♀	mujer en posición de loto tono de piel medio
-🧘🏽‍♂	hombre en posición de loto tono de piel medio
+🧘🏽♀	mujer en posición de loto tono de piel medio
+🧘🏽♂	hombre en posición de loto tono de piel medio
 🧘🏾	persona en posición de loto tono de piel oscuro medio
-🧘🏾‍♀	mujer en posición de loto tono de piel oscuro medio
-🧘🏾‍♂	hombre en posición de loto tono de piel oscuro medio
+🧘🏾♀	mujer en posición de loto tono de piel oscuro medio
+🧘🏾♂	hombre en posición de loto tono de piel oscuro medio
 🧘🏿	persona en posición de loto tono de piel oscuro
-🧘🏿‍♀	mujer en posición de loto tono de piel oscuro
-🧘🏿‍♂	hombre en posición de loto tono de piel oscuro
+🧘🏿♀	mujer en posición de loto tono de piel oscuro
+🧘🏿♂	hombre en posición de loto tono de piel oscuro
 🧙	persona maga
-🧙‍♀	maga
-🧙‍♂	mago
+🧙♀	maga
+🧙♂	mago
 🧙🏻	persona maga tono de piel claro
-🧙🏻‍♀	maga tono de piel claro
-🧙🏻‍♂	mago tono de piel claro
+🧙🏻♀	maga tono de piel claro
+🧙🏻♂	mago tono de piel claro
 🧙🏼	persona maga tono de piel claro medio
-🧙🏼‍♀	maga tono de piel claro medio
-🧙🏼‍♂	mago tono de piel claro medio
+🧙🏼♀	maga tono de piel claro medio
+🧙🏼♂	mago tono de piel claro medio
 🧙🏽	persona maga tono de piel medio
-🧙🏽‍♀	maga tono de piel medio
-🧙🏽‍♂	mago tono de piel medio
+🧙🏽♀	maga tono de piel medio
+🧙🏽♂	mago tono de piel medio
 🧙🏾	persona maga tono de piel oscuro medio
-🧙🏾‍♀	maga tono de piel oscuro medio
-🧙🏾‍♂	mago tono de piel oscuro medio
+🧙🏾♀	maga tono de piel oscuro medio
+🧙🏾♂	mago tono de piel oscuro medio
 🧙🏿	persona maga tono de piel oscuro
-🧙🏿‍♀	maga tono de piel oscuro
-🧙🏿‍♂	mago tono de piel oscuro
+🧙🏿♀	maga tono de piel oscuro
+🧙🏿♂	mago tono de piel oscuro
 🧚	hada
-🧚‍♀	hada mujer
-🧚‍♂	hada hombre
+🧚♀	hada mujer
+🧚♂	hada hombre
 🧚🏻	hada tono de piel claro
-🧚🏻‍♀	hada mujer tono de piel claro
-🧚🏻‍♂	hada hombre tono de piel claro
+🧚🏻♀	hada mujer tono de piel claro
+🧚🏻♂	hada hombre tono de piel claro
 🧚🏼	hada tono de piel claro medio
-🧚🏼‍♀	hada mujer tono de piel claro medio
-🧚🏼‍♂	hada hombre tono de piel claro medio
+🧚🏼♀	hada mujer tono de piel claro medio
+🧚🏼♂	hada hombre tono de piel claro medio
 🧚🏽	hada tono de piel medio
-🧚🏽‍♀	hada mujer tono de piel medio
-🧚🏽‍♂	hada hombre tono de piel medio
+🧚🏽♀	hada mujer tono de piel medio
+🧚🏽♂	hada hombre tono de piel medio
 🧚🏾	hada tono de piel oscuro medio
-🧚🏾‍♀	hada mujer tono de piel oscuro medio
-🧚🏾‍♂	hada hombre tono de piel oscuro medio
+🧚🏾♀	hada mujer tono de piel oscuro medio
+🧚🏾♂	hada hombre tono de piel oscuro medio
 🧚🏿	hada tono de piel oscuro
-🧚🏿‍♀	hada mujer tono de piel oscuro
-🧚🏿‍♂	hada hombre tono de piel oscuro
+🧚🏿♀	hada mujer tono de piel oscuro
+🧚🏿♂	hada hombre tono de piel oscuro
 🧛	vampiro
-🧛‍♀	vampiresa
-🧛‍♂	vampiro hombre
+🧛♀	vampiresa
+🧛♂	vampiro hombre
 🧛🏻	vampiro tono de piel claro
-🧛🏻‍♀	vampiresa tono de piel claro
-🧛🏻‍♂	vampiro hombre tono de piel claro
+🧛🏻♀	vampiresa tono de piel claro
+🧛🏻♂	vampiro hombre tono de piel claro
 🧛🏼	vampiro tono de piel claro medio
-🧛🏼‍♀	vampiresa tono de piel claro medio
-🧛🏼‍♂	vampiro hombre tono de piel claro medio
+🧛🏼♀	vampiresa tono de piel claro medio
+🧛🏼♂	vampiro hombre tono de piel claro medio
 🧛🏽	vampiro tono de piel medio
-🧛🏽‍♀	vampiresa tono de piel medio
-🧛🏽‍♂	vampiro hombre tono de piel medio
+🧛🏽♀	vampiresa tono de piel medio
+🧛🏽♂	vampiro hombre tono de piel medio
 🧛🏾	vampiro tono de piel oscuro medio
-🧛🏾‍♀	vampiresa tono de piel oscuro medio
-🧛🏾‍♂	vampiro hombre tono de piel oscuro medio
+🧛🏾♀	vampiresa tono de piel oscuro medio
+🧛🏾♂	vampiro hombre tono de piel oscuro medio
 🧛🏿	vampiro tono de piel oscuro
-🧛🏿‍♀	vampiresa tono de piel oscuro
-🧛🏿‍♂	vampiro hombre tono de piel oscuro
+🧛🏿♀	vampiresa tono de piel oscuro
+🧛🏿♂	vampiro hombre tono de piel oscuro
 🧜	persona sirena
-🧜‍♀	sirena
-🧜‍♂	sirena hombre
+🧜♀	sirena
+🧜♂	sirena hombre
 🧜🏻	persona sirena tono de piel claro
-🧜🏻‍♀	sirena tono de piel claro
-🧜🏻‍♂	sirena hombre tono de piel claro
+🧜🏻♀	sirena tono de piel claro
+🧜🏻♂	sirena hombre tono de piel claro
 🧜🏼	persona sirena tono de piel claro medio
-🧜🏼‍♀	sirena tono de piel claro medio
-🧜🏼‍♂	sirena hombre tono de piel claro medio
+🧜🏼♀	sirena tono de piel claro medio
+🧜🏼♂	sirena hombre tono de piel claro medio
 🧜🏽	persona sirena tono de piel medio
-🧜🏽‍♀	sirena tono de piel medio
-🧜🏽‍♂	sirena hombre tono de piel medio
+🧜🏽♀	sirena tono de piel medio
+🧜🏽♂	sirena hombre tono de piel medio
 🧜🏾	persona sirena tono de piel oscuro medio
-🧜🏾‍♀	sirena tono de piel oscuro medio
-🧜🏾‍♂	sirena hombre tono de piel oscuro medio
+🧜🏾♀	sirena tono de piel oscuro medio
+🧜🏾♂	sirena hombre tono de piel oscuro medio
 🧜🏿	persona sirena tono de piel oscuro
-🧜🏿‍♀	sirena tono de piel oscuro
-🧜🏿‍♂	sirena hombre tono de piel oscuro
+🧜🏿♀	sirena tono de piel oscuro
+🧜🏿♂	sirena hombre tono de piel oscuro
 🧝	elfo
-🧝‍♀	elfa
-🧝‍♂	elfo hombre
+🧝♀	elfa
+🧝♂	elfo hombre
 🧝🏻	elfo tono de piel claro
-🧝🏻‍♀	elfa tono de piel claro
-🧝🏻‍♂	elfo hombre tono de piel claro
+🧝🏻♀	elfa tono de piel claro
+🧝🏻♂	elfo hombre tono de piel claro
 🧝🏼	elfo tono de piel claro medio
-🧝🏼‍♀	elfa tono de piel claro medio
-🧝🏼‍♂	elfo hombre tono de piel claro medio
+🧝🏼♀	elfa tono de piel claro medio
+🧝🏼♂	elfo hombre tono de piel claro medio
 🧝🏽	elfo tono de piel medio
-🧝🏽‍♀	elfa tono de piel medio
-🧝🏽‍♂	elfo hombre tono de piel medio
+🧝🏽♀	elfa tono de piel medio
+🧝🏽♂	elfo hombre tono de piel medio
 🧝🏾	elfo tono de piel oscuro medio
-🧝🏾‍♀	elfa tono de piel oscuro medio
-🧝🏾‍♂	elfo hombre tono de piel oscuro medio
+🧝🏾♀	elfa tono de piel oscuro medio
+🧝🏾♂	elfo hombre tono de piel oscuro medio
 🧝🏿	elfo tono de piel oscuro
-🧝🏿‍♀	elfa tono de piel oscuro
-🧝🏿‍♂	elfo hombre tono de piel oscuro
+🧝🏿♀	elfa tono de piel oscuro
+🧝🏿♂	elfo hombre tono de piel oscuro
 🧞	genio
-🧞‍♀	genio mujer
-🧞‍♂	genio hombre
+🧞♀	genio mujer
+🧞♂	genio hombre
 🧟	zombi
-🧟‍♀	zombi mujer
-🧟‍♂	zombi hombre
+🧟♀	zombi mujer
+🧟♂	zombi hombre
 🧠	cerebro
 🧡	corazón naranja
 🧢	gorra con visera
@@ -4146,30 +4146,30 @@ $textwords
 🫰🏿	mano con dedo índice y pulgar cruzados tono de piel oscuro
 🫱	mano hacia la derecha
 🫱🏻	mano hacia la derecha tono de piel claro
-🫱🏻‍🫲🏼	apretón de manos tono de piel claro y tono de piel claro medio
-🫱🏻‍🫲🏽	apretón de manos tono de piel claro y tono de piel medio
-🫱🏻‍🫲🏾	apretón de manos tono de piel claro y tono de piel oscuro medio
-🫱🏻‍🫲🏿	apretón de manos tono de piel claro y tono de piel oscuro
+🫱🏻🫲🏼	apretón de manos tono de piel claro y tono de piel claro medio
+🫱🏻🫲🏽	apretón de manos tono de piel claro y tono de piel medio
+🫱🏻🫲🏾	apretón de manos tono de piel claro y tono de piel oscuro medio
+🫱🏻🫲🏿	apretón de manos tono de piel claro y tono de piel oscuro
 🫱🏼	mano hacia la derecha tono de piel claro medio
-🫱🏼‍🫲🏻	apretón de manos tono de piel claro medio y tono de piel claro
-🫱🏼‍🫲🏽	apretón de manos tono de piel claro medio y tono de piel medio
-🫱🏼‍🫲🏾	apretón de manos tono de piel claro medio y tono de piel oscuro medio
-🫱🏼‍🫲🏿	apretón de manos tono de piel claro medio y tono de piel oscuro
+🫱🏼🫲🏻	apretón de manos tono de piel claro medio y tono de piel claro
+🫱🏼🫲🏽	apretón de manos tono de piel claro medio y tono de piel medio
+🫱🏼🫲🏾	apretón de manos tono de piel claro medio y tono de piel oscuro medio
+🫱🏼🫲🏿	apretón de manos tono de piel claro medio y tono de piel oscuro
 🫱🏽	mano hacia la derecha tono de piel medio
-🫱🏽‍🫲🏻	apretón de manos tono de piel medio y tono de piel claro
-🫱🏽‍🫲🏼	apretón de manos tono de piel medio y tono de piel claro medio
-🫱🏽‍🫲🏾	apretón de manos tono de piel medio y tono de piel oscuro medio
-🫱🏽‍🫲🏿	apretón de manos tono de piel medio y tono de piel oscuro
+🫱🏽🫲🏻	apretón de manos tono de piel medio y tono de piel claro
+🫱🏽🫲🏼	apretón de manos tono de piel medio y tono de piel claro medio
+🫱🏽🫲🏾	apretón de manos tono de piel medio y tono de piel oscuro medio
+🫱🏽🫲🏿	apretón de manos tono de piel medio y tono de piel oscuro
 🫱🏾	mano hacia la derecha tono de piel oscuro medio
-🫱🏾‍🫲🏻	apretón de manos tono de piel oscuro medio y tono de piel claro
-🫱🏾‍🫲🏼	apretón de manos tono de piel oscuro medio y tono de piel claro medio
-🫱🏾‍🫲🏽	apretón de manos tono de piel oscuro medio y tono de piel medio
-🫱🏾‍🫲🏿	apretón de manos tono de piel oscuro medio y tono de piel oscuro
+🫱🏾🫲🏻	apretón de manos tono de piel oscuro medio y tono de piel claro
+🫱🏾🫲🏼	apretón de manos tono de piel oscuro medio y tono de piel claro medio
+🫱🏾🫲🏽	apretón de manos tono de piel oscuro medio y tono de piel medio
+🫱🏾🫲🏿	apretón de manos tono de piel oscuro medio y tono de piel oscuro
 🫱🏿	mano hacia la derecha tono de piel oscuro
-🫱🏿‍🫲🏻	apretón de manos tono de piel oscuro y tono de piel claro
-🫱🏿‍🫲🏼	apretón de manos tono de piel oscuro y tono de piel claro medio
-🫱🏿‍🫲🏽	apretón de manos tono de piel oscuro y tono de piel medio
-🫱🏿‍🫲🏾	apretón de manos tono de piel oscuro y tono de piel oscuro medio
+🫱🏿🫲🏻	apretón de manos tono de piel oscuro y tono de piel claro
+🫱🏿🫲🏼	apretón de manos tono de piel oscuro y tono de piel claro medio
+🫱🏿🫲🏽	apretón de manos tono de piel oscuro y tono de piel medio
+🫱🏿🫲🏾	apretón de manos tono de piel oscuro y tono de piel oscuro medio
 🫲	mano hacia la izquierda
 🫲🏻	mano hacia la izquierda tono de piel claro
 🫲🏼	mano hacia la izquierda tono de piel claro medio

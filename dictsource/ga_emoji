@@ -17,6 +17,7 @@ $textwords
 ₩	won
 ₰	pingin na Gearmáine
 ₮	Tugrik na Mongóile
+€	euro
 ฿	Baht na Téalainne
 ៛	Riel na Cambóide
 ؋	Afghani na hAfganastáine
@@ -395,8 +396,8 @@ $textwords
 ❗	comhartha uaillbhreasa dearg
 ❣	comhartha uaillbhreasa croí
 ❤	croí dearg
-❤‍🔥	croí trí thine
-❤‍🩹	croí atá ag dul i bhfeabhas
+❤🔥	croí trí thine
+❤🩹	croí atá ag dul i bhfeabhas
 ℗	cóipcheart taifid fuaime
 ✅	cnaipe ticmhairc
 ✊	dorn ardaithe
@@ -464,24 +465,24 @@ $textwords
 ⛹	duine le liathróid
 ⛺	puball
 ⛽	pumpa breosla
-⛹‍♀	bean le liathróid
-⛹‍♂	fear le liathróid
+⛹♀	bean le liathróid
+⛹♂	fear le liathróid
 ⛹🏻	duine le liathróid ton cnis geal
-⛹🏻‍♀	bean le liathróid ton cnis geal
-⛹🏻‍♂	fear le liathróid ton cnis geal
+⛹🏻♀	bean le liathróid ton cnis geal
+⛹🏻♂	fear le liathróid ton cnis geal
 ⛹🏼	duine le liathróid ton cnis mheánach-gheal
-⛹🏼‍♀	bean le liathróid ton cnis mheánach-gheal
-⛹🏼‍♂	fear le liathróid ton cnis mheánach-gheal
+⛹🏼♀	bean le liathróid ton cnis mheánach-gheal
+⛹🏼♂	fear le liathróid ton cnis mheánach-gheal
 ⛹🏽	duine le liathróid ton cnis meánach
-⛹🏽‍♀	bean le liathróid ton cnis meánach
-⛹🏽‍♂	fear le liathróid ton cnis meánach
+⛹🏽♀	bean le liathróid ton cnis meánach
+⛹🏽♂	fear le liathróid ton cnis meánach
 ⛹🏾	duine le liathróid ton cnis meándorcha
-⛹🏾‍♀	bean le liathróid ton cnis meándorcha
-⛹🏾‍♂	fear le liathróid ton cnis meándorcha
+⛹🏾♀	bean le liathróid ton cnis meándorcha
+⛹🏾♂	fear le liathróid ton cnis meándorcha
 ⛹🏿	duine le liathróid ton cnis dorcha
-⛹🏿‍♀	bean le liathróid ton cnis dorcha
-⛹🏿‍♂	fear le liathróid ton cnis dorcha
-⛓‍💥	slabhra briste
+⛹🏿♀	bean le liathróid ton cnis dorcha
+⛹🏿♂	fear le liathróid ton cnis dorcha
+⛓💥	slabhra briste
 ⭐	réalta
 ⭕	ciorcal dearg toll
 ∞	comhartha éigríche
@@ -845,7 +846,7 @@ $textwords
 🍂	duilleog thite
 🍃	duilleog ag séideadh sa ghaoth
 🍄	beacán
-🍄‍🟫	beacán donn
+🍄🟫	beacán donn
 🍅	tráta
 🍆	ubhthoradh
 🍇	caora fíniúna
@@ -853,7 +854,7 @@ $textwords
 🍉	mealbhacán uisce
 🍊	táinséirín
 🍋	líomóid
-🍋‍🟩	líoma
+🍋🟩	líoma
 🍌	banana
 🍍	anann
 🍎	úll dearg
@@ -979,59 +980,59 @@ $textwords
 🏂🏾	clárscimeálaí sneachta ton cnis meándorcha
 🏂🏿	clárscimeálaí sneachta ton cnis dorcha
 🏃	reathaí
-🏃‍➡	reathaí aghaidh ar dheis
-🏃‍♀	bean ag rith
-🏃‍♀‍➡	bean ag rith aghaidh ar dheis
-🏃‍♂	fear ag rith
-🏃‍♂‍➡	fear ag rith aghaidh ar dheis
+🏃➡	reathaí aghaidh ar dheis
+🏃♀	bean ag rith
+🏃♀➡	bean ag rith aghaidh ar dheis
+🏃♂	fear ag rith
+🏃♂➡	fear ag rith aghaidh ar dheis
 🏃🏻	reathaí ton cnis geal
-🏃🏻‍➡	reathaí ton cnis geal aghaidh ar dheis
-🏃🏻‍♀	bean ag rith ton cnis geal
-🏃🏻‍♀‍➡	bean ag rith ton cnis geal aghaidh ar dheis
-🏃🏻‍♂	fear ag rith ton cnis geal
-🏃🏻‍♂‍➡	fear ag rith ton cnis geal aghaidh ar dheis
+🏃🏻➡	reathaí ton cnis geal aghaidh ar dheis
+🏃🏻♀	bean ag rith ton cnis geal
+🏃🏻♀➡	bean ag rith ton cnis geal aghaidh ar dheis
+🏃🏻♂	fear ag rith ton cnis geal
+🏃🏻♂➡	fear ag rith ton cnis geal aghaidh ar dheis
 🏃🏼	reathaí ton cnis mheánach-gheal
-🏃🏼‍➡	reathaí ton cnis mheánach-gheal aghaidh ar dheis
-🏃🏼‍♀	bean ag rith ton cnis mheánach-gheal
-🏃🏼‍♀‍➡	bean ag rith ton cnis mheánach-gheal aghaidh ar dheis
-🏃🏼‍♂	fear ag rith ton cnis mheánach-gheal
-🏃🏼‍♂‍➡	fear ag rith ton cnis mheánach-gheal aghaidh ar dheis
+🏃🏼➡	reathaí ton cnis mheánach-gheal aghaidh ar dheis
+🏃🏼♀	bean ag rith ton cnis mheánach-gheal
+🏃🏼♀➡	bean ag rith ton cnis mheánach-gheal aghaidh ar dheis
+🏃🏼♂	fear ag rith ton cnis mheánach-gheal
+🏃🏼♂➡	fear ag rith ton cnis mheánach-gheal aghaidh ar dheis
 🏃🏽	reathaí ton cnis meánach
-🏃🏽‍➡	reathaí ton cnis meánach aghaidh ar dheis
-🏃🏽‍♀	bean ag rith ton cnis meánach
-🏃🏽‍♀‍➡	bean ag rith ton cnis meánach aghaidh ar dheis
-🏃🏽‍♂	fear ag rith ton cnis meánach
-🏃🏽‍♂‍➡	fear ag rith ton cnis meánach aghaidh ar dheis
+🏃🏽➡	reathaí ton cnis meánach aghaidh ar dheis
+🏃🏽♀	bean ag rith ton cnis meánach
+🏃🏽♀➡	bean ag rith ton cnis meánach aghaidh ar dheis
+🏃🏽♂	fear ag rith ton cnis meánach
+🏃🏽♂➡	fear ag rith ton cnis meánach aghaidh ar dheis
 🏃🏾	reathaí ton cnis meándorcha
-🏃🏾‍➡	reathaí ton cnis meándorcha aghaidh ar dheis
-🏃🏾‍♀	bean ag rith ton cnis meándorcha
-🏃🏾‍♀‍➡	bean ag rith ton cnis meándorcha aghaidh ar dheis
-🏃🏾‍♂	fear ag rith ton cnis meándorcha
-🏃🏾‍♂‍➡	fear ag rith ton cnis meándorcha aghaidh ar dheis
+🏃🏾➡	reathaí ton cnis meándorcha aghaidh ar dheis
+🏃🏾♀	bean ag rith ton cnis meándorcha
+🏃🏾♀➡	bean ag rith ton cnis meándorcha aghaidh ar dheis
+🏃🏾♂	fear ag rith ton cnis meándorcha
+🏃🏾♂➡	fear ag rith ton cnis meándorcha aghaidh ar dheis
 🏃🏿	reathaí ton cnis dorcha
-🏃🏿‍➡	reathaí ton cnis dorcha aghaidh ar dheis
-🏃🏿‍♀	bean ag rith ton cnis dorcha
-🏃🏿‍♀‍➡	bean ag rith ton cnis dorcha aghaidh ar dheis
-🏃🏿‍♂	fear ag rith ton cnis dorcha
-🏃🏿‍♂‍➡	fear ag rith ton cnis dorcha aghaidh ar dheis
+🏃🏿➡	reathaí ton cnis dorcha aghaidh ar dheis
+🏃🏿♀	bean ag rith ton cnis dorcha
+🏃🏿♀➡	bean ag rith ton cnis dorcha aghaidh ar dheis
+🏃🏿♂	fear ag rith ton cnis dorcha
+🏃🏿♂➡	fear ag rith ton cnis dorcha aghaidh ar dheis
 🏄	duine ag surfáil
-🏄‍♀	bean ag surfáil
-🏄‍♂	fear ag surfáil
+🏄♀	bean ag surfáil
+🏄♂	fear ag surfáil
 🏄🏻	duine ag surfáil ton cnis geal
-🏄🏻‍♀	bean ag surfáil ton cnis geal
-🏄🏻‍♂	fear ag surfáil ton cnis geal
+🏄🏻♀	bean ag surfáil ton cnis geal
+🏄🏻♂	fear ag surfáil ton cnis geal
 🏄🏼	duine ag surfáil ton cnis mheánach-gheal
-🏄🏼‍♀	bean ag surfáil ton cnis mheánach-gheal
-🏄🏼‍♂	fear ag surfáil ton cnis mheánach-gheal
+🏄🏼♀	bean ag surfáil ton cnis mheánach-gheal
+🏄🏼♂	fear ag surfáil ton cnis mheánach-gheal
 🏄🏽	duine ag surfáil ton cnis meánach
-🏄🏽‍♀	bean ag surfáil ton cnis meánach
-🏄🏽‍♂	fear ag surfáil ton cnis meánach
+🏄🏽♀	bean ag surfáil ton cnis meánach
+🏄🏽♂	fear ag surfáil ton cnis meánach
 🏄🏾	duine ag surfáil ton cnis meándorcha
-🏄🏾‍♀	bean ag surfáil ton cnis meándorcha
-🏄🏾‍♂	fear ag surfáil ton cnis meándorcha
+🏄🏾♀	bean ag surfáil ton cnis meándorcha
+🏄🏾♂	fear ag surfáil ton cnis meándorcha
 🏄🏿	duine ag surfáil ton cnis dorcha
-🏄🏿‍♀	bean ag surfáil ton cnis dorcha
-🏄🏿‍♂	fear ag surfáil ton cnis dorcha
+🏄🏿♀	bean ag surfáil ton cnis dorcha
+🏄🏿♂	fear ag surfáil ton cnis dorcha
 🏅	bonn spóirt
 🏆	corn
 🏇	rásaíocht capall
@@ -1043,59 +1044,59 @@ $textwords
 🏈	peil Mheiriceánach
 🏉	rugbaí
 🏊	snámhaí
-🏊‍♀	bean ag snámh
-🏊‍♂	fear ag snámh
+🏊♀	bean ag snámh
+🏊♂	fear ag snámh
 🏊🏻	snámhaí ton cnis geal
-🏊🏻‍♀	bean ag snámh ton cnis geal
-🏊🏻‍♂	fear ag snámh ton cnis geal
+🏊🏻♀	bean ag snámh ton cnis geal
+🏊🏻♂	fear ag snámh ton cnis geal
 🏊🏼	snámhaí ton cnis mheánach-gheal
-🏊🏼‍♀	bean ag snámh ton cnis mheánach-gheal
-🏊🏼‍♂	fear ag snámh ton cnis mheánach-gheal
+🏊🏼♀	bean ag snámh ton cnis mheánach-gheal
+🏊🏼♂	fear ag snámh ton cnis mheánach-gheal
 🏊🏽	snámhaí ton cnis meánach
-🏊🏽‍♀	bean ag snámh ton cnis meánach
-🏊🏽‍♂	fear ag snámh ton cnis meánach
+🏊🏽♀	bean ag snámh ton cnis meánach
+🏊🏽♂	fear ag snámh ton cnis meánach
 🏊🏾	snámhaí ton cnis meándorcha
-🏊🏾‍♀	bean ag snámh ton cnis meándorcha
-🏊🏾‍♂	fear ag snámh ton cnis meándorcha
+🏊🏾♀	bean ag snámh ton cnis meándorcha
+🏊🏾♂	fear ag snámh ton cnis meándorcha
 🏊🏿	snámhaí ton cnis dorcha
-🏊🏿‍♀	bean ag snámh ton cnis dorcha
-🏊🏿‍♂	fear ag snámh ton cnis dorcha
+🏊🏿♀	bean ag snámh ton cnis dorcha
+🏊🏿♂	fear ag snámh ton cnis dorcha
 🏋	duine ag tógáil meachán
-🏋‍♀	bean ag tógáil mheáchan
-🏋‍♂	fear ag tógáil mheáchan
+🏋♀	bean ag tógáil mheáchan
+🏋♂	fear ag tógáil mheáchan
 🏋🏻	duine ag tógáil meachán ton cnis geal
-🏋🏻‍♀	bean ag tógáil mheáchan ton cnis geal
-🏋🏻‍♂	fear ag tógáil mheáchan ton cnis geal
+🏋🏻♀	bean ag tógáil mheáchan ton cnis geal
+🏋🏻♂	fear ag tógáil mheáchan ton cnis geal
 🏋🏼	duine ag tógáil meachán ton cnis mheánach-gheal
-🏋🏼‍♀	bean ag tógáil mheáchan ton cnis mheánach-gheal
-🏋🏼‍♂	fear ag tógáil mheáchan ton cnis mheánach-gheal
+🏋🏼♀	bean ag tógáil mheáchan ton cnis mheánach-gheal
+🏋🏼♂	fear ag tógáil mheáchan ton cnis mheánach-gheal
 🏋🏽	duine ag tógáil meachán ton cnis meánach
-🏋🏽‍♀	bean ag tógáil mheáchan ton cnis meánach
-🏋🏽‍♂	fear ag tógáil mheáchan ton cnis meánach
+🏋🏽♀	bean ag tógáil mheáchan ton cnis meánach
+🏋🏽♂	fear ag tógáil mheáchan ton cnis meánach
 🏋🏾	duine ag tógáil meachán ton cnis meándorcha
-🏋🏾‍♀	bean ag tógáil mheáchan ton cnis meándorcha
-🏋🏾‍♂	fear ag tógáil mheáchan ton cnis meándorcha
+🏋🏾♀	bean ag tógáil mheáchan ton cnis meándorcha
+🏋🏾♂	fear ag tógáil mheáchan ton cnis meándorcha
 🏋🏿	duine ag tógáil meachán ton cnis dorcha
-🏋🏿‍♀	bean ag tógáil mheáchan ton cnis dorcha
-🏋🏿‍♂	fear ag tógáil mheáchan ton cnis dorcha
+🏋🏿♀	bean ag tógáil mheáchan ton cnis dorcha
+🏋🏿♂	fear ag tógáil mheáchan ton cnis dorcha
 🏌	duine ag imirt gailf
-🏌‍♀	bean ag imirt gailf
-🏌‍♂	fear ag imirt gailf
+🏌♀	bean ag imirt gailf
+🏌♂	fear ag imirt gailf
 🏌🏻	duine ag imirt gailf ton cnis geal
-🏌🏻‍♀	bean ag imirt gailf ton cnis geal
-🏌🏻‍♂	fear ag imirt gailf ton cnis geal
+🏌🏻♀	bean ag imirt gailf ton cnis geal
+🏌🏻♂	fear ag imirt gailf ton cnis geal
 🏌🏼	duine ag imirt gailf ton cnis mheánach-gheal
-🏌🏼‍♀	bean ag imirt gailf ton cnis mheánach-gheal
-🏌🏼‍♂	fear ag imirt gailf ton cnis mheánach-gheal
+🏌🏼♀	bean ag imirt gailf ton cnis mheánach-gheal
+🏌🏼♂	fear ag imirt gailf ton cnis mheánach-gheal
 🏌🏽	duine ag imirt gailf ton cnis meánach
-🏌🏽‍♀	bean ag imirt gailf ton cnis meánach
-🏌🏽‍♂	fear ag imirt gailf ton cnis meánach
+🏌🏽♀	bean ag imirt gailf ton cnis meánach
+🏌🏽♂	fear ag imirt gailf ton cnis meánach
 🏌🏾	duine ag imirt gailf ton cnis meándorcha
-🏌🏾‍♀	bean ag imirt gailf ton cnis meándorcha
-🏌🏾‍♂	fear ag imirt gailf ton cnis meándorcha
+🏌🏾♀	bean ag imirt gailf ton cnis meándorcha
+🏌🏾♂	fear ag imirt gailf ton cnis meándorcha
 🏌🏿	duine ag imirt gailf ton cnis dorcha
-🏌🏿‍♀	bean ag imirt gailf ton cnis dorcha
-🏌🏿‍♂	fear ag imirt gailf ton cnis dorcha
+🏌🏿♀	bean ag imirt gailf ton cnis dorcha
+🏌🏿♂	fear ag imirt gailf ton cnis dorcha
 🏍	gluaisrothar
 🏎	carr rása
 🏏	cruicéad
@@ -1133,10 +1134,10 @@ $textwords
 🏯	caisleán Seápánach
 🏰	caisleán Eorpach
 🏳	bratach bhán
-🏳‍⚧	bratach ghorm bhándearg agus bhán
-🏳‍🌈	bratach ildaite
+🏳⚧	bratach ghorm bhándearg agus bhán
+🏳🌈	bratach ildaite
 🏴	bratach dhubh
-🏴‍☠	bratach foghlaithe
+🏴☠	bratach foghlaithe
 🏴󠁧󠁢󠁥󠁮󠁧󠁿	bratach Sasana
 🏴󠁧󠁢󠁳󠁣󠁴󠁿	bratach Albain
 🏴󠁧󠁢󠁷󠁬󠁳󠁿	bratach an Bhreatain Bheag
@@ -1154,7 +1155,7 @@ $textwords
 🐆	liopard
 🐇	coinín
 🐈	cat
-🐈‍⬛	cat dubh
+🐈⬛	cat dubh
 🐉	dragan
 🐊	crogall
 🐋	míol mór
@@ -1168,7 +1169,7 @@ $textwords
 🐓	coileach
 🐔	sicín
 🐕	madra
-🐕‍🦺	mardra seirbhíse
+🐕🦺	mardra seirbhíse
 🐖	muc
 🐗	torc
 🐘	eilifint
@@ -1186,8 +1187,8 @@ $textwords
 🐤	gearrshicín
 🐥	gearrshicín éadain
 🐦	éan
-🐦‍⬛	lon dubh
-🐦‍🔥	feinics
+🐦⬛	lon dubh
+🐦🔥	feinics
 🐧	piongain
 🐨	cóála
 🐩	púdal
@@ -1209,14 +1210,14 @@ $textwords
 🐹	aghaidh hamstair
 🐺	aghaidh mic tíre
 🐻	aghaidh béair
-🐻‍❄	béar bán
+🐻❄	béar bán
 🐼	aghaidh panda
 🐽	srón muice
 🐾	lorg lapaí
 🐿	iora talún
 👀	súile
 👁	súil
-👁‍🗨	súil i mbolgán cainte
+👁🗨	súil i mbolgán cainte
 👂	cluas
 👂🏻	cluas ton cnis geal
 👂🏼	cluas ton cnis mheánach-gheal
@@ -1331,662 +1332,662 @@ $textwords
 👧🏾	cailín ton cnis meándorcha
 👧🏿	cailín ton cnis dorcha
 👨	fear
-👨‍✈	píolóta fireann
-👨‍❤‍👨	lanúin le croí fear fear
-👨‍❤‍💋‍👨	póg fear fear
-👨‍⚕	oibrí sláinte fireann
-👨‍⚖	breitheamh fireann
-👨‍🌾	feirmeoir fireann
-👨‍🍳	cócaire fireann
-👨‍🍼	fear ag beathú linbh
-👨‍🎓	scoláire fir
-👨‍🎤	amhránaí fireann
-👨‍🎨	ealaíontóir fearann
-👨‍🏫	múinteoir fireann
-👨‍🏭	oibrí monarchan fireann
+👨✈	píolóta fireann
+👨❤👨	lanúin le croí fear fear
+👨❤💋👨	póg fear fear
+👨⚕	oibrí sláinte fireann
+👨⚖	breitheamh fireann
+👨🌾	feirmeoir fireann
+👨🍳	cócaire fireann
+👨🍼	fear ag beathú linbh
+👨🎓	scoláire fir
+👨🎤	amhránaí fireann
+👨🎨	ealaíontóir fearann
+👨🏫	múinteoir fireann
+👨🏭	oibrí monarchan fireann
 👨🏻	fear ton cnis geal
-👨🏻‍✈	píolóta fireann ton cnis geal
-👨🏻‍❤‍👨🏻	lanúin le croí fear fear ton cnis geal
-👨🏻‍❤‍👨🏼	lanúin le croí fear fear ton cnis geal ton cnis mheánach-gheal
-👨🏻‍❤‍👨🏽	lanúin le croí fear fear ton cnis geal ton cnis meánach
-👨🏻‍❤‍👨🏾	lanúin le croí fear fear ton cnis geal ton cnis meándorcha
-👨🏻‍❤‍👨🏿	lanúin le croí fear fear ton cnis geal ton cnis dorcha
-👨🏻‍❤‍💋‍👨🏻	póg fear fear ton cnis geal
-👨🏻‍❤‍💋‍👨🏼	póg fear fear ton cnis geal ton cnis mheánach-gheal
-👨🏻‍❤‍💋‍👨🏽	póg fear fear ton cnis geal ton cnis meánach
-👨🏻‍❤‍💋‍👨🏾	póg fear fear ton cnis geal ton cnis meándorcha
-👨🏻‍❤‍💋‍👨🏿	póg fear fear ton cnis geal ton cnis dorcha
-👨🏻‍⚕	oibrí sláinte fireann ton cnis geal
-👨🏻‍⚖	breitheamh fireann ton cnis geal
-👨🏻‍🌾	feirmeoir fireann ton cnis geal
-👨🏻‍🍳	cócaire fireann ton cnis geal
-👨🏻‍🍼	fear ag beathú linbh ton cnis geal
-👨🏻‍🎓	scoláire fir ton cnis geal
-👨🏻‍🎤	amhránaí fireann ton cnis geal
-👨🏻‍🎨	ealaíontóir fearann ton cnis geal
-👨🏻‍🏫	múinteoir fireann ton cnis geal
-👨🏻‍🏭	oibrí monarchan fireann ton cnis geal
-👨🏻‍🐰‍👨🏼	fir le cluasa coiníní orthu ton cnis geal ton cnis mheánach-gheal
-👨🏻‍🐰‍👨🏽	fir le cluasa coiníní orthu ton cnis geal ton cnis meánach
-👨🏻‍🐰‍👨🏾	fir le cluasa coiníní orthu ton cnis geal ton cnis meándorcha
-👨🏻‍🐰‍👨🏿	fir le cluasa coiníní orthu ton cnis geal ton cnis dorcha
-👨🏻‍💻	teicneolaí fireann ton cnis geal
-👨🏻‍💼	oibrí oifige fireann ton cnis geal
-👨🏻‍🔧	meicneoir fireann ton cnis geal
-👨🏻‍🔬	eolaí fireann ton cnis geal
-👨🏻‍🚀	spásaire fireann ton cnis geal
-👨🏻‍🚒	fear múchta dóiteán ton cnis geal
-👨🏻‍🤝‍👨🏼	beirt fhear le chéile ton cnis geal ton cnis mheánach-gheal
-👨🏻‍🤝‍👨🏽	beirt fhear le chéile ton cnis geal ton cnis meánach
-👨🏻‍🤝‍👨🏾	beirt fhear le chéile ton cnis geal ton cnis meándorcha
-👨🏻‍🤝‍👨🏿	beirt fhear le chéile ton cnis geal ton cnis dorcha
-👨🏻‍🦯	fear le cána bán ton cnis geal
-👨🏻‍🦯‍➡	fear le cána bán ton cnis geal aghaidh ar dheis
-👨🏻‍🦰	fear ton cnis geal gruaig rua
-👨🏻‍🦱	fear ton cnis geal gruaig chatach
-👨🏻‍🦲	fear ton cnis geal maol
-👨🏻‍🦳	fear ton cnis geal gruaig bhán
-👨🏻‍🦼	fear i cathaoir rothaí innealta ton cnis geal
-👨🏻‍🦼‍➡	fear i cathaoir rothaí innealta ton cnis geal aghaidh ar dheis
-👨🏻‍🦽	fear i gcathaoir rothaí láimhe ton cnis geal
-👨🏻‍🦽‍➡	fear i gcathaoir rothaí láimhe ton cnis geal aghaidh ar dheis
-👨🏻‍🫯‍👨🏼	fir ag coraíocht ton cnis geal ton cnis mheánach-gheal
-👨🏻‍🫯‍👨🏽	fir ag coraíocht ton cnis geal ton cnis meánach
-👨🏻‍🫯‍👨🏾	fir ag coraíocht ton cnis geal ton cnis meándorcha
-👨🏻‍🫯‍👨🏿	fir ag coraíocht ton cnis geal ton cnis dorcha
+👨🏻✈	píolóta fireann ton cnis geal
+👨🏻❤👨🏻	lanúin le croí fear fear ton cnis geal
+👨🏻❤👨🏼	lanúin le croí fear fear ton cnis geal ton cnis mheánach-gheal
+👨🏻❤👨🏽	lanúin le croí fear fear ton cnis geal ton cnis meánach
+👨🏻❤👨🏾	lanúin le croí fear fear ton cnis geal ton cnis meándorcha
+👨🏻❤👨🏿	lanúin le croí fear fear ton cnis geal ton cnis dorcha
+👨🏻❤💋👨🏻	póg fear fear ton cnis geal
+👨🏻❤💋👨🏼	póg fear fear ton cnis geal ton cnis mheánach-gheal
+👨🏻❤💋👨🏽	póg fear fear ton cnis geal ton cnis meánach
+👨🏻❤💋👨🏾	póg fear fear ton cnis geal ton cnis meándorcha
+👨🏻❤💋👨🏿	póg fear fear ton cnis geal ton cnis dorcha
+👨🏻⚕	oibrí sláinte fireann ton cnis geal
+👨🏻⚖	breitheamh fireann ton cnis geal
+👨🏻🌾	feirmeoir fireann ton cnis geal
+👨🏻🍳	cócaire fireann ton cnis geal
+👨🏻🍼	fear ag beathú linbh ton cnis geal
+👨🏻🎓	scoláire fir ton cnis geal
+👨🏻🎤	amhránaí fireann ton cnis geal
+👨🏻🎨	ealaíontóir fearann ton cnis geal
+👨🏻🏫	múinteoir fireann ton cnis geal
+👨🏻🏭	oibrí monarchan fireann ton cnis geal
+👨🏻🐰👨🏼	fir le cluasa coiníní orthu ton cnis geal ton cnis mheánach-gheal
+👨🏻🐰👨🏽	fir le cluasa coiníní orthu ton cnis geal ton cnis meánach
+👨🏻🐰👨🏾	fir le cluasa coiníní orthu ton cnis geal ton cnis meándorcha
+👨🏻🐰👨🏿	fir le cluasa coiníní orthu ton cnis geal ton cnis dorcha
+👨🏻💻	teicneolaí fireann ton cnis geal
+👨🏻💼	oibrí oifige fireann ton cnis geal
+👨🏻🔧	meicneoir fireann ton cnis geal
+👨🏻🔬	eolaí fireann ton cnis geal
+👨🏻🚀	spásaire fireann ton cnis geal
+👨🏻🚒	fear múchta dóiteán ton cnis geal
+👨🏻🤝👨🏼	beirt fhear le chéile ton cnis geal ton cnis mheánach-gheal
+👨🏻🤝👨🏽	beirt fhear le chéile ton cnis geal ton cnis meánach
+👨🏻🤝👨🏾	beirt fhear le chéile ton cnis geal ton cnis meándorcha
+👨🏻🤝👨🏿	beirt fhear le chéile ton cnis geal ton cnis dorcha
+👨🏻🦯	fear le cána bán ton cnis geal
+👨🏻🦯➡	fear le cána bán ton cnis geal aghaidh ar dheis
+👨🏻🦰	fear ton cnis geal gruaig rua
+👨🏻🦱	fear ton cnis geal gruaig chatach
+👨🏻🦲	fear ton cnis geal maol
+👨🏻🦳	fear ton cnis geal gruaig bhán
+👨🏻🦼	fear i cathaoir rothaí innealta ton cnis geal
+👨🏻🦼➡	fear i cathaoir rothaí innealta ton cnis geal aghaidh ar dheis
+👨🏻🦽	fear i gcathaoir rothaí láimhe ton cnis geal
+👨🏻🦽➡	fear i gcathaoir rothaí láimhe ton cnis geal aghaidh ar dheis
+👨🏻🫯👨🏼	fir ag coraíocht ton cnis geal ton cnis mheánach-gheal
+👨🏻🫯👨🏽	fir ag coraíocht ton cnis geal ton cnis meánach
+👨🏻🫯👨🏾	fir ag coraíocht ton cnis geal ton cnis meándorcha
+👨🏻🫯👨🏿	fir ag coraíocht ton cnis geal ton cnis dorcha
 👨🏼	fear ton cnis mheánach-gheal
-👨🏼‍✈	píolóta fireann ton cnis mheánach-gheal
-👨🏼‍❤‍👨🏻	lanúin le croí fear fear ton cnis mheánach-gheal ton cnis geal
-👨🏼‍❤‍👨🏼	lanúin le croí fear fear ton cnis mheánach-gheal
-👨🏼‍❤‍👨🏽	lanúin le croí fear fear ton cnis mheánach-gheal ton cnis meánach
-👨🏼‍❤‍👨🏾	lanúin le croí fear fear ton cnis mheánach-gheal ton cnis meándorcha
-👨🏼‍❤‍👨🏿	lanúin le croí fear fear ton cnis mheánach-gheal ton cnis dorcha
-👨🏼‍❤‍💋‍👨🏻	póg fear fear ton cnis mheánach-gheal ton cnis geal
-👨🏼‍❤‍💋‍👨🏼	póg fear fear ton cnis mheánach-gheal
-👨🏼‍❤‍💋‍👨🏽	póg fear fear ton cnis mheánach-gheal ton cnis meánach
-👨🏼‍❤‍💋‍👨🏾	póg fear fear ton cnis mheánach-gheal ton cnis meándorcha
-👨🏼‍❤‍💋‍👨🏿	póg fear fear ton cnis mheánach-gheal ton cnis dorcha
-👨🏼‍⚕	oibrí sláinte fireann ton cnis mheánach-gheal
-👨🏼‍⚖	breitheamh fireann ton cnis mheánach-gheal
-👨🏼‍🌾	feirmeoir fireann ton cnis mheánach-gheal
-👨🏼‍🍳	cócaire fireann ton cnis mheánach-gheal
-👨🏼‍🍼	fear ag beathú linbh ton cnis mheánach-gheal
-👨🏼‍🎓	scoláire fir ton cnis mheánach-gheal
-👨🏼‍🎤	amhránaí fireann ton cnis mheánach-gheal
-👨🏼‍🎨	ealaíontóir fearann ton cnis mheánach-gheal
-👨🏼‍🏫	múinteoir fireann ton cnis mheánach-gheal
-👨🏼‍🏭	oibrí monarchan fireann ton cnis mheánach-gheal
-👨🏼‍🐰‍👨🏻	fir le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis geal
-👨🏼‍🐰‍👨🏽	fir le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis meánach
-👨🏼‍🐰‍👨🏾	fir le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis meándorcha
-👨🏼‍🐰‍👨🏿	fir le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis dorcha
-👨🏼‍💻	teicneolaí fireann ton cnis mheánach-gheal
-👨🏼‍💼	oibrí oifige fireann ton cnis mheánach-gheal
-👨🏼‍🔧	meicneoir fireann ton cnis mheánach-gheal
-👨🏼‍🔬	eolaí fireann ton cnis mheánach-gheal
-👨🏼‍🚀	spásaire fireann ton cnis mheánach-gheal
-👨🏼‍🚒	fear múchta dóiteán ton cnis mheánach-gheal
-👨🏼‍🤝‍👨🏻	beirt fhear le chéile ton cnis mheánach-gheal ton cnis geal
-👨🏼‍🤝‍👨🏽	beirt fhear le chéile ton cnis mheánach-gheal ton cnis meánach
-👨🏼‍🤝‍👨🏾	beirt fhear le chéile ton cnis mheánach-gheal ton cnis meándorcha
-👨🏼‍🤝‍👨🏿	beirt fhear le chéile ton cnis mheánach-gheal ton cnis dorcha
-👨🏼‍🦯	fear le cána bán ton cnis mheánach-gheal
-👨🏼‍🦯‍➡	fear le cána bán ton cnis mheánach-gheal aghaidh ar dheis
-👨🏼‍🦰	fear ton cnis mheánach-gheal gruaig rua
-👨🏼‍🦱	fear ton cnis mheánach-gheal gruaig chatach
-👨🏼‍🦲	fear ton cnis mheánach-gheal maol
-👨🏼‍🦳	fear ton cnis mheánach-gheal gruaig bhán
-👨🏼‍🦼	fear i cathaoir rothaí innealta ton cnis mheánach-gheal
-👨🏼‍🦼‍➡	fear i cathaoir rothaí innealta ton cnis mheánach-gheal aghaidh ar dheis
-👨🏼‍🦽	fear i gcathaoir rothaí láimhe ton cnis mheánach-gheal
-👨🏼‍🦽‍➡	fear i gcathaoir rothaí láimhe ton cnis mheánach-gheal aghaidh ar dheis
-👨🏼‍🫯‍👨🏻	fir ag coraíocht ton cnis mheánach-gheal ton cnis geal
-👨🏼‍🫯‍👨🏽	fir ag coraíocht ton cnis mheánach-gheal ton cnis meánach
-👨🏼‍🫯‍👨🏾	fir ag coraíocht ton cnis mheánach-gheal ton cnis meándorcha
-👨🏼‍🫯‍👨🏿	fir ag coraíocht ton cnis mheánach-gheal ton cnis dorcha
+👨🏼✈	píolóta fireann ton cnis mheánach-gheal
+👨🏼❤👨🏻	lanúin le croí fear fear ton cnis mheánach-gheal ton cnis geal
+👨🏼❤👨🏼	lanúin le croí fear fear ton cnis mheánach-gheal
+👨🏼❤👨🏽	lanúin le croí fear fear ton cnis mheánach-gheal ton cnis meánach
+👨🏼❤👨🏾	lanúin le croí fear fear ton cnis mheánach-gheal ton cnis meándorcha
+👨🏼❤👨🏿	lanúin le croí fear fear ton cnis mheánach-gheal ton cnis dorcha
+👨🏼❤💋👨🏻	póg fear fear ton cnis mheánach-gheal ton cnis geal
+👨🏼❤💋👨🏼	póg fear fear ton cnis mheánach-gheal
+👨🏼❤💋👨🏽	póg fear fear ton cnis mheánach-gheal ton cnis meánach
+👨🏼❤💋👨🏾	póg fear fear ton cnis mheánach-gheal ton cnis meándorcha
+👨🏼❤💋👨🏿	póg fear fear ton cnis mheánach-gheal ton cnis dorcha
+👨🏼⚕	oibrí sláinte fireann ton cnis mheánach-gheal
+👨🏼⚖	breitheamh fireann ton cnis mheánach-gheal
+👨🏼🌾	feirmeoir fireann ton cnis mheánach-gheal
+👨🏼🍳	cócaire fireann ton cnis mheánach-gheal
+👨🏼🍼	fear ag beathú linbh ton cnis mheánach-gheal
+👨🏼🎓	scoláire fir ton cnis mheánach-gheal
+👨🏼🎤	amhránaí fireann ton cnis mheánach-gheal
+👨🏼🎨	ealaíontóir fearann ton cnis mheánach-gheal
+👨🏼🏫	múinteoir fireann ton cnis mheánach-gheal
+👨🏼🏭	oibrí monarchan fireann ton cnis mheánach-gheal
+👨🏼🐰👨🏻	fir le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis geal
+👨🏼🐰👨🏽	fir le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis meánach
+👨🏼🐰👨🏾	fir le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis meándorcha
+👨🏼🐰👨🏿	fir le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis dorcha
+👨🏼💻	teicneolaí fireann ton cnis mheánach-gheal
+👨🏼💼	oibrí oifige fireann ton cnis mheánach-gheal
+👨🏼🔧	meicneoir fireann ton cnis mheánach-gheal
+👨🏼🔬	eolaí fireann ton cnis mheánach-gheal
+👨🏼🚀	spásaire fireann ton cnis mheánach-gheal
+👨🏼🚒	fear múchta dóiteán ton cnis mheánach-gheal
+👨🏼🤝👨🏻	beirt fhear le chéile ton cnis mheánach-gheal ton cnis geal
+👨🏼🤝👨🏽	beirt fhear le chéile ton cnis mheánach-gheal ton cnis meánach
+👨🏼🤝👨🏾	beirt fhear le chéile ton cnis mheánach-gheal ton cnis meándorcha
+👨🏼🤝👨🏿	beirt fhear le chéile ton cnis mheánach-gheal ton cnis dorcha
+👨🏼🦯	fear le cána bán ton cnis mheánach-gheal
+👨🏼🦯➡	fear le cána bán ton cnis mheánach-gheal aghaidh ar dheis
+👨🏼🦰	fear ton cnis mheánach-gheal gruaig rua
+👨🏼🦱	fear ton cnis mheánach-gheal gruaig chatach
+👨🏼🦲	fear ton cnis mheánach-gheal maol
+👨🏼🦳	fear ton cnis mheánach-gheal gruaig bhán
+👨🏼🦼	fear i cathaoir rothaí innealta ton cnis mheánach-gheal
+👨🏼🦼➡	fear i cathaoir rothaí innealta ton cnis mheánach-gheal aghaidh ar dheis
+👨🏼🦽	fear i gcathaoir rothaí láimhe ton cnis mheánach-gheal
+👨🏼🦽➡	fear i gcathaoir rothaí láimhe ton cnis mheánach-gheal aghaidh ar dheis
+👨🏼🫯👨🏻	fir ag coraíocht ton cnis mheánach-gheal ton cnis geal
+👨🏼🫯👨🏽	fir ag coraíocht ton cnis mheánach-gheal ton cnis meánach
+👨🏼🫯👨🏾	fir ag coraíocht ton cnis mheánach-gheal ton cnis meándorcha
+👨🏼🫯👨🏿	fir ag coraíocht ton cnis mheánach-gheal ton cnis dorcha
 👨🏽	fear ton cnis meánach
-👨🏽‍✈	píolóta fireann ton cnis meánach
-👨🏽‍❤‍👨🏻	lanúin le croí fear fear ton cnis meánach ton cnis geal
-👨🏽‍❤‍👨🏼	lanúin le croí fear fear ton cnis meánach ton cnis mheánach-gheal
-👨🏽‍❤‍👨🏽	lanúin le croí fear fear ton cnis meánach
-👨🏽‍❤‍👨🏾	lanúin le croí fear fear ton cnis meánach ton cnis meándorcha
-👨🏽‍❤‍👨🏿	lanúin le croí fear fear ton cnis meánach ton cnis dorcha
-👨🏽‍❤‍💋‍👨🏻	póg fear fear ton cnis meánach ton cnis geal
-👨🏽‍❤‍💋‍👨🏼	póg fear fear ton cnis meánach ton cnis mheánach-gheal
-👨🏽‍❤‍💋‍👨🏽	póg fear fear ton cnis meánach
-👨🏽‍❤‍💋‍👨🏾	póg fear fear ton cnis meánach ton cnis meándorcha
-👨🏽‍❤‍💋‍👨🏿	póg fear fear ton cnis meánach ton cnis dorcha
-👨🏽‍⚕	oibrí sláinte fireann ton cnis meánach
-👨🏽‍⚖	breitheamh fireann ton cnis meánach
-👨🏽‍🌾	feirmeoir fireann ton cnis meánach
-👨🏽‍🍳	cócaire fireann ton cnis meánach
-👨🏽‍🍼	fear ag beathú linbh ton cnis meánach
-👨🏽‍🎓	scoláire fir ton cnis meánach
-👨🏽‍🎤	amhránaí fireann ton cnis meánach
-👨🏽‍🎨	ealaíontóir fearann ton cnis meánach
-👨🏽‍🏫	múinteoir fireann ton cnis meánach
-👨🏽‍🏭	oibrí monarchan fireann ton cnis meánach
-👨🏽‍🐰‍👨🏻	fir le cluasa coiníní orthu ton cnis meánach ton cnis geal
-👨🏽‍🐰‍👨🏼	fir le cluasa coiníní orthu ton cnis meánach ton cnis mheánach-gheal
-👨🏽‍🐰‍👨🏾	fir le cluasa coiníní orthu ton cnis meánach ton cnis meándorcha
-👨🏽‍🐰‍👨🏿	fir le cluasa coiníní orthu ton cnis meánach ton cnis dorcha
-👨🏽‍💻	teicneolaí fireann ton cnis meánach
-👨🏽‍💼	oibrí oifige fireann ton cnis meánach
-👨🏽‍🔧	meicneoir fireann ton cnis meánach
-👨🏽‍🔬	eolaí fireann ton cnis meánach
-👨🏽‍🚀	spásaire fireann ton cnis meánach
-👨🏽‍🚒	fear múchta dóiteán ton cnis meánach
-👨🏽‍🤝‍👨🏻	beirt fhear le chéile ton cnis meánach ton cnis geal
-👨🏽‍🤝‍👨🏼	beirt fhear le chéile ton cnis meánach ton cnis mheánach-gheal
-👨🏽‍🤝‍👨🏾	beirt fhear le chéile ton cnis meánach ton cnis meándorcha
-👨🏽‍🤝‍👨🏿	beirt fhear le chéile ton cnis meánach ton cnis dorcha
-👨🏽‍🦯	fear le cána bán ton cnis meánach
-👨🏽‍🦯‍➡	fear le cána bán ton cnis meánach aghaidh ar dheis
-👨🏽‍🦰	fear ton cnis meánach gruaig rua
-👨🏽‍🦱	fear ton cnis meánach gruaig chatach
-👨🏽‍🦲	fear ton cnis meánach maol
-👨🏽‍🦳	fear ton cnis meánach gruaig bhán
-👨🏽‍🦼	fear i cathaoir rothaí innealta ton cnis meánach
-👨🏽‍🦼‍➡	fear i cathaoir rothaí innealta ton cnis meánach aghaidh ar dheis
-👨🏽‍🦽	fear i gcathaoir rothaí láimhe ton cnis meánach
-👨🏽‍🦽‍➡	fear i gcathaoir rothaí láimhe ton cnis meánach aghaidh ar dheis
-👨🏽‍🫯‍👨🏻	fir ag coraíocht ton cnis meánach ton cnis geal
-👨🏽‍🫯‍👨🏼	fir ag coraíocht ton cnis meánach ton cnis mheánach-gheal
-👨🏽‍🫯‍👨🏾	fir ag coraíocht ton cnis meánach ton cnis meándorcha
-👨🏽‍🫯‍👨🏿	fir ag coraíocht ton cnis meánach ton cnis dorcha
+👨🏽✈	píolóta fireann ton cnis meánach
+👨🏽❤👨🏻	lanúin le croí fear fear ton cnis meánach ton cnis geal
+👨🏽❤👨🏼	lanúin le croí fear fear ton cnis meánach ton cnis mheánach-gheal
+👨🏽❤👨🏽	lanúin le croí fear fear ton cnis meánach
+👨🏽❤👨🏾	lanúin le croí fear fear ton cnis meánach ton cnis meándorcha
+👨🏽❤👨🏿	lanúin le croí fear fear ton cnis meánach ton cnis dorcha
+👨🏽❤💋👨🏻	póg fear fear ton cnis meánach ton cnis geal
+👨🏽❤💋👨🏼	póg fear fear ton cnis meánach ton cnis mheánach-gheal
+👨🏽❤💋👨🏽	póg fear fear ton cnis meánach
+👨🏽❤💋👨🏾	póg fear fear ton cnis meánach ton cnis meándorcha
+👨🏽❤💋👨🏿	póg fear fear ton cnis meánach ton cnis dorcha
+👨🏽⚕	oibrí sláinte fireann ton cnis meánach
+👨🏽⚖	breitheamh fireann ton cnis meánach
+👨🏽🌾	feirmeoir fireann ton cnis meánach
+👨🏽🍳	cócaire fireann ton cnis meánach
+👨🏽🍼	fear ag beathú linbh ton cnis meánach
+👨🏽🎓	scoláire fir ton cnis meánach
+👨🏽🎤	amhránaí fireann ton cnis meánach
+👨🏽🎨	ealaíontóir fearann ton cnis meánach
+👨🏽🏫	múinteoir fireann ton cnis meánach
+👨🏽🏭	oibrí monarchan fireann ton cnis meánach
+👨🏽🐰👨🏻	fir le cluasa coiníní orthu ton cnis meánach ton cnis geal
+👨🏽🐰👨🏼	fir le cluasa coiníní orthu ton cnis meánach ton cnis mheánach-gheal
+👨🏽🐰👨🏾	fir le cluasa coiníní orthu ton cnis meánach ton cnis meándorcha
+👨🏽🐰👨🏿	fir le cluasa coiníní orthu ton cnis meánach ton cnis dorcha
+👨🏽💻	teicneolaí fireann ton cnis meánach
+👨🏽💼	oibrí oifige fireann ton cnis meánach
+👨🏽🔧	meicneoir fireann ton cnis meánach
+👨🏽🔬	eolaí fireann ton cnis meánach
+👨🏽🚀	spásaire fireann ton cnis meánach
+👨🏽🚒	fear múchta dóiteán ton cnis meánach
+👨🏽🤝👨🏻	beirt fhear le chéile ton cnis meánach ton cnis geal
+👨🏽🤝👨🏼	beirt fhear le chéile ton cnis meánach ton cnis mheánach-gheal
+👨🏽🤝👨🏾	beirt fhear le chéile ton cnis meánach ton cnis meándorcha
+👨🏽🤝👨🏿	beirt fhear le chéile ton cnis meánach ton cnis dorcha
+👨🏽🦯	fear le cána bán ton cnis meánach
+👨🏽🦯➡	fear le cána bán ton cnis meánach aghaidh ar dheis
+👨🏽🦰	fear ton cnis meánach gruaig rua
+👨🏽🦱	fear ton cnis meánach gruaig chatach
+👨🏽🦲	fear ton cnis meánach maol
+👨🏽🦳	fear ton cnis meánach gruaig bhán
+👨🏽🦼	fear i cathaoir rothaí innealta ton cnis meánach
+👨🏽🦼➡	fear i cathaoir rothaí innealta ton cnis meánach aghaidh ar dheis
+👨🏽🦽	fear i gcathaoir rothaí láimhe ton cnis meánach
+👨🏽🦽➡	fear i gcathaoir rothaí láimhe ton cnis meánach aghaidh ar dheis
+👨🏽🫯👨🏻	fir ag coraíocht ton cnis meánach ton cnis geal
+👨🏽🫯👨🏼	fir ag coraíocht ton cnis meánach ton cnis mheánach-gheal
+👨🏽🫯👨🏾	fir ag coraíocht ton cnis meánach ton cnis meándorcha
+👨🏽🫯👨🏿	fir ag coraíocht ton cnis meánach ton cnis dorcha
 👨🏾	fear ton cnis meándorcha
-👨🏾‍✈	píolóta fireann ton cnis meándorcha
-👨🏾‍❤‍👨🏻	lanúin le croí fear fear ton cnis meándorcha ton cnis geal
-👨🏾‍❤‍👨🏼	lanúin le croí fear fear ton cnis meándorcha ton cnis mheánach-gheal
-👨🏾‍❤‍👨🏽	lanúin le croí fear fear ton cnis meándorcha ton cnis meánach
-👨🏾‍❤‍👨🏾	lanúin le croí fear fear ton cnis meándorcha
-👨🏾‍❤‍👨🏿	lanúin le croí fear fear ton cnis meándorcha ton cnis dorcha
-👨🏾‍❤‍💋‍👨🏻	póg fear fear ton cnis meándorcha ton cnis geal
-👨🏾‍❤‍💋‍👨🏼	póg fear fear ton cnis meándorcha ton cnis mheánach-gheal
-👨🏾‍❤‍💋‍👨🏽	póg fear fear ton cnis meándorcha ton cnis meánach
-👨🏾‍❤‍💋‍👨🏾	póg fear fear ton cnis meándorcha
-👨🏾‍❤‍💋‍👨🏿	póg fear fear ton cnis meándorcha ton cnis dorcha
-👨🏾‍⚕	oibrí sláinte fireann ton cnis meándorcha
-👨🏾‍⚖	breitheamh fireann ton cnis meándorcha
-👨🏾‍🌾	feirmeoir fireann ton cnis meándorcha
-👨🏾‍🍳	cócaire fireann ton cnis meándorcha
-👨🏾‍🍼	fear ag beathú linbh ton cnis meándorcha
-👨🏾‍🎓	scoláire fir ton cnis meándorcha
-👨🏾‍🎤	amhránaí fireann ton cnis meándorcha
-👨🏾‍🎨	ealaíontóir fearann ton cnis meándorcha
-👨🏾‍🏫	múinteoir fireann ton cnis meándorcha
-👨🏾‍🏭	oibrí monarchan fireann ton cnis meándorcha
-👨🏾‍🐰‍👨🏻	fir le cluasa coiníní orthu ton cnis meándorcha ton cnis geal
-👨🏾‍🐰‍👨🏼	fir le cluasa coiníní orthu ton cnis meándorcha ton cnis mheánach-gheal
-👨🏾‍🐰‍👨🏽	fir le cluasa coiníní orthu ton cnis meándorcha ton cnis meánach
-👨🏾‍🐰‍👨🏿	fir le cluasa coiníní orthu ton cnis meándorcha ton cnis dorcha
-👨🏾‍💻	teicneolaí fireann ton cnis meándorcha
-👨🏾‍💼	oibrí oifige fireann ton cnis meándorcha
-👨🏾‍🔧	meicneoir fireann ton cnis meándorcha
-👨🏾‍🔬	eolaí fireann ton cnis meándorcha
-👨🏾‍🚀	spásaire fireann ton cnis meándorcha
-👨🏾‍🚒	fear múchta dóiteán ton cnis meándorcha
-👨🏾‍🤝‍👨🏻	beirt fhear le chéile ton cnis meándorcha ton cnis geal
-👨🏾‍🤝‍👨🏼	beirt fhear le chéile ton cnis meándorcha ton cnis mheánach-gheal
-👨🏾‍🤝‍👨🏽	beirt fhear le chéile ton cnis meándorcha ton cnis meánach
-👨🏾‍🤝‍👨🏿	beirt fhear le chéile ton cnis meándorcha ton cnis dorcha
-👨🏾‍🦯	fear le cána bán ton cnis meándorcha
-👨🏾‍🦯‍➡	fear le cána bán ton cnis meándorcha aghaidh ar dheis
-👨🏾‍🦰	fear ton cnis meándorcha gruaig rua
-👨🏾‍🦱	fear ton cnis meándorcha gruaig chatach
-👨🏾‍🦲	fear ton cnis meándorcha maol
-👨🏾‍🦳	fear ton cnis meándorcha gruaig bhán
-👨🏾‍🦼	fear i cathaoir rothaí innealta ton cnis meándorcha
-👨🏾‍🦼‍➡	fear i cathaoir rothaí innealta ton cnis meándorcha aghaidh ar dheis
-👨🏾‍🦽	fear i gcathaoir rothaí láimhe ton cnis meándorcha
-👨🏾‍🦽‍➡	fear i gcathaoir rothaí láimhe ton cnis meándorcha aghaidh ar dheis
-👨🏾‍🫯‍👨🏻	fir ag coraíocht ton cnis meándorcha ton cnis geal
-👨🏾‍🫯‍👨🏼	fir ag coraíocht ton cnis meándorcha ton cnis mheánach-gheal
-👨🏾‍🫯‍👨🏽	fir ag coraíocht ton cnis meándorcha ton cnis meánach
-👨🏾‍🫯‍👨🏿	fir ag coraíocht ton cnis meándorcha ton cnis dorcha
+👨🏾✈	píolóta fireann ton cnis meándorcha
+👨🏾❤👨🏻	lanúin le croí fear fear ton cnis meándorcha ton cnis geal
+👨🏾❤👨🏼	lanúin le croí fear fear ton cnis meándorcha ton cnis mheánach-gheal
+👨🏾❤👨🏽	lanúin le croí fear fear ton cnis meándorcha ton cnis meánach
+👨🏾❤👨🏾	lanúin le croí fear fear ton cnis meándorcha
+👨🏾❤👨🏿	lanúin le croí fear fear ton cnis meándorcha ton cnis dorcha
+👨🏾❤💋👨🏻	póg fear fear ton cnis meándorcha ton cnis geal
+👨🏾❤💋👨🏼	póg fear fear ton cnis meándorcha ton cnis mheánach-gheal
+👨🏾❤💋👨🏽	póg fear fear ton cnis meándorcha ton cnis meánach
+👨🏾❤💋👨🏾	póg fear fear ton cnis meándorcha
+👨🏾❤💋👨🏿	póg fear fear ton cnis meándorcha ton cnis dorcha
+👨🏾⚕	oibrí sláinte fireann ton cnis meándorcha
+👨🏾⚖	breitheamh fireann ton cnis meándorcha
+👨🏾🌾	feirmeoir fireann ton cnis meándorcha
+👨🏾🍳	cócaire fireann ton cnis meándorcha
+👨🏾🍼	fear ag beathú linbh ton cnis meándorcha
+👨🏾🎓	scoláire fir ton cnis meándorcha
+👨🏾🎤	amhránaí fireann ton cnis meándorcha
+👨🏾🎨	ealaíontóir fearann ton cnis meándorcha
+👨🏾🏫	múinteoir fireann ton cnis meándorcha
+👨🏾🏭	oibrí monarchan fireann ton cnis meándorcha
+👨🏾🐰👨🏻	fir le cluasa coiníní orthu ton cnis meándorcha ton cnis geal
+👨🏾🐰👨🏼	fir le cluasa coiníní orthu ton cnis meándorcha ton cnis mheánach-gheal
+👨🏾🐰👨🏽	fir le cluasa coiníní orthu ton cnis meándorcha ton cnis meánach
+👨🏾🐰👨🏿	fir le cluasa coiníní orthu ton cnis meándorcha ton cnis dorcha
+👨🏾💻	teicneolaí fireann ton cnis meándorcha
+👨🏾💼	oibrí oifige fireann ton cnis meándorcha
+👨🏾🔧	meicneoir fireann ton cnis meándorcha
+👨🏾🔬	eolaí fireann ton cnis meándorcha
+👨🏾🚀	spásaire fireann ton cnis meándorcha
+👨🏾🚒	fear múchta dóiteán ton cnis meándorcha
+👨🏾🤝👨🏻	beirt fhear le chéile ton cnis meándorcha ton cnis geal
+👨🏾🤝👨🏼	beirt fhear le chéile ton cnis meándorcha ton cnis mheánach-gheal
+👨🏾🤝👨🏽	beirt fhear le chéile ton cnis meándorcha ton cnis meánach
+👨🏾🤝👨🏿	beirt fhear le chéile ton cnis meándorcha ton cnis dorcha
+👨🏾🦯	fear le cána bán ton cnis meándorcha
+👨🏾🦯➡	fear le cána bán ton cnis meándorcha aghaidh ar dheis
+👨🏾🦰	fear ton cnis meándorcha gruaig rua
+👨🏾🦱	fear ton cnis meándorcha gruaig chatach
+👨🏾🦲	fear ton cnis meándorcha maol
+👨🏾🦳	fear ton cnis meándorcha gruaig bhán
+👨🏾🦼	fear i cathaoir rothaí innealta ton cnis meándorcha
+👨🏾🦼➡	fear i cathaoir rothaí innealta ton cnis meándorcha aghaidh ar dheis
+👨🏾🦽	fear i gcathaoir rothaí láimhe ton cnis meándorcha
+👨🏾🦽➡	fear i gcathaoir rothaí láimhe ton cnis meándorcha aghaidh ar dheis
+👨🏾🫯👨🏻	fir ag coraíocht ton cnis meándorcha ton cnis geal
+👨🏾🫯👨🏼	fir ag coraíocht ton cnis meándorcha ton cnis mheánach-gheal
+👨🏾🫯👨🏽	fir ag coraíocht ton cnis meándorcha ton cnis meánach
+👨🏾🫯👨🏿	fir ag coraíocht ton cnis meándorcha ton cnis dorcha
 👨🏿	fear ton cnis dorcha
-👨🏿‍✈	píolóta fireann ton cnis dorcha
-👨🏿‍❤‍👨🏻	lanúin le croí fear fear ton cnis dorcha ton cnis geal
-👨🏿‍❤‍👨🏼	lanúin le croí fear fear ton cnis dorcha ton cnis mheánach-gheal
-👨🏿‍❤‍👨🏽	lanúin le croí fear fear ton cnis dorcha ton cnis meánach
-👨🏿‍❤‍👨🏾	lanúin le croí fear fear ton cnis dorcha ton cnis meándorcha
-👨🏿‍❤‍👨🏿	lanúin le croí fear fear ton cnis dorcha
-👨🏿‍❤‍💋‍👨🏻	póg fear fear ton cnis dorcha ton cnis geal
-👨🏿‍❤‍💋‍👨🏼	póg fear fear ton cnis dorcha ton cnis mheánach-gheal
-👨🏿‍❤‍💋‍👨🏽	póg fear fear ton cnis dorcha ton cnis meánach
-👨🏿‍❤‍💋‍👨🏾	póg fear fear ton cnis dorcha ton cnis meándorcha
-👨🏿‍❤‍💋‍👨🏿	póg fear fear ton cnis dorcha
-👨🏿‍⚕	oibrí sláinte fireann ton cnis dorcha
-👨🏿‍⚖	breitheamh fireann ton cnis dorcha
-👨🏿‍🌾	feirmeoir fireann ton cnis dorcha
-👨🏿‍🍳	cócaire fireann ton cnis dorcha
-👨🏿‍🍼	fear ag beathú linbh ton cnis dorcha
-👨🏿‍🎓	scoláire fir ton cnis dorcha
-👨🏿‍🎤	amhránaí fireann ton cnis dorcha
-👨🏿‍🎨	ealaíontóir fearann ton cnis dorcha
-👨🏿‍🏫	múinteoir fireann ton cnis dorcha
-👨🏿‍🏭	oibrí monarchan fireann ton cnis dorcha
-👨🏿‍🐰‍👨🏻	fir le cluasa coiníní orthu ton cnis dorcha ton cnis geal
-👨🏿‍🐰‍👨🏼	fir le cluasa coiníní orthu ton cnis dorcha ton cnis mheánach-gheal
-👨🏿‍🐰‍👨🏽	fir le cluasa coiníní orthu ton cnis dorcha ton cnis meánach
-👨🏿‍🐰‍👨🏾	fir le cluasa coiníní orthu ton cnis dorcha ton cnis meándorcha
-👨🏿‍💻	teicneolaí fireann ton cnis dorcha
-👨🏿‍💼	oibrí oifige fireann ton cnis dorcha
-👨🏿‍🔧	meicneoir fireann ton cnis dorcha
-👨🏿‍🔬	eolaí fireann ton cnis dorcha
-👨🏿‍🚀	spásaire fireann ton cnis dorcha
-👨🏿‍🚒	fear múchta dóiteán ton cnis dorcha
-👨🏿‍🤝‍👨🏻	beirt fhear le chéile ton cnis dorcha ton cnis geal
-👨🏿‍🤝‍👨🏼	beirt fhear le chéile ton cnis dorcha ton cnis mheánach-gheal
-👨🏿‍🤝‍👨🏽	beirt fhear le chéile ton cnis dorcha ton cnis meánach
-👨🏿‍🤝‍👨🏾	beirt fhear le chéile ton cnis dorcha ton cnis meándorcha
-👨🏿‍🦯	fear le cána bán ton cnis dorcha
-👨🏿‍🦯‍➡	fear le cána bán ton cnis dorcha aghaidh ar dheis
-👨🏿‍🦰	fear ton cnis dorcha gruaig rua
-👨🏿‍🦱	fear ton cnis dorcha gruaig chatach
-👨🏿‍🦲	fear ton cnis dorcha maol
-👨🏿‍🦳	fear ton cnis dorcha gruaig bhán
-👨🏿‍🦼	fear i cathaoir rothaí innealta ton cnis dorcha
-👨🏿‍🦼‍➡	fear i cathaoir rothaí innealta ton cnis dorcha aghaidh ar dheis
-👨🏿‍🦽	fear i gcathaoir rothaí láimhe ton cnis dorcha
-👨🏿‍🦽‍➡	fear i gcathaoir rothaí láimhe ton cnis dorcha aghaidh ar dheis
-👨🏿‍🫯‍👨🏻	fir ag coraíocht ton cnis dorcha ton cnis geal
-👨🏿‍🫯‍👨🏼	fir ag coraíocht ton cnis dorcha ton cnis mheánach-gheal
-👨🏿‍🫯‍👨🏽	fir ag coraíocht ton cnis dorcha ton cnis meánach
-👨🏿‍🫯‍👨🏾	fir ag coraíocht ton cnis dorcha ton cnis meándorcha
-👨‍👦	teaghlach fear buachaill
-👨‍👦‍👦	teaghlach fear buachaill buachaill
-👨‍👧	teaghlach fear cailín
-👨‍👧‍👦	teaghlach fear cailín buachaill
-👨‍👧‍👧	teaghlach fear cailín cailín
-👨‍👨‍👦	teaghlach fear fear buachaill
-👨‍👨‍👦‍👦	teaghlach fear fear buachaill buachaill
-👨‍👨‍👧	teaghlach fear fear cailín
-👨‍👨‍👧‍👦	teaghlach fear fear cailín buachaill
-👨‍👨‍👧‍👧	teaghlach fear fear cailín cailín
-👨‍👩‍👦	teaghlach fear bean buachaill
-👨‍👩‍👦‍👦	teaghlach fear bean buachaill buachaill
-👨‍👩‍👧	teaghlach fear bean cailín
-👨‍👩‍👧‍👦	teaghlach fear bean cailín buachaill
-👨‍👩‍👧‍👧	teaghlach fear bean cailín cailín
-👨‍💻	teicneolaí fireann
-👨‍💼	oibrí oifige fireann
-👨‍🔧	meicneoir fireann
-👨‍🔬	eolaí fireann
-👨‍🚀	spásaire fireann
-👨‍🚒	fear múchta dóiteán
-👨‍🦯	fear le cána bán
-👨‍🦯‍➡	fear le cána bán aghaidh ar dheis
-👨‍🦰	fear gruaig rua
-👨‍🦱	fear gruaig chatach
-👨‍🦲	fear maol
-👨‍🦳	fear gruaig bhán
-👨‍🦼	fear i cathaoir rothaí innealta
-👨‍🦼‍➡	fear i cathaoir rothaí innealta aghaidh ar dheis
-👨‍🦽	fear i gcathaoir rothaí láimhe
-👨‍🦽‍➡	fear i gcathaoir rothaí láimhe aghaidh ar dheis
+👨🏿✈	píolóta fireann ton cnis dorcha
+👨🏿❤👨🏻	lanúin le croí fear fear ton cnis dorcha ton cnis geal
+👨🏿❤👨🏼	lanúin le croí fear fear ton cnis dorcha ton cnis mheánach-gheal
+👨🏿❤👨🏽	lanúin le croí fear fear ton cnis dorcha ton cnis meánach
+👨🏿❤👨🏾	lanúin le croí fear fear ton cnis dorcha ton cnis meándorcha
+👨🏿❤👨🏿	lanúin le croí fear fear ton cnis dorcha
+👨🏿❤💋👨🏻	póg fear fear ton cnis dorcha ton cnis geal
+👨🏿❤💋👨🏼	póg fear fear ton cnis dorcha ton cnis mheánach-gheal
+👨🏿❤💋👨🏽	póg fear fear ton cnis dorcha ton cnis meánach
+👨🏿❤💋👨🏾	póg fear fear ton cnis dorcha ton cnis meándorcha
+👨🏿❤💋👨🏿	póg fear fear ton cnis dorcha
+👨🏿⚕	oibrí sláinte fireann ton cnis dorcha
+👨🏿⚖	breitheamh fireann ton cnis dorcha
+👨🏿🌾	feirmeoir fireann ton cnis dorcha
+👨🏿🍳	cócaire fireann ton cnis dorcha
+👨🏿🍼	fear ag beathú linbh ton cnis dorcha
+👨🏿🎓	scoláire fir ton cnis dorcha
+👨🏿🎤	amhránaí fireann ton cnis dorcha
+👨🏿🎨	ealaíontóir fearann ton cnis dorcha
+👨🏿🏫	múinteoir fireann ton cnis dorcha
+👨🏿🏭	oibrí monarchan fireann ton cnis dorcha
+👨🏿🐰👨🏻	fir le cluasa coiníní orthu ton cnis dorcha ton cnis geal
+👨🏿🐰👨🏼	fir le cluasa coiníní orthu ton cnis dorcha ton cnis mheánach-gheal
+👨🏿🐰👨🏽	fir le cluasa coiníní orthu ton cnis dorcha ton cnis meánach
+👨🏿🐰👨🏾	fir le cluasa coiníní orthu ton cnis dorcha ton cnis meándorcha
+👨🏿💻	teicneolaí fireann ton cnis dorcha
+👨🏿💼	oibrí oifige fireann ton cnis dorcha
+👨🏿🔧	meicneoir fireann ton cnis dorcha
+👨🏿🔬	eolaí fireann ton cnis dorcha
+👨🏿🚀	spásaire fireann ton cnis dorcha
+👨🏿🚒	fear múchta dóiteán ton cnis dorcha
+👨🏿🤝👨🏻	beirt fhear le chéile ton cnis dorcha ton cnis geal
+👨🏿🤝👨🏼	beirt fhear le chéile ton cnis dorcha ton cnis mheánach-gheal
+👨🏿🤝👨🏽	beirt fhear le chéile ton cnis dorcha ton cnis meánach
+👨🏿🤝👨🏾	beirt fhear le chéile ton cnis dorcha ton cnis meándorcha
+👨🏿🦯	fear le cána bán ton cnis dorcha
+👨🏿🦯➡	fear le cána bán ton cnis dorcha aghaidh ar dheis
+👨🏿🦰	fear ton cnis dorcha gruaig rua
+👨🏿🦱	fear ton cnis dorcha gruaig chatach
+👨🏿🦲	fear ton cnis dorcha maol
+👨🏿🦳	fear ton cnis dorcha gruaig bhán
+👨🏿🦼	fear i cathaoir rothaí innealta ton cnis dorcha
+👨🏿🦼➡	fear i cathaoir rothaí innealta ton cnis dorcha aghaidh ar dheis
+👨🏿🦽	fear i gcathaoir rothaí láimhe ton cnis dorcha
+👨🏿🦽➡	fear i gcathaoir rothaí láimhe ton cnis dorcha aghaidh ar dheis
+👨🏿🫯👨🏻	fir ag coraíocht ton cnis dorcha ton cnis geal
+👨🏿🫯👨🏼	fir ag coraíocht ton cnis dorcha ton cnis mheánach-gheal
+👨🏿🫯👨🏽	fir ag coraíocht ton cnis dorcha ton cnis meánach
+👨🏿🫯👨🏾	fir ag coraíocht ton cnis dorcha ton cnis meándorcha
+👨👦	teaghlach fear buachaill
+👨👦👦	teaghlach fear buachaill buachaill
+👨👧	teaghlach fear cailín
+👨👧👦	teaghlach fear cailín buachaill
+👨👧👧	teaghlach fear cailín cailín
+👨👨👦	teaghlach fear fear buachaill
+👨👨👦👦	teaghlach fear fear buachaill buachaill
+👨👨👧	teaghlach fear fear cailín
+👨👨👧👦	teaghlach fear fear cailín buachaill
+👨👨👧👧	teaghlach fear fear cailín cailín
+👨👩👦	teaghlach fear bean buachaill
+👨👩👦👦	teaghlach fear bean buachaill buachaill
+👨👩👧	teaghlach fear bean cailín
+👨👩👧👦	teaghlach fear bean cailín buachaill
+👨👩👧👧	teaghlach fear bean cailín cailín
+👨💻	teicneolaí fireann
+👨💼	oibrí oifige fireann
+👨🔧	meicneoir fireann
+👨🔬	eolaí fireann
+👨🚀	spásaire fireann
+👨🚒	fear múchta dóiteán
+👨🦯	fear le cána bán
+👨🦯➡	fear le cána bán aghaidh ar dheis
+👨🦰	fear gruaig rua
+👨🦱	fear gruaig chatach
+👨🦲	fear maol
+👨🦳	fear gruaig bhán
+👨🦼	fear i cathaoir rothaí innealta
+👨🦼➡	fear i cathaoir rothaí innealta aghaidh ar dheis
+👨🦽	fear i gcathaoir rothaí láimhe
+👨🦽➡	fear i gcathaoir rothaí láimhe aghaidh ar dheis
 👩	bean
-👩‍✈	píolóta baineann
-👩‍❤‍👨	lanúin le croí bean fear
-👩‍❤‍👩	lanúin le croí bean bean
-👩‍❤‍💋‍👨	póg bean fear
-👩‍❤‍💋‍👩	póg bean bean
-👩‍⚕	oibrí sláinte baineann
-👩‍⚖	breitheamh baineann
-👩‍🌾	feirmeoir baineann
-👩‍🍳	cócaire baineann
-👩‍🍼	bean ag beathú linbh
-👩‍🎓	scoláire baineann
-👩‍🎤	amhránaí baineann
-👩‍🎨	ealaíontóir baineann
-👩‍🏫	múinteoir baineann
-👩‍🏭	oibrí monarchan baineann
+👩✈	píolóta baineann
+👩❤👨	lanúin le croí bean fear
+👩❤👩	lanúin le croí bean bean
+👩❤💋👨	póg bean fear
+👩❤💋👩	póg bean bean
+👩⚕	oibrí sláinte baineann
+👩⚖	breitheamh baineann
+👩🌾	feirmeoir baineann
+👩🍳	cócaire baineann
+👩🍼	bean ag beathú linbh
+👩🎓	scoláire baineann
+👩🎤	amhránaí baineann
+👩🎨	ealaíontóir baineann
+👩🏫	múinteoir baineann
+👩🏭	oibrí monarchan baineann
 👩🏻	bean ton cnis geal
-👩🏻‍✈	píolóta baineann ton cnis geal
-👩🏻‍❤‍👨🏻	lanúin le croí bean fear ton cnis geal
-👩🏻‍❤‍👨🏼	lanúin le croí bean fear ton cnis geal ton cnis mheánach-gheal
-👩🏻‍❤‍👨🏽	lanúin le croí bean fear ton cnis geal ton cnis meánach
-👩🏻‍❤‍👨🏾	lanúin le croí bean fear ton cnis geal ton cnis meándorcha
-👩🏻‍❤‍👨🏿	lanúin le croí bean fear ton cnis geal ton cnis dorcha
-👩🏻‍❤‍👩🏻	lanúin le croí bean bean ton cnis geal
-👩🏻‍❤‍👩🏼	lanúin le croí bean bean ton cnis geal ton cnis mheánach-gheal
-👩🏻‍❤‍👩🏽	lanúin le croí bean bean ton cnis geal ton cnis meánach
-👩🏻‍❤‍👩🏾	lanúin le croí bean bean ton cnis geal ton cnis meándorcha
-👩🏻‍❤‍👩🏿	lanúin le croí bean bean ton cnis geal ton cnis dorcha
-👩🏻‍❤‍💋‍👨🏻	póg bean fear ton cnis geal
-👩🏻‍❤‍💋‍👨🏼	póg bean fear ton cnis geal ton cnis mheánach-gheal
-👩🏻‍❤‍💋‍👨🏽	póg bean fear ton cnis geal ton cnis meánach
-👩🏻‍❤‍💋‍👨🏾	póg bean fear ton cnis geal ton cnis meándorcha
-👩🏻‍❤‍💋‍👨🏿	póg bean fear ton cnis geal ton cnis dorcha
-👩🏻‍❤‍💋‍👩🏻	póg bean bean ton cnis geal
-👩🏻‍❤‍💋‍👩🏼	póg bean bean ton cnis geal ton cnis mheánach-gheal
-👩🏻‍❤‍💋‍👩🏽	póg bean bean ton cnis geal ton cnis meánach
-👩🏻‍❤‍💋‍👩🏾	póg bean bean ton cnis geal ton cnis meándorcha
-👩🏻‍❤‍💋‍👩🏿	póg bean bean ton cnis geal ton cnis dorcha
-👩🏻‍⚕	oibrí sláinte baineann ton cnis geal
-👩🏻‍⚖	breitheamh baineann ton cnis geal
-👩🏻‍🌾	feirmeoir baineann ton cnis geal
-👩🏻‍🍳	cócaire baineann ton cnis geal
-👩🏻‍🍼	bean ag beathú linbh ton cnis geal
-👩🏻‍🎓	scoláire baineann ton cnis geal
-👩🏻‍🎤	amhránaí baineann ton cnis geal
-👩🏻‍🎨	ealaíontóir baineann ton cnis geal
-👩🏻‍🏫	múinteoir baineann ton cnis geal
-👩🏻‍🏭	oibrí monarchan baineann ton cnis geal
-👩🏻‍🐰‍👩🏼	mná le cluasa coiníní orthu ton cnis geal ton cnis mheánach-gheal
-👩🏻‍🐰‍👩🏽	mná le cluasa coiníní orthu ton cnis geal ton cnis meánach
-👩🏻‍🐰‍👩🏾	mná le cluasa coiníní orthu ton cnis geal ton cnis meándorcha
-👩🏻‍🐰‍👩🏿	mná le cluasa coiníní orthu ton cnis geal ton cnis dorcha
-👩🏻‍💻	teicneolaí baineann ton cnis geal
-👩🏻‍💼	oibrí oifige baineann ton cnis geal
-👩🏻‍🔧	meicneoir baineann ton cnis geal
-👩🏻‍🔬	eolaí baineann ton cnis geal
-👩🏻‍🚀	spásaire baineann ton cnis geal
-👩🏻‍🚒	bean mhúchta dóiteán ton cnis geal
-👩🏻‍🤝‍👨🏼	fear agus bean le chéile ton cnis geal ton cnis mheánach-gheal
-👩🏻‍🤝‍👨🏽	fear agus bean le chéile ton cnis geal ton cnis meánach
-👩🏻‍🤝‍👨🏾	fear agus bean le chéile ton cnis geal ton cnis meándorcha
-👩🏻‍🤝‍👨🏿	fear agus bean le chéile ton cnis geal ton cnis dorcha
-👩🏻‍🤝‍👩🏼	beirt bhan le chéile ton cnis geal ton cnis mheánach-gheal
-👩🏻‍🤝‍👩🏽	beirt bhan le chéile ton cnis geal ton cnis meánach
-👩🏻‍🤝‍👩🏾	beirt bhan le chéile ton cnis geal ton cnis meándorcha
-👩🏻‍🤝‍👩🏿	beirt bhan le chéile ton cnis geal ton cnis dorcha
-👩🏻‍🦯	bean le cána bán ton cnis geal
-👩🏻‍🦯‍➡	bean le cána bán ton cnis geal aghaidh ar dheis
-👩🏻‍🦰	bean ton cnis geal gruaig rua
-👩🏻‍🦱	bean ton cnis geal gruaig chatach
-👩🏻‍🦲	bean ton cnis geal maol
-👩🏻‍🦳	bean ton cnis geal gruaig bhán
-👩🏻‍🦼	bean i gcathaoir rothaí innealta ton cnis geal
-👩🏻‍🦼‍➡	bean i gcathaoir rothaí innealta ton cnis geal aghaidh ar dheis
-👩🏻‍🦽	bean i gcathaoir rothaí láimhe ton cnis geal
-👩🏻‍🦽‍➡	bean i gcathaoir rothaí láimhe ton cnis geal aghaidh ar dheis
-👩🏻‍🫯‍👩🏼	mná ag coraíocht ton cnis geal ton cnis mheánach-gheal
-👩🏻‍🫯‍👩🏽	mná ag coraíocht ton cnis geal ton cnis meánach
-👩🏻‍🫯‍👩🏾	mná ag coraíocht ton cnis geal ton cnis meándorcha
-👩🏻‍🫯‍👩🏿	mná ag coraíocht ton cnis geal ton cnis dorcha
+👩🏻✈	píolóta baineann ton cnis geal
+👩🏻❤👨🏻	lanúin le croí bean fear ton cnis geal
+👩🏻❤👨🏼	lanúin le croí bean fear ton cnis geal ton cnis mheánach-gheal
+👩🏻❤👨🏽	lanúin le croí bean fear ton cnis geal ton cnis meánach
+👩🏻❤👨🏾	lanúin le croí bean fear ton cnis geal ton cnis meándorcha
+👩🏻❤👨🏿	lanúin le croí bean fear ton cnis geal ton cnis dorcha
+👩🏻❤👩🏻	lanúin le croí bean bean ton cnis geal
+👩🏻❤👩🏼	lanúin le croí bean bean ton cnis geal ton cnis mheánach-gheal
+👩🏻❤👩🏽	lanúin le croí bean bean ton cnis geal ton cnis meánach
+👩🏻❤👩🏾	lanúin le croí bean bean ton cnis geal ton cnis meándorcha
+👩🏻❤👩🏿	lanúin le croí bean bean ton cnis geal ton cnis dorcha
+👩🏻❤💋👨🏻	póg bean fear ton cnis geal
+👩🏻❤💋👨🏼	póg bean fear ton cnis geal ton cnis mheánach-gheal
+👩🏻❤💋👨🏽	póg bean fear ton cnis geal ton cnis meánach
+👩🏻❤💋👨🏾	póg bean fear ton cnis geal ton cnis meándorcha
+👩🏻❤💋👨🏿	póg bean fear ton cnis geal ton cnis dorcha
+👩🏻❤💋👩🏻	póg bean bean ton cnis geal
+👩🏻❤💋👩🏼	póg bean bean ton cnis geal ton cnis mheánach-gheal
+👩🏻❤💋👩🏽	póg bean bean ton cnis geal ton cnis meánach
+👩🏻❤💋👩🏾	póg bean bean ton cnis geal ton cnis meándorcha
+👩🏻❤💋👩🏿	póg bean bean ton cnis geal ton cnis dorcha
+👩🏻⚕	oibrí sláinte baineann ton cnis geal
+👩🏻⚖	breitheamh baineann ton cnis geal
+👩🏻🌾	feirmeoir baineann ton cnis geal
+👩🏻🍳	cócaire baineann ton cnis geal
+👩🏻🍼	bean ag beathú linbh ton cnis geal
+👩🏻🎓	scoláire baineann ton cnis geal
+👩🏻🎤	amhránaí baineann ton cnis geal
+👩🏻🎨	ealaíontóir baineann ton cnis geal
+👩🏻🏫	múinteoir baineann ton cnis geal
+👩🏻🏭	oibrí monarchan baineann ton cnis geal
+👩🏻🐰👩🏼	mná le cluasa coiníní orthu ton cnis geal ton cnis mheánach-gheal
+👩🏻🐰👩🏽	mná le cluasa coiníní orthu ton cnis geal ton cnis meánach
+👩🏻🐰👩🏾	mná le cluasa coiníní orthu ton cnis geal ton cnis meándorcha
+👩🏻🐰👩🏿	mná le cluasa coiníní orthu ton cnis geal ton cnis dorcha
+👩🏻💻	teicneolaí baineann ton cnis geal
+👩🏻💼	oibrí oifige baineann ton cnis geal
+👩🏻🔧	meicneoir baineann ton cnis geal
+👩🏻🔬	eolaí baineann ton cnis geal
+👩🏻🚀	spásaire baineann ton cnis geal
+👩🏻🚒	bean mhúchta dóiteán ton cnis geal
+👩🏻🤝👨🏼	fear agus bean le chéile ton cnis geal ton cnis mheánach-gheal
+👩🏻🤝👨🏽	fear agus bean le chéile ton cnis geal ton cnis meánach
+👩🏻🤝👨🏾	fear agus bean le chéile ton cnis geal ton cnis meándorcha
+👩🏻🤝👨🏿	fear agus bean le chéile ton cnis geal ton cnis dorcha
+👩🏻🤝👩🏼	beirt bhan le chéile ton cnis geal ton cnis mheánach-gheal
+👩🏻🤝👩🏽	beirt bhan le chéile ton cnis geal ton cnis meánach
+👩🏻🤝👩🏾	beirt bhan le chéile ton cnis geal ton cnis meándorcha
+👩🏻🤝👩🏿	beirt bhan le chéile ton cnis geal ton cnis dorcha
+👩🏻🦯	bean le cána bán ton cnis geal
+👩🏻🦯➡	bean le cána bán ton cnis geal aghaidh ar dheis
+👩🏻🦰	bean ton cnis geal gruaig rua
+👩🏻🦱	bean ton cnis geal gruaig chatach
+👩🏻🦲	bean ton cnis geal maol
+👩🏻🦳	bean ton cnis geal gruaig bhán
+👩🏻🦼	bean i gcathaoir rothaí innealta ton cnis geal
+👩🏻🦼➡	bean i gcathaoir rothaí innealta ton cnis geal aghaidh ar dheis
+👩🏻🦽	bean i gcathaoir rothaí láimhe ton cnis geal
+👩🏻🦽➡	bean i gcathaoir rothaí láimhe ton cnis geal aghaidh ar dheis
+👩🏻🫯👩🏼	mná ag coraíocht ton cnis geal ton cnis mheánach-gheal
+👩🏻🫯👩🏽	mná ag coraíocht ton cnis geal ton cnis meánach
+👩🏻🫯👩🏾	mná ag coraíocht ton cnis geal ton cnis meándorcha
+👩🏻🫯👩🏿	mná ag coraíocht ton cnis geal ton cnis dorcha
 👩🏼	bean ton cnis mheánach-gheal
-👩🏼‍✈	píolóta baineann ton cnis mheánach-gheal
-👩🏼‍❤‍👨🏻	lanúin le croí bean fear ton cnis mheánach-gheal ton cnis geal
-👩🏼‍❤‍👨🏼	lanúin le croí bean fear ton cnis mheánach-gheal
-👩🏼‍❤‍👨🏽	lanúin le croí bean fear ton cnis mheánach-gheal ton cnis meánach
-👩🏼‍❤‍👨🏾	lanúin le croí bean fear ton cnis mheánach-gheal ton cnis meándorcha
-👩🏼‍❤‍👨🏿	lanúin le croí bean fear ton cnis mheánach-gheal ton cnis dorcha
-👩🏼‍❤‍👩🏻	lanúin le croí bean bean ton cnis mheánach-gheal ton cnis geal
-👩🏼‍❤‍👩🏼	lanúin le croí bean bean ton cnis mheánach-gheal
-👩🏼‍❤‍👩🏽	lanúin le croí bean bean ton cnis mheánach-gheal ton cnis meánach
-👩🏼‍❤‍👩🏾	lanúin le croí bean bean ton cnis mheánach-gheal ton cnis meándorcha
-👩🏼‍❤‍👩🏿	lanúin le croí bean bean ton cnis mheánach-gheal ton cnis dorcha
-👩🏼‍❤‍💋‍👨🏻	póg bean fear ton cnis mheánach-gheal ton cnis geal
-👩🏼‍❤‍💋‍👨🏼	póg bean fear ton cnis mheánach-gheal
-👩🏼‍❤‍💋‍👨🏽	póg bean fear ton cnis mheánach-gheal ton cnis meánach
-👩🏼‍❤‍💋‍👨🏾	póg bean fear ton cnis mheánach-gheal ton cnis meándorcha
-👩🏼‍❤‍💋‍👨🏿	póg bean fear ton cnis mheánach-gheal ton cnis dorcha
-👩🏼‍❤‍💋‍👩🏻	póg bean bean ton cnis mheánach-gheal ton cnis geal
-👩🏼‍❤‍💋‍👩🏼	póg bean bean ton cnis mheánach-gheal
-👩🏼‍❤‍💋‍👩🏽	póg bean bean ton cnis mheánach-gheal ton cnis meánach
-👩🏼‍❤‍💋‍👩🏾	póg bean bean ton cnis mheánach-gheal ton cnis meándorcha
-👩🏼‍❤‍💋‍👩🏿	póg bean bean ton cnis mheánach-gheal ton cnis dorcha
-👩🏼‍⚕	oibrí sláinte baineann ton cnis mheánach-gheal
-👩🏼‍⚖	breitheamh baineann ton cnis mheánach-gheal
-👩🏼‍🌾	feirmeoir baineann ton cnis mheánach-gheal
-👩🏼‍🍳	cócaire baineann ton cnis mheánach-gheal
-👩🏼‍🍼	bean ag beathú linbh ton cnis mheánach-gheal
-👩🏼‍🎓	scoláire baineann ton cnis mheánach-gheal
-👩🏼‍🎤	amhránaí baineann ton cnis mheánach-gheal
-👩🏼‍🎨	ealaíontóir baineann ton cnis mheánach-gheal
-👩🏼‍🏫	múinteoir baineann ton cnis mheánach-gheal
-👩🏼‍🏭	oibrí monarchan baineann ton cnis mheánach-gheal
-👩🏼‍🐰‍👩🏻	mná le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis geal
-👩🏼‍🐰‍👩🏽	mná le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis meánach
-👩🏼‍🐰‍👩🏾	mná le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis meándorcha
-👩🏼‍🐰‍👩🏿	mná le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis dorcha
-👩🏼‍💻	teicneolaí baineann ton cnis mheánach-gheal
-👩🏼‍💼	oibrí oifige baineann ton cnis mheánach-gheal
-👩🏼‍🔧	meicneoir baineann ton cnis mheánach-gheal
-👩🏼‍🔬	eolaí baineann ton cnis mheánach-gheal
-👩🏼‍🚀	spásaire baineann ton cnis mheánach-gheal
-👩🏼‍🚒	bean mhúchta dóiteán ton cnis mheánach-gheal
-👩🏼‍🤝‍👨🏻	fear agus bean le chéile ton cnis mheánach-gheal ton cnis geal
-👩🏼‍🤝‍👨🏽	fear agus bean le chéile ton cnis mheánach-gheal ton cnis meánach
-👩🏼‍🤝‍👨🏾	fear agus bean le chéile ton cnis mheánach-gheal ton cnis meándorcha
-👩🏼‍🤝‍👨🏿	fear agus bean le chéile ton cnis mheánach-gheal ton cnis dorcha
-👩🏼‍🤝‍👩🏻	beirt bhan le chéile ton cnis mheánach-gheal ton cnis geal
-👩🏼‍🤝‍👩🏽	beirt bhan le chéile ton cnis mheánach-gheal ton cnis meánach
-👩🏼‍🤝‍👩🏾	beirt bhan le chéile ton cnis mheánach-gheal ton cnis meándorcha
-👩🏼‍🤝‍👩🏿	beirt bhan le chéile ton cnis mheánach-gheal ton cnis dorcha
-👩🏼‍🦯	bean le cána bán ton cnis mheánach-gheal
-👩🏼‍🦯‍➡	bean le cána bán ton cnis mheánach-gheal aghaidh ar dheis
-👩🏼‍🦰	bean ton cnis mheánach-gheal gruaig rua
-👩🏼‍🦱	bean ton cnis mheánach-gheal gruaig chatach
-👩🏼‍🦲	bean ton cnis mheánach-gheal maol
-👩🏼‍🦳	bean ton cnis mheánach-gheal gruaig bhán
-👩🏼‍🦼	bean i gcathaoir rothaí innealta ton cnis mheánach-gheal
-👩🏼‍🦼‍➡	bean i gcathaoir rothaí innealta ton cnis mheánach-gheal aghaidh ar dheis
-👩🏼‍🦽	bean i gcathaoir rothaí láimhe ton cnis mheánach-gheal
-👩🏼‍🦽‍➡	bean i gcathaoir rothaí láimhe ton cnis mheánach-gheal aghaidh ar dheis
-👩🏼‍🫯‍👩🏻	mná ag coraíocht ton cnis mheánach-gheal ton cnis geal
-👩🏼‍🫯‍👩🏽	mná ag coraíocht ton cnis mheánach-gheal ton cnis meánach
-👩🏼‍🫯‍👩🏾	mná ag coraíocht ton cnis mheánach-gheal ton cnis meándorcha
-👩🏼‍🫯‍👩🏿	mná ag coraíocht ton cnis mheánach-gheal ton cnis dorcha
+👩🏼✈	píolóta baineann ton cnis mheánach-gheal
+👩🏼❤👨🏻	lanúin le croí bean fear ton cnis mheánach-gheal ton cnis geal
+👩🏼❤👨🏼	lanúin le croí bean fear ton cnis mheánach-gheal
+👩🏼❤👨🏽	lanúin le croí bean fear ton cnis mheánach-gheal ton cnis meánach
+👩🏼❤👨🏾	lanúin le croí bean fear ton cnis mheánach-gheal ton cnis meándorcha
+👩🏼❤👨🏿	lanúin le croí bean fear ton cnis mheánach-gheal ton cnis dorcha
+👩🏼❤👩🏻	lanúin le croí bean bean ton cnis mheánach-gheal ton cnis geal
+👩🏼❤👩🏼	lanúin le croí bean bean ton cnis mheánach-gheal
+👩🏼❤👩🏽	lanúin le croí bean bean ton cnis mheánach-gheal ton cnis meánach
+👩🏼❤👩🏾	lanúin le croí bean bean ton cnis mheánach-gheal ton cnis meándorcha
+👩🏼❤👩🏿	lanúin le croí bean bean ton cnis mheánach-gheal ton cnis dorcha
+👩🏼❤💋👨🏻	póg bean fear ton cnis mheánach-gheal ton cnis geal
+👩🏼❤💋👨🏼	póg bean fear ton cnis mheánach-gheal
+👩🏼❤💋👨🏽	póg bean fear ton cnis mheánach-gheal ton cnis meánach
+👩🏼❤💋👨🏾	póg bean fear ton cnis mheánach-gheal ton cnis meándorcha
+👩🏼❤💋👨🏿	póg bean fear ton cnis mheánach-gheal ton cnis dorcha
+👩🏼❤💋👩🏻	póg bean bean ton cnis mheánach-gheal ton cnis geal
+👩🏼❤💋👩🏼	póg bean bean ton cnis mheánach-gheal
+👩🏼❤💋👩🏽	póg bean bean ton cnis mheánach-gheal ton cnis meánach
+👩🏼❤💋👩🏾	póg bean bean ton cnis mheánach-gheal ton cnis meándorcha
+👩🏼❤💋👩🏿	póg bean bean ton cnis mheánach-gheal ton cnis dorcha
+👩🏼⚕	oibrí sláinte baineann ton cnis mheánach-gheal
+👩🏼⚖	breitheamh baineann ton cnis mheánach-gheal
+👩🏼🌾	feirmeoir baineann ton cnis mheánach-gheal
+👩🏼🍳	cócaire baineann ton cnis mheánach-gheal
+👩🏼🍼	bean ag beathú linbh ton cnis mheánach-gheal
+👩🏼🎓	scoláire baineann ton cnis mheánach-gheal
+👩🏼🎤	amhránaí baineann ton cnis mheánach-gheal
+👩🏼🎨	ealaíontóir baineann ton cnis mheánach-gheal
+👩🏼🏫	múinteoir baineann ton cnis mheánach-gheal
+👩🏼🏭	oibrí monarchan baineann ton cnis mheánach-gheal
+👩🏼🐰👩🏻	mná le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis geal
+👩🏼🐰👩🏽	mná le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis meánach
+👩🏼🐰👩🏾	mná le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis meándorcha
+👩🏼🐰👩🏿	mná le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis dorcha
+👩🏼💻	teicneolaí baineann ton cnis mheánach-gheal
+👩🏼💼	oibrí oifige baineann ton cnis mheánach-gheal
+👩🏼🔧	meicneoir baineann ton cnis mheánach-gheal
+👩🏼🔬	eolaí baineann ton cnis mheánach-gheal
+👩🏼🚀	spásaire baineann ton cnis mheánach-gheal
+👩🏼🚒	bean mhúchta dóiteán ton cnis mheánach-gheal
+👩🏼🤝👨🏻	fear agus bean le chéile ton cnis mheánach-gheal ton cnis geal
+👩🏼🤝👨🏽	fear agus bean le chéile ton cnis mheánach-gheal ton cnis meánach
+👩🏼🤝👨🏾	fear agus bean le chéile ton cnis mheánach-gheal ton cnis meándorcha
+👩🏼🤝👨🏿	fear agus bean le chéile ton cnis mheánach-gheal ton cnis dorcha
+👩🏼🤝👩🏻	beirt bhan le chéile ton cnis mheánach-gheal ton cnis geal
+👩🏼🤝👩🏽	beirt bhan le chéile ton cnis mheánach-gheal ton cnis meánach
+👩🏼🤝👩🏾	beirt bhan le chéile ton cnis mheánach-gheal ton cnis meándorcha
+👩🏼🤝👩🏿	beirt bhan le chéile ton cnis mheánach-gheal ton cnis dorcha
+👩🏼🦯	bean le cána bán ton cnis mheánach-gheal
+👩🏼🦯➡	bean le cána bán ton cnis mheánach-gheal aghaidh ar dheis
+👩🏼🦰	bean ton cnis mheánach-gheal gruaig rua
+👩🏼🦱	bean ton cnis mheánach-gheal gruaig chatach
+👩🏼🦲	bean ton cnis mheánach-gheal maol
+👩🏼🦳	bean ton cnis mheánach-gheal gruaig bhán
+👩🏼🦼	bean i gcathaoir rothaí innealta ton cnis mheánach-gheal
+👩🏼🦼➡	bean i gcathaoir rothaí innealta ton cnis mheánach-gheal aghaidh ar dheis
+👩🏼🦽	bean i gcathaoir rothaí láimhe ton cnis mheánach-gheal
+👩🏼🦽➡	bean i gcathaoir rothaí láimhe ton cnis mheánach-gheal aghaidh ar dheis
+👩🏼🫯👩🏻	mná ag coraíocht ton cnis mheánach-gheal ton cnis geal
+👩🏼🫯👩🏽	mná ag coraíocht ton cnis mheánach-gheal ton cnis meánach
+👩🏼🫯👩🏾	mná ag coraíocht ton cnis mheánach-gheal ton cnis meándorcha
+👩🏼🫯👩🏿	mná ag coraíocht ton cnis mheánach-gheal ton cnis dorcha
 👩🏽	bean ton cnis meánach
-👩🏽‍✈	píolóta baineann ton cnis meánach
-👩🏽‍❤‍👨🏻	lanúin le croí bean fear ton cnis meánach ton cnis geal
-👩🏽‍❤‍👨🏼	lanúin le croí bean fear ton cnis meánach ton cnis mheánach-gheal
-👩🏽‍❤‍👨🏽	lanúin le croí bean fear ton cnis meánach
-👩🏽‍❤‍👨🏾	lanúin le croí bean fear ton cnis meánach ton cnis meándorcha
-👩🏽‍❤‍👨🏿	lanúin le croí bean fear ton cnis meánach ton cnis dorcha
-👩🏽‍❤‍👩🏻	lanúin le croí bean bean ton cnis meánach ton cnis geal
-👩🏽‍❤‍👩🏼	lanúin le croí bean bean ton cnis meánach ton cnis mheánach-gheal
-👩🏽‍❤‍👩🏽	lanúin le croí bean bean ton cnis meánach
-👩🏽‍❤‍👩🏾	lanúin le croí bean bean ton cnis meánach ton cnis meándorcha
-👩🏽‍❤‍👩🏿	lanúin le croí bean bean ton cnis meánach ton cnis dorcha
-👩🏽‍❤‍💋‍👨🏻	póg bean fear ton cnis meánach ton cnis geal
-👩🏽‍❤‍💋‍👨🏼	póg bean fear ton cnis meánach ton cnis mheánach-gheal
-👩🏽‍❤‍💋‍👨🏽	póg bean fear ton cnis meánach
-👩🏽‍❤‍💋‍👨🏾	póg bean fear ton cnis meánach ton cnis meándorcha
-👩🏽‍❤‍💋‍👨🏿	póg bean fear ton cnis meánach ton cnis dorcha
-👩🏽‍❤‍💋‍👩🏻	póg bean bean ton cnis meánach ton cnis geal
-👩🏽‍❤‍💋‍👩🏼	póg bean bean ton cnis meánach ton cnis mheánach-gheal
-👩🏽‍❤‍💋‍👩🏽	póg bean bean ton cnis meánach
-👩🏽‍❤‍💋‍👩🏾	póg bean bean ton cnis meánach ton cnis meándorcha
-👩🏽‍❤‍💋‍👩🏿	póg bean bean ton cnis meánach ton cnis dorcha
-👩🏽‍⚕	oibrí sláinte baineann ton cnis meánach
-👩🏽‍⚖	breitheamh baineann ton cnis meánach
-👩🏽‍🌾	feirmeoir baineann ton cnis meánach
-👩🏽‍🍳	cócaire baineann ton cnis meánach
-👩🏽‍🍼	bean ag beathú linbh ton cnis meánach
-👩🏽‍🎓	scoláire baineann ton cnis meánach
-👩🏽‍🎤	amhránaí baineann ton cnis meánach
-👩🏽‍🎨	ealaíontóir baineann ton cnis meánach
-👩🏽‍🏫	múinteoir baineann ton cnis meánach
-👩🏽‍🏭	oibrí monarchan baineann ton cnis meánach
-👩🏽‍🐰‍👩🏻	mná le cluasa coiníní orthu ton cnis meánach ton cnis geal
-👩🏽‍🐰‍👩🏼	mná le cluasa coiníní orthu ton cnis meánach ton cnis mheánach-gheal
-👩🏽‍🐰‍👩🏾	mná le cluasa coiníní orthu ton cnis meánach ton cnis meándorcha
-👩🏽‍🐰‍👩🏿	mná le cluasa coiníní orthu ton cnis meánach ton cnis dorcha
-👩🏽‍💻	teicneolaí baineann ton cnis meánach
-👩🏽‍💼	oibrí oifige baineann ton cnis meánach
-👩🏽‍🔧	meicneoir baineann ton cnis meánach
-👩🏽‍🔬	eolaí baineann ton cnis meánach
-👩🏽‍🚀	spásaire baineann ton cnis meánach
-👩🏽‍🚒	bean mhúchta dóiteán ton cnis meánach
-👩🏽‍🤝‍👨🏻	fear agus bean le chéile ton cnis meánach ton cnis geal
-👩🏽‍🤝‍👨🏼	fear agus bean le chéile ton cnis meánach ton cnis mheánach-gheal
-👩🏽‍🤝‍👨🏾	fear agus bean le chéile ton cnis meánach ton cnis meándorcha
-👩🏽‍🤝‍👨🏿	fear agus bean le chéile ton cnis meánach ton cnis dorcha
-👩🏽‍🤝‍👩🏻	beirt bhan le chéile ton cnis meánach ton cnis geal
-👩🏽‍🤝‍👩🏼	beirt bhan le chéile ton cnis meánach ton cnis mheánach-gheal
-👩🏽‍🤝‍👩🏾	beirt bhan le chéile ton cnis meánach ton cnis meándorcha
-👩🏽‍🤝‍👩🏿	beirt bhan le chéile ton cnis meánach ton cnis dorcha
-👩🏽‍🦯	bean le cána bán ton cnis meánach
-👩🏽‍🦯‍➡	bean le cána bán ton cnis meánach aghaidh ar dheis
-👩🏽‍🦰	bean ton cnis meánach gruaig rua
-👩🏽‍🦱	bean ton cnis meánach gruaig chatach
-👩🏽‍🦲	bean ton cnis meánach maol
-👩🏽‍🦳	bean ton cnis meánach gruaig bhán
-👩🏽‍🦼	bean i gcathaoir rothaí innealta ton cnis meánach
-👩🏽‍🦼‍➡	bean i gcathaoir rothaí innealta ton cnis meánach aghaidh ar dheis
-👩🏽‍🦽	bean i gcathaoir rothaí láimhe ton cnis meánach
-👩🏽‍🦽‍➡	bean i gcathaoir rothaí láimhe ton cnis meánach aghaidh ar dheis
-👩🏽‍🫯‍👩🏻	mná ag coraíocht ton cnis meánach ton cnis geal
-👩🏽‍🫯‍👩🏼	mná ag coraíocht ton cnis meánach ton cnis mheánach-gheal
-👩🏽‍🫯‍👩🏾	mná ag coraíocht ton cnis meánach ton cnis meándorcha
-👩🏽‍🫯‍👩🏿	mná ag coraíocht ton cnis meánach ton cnis dorcha
+👩🏽✈	píolóta baineann ton cnis meánach
+👩🏽❤👨🏻	lanúin le croí bean fear ton cnis meánach ton cnis geal
+👩🏽❤👨🏼	lanúin le croí bean fear ton cnis meánach ton cnis mheánach-gheal
+👩🏽❤👨🏽	lanúin le croí bean fear ton cnis meánach
+👩🏽❤👨🏾	lanúin le croí bean fear ton cnis meánach ton cnis meándorcha
+👩🏽❤👨🏿	lanúin le croí bean fear ton cnis meánach ton cnis dorcha
+👩🏽❤👩🏻	lanúin le croí bean bean ton cnis meánach ton cnis geal
+👩🏽❤👩🏼	lanúin le croí bean bean ton cnis meánach ton cnis mheánach-gheal
+👩🏽❤👩🏽	lanúin le croí bean bean ton cnis meánach
+👩🏽❤👩🏾	lanúin le croí bean bean ton cnis meánach ton cnis meándorcha
+👩🏽❤👩🏿	lanúin le croí bean bean ton cnis meánach ton cnis dorcha
+👩🏽❤💋👨🏻	póg bean fear ton cnis meánach ton cnis geal
+👩🏽❤💋👨🏼	póg bean fear ton cnis meánach ton cnis mheánach-gheal
+👩🏽❤💋👨🏽	póg bean fear ton cnis meánach
+👩🏽❤💋👨🏾	póg bean fear ton cnis meánach ton cnis meándorcha
+👩🏽❤💋👨🏿	póg bean fear ton cnis meánach ton cnis dorcha
+👩🏽❤💋👩🏻	póg bean bean ton cnis meánach ton cnis geal
+👩🏽❤💋👩🏼	póg bean bean ton cnis meánach ton cnis mheánach-gheal
+👩🏽❤💋👩🏽	póg bean bean ton cnis meánach
+👩🏽❤💋👩🏾	póg bean bean ton cnis meánach ton cnis meándorcha
+👩🏽❤💋👩🏿	póg bean bean ton cnis meánach ton cnis dorcha
+👩🏽⚕	oibrí sláinte baineann ton cnis meánach
+👩🏽⚖	breitheamh baineann ton cnis meánach
+👩🏽🌾	feirmeoir baineann ton cnis meánach
+👩🏽🍳	cócaire baineann ton cnis meánach
+👩🏽🍼	bean ag beathú linbh ton cnis meánach
+👩🏽🎓	scoláire baineann ton cnis meánach
+👩🏽🎤	amhránaí baineann ton cnis meánach
+👩🏽🎨	ealaíontóir baineann ton cnis meánach
+👩🏽🏫	múinteoir baineann ton cnis meánach
+👩🏽🏭	oibrí monarchan baineann ton cnis meánach
+👩🏽🐰👩🏻	mná le cluasa coiníní orthu ton cnis meánach ton cnis geal
+👩🏽🐰👩🏼	mná le cluasa coiníní orthu ton cnis meánach ton cnis mheánach-gheal
+👩🏽🐰👩🏾	mná le cluasa coiníní orthu ton cnis meánach ton cnis meándorcha
+👩🏽🐰👩🏿	mná le cluasa coiníní orthu ton cnis meánach ton cnis dorcha
+👩🏽💻	teicneolaí baineann ton cnis meánach
+👩🏽💼	oibrí oifige baineann ton cnis meánach
+👩🏽🔧	meicneoir baineann ton cnis meánach
+👩🏽🔬	eolaí baineann ton cnis meánach
+👩🏽🚀	spásaire baineann ton cnis meánach
+👩🏽🚒	bean mhúchta dóiteán ton cnis meánach
+👩🏽🤝👨🏻	fear agus bean le chéile ton cnis meánach ton cnis geal
+👩🏽🤝👨🏼	fear agus bean le chéile ton cnis meánach ton cnis mheánach-gheal
+👩🏽🤝👨🏾	fear agus bean le chéile ton cnis meánach ton cnis meándorcha
+👩🏽🤝👨🏿	fear agus bean le chéile ton cnis meánach ton cnis dorcha
+👩🏽🤝👩🏻	beirt bhan le chéile ton cnis meánach ton cnis geal
+👩🏽🤝👩🏼	beirt bhan le chéile ton cnis meánach ton cnis mheánach-gheal
+👩🏽🤝👩🏾	beirt bhan le chéile ton cnis meánach ton cnis meándorcha
+👩🏽🤝👩🏿	beirt bhan le chéile ton cnis meánach ton cnis dorcha
+👩🏽🦯	bean le cána bán ton cnis meánach
+👩🏽🦯➡	bean le cána bán ton cnis meánach aghaidh ar dheis
+👩🏽🦰	bean ton cnis meánach gruaig rua
+👩🏽🦱	bean ton cnis meánach gruaig chatach
+👩🏽🦲	bean ton cnis meánach maol
+👩🏽🦳	bean ton cnis meánach gruaig bhán
+👩🏽🦼	bean i gcathaoir rothaí innealta ton cnis meánach
+👩🏽🦼➡	bean i gcathaoir rothaí innealta ton cnis meánach aghaidh ar dheis
+👩🏽🦽	bean i gcathaoir rothaí láimhe ton cnis meánach
+👩🏽🦽➡	bean i gcathaoir rothaí láimhe ton cnis meánach aghaidh ar dheis
+👩🏽🫯👩🏻	mná ag coraíocht ton cnis meánach ton cnis geal
+👩🏽🫯👩🏼	mná ag coraíocht ton cnis meánach ton cnis mheánach-gheal
+👩🏽🫯👩🏾	mná ag coraíocht ton cnis meánach ton cnis meándorcha
+👩🏽🫯👩🏿	mná ag coraíocht ton cnis meánach ton cnis dorcha
 👩🏾	bean ton cnis meándorcha
-👩🏾‍✈	píolóta baineann ton cnis meándorcha
-👩🏾‍❤‍👨🏻	lanúin le croí bean fear ton cnis meándorcha ton cnis geal
-👩🏾‍❤‍👨🏼	lanúin le croí bean fear ton cnis meándorcha ton cnis mheánach-gheal
-👩🏾‍❤‍👨🏽	lanúin le croí bean fear ton cnis meándorcha ton cnis meánach
-👩🏾‍❤‍👨🏾	lanúin le croí bean fear ton cnis meándorcha
-👩🏾‍❤‍👨🏿	lanúin le croí bean fear ton cnis meándorcha ton cnis dorcha
-👩🏾‍❤‍👩🏻	lanúin le croí bean bean ton cnis meándorcha ton cnis geal
-👩🏾‍❤‍👩🏼	lanúin le croí bean bean ton cnis meándorcha ton cnis mheánach-gheal
-👩🏾‍❤‍👩🏽	lanúin le croí bean bean ton cnis meándorcha ton cnis meánach
-👩🏾‍❤‍👩🏾	lanúin le croí bean bean ton cnis meándorcha
-👩🏾‍❤‍👩🏿	lanúin le croí bean bean ton cnis meándorcha ton cnis dorcha
-👩🏾‍❤‍💋‍👨🏻	póg bean fear ton cnis meándorcha ton cnis geal
-👩🏾‍❤‍💋‍👨🏼	póg bean fear ton cnis meándorcha ton cnis mheánach-gheal
-👩🏾‍❤‍💋‍👨🏽	póg bean fear ton cnis meándorcha ton cnis meánach
-👩🏾‍❤‍💋‍👨🏾	póg bean fear ton cnis meándorcha
-👩🏾‍❤‍💋‍👨🏿	póg bean fear ton cnis meándorcha ton cnis dorcha
-👩🏾‍❤‍💋‍👩🏻	póg bean bean ton cnis meándorcha ton cnis geal
-👩🏾‍❤‍💋‍👩🏼	póg bean bean ton cnis meándorcha ton cnis mheánach-gheal
-👩🏾‍❤‍💋‍👩🏽	póg bean bean ton cnis meándorcha ton cnis meánach
-👩🏾‍❤‍💋‍👩🏾	póg bean bean ton cnis meándorcha
-👩🏾‍❤‍💋‍👩🏿	póg bean bean ton cnis meándorcha ton cnis dorcha
-👩🏾‍⚕	oibrí sláinte baineann ton cnis meándorcha
-👩🏾‍⚖	breitheamh baineann ton cnis meándorcha
-👩🏾‍🌾	feirmeoir baineann ton cnis meándorcha
-👩🏾‍🍳	cócaire baineann ton cnis meándorcha
-👩🏾‍🍼	bean ag beathú linbh ton cnis meándorcha
-👩🏾‍🎓	scoláire baineann ton cnis meándorcha
-👩🏾‍🎤	amhránaí baineann ton cnis meándorcha
-👩🏾‍🎨	ealaíontóir baineann ton cnis meándorcha
-👩🏾‍🏫	múinteoir baineann ton cnis meándorcha
-👩🏾‍🏭	oibrí monarchan baineann ton cnis meándorcha
-👩🏾‍🐰‍👩🏻	mná le cluasa coiníní orthu ton cnis meándorcha ton cnis geal
-👩🏾‍🐰‍👩🏼	mná le cluasa coiníní orthu ton cnis meándorcha ton cnis mheánach-gheal
-👩🏾‍🐰‍👩🏽	mná le cluasa coiníní orthu ton cnis meándorcha ton cnis meánach
-👩🏾‍🐰‍👩🏿	mná le cluasa coiníní orthu ton cnis meándorcha ton cnis dorcha
-👩🏾‍💻	teicneolaí baineann ton cnis meándorcha
-👩🏾‍💼	oibrí oifige baineann ton cnis meándorcha
-👩🏾‍🔧	meicneoir baineann ton cnis meándorcha
-👩🏾‍🔬	eolaí baineann ton cnis meándorcha
-👩🏾‍🚀	spásaire baineann ton cnis meándorcha
-👩🏾‍🚒	bean mhúchta dóiteán ton cnis meándorcha
-👩🏾‍🤝‍👨🏻	fear agus bean le chéile ton cnis meándorcha ton cnis geal
-👩🏾‍🤝‍👨🏼	fear agus bean le chéile ton cnis meándorcha ton cnis mheánach-gheal
-👩🏾‍🤝‍👨🏽	fear agus bean le chéile ton cnis meándorcha ton cnis meánach
-👩🏾‍🤝‍👨🏿	fear agus bean le chéile ton cnis meándorcha ton cnis dorcha
-👩🏾‍🤝‍👩🏻	beirt bhan le chéile ton cnis meándorcha ton cnis geal
-👩🏾‍🤝‍👩🏼	beirt bhan le chéile ton cnis meándorcha ton cnis mheánach-gheal
-👩🏾‍🤝‍👩🏽	beirt bhan le chéile ton cnis meándorcha ton cnis meánach
-👩🏾‍🤝‍👩🏿	beirt bhan le chéile ton cnis meándorcha ton cnis dorcha
-👩🏾‍🦯	bean le cána bán ton cnis meándorcha
-👩🏾‍🦯‍➡	bean le cána bán ton cnis meándorcha aghaidh ar dheis
-👩🏾‍🦰	bean ton cnis meándorcha gruaig rua
-👩🏾‍🦱	bean ton cnis meándorcha gruaig chatach
-👩🏾‍🦲	bean ton cnis meándorcha maol
-👩🏾‍🦳	bean ton cnis meándorcha gruaig bhán
-👩🏾‍🦼	bean i gcathaoir rothaí innealta ton cnis meándorcha
-👩🏾‍🦼‍➡	bean i gcathaoir rothaí innealta ton cnis meándorcha aghaidh ar dheis
-👩🏾‍🦽	bean i gcathaoir rothaí láimhe ton cnis meándorcha
-👩🏾‍🦽‍➡	bean i gcathaoir rothaí láimhe ton cnis meándorcha aghaidh ar dheis
-👩🏾‍🫯‍👩🏻	mná ag coraíocht ton cnis meándorcha ton cnis geal
-👩🏾‍🫯‍👩🏼	mná ag coraíocht ton cnis meándorcha ton cnis mheánach-gheal
-👩🏾‍🫯‍👩🏽	mná ag coraíocht ton cnis meándorcha ton cnis meánach
-👩🏾‍🫯‍👩🏿	mná ag coraíocht ton cnis meándorcha ton cnis dorcha
+👩🏾✈	píolóta baineann ton cnis meándorcha
+👩🏾❤👨🏻	lanúin le croí bean fear ton cnis meándorcha ton cnis geal
+👩🏾❤👨🏼	lanúin le croí bean fear ton cnis meándorcha ton cnis mheánach-gheal
+👩🏾❤👨🏽	lanúin le croí bean fear ton cnis meándorcha ton cnis meánach
+👩🏾❤👨🏾	lanúin le croí bean fear ton cnis meándorcha
+👩🏾❤👨🏿	lanúin le croí bean fear ton cnis meándorcha ton cnis dorcha
+👩🏾❤👩🏻	lanúin le croí bean bean ton cnis meándorcha ton cnis geal
+👩🏾❤👩🏼	lanúin le croí bean bean ton cnis meándorcha ton cnis mheánach-gheal
+👩🏾❤👩🏽	lanúin le croí bean bean ton cnis meándorcha ton cnis meánach
+👩🏾❤👩🏾	lanúin le croí bean bean ton cnis meándorcha
+👩🏾❤👩🏿	lanúin le croí bean bean ton cnis meándorcha ton cnis dorcha
+👩🏾❤💋👨🏻	póg bean fear ton cnis meándorcha ton cnis geal
+👩🏾❤💋👨🏼	póg bean fear ton cnis meándorcha ton cnis mheánach-gheal
+👩🏾❤💋👨🏽	póg bean fear ton cnis meándorcha ton cnis meánach
+👩🏾❤💋👨🏾	póg bean fear ton cnis meándorcha
+👩🏾❤💋👨🏿	póg bean fear ton cnis meándorcha ton cnis dorcha
+👩🏾❤💋👩🏻	póg bean bean ton cnis meándorcha ton cnis geal
+👩🏾❤💋👩🏼	póg bean bean ton cnis meándorcha ton cnis mheánach-gheal
+👩🏾❤💋👩🏽	póg bean bean ton cnis meándorcha ton cnis meánach
+👩🏾❤💋👩🏾	póg bean bean ton cnis meándorcha
+👩🏾❤💋👩🏿	póg bean bean ton cnis meándorcha ton cnis dorcha
+👩🏾⚕	oibrí sláinte baineann ton cnis meándorcha
+👩🏾⚖	breitheamh baineann ton cnis meándorcha
+👩🏾🌾	feirmeoir baineann ton cnis meándorcha
+👩🏾🍳	cócaire baineann ton cnis meándorcha
+👩🏾🍼	bean ag beathú linbh ton cnis meándorcha
+👩🏾🎓	scoláire baineann ton cnis meándorcha
+👩🏾🎤	amhránaí baineann ton cnis meándorcha
+👩🏾🎨	ealaíontóir baineann ton cnis meándorcha
+👩🏾🏫	múinteoir baineann ton cnis meándorcha
+👩🏾🏭	oibrí monarchan baineann ton cnis meándorcha
+👩🏾🐰👩🏻	mná le cluasa coiníní orthu ton cnis meándorcha ton cnis geal
+👩🏾🐰👩🏼	mná le cluasa coiníní orthu ton cnis meándorcha ton cnis mheánach-gheal
+👩🏾🐰👩🏽	mná le cluasa coiníní orthu ton cnis meándorcha ton cnis meánach
+👩🏾🐰👩🏿	mná le cluasa coiníní orthu ton cnis meándorcha ton cnis dorcha
+👩🏾💻	teicneolaí baineann ton cnis meándorcha
+👩🏾💼	oibrí oifige baineann ton cnis meándorcha
+👩🏾🔧	meicneoir baineann ton cnis meándorcha
+👩🏾🔬	eolaí baineann ton cnis meándorcha
+👩🏾🚀	spásaire baineann ton cnis meándorcha
+👩🏾🚒	bean mhúchta dóiteán ton cnis meándorcha
+👩🏾🤝👨🏻	fear agus bean le chéile ton cnis meándorcha ton cnis geal
+👩🏾🤝👨🏼	fear agus bean le chéile ton cnis meándorcha ton cnis mheánach-gheal
+👩🏾🤝👨🏽	fear agus bean le chéile ton cnis meándorcha ton cnis meánach
+👩🏾🤝👨🏿	fear agus bean le chéile ton cnis meándorcha ton cnis dorcha
+👩🏾🤝👩🏻	beirt bhan le chéile ton cnis meándorcha ton cnis geal
+👩🏾🤝👩🏼	beirt bhan le chéile ton cnis meándorcha ton cnis mheánach-gheal
+👩🏾🤝👩🏽	beirt bhan le chéile ton cnis meándorcha ton cnis meánach
+👩🏾🤝👩🏿	beirt bhan le chéile ton cnis meándorcha ton cnis dorcha
+👩🏾🦯	bean le cána bán ton cnis meándorcha
+👩🏾🦯➡	bean le cána bán ton cnis meándorcha aghaidh ar dheis
+👩🏾🦰	bean ton cnis meándorcha gruaig rua
+👩🏾🦱	bean ton cnis meándorcha gruaig chatach
+👩🏾🦲	bean ton cnis meándorcha maol
+👩🏾🦳	bean ton cnis meándorcha gruaig bhán
+👩🏾🦼	bean i gcathaoir rothaí innealta ton cnis meándorcha
+👩🏾🦼➡	bean i gcathaoir rothaí innealta ton cnis meándorcha aghaidh ar dheis
+👩🏾🦽	bean i gcathaoir rothaí láimhe ton cnis meándorcha
+👩🏾🦽➡	bean i gcathaoir rothaí láimhe ton cnis meándorcha aghaidh ar dheis
+👩🏾🫯👩🏻	mná ag coraíocht ton cnis meándorcha ton cnis geal
+👩🏾🫯👩🏼	mná ag coraíocht ton cnis meándorcha ton cnis mheánach-gheal
+👩🏾🫯👩🏽	mná ag coraíocht ton cnis meándorcha ton cnis meánach
+👩🏾🫯👩🏿	mná ag coraíocht ton cnis meándorcha ton cnis dorcha
 👩🏿	bean ton cnis dorcha
-👩🏿‍✈	píolóta baineann ton cnis dorcha
-👩🏿‍❤‍👨🏻	lanúin le croí bean fear ton cnis dorcha ton cnis geal
-👩🏿‍❤‍👨🏼	lanúin le croí bean fear ton cnis dorcha ton cnis mheánach-gheal
-👩🏿‍❤‍👨🏽	lanúin le croí bean fear ton cnis dorcha ton cnis meánach
-👩🏿‍❤‍👨🏾	lanúin le croí bean fear ton cnis dorcha ton cnis meándorcha
-👩🏿‍❤‍👨🏿	lanúin le croí bean fear ton cnis dorcha
-👩🏿‍❤‍👩🏻	lanúin le croí bean bean ton cnis dorcha ton cnis geal
-👩🏿‍❤‍👩🏼	lanúin le croí bean bean ton cnis dorcha ton cnis mheánach-gheal
-👩🏿‍❤‍👩🏽	lanúin le croí bean bean ton cnis dorcha ton cnis meánach
-👩🏿‍❤‍👩🏾	lanúin le croí bean bean ton cnis dorcha ton cnis meándorcha
-👩🏿‍❤‍👩🏿	lanúin le croí bean bean ton cnis dorcha
-👩🏿‍❤‍💋‍👨🏻	póg bean fear ton cnis dorcha ton cnis geal
-👩🏿‍❤‍💋‍👨🏼	póg bean fear ton cnis dorcha ton cnis mheánach-gheal
-👩🏿‍❤‍💋‍👨🏽	póg bean fear ton cnis dorcha ton cnis meánach
-👩🏿‍❤‍💋‍👨🏾	póg bean fear ton cnis dorcha ton cnis meándorcha
-👩🏿‍❤‍💋‍👨🏿	póg bean fear ton cnis dorcha
-👩🏿‍❤‍💋‍👩🏻	póg bean bean ton cnis dorcha ton cnis geal
-👩🏿‍❤‍💋‍👩🏼	póg bean bean ton cnis dorcha ton cnis mheánach-gheal
-👩🏿‍❤‍💋‍👩🏽	póg bean bean ton cnis dorcha ton cnis meánach
-👩🏿‍❤‍💋‍👩🏾	póg bean bean ton cnis dorcha ton cnis meándorcha
-👩🏿‍❤‍💋‍👩🏿	póg bean bean ton cnis dorcha
-👩🏿‍⚕	oibrí sláinte baineann ton cnis dorcha
-👩🏿‍⚖	breitheamh baineann ton cnis dorcha
-👩🏿‍🌾	feirmeoir baineann ton cnis dorcha
-👩🏿‍🍳	cócaire baineann ton cnis dorcha
-👩🏿‍🍼	bean ag beathú linbh ton cnis dorcha
-👩🏿‍🎓	scoláire baineann ton cnis dorcha
-👩🏿‍🎤	amhránaí baineann ton cnis dorcha
-👩🏿‍🎨	ealaíontóir baineann ton cnis dorcha
-👩🏿‍🏫	múinteoir baineann ton cnis dorcha
-👩🏿‍🏭	oibrí monarchan baineann ton cnis dorcha
-👩🏿‍🐰‍👩🏻	mná le cluasa coiníní orthu ton cnis dorcha ton cnis geal
-👩🏿‍🐰‍👩🏼	mná le cluasa coiníní orthu ton cnis dorcha ton cnis mheánach-gheal
-👩🏿‍🐰‍👩🏽	mná le cluasa coiníní orthu ton cnis dorcha ton cnis meánach
-👩🏿‍🐰‍👩🏾	mná le cluasa coiníní orthu ton cnis dorcha ton cnis meándorcha
-👩🏿‍💻	teicneolaí baineann ton cnis dorcha
-👩🏿‍💼	oibrí oifige baineann ton cnis dorcha
-👩🏿‍🔧	meicneoir baineann ton cnis dorcha
-👩🏿‍🔬	eolaí baineann ton cnis dorcha
-👩🏿‍🚀	spásaire baineann ton cnis dorcha
-👩🏿‍🚒	bean mhúchta dóiteán ton cnis dorcha
-👩🏿‍🤝‍👨🏻	fear agus bean le chéile ton cnis dorcha ton cnis geal
-👩🏿‍🤝‍👨🏼	fear agus bean le chéile ton cnis dorcha ton cnis mheánach-gheal
-👩🏿‍🤝‍👨🏽	fear agus bean le chéile ton cnis dorcha ton cnis meánach
-👩🏿‍🤝‍👨🏾	fear agus bean le chéile ton cnis dorcha ton cnis meándorcha
-👩🏿‍🤝‍👩🏻	beirt bhan le chéile ton cnis dorcha ton cnis geal
-👩🏿‍🤝‍👩🏼	beirt bhan le chéile ton cnis dorcha ton cnis mheánach-gheal
-👩🏿‍🤝‍👩🏽	beirt bhan le chéile ton cnis dorcha ton cnis meánach
-👩🏿‍🤝‍👩🏾	beirt bhan le chéile ton cnis dorcha ton cnis meándorcha
-👩🏿‍🦯	bean le cána bán ton cnis dorcha
-👩🏿‍🦯‍➡	bean le cána bán ton cnis dorcha aghaidh ar dheis
-👩🏿‍🦰	bean ton cnis dorcha gruaig rua
-👩🏿‍🦱	bean ton cnis dorcha gruaig chatach
-👩🏿‍🦲	bean ton cnis dorcha maol
-👩🏿‍🦳	bean ton cnis dorcha gruaig bhán
-👩🏿‍🦼	bean i gcathaoir rothaí innealta ton cnis dorcha
-👩🏿‍🦼‍➡	bean i gcathaoir rothaí innealta ton cnis dorcha aghaidh ar dheis
-👩🏿‍🦽	bean i gcathaoir rothaí láimhe ton cnis dorcha
-👩🏿‍🦽‍➡	bean i gcathaoir rothaí láimhe ton cnis dorcha aghaidh ar dheis
-👩🏿‍🫯‍👩🏻	mná ag coraíocht ton cnis dorcha ton cnis geal
-👩🏿‍🫯‍👩🏼	mná ag coraíocht ton cnis dorcha ton cnis mheánach-gheal
-👩🏿‍🫯‍👩🏽	mná ag coraíocht ton cnis dorcha ton cnis meánach
-👩🏿‍🫯‍👩🏾	mná ag coraíocht ton cnis dorcha ton cnis meándorcha
-👩‍👦	teaghlach bean buachaill
-👩‍👦‍👦	teaghlach bean buachaill buachaill
-👩‍👧	teaghlach bean cailín
-👩‍👧‍👦	teaghlach bean cailín buachaill
-👩‍👧‍👧	teaghlach bean cailín cailín
-👩‍👩‍👦	teaghlach bean bean buachaill
-👩‍👩‍👦‍👦	teaghlach bean bean buachaill buachaill
-👩‍👩‍👧	teaghlach bean bean cailín
-👩‍👩‍👧‍👦	teaghlach bean bean cailín buachaill
-👩‍👩‍👧‍👧	teaghlach bean bean cailín cailín
-👩‍💻	teicneolaí baineann
-👩‍💼	oibrí oifige baineann
-👩‍🔧	meicneoir baineann
-👩‍🔬	eolaí baineann
-👩‍🚀	spásaire baineann
-👩‍🚒	bean mhúchta dóiteán
-👩‍🦯	bean le cána bán
-👩‍🦯‍➡	bean le cána bán aghaidh ar dheis
-👩‍🦰	bean gruaig rua
-👩‍🦱	bean gruaig chatach
-👩‍🦲	bean maol
-👩‍🦳	bean gruaig bhán
-👩‍🦼	bean i gcathaoir rothaí innealta
-👩‍🦼‍➡	bean i gcathaoir rothaí innealta aghaidh ar dheis
-👩‍🦽	bean i gcathaoir rothaí láimhe
-👩‍🦽‍➡	bean i gcathaoir rothaí láimhe aghaidh ar dheis
+👩🏿✈	píolóta baineann ton cnis dorcha
+👩🏿❤👨🏻	lanúin le croí bean fear ton cnis dorcha ton cnis geal
+👩🏿❤👨🏼	lanúin le croí bean fear ton cnis dorcha ton cnis mheánach-gheal
+👩🏿❤👨🏽	lanúin le croí bean fear ton cnis dorcha ton cnis meánach
+👩🏿❤👨🏾	lanúin le croí bean fear ton cnis dorcha ton cnis meándorcha
+👩🏿❤👨🏿	lanúin le croí bean fear ton cnis dorcha
+👩🏿❤👩🏻	lanúin le croí bean bean ton cnis dorcha ton cnis geal
+👩🏿❤👩🏼	lanúin le croí bean bean ton cnis dorcha ton cnis mheánach-gheal
+👩🏿❤👩🏽	lanúin le croí bean bean ton cnis dorcha ton cnis meánach
+👩🏿❤👩🏾	lanúin le croí bean bean ton cnis dorcha ton cnis meándorcha
+👩🏿❤👩🏿	lanúin le croí bean bean ton cnis dorcha
+👩🏿❤💋👨🏻	póg bean fear ton cnis dorcha ton cnis geal
+👩🏿❤💋👨🏼	póg bean fear ton cnis dorcha ton cnis mheánach-gheal
+👩🏿❤💋👨🏽	póg bean fear ton cnis dorcha ton cnis meánach
+👩🏿❤💋👨🏾	póg bean fear ton cnis dorcha ton cnis meándorcha
+👩🏿❤💋👨🏿	póg bean fear ton cnis dorcha
+👩🏿❤💋👩🏻	póg bean bean ton cnis dorcha ton cnis geal
+👩🏿❤💋👩🏼	póg bean bean ton cnis dorcha ton cnis mheánach-gheal
+👩🏿❤💋👩🏽	póg bean bean ton cnis dorcha ton cnis meánach
+👩🏿❤💋👩🏾	póg bean bean ton cnis dorcha ton cnis meándorcha
+👩🏿❤💋👩🏿	póg bean bean ton cnis dorcha
+👩🏿⚕	oibrí sláinte baineann ton cnis dorcha
+👩🏿⚖	breitheamh baineann ton cnis dorcha
+👩🏿🌾	feirmeoir baineann ton cnis dorcha
+👩🏿🍳	cócaire baineann ton cnis dorcha
+👩🏿🍼	bean ag beathú linbh ton cnis dorcha
+👩🏿🎓	scoláire baineann ton cnis dorcha
+👩🏿🎤	amhránaí baineann ton cnis dorcha
+👩🏿🎨	ealaíontóir baineann ton cnis dorcha
+👩🏿🏫	múinteoir baineann ton cnis dorcha
+👩🏿🏭	oibrí monarchan baineann ton cnis dorcha
+👩🏿🐰👩🏻	mná le cluasa coiníní orthu ton cnis dorcha ton cnis geal
+👩🏿🐰👩🏼	mná le cluasa coiníní orthu ton cnis dorcha ton cnis mheánach-gheal
+👩🏿🐰👩🏽	mná le cluasa coiníní orthu ton cnis dorcha ton cnis meánach
+👩🏿🐰👩🏾	mná le cluasa coiníní orthu ton cnis dorcha ton cnis meándorcha
+👩🏿💻	teicneolaí baineann ton cnis dorcha
+👩🏿💼	oibrí oifige baineann ton cnis dorcha
+👩🏿🔧	meicneoir baineann ton cnis dorcha
+👩🏿🔬	eolaí baineann ton cnis dorcha
+👩🏿🚀	spásaire baineann ton cnis dorcha
+👩🏿🚒	bean mhúchta dóiteán ton cnis dorcha
+👩🏿🤝👨🏻	fear agus bean le chéile ton cnis dorcha ton cnis geal
+👩🏿🤝👨🏼	fear agus bean le chéile ton cnis dorcha ton cnis mheánach-gheal
+👩🏿🤝👨🏽	fear agus bean le chéile ton cnis dorcha ton cnis meánach
+👩🏿🤝👨🏾	fear agus bean le chéile ton cnis dorcha ton cnis meándorcha
+👩🏿🤝👩🏻	beirt bhan le chéile ton cnis dorcha ton cnis geal
+👩🏿🤝👩🏼	beirt bhan le chéile ton cnis dorcha ton cnis mheánach-gheal
+👩🏿🤝👩🏽	beirt bhan le chéile ton cnis dorcha ton cnis meánach
+👩🏿🤝👩🏾	beirt bhan le chéile ton cnis dorcha ton cnis meándorcha
+👩🏿🦯	bean le cána bán ton cnis dorcha
+👩🏿🦯➡	bean le cána bán ton cnis dorcha aghaidh ar dheis
+👩🏿🦰	bean ton cnis dorcha gruaig rua
+👩🏿🦱	bean ton cnis dorcha gruaig chatach
+👩🏿🦲	bean ton cnis dorcha maol
+👩🏿🦳	bean ton cnis dorcha gruaig bhán
+👩🏿🦼	bean i gcathaoir rothaí innealta ton cnis dorcha
+👩🏿🦼➡	bean i gcathaoir rothaí innealta ton cnis dorcha aghaidh ar dheis
+👩🏿🦽	bean i gcathaoir rothaí láimhe ton cnis dorcha
+👩🏿🦽➡	bean i gcathaoir rothaí láimhe ton cnis dorcha aghaidh ar dheis
+👩🏿🫯👩🏻	mná ag coraíocht ton cnis dorcha ton cnis geal
+👩🏿🫯👩🏼	mná ag coraíocht ton cnis dorcha ton cnis mheánach-gheal
+👩🏿🫯👩🏽	mná ag coraíocht ton cnis dorcha ton cnis meánach
+👩🏿🫯👩🏾	mná ag coraíocht ton cnis dorcha ton cnis meándorcha
+👩👦	teaghlach bean buachaill
+👩👦👦	teaghlach bean buachaill buachaill
+👩👧	teaghlach bean cailín
+👩👧👦	teaghlach bean cailín buachaill
+👩👧👧	teaghlach bean cailín cailín
+👩👩👦	teaghlach bean bean buachaill
+👩👩👦👦	teaghlach bean bean buachaill buachaill
+👩👩👧	teaghlach bean bean cailín
+👩👩👧👦	teaghlach bean bean cailín buachaill
+👩👩👧👧	teaghlach bean bean cailín cailín
+👩💻	teicneolaí baineann
+👩💼	oibrí oifige baineann
+👩🔧	meicneoir baineann
+👩🔬	eolaí baineann
+👩🚀	spásaire baineann
+👩🚒	bean mhúchta dóiteán
+👩🦯	bean le cána bán
+👩🦯➡	bean le cána bán aghaidh ar dheis
+👩🦰	bean gruaig rua
+👩🦱	bean gruaig chatach
+👩🦲	bean maol
+👩🦳	bean gruaig bhán
+👩🦼	bean i gcathaoir rothaí innealta
+👩🦼➡	bean i gcathaoir rothaí innealta aghaidh ar dheis
+👩🦽	bean i gcathaoir rothaí láimhe
+👩🦽➡	bean i gcathaoir rothaí láimhe aghaidh ar dheis
 👪	teaghlach
 👫	fear agus bean le chéile
 👫🏻	fear agus bean le chéile ton cnis geal
@@ -2007,77 +2008,77 @@ $textwords
 👭🏾	beirt bhan le chéile ton cnis meándorcha
 👭🏿	beirt bhan le chéile ton cnis dorcha
 👮	póilín
-👮‍♀	bangharda
-👮‍♂	garda
+👮♀	bangharda
+👮♂	garda
 👮🏻	póilín ton cnis geal
-👮🏻‍♀	bangharda ton cnis geal
-👮🏻‍♂	garda ton cnis geal
+👮🏻♀	bangharda ton cnis geal
+👮🏻♂	garda ton cnis geal
 👮🏼	póilín ton cnis mheánach-gheal
-👮🏼‍♀	bangharda ton cnis mheánach-gheal
-👮🏼‍♂	garda ton cnis mheánach-gheal
+👮🏼♀	bangharda ton cnis mheánach-gheal
+👮🏼♂	garda ton cnis mheánach-gheal
 👮🏽	póilín ton cnis meánach
-👮🏽‍♀	bangharda ton cnis meánach
-👮🏽‍♂	garda ton cnis meánach
+👮🏽♀	bangharda ton cnis meánach
+👮🏽♂	garda ton cnis meánach
 👮🏾	póilín ton cnis meándorcha
-👮🏾‍♀	bangharda ton cnis meándorcha
-👮🏾‍♂	garda ton cnis meándorcha
+👮🏾♀	bangharda ton cnis meándorcha
+👮🏾♂	garda ton cnis meándorcha
 👮🏿	póilín ton cnis dorcha
-👮🏿‍♀	bangharda ton cnis dorcha
-👮🏿‍♂	garda ton cnis dorcha
+👮🏿♀	bangharda ton cnis dorcha
+👮🏿♂	garda ton cnis dorcha
 👯	daoine le cluasa coiníní orthu
-👯‍♀	mná le cluasa coiníní orthu
-👯‍♂	fir le cluasa coiníní orthu
+👯♀	mná le cluasa coiníní orthu
+👯♂	fir le cluasa coiníní orthu
 👯🏻	daoine le cluasa coiníní orthu ton cnis geal
-👯🏻‍♀	mná le cluasa coiníní orthu ton cnis geal
-👯🏻‍♂	fir le cluasa coiníní orthu ton cnis geal
+👯🏻♀	mná le cluasa coiníní orthu ton cnis geal
+👯🏻♂	fir le cluasa coiníní orthu ton cnis geal
 👯🏼	daoine le cluasa coiníní orthu ton cnis mheánach-gheal
-👯🏼‍♀	mná le cluasa coiníní orthu ton cnis mheánach-gheal
-👯🏼‍♂	fir le cluasa coiníní orthu ton cnis mheánach-gheal
+👯🏼♀	mná le cluasa coiníní orthu ton cnis mheánach-gheal
+👯🏼♂	fir le cluasa coiníní orthu ton cnis mheánach-gheal
 👯🏽	daoine le cluasa coiníní orthu ton cnis meánach
-👯🏽‍♀	mná le cluasa coiníní orthu ton cnis meánach
-👯🏽‍♂	fir le cluasa coiníní orthu ton cnis meánach
+👯🏽♀	mná le cluasa coiníní orthu ton cnis meánach
+👯🏽♂	fir le cluasa coiníní orthu ton cnis meánach
 👯🏾	daoine le cluasa coiníní orthu ton cnis meándorcha
-👯🏾‍♀	mná le cluasa coiníní orthu ton cnis meándorcha
-👯🏾‍♂	fir le cluasa coiníní orthu ton cnis meándorcha
+👯🏾♀	mná le cluasa coiníní orthu ton cnis meándorcha
+👯🏾♂	fir le cluasa coiníní orthu ton cnis meándorcha
 👯🏿	daoine le cluasa coiníní orthu ton cnis dorcha
-👯🏿‍♀	mná le cluasa coiníní orthu ton cnis dorcha
-👯🏿‍♂	fir le cluasa coiníní orthu ton cnis dorcha
+👯🏿♀	mná le cluasa coiníní orthu ton cnis dorcha
+👯🏿♂	fir le cluasa coiníní orthu ton cnis dorcha
 👰	duine le caille air
-👰‍♀	bean a bhfuil caille uirthi
-👰‍♂	fear a bhfuil caille air
+👰♀	bean a bhfuil caille uirthi
+👰♂	fear a bhfuil caille air
 👰🏻	duine le caille air ton cnis geal
-👰🏻‍♀	bean a bhfuil caille uirthi ton cnis geal
-👰🏻‍♂	fear a bhfuil caille air ton cnis geal
+👰🏻♀	bean a bhfuil caille uirthi ton cnis geal
+👰🏻♂	fear a bhfuil caille air ton cnis geal
 👰🏼	duine le caille air ton cnis mheánach-gheal
-👰🏼‍♀	bean a bhfuil caille uirthi ton cnis mheánach-gheal
-👰🏼‍♂	fear a bhfuil caille air ton cnis mheánach-gheal
+👰🏼♀	bean a bhfuil caille uirthi ton cnis mheánach-gheal
+👰🏼♂	fear a bhfuil caille air ton cnis mheánach-gheal
 👰🏽	duine le caille air ton cnis meánach
-👰🏽‍♀	bean a bhfuil caille uirthi ton cnis meánach
-👰🏽‍♂	fear a bhfuil caille air ton cnis meánach
+👰🏽♀	bean a bhfuil caille uirthi ton cnis meánach
+👰🏽♂	fear a bhfuil caille air ton cnis meánach
 👰🏾	duine le caille air ton cnis meándorcha
-👰🏾‍♀	bean a bhfuil caille uirthi ton cnis meándorcha
-👰🏾‍♂	fear a bhfuil caille air ton cnis meándorcha
+👰🏾♀	bean a bhfuil caille uirthi ton cnis meándorcha
+👰🏾♂	fear a bhfuil caille air ton cnis meándorcha
 👰🏿	duine le caille air ton cnis dorcha
-👰🏿‍♀	bean a bhfuil caille uirthi ton cnis dorcha
-👰🏿‍♂	fear a bhfuil caille air ton cnis dorcha
+👰🏿♀	bean a bhfuil caille uirthi ton cnis dorcha
+👰🏿♂	fear a bhfuil caille air ton cnis dorcha
 👱	duine gruaig fhionn
-👱‍♀	bean gruaig fhionn
-👱‍♂	fear gruaig fhionn
+👱♀	bean gruaig fhionn
+👱♂	fear gruaig fhionn
 👱🏻	duine ton cnis geal gruaig fhionn
-👱🏻‍♀	bean ton cnis geal gruaig fhionn
-👱🏻‍♂	fear ton cnis geal gruaig fhionn
+👱🏻♀	bean ton cnis geal gruaig fhionn
+👱🏻♂	fear ton cnis geal gruaig fhionn
 👱🏼	duine ton cnis mheánach-gheal gruaig fhionn
-👱🏼‍♀	bean ton cnis mheánach-gheal gruaig fhionn
-👱🏼‍♂	fear ton cnis mheánach-gheal gruaig fhionn
+👱🏼♀	bean ton cnis mheánach-gheal gruaig fhionn
+👱🏼♂	fear ton cnis mheánach-gheal gruaig fhionn
 👱🏽	duine ton cnis meánach gruaig fhionn
-👱🏽‍♀	bean ton cnis meánach gruaig fhionn
-👱🏽‍♂	fear ton cnis meánach gruaig fhionn
+👱🏽♀	bean ton cnis meánach gruaig fhionn
+👱🏽♂	fear ton cnis meánach gruaig fhionn
 👱🏾	duine ton cnis meándorcha gruaig fhionn
-👱🏾‍♀	bean ton cnis meándorcha gruaig fhionn
-👱🏾‍♂	fear ton cnis meándorcha gruaig fhionn
+👱🏾♀	bean ton cnis meándorcha gruaig fhionn
+👱🏾♂	fear ton cnis meándorcha gruaig fhionn
 👱🏿	duine ton cnis dorcha gruaig fhionn
-👱🏿‍♀	bean ton cnis dorcha gruaig fhionn
-👱🏿‍♂	fear ton cnis dorcha gruaig fhionn
+👱🏿♀	bean ton cnis dorcha gruaig fhionn
+👱🏿♂	fear ton cnis dorcha gruaig fhionn
 👲	fear le gua pi mao air
 👲🏻	fear le gua pi mao air ton cnis geal
 👲🏼	fear le gua pi mao air ton cnis mheánach-gheal
@@ -2085,23 +2086,23 @@ $textwords
 👲🏾	fear le gua pi mao air ton cnis meándorcha
 👲🏿	fear le gua pi mao air ton cnis dorcha
 👳	duine le turban air
-👳‍♀	bean le turban uirthi
-👳‍♂	fear le turban air
+👳♀	bean le turban uirthi
+👳♂	fear le turban air
 👳🏻	duine le turban air ton cnis geal
-👳🏻‍♀	bean le turban uirthi ton cnis geal
-👳🏻‍♂	fear le turban air ton cnis geal
+👳🏻♀	bean le turban uirthi ton cnis geal
+👳🏻♂	fear le turban air ton cnis geal
 👳🏼	duine le turban air ton cnis mheánach-gheal
-👳🏼‍♀	bean le turban uirthi ton cnis mheánach-gheal
-👳🏼‍♂	fear le turban air ton cnis mheánach-gheal
+👳🏼♀	bean le turban uirthi ton cnis mheánach-gheal
+👳🏼♂	fear le turban air ton cnis mheánach-gheal
 👳🏽	duine le turban air ton cnis meánach
-👳🏽‍♀	bean le turban uirthi ton cnis meánach
-👳🏽‍♂	fear le turban air ton cnis meánach
+👳🏽♀	bean le turban uirthi ton cnis meánach
+👳🏽♂	fear le turban air ton cnis meánach
 👳🏾	duine le turban air ton cnis meándorcha
-👳🏾‍♀	bean le turban uirthi ton cnis meándorcha
-👳🏾‍♂	fear le turban air ton cnis meándorcha
+👳🏾♀	bean le turban uirthi ton cnis meándorcha
+👳🏾♂	fear le turban air ton cnis meándorcha
 👳🏿	duine le turban air ton cnis dorcha
-👳🏿‍♀	bean le turban uirthi ton cnis dorcha
-👳🏿‍♂	fear le turban air ton cnis dorcha
+👳🏿♀	bean le turban uirthi ton cnis dorcha
+👳🏿♂	fear le turban air ton cnis dorcha
 👴	seanfhear
 👴🏻	seanfhear ton cnis geal
 👴🏼	seanfhear ton cnis mheánach-gheal
@@ -2121,23 +2122,23 @@ $textwords
 👶🏾	babaí ton cnis meándorcha
 👶🏿	babaí ton cnis dorcha
 👷	tógálaí
-👷‍♀	tógálaí baineann
-👷‍♂	tógálaí fireann
+👷♀	tógálaí baineann
+👷♂	tógálaí fireann
 👷🏻	tógálaí ton cnis geal
-👷🏻‍♀	tógálaí baineann ton cnis geal
-👷🏻‍♂	tógálaí fireann ton cnis geal
+👷🏻♀	tógálaí baineann ton cnis geal
+👷🏻♂	tógálaí fireann ton cnis geal
 👷🏼	tógálaí ton cnis mheánach-gheal
-👷🏼‍♀	tógálaí baineann ton cnis mheánach-gheal
-👷🏼‍♂	tógálaí fireann ton cnis mheánach-gheal
+👷🏼♀	tógálaí baineann ton cnis mheánach-gheal
+👷🏼♂	tógálaí fireann ton cnis mheánach-gheal
 👷🏽	tógálaí ton cnis meánach
-👷🏽‍♀	tógálaí baineann ton cnis meánach
-👷🏽‍♂	tógálaí fireann ton cnis meánach
+👷🏽♀	tógálaí baineann ton cnis meánach
+👷🏽♂	tógálaí fireann ton cnis meánach
 👷🏾	tógálaí ton cnis meándorcha
-👷🏾‍♀	tógálaí baineann ton cnis meándorcha
-👷🏾‍♂	tógálaí fireann ton cnis meándorcha
+👷🏾♀	tógálaí baineann ton cnis meándorcha
+👷🏾♂	tógálaí fireann ton cnis meándorcha
 👷🏿	tógálaí ton cnis dorcha
-👷🏿‍♀	tógálaí baineann ton cnis dorcha
-👷🏿‍♂	tógálaí fireann ton cnis dorcha
+👷🏿♀	tógálaí baineann ton cnis dorcha
+👷🏿♂	tógálaí fireann ton cnis dorcha
 👸	banphrionsa
 👸🏻	banphrionsa ton cnis geal
 👸🏼	banphrionsa ton cnis mheánach-gheal
@@ -2158,41 +2159,41 @@ $textwords
 👿	straoiseog fheargach le hadharca
 💀	blaosc
 💁	duine lena lámh amach
-💁‍♀	bean lena lámh amach
-💁‍♂	fear lena lámh amach
+💁♀	bean lena lámh amach
+💁♂	fear lena lámh amach
 💁🏻	duine lena lámh amach ton cnis geal
-💁🏻‍♀	bean lena lámh amach ton cnis geal
-💁🏻‍♂	fear lena lámh amach ton cnis geal
+💁🏻♀	bean lena lámh amach ton cnis geal
+💁🏻♂	fear lena lámh amach ton cnis geal
 💁🏼	duine lena lámh amach ton cnis mheánach-gheal
-💁🏼‍♀	bean lena lámh amach ton cnis mheánach-gheal
-💁🏼‍♂	fear lena lámh amach ton cnis mheánach-gheal
+💁🏼♀	bean lena lámh amach ton cnis mheánach-gheal
+💁🏼♂	fear lena lámh amach ton cnis mheánach-gheal
 💁🏽	duine lena lámh amach ton cnis meánach
-💁🏽‍♀	bean lena lámh amach ton cnis meánach
-💁🏽‍♂	fear lena lámh amach ton cnis meánach
+💁🏽♀	bean lena lámh amach ton cnis meánach
+💁🏽♂	fear lena lámh amach ton cnis meánach
 💁🏾	duine lena lámh amach ton cnis meándorcha
-💁🏾‍♀	bean lena lámh amach ton cnis meándorcha
-💁🏾‍♂	fear lena lámh amach ton cnis meándorcha
+💁🏾♀	bean lena lámh amach ton cnis meándorcha
+💁🏾♂	fear lena lámh amach ton cnis meándorcha
 💁🏿	duine lena lámh amach ton cnis dorcha
-💁🏿‍♀	bean lena lámh amach ton cnis dorcha
-💁🏿‍♂	fear lena lámh amach ton cnis dorcha
+💁🏿♀	bean lena lámh amach ton cnis dorcha
+💁🏿♂	fear lena lámh amach ton cnis dorcha
 💂	garda an rí
-💂‍♀	bangharda oifigeach
-💂‍♂	garda oifigeach
+💂♀	bangharda oifigeach
+💂♂	garda oifigeach
 💂🏻	garda an rí ton cnis geal
-💂🏻‍♀	bangharda oifigeach ton cnis geal
-💂🏻‍♂	garda oifigeach ton cnis geal
+💂🏻♀	bangharda oifigeach ton cnis geal
+💂🏻♂	garda oifigeach ton cnis geal
 💂🏼	garda an rí ton cnis mheánach-gheal
-💂🏼‍♀	bangharda oifigeach ton cnis mheánach-gheal
-💂🏼‍♂	garda oifigeach ton cnis mheánach-gheal
+💂🏼♀	bangharda oifigeach ton cnis mheánach-gheal
+💂🏼♂	garda oifigeach ton cnis mheánach-gheal
 💂🏽	garda an rí ton cnis meánach
-💂🏽‍♀	bangharda oifigeach ton cnis meánach
-💂🏽‍♂	garda oifigeach ton cnis meánach
+💂🏽♀	bangharda oifigeach ton cnis meánach
+💂🏽♂	garda oifigeach ton cnis meánach
 💂🏾	garda an rí ton cnis meándorcha
-💂🏾‍♀	bangharda oifigeach ton cnis meándorcha
-💂🏾‍♂	garda oifigeach ton cnis meándorcha
+💂🏾♀	bangharda oifigeach ton cnis meándorcha
+💂🏾♂	garda oifigeach ton cnis meándorcha
 💂🏿	garda an rí ton cnis dorcha
-💂🏿‍♀	bangharda oifigeach ton cnis dorcha
-💂🏿‍♂	garda oifigeach ton cnis dorcha
+💂🏿♀	bangharda oifigeach ton cnis dorcha
+💂🏿♂	garda oifigeach ton cnis dorcha
 💃	bean ag damhsa
 💃🏻	bean ag damhsa ton cnis geal
 💃🏼	bean ag damhsa ton cnis mheánach-gheal
@@ -2207,41 +2208,41 @@ $textwords
 💅🏾	vearnais ingne ton cnis meándorcha
 💅🏿	vearnais ingne ton cnis dorcha
 💆	duine ag fáil suathaireachta
-💆‍♀	bean ag fáil suathaireachta
-💆‍♂	fear ag fáil suathaireachta
+💆♀	bean ag fáil suathaireachta
+💆♂	fear ag fáil suathaireachta
 💆🏻	duine ag fáil suathaireachta ton cnis geal
-💆🏻‍♀	bean ag fáil suathaireachta ton cnis geal
-💆🏻‍♂	fear ag fáil suathaireachta ton cnis geal
+💆🏻♀	bean ag fáil suathaireachta ton cnis geal
+💆🏻♂	fear ag fáil suathaireachta ton cnis geal
 💆🏼	duine ag fáil suathaireachta ton cnis mheánach-gheal
-💆🏼‍♀	bean ag fáil suathaireachta ton cnis mheánach-gheal
-💆🏼‍♂	fear ag fáil suathaireachta ton cnis mheánach-gheal
+💆🏼♀	bean ag fáil suathaireachta ton cnis mheánach-gheal
+💆🏼♂	fear ag fáil suathaireachta ton cnis mheánach-gheal
 💆🏽	duine ag fáil suathaireachta ton cnis meánach
-💆🏽‍♀	bean ag fáil suathaireachta ton cnis meánach
-💆🏽‍♂	fear ag fáil suathaireachta ton cnis meánach
+💆🏽♀	bean ag fáil suathaireachta ton cnis meánach
+💆🏽♂	fear ag fáil suathaireachta ton cnis meánach
 💆🏾	duine ag fáil suathaireachta ton cnis meándorcha
-💆🏾‍♀	bean ag fáil suathaireachta ton cnis meándorcha
-💆🏾‍♂	fear ag fáil suathaireachta ton cnis meándorcha
+💆🏾♀	bean ag fáil suathaireachta ton cnis meándorcha
+💆🏾♂	fear ag fáil suathaireachta ton cnis meándorcha
 💆🏿	duine ag fáil suathaireachta ton cnis dorcha
-💆🏿‍♀	bean ag fáil suathaireachta ton cnis dorcha
-💆🏿‍♂	fear ag fáil suathaireachta ton cnis dorcha
+💆🏿♀	bean ag fáil suathaireachta ton cnis dorcha
+💆🏿♂	fear ag fáil suathaireachta ton cnis dorcha
 💇	duine ag fáil bearradh gruaige
-💇‍♀	bean ag fáil bearradh gruaige
-💇‍♂	fear ag fáil bearradh gruaige
+💇♀	bean ag fáil bearradh gruaige
+💇♂	fear ag fáil bearradh gruaige
 💇🏻	duine ag fáil bearradh gruaige ton cnis geal
-💇🏻‍♀	bean ag fáil bearradh gruaige ton cnis geal
-💇🏻‍♂	fear ag fáil bearradh gruaige ton cnis geal
+💇🏻♀	bean ag fáil bearradh gruaige ton cnis geal
+💇🏻♂	fear ag fáil bearradh gruaige ton cnis geal
 💇🏼	duine ag fáil bearradh gruaige ton cnis mheánach-gheal
-💇🏼‍♀	bean ag fáil bearradh gruaige ton cnis mheánach-gheal
-💇🏼‍♂	fear ag fáil bearradh gruaige ton cnis mheánach-gheal
+💇🏼♀	bean ag fáil bearradh gruaige ton cnis mheánach-gheal
+💇🏼♂	fear ag fáil bearradh gruaige ton cnis mheánach-gheal
 💇🏽	duine ag fáil bearradh gruaige ton cnis meánach
-💇🏽‍♀	bean ag fáil bearradh gruaige ton cnis meánach
-💇🏽‍♂	fear ag fáil bearradh gruaige ton cnis meánach
+💇🏽♀	bean ag fáil bearradh gruaige ton cnis meánach
+💇🏽♂	fear ag fáil bearradh gruaige ton cnis meánach
 💇🏾	duine ag fáil bearradh gruaige ton cnis meándorcha
-💇🏾‍♀	bean ag fáil bearradh gruaige ton cnis meándorcha
-💇🏾‍♂	fear ag fáil bearradh gruaige ton cnis meándorcha
+💇🏾♀	bean ag fáil bearradh gruaige ton cnis meándorcha
+💇🏾♂	fear ag fáil bearradh gruaige ton cnis meándorcha
 💇🏿	duine ag fáil bearradh gruaige ton cnis dorcha
-💇🏿‍♀	bean ag fáil bearradh gruaige ton cnis dorcha
-💇🏿‍♂	fear ag fáil bearradh gruaige ton cnis dorcha
+💇🏿♀	bean ag fáil bearradh gruaige ton cnis dorcha
+💇🏿♂	fear ag fáil bearradh gruaige ton cnis dorcha
 💈	cuaille bearbóra
 💉	instealladh
 💊	piolla
@@ -2478,23 +2479,23 @@ $textwords
 🕴🏾	fear i gculaith gnó ar eadarbhuas ton cnis meándorcha
 🕴🏿	fear i gculaith gnó ar eadarbhuas ton cnis dorcha
 🕵	bleachtaire
-🕵‍♀	bleachtaire baineann
-🕵‍♂	bleachtaire fireann
+🕵♀	bleachtaire baineann
+🕵♂	bleachtaire fireann
 🕵🏻	bleachtaire ton cnis geal
-🕵🏻‍♀	bleachtaire baineann ton cnis geal
-🕵🏻‍♂	bleachtaire fireann ton cnis geal
+🕵🏻♀	bleachtaire baineann ton cnis geal
+🕵🏻♂	bleachtaire fireann ton cnis geal
 🕵🏼	bleachtaire ton cnis mheánach-gheal
-🕵🏼‍♀	bleachtaire baineann ton cnis mheánach-gheal
-🕵🏼‍♂	bleachtaire fireann ton cnis mheánach-gheal
+🕵🏼♀	bleachtaire baineann ton cnis mheánach-gheal
+🕵🏼♂	bleachtaire fireann ton cnis mheánach-gheal
 🕵🏽	bleachtaire ton cnis meánach
-🕵🏽‍♀	bleachtaire baineann ton cnis meánach
-🕵🏽‍♂	bleachtaire fireann ton cnis meánach
+🕵🏽♀	bleachtaire baineann ton cnis meánach
+🕵🏽♂	bleachtaire fireann ton cnis meánach
 🕵🏾	bleachtaire ton cnis meándorcha
-🕵🏾‍♀	bleachtaire baineann ton cnis meándorcha
-🕵🏾‍♂	bleachtaire fireann ton cnis meándorcha
+🕵🏾♀	bleachtaire baineann ton cnis meándorcha
+🕵🏾♂	bleachtaire fireann ton cnis meándorcha
 🕵🏿	bleachtaire ton cnis dorcha
-🕵🏿‍♀	bleachtaire baineann ton cnis dorcha
-🕵🏿‍♂	bleachtaire fireann ton cnis dorcha
+🕵🏿♀	bleachtaire baineann ton cnis dorcha
+🕵🏿♂	bleachtaire fireann ton cnis dorcha
 🕶	spéaclaí gréine
 🕷	damhán alla
 🕸	líon damháin alla
@@ -2601,7 +2602,7 @@ $textwords
 😬	straoiseog le cár uirthi
 😭	straoiseog ag caoineadh os ard
 😮	straoiseog le béal oscailte
-😮‍💨	aghaidh ag análú
+😮💨	aghaidh ag análú
 😯	straoiseog ina tost
 😰	straoiseog fhaiteach le hallas
 😱	straoiseog ag béiceach amach le heagla
@@ -2609,9 +2610,9 @@ $textwords
 😳	straoiseog dhearg
 😴	straoiseog ina codladh
 😵	aghaidh a bhfuil crosa curtha trína súile
-😵‍💫	aghaidh le súile bíse
+😵💫	aghaidh le súile bíse
 😶	straoiseog gan bhéal
-😶‍🌫	aghaidh sna scamaill
+😶🌫	aghaidh sna scamaill
 😷	straoiseog le masc leighis
 😸	straoiseog cait le súile le miongháire
 😹	straoiseog cait le deora áthais
@@ -2624,85 +2625,85 @@ $textwords
 🙀	cat tuirseach
 🙁	straoiseog le mionghrainc uirthi
 🙂	straoiseog ag miongháire de bheagán
-🙂‍↔	ceann ag croitheadh go cothrománach
-🙂‍↕	croitheadh ceann go hingearach
+🙂↔	ceann ag croitheadh go cothrománach
+🙂↕	croitheadh ceann go hingearach
 🙃	straoiseog bun os cionn
 🙄	straoiseog le súile ag casadh
 🙅	duine ag comharthú NÍL
-🙅‍♀	bean ag comharthú NÍL
-🙅‍♂	fear ag comharthú NÍL
+🙅♀	bean ag comharthú NÍL
+🙅♂	fear ag comharthú NÍL
 🙅🏻	duine ag comharthú NÍL ton cnis geal
-🙅🏻‍♀	bean ag comharthú NÍL ton cnis geal
-🙅🏻‍♂	fear ag comharthú NÍL ton cnis geal
+🙅🏻♀	bean ag comharthú NÍL ton cnis geal
+🙅🏻♂	fear ag comharthú NÍL ton cnis geal
 🙅🏼	duine ag comharthú NÍL ton cnis mheánach-gheal
-🙅🏼‍♀	bean ag comharthú NÍL ton cnis mheánach-gheal
-🙅🏼‍♂	fear ag comharthú NÍL ton cnis mheánach-gheal
+🙅🏼♀	bean ag comharthú NÍL ton cnis mheánach-gheal
+🙅🏼♂	fear ag comharthú NÍL ton cnis mheánach-gheal
 🙅🏽	duine ag comharthú NÍL ton cnis meánach
-🙅🏽‍♀	bean ag comharthú NÍL ton cnis meánach
-🙅🏽‍♂	fear ag comharthú NÍL ton cnis meánach
+🙅🏽♀	bean ag comharthú NÍL ton cnis meánach
+🙅🏽♂	fear ag comharthú NÍL ton cnis meánach
 🙅🏾	duine ag comharthú NÍL ton cnis meándorcha
-🙅🏾‍♀	bean ag comharthú NÍL ton cnis meándorcha
-🙅🏾‍♂	fear ag comharthú NÍL ton cnis meándorcha
+🙅🏾♀	bean ag comharthú NÍL ton cnis meándorcha
+🙅🏾♂	fear ag comharthú NÍL ton cnis meándorcha
 🙅🏿	duine ag comharthú NÍL ton cnis dorcha
-🙅🏿‍♀	bean ag comharthú NÍL ton cnis dorcha
-🙅🏿‍♂	fear ag comharthú NÍL ton cnis dorcha
+🙅🏿♀	bean ag comharthú NÍL ton cnis dorcha
+🙅🏿♂	fear ag comharthú NÍL ton cnis dorcha
 🙆	duine ag comharthú OK
-🙆‍♀	bean ag comharthú OK
-🙆‍♂	fear ag comharthú OK
+🙆♀	bean ag comharthú OK
+🙆♂	fear ag comharthú OK
 🙆🏻	duine ag comharthú OK ton cnis geal
-🙆🏻‍♀	bean ag comharthú OK ton cnis geal
-🙆🏻‍♂	fear ag comharthú OK ton cnis geal
+🙆🏻♀	bean ag comharthú OK ton cnis geal
+🙆🏻♂	fear ag comharthú OK ton cnis geal
 🙆🏼	duine ag comharthú OK ton cnis mheánach-gheal
-🙆🏼‍♀	bean ag comharthú OK ton cnis mheánach-gheal
-🙆🏼‍♂	fear ag comharthú OK ton cnis mheánach-gheal
+🙆🏼♀	bean ag comharthú OK ton cnis mheánach-gheal
+🙆🏼♂	fear ag comharthú OK ton cnis mheánach-gheal
 🙆🏽	duine ag comharthú OK ton cnis meánach
-🙆🏽‍♀	bean ag comharthú OK ton cnis meánach
-🙆🏽‍♂	fear ag comharthú OK ton cnis meánach
+🙆🏽♀	bean ag comharthú OK ton cnis meánach
+🙆🏽♂	fear ag comharthú OK ton cnis meánach
 🙆🏾	duine ag comharthú OK ton cnis meándorcha
-🙆🏾‍♀	bean ag comharthú OK ton cnis meándorcha
-🙆🏾‍♂	fear ag comharthú OK ton cnis meándorcha
+🙆🏾♀	bean ag comharthú OK ton cnis meándorcha
+🙆🏾♂	fear ag comharthú OK ton cnis meándorcha
 🙆🏿	duine ag comharthú OK ton cnis dorcha
-🙆🏿‍♀	bean ag comharthú OK ton cnis dorcha
-🙆🏿‍♂	fear ag comharthú OK ton cnis dorcha
+🙆🏿♀	bean ag comharthú OK ton cnis dorcha
+🙆🏿♂	fear ag comharthú OK ton cnis dorcha
 🙇	duine ag umhlú
-🙇‍♀	bean ag umhlú
-🙇‍♂	fear ag umhlú
+🙇♀	bean ag umhlú
+🙇♂	fear ag umhlú
 🙇🏻	duine ag umhlú ton cnis geal
-🙇🏻‍♀	bean ag umhlú ton cnis geal
-🙇🏻‍♂	fear ag umhlú ton cnis geal
+🙇🏻♀	bean ag umhlú ton cnis geal
+🙇🏻♂	fear ag umhlú ton cnis geal
 🙇🏼	duine ag umhlú ton cnis mheánach-gheal
-🙇🏼‍♀	bean ag umhlú ton cnis mheánach-gheal
-🙇🏼‍♂	fear ag umhlú ton cnis mheánach-gheal
+🙇🏼♀	bean ag umhlú ton cnis mheánach-gheal
+🙇🏼♂	fear ag umhlú ton cnis mheánach-gheal
 🙇🏽	duine ag umhlú ton cnis meánach
-🙇🏽‍♀	bean ag umhlú ton cnis meánach
-🙇🏽‍♂	fear ag umhlú ton cnis meánach
+🙇🏽♀	bean ag umhlú ton cnis meánach
+🙇🏽♂	fear ag umhlú ton cnis meánach
 🙇🏾	duine ag umhlú ton cnis meándorcha
-🙇🏾‍♀	bean ag umhlú ton cnis meándorcha
-🙇🏾‍♂	fear ag umhlú ton cnis meándorcha
+🙇🏾♀	bean ag umhlú ton cnis meándorcha
+🙇🏾♂	fear ag umhlú ton cnis meándorcha
 🙇🏿	duine ag umhlú ton cnis dorcha
-🙇🏿‍♀	bean ag umhlú ton cnis dorcha
-🙇🏿‍♂	fear ag umhlú ton cnis dorcha
+🙇🏿♀	bean ag umhlú ton cnis dorcha
+🙇🏿♂	fear ag umhlú ton cnis dorcha
 🙈	moncaí nach bhfeiceann aon olc
 🙉	moncaí nach gcloiseann aon olc
 🙊	moncaí nach ndeir aon olc
 🙋	duine lena lámh suas
-🙋‍♀	bean lena lámh suas
-🙋‍♂	fear lena lámh suas
+🙋♀	bean lena lámh suas
+🙋♂	fear lena lámh suas
 🙋🏻	duine lena lámh suas ton cnis geal
-🙋🏻‍♀	bean lena lámh suas ton cnis geal
-🙋🏻‍♂	fear lena lámh suas ton cnis geal
+🙋🏻♀	bean lena lámh suas ton cnis geal
+🙋🏻♂	fear lena lámh suas ton cnis geal
 🙋🏼	duine lena lámh suas ton cnis mheánach-gheal
-🙋🏼‍♀	bean lena lámh suas ton cnis mheánach-gheal
-🙋🏼‍♂	fear lena lámh suas ton cnis mheánach-gheal
+🙋🏼♀	bean lena lámh suas ton cnis mheánach-gheal
+🙋🏼♂	fear lena lámh suas ton cnis mheánach-gheal
 🙋🏽	duine lena lámh suas ton cnis meánach
-🙋🏽‍♀	bean lena lámh suas ton cnis meánach
-🙋🏽‍♂	fear lena lámh suas ton cnis meánach
+🙋🏽♀	bean lena lámh suas ton cnis meánach
+🙋🏽♂	fear lena lámh suas ton cnis meánach
 🙋🏾	duine lena lámh suas ton cnis meándorcha
-🙋🏾‍♀	bean lena lámh suas ton cnis meándorcha
-🙋🏾‍♂	fear lena lámh suas ton cnis meándorcha
+🙋🏾♀	bean lena lámh suas ton cnis meándorcha
+🙋🏾♂	fear lena lámh suas ton cnis meándorcha
 🙋🏿	duine lena lámh suas ton cnis dorcha
-🙋🏿‍♀	bean lena lámh suas ton cnis dorcha
-🙋🏿‍♂	fear lena lámh suas ton cnis dorcha
+🙋🏿♀	bean lena lámh suas ton cnis dorcha
+🙋🏿♂	fear lena lámh suas ton cnis dorcha
 🙌	lámha ardaithe
 🙌🏻	lámha ardaithe ton cnis geal
 🙌🏼	lámha ardaithe ton cnis mheánach-gheal
@@ -2710,41 +2711,41 @@ $textwords
 🙌🏾	lámha ardaithe ton cnis meándorcha
 🙌🏿	lámha ardaithe ton cnis dorcha
 🙍	duine le púic air
-🙍‍♀	bean le púic uirthi
-🙍‍♂	fear le púic air
+🙍♀	bean le púic uirthi
+🙍♂	fear le púic air
 🙍🏻	duine le púic air ton cnis geal
-🙍🏻‍♀	bean le púic uirthi ton cnis geal
-🙍🏻‍♂	fear le púic air ton cnis geal
+🙍🏻♀	bean le púic uirthi ton cnis geal
+🙍🏻♂	fear le púic air ton cnis geal
 🙍🏼	duine le púic air ton cnis mheánach-gheal
-🙍🏼‍♀	bean le púic uirthi ton cnis mheánach-gheal
-🙍🏼‍♂	fear le púic air ton cnis mheánach-gheal
+🙍🏼♀	bean le púic uirthi ton cnis mheánach-gheal
+🙍🏼♂	fear le púic air ton cnis mheánach-gheal
 🙍🏽	duine le púic air ton cnis meánach
-🙍🏽‍♀	bean le púic uirthi ton cnis meánach
-🙍🏽‍♂	fear le púic air ton cnis meánach
+🙍🏽♀	bean le púic uirthi ton cnis meánach
+🙍🏽♂	fear le púic air ton cnis meánach
 🙍🏾	duine le púic air ton cnis meándorcha
-🙍🏾‍♀	bean le púic uirthi ton cnis meándorcha
-🙍🏾‍♂	fear le púic air ton cnis meándorcha
+🙍🏾♀	bean le púic uirthi ton cnis meándorcha
+🙍🏾♂	fear le púic air ton cnis meándorcha
 🙍🏿	duine le púic air ton cnis dorcha
-🙍🏿‍♀	bean le púic uirthi ton cnis dorcha
-🙍🏿‍♂	fear le púic air ton cnis dorcha
+🙍🏿♀	bean le púic uirthi ton cnis dorcha
+🙍🏿♂	fear le púic air ton cnis dorcha
 🙎	duine le puisín air
-🙎‍♀	bean le puisín uirthi
-🙎‍♂	fear le puisín air
+🙎♀	bean le puisín uirthi
+🙎♂	fear le puisín air
 🙎🏻	duine le puisín air ton cnis geal
-🙎🏻‍♀	bean le puisín uirthi ton cnis geal
-🙎🏻‍♂	fear le puisín air ton cnis geal
+🙎🏻♀	bean le puisín uirthi ton cnis geal
+🙎🏻♂	fear le puisín air ton cnis geal
 🙎🏼	duine le puisín air ton cnis mheánach-gheal
-🙎🏼‍♀	bean le puisín uirthi ton cnis mheánach-gheal
-🙎🏼‍♂	fear le puisín air ton cnis mheánach-gheal
+🙎🏼♀	bean le puisín uirthi ton cnis mheánach-gheal
+🙎🏼♂	fear le puisín air ton cnis mheánach-gheal
 🙎🏽	duine le puisín air ton cnis meánach
-🙎🏽‍♀	bean le puisín uirthi ton cnis meánach
-🙎🏽‍♂	fear le puisín air ton cnis meánach
+🙎🏽♀	bean le puisín uirthi ton cnis meánach
+🙎🏽♂	fear le puisín air ton cnis meánach
 🙎🏾	duine le puisín air ton cnis meándorcha
-🙎🏾‍♀	bean le puisín uirthi ton cnis meándorcha
-🙎🏾‍♂	fear le puisín air ton cnis meándorcha
+🙎🏾♀	bean le puisín uirthi ton cnis meándorcha
+🙎🏾♂	fear le puisín air ton cnis meándorcha
 🙎🏿	duine le puisín air ton cnis dorcha
-🙎🏿‍♀	bean le puisín uirthi ton cnis dorcha
-🙎🏿‍♂	fear le puisín air ton cnis dorcha
+🙎🏿♀	bean le puisín uirthi ton cnis dorcha
+🙎🏿♂	fear le puisín air ton cnis dorcha
 🙏	lámha le chéile
 🙏🏻	lámha le chéile ton cnis geal
 🙏🏼	lámha le chéile ton cnis mheánach-gheal
@@ -2787,23 +2788,23 @@ $textwords
 🚡	trambhealach aerga
 🚢	long
 🚣	bád rámhaíochta
-🚣‍♀	bean ag iomair báid
-🚣‍♂	fear ag iomair báid
+🚣♀	bean ag iomair báid
+🚣♂	fear ag iomair báid
 🚣🏻	bád rámhaíochta ton cnis geal
-🚣🏻‍♀	bean ag iomair báid ton cnis geal
-🚣🏻‍♂	fear ag iomair báid ton cnis geal
+🚣🏻♀	bean ag iomair báid ton cnis geal
+🚣🏻♂	fear ag iomair báid ton cnis geal
 🚣🏼	bád rámhaíochta ton cnis mheánach-gheal
-🚣🏼‍♀	bean ag iomair báid ton cnis mheánach-gheal
-🚣🏼‍♂	fear ag iomair báid ton cnis mheánach-gheal
+🚣🏼♀	bean ag iomair báid ton cnis mheánach-gheal
+🚣🏼♂	fear ag iomair báid ton cnis mheánach-gheal
 🚣🏽	bád rámhaíochta ton cnis meánach
-🚣🏽‍♀	bean ag iomair báid ton cnis meánach
-🚣🏽‍♂	fear ag iomair báid ton cnis meánach
+🚣🏽♀	bean ag iomair báid ton cnis meánach
+🚣🏽♂	fear ag iomair báid ton cnis meánach
 🚣🏾	bád rámhaíochta ton cnis meándorcha
-🚣🏾‍♀	bean ag iomair báid ton cnis meándorcha
-🚣🏾‍♂	fear ag iomair báid ton cnis meándorcha
+🚣🏾♀	bean ag iomair báid ton cnis meándorcha
+🚣🏾♂	fear ag iomair báid ton cnis meándorcha
 🚣🏿	bád rámhaíochta ton cnis dorcha
-🚣🏿‍♀	bean ag iomair báid ton cnis dorcha
-🚣🏿‍♂	fear ag iomair báid ton cnis dorcha
+🚣🏿♀	bean ag iomair báid ton cnis dorcha
+🚣🏿♂	fear ag iomair báid ton cnis dorcha
 🚤	luasbhád
 🚥	soilse tráchta cothrománacha
 🚦	soilse tráchta ceartingearacha
@@ -2821,77 +2822,77 @@ $textwords
 🚲	rothar
 🚳	cosc ar rothair
 🚴	rothaí
-🚴‍♀	bean ag rothaíocht
-🚴‍♂	fear ag rothaíocht
+🚴♀	bean ag rothaíocht
+🚴♂	fear ag rothaíocht
 🚴🏻	rothaí ton cnis geal
-🚴🏻‍♀	bean ag rothaíocht ton cnis geal
-🚴🏻‍♂	fear ag rothaíocht ton cnis geal
+🚴🏻♀	bean ag rothaíocht ton cnis geal
+🚴🏻♂	fear ag rothaíocht ton cnis geal
 🚴🏼	rothaí ton cnis mheánach-gheal
-🚴🏼‍♀	bean ag rothaíocht ton cnis mheánach-gheal
-🚴🏼‍♂	fear ag rothaíocht ton cnis mheánach-gheal
+🚴🏼♀	bean ag rothaíocht ton cnis mheánach-gheal
+🚴🏼♂	fear ag rothaíocht ton cnis mheánach-gheal
 🚴🏽	rothaí ton cnis meánach
-🚴🏽‍♀	bean ag rothaíocht ton cnis meánach
-🚴🏽‍♂	fear ag rothaíocht ton cnis meánach
+🚴🏽♀	bean ag rothaíocht ton cnis meánach
+🚴🏽♂	fear ag rothaíocht ton cnis meánach
 🚴🏾	rothaí ton cnis meándorcha
-🚴🏾‍♀	bean ag rothaíocht ton cnis meándorcha
-🚴🏾‍♂	fear ag rothaíocht ton cnis meándorcha
+🚴🏾♀	bean ag rothaíocht ton cnis meándorcha
+🚴🏾♂	fear ag rothaíocht ton cnis meándorcha
 🚴🏿	rothaí ton cnis dorcha
-🚴🏿‍♀	bean ag rothaíocht ton cnis dorcha
-🚴🏿‍♂	fear ag rothaíocht ton cnis dorcha
+🚴🏿♀	bean ag rothaíocht ton cnis dorcha
+🚴🏿♂	fear ag rothaíocht ton cnis dorcha
 🚵	rothaí sléibhe
-🚵‍♀	bean ag rothaíocht sléibhe
-🚵‍♂	fear ag rothaíocht sléibhe
+🚵♀	bean ag rothaíocht sléibhe
+🚵♂	fear ag rothaíocht sléibhe
 🚵🏻	rothaí sléibhe ton cnis geal
-🚵🏻‍♀	bean ag rothaíocht sléibhe ton cnis geal
-🚵🏻‍♂	fear ag rothaíocht sléibhe ton cnis geal
+🚵🏻♀	bean ag rothaíocht sléibhe ton cnis geal
+🚵🏻♂	fear ag rothaíocht sléibhe ton cnis geal
 🚵🏼	rothaí sléibhe ton cnis mheánach-gheal
-🚵🏼‍♀	bean ag rothaíocht sléibhe ton cnis mheánach-gheal
-🚵🏼‍♂	fear ag rothaíocht sléibhe ton cnis mheánach-gheal
+🚵🏼♀	bean ag rothaíocht sléibhe ton cnis mheánach-gheal
+🚵🏼♂	fear ag rothaíocht sléibhe ton cnis mheánach-gheal
 🚵🏽	rothaí sléibhe ton cnis meánach
-🚵🏽‍♀	bean ag rothaíocht sléibhe ton cnis meánach
-🚵🏽‍♂	fear ag rothaíocht sléibhe ton cnis meánach
+🚵🏽♀	bean ag rothaíocht sléibhe ton cnis meánach
+🚵🏽♂	fear ag rothaíocht sléibhe ton cnis meánach
 🚵🏾	rothaí sléibhe ton cnis meándorcha
-🚵🏾‍♀	bean ag rothaíocht sléibhe ton cnis meándorcha
-🚵🏾‍♂	fear ag rothaíocht sléibhe ton cnis meándorcha
+🚵🏾♀	bean ag rothaíocht sléibhe ton cnis meándorcha
+🚵🏾♂	fear ag rothaíocht sléibhe ton cnis meándorcha
 🚵🏿	rothaí sléibhe ton cnis dorcha
-🚵🏿‍♀	bean ag rothaíocht sléibhe ton cnis dorcha
-🚵🏿‍♂	fear ag rothaíocht sléibhe ton cnis dorcha
+🚵🏿♀	bean ag rothaíocht sléibhe ton cnis dorcha
+🚵🏿♂	fear ag rothaíocht sléibhe ton cnis dorcha
 🚶	coisí
-🚶‍➡	coisí aghaidh ar dheis
-🚶‍♀	bean ag siúl
-🚶‍♀‍➡	bean ag siúl aghaidh ar dheis
-🚶‍♂	fear ag siúl
-🚶‍♂‍➡	fear ag siúl aghaidh ar dheis
+🚶➡	coisí aghaidh ar dheis
+🚶♀	bean ag siúl
+🚶♀➡	bean ag siúl aghaidh ar dheis
+🚶♂	fear ag siúl
+🚶♂➡	fear ag siúl aghaidh ar dheis
 🚶🏻	coisí ton cnis geal
-🚶🏻‍➡	coisí ton cnis geal aghaidh ar dheis
-🚶🏻‍♀	bean ag siúl ton cnis geal
-🚶🏻‍♀‍➡	bean ag siúl ton cnis geal aghaidh ar dheis
-🚶🏻‍♂	fear ag siúl ton cnis geal
-🚶🏻‍♂‍➡	fear ag siúl ton cnis geal aghaidh ar dheis
+🚶🏻➡	coisí ton cnis geal aghaidh ar dheis
+🚶🏻♀	bean ag siúl ton cnis geal
+🚶🏻♀➡	bean ag siúl ton cnis geal aghaidh ar dheis
+🚶🏻♂	fear ag siúl ton cnis geal
+🚶🏻♂➡	fear ag siúl ton cnis geal aghaidh ar dheis
 🚶🏼	coisí ton cnis mheánach-gheal
-🚶🏼‍➡	coisí ton cnis mheánach-gheal aghaidh ar dheis
-🚶🏼‍♀	bean ag siúl ton cnis mheánach-gheal
-🚶🏼‍♀‍➡	bean ag siúl ton cnis mheánach-gheal aghaidh ar dheis
-🚶🏼‍♂	fear ag siúl ton cnis mheánach-gheal
-🚶🏼‍♂‍➡	fear ag siúl ton cnis mheánach-gheal aghaidh ar dheis
+🚶🏼➡	coisí ton cnis mheánach-gheal aghaidh ar dheis
+🚶🏼♀	bean ag siúl ton cnis mheánach-gheal
+🚶🏼♀➡	bean ag siúl ton cnis mheánach-gheal aghaidh ar dheis
+🚶🏼♂	fear ag siúl ton cnis mheánach-gheal
+🚶🏼♂➡	fear ag siúl ton cnis mheánach-gheal aghaidh ar dheis
 🚶🏽	coisí ton cnis meánach
-🚶🏽‍➡	coisí ton cnis meánach aghaidh ar dheis
-🚶🏽‍♀	bean ag siúl ton cnis meánach
-🚶🏽‍♀‍➡	bean ag siúl ton cnis meánach aghaidh ar dheis
-🚶🏽‍♂	fear ag siúl ton cnis meánach
-🚶🏽‍♂‍➡	fear ag siúl ton cnis meánach aghaidh ar dheis
+🚶🏽➡	coisí ton cnis meánach aghaidh ar dheis
+🚶🏽♀	bean ag siúl ton cnis meánach
+🚶🏽♀➡	bean ag siúl ton cnis meánach aghaidh ar dheis
+🚶🏽♂	fear ag siúl ton cnis meánach
+🚶🏽♂➡	fear ag siúl ton cnis meánach aghaidh ar dheis
 🚶🏾	coisí ton cnis meándorcha
-🚶🏾‍➡	coisí ton cnis meándorcha aghaidh ar dheis
-🚶🏾‍♀	bean ag siúl ton cnis meándorcha
-🚶🏾‍♀‍➡	bean ag siúl ton cnis meándorcha aghaidh ar dheis
-🚶🏾‍♂	fear ag siúl ton cnis meándorcha
-🚶🏾‍♂‍➡	fear ag siúl ton cnis meándorcha aghaidh ar dheis
+🚶🏾➡	coisí ton cnis meándorcha aghaidh ar dheis
+🚶🏾♀	bean ag siúl ton cnis meándorcha
+🚶🏾♀➡	bean ag siúl ton cnis meándorcha aghaidh ar dheis
+🚶🏾♂	fear ag siúl ton cnis meándorcha
+🚶🏾♂➡	fear ag siúl ton cnis meándorcha aghaidh ar dheis
 🚶🏿	coisí ton cnis dorcha
-🚶🏿‍➡	coisí ton cnis dorcha aghaidh ar dheis
-🚶🏿‍♀	bean ag siúl ton cnis dorcha
-🚶🏿‍♀‍➡	bean ag siúl ton cnis dorcha aghaidh ar dheis
-🚶🏿‍♂	fear ag siúl ton cnis dorcha
-🚶🏿‍♂‍➡	fear ag siúl ton cnis dorcha aghaidh ar dheis
+🚶🏿➡	coisí ton cnis dorcha aghaidh ar dheis
+🚶🏿♀	bean ag siúl ton cnis dorcha
+🚶🏿♀➡	bean ag siúl ton cnis dorcha aghaidh ar dheis
+🚶🏿♂	fear ag siúl ton cnis dorcha
+🚶🏿♂➡	fear ag siúl ton cnis dorcha aghaidh ar dheis
 🚷	cosc ar choisithe
 🚸	páistí ag trasnú
 🚹	Fir
@@ -3044,23 +3045,23 @@ $textwords
 🤤	straoiseog ag prislíneacht
 🤥	straoiseog ag insint bréag
 🤦	duine lena aghaidh ina bhos
-🤦‍♀	bean lena haghaidh ina bos
-🤦‍♂	fear lena aghaidh ina bhos
+🤦♀	bean lena haghaidh ina bos
+🤦♂	fear lena aghaidh ina bhos
 🤦🏻	duine lena aghaidh ina bhos ton cnis geal
-🤦🏻‍♀	bean lena haghaidh ina bos ton cnis geal
-🤦🏻‍♂	fear lena aghaidh ina bhos ton cnis geal
+🤦🏻♀	bean lena haghaidh ina bos ton cnis geal
+🤦🏻♂	fear lena aghaidh ina bhos ton cnis geal
 🤦🏼	duine lena aghaidh ina bhos ton cnis mheánach-gheal
-🤦🏼‍♀	bean lena haghaidh ina bos ton cnis mheánach-gheal
-🤦🏼‍♂	fear lena aghaidh ina bhos ton cnis mheánach-gheal
+🤦🏼♀	bean lena haghaidh ina bos ton cnis mheánach-gheal
+🤦🏼♂	fear lena aghaidh ina bhos ton cnis mheánach-gheal
 🤦🏽	duine lena aghaidh ina bhos ton cnis meánach
-🤦🏽‍♀	bean lena haghaidh ina bos ton cnis meánach
-🤦🏽‍♂	fear lena aghaidh ina bhos ton cnis meánach
+🤦🏽♀	bean lena haghaidh ina bos ton cnis meánach
+🤦🏽♂	fear lena aghaidh ina bhos ton cnis meánach
 🤦🏾	duine lena aghaidh ina bhos ton cnis meándorcha
-🤦🏾‍♀	bean lena haghaidh ina bos ton cnis meándorcha
-🤦🏾‍♂	fear lena aghaidh ina bhos ton cnis meándorcha
+🤦🏾♀	bean lena haghaidh ina bos ton cnis meándorcha
+🤦🏾♂	fear lena aghaidh ina bhos ton cnis meándorcha
 🤦🏿	duine lena aghaidh ina bhos ton cnis dorcha
-🤦🏿‍♀	bean lena haghaidh ina bos ton cnis dorcha
-🤦🏿‍♂	fear lena aghaidh ina bhos ton cnis dorcha
+🤦🏿♀	bean lena haghaidh ina bos ton cnis dorcha
+🤦🏿♂	fear lena aghaidh ina bhos ton cnis dorcha
 🤧	straoiseog ag sraotharthach
 🤨	straoiseog le mala ardaithe
 🤩	straoiseog faoi gheasa
@@ -3101,23 +3102,23 @@ $textwords
 🤴🏾	prionsa ton cnis meándorcha
 🤴🏿	prionsa ton cnis dorcha
 🤵	duine a bhfuil culaith dhinnéir air
-🤵‍♀	bean a bhfuil culaith dhinnéir uirthi
-🤵‍♂	fear a bhfuil culaith dhinnéir air
+🤵♀	bean a bhfuil culaith dhinnéir uirthi
+🤵♂	fear a bhfuil culaith dhinnéir air
 🤵🏻	duine a bhfuil culaith dhinnéir air ton cnis geal
-🤵🏻‍♀	bean a bhfuil culaith dhinnéir uirthi ton cnis geal
-🤵🏻‍♂	fear a bhfuil culaith dhinnéir air ton cnis geal
+🤵🏻♀	bean a bhfuil culaith dhinnéir uirthi ton cnis geal
+🤵🏻♂	fear a bhfuil culaith dhinnéir air ton cnis geal
 🤵🏼	duine a bhfuil culaith dhinnéir air ton cnis mheánach-gheal
-🤵🏼‍♀	bean a bhfuil culaith dhinnéir uirthi ton cnis mheánach-gheal
-🤵🏼‍♂	fear a bhfuil culaith dhinnéir air ton cnis mheánach-gheal
+🤵🏼♀	bean a bhfuil culaith dhinnéir uirthi ton cnis mheánach-gheal
+🤵🏼♂	fear a bhfuil culaith dhinnéir air ton cnis mheánach-gheal
 🤵🏽	duine a bhfuil culaith dhinnéir air ton cnis meánach
-🤵🏽‍♀	bean a bhfuil culaith dhinnéir uirthi ton cnis meánach
-🤵🏽‍♂	fear a bhfuil culaith dhinnéir air ton cnis meánach
+🤵🏽♀	bean a bhfuil culaith dhinnéir uirthi ton cnis meánach
+🤵🏽♂	fear a bhfuil culaith dhinnéir air ton cnis meánach
 🤵🏾	duine a bhfuil culaith dhinnéir air ton cnis meándorcha
-🤵🏾‍♀	bean a bhfuil culaith dhinnéir uirthi ton cnis meándorcha
-🤵🏾‍♂	fear a bhfuil culaith dhinnéir air ton cnis meándorcha
+🤵🏾♀	bean a bhfuil culaith dhinnéir uirthi ton cnis meándorcha
+🤵🏾♂	fear a bhfuil culaith dhinnéir air ton cnis meándorcha
 🤵🏿	duine a bhfuil culaith dhinnéir air ton cnis dorcha
-🤵🏿‍♀	bean a bhfuil culaith dhinnéir uirthi ton cnis dorcha
-🤵🏿‍♂	fear a bhfuil culaith dhinnéir air ton cnis dorcha
+🤵🏿♀	bean a bhfuil culaith dhinnéir uirthi ton cnis dorcha
+🤵🏿♂	fear a bhfuil culaith dhinnéir air ton cnis dorcha
 🤶	Bean Uí Claus
 🤶🏻	Bean Uí Claus ton cnis geal
 🤶🏼	Bean Uí Claus ton cnis mheánach-gheal
@@ -3125,114 +3126,114 @@ $textwords
 🤶🏾	Bean Uí Claus ton cnis meándorcha
 🤶🏿	Bean Uí Claus ton cnis dorcha
 🤷	duine ag croitheadh a ghuaillí
-🤷‍♀	bean ag croitheadh
-🤷‍♂	fear ag croitheadh
+🤷♀	bean ag croitheadh
+🤷♂	fear ag croitheadh
 🤷🏻	duine ag croitheadh a ghuaillí ton cnis geal
-🤷🏻‍♀	bean ag croitheadh ton cnis geal
-🤷🏻‍♂	fear ag croitheadh ton cnis geal
+🤷🏻♀	bean ag croitheadh ton cnis geal
+🤷🏻♂	fear ag croitheadh ton cnis geal
 🤷🏼	duine ag croitheadh a ghuaillí ton cnis mheánach-gheal
-🤷🏼‍♀	bean ag croitheadh ton cnis mheánach-gheal
-🤷🏼‍♂	fear ag croitheadh ton cnis mheánach-gheal
+🤷🏼♀	bean ag croitheadh ton cnis mheánach-gheal
+🤷🏼♂	fear ag croitheadh ton cnis mheánach-gheal
 🤷🏽	duine ag croitheadh a ghuaillí ton cnis meánach
-🤷🏽‍♀	bean ag croitheadh ton cnis meánach
-🤷🏽‍♂	fear ag croitheadh ton cnis meánach
+🤷🏽♀	bean ag croitheadh ton cnis meánach
+🤷🏽♂	fear ag croitheadh ton cnis meánach
 🤷🏾	duine ag croitheadh a ghuaillí ton cnis meándorcha
-🤷🏾‍♀	bean ag croitheadh ton cnis meándorcha
-🤷🏾‍♂	fear ag croitheadh ton cnis meándorcha
+🤷🏾♀	bean ag croitheadh ton cnis meándorcha
+🤷🏾♂	fear ag croitheadh ton cnis meándorcha
 🤷🏿	duine ag croitheadh a ghuaillí ton cnis dorcha
-🤷🏿‍♀	bean ag croitheadh ton cnis dorcha
-🤷🏿‍♂	fear ag croitheadh ton cnis dorcha
+🤷🏿♀	bean ag croitheadh ton cnis dorcha
+🤷🏿♂	fear ag croitheadh ton cnis dorcha
 🤸	rothchasadh
-🤸‍♀	bean ag rothchasadh
-🤸‍♂	fear ag déanamh rothchasaidh
+🤸♀	bean ag rothchasadh
+🤸♂	fear ag déanamh rothchasaidh
 🤸🏻	rothchasadh ton cnis geal
-🤸🏻‍♀	bean ag rothchasadh ton cnis geal
-🤸🏻‍♂	fear ag déanamh rothchasaidh ton cnis geal
+🤸🏻♀	bean ag rothchasadh ton cnis geal
+🤸🏻♂	fear ag déanamh rothchasaidh ton cnis geal
 🤸🏼	rothchasadh ton cnis mheánach-gheal
-🤸🏼‍♀	bean ag rothchasadh ton cnis mheánach-gheal
-🤸🏼‍♂	fear ag déanamh rothchasaidh ton cnis mheánach-gheal
+🤸🏼♀	bean ag rothchasadh ton cnis mheánach-gheal
+🤸🏼♂	fear ag déanamh rothchasaidh ton cnis mheánach-gheal
 🤸🏽	rothchasadh ton cnis meánach
-🤸🏽‍♀	bean ag rothchasadh ton cnis meánach
-🤸🏽‍♂	fear ag déanamh rothchasaidh ton cnis meánach
+🤸🏽♀	bean ag rothchasadh ton cnis meánach
+🤸🏽♂	fear ag déanamh rothchasaidh ton cnis meánach
 🤸🏾	rothchasadh ton cnis meándorcha
-🤸🏾‍♀	bean ag rothchasadh ton cnis meándorcha
-🤸🏾‍♂	fear ag déanamh rothchasaidh ton cnis meándorcha
+🤸🏾♀	bean ag rothchasadh ton cnis meándorcha
+🤸🏾♂	fear ag déanamh rothchasaidh ton cnis meándorcha
 🤸🏿	rothchasadh ton cnis dorcha
-🤸🏿‍♀	bean ag rothchasadh ton cnis dorcha
-🤸🏿‍♂	fear ag déanamh rothchasaidh ton cnis dorcha
+🤸🏿♀	bean ag rothchasadh ton cnis dorcha
+🤸🏿♂	fear ag déanamh rothchasaidh ton cnis dorcha
 🤹	lámhchleasaíocht
-🤹‍♀	bean ag déanamh lámhchleasaíochta
-🤹‍♂	fear ag déanamh lámhchleasaíochta
+🤹♀	bean ag déanamh lámhchleasaíochta
+🤹♂	fear ag déanamh lámhchleasaíochta
 🤹🏻	lámhchleasaíocht ton cnis geal
-🤹🏻‍♀	bean ag déanamh lámhchleasaíochta ton cnis geal
-🤹🏻‍♂	fear ag déanamh lámhchleasaíochta ton cnis geal
+🤹🏻♀	bean ag déanamh lámhchleasaíochta ton cnis geal
+🤹🏻♂	fear ag déanamh lámhchleasaíochta ton cnis geal
 🤹🏼	lámhchleasaíocht ton cnis mheánach-gheal
-🤹🏼‍♀	bean ag déanamh lámhchleasaíochta ton cnis mheánach-gheal
-🤹🏼‍♂	fear ag déanamh lámhchleasaíochta ton cnis mheánach-gheal
+🤹🏼♀	bean ag déanamh lámhchleasaíochta ton cnis mheánach-gheal
+🤹🏼♂	fear ag déanamh lámhchleasaíochta ton cnis mheánach-gheal
 🤹🏽	lámhchleasaíocht ton cnis meánach
-🤹🏽‍♀	bean ag déanamh lámhchleasaíochta ton cnis meánach
-🤹🏽‍♂	fear ag déanamh lámhchleasaíochta ton cnis meánach
+🤹🏽♀	bean ag déanamh lámhchleasaíochta ton cnis meánach
+🤹🏽♂	fear ag déanamh lámhchleasaíochta ton cnis meánach
 🤹🏾	lámhchleasaíocht ton cnis meándorcha
-🤹🏾‍♀	bean ag déanamh lámhchleasaíochta ton cnis meándorcha
-🤹🏾‍♂	fear ag déanamh lámhchleasaíochta ton cnis meándorcha
+🤹🏾♀	bean ag déanamh lámhchleasaíochta ton cnis meándorcha
+🤹🏾♂	fear ag déanamh lámhchleasaíochta ton cnis meándorcha
 🤹🏿	lámhchleasaíocht ton cnis dorcha
-🤹🏿‍♀	bean ag déanamh lámhchleasaíochta ton cnis dorcha
-🤹🏿‍♂	fear ag déanamh lámhchleasaíochta ton cnis dorcha
+🤹🏿♀	bean ag déanamh lámhchleasaíochta ton cnis dorcha
+🤹🏿♂	fear ag déanamh lámhchleasaíochta ton cnis dorcha
 🤺	duine ag pionsóireacht
 🤼	coraíocht
-🤼‍♀	mná ag coraíocht
-🤼‍♂	fir ag coraíocht
+🤼♀	mná ag coraíocht
+🤼♂	fir ag coraíocht
 🤼🏻	coraíocht ton cnis geal
-🤼🏻‍♀	mná ag coraíocht ton cnis geal
-🤼🏻‍♂	fir ag coraíocht ton cnis geal
+🤼🏻♀	mná ag coraíocht ton cnis geal
+🤼🏻♂	fir ag coraíocht ton cnis geal
 🤼🏼	coraíocht ton cnis mheánach-gheal
-🤼🏼‍♀	mná ag coraíocht ton cnis mheánach-gheal
-🤼🏼‍♂	fir ag coraíocht ton cnis mheánach-gheal
+🤼🏼♀	mná ag coraíocht ton cnis mheánach-gheal
+🤼🏼♂	fir ag coraíocht ton cnis mheánach-gheal
 🤼🏽	coraíocht ton cnis meánach
-🤼🏽‍♀	mná ag coraíocht ton cnis meánach
-🤼🏽‍♂	fir ag coraíocht ton cnis meánach
+🤼🏽♀	mná ag coraíocht ton cnis meánach
+🤼🏽♂	fir ag coraíocht ton cnis meánach
 🤼🏾	coraíocht ton cnis meándorcha
-🤼🏾‍♀	mná ag coraíocht ton cnis meándorcha
-🤼🏾‍♂	fir ag coraíocht ton cnis meándorcha
+🤼🏾♀	mná ag coraíocht ton cnis meándorcha
+🤼🏾♂	fir ag coraíocht ton cnis meándorcha
 🤼🏿	coraíocht ton cnis dorcha
-🤼🏿‍♀	mná ag coraíocht ton cnis dorcha
-🤼🏿‍♂	fir ag coraíocht ton cnis dorcha
+🤼🏿♀	mná ag coraíocht ton cnis dorcha
+🤼🏿♂	fir ag coraíocht ton cnis dorcha
 🤽	póló uisce
-🤽‍♀	bean ag imirt póló uisce
-🤽‍♂	fear ag imirt póló uisce
+🤽♀	bean ag imirt póló uisce
+🤽♂	fear ag imirt póló uisce
 🤽🏻	póló uisce ton cnis geal
-🤽🏻‍♀	bean ag imirt póló uisce ton cnis geal
-🤽🏻‍♂	fear ag imirt póló uisce ton cnis geal
+🤽🏻♀	bean ag imirt póló uisce ton cnis geal
+🤽🏻♂	fear ag imirt póló uisce ton cnis geal
 🤽🏼	póló uisce ton cnis mheánach-gheal
-🤽🏼‍♀	bean ag imirt póló uisce ton cnis mheánach-gheal
-🤽🏼‍♂	fear ag imirt póló uisce ton cnis mheánach-gheal
+🤽🏼♀	bean ag imirt póló uisce ton cnis mheánach-gheal
+🤽🏼♂	fear ag imirt póló uisce ton cnis mheánach-gheal
 🤽🏽	póló uisce ton cnis meánach
-🤽🏽‍♀	bean ag imirt póló uisce ton cnis meánach
-🤽🏽‍♂	fear ag imirt póló uisce ton cnis meánach
+🤽🏽♀	bean ag imirt póló uisce ton cnis meánach
+🤽🏽♂	fear ag imirt póló uisce ton cnis meánach
 🤽🏾	póló uisce ton cnis meándorcha
-🤽🏾‍♀	bean ag imirt póló uisce ton cnis meándorcha
-🤽🏾‍♂	fear ag imirt póló uisce ton cnis meándorcha
+🤽🏾♀	bean ag imirt póló uisce ton cnis meándorcha
+🤽🏾♂	fear ag imirt póló uisce ton cnis meándorcha
 🤽🏿	póló uisce ton cnis dorcha
-🤽🏿‍♀	bean ag imirt póló uisce ton cnis dorcha
-🤽🏿‍♂	fear ag imirt póló uisce ton cnis dorcha
+🤽🏿♀	bean ag imirt póló uisce ton cnis dorcha
+🤽🏿♂	fear ag imirt póló uisce ton cnis dorcha
 🤾	liathróid láimhe
-🤾‍♀	bean ag imirt liathróid láimhe
-🤾‍♂	fear ag imirt liathróid láimhe
+🤾♀	bean ag imirt liathróid láimhe
+🤾♂	fear ag imirt liathróid láimhe
 🤾🏻	liathróid láimhe ton cnis geal
-🤾🏻‍♀	bean ag imirt liathróid láimhe ton cnis geal
-🤾🏻‍♂	fear ag imirt liathróid láimhe ton cnis geal
+🤾🏻♀	bean ag imirt liathróid láimhe ton cnis geal
+🤾🏻♂	fear ag imirt liathróid láimhe ton cnis geal
 🤾🏼	liathróid láimhe ton cnis mheánach-gheal
-🤾🏼‍♀	bean ag imirt liathróid láimhe ton cnis mheánach-gheal
-🤾🏼‍♂	fear ag imirt liathróid láimhe ton cnis mheánach-gheal
+🤾🏼♀	bean ag imirt liathróid láimhe ton cnis mheánach-gheal
+🤾🏼♂	fear ag imirt liathróid láimhe ton cnis mheánach-gheal
 🤾🏽	liathróid láimhe ton cnis meánach
-🤾🏽‍♀	bean ag imirt liathróid láimhe ton cnis meánach
-🤾🏽‍♂	fear ag imirt liathróid láimhe ton cnis meánach
+🤾🏽♀	bean ag imirt liathróid láimhe ton cnis meánach
+🤾🏽♂	fear ag imirt liathróid láimhe ton cnis meánach
 🤾🏾	liathróid láimhe ton cnis meándorcha
-🤾🏾‍♀	bean ag imirt liathróid láimhe ton cnis meándorcha
-🤾🏾‍♂	fear ag imirt liathróid láimhe ton cnis meándorcha
+🤾🏾♀	bean ag imirt liathróid láimhe ton cnis meándorcha
+🤾🏾♂	fear ag imirt liathróid láimhe ton cnis meándorcha
 🤾🏿	liathróid láimhe ton cnis dorcha
-🤾🏿‍♀	bean ag imirt liathróid láimhe ton cnis dorcha
-🤾🏿‍♂	fear ag imirt liathróid láimhe ton cnis dorcha
+🤾🏿♀	bean ag imirt liathróid láimhe ton cnis dorcha
+🤾🏿♂	fear ag imirt liathróid láimhe ton cnis dorcha
 🤿	masc tumadóireachta
 🥀	bláth sleabhctha
 🥁	druma
@@ -3369,41 +3370,41 @@ $textwords
 🦶🏿	troigh ton cnis dorcha
 🦷	fiacal
 🦸	sárlaoch
-🦸‍♀	ban-sárlaoch
-🦸‍♂	fear-sárlaoch
+🦸♀	ban-sárlaoch
+🦸♂	fear-sárlaoch
 🦸🏻	sárlaoch ton cnis geal
-🦸🏻‍♀	ban-sárlaoch ton cnis geal
-🦸🏻‍♂	fear-sárlaoch ton cnis geal
+🦸🏻♀	ban-sárlaoch ton cnis geal
+🦸🏻♂	fear-sárlaoch ton cnis geal
 🦸🏼	sárlaoch ton cnis mheánach-gheal
-🦸🏼‍♀	ban-sárlaoch ton cnis mheánach-gheal
-🦸🏼‍♂	fear-sárlaoch ton cnis mheánach-gheal
+🦸🏼♀	ban-sárlaoch ton cnis mheánach-gheal
+🦸🏼♂	fear-sárlaoch ton cnis mheánach-gheal
 🦸🏽	sárlaoch ton cnis meánach
-🦸🏽‍♀	ban-sárlaoch ton cnis meánach
-🦸🏽‍♂	fear-sárlaoch ton cnis meánach
+🦸🏽♀	ban-sárlaoch ton cnis meánach
+🦸🏽♂	fear-sárlaoch ton cnis meánach
 🦸🏾	sárlaoch ton cnis meándorcha
-🦸🏾‍♀	ban-sárlaoch ton cnis meándorcha
-🦸🏾‍♂	fear-sárlaoch ton cnis meándorcha
+🦸🏾♀	ban-sárlaoch ton cnis meándorcha
+🦸🏾♂	fear-sárlaoch ton cnis meándorcha
 🦸🏿	sárlaoch ton cnis dorcha
-🦸🏿‍♀	ban-sárlaoch ton cnis dorcha
-🦸🏿‍♂	fear-sárlaoch ton cnis dorcha
+🦸🏿♀	ban-sárlaoch ton cnis dorcha
+🦸🏿♂	fear-sárlaoch ton cnis dorcha
 🦹	sárbhithiúnach
-🦹‍♀	ban-drochdhuine
-🦹‍♂	fear-dhrochdhuine
+🦹♀	ban-drochdhuine
+🦹♂	fear-dhrochdhuine
 🦹🏻	sárbhithiúnach ton cnis geal
-🦹🏻‍♀	ban-drochdhuine ton cnis geal
-🦹🏻‍♂	fear-dhrochdhuine ton cnis geal
+🦹🏻♀	ban-drochdhuine ton cnis geal
+🦹🏻♂	fear-dhrochdhuine ton cnis geal
 🦹🏼	sárbhithiúnach ton cnis mheánach-gheal
-🦹🏼‍♀	ban-drochdhuine ton cnis mheánach-gheal
-🦹🏼‍♂	fear-dhrochdhuine ton cnis mheánach-gheal
+🦹🏼♀	ban-drochdhuine ton cnis mheánach-gheal
+🦹🏼♂	fear-dhrochdhuine ton cnis mheánach-gheal
 🦹🏽	sárbhithiúnach ton cnis meánach
-🦹🏽‍♀	ban-drochdhuine ton cnis meánach
-🦹🏽‍♂	fear-dhrochdhuine ton cnis meánach
+🦹🏽♀	ban-drochdhuine ton cnis meánach
+🦹🏽♂	fear-dhrochdhuine ton cnis meánach
 🦹🏾	sárbhithiúnach ton cnis meándorcha
-🦹🏾‍♀	ban-drochdhuine ton cnis meándorcha
-🦹🏾‍♂	fear-dhrochdhuine ton cnis meándorcha
+🦹🏾♀	ban-drochdhuine ton cnis meándorcha
+🦹🏾♂	fear-dhrochdhuine ton cnis meándorcha
 🦹🏿	sárbhithiúnach ton cnis dorcha
-🦹🏿‍♀	ban-drochdhuine ton cnis dorcha
-🦹🏿‍♂	fear-dhrochdhuine ton cnis dorcha
+🦹🏿♀	ban-drochdhuine ton cnis dorcha
+🦹🏿♂	fear-dhrochdhuine ton cnis dorcha
 🦺	veist sábháilteachta
 🦻	cluas le háis éisteachta
 🦻🏻	cluas le háis éisteachta ton cnis geal
@@ -3429,368 +3430,368 @@ $textwords
 🧋	tae bolgán
 🧌	troll
 🧍	duine ina sheasamh
-🧍‍♀	bean ina seasamh
-🧍‍♂	fear ina sheasamh
+🧍♀	bean ina seasamh
+🧍♂	fear ina sheasamh
 🧍🏻	duine ina sheasamh ton cnis geal
-🧍🏻‍♀	bean ina seasamh ton cnis geal
-🧍🏻‍♂	fear ina sheasamh ton cnis geal
+🧍🏻♀	bean ina seasamh ton cnis geal
+🧍🏻♂	fear ina sheasamh ton cnis geal
 🧍🏼	duine ina sheasamh ton cnis mheánach-gheal
-🧍🏼‍♀	bean ina seasamh ton cnis mheánach-gheal
-🧍🏼‍♂	fear ina sheasamh ton cnis mheánach-gheal
+🧍🏼♀	bean ina seasamh ton cnis mheánach-gheal
+🧍🏼♂	fear ina sheasamh ton cnis mheánach-gheal
 🧍🏽	duine ina sheasamh ton cnis meánach
-🧍🏽‍♀	bean ina seasamh ton cnis meánach
-🧍🏽‍♂	fear ina sheasamh ton cnis meánach
+🧍🏽♀	bean ina seasamh ton cnis meánach
+🧍🏽♂	fear ina sheasamh ton cnis meánach
 🧍🏾	duine ina sheasamh ton cnis meándorcha
-🧍🏾‍♀	bean ina seasamh ton cnis meándorcha
-🧍🏾‍♂	fear ina sheasamh ton cnis meándorcha
+🧍🏾♀	bean ina seasamh ton cnis meándorcha
+🧍🏾♂	fear ina sheasamh ton cnis meándorcha
 🧍🏿	duine ina sheasamh ton cnis dorcha
-🧍🏿‍♀	bean ina seasamh ton cnis dorcha
-🧍🏿‍♂	fear ina sheasamh ton cnis dorcha
+🧍🏿♀	bean ina seasamh ton cnis dorcha
+🧍🏿♂	fear ina sheasamh ton cnis dorcha
 🧎	duine ar a ghlúine
-🧎‍➡	duine ar a ghlúine aghaidh ar dheis
-🧎‍♀	bean ar a glúine
-🧎‍♀‍➡	bean ar a glúine aghaidh ar dheis
-🧎‍♂	fear ar a ghlúine
-🧎‍♂‍➡	fear ar a ghlúine aghaidh ar dheis
+🧎➡	duine ar a ghlúine aghaidh ar dheis
+🧎♀	bean ar a glúine
+🧎♀➡	bean ar a glúine aghaidh ar dheis
+🧎♂	fear ar a ghlúine
+🧎♂➡	fear ar a ghlúine aghaidh ar dheis
 🧎🏻	duine ar a ghlúine ton cnis geal
-🧎🏻‍➡	duine ar a ghlúine ton cnis geal aghaidh ar dheis
-🧎🏻‍♀	bean ar a glúine ton cnis geal
-🧎🏻‍♀‍➡	bean ar a glúine ton cnis geal aghaidh ar dheis
-🧎🏻‍♂	fear ar a ghlúine ton cnis geal
-🧎🏻‍♂‍➡	fear ar a ghlúine ton cnis geal aghaidh ar dheis
+🧎🏻➡	duine ar a ghlúine ton cnis geal aghaidh ar dheis
+🧎🏻♀	bean ar a glúine ton cnis geal
+🧎🏻♀➡	bean ar a glúine ton cnis geal aghaidh ar dheis
+🧎🏻♂	fear ar a ghlúine ton cnis geal
+🧎🏻♂➡	fear ar a ghlúine ton cnis geal aghaidh ar dheis
 🧎🏼	duine ar a ghlúine ton cnis mheánach-gheal
-🧎🏼‍➡	duine ar a ghlúine ton cnis mheánach-gheal aghaidh ar dheis
-🧎🏼‍♀	bean ar a glúine ton cnis mheánach-gheal
-🧎🏼‍♀‍➡	bean ar a glúine ton cnis mheánach-gheal aghaidh ar dheis
-🧎🏼‍♂	fear ar a ghlúine ton cnis mheánach-gheal
-🧎🏼‍♂‍➡	fear ar a ghlúine ton cnis mheánach-gheal aghaidh ar dheis
+🧎🏼➡	duine ar a ghlúine ton cnis mheánach-gheal aghaidh ar dheis
+🧎🏼♀	bean ar a glúine ton cnis mheánach-gheal
+🧎🏼♀➡	bean ar a glúine ton cnis mheánach-gheal aghaidh ar dheis
+🧎🏼♂	fear ar a ghlúine ton cnis mheánach-gheal
+🧎🏼♂➡	fear ar a ghlúine ton cnis mheánach-gheal aghaidh ar dheis
 🧎🏽	duine ar a ghlúine ton cnis meánach
-🧎🏽‍➡	duine ar a ghlúine ton cnis meánach aghaidh ar dheis
-🧎🏽‍♀	bean ar a glúine ton cnis meánach
-🧎🏽‍♀‍➡	bean ar a glúine ton cnis meánach aghaidh ar dheis
-🧎🏽‍♂	fear ar a ghlúine ton cnis meánach
-🧎🏽‍♂‍➡	fear ar a ghlúine ton cnis meánach aghaidh ar dheis
+🧎🏽➡	duine ar a ghlúine ton cnis meánach aghaidh ar dheis
+🧎🏽♀	bean ar a glúine ton cnis meánach
+🧎🏽♀➡	bean ar a glúine ton cnis meánach aghaidh ar dheis
+🧎🏽♂	fear ar a ghlúine ton cnis meánach
+🧎🏽♂➡	fear ar a ghlúine ton cnis meánach aghaidh ar dheis
 🧎🏾	duine ar a ghlúine ton cnis meándorcha
-🧎🏾‍➡	duine ar a ghlúine ton cnis meándorcha aghaidh ar dheis
-🧎🏾‍♀	bean ar a glúine ton cnis meándorcha
-🧎🏾‍♀‍➡	bean ar a glúine ton cnis meándorcha aghaidh ar dheis
-🧎🏾‍♂	fear ar a ghlúine ton cnis meándorcha
-🧎🏾‍♂‍➡	fear ar a ghlúine ton cnis meándorcha aghaidh ar dheis
+🧎🏾➡	duine ar a ghlúine ton cnis meándorcha aghaidh ar dheis
+🧎🏾♀	bean ar a glúine ton cnis meándorcha
+🧎🏾♀➡	bean ar a glúine ton cnis meándorcha aghaidh ar dheis
+🧎🏾♂	fear ar a ghlúine ton cnis meándorcha
+🧎🏾♂➡	fear ar a ghlúine ton cnis meándorcha aghaidh ar dheis
 🧎🏿	duine ar a ghlúine ton cnis dorcha
-🧎🏿‍➡	duine ar a ghlúine ton cnis dorcha aghaidh ar dheis
-🧎🏿‍♀	bean ar a glúine ton cnis dorcha
-🧎🏿‍♀‍➡	bean ar a glúine ton cnis dorcha aghaidh ar dheis
-🧎🏿‍♂	fear ar a ghlúine ton cnis dorcha
-🧎🏿‍♂‍➡	fear ar a ghlúine ton cnis dorcha aghaidh ar dheis
+🧎🏿➡	duine ar a ghlúine ton cnis dorcha aghaidh ar dheis
+🧎🏿♀	bean ar a glúine ton cnis dorcha
+🧎🏿♀➡	bean ar a glúine ton cnis dorcha aghaidh ar dheis
+🧎🏿♂	fear ar a ghlúine ton cnis dorcha
+🧎🏿♂➡	fear ar a ghlúine ton cnis dorcha aghaidh ar dheis
 🧏	duine bodhar
-🧏‍♀	bean bhodhar
-🧏‍♂	fear bodhar
+🧏♀	bean bhodhar
+🧏♂	fear bodhar
 🧏🏻	duine bodhar ton cnis geal
-🧏🏻‍♀	bean bhodhar ton cnis geal
-🧏🏻‍♂	fear bodhar ton cnis geal
+🧏🏻♀	bean bhodhar ton cnis geal
+🧏🏻♂	fear bodhar ton cnis geal
 🧏🏼	duine bodhar ton cnis mheánach-gheal
-🧏🏼‍♀	bean bhodhar ton cnis mheánach-gheal
-🧏🏼‍♂	fear bodhar ton cnis mheánach-gheal
+🧏🏼♀	bean bhodhar ton cnis mheánach-gheal
+🧏🏼♂	fear bodhar ton cnis mheánach-gheal
 🧏🏽	duine bodhar ton cnis meánach
-🧏🏽‍♀	bean bhodhar ton cnis meánach
-🧏🏽‍♂	fear bodhar ton cnis meánach
+🧏🏽♀	bean bhodhar ton cnis meánach
+🧏🏽♂	fear bodhar ton cnis meánach
 🧏🏾	duine bodhar ton cnis meándorcha
-🧏🏾‍♀	bean bhodhar ton cnis meándorcha
-🧏🏾‍♂	fear bodhar ton cnis meándorcha
+🧏🏾♀	bean bhodhar ton cnis meándorcha
+🧏🏾♂	fear bodhar ton cnis meándorcha
 🧏🏿	duine bodhar ton cnis dorcha
-🧏🏿‍♀	bean bhodhar ton cnis dorcha
-🧏🏿‍♂	fear bodhar ton cnis dorcha
+🧏🏿♀	bean bhodhar ton cnis dorcha
+🧏🏿♂	fear bodhar ton cnis dorcha
 🧐	straoiseog le leathspéacla
 🧑	aosach
-🧑‍✈	píolóta
-🧑‍⚕	oibrí sláinte
-🧑‍⚖	breitheamh
-🧑‍🌾	feirmeoir
-🧑‍🍳	cócaire
-🧑‍🍼	duine ag beathú linbh
-🧑‍🎄	Bean Shaintí
-🧑‍🎓	mac léinn
-🧑‍🎤	amhránaí
-🧑‍🎨	ealaíontóir
-🧑‍🏫	múinteoir
-🧑‍🏭	oibrí monarchan
+🧑✈	píolóta
+🧑⚕	oibrí sláinte
+🧑⚖	breitheamh
+🧑🌾	feirmeoir
+🧑🍳	cócaire
+🧑🍼	duine ag beathú linbh
+🧑🎄	Bean Shaintí
+🧑🎓	mac léinn
+🧑🎤	amhránaí
+🧑🎨	ealaíontóir
+🧑🏫	múinteoir
+🧑🏭	oibrí monarchan
 🧑🏻	aosach ton cnis geal
-🧑🏻‍✈	píolóta ton cnis geal
-🧑🏻‍❤‍💋‍🧑🏼	póg aosach aosach ton cnis geal ton cnis mheánach-gheal
-🧑🏻‍❤‍💋‍🧑🏽	póg aosach aosach ton cnis geal ton cnis meánach
-🧑🏻‍❤‍💋‍🧑🏾	póg aosach aosach ton cnis geal ton cnis meándorcha
-🧑🏻‍❤‍💋‍🧑🏿	póg aosach aosach ton cnis geal ton cnis dorcha
-🧑🏻‍❤‍🧑🏼	lanúin le croí aosach aosach ton cnis geal ton cnis mheánach-gheal
-🧑🏻‍❤‍🧑🏽	lanúin le croí aosach aosach ton cnis geal ton cnis meánach
-🧑🏻‍❤‍🧑🏾	lanúin le croí aosach aosach ton cnis geal ton cnis meándorcha
-🧑🏻‍❤‍🧑🏿	lanúin le croí aosach aosach ton cnis geal ton cnis dorcha
-🧑🏻‍⚕	oibrí sláinte ton cnis geal
-🧑🏻‍⚖	breitheamh ton cnis geal
-🧑🏻‍🌾	feirmeoir ton cnis geal
-🧑🏻‍🍳	cócaire ton cnis geal
-🧑🏻‍🍼	duine ag beathú linbh ton cnis geal
-🧑🏻‍🎄	Bean Shaintí ton cnis geal
-🧑🏻‍🎓	mac léinn ton cnis geal
-🧑🏻‍🎤	amhránaí ton cnis geal
-🧑🏻‍🎨	ealaíontóir ton cnis geal
-🧑🏻‍🏫	múinteoir ton cnis geal
-🧑🏻‍🏭	oibrí monarchan ton cnis geal
-🧑🏻‍🐰‍🧑🏼	daoine le cluasa coiníní orthu ton cnis geal ton cnis mheánach-gheal
-🧑🏻‍🐰‍🧑🏽	daoine le cluasa coiníní orthu ton cnis geal ton cnis meánach
-🧑🏻‍🐰‍🧑🏾	daoine le cluasa coiníní orthu ton cnis geal ton cnis meándorcha
-🧑🏻‍🐰‍🧑🏿	daoine le cluasa coiníní orthu ton cnis geal ton cnis dorcha
-🧑🏻‍💻	teicneolaí ton cnis geal
-🧑🏻‍💼	oibrí oifige ton cnis geal
-🧑🏻‍🔧	meicneoir ton cnis geal
-🧑🏻‍🔬	eolaí ton cnis geal
-🧑🏻‍🚀	spásaire ton cnis geal
-🧑🏻‍🚒	comhraiceoir tine ton cnis geal
-🧑🏻‍🤝‍🧑🏻	daone a bhfuil greim láimhe acu ar a chéile ton cnis geal
-🧑🏻‍🤝‍🧑🏼	daone a bhfuil greim láimhe acu ar a chéile ton cnis geal ton cnis mheánach-gheal
-🧑🏻‍🤝‍🧑🏽	daone a bhfuil greim láimhe acu ar a chéile ton cnis geal ton cnis meánach
-🧑🏻‍🤝‍🧑🏾	daone a bhfuil greim láimhe acu ar a chéile ton cnis geal ton cnis meándorcha
-🧑🏻‍🤝‍🧑🏿	daone a bhfuil greim láimhe acu ar a chéile ton cnis geal ton cnis dorcha
-🧑🏻‍🦯	duine le cána bán ton cnis geal
-🧑🏻‍🦯‍➡	duine le cána bán ton cnis geal aghaidh ar dheis
-🧑🏻‍🦰	aosach ton cnis geal gruaig rua
-🧑🏻‍🦱	aosach ton cnis geal gruaig chatach
-🧑🏻‍🦲	aosach ton cnis geal maol
-🧑🏻‍🦳	aosach ton cnis geal gruaig bhán
-🧑🏻‍🦼	duine i gcathaoir rothaí innealta ton cnis geal
-🧑🏻‍🦼‍➡	duine i gcathaoir rothaí innealta ton cnis geal aghaidh ar dheis
-🧑🏻‍🦽	duine i gcathaoir rothaí láimhe ton cnis geal
-🧑🏻‍🦽‍➡	duine i gcathaoir rothaí láimhe ton cnis geal aghaidh ar dheis
-🧑🏻‍🩰	damhsóir bailé ton cnis geal
-🧑🏻‍🫯‍🧑🏼	coraíocht ton cnis geal ton cnis mheánach-gheal
-🧑🏻‍🫯‍🧑🏽	coraíocht ton cnis geal ton cnis meánach
-🧑🏻‍🫯‍🧑🏾	coraíocht ton cnis geal ton cnis meándorcha
-🧑🏻‍🫯‍🧑🏿	coraíocht ton cnis geal ton cnis dorcha
+🧑🏻✈	píolóta ton cnis geal
+🧑🏻❤💋🧑🏼	póg aosach aosach ton cnis geal ton cnis mheánach-gheal
+🧑🏻❤💋🧑🏽	póg aosach aosach ton cnis geal ton cnis meánach
+🧑🏻❤💋🧑🏾	póg aosach aosach ton cnis geal ton cnis meándorcha
+🧑🏻❤💋🧑🏿	póg aosach aosach ton cnis geal ton cnis dorcha
+🧑🏻❤🧑🏼	lanúin le croí aosach aosach ton cnis geal ton cnis mheánach-gheal
+🧑🏻❤🧑🏽	lanúin le croí aosach aosach ton cnis geal ton cnis meánach
+🧑🏻❤🧑🏾	lanúin le croí aosach aosach ton cnis geal ton cnis meándorcha
+🧑🏻❤🧑🏿	lanúin le croí aosach aosach ton cnis geal ton cnis dorcha
+🧑🏻⚕	oibrí sláinte ton cnis geal
+🧑🏻⚖	breitheamh ton cnis geal
+🧑🏻🌾	feirmeoir ton cnis geal
+🧑🏻🍳	cócaire ton cnis geal
+🧑🏻🍼	duine ag beathú linbh ton cnis geal
+🧑🏻🎄	Bean Shaintí ton cnis geal
+🧑🏻🎓	mac léinn ton cnis geal
+🧑🏻🎤	amhránaí ton cnis geal
+🧑🏻🎨	ealaíontóir ton cnis geal
+🧑🏻🏫	múinteoir ton cnis geal
+🧑🏻🏭	oibrí monarchan ton cnis geal
+🧑🏻🐰🧑🏼	daoine le cluasa coiníní orthu ton cnis geal ton cnis mheánach-gheal
+🧑🏻🐰🧑🏽	daoine le cluasa coiníní orthu ton cnis geal ton cnis meánach
+🧑🏻🐰🧑🏾	daoine le cluasa coiníní orthu ton cnis geal ton cnis meándorcha
+🧑🏻🐰🧑🏿	daoine le cluasa coiníní orthu ton cnis geal ton cnis dorcha
+🧑🏻💻	teicneolaí ton cnis geal
+🧑🏻💼	oibrí oifige ton cnis geal
+🧑🏻🔧	meicneoir ton cnis geal
+🧑🏻🔬	eolaí ton cnis geal
+🧑🏻🚀	spásaire ton cnis geal
+🧑🏻🚒	comhraiceoir tine ton cnis geal
+🧑🏻🤝🧑🏻	daone a bhfuil greim láimhe acu ar a chéile ton cnis geal
+🧑🏻🤝🧑🏼	daone a bhfuil greim láimhe acu ar a chéile ton cnis geal ton cnis mheánach-gheal
+🧑🏻🤝🧑🏽	daone a bhfuil greim láimhe acu ar a chéile ton cnis geal ton cnis meánach
+🧑🏻🤝🧑🏾	daone a bhfuil greim láimhe acu ar a chéile ton cnis geal ton cnis meándorcha
+🧑🏻🤝🧑🏿	daone a bhfuil greim láimhe acu ar a chéile ton cnis geal ton cnis dorcha
+🧑🏻🦯	duine le cána bán ton cnis geal
+🧑🏻🦯➡	duine le cána bán ton cnis geal aghaidh ar dheis
+🧑🏻🦰	aosach ton cnis geal gruaig rua
+🧑🏻🦱	aosach ton cnis geal gruaig chatach
+🧑🏻🦲	aosach ton cnis geal maol
+🧑🏻🦳	aosach ton cnis geal gruaig bhán
+🧑🏻🦼	duine i gcathaoir rothaí innealta ton cnis geal
+🧑🏻🦼➡	duine i gcathaoir rothaí innealta ton cnis geal aghaidh ar dheis
+🧑🏻🦽	duine i gcathaoir rothaí láimhe ton cnis geal
+🧑🏻🦽➡	duine i gcathaoir rothaí láimhe ton cnis geal aghaidh ar dheis
+🧑🏻🩰	damhsóir bailé ton cnis geal
+🧑🏻🫯🧑🏼	coraíocht ton cnis geal ton cnis mheánach-gheal
+🧑🏻🫯🧑🏽	coraíocht ton cnis geal ton cnis meánach
+🧑🏻🫯🧑🏾	coraíocht ton cnis geal ton cnis meándorcha
+🧑🏻🫯🧑🏿	coraíocht ton cnis geal ton cnis dorcha
 🧑🏼	aosach ton cnis mheánach-gheal
-🧑🏼‍✈	píolóta ton cnis mheánach-gheal
-🧑🏼‍❤‍💋‍🧑🏻	póg aosach aosach ton cnis mheánach-gheal ton cnis geal
-🧑🏼‍❤‍💋‍🧑🏽	póg aosach aosach ton cnis mheánach-gheal ton cnis meánach
-🧑🏼‍❤‍💋‍🧑🏾	póg aosach aosach ton cnis mheánach-gheal ton cnis meándorcha
-🧑🏼‍❤‍💋‍🧑🏿	póg aosach aosach ton cnis mheánach-gheal ton cnis dorcha
-🧑🏼‍❤‍🧑🏻	lanúin le croí aosach aosach ton cnis mheánach-gheal ton cnis geal
-🧑🏼‍❤‍🧑🏽	lanúin le croí aosach aosach ton cnis mheánach-gheal ton cnis meánach
-🧑🏼‍❤‍🧑🏾	lanúin le croí aosach aosach ton cnis mheánach-gheal ton cnis meándorcha
-🧑🏼‍❤‍🧑🏿	lanúin le croí aosach aosach ton cnis mheánach-gheal ton cnis dorcha
-🧑🏼‍⚕	oibrí sláinte ton cnis mheánach-gheal
-🧑🏼‍⚖	breitheamh ton cnis mheánach-gheal
-🧑🏼‍🌾	feirmeoir ton cnis mheánach-gheal
-🧑🏼‍🍳	cócaire ton cnis mheánach-gheal
-🧑🏼‍🍼	duine ag beathú linbh ton cnis mheánach-gheal
-🧑🏼‍🎄	Bean Shaintí ton cnis mheánach-gheal
-🧑🏼‍🎓	mac léinn ton cnis mheánach-gheal
-🧑🏼‍🎤	amhránaí ton cnis mheánach-gheal
-🧑🏼‍🎨	ealaíontóir ton cnis mheánach-gheal
-🧑🏼‍🏫	múinteoir ton cnis mheánach-gheal
-🧑🏼‍🏭	oibrí monarchan ton cnis mheánach-gheal
-🧑🏼‍🐰‍🧑🏻	daoine le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis geal
-🧑🏼‍🐰‍🧑🏽	daoine le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis meánach
-🧑🏼‍🐰‍🧑🏾	daoine le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis meándorcha
-🧑🏼‍🐰‍🧑🏿	daoine le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis dorcha
-🧑🏼‍💻	teicneolaí ton cnis mheánach-gheal
-🧑🏼‍💼	oibrí oifige ton cnis mheánach-gheal
-🧑🏼‍🔧	meicneoir ton cnis mheánach-gheal
-🧑🏼‍🔬	eolaí ton cnis mheánach-gheal
-🧑🏼‍🚀	spásaire ton cnis mheánach-gheal
-🧑🏼‍🚒	comhraiceoir tine ton cnis mheánach-gheal
-🧑🏼‍🤝‍🧑🏻	daone a bhfuil greim láimhe acu ar a chéile ton cnis mheánach-gheal ton cnis geal
-🧑🏼‍🤝‍🧑🏼	daone a bhfuil greim láimhe acu ar a chéile ton cnis mheánach-gheal
-🧑🏼‍🤝‍🧑🏽	daone a bhfuil greim láimhe acu ar a chéile ton cnis mheánach-gheal ton cnis meánach
-🧑🏼‍🤝‍🧑🏾	daone a bhfuil greim láimhe acu ar a chéile ton cnis mheánach-gheal ton cnis meándorcha
-🧑🏼‍🤝‍🧑🏿	daone a bhfuil greim láimhe acu ar a chéile ton cnis mheánach-gheal ton cnis dorcha
-🧑🏼‍🦯	duine le cána bán ton cnis mheánach-gheal
-🧑🏼‍🦯‍➡	duine le cána bán ton cnis mheánach-gheal aghaidh ar dheis
-🧑🏼‍🦰	aosach ton cnis mheánach-gheal gruaig rua
-🧑🏼‍🦱	aosach ton cnis mheánach-gheal gruaig chatach
-🧑🏼‍🦲	aosach ton cnis mheánach-gheal maol
-🧑🏼‍🦳	aosach ton cnis mheánach-gheal gruaig bhán
-🧑🏼‍🦼	duine i gcathaoir rothaí innealta ton cnis mheánach-gheal
-🧑🏼‍🦼‍➡	duine i gcathaoir rothaí innealta ton cnis mheánach-gheal aghaidh ar dheis
-🧑🏼‍🦽	duine i gcathaoir rothaí láimhe ton cnis mheánach-gheal
-🧑🏼‍🦽‍➡	duine i gcathaoir rothaí láimhe ton cnis mheánach-gheal aghaidh ar dheis
-🧑🏼‍🩰	damhsóir bailé ton cnis mheánach-gheal
-🧑🏼‍🫯‍🧑🏻	coraíocht ton cnis mheánach-gheal ton cnis geal
-🧑🏼‍🫯‍🧑🏽	coraíocht ton cnis mheánach-gheal ton cnis meánach
-🧑🏼‍🫯‍🧑🏾	coraíocht ton cnis mheánach-gheal ton cnis meándorcha
-🧑🏼‍🫯‍🧑🏿	coraíocht ton cnis mheánach-gheal ton cnis dorcha
+🧑🏼✈	píolóta ton cnis mheánach-gheal
+🧑🏼❤💋🧑🏻	póg aosach aosach ton cnis mheánach-gheal ton cnis geal
+🧑🏼❤💋🧑🏽	póg aosach aosach ton cnis mheánach-gheal ton cnis meánach
+🧑🏼❤💋🧑🏾	póg aosach aosach ton cnis mheánach-gheal ton cnis meándorcha
+🧑🏼❤💋🧑🏿	póg aosach aosach ton cnis mheánach-gheal ton cnis dorcha
+🧑🏼❤🧑🏻	lanúin le croí aosach aosach ton cnis mheánach-gheal ton cnis geal
+🧑🏼❤🧑🏽	lanúin le croí aosach aosach ton cnis mheánach-gheal ton cnis meánach
+🧑🏼❤🧑🏾	lanúin le croí aosach aosach ton cnis mheánach-gheal ton cnis meándorcha
+🧑🏼❤🧑🏿	lanúin le croí aosach aosach ton cnis mheánach-gheal ton cnis dorcha
+🧑🏼⚕	oibrí sláinte ton cnis mheánach-gheal
+🧑🏼⚖	breitheamh ton cnis mheánach-gheal
+🧑🏼🌾	feirmeoir ton cnis mheánach-gheal
+🧑🏼🍳	cócaire ton cnis mheánach-gheal
+🧑🏼🍼	duine ag beathú linbh ton cnis mheánach-gheal
+🧑🏼🎄	Bean Shaintí ton cnis mheánach-gheal
+🧑🏼🎓	mac léinn ton cnis mheánach-gheal
+🧑🏼🎤	amhránaí ton cnis mheánach-gheal
+🧑🏼🎨	ealaíontóir ton cnis mheánach-gheal
+🧑🏼🏫	múinteoir ton cnis mheánach-gheal
+🧑🏼🏭	oibrí monarchan ton cnis mheánach-gheal
+🧑🏼🐰🧑🏻	daoine le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis geal
+🧑🏼🐰🧑🏽	daoine le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis meánach
+🧑🏼🐰🧑🏾	daoine le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis meándorcha
+🧑🏼🐰🧑🏿	daoine le cluasa coiníní orthu ton cnis mheánach-gheal ton cnis dorcha
+🧑🏼💻	teicneolaí ton cnis mheánach-gheal
+🧑🏼💼	oibrí oifige ton cnis mheánach-gheal
+🧑🏼🔧	meicneoir ton cnis mheánach-gheal
+🧑🏼🔬	eolaí ton cnis mheánach-gheal
+🧑🏼🚀	spásaire ton cnis mheánach-gheal
+🧑🏼🚒	comhraiceoir tine ton cnis mheánach-gheal
+🧑🏼🤝🧑🏻	daone a bhfuil greim láimhe acu ar a chéile ton cnis mheánach-gheal ton cnis geal
+🧑🏼🤝🧑🏼	daone a bhfuil greim láimhe acu ar a chéile ton cnis mheánach-gheal
+🧑🏼🤝🧑🏽	daone a bhfuil greim láimhe acu ar a chéile ton cnis mheánach-gheal ton cnis meánach
+🧑🏼🤝🧑🏾	daone a bhfuil greim láimhe acu ar a chéile ton cnis mheánach-gheal ton cnis meándorcha
+🧑🏼🤝🧑🏿	daone a bhfuil greim láimhe acu ar a chéile ton cnis mheánach-gheal ton cnis dorcha
+🧑🏼🦯	duine le cána bán ton cnis mheánach-gheal
+🧑🏼🦯➡	duine le cána bán ton cnis mheánach-gheal aghaidh ar dheis
+🧑🏼🦰	aosach ton cnis mheánach-gheal gruaig rua
+🧑🏼🦱	aosach ton cnis mheánach-gheal gruaig chatach
+🧑🏼🦲	aosach ton cnis mheánach-gheal maol
+🧑🏼🦳	aosach ton cnis mheánach-gheal gruaig bhán
+🧑🏼🦼	duine i gcathaoir rothaí innealta ton cnis mheánach-gheal
+🧑🏼🦼➡	duine i gcathaoir rothaí innealta ton cnis mheánach-gheal aghaidh ar dheis
+🧑🏼🦽	duine i gcathaoir rothaí láimhe ton cnis mheánach-gheal
+🧑🏼🦽➡	duine i gcathaoir rothaí láimhe ton cnis mheánach-gheal aghaidh ar dheis
+🧑🏼🩰	damhsóir bailé ton cnis mheánach-gheal
+🧑🏼🫯🧑🏻	coraíocht ton cnis mheánach-gheal ton cnis geal
+🧑🏼🫯🧑🏽	coraíocht ton cnis mheánach-gheal ton cnis meánach
+🧑🏼🫯🧑🏾	coraíocht ton cnis mheánach-gheal ton cnis meándorcha
+🧑🏼🫯🧑🏿	coraíocht ton cnis mheánach-gheal ton cnis dorcha
 🧑🏽	aosach ton cnis meánach
-🧑🏽‍✈	píolóta ton cnis meánach
-🧑🏽‍❤‍💋‍🧑🏻	póg aosach aosach ton cnis meánach ton cnis geal
-🧑🏽‍❤‍💋‍🧑🏼	póg aosach aosach ton cnis meánach ton cnis mheánach-gheal
-🧑🏽‍❤‍💋‍🧑🏾	póg aosach aosach ton cnis meánach ton cnis meándorcha
-🧑🏽‍❤‍💋‍🧑🏿	póg aosach aosach ton cnis meánach ton cnis dorcha
-🧑🏽‍❤‍🧑🏻	lanúin le croí aosach aosach ton cnis meánach ton cnis geal
-🧑🏽‍❤‍🧑🏼	lanúin le croí aosach aosach ton cnis meánach ton cnis mheánach-gheal
-🧑🏽‍❤‍🧑🏾	lanúin le croí aosach aosach ton cnis meánach ton cnis meándorcha
-🧑🏽‍❤‍🧑🏿	lanúin le croí aosach aosach ton cnis meánach ton cnis dorcha
-🧑🏽‍⚕	oibrí sláinte ton cnis meánach
-🧑🏽‍⚖	breitheamh ton cnis meánach
-🧑🏽‍🌾	feirmeoir ton cnis meánach
-🧑🏽‍🍳	cócaire ton cnis meánach
-🧑🏽‍🍼	duine ag beathú linbh ton cnis meánach
-🧑🏽‍🎄	Bean Shaintí ton cnis meánach
-🧑🏽‍🎓	mac léinn ton cnis meánach
-🧑🏽‍🎤	amhránaí ton cnis meánach
-🧑🏽‍🎨	ealaíontóir ton cnis meánach
-🧑🏽‍🏫	múinteoir ton cnis meánach
-🧑🏽‍🏭	oibrí monarchan ton cnis meánach
-🧑🏽‍🐰‍🧑🏻	daoine le cluasa coiníní orthu ton cnis meánach ton cnis geal
-🧑🏽‍🐰‍🧑🏼	daoine le cluasa coiníní orthu ton cnis meánach ton cnis mheánach-gheal
-🧑🏽‍🐰‍🧑🏾	daoine le cluasa coiníní orthu ton cnis meánach ton cnis meándorcha
-🧑🏽‍🐰‍🧑🏿	daoine le cluasa coiníní orthu ton cnis meánach ton cnis dorcha
-🧑🏽‍💻	teicneolaí ton cnis meánach
-🧑🏽‍💼	oibrí oifige ton cnis meánach
-🧑🏽‍🔧	meicneoir ton cnis meánach
-🧑🏽‍🔬	eolaí ton cnis meánach
-🧑🏽‍🚀	spásaire ton cnis meánach
-🧑🏽‍🚒	comhraiceoir tine ton cnis meánach
-🧑🏽‍🤝‍🧑🏻	daone a bhfuil greim láimhe acu ar a chéile ton cnis meánach ton cnis geal
-🧑🏽‍🤝‍🧑🏼	daone a bhfuil greim láimhe acu ar a chéile ton cnis meánach ton cnis mheánach-gheal
-🧑🏽‍🤝‍🧑🏽	daone a bhfuil greim láimhe acu ar a chéile ton cnis meánach
-🧑🏽‍🤝‍🧑🏾	daone a bhfuil greim láimhe acu ar a chéile ton cnis meánach ton cnis meándorcha
-🧑🏽‍🤝‍🧑🏿	daone a bhfuil greim láimhe acu ar a chéile ton cnis meánach ton cnis dorcha
-🧑🏽‍🦯	duine le cána bán ton cnis meánach
-🧑🏽‍🦯‍➡	duine le cána bán ton cnis meánach aghaidh ar dheis
-🧑🏽‍🦰	aosach ton cnis meánach gruaig rua
-🧑🏽‍🦱	aosach ton cnis meánach gruaig chatach
-🧑🏽‍🦲	aosach ton cnis meánach maol
-🧑🏽‍🦳	aosach ton cnis meánach gruaig bhán
-🧑🏽‍🦼	duine i gcathaoir rothaí innealta ton cnis meánach
-🧑🏽‍🦼‍➡	duine i gcathaoir rothaí innealta ton cnis meánach aghaidh ar dheis
-🧑🏽‍🦽	duine i gcathaoir rothaí láimhe ton cnis meánach
-🧑🏽‍🦽‍➡	duine i gcathaoir rothaí láimhe ton cnis meánach aghaidh ar dheis
-🧑🏽‍🩰	damhsóir bailé ton cnis meánach
-🧑🏽‍🫯‍🧑🏻	coraíocht ton cnis meánach ton cnis geal
-🧑🏽‍🫯‍🧑🏼	coraíocht ton cnis meánach ton cnis mheánach-gheal
-🧑🏽‍🫯‍🧑🏾	coraíocht ton cnis meánach ton cnis meándorcha
-🧑🏽‍🫯‍🧑🏿	coraíocht ton cnis meánach ton cnis dorcha
+🧑🏽✈	píolóta ton cnis meánach
+🧑🏽❤💋🧑🏻	póg aosach aosach ton cnis meánach ton cnis geal
+🧑🏽❤💋🧑🏼	póg aosach aosach ton cnis meánach ton cnis mheánach-gheal
+🧑🏽❤💋🧑🏾	póg aosach aosach ton cnis meánach ton cnis meándorcha
+🧑🏽❤💋🧑🏿	póg aosach aosach ton cnis meánach ton cnis dorcha
+🧑🏽❤🧑🏻	lanúin le croí aosach aosach ton cnis meánach ton cnis geal
+🧑🏽❤🧑🏼	lanúin le croí aosach aosach ton cnis meánach ton cnis mheánach-gheal
+🧑🏽❤🧑🏾	lanúin le croí aosach aosach ton cnis meánach ton cnis meándorcha
+🧑🏽❤🧑🏿	lanúin le croí aosach aosach ton cnis meánach ton cnis dorcha
+🧑🏽⚕	oibrí sláinte ton cnis meánach
+🧑🏽⚖	breitheamh ton cnis meánach
+🧑🏽🌾	feirmeoir ton cnis meánach
+🧑🏽🍳	cócaire ton cnis meánach
+🧑🏽🍼	duine ag beathú linbh ton cnis meánach
+🧑🏽🎄	Bean Shaintí ton cnis meánach
+🧑🏽🎓	mac léinn ton cnis meánach
+🧑🏽🎤	amhránaí ton cnis meánach
+🧑🏽🎨	ealaíontóir ton cnis meánach
+🧑🏽🏫	múinteoir ton cnis meánach
+🧑🏽🏭	oibrí monarchan ton cnis meánach
+🧑🏽🐰🧑🏻	daoine le cluasa coiníní orthu ton cnis meánach ton cnis geal
+🧑🏽🐰🧑🏼	daoine le cluasa coiníní orthu ton cnis meánach ton cnis mheánach-gheal
+🧑🏽🐰🧑🏾	daoine le cluasa coiníní orthu ton cnis meánach ton cnis meándorcha
+🧑🏽🐰🧑🏿	daoine le cluasa coiníní orthu ton cnis meánach ton cnis dorcha
+🧑🏽💻	teicneolaí ton cnis meánach
+🧑🏽💼	oibrí oifige ton cnis meánach
+🧑🏽🔧	meicneoir ton cnis meánach
+🧑🏽🔬	eolaí ton cnis meánach
+🧑🏽🚀	spásaire ton cnis meánach
+🧑🏽🚒	comhraiceoir tine ton cnis meánach
+🧑🏽🤝🧑🏻	daone a bhfuil greim láimhe acu ar a chéile ton cnis meánach ton cnis geal
+🧑🏽🤝🧑🏼	daone a bhfuil greim láimhe acu ar a chéile ton cnis meánach ton cnis mheánach-gheal
+🧑🏽🤝🧑🏽	daone a bhfuil greim láimhe acu ar a chéile ton cnis meánach
+🧑🏽🤝🧑🏾	daone a bhfuil greim láimhe acu ar a chéile ton cnis meánach ton cnis meándorcha
+🧑🏽🤝🧑🏿	daone a bhfuil greim láimhe acu ar a chéile ton cnis meánach ton cnis dorcha
+🧑🏽🦯	duine le cána bán ton cnis meánach
+🧑🏽🦯➡	duine le cána bán ton cnis meánach aghaidh ar dheis
+🧑🏽🦰	aosach ton cnis meánach gruaig rua
+🧑🏽🦱	aosach ton cnis meánach gruaig chatach
+🧑🏽🦲	aosach ton cnis meánach maol
+🧑🏽🦳	aosach ton cnis meánach gruaig bhán
+🧑🏽🦼	duine i gcathaoir rothaí innealta ton cnis meánach
+🧑🏽🦼➡	duine i gcathaoir rothaí innealta ton cnis meánach aghaidh ar dheis
+🧑🏽🦽	duine i gcathaoir rothaí láimhe ton cnis meánach
+🧑🏽🦽➡	duine i gcathaoir rothaí láimhe ton cnis meánach aghaidh ar dheis
+🧑🏽🩰	damhsóir bailé ton cnis meánach
+🧑🏽🫯🧑🏻	coraíocht ton cnis meánach ton cnis geal
+🧑🏽🫯🧑🏼	coraíocht ton cnis meánach ton cnis mheánach-gheal
+🧑🏽🫯🧑🏾	coraíocht ton cnis meánach ton cnis meándorcha
+🧑🏽🫯🧑🏿	coraíocht ton cnis meánach ton cnis dorcha
 🧑🏾	aosach ton cnis meándorcha
-🧑🏾‍✈	píolóta ton cnis meándorcha
-🧑🏾‍❤‍💋‍🧑🏻	póg aosach aosach ton cnis meándorcha ton cnis geal
-🧑🏾‍❤‍💋‍🧑🏼	póg aosach aosach ton cnis meándorcha ton cnis mheánach-gheal
-🧑🏾‍❤‍💋‍🧑🏽	póg aosach aosach ton cnis meándorcha ton cnis meánach
-🧑🏾‍❤‍💋‍🧑🏿	póg aosach aosach ton cnis meándorcha ton cnis dorcha
-🧑🏾‍❤‍🧑🏻	lanúin le croí aosach aosach ton cnis meándorcha ton cnis geal
-🧑🏾‍❤‍🧑🏼	lanúin le croí aosach aosach ton cnis meándorcha ton cnis mheánach-gheal
-🧑🏾‍❤‍🧑🏽	lanúin le croí aosach aosach ton cnis meándorcha ton cnis meánach
-🧑🏾‍❤‍🧑🏿	lanúin le croí aosach aosach ton cnis meándorcha ton cnis dorcha
-🧑🏾‍⚕	oibrí sláinte ton cnis meándorcha
-🧑🏾‍⚖	breitheamh ton cnis meándorcha
-🧑🏾‍🌾	feirmeoir ton cnis meándorcha
-🧑🏾‍🍳	cócaire ton cnis meándorcha
-🧑🏾‍🍼	duine ag beathú linbh ton cnis meándorcha
-🧑🏾‍🎄	Bean Shaintí ton cnis meándorcha
-🧑🏾‍🎓	mac léinn ton cnis meándorcha
-🧑🏾‍🎤	amhránaí ton cnis meándorcha
-🧑🏾‍🎨	ealaíontóir ton cnis meándorcha
-🧑🏾‍🏫	múinteoir ton cnis meándorcha
-🧑🏾‍🏭	oibrí monarchan ton cnis meándorcha
-🧑🏾‍🐰‍🧑🏻	daoine le cluasa coiníní orthu ton cnis meándorcha ton cnis geal
-🧑🏾‍🐰‍🧑🏼	daoine le cluasa coiníní orthu ton cnis meándorcha ton cnis mheánach-gheal
-🧑🏾‍🐰‍🧑🏽	daoine le cluasa coiníní orthu ton cnis meándorcha ton cnis meánach
-🧑🏾‍🐰‍🧑🏿	daoine le cluasa coiníní orthu ton cnis meándorcha ton cnis dorcha
-🧑🏾‍💻	teicneolaí ton cnis meándorcha
-🧑🏾‍💼	oibrí oifige ton cnis meándorcha
-🧑🏾‍🔧	meicneoir ton cnis meándorcha
-🧑🏾‍🔬	eolaí ton cnis meándorcha
-🧑🏾‍🚀	spásaire ton cnis meándorcha
-🧑🏾‍🚒	comhraiceoir tine ton cnis meándorcha
-🧑🏾‍🤝‍🧑🏻	daone a bhfuil greim láimhe acu ar a chéile ton cnis meándorcha ton cnis geal
-🧑🏾‍🤝‍🧑🏼	daone a bhfuil greim láimhe acu ar a chéile ton cnis meándorcha ton cnis mheánach-gheal
-🧑🏾‍🤝‍🧑🏽	daone a bhfuil greim láimhe acu ar a chéile ton cnis meándorcha ton cnis meánach
-🧑🏾‍🤝‍🧑🏾	daone a bhfuil greim láimhe acu ar a chéile ton cnis meándorcha
-🧑🏾‍🤝‍🧑🏿	daone a bhfuil greim láimhe acu ar a chéile ton cnis meándorcha ton cnis dorcha
-🧑🏾‍🦯	duine le cána bán ton cnis meándorcha
-🧑🏾‍🦯‍➡	duine le cána bán ton cnis meándorcha aghaidh ar dheis
-🧑🏾‍🦰	aosach ton cnis meándorcha gruaig rua
-🧑🏾‍🦱	aosach ton cnis meándorcha gruaig chatach
-🧑🏾‍🦲	aosach ton cnis meándorcha maol
-🧑🏾‍🦳	aosach ton cnis meándorcha gruaig bhán
-🧑🏾‍🦼	duine i gcathaoir rothaí innealta ton cnis meándorcha
-🧑🏾‍🦼‍➡	duine i gcathaoir rothaí innealta ton cnis meándorcha aghaidh ar dheis
-🧑🏾‍🦽	duine i gcathaoir rothaí láimhe ton cnis meándorcha
-🧑🏾‍🦽‍➡	duine i gcathaoir rothaí láimhe ton cnis meándorcha aghaidh ar dheis
-🧑🏾‍🩰	damhsóir bailé ton cnis meándorcha
-🧑🏾‍🫯‍🧑🏻	coraíocht ton cnis meándorcha ton cnis geal
-🧑🏾‍🫯‍🧑🏼	coraíocht ton cnis meándorcha ton cnis mheánach-gheal
-🧑🏾‍🫯‍🧑🏽	coraíocht ton cnis meándorcha ton cnis meánach
-🧑🏾‍🫯‍🧑🏿	coraíocht ton cnis meándorcha ton cnis dorcha
+🧑🏾✈	píolóta ton cnis meándorcha
+🧑🏾❤💋🧑🏻	póg aosach aosach ton cnis meándorcha ton cnis geal
+🧑🏾❤💋🧑🏼	póg aosach aosach ton cnis meándorcha ton cnis mheánach-gheal
+🧑🏾❤💋🧑🏽	póg aosach aosach ton cnis meándorcha ton cnis meánach
+🧑🏾❤💋🧑🏿	póg aosach aosach ton cnis meándorcha ton cnis dorcha
+🧑🏾❤🧑🏻	lanúin le croí aosach aosach ton cnis meándorcha ton cnis geal
+🧑🏾❤🧑🏼	lanúin le croí aosach aosach ton cnis meándorcha ton cnis mheánach-gheal
+🧑🏾❤🧑🏽	lanúin le croí aosach aosach ton cnis meándorcha ton cnis meánach
+🧑🏾❤🧑🏿	lanúin le croí aosach aosach ton cnis meándorcha ton cnis dorcha
+🧑🏾⚕	oibrí sláinte ton cnis meándorcha
+🧑🏾⚖	breitheamh ton cnis meándorcha
+🧑🏾🌾	feirmeoir ton cnis meándorcha
+🧑🏾🍳	cócaire ton cnis meándorcha
+🧑🏾🍼	duine ag beathú linbh ton cnis meándorcha
+🧑🏾🎄	Bean Shaintí ton cnis meándorcha
+🧑🏾🎓	mac léinn ton cnis meándorcha
+🧑🏾🎤	amhránaí ton cnis meándorcha
+🧑🏾🎨	ealaíontóir ton cnis meándorcha
+🧑🏾🏫	múinteoir ton cnis meándorcha
+🧑🏾🏭	oibrí monarchan ton cnis meándorcha
+🧑🏾🐰🧑🏻	daoine le cluasa coiníní orthu ton cnis meándorcha ton cnis geal
+🧑🏾🐰🧑🏼	daoine le cluasa coiníní orthu ton cnis meándorcha ton cnis mheánach-gheal
+🧑🏾🐰🧑🏽	daoine le cluasa coiníní orthu ton cnis meándorcha ton cnis meánach
+🧑🏾🐰🧑🏿	daoine le cluasa coiníní orthu ton cnis meándorcha ton cnis dorcha
+🧑🏾💻	teicneolaí ton cnis meándorcha
+🧑🏾💼	oibrí oifige ton cnis meándorcha
+🧑🏾🔧	meicneoir ton cnis meándorcha
+🧑🏾🔬	eolaí ton cnis meándorcha
+🧑🏾🚀	spásaire ton cnis meándorcha
+🧑🏾🚒	comhraiceoir tine ton cnis meándorcha
+🧑🏾🤝🧑🏻	daone a bhfuil greim láimhe acu ar a chéile ton cnis meándorcha ton cnis geal
+🧑🏾🤝🧑🏼	daone a bhfuil greim láimhe acu ar a chéile ton cnis meándorcha ton cnis mheánach-gheal
+🧑🏾🤝🧑🏽	daone a bhfuil greim láimhe acu ar a chéile ton cnis meándorcha ton cnis meánach
+🧑🏾🤝🧑🏾	daone a bhfuil greim láimhe acu ar a chéile ton cnis meándorcha
+🧑🏾🤝🧑🏿	daone a bhfuil greim láimhe acu ar a chéile ton cnis meándorcha ton cnis dorcha
+🧑🏾🦯	duine le cána bán ton cnis meándorcha
+🧑🏾🦯➡	duine le cána bán ton cnis meándorcha aghaidh ar dheis
+🧑🏾🦰	aosach ton cnis meándorcha gruaig rua
+🧑🏾🦱	aosach ton cnis meándorcha gruaig chatach
+🧑🏾🦲	aosach ton cnis meándorcha maol
+🧑🏾🦳	aosach ton cnis meándorcha gruaig bhán
+🧑🏾🦼	duine i gcathaoir rothaí innealta ton cnis meándorcha
+🧑🏾🦼➡	duine i gcathaoir rothaí innealta ton cnis meándorcha aghaidh ar dheis
+🧑🏾🦽	duine i gcathaoir rothaí láimhe ton cnis meándorcha
+🧑🏾🦽➡	duine i gcathaoir rothaí láimhe ton cnis meándorcha aghaidh ar dheis
+🧑🏾🩰	damhsóir bailé ton cnis meándorcha
+🧑🏾🫯🧑🏻	coraíocht ton cnis meándorcha ton cnis geal
+🧑🏾🫯🧑🏼	coraíocht ton cnis meándorcha ton cnis mheánach-gheal
+🧑🏾🫯🧑🏽	coraíocht ton cnis meándorcha ton cnis meánach
+🧑🏾🫯🧑🏿	coraíocht ton cnis meándorcha ton cnis dorcha
 🧑🏿	aosach ton cnis dorcha
-🧑🏿‍✈	píolóta ton cnis dorcha
-🧑🏿‍❤‍💋‍🧑🏻	póg aosach aosach ton cnis dorcha ton cnis geal
-🧑🏿‍❤‍💋‍🧑🏼	póg aosach aosach ton cnis dorcha ton cnis mheánach-gheal
-🧑🏿‍❤‍💋‍🧑🏽	póg aosach aosach ton cnis dorcha ton cnis meánach
-🧑🏿‍❤‍💋‍🧑🏾	póg aosach aosach ton cnis dorcha ton cnis meándorcha
-🧑🏿‍❤‍🧑🏻	lanúin le croí aosach aosach ton cnis dorcha ton cnis geal
-🧑🏿‍❤‍🧑🏼	lanúin le croí aosach aosach ton cnis dorcha ton cnis mheánach-gheal
-🧑🏿‍❤‍🧑🏽	lanúin le croí aosach aosach ton cnis dorcha ton cnis meánach
-🧑🏿‍❤‍🧑🏾	lanúin le croí aosach aosach ton cnis dorcha ton cnis meándorcha
-🧑🏿‍⚕	oibrí sláinte ton cnis dorcha
-🧑🏿‍⚖	breitheamh ton cnis dorcha
-🧑🏿‍🌾	feirmeoir ton cnis dorcha
-🧑🏿‍🍳	cócaire ton cnis dorcha
-🧑🏿‍🍼	duine ag beathú linbh ton cnis dorcha
-🧑🏿‍🎄	Bean Shaintí ton cnis dorcha
-🧑🏿‍🎓	mac léinn ton cnis dorcha
-🧑🏿‍🎤	amhránaí ton cnis dorcha
-🧑🏿‍🎨	ealaíontóir ton cnis dorcha
-🧑🏿‍🏫	múinteoir ton cnis dorcha
-🧑🏿‍🏭	oibrí monarchan ton cnis dorcha
-🧑🏿‍🐰‍🧑🏻	daoine le cluasa coiníní orthu ton cnis dorcha ton cnis geal
-🧑🏿‍🐰‍🧑🏼	daoine le cluasa coiníní orthu ton cnis dorcha ton cnis mheánach-gheal
-🧑🏿‍🐰‍🧑🏽	daoine le cluasa coiníní orthu ton cnis dorcha ton cnis meánach
-🧑🏿‍🐰‍🧑🏾	daoine le cluasa coiníní orthu ton cnis dorcha ton cnis meándorcha
-🧑🏿‍💻	teicneolaí ton cnis dorcha
-🧑🏿‍💼	oibrí oifige ton cnis dorcha
-🧑🏿‍🔧	meicneoir ton cnis dorcha
-🧑🏿‍🔬	eolaí ton cnis dorcha
-🧑🏿‍🚀	spásaire ton cnis dorcha
-🧑🏿‍🚒	comhraiceoir tine ton cnis dorcha
-🧑🏿‍🤝‍🧑🏻	daone a bhfuil greim láimhe acu ar a chéile ton cnis dorcha ton cnis geal
-🧑🏿‍🤝‍🧑🏼	daone a bhfuil greim láimhe acu ar a chéile ton cnis dorcha ton cnis mheánach-gheal
-🧑🏿‍🤝‍🧑🏽	daone a bhfuil greim láimhe acu ar a chéile ton cnis dorcha ton cnis meánach
-🧑🏿‍🤝‍🧑🏾	daone a bhfuil greim láimhe acu ar a chéile ton cnis dorcha ton cnis meándorcha
-🧑🏿‍🤝‍🧑🏿	daone a bhfuil greim láimhe acu ar a chéile ton cnis dorcha
-🧑🏿‍🦯	duine le cána bán ton cnis dorcha
-🧑🏿‍🦯‍➡	duine le cána bán ton cnis dorcha aghaidh ar dheis
-🧑🏿‍🦰	aosach ton cnis dorcha gruaig rua
-🧑🏿‍🦱	aosach ton cnis dorcha gruaig chatach
-🧑🏿‍🦲	aosach ton cnis dorcha maol
-🧑🏿‍🦳	aosach ton cnis dorcha gruaig bhán
-🧑🏿‍🦼	duine i gcathaoir rothaí innealta ton cnis dorcha
-🧑🏿‍🦼‍➡	duine i gcathaoir rothaí innealta ton cnis dorcha aghaidh ar dheis
-🧑🏿‍🦽	duine i gcathaoir rothaí láimhe ton cnis dorcha
-🧑🏿‍🦽‍➡	duine i gcathaoir rothaí láimhe ton cnis dorcha aghaidh ar dheis
-🧑🏿‍🩰	damhsóir bailé ton cnis dorcha
-🧑🏿‍🫯‍🧑🏻	coraíocht ton cnis dorcha ton cnis geal
-🧑🏿‍🫯‍🧑🏼	coraíocht ton cnis dorcha ton cnis mheánach-gheal
-🧑🏿‍🫯‍🧑🏽	coraíocht ton cnis dorcha ton cnis meánach
-🧑🏿‍🫯‍🧑🏾	coraíocht ton cnis dorcha ton cnis meándorcha
-🧑‍💻	teicneolaí
-🧑‍💼	oibrí oifige
-🧑‍🔧	meicneoir
-🧑‍🔬	eolaí
-🧑‍🚀	spásaire
-🧑‍🚒	comhraiceoir tine
-🧑‍🤝‍🧑	daone a bhfuil greim láimhe acu ar a chéile
-🧑‍🦯	duine le cána bán
-🧑‍🦯‍➡	duine le cána bán aghaidh ar dheis
-🧑‍🦰	aosach gruaig rua
-🧑‍🦱	aosach gruaig chatach
-🧑‍🦲	aosach maol
-🧑‍🦳	aosach gruaig bhán
-🧑‍🦼	duine i gcathaoir rothaí innealta
-🧑‍🦼‍➡	duine i gcathaoir rothaí innealta aghaidh ar dheis
-🧑‍🦽	duine i gcathaoir rothaí láimhe
-🧑‍🦽‍➡	duine i gcathaoir rothaí láimhe aghaidh ar dheis
-🧑‍🧑‍🧒	teaghlach duine fásta duine fásta leanbh
-🧑‍🧑‍🧒‍🧒	teaghlach duine fásta duine fásta leanbh leanbh
-🧑‍🧒	teaghlach duine fásta leanbh
-🧑‍🧒‍🧒	teaghlach duine fásta leanbh leanbh
-🧑‍🩰	damhsóir bailé
+🧑🏿✈	píolóta ton cnis dorcha
+🧑🏿❤💋🧑🏻	póg aosach aosach ton cnis dorcha ton cnis geal
+🧑🏿❤💋🧑🏼	póg aosach aosach ton cnis dorcha ton cnis mheánach-gheal
+🧑🏿❤💋🧑🏽	póg aosach aosach ton cnis dorcha ton cnis meánach
+🧑🏿❤💋🧑🏾	póg aosach aosach ton cnis dorcha ton cnis meándorcha
+🧑🏿❤🧑🏻	lanúin le croí aosach aosach ton cnis dorcha ton cnis geal
+🧑🏿❤🧑🏼	lanúin le croí aosach aosach ton cnis dorcha ton cnis mheánach-gheal
+🧑🏿❤🧑🏽	lanúin le croí aosach aosach ton cnis dorcha ton cnis meánach
+🧑🏿❤🧑🏾	lanúin le croí aosach aosach ton cnis dorcha ton cnis meándorcha
+🧑🏿⚕	oibrí sláinte ton cnis dorcha
+🧑🏿⚖	breitheamh ton cnis dorcha
+🧑🏿🌾	feirmeoir ton cnis dorcha
+🧑🏿🍳	cócaire ton cnis dorcha
+🧑🏿🍼	duine ag beathú linbh ton cnis dorcha
+🧑🏿🎄	Bean Shaintí ton cnis dorcha
+🧑🏿🎓	mac léinn ton cnis dorcha
+🧑🏿🎤	amhránaí ton cnis dorcha
+🧑🏿🎨	ealaíontóir ton cnis dorcha
+🧑🏿🏫	múinteoir ton cnis dorcha
+🧑🏿🏭	oibrí monarchan ton cnis dorcha
+🧑🏿🐰🧑🏻	daoine le cluasa coiníní orthu ton cnis dorcha ton cnis geal
+🧑🏿🐰🧑🏼	daoine le cluasa coiníní orthu ton cnis dorcha ton cnis mheánach-gheal
+🧑🏿🐰🧑🏽	daoine le cluasa coiníní orthu ton cnis dorcha ton cnis meánach
+🧑🏿🐰🧑🏾	daoine le cluasa coiníní orthu ton cnis dorcha ton cnis meándorcha
+🧑🏿💻	teicneolaí ton cnis dorcha
+🧑🏿💼	oibrí oifige ton cnis dorcha
+🧑🏿🔧	meicneoir ton cnis dorcha
+🧑🏿🔬	eolaí ton cnis dorcha
+🧑🏿🚀	spásaire ton cnis dorcha
+🧑🏿🚒	comhraiceoir tine ton cnis dorcha
+🧑🏿🤝🧑🏻	daone a bhfuil greim láimhe acu ar a chéile ton cnis dorcha ton cnis geal
+🧑🏿🤝🧑🏼	daone a bhfuil greim láimhe acu ar a chéile ton cnis dorcha ton cnis mheánach-gheal
+🧑🏿🤝🧑🏽	daone a bhfuil greim láimhe acu ar a chéile ton cnis dorcha ton cnis meánach
+🧑🏿🤝🧑🏾	daone a bhfuil greim láimhe acu ar a chéile ton cnis dorcha ton cnis meándorcha
+🧑🏿🤝🧑🏿	daone a bhfuil greim láimhe acu ar a chéile ton cnis dorcha
+🧑🏿🦯	duine le cána bán ton cnis dorcha
+🧑🏿🦯➡	duine le cána bán ton cnis dorcha aghaidh ar dheis
+🧑🏿🦰	aosach ton cnis dorcha gruaig rua
+🧑🏿🦱	aosach ton cnis dorcha gruaig chatach
+🧑🏿🦲	aosach ton cnis dorcha maol
+🧑🏿🦳	aosach ton cnis dorcha gruaig bhán
+🧑🏿🦼	duine i gcathaoir rothaí innealta ton cnis dorcha
+🧑🏿🦼➡	duine i gcathaoir rothaí innealta ton cnis dorcha aghaidh ar dheis
+🧑🏿🦽	duine i gcathaoir rothaí láimhe ton cnis dorcha
+🧑🏿🦽➡	duine i gcathaoir rothaí láimhe ton cnis dorcha aghaidh ar dheis
+🧑🏿🩰	damhsóir bailé ton cnis dorcha
+🧑🏿🫯🧑🏻	coraíocht ton cnis dorcha ton cnis geal
+🧑🏿🫯🧑🏼	coraíocht ton cnis dorcha ton cnis mheánach-gheal
+🧑🏿🫯🧑🏽	coraíocht ton cnis dorcha ton cnis meánach
+🧑🏿🫯🧑🏾	coraíocht ton cnis dorcha ton cnis meándorcha
+🧑💻	teicneolaí
+🧑💼	oibrí oifige
+🧑🔧	meicneoir
+🧑🔬	eolaí
+🧑🚀	spásaire
+🧑🚒	comhraiceoir tine
+🧑🤝🧑	daone a bhfuil greim láimhe acu ar a chéile
+🧑🦯	duine le cána bán
+🧑🦯➡	duine le cána bán aghaidh ar dheis
+🧑🦰	aosach gruaig rua
+🧑🦱	aosach gruaig chatach
+🧑🦲	aosach maol
+🧑🦳	aosach gruaig bhán
+🧑🦼	duine i gcathaoir rothaí innealta
+🧑🦼➡	duine i gcathaoir rothaí innealta aghaidh ar dheis
+🧑🦽	duine i gcathaoir rothaí láimhe
+🧑🦽➡	duine i gcathaoir rothaí láimhe aghaidh ar dheis
+🧑🧑🧒	teaghlach duine fásta duine fásta leanbh
+🧑🧑🧒🧒	teaghlach duine fásta duine fásta leanbh leanbh
+🧑🧒	teaghlach duine fásta leanbh
+🧑🧒🧒	teaghlach duine fásta leanbh leanbh
+🧑🩰	damhsóir bailé
 🧒	leanbh
 🧒🏻	leanbh ton cnis geal
 🧒🏼	leanbh ton cnis mheánach-gheal
@@ -3804,23 +3805,23 @@ $textwords
 🧓🏾	seanduine ton cnis meándorcha
 🧓🏿	seanduine ton cnis dorcha
 🧔	duine feasóg
-🧔‍♀	bean feasóg
-🧔‍♂	fear feasóg
+🧔♀	bean feasóg
+🧔♂	fear feasóg
 🧔🏻	duine ton cnis geal feasóg
-🧔🏻‍♀	bean ton cnis geal feasóg
-🧔🏻‍♂	fear ton cnis geal feasóg
+🧔🏻♀	bean ton cnis geal feasóg
+🧔🏻♂	fear ton cnis geal feasóg
 🧔🏼	duine ton cnis mheánach-gheal feasóg
-🧔🏼‍♀	bean ton cnis mheánach-gheal feasóg
-🧔🏼‍♂	fear ton cnis mheánach-gheal feasóg
+🧔🏼♀	bean ton cnis mheánach-gheal feasóg
+🧔🏼♂	fear ton cnis mheánach-gheal feasóg
 🧔🏽	duine ton cnis meánach feasóg
-🧔🏽‍♀	bean ton cnis meánach feasóg
-🧔🏽‍♂	fear ton cnis meánach feasóg
+🧔🏽♀	bean ton cnis meánach feasóg
+🧔🏽♂	fear ton cnis meánach feasóg
 🧔🏾	duine ton cnis meándorcha feasóg
-🧔🏾‍♀	bean ton cnis meándorcha feasóg
-🧔🏾‍♂	fear ton cnis meándorcha feasóg
+🧔🏾♀	bean ton cnis meándorcha feasóg
+🧔🏾♂	fear ton cnis meándorcha feasóg
 🧔🏿	duine ton cnis dorcha feasóg
-🧔🏿‍♀	bean ton cnis dorcha feasóg
-🧔🏿‍♂	fear ton cnis dorcha feasóg
+🧔🏿♀	bean ton cnis dorcha feasóg
+🧔🏿♂	fear ton cnis dorcha feasóg
 🧕	bean le caifirín
 🧕🏻	bean le caifirín ton cnis geal
 🧕🏼	bean le caifirín ton cnis mheánach-gheal
@@ -3828,155 +3829,155 @@ $textwords
 🧕🏾	bean le caifirín ton cnis meándorcha
 🧕🏿	bean le caifirín ton cnis dorcha
 🧖	duine i seomra gaile
-🧖‍♀	bean i seomra gaile
-🧖‍♂	fear i seomra gaile
+🧖♀	bean i seomra gaile
+🧖♂	fear i seomra gaile
 🧖🏻	duine i seomra gaile ton cnis geal
-🧖🏻‍♀	bean i seomra gaile ton cnis geal
-🧖🏻‍♂	fear i seomra gaile ton cnis geal
+🧖🏻♀	bean i seomra gaile ton cnis geal
+🧖🏻♂	fear i seomra gaile ton cnis geal
 🧖🏼	duine i seomra gaile ton cnis mheánach-gheal
-🧖🏼‍♀	bean i seomra gaile ton cnis mheánach-gheal
-🧖🏼‍♂	fear i seomra gaile ton cnis mheánach-gheal
+🧖🏼♀	bean i seomra gaile ton cnis mheánach-gheal
+🧖🏼♂	fear i seomra gaile ton cnis mheánach-gheal
 🧖🏽	duine i seomra gaile ton cnis meánach
-🧖🏽‍♀	bean i seomra gaile ton cnis meánach
-🧖🏽‍♂	fear i seomra gaile ton cnis meánach
+🧖🏽♀	bean i seomra gaile ton cnis meánach
+🧖🏽♂	fear i seomra gaile ton cnis meánach
 🧖🏾	duine i seomra gaile ton cnis meándorcha
-🧖🏾‍♀	bean i seomra gaile ton cnis meándorcha
-🧖🏾‍♂	fear i seomra gaile ton cnis meándorcha
+🧖🏾♀	bean i seomra gaile ton cnis meándorcha
+🧖🏾♂	fear i seomra gaile ton cnis meándorcha
 🧖🏿	duine i seomra gaile ton cnis dorcha
-🧖🏿‍♀	bean i seomra gaile ton cnis dorcha
-🧖🏿‍♂	fear i seomra gaile ton cnis dorcha
+🧖🏿♀	bean i seomra gaile ton cnis dorcha
+🧖🏿♂	fear i seomra gaile ton cnis dorcha
 🧗	duine ag dreapadóireacht
-🧗‍♀	bean ag dreapadóireacht
-🧗‍♂	fear ag dreapadóireacht
+🧗♀	bean ag dreapadóireacht
+🧗♂	fear ag dreapadóireacht
 🧗🏻	duine ag dreapadóireacht ton cnis geal
-🧗🏻‍♀	bean ag dreapadóireacht ton cnis geal
-🧗🏻‍♂	fear ag dreapadóireacht ton cnis geal
+🧗🏻♀	bean ag dreapadóireacht ton cnis geal
+🧗🏻♂	fear ag dreapadóireacht ton cnis geal
 🧗🏼	duine ag dreapadóireacht ton cnis mheánach-gheal
-🧗🏼‍♀	bean ag dreapadóireacht ton cnis mheánach-gheal
-🧗🏼‍♂	fear ag dreapadóireacht ton cnis mheánach-gheal
+🧗🏼♀	bean ag dreapadóireacht ton cnis mheánach-gheal
+🧗🏼♂	fear ag dreapadóireacht ton cnis mheánach-gheal
 🧗🏽	duine ag dreapadóireacht ton cnis meánach
-🧗🏽‍♀	bean ag dreapadóireacht ton cnis meánach
-🧗🏽‍♂	fear ag dreapadóireacht ton cnis meánach
+🧗🏽♀	bean ag dreapadóireacht ton cnis meánach
+🧗🏽♂	fear ag dreapadóireacht ton cnis meánach
 🧗🏾	duine ag dreapadóireacht ton cnis meándorcha
-🧗🏾‍♀	bean ag dreapadóireacht ton cnis meándorcha
-🧗🏾‍♂	fear ag dreapadóireacht ton cnis meándorcha
+🧗🏾♀	bean ag dreapadóireacht ton cnis meándorcha
+🧗🏾♂	fear ag dreapadóireacht ton cnis meándorcha
 🧗🏿	duine ag dreapadóireacht ton cnis dorcha
-🧗🏿‍♀	bean ag dreapadóireacht ton cnis dorcha
-🧗🏿‍♂	fear ag dreapadóireacht ton cnis dorcha
+🧗🏿♀	bean ag dreapadóireacht ton cnis dorcha
+🧗🏿♂	fear ag dreapadóireacht ton cnis dorcha
 🧘	duine i suíomh na loiteoige
-🧘‍♀	bean i suíomh na loiteoige
-🧘‍♂	fear i suíomh na loiteoige
+🧘♀	bean i suíomh na loiteoige
+🧘♂	fear i suíomh na loiteoige
 🧘🏻	duine i suíomh na loiteoige ton cnis geal
-🧘🏻‍♀	bean i suíomh na loiteoige ton cnis geal
-🧘🏻‍♂	fear i suíomh na loiteoige ton cnis geal
+🧘🏻♀	bean i suíomh na loiteoige ton cnis geal
+🧘🏻♂	fear i suíomh na loiteoige ton cnis geal
 🧘🏼	duine i suíomh na loiteoige ton cnis mheánach-gheal
-🧘🏼‍♀	bean i suíomh na loiteoige ton cnis mheánach-gheal
-🧘🏼‍♂	fear i suíomh na loiteoige ton cnis mheánach-gheal
+🧘🏼♀	bean i suíomh na loiteoige ton cnis mheánach-gheal
+🧘🏼♂	fear i suíomh na loiteoige ton cnis mheánach-gheal
 🧘🏽	duine i suíomh na loiteoige ton cnis meánach
-🧘🏽‍♀	bean i suíomh na loiteoige ton cnis meánach
-🧘🏽‍♂	fear i suíomh na loiteoige ton cnis meánach
+🧘🏽♀	bean i suíomh na loiteoige ton cnis meánach
+🧘🏽♂	fear i suíomh na loiteoige ton cnis meánach
 🧘🏾	duine i suíomh na loiteoige ton cnis meándorcha
-🧘🏾‍♀	bean i suíomh na loiteoige ton cnis meándorcha
-🧘🏾‍♂	fear i suíomh na loiteoige ton cnis meándorcha
+🧘🏾♀	bean i suíomh na loiteoige ton cnis meándorcha
+🧘🏾♂	fear i suíomh na loiteoige ton cnis meándorcha
 🧘🏿	duine i suíomh na loiteoige ton cnis dorcha
-🧘🏿‍♀	bean i suíomh na loiteoige ton cnis dorcha
-🧘🏿‍♂	fear i suíomh na loiteoige ton cnis dorcha
+🧘🏿♀	bean i suíomh na loiteoige ton cnis dorcha
+🧘🏿♂	fear i suíomh na loiteoige ton cnis dorcha
 🧙	duine draíochta
-🧙‍♀	bean dhraíochta
-🧙‍♂	fear draíochta
+🧙♀	bean dhraíochta
+🧙♂	fear draíochta
 🧙🏻	duine draíochta ton cnis geal
-🧙🏻‍♀	bean dhraíochta ton cnis geal
-🧙🏻‍♂	fear draíochta ton cnis geal
+🧙🏻♀	bean dhraíochta ton cnis geal
+🧙🏻♂	fear draíochta ton cnis geal
 🧙🏼	duine draíochta ton cnis mheánach-gheal
-🧙🏼‍♀	bean dhraíochta ton cnis mheánach-gheal
-🧙🏼‍♂	fear draíochta ton cnis mheánach-gheal
+🧙🏼♀	bean dhraíochta ton cnis mheánach-gheal
+🧙🏼♂	fear draíochta ton cnis mheánach-gheal
 🧙🏽	duine draíochta ton cnis meánach
-🧙🏽‍♀	bean dhraíochta ton cnis meánach
-🧙🏽‍♂	fear draíochta ton cnis meánach
+🧙🏽♀	bean dhraíochta ton cnis meánach
+🧙🏽♂	fear draíochta ton cnis meánach
 🧙🏾	duine draíochta ton cnis meándorcha
-🧙🏾‍♀	bean dhraíochta ton cnis meándorcha
-🧙🏾‍♂	fear draíochta ton cnis meándorcha
+🧙🏾♀	bean dhraíochta ton cnis meándorcha
+🧙🏾♂	fear draíochta ton cnis meándorcha
 🧙🏿	duine draíochta ton cnis dorcha
-🧙🏿‍♀	bean dhraíochta ton cnis dorcha
-🧙🏿‍♂	fear draíochta ton cnis dorcha
+🧙🏿♀	bean dhraíochta ton cnis dorcha
+🧙🏿♂	fear draíochta ton cnis dorcha
 🧚	síog
-🧚‍♀	sióg bhaineann
-🧚‍♂	sióg fhireann
+🧚♀	sióg bhaineann
+🧚♂	sióg fhireann
 🧚🏻	síog ton cnis geal
-🧚🏻‍♀	sióg bhaineann ton cnis geal
-🧚🏻‍♂	sióg fhireann ton cnis geal
+🧚🏻♀	sióg bhaineann ton cnis geal
+🧚🏻♂	sióg fhireann ton cnis geal
 🧚🏼	síog ton cnis mheánach-gheal
-🧚🏼‍♀	sióg bhaineann ton cnis mheánach-gheal
-🧚🏼‍♂	sióg fhireann ton cnis mheánach-gheal
+🧚🏼♀	sióg bhaineann ton cnis mheánach-gheal
+🧚🏼♂	sióg fhireann ton cnis mheánach-gheal
 🧚🏽	síog ton cnis meánach
-🧚🏽‍♀	sióg bhaineann ton cnis meánach
-🧚🏽‍♂	sióg fhireann ton cnis meánach
+🧚🏽♀	sióg bhaineann ton cnis meánach
+🧚🏽♂	sióg fhireann ton cnis meánach
 🧚🏾	síog ton cnis meándorcha
-🧚🏾‍♀	sióg bhaineann ton cnis meándorcha
-🧚🏾‍♂	sióg fhireann ton cnis meándorcha
+🧚🏾♀	sióg bhaineann ton cnis meándorcha
+🧚🏾♂	sióg fhireann ton cnis meándorcha
 🧚🏿	síog ton cnis dorcha
-🧚🏿‍♀	sióg bhaineann ton cnis dorcha
-🧚🏿‍♂	sióg fhireann ton cnis dorcha
+🧚🏿♀	sióg bhaineann ton cnis dorcha
+🧚🏿♂	sióg fhireann ton cnis dorcha
 🧛	vaimpír
-🧛‍♀	vaimpír bhaineann
-🧛‍♂	vaimpír fhireann
+🧛♀	vaimpír bhaineann
+🧛♂	vaimpír fhireann
 🧛🏻	vaimpír ton cnis geal
-🧛🏻‍♀	vaimpír bhaineann ton cnis geal
-🧛🏻‍♂	vaimpír fhireann ton cnis geal
+🧛🏻♀	vaimpír bhaineann ton cnis geal
+🧛🏻♂	vaimpír fhireann ton cnis geal
 🧛🏼	vaimpír ton cnis mheánach-gheal
-🧛🏼‍♀	vaimpír bhaineann ton cnis mheánach-gheal
-🧛🏼‍♂	vaimpír fhireann ton cnis mheánach-gheal
+🧛🏼♀	vaimpír bhaineann ton cnis mheánach-gheal
+🧛🏼♂	vaimpír fhireann ton cnis mheánach-gheal
 🧛🏽	vaimpír ton cnis meánach
-🧛🏽‍♀	vaimpír bhaineann ton cnis meánach
-🧛🏽‍♂	vaimpír fhireann ton cnis meánach
+🧛🏽♀	vaimpír bhaineann ton cnis meánach
+🧛🏽♂	vaimpír fhireann ton cnis meánach
 🧛🏾	vaimpír ton cnis meándorcha
-🧛🏾‍♀	vaimpír bhaineann ton cnis meándorcha
-🧛🏾‍♂	vaimpír fhireann ton cnis meándorcha
+🧛🏾♀	vaimpír bhaineann ton cnis meándorcha
+🧛🏾♂	vaimpír fhireann ton cnis meándorcha
 🧛🏿	vaimpír ton cnis dorcha
-🧛🏿‍♀	vaimpír bhaineann ton cnis dorcha
-🧛🏿‍♂	vaimpír fhireann ton cnis dorcha
+🧛🏿♀	vaimpír bhaineann ton cnis dorcha
+🧛🏿♂	vaimpír fhireann ton cnis dorcha
 🧜	duine murúch
-🧜‍♀	murúch
-🧜‍♂	murúch fir
+🧜♀	murúch
+🧜♂	murúch fir
 🧜🏻	duine murúch ton cnis geal
-🧜🏻‍♀	murúch ton cnis geal
-🧜🏻‍♂	murúch fir ton cnis geal
+🧜🏻♀	murúch ton cnis geal
+🧜🏻♂	murúch fir ton cnis geal
 🧜🏼	duine murúch ton cnis mheánach-gheal
-🧜🏼‍♀	murúch ton cnis mheánach-gheal
-🧜🏼‍♂	murúch fir ton cnis mheánach-gheal
+🧜🏼♀	murúch ton cnis mheánach-gheal
+🧜🏼♂	murúch fir ton cnis mheánach-gheal
 🧜🏽	duine murúch ton cnis meánach
-🧜🏽‍♀	murúch ton cnis meánach
-🧜🏽‍♂	murúch fir ton cnis meánach
+🧜🏽♀	murúch ton cnis meánach
+🧜🏽♂	murúch fir ton cnis meánach
 🧜🏾	duine murúch ton cnis meándorcha
-🧜🏾‍♀	murúch ton cnis meándorcha
-🧜🏾‍♂	murúch fir ton cnis meándorcha
+🧜🏾♀	murúch ton cnis meándorcha
+🧜🏾♂	murúch fir ton cnis meándorcha
 🧜🏿	duine murúch ton cnis dorcha
-🧜🏿‍♀	murúch ton cnis dorcha
-🧜🏿‍♂	murúch fir ton cnis dorcha
+🧜🏿♀	murúch ton cnis dorcha
+🧜🏿♂	murúch fir ton cnis dorcha
 🧝	lucharachán
-🧝‍♀	síofra baineann
-🧝‍♂	síofra fireann
+🧝♀	síofra baineann
+🧝♂	síofra fireann
 🧝🏻	lucharachán ton cnis geal
-🧝🏻‍♀	síofra baineann ton cnis geal
-🧝🏻‍♂	síofra fireann ton cnis geal
+🧝🏻♀	síofra baineann ton cnis geal
+🧝🏻♂	síofra fireann ton cnis geal
 🧝🏼	lucharachán ton cnis mheánach-gheal
-🧝🏼‍♀	síofra baineann ton cnis mheánach-gheal
-🧝🏼‍♂	síofra fireann ton cnis mheánach-gheal
+🧝🏼♀	síofra baineann ton cnis mheánach-gheal
+🧝🏼♂	síofra fireann ton cnis mheánach-gheal
 🧝🏽	lucharachán ton cnis meánach
-🧝🏽‍♀	síofra baineann ton cnis meánach
-🧝🏽‍♂	síofra fireann ton cnis meánach
+🧝🏽♀	síofra baineann ton cnis meánach
+🧝🏽♂	síofra fireann ton cnis meánach
 🧝🏾	lucharachán ton cnis meándorcha
-🧝🏾‍♀	síofra baineann ton cnis meándorcha
-🧝🏾‍♂	síofra fireann ton cnis meándorcha
+🧝🏾♀	síofra baineann ton cnis meándorcha
+🧝🏾♂	síofra fireann ton cnis meándorcha
 🧝🏿	lucharachán ton cnis dorcha
-🧝🏿‍♀	síofra baineann ton cnis dorcha
-🧝🏿‍♂	síofra fireann ton cnis dorcha
+🧝🏿♀	síofra baineann ton cnis dorcha
+🧝🏿♂	síofra fireann ton cnis dorcha
 🧞	ginid
-🧞‍♀	ginid bhaineann
-🧞‍♂	ginid fhireann
+🧞♀	ginid bhaineann
+🧞♂	ginid fhireann
 🧟	zombaí
-🧟‍♀	zombaí baineann
-🧟‍♂	zombaí fireann
+🧟♀	zombaí baineann
+🧟♂	zombaí fireann
 🧠	inchinn
 🧡	croí flannbhuí
 🧢	caipín speiceach
@@ -4149,30 +4150,30 @@ $textwords
 🫰🏿	lámh a bhfuil a corrmhéar agus a ordóg trasna ar a chéile ton cnis dorcha
 🫱	lámh ar dheis
 🫱🏻	lámh ar dheis ton cnis geal
-🫱🏻‍🫲🏼	croitheadh lámh ton cnis geal ton cnis mheánach-gheal
-🫱🏻‍🫲🏽	croitheadh lámh ton cnis geal ton cnis meánach
-🫱🏻‍🫲🏾	croitheadh lámh ton cnis geal ton cnis meándorcha
-🫱🏻‍🫲🏿	croitheadh lámh ton cnis geal ton cnis dorcha
+🫱🏻🫲🏼	croitheadh lámh ton cnis geal ton cnis mheánach-gheal
+🫱🏻🫲🏽	croitheadh lámh ton cnis geal ton cnis meánach
+🫱🏻🫲🏾	croitheadh lámh ton cnis geal ton cnis meándorcha
+🫱🏻🫲🏿	croitheadh lámh ton cnis geal ton cnis dorcha
 🫱🏼	lámh ar dheis ton cnis mheánach-gheal
-🫱🏼‍🫲🏻	croitheadh lámh ton cnis mheánach-gheal ton cnis geal
-🫱🏼‍🫲🏽	croitheadh lámh ton cnis mheánach-gheal ton cnis meánach
-🫱🏼‍🫲🏾	croitheadh lámh ton cnis mheánach-gheal ton cnis meándorcha
-🫱🏼‍🫲🏿	croitheadh lámh ton cnis mheánach-gheal ton cnis dorcha
+🫱🏼🫲🏻	croitheadh lámh ton cnis mheánach-gheal ton cnis geal
+🫱🏼🫲🏽	croitheadh lámh ton cnis mheánach-gheal ton cnis meánach
+🫱🏼🫲🏾	croitheadh lámh ton cnis mheánach-gheal ton cnis meándorcha
+🫱🏼🫲🏿	croitheadh lámh ton cnis mheánach-gheal ton cnis dorcha
 🫱🏽	lámh ar dheis ton cnis meánach
-🫱🏽‍🫲🏻	croitheadh lámh ton cnis meánach ton cnis geal
-🫱🏽‍🫲🏼	croitheadh lámh ton cnis meánach ton cnis mheánach-gheal
-🫱🏽‍🫲🏾	croitheadh lámh ton cnis meánach ton cnis meándorcha
-🫱🏽‍🫲🏿	croitheadh lámh ton cnis meánach ton cnis dorcha
+🫱🏽🫲🏻	croitheadh lámh ton cnis meánach ton cnis geal
+🫱🏽🫲🏼	croitheadh lámh ton cnis meánach ton cnis mheánach-gheal
+🫱🏽🫲🏾	croitheadh lámh ton cnis meánach ton cnis meándorcha
+🫱🏽🫲🏿	croitheadh lámh ton cnis meánach ton cnis dorcha
 🫱🏾	lámh ar dheis ton cnis meándorcha
-🫱🏾‍🫲🏻	croitheadh lámh ton cnis meándorcha ton cnis geal
-🫱🏾‍🫲🏼	croitheadh lámh ton cnis meándorcha ton cnis mheánach-gheal
-🫱🏾‍🫲🏽	croitheadh lámh ton cnis meándorcha ton cnis meánach
-🫱🏾‍🫲🏿	croitheadh lámh ton cnis meándorcha ton cnis dorcha
+🫱🏾🫲🏻	croitheadh lámh ton cnis meándorcha ton cnis geal
+🫱🏾🫲🏼	croitheadh lámh ton cnis meándorcha ton cnis mheánach-gheal
+🫱🏾🫲🏽	croitheadh lámh ton cnis meándorcha ton cnis meánach
+🫱🏾🫲🏿	croitheadh lámh ton cnis meándorcha ton cnis dorcha
 🫱🏿	lámh ar dheis ton cnis dorcha
-🫱🏿‍🫲🏻	croitheadh lámh ton cnis dorcha ton cnis geal
-🫱🏿‍🫲🏼	croitheadh lámh ton cnis dorcha ton cnis mheánach-gheal
-🫱🏿‍🫲🏽	croitheadh lámh ton cnis dorcha ton cnis meánach
-🫱🏿‍🫲🏾	croitheadh lámh ton cnis dorcha ton cnis meándorcha
+🫱🏿🫲🏻	croitheadh lámh ton cnis dorcha ton cnis geal
+🫱🏿🫲🏼	croitheadh lámh ton cnis dorcha ton cnis mheánach-gheal
+🫱🏿🫲🏽	croitheadh lámh ton cnis dorcha ton cnis meánach
+🫱🏿🫲🏾	croitheadh lámh ton cnis dorcha ton cnis meándorcha
 🫲	lámh ar chlé
 🫲🏻	lámh ar chlé ton cnis geal
 🫲🏼	lámh ar chlé ton cnis mheánach-gheal
