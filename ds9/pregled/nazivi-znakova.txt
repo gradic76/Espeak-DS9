@@ -1,0 +1,95 @@
+Prijedlog hrvatskih naziva za razlomke i matematičke znakove
+
+Za pregled i ispravke (Gordan). Vrijedi za stilizirane znakove, dakle kad u tekstu stoji jedan znak (½), a ne kad piše 1/2. Tekst napisan znamenkama i kosom crtom čita se i dalje kako piše: "1/3" je "jedan kroz tri", a znak / je uvijek "kroz" (Gordan, 2026-12-28).
+
+Rječnik je zajednički za hrvatski, srpski i bosanski. Gdje se srpski razlikuje (dve umjesto dvije), dodat ću srpsku inačicu; to ovdje nije posebno navedeno.
+
+
+RAZLOMCI
+
+Brojnik 1: bez "jedna", jer se jedan ne mora naglasiti (Gordan, 2026-12-28).
+
+½ polovina
+⅓ trećina
+¼ četvrtina
+⅕ petina
+⅙ šestina
+⅐ sedmina
+⅛ osmina
+⅑ devetina
+⅒ desetina
+
+Brojnik veći od 1:
+
+⅔ dvije trećine
+¾ tri četvrtine
+⅖ dvije petine
+⅗ tri petine
+⅘ četiri petine
+⅚ pet šestina
+⅜ tri osmine
+⅝ pet osmina
+⅞ sedam osmina
+↉ nula trećina
+
+Pitanje 1: broj ispred razlomka, npr. "1½" ili "2¾". Kako piše bilo bi "jedan polovina" i "dva tri četvrtine". Prirodno je "jedan i pol" i "dva i tri četvrtine", ali "i" je dodatak koji ne piše. Moj prijedlog: "jedan i polovina", "dva i tri četvrtine", jer bez "i" dva broja zvuče kao jedan ("dva tri četvrtine").
+
+Pitanje 2: znak za razlomačku crtu (⁄, U+2044) koji neki programi koriste za stilizirane razlomke, npr. 3⁄16. Prijedlog: "kroz", kao obična kosa crta, jer nije jedan znak nego tri.
+
+
+MATEMATIČKI ZNAKOVI
+
+Sada engleski ili bez zvuka. Postojeće hrvatske nazive (plus, minus, puta, podijeljeno, jednako, manje od, veće od, posto, promil) ne diram.
+
+± plus minus
+∓ minus plus
+≠ nije jednako
+≈ približno
+≡ identično
+≤ manje ili jednako
+≥ veće ili jednako
+≪ mnogo manje od
+≫ mnogo veće od
+∞ beskonačno
+√ korijen
+∛ treći korijen
+∜ četvrti korijen
+∑ suma
+∏ produkt
+∫ integral
+∂ parcijalno
+∆ delta
+∇ nabla
+∈ element
+∉ nije element
+∩ presjek
+∪ unija
+⊂ podskup
+⊃ nadskup
+∅ prazan skup
+∀ za svaki
+∃ postoji
+¬ ne
+∧ i
+∨ ili
+⋅ puta
+∘ kružić
+− minus (poseban znak za minus, U+2212; treba provjeriti čita li se već)
+‱ promirijada (deset tisućinki)
+№ broj
+℃ stupanj Celzija
+℉ stupanj Fahrenheita
+
+Pitanje 3: ′ i ″. Naziv znaka je "prim" i "dvostruki prim". U zapisu kuta (45° 30′ 15″) videći čita "minuta" i "sekunda", ali to je tumačenje. Prijedlog: "prim" i "dvostruki prim".
+
+
+STRELICE
+
+→ strelica desno
+← strelica lijevo
+↑ strelica gore
+↓ strelica dolje
+↔ strelica lijevo desno
+⇒ dvostruka strelica desno
+⇐ dvostruka strelica lijevo
+⇔ dvostruka strelica lijevo desno
