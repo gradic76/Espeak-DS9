@@ -1,0 +1,93 @@
+Razdjelnik tisućica: prije i poslije (2026-12-28)
+
+Pravilo (prozni pristup, Gordan): točka ili razmak dijele tisućice samo kad cijeli niz ima oblik tisućica: prva skupina od jedne do tri znamenke koja ne počinje nulom, a zatim skupine od točno tri znamenke, sve s istom vrstom razdjelnika. Kratka skupina na samom kraju (.23) završava broj. Sve drugo čita se kako piše. Decimalni zarez ostaje "zarez".
+
+Prijepis izgovora je moj, iz zapisa fonema; uhom nije provjereno.
+
+
+SADA SE ČITA KAO BROJ (prije: znamenke s "točka" ili odvojeno)
+
+1.234
+  prije: jedan točka dvjesto trideset četiri
+  sada: tisuću dvjesto trideset četiri
+12.345
+  prije: dvanaest točka tristo četrdeset pet
+  sada: dvanaest tisuća tristo četrdeset pet
+123.456
+  prije: sto dvadeset tri točka četiristo pedeset šest
+  sada: sto dvadeset tri tisuće četiristo pedeset šest
+1.234.567
+  prije: jedan točka dvjesto trideset četiri točka petsto šezdeset sedam
+  sada: milijun dvjesto trideset četiri tisuće petsto šezdeset sedam
+150.000,23
+  prije: sto pedeset točka nula nula nula zarez dvadeset tri
+  sada: sto pedeset tisuća zarez dvadeset tri
+12.500,00 €
+  prije: dvanaest točka petsto zarez nula nula euro
+  sada: dvanaest tisuća petsto zarez nula nula euro
+1.000
+  prije: jedan točka nula nula nula
+  sada: tisuću
+10.000.000
+  prije: deset točka nula nula nula točka nula nula nula
+  sada: deset milijuna
+1 234
+  prije: jedan dvjesto trideset četiri
+  sada: tisuću dvjesto trideset četiri
+1 234 567
+  prije: jedan dvjesto trideset četiri petsto šezdeset sedam
+  sada: milijun dvjesto trideset četiri tisuće petsto šezdeset sedam
+150 000,23
+  prije: sto pedeset nula nula nula zarez dvadeset tri
+  sada: sto pedeset tisuća zarez dvadeset tri
+Imam 2 300 eura.
+  prije: imam dva tristo eura
+  sada: imam dvije tisuće tristo eura
+150 000.23
+  prije: sto pedeset nula nula nula točka dvadeset tri
+  sada: sto pedeset tisuća točka dvadeset tri
+verzija 1.234
+  prije: verzija jedan točka dvjesto trideset četiri
+  sada: verzija tisuću dvjesto trideset četiri
+12.000.
+  prije: dvanaest točka nula nula nula
+  sada: dvanaest tisuća
+1.234.
+  prije: jedan točka dvjesto trideset četiri
+  sada: tisuću dvjesto trideset četiri
+
+
+OSTAJE KAKO PIŠE (ne odgovara obliku tisućica)
+
+3.14: tri točka četrnaest
+1.5: jedan točka pet
+1.2345: jedan točka dvije tisuće tristo četrdeset pet
+12.34.567: dvanaest točka trideset četiri točka petsto šezdeset sedam
+192.168.1.1: sto devedeset dva točka sto šezdeset osam točka jedan točka jedan
+10.0.0.1: deset točka nula točka nula točka jedan
+0.500: nula točka petsto
+150000.23: sto pedeset tisuća točka dvadeset tri (bez razdjelnika, kao i prije)
+28.12.2026.: dvadeset osam točka dvanaest točka dvije tisuće dvadeset šest
+1.12.: jedan točka dvanaest
+2026.: dvije tisuće dvadeset šest
+1,234: jedan zarez dva tri četiri
+
+
+TELEFONI (isto kao prije)
+
+telefon 091 234 5678: telefon nula devedeset jedan dvjesto trideset četiri pet tisuća šesto sedamdeset osam
+01 4567 890: nula jedan četiri tisuće petsto šezdeset sedam osamsto devedeset
++385 91 234 5678: plus tristo osamdeset pet devedeset jedan dvjesto trideset četiri pet tisuća šesto sedamdeset osam
+091/234-5678: nula devedeset jedan kroz dvjesto trideset četiri pet tisuća šesto sedamdeset osam
+
+Napomena: telefon se i prije čitao po skupinama kao brojevi ("pet tisuća šesto sedamdeset osam"). To nije dio ovog zadatka.
+
+
+SPORNO, ZA ODLUKU
+
+5 100: sada "pet tisuća sto" (prije "pet sto"). Dva broja odvojena jednim razmakom, od kojih drugi ima tri znamenke, izgledaju isto kao tisućice. Primjer gdje je to krivo: "Ocjene: 5 100 bodova" ili popis brojeva. Prijedlog: ostaviti, jer je razmak u hrvatskom ispravan razdjelnik tisućica, a takvi popisi su rijetki.
+
+
+DRUGI JEZICI
+
+Provjera ide kroz isti kod za sve jezike. Usporedio sam en, de, it, es, pl i ru sa starim programom. Promjene su samo ondje gdje je prije bila greška: IP adrese, 0.500 i 12.34.567 više se ne čitaju kao tisućice. Ostalo je isto.
