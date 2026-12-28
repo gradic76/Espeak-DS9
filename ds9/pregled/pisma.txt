@@ -45,5 +45,5 @@ DOPUNA (2026-12-28, Gordanove odluke)
    مرحبا: arapsko mim ra ha be elif
 2. Kod znaka više se ne čita, ni u jednom jeziku (osim brajice, gdje su to brojevi točkica).
    สวัสดี: tajlandsko slovo slovo slovo slovo slovo slovo
-3. Najava se čuje jednom, ispred prve riječi u tom pismu, i ponovo nakon riječi u drugom pismu.
+3. Najava se čuje jednom ispred svake riječi u tom pismu, a ne ispred svakog slova (kao i prije u eSpeaku).
 4. Posljedica u drugim jezicima: engleski glas sada najavljuje i hebrejsko, arapsko i ćirilicu ("Hebrew", "Arabic", "Cyrillic"), što prije nije radio jer su ta slova imala imena u engleskom rječniku. To je u skladu s pravilom da se druga pisma najavljuju.
