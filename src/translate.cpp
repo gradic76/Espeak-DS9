@@ -1935,7 +1935,8 @@ static int TranslateWord2(Translator *tr, char *word, WORD_TAB *wtab, int pre_pa
 			ALPHABET *al;
 			char ph_al[40];
 			utf8_in(&c_al, word);
-			if(((al = AlphabetFromChar(c_al)) != NULL) && (al != current_alphabet) && !(al->flags & AL_DONT_NAME)
+			if(!(flags & FLAG_SPELLWORD)   // the word will be redone letter by letter
+				&& ((al = AlphabetFromChar(c_al)) != NULL) && (al != current_alphabet) && !(al->flags & AL_DONT_NAME)
 				&& (al->offset != translator->langopts.our_alphabet) && (al->offset != translator->langopts.alt_alphabet)
 				&& (al->offset != translator->letter_bits_offset) && (word_phonemes[0] != phonSWITCH)
 				&& Lookup(translator, al->name, ph_al) && (strstr(word_phonemes, ph_al) == NULL))
