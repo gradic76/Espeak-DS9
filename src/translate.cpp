@@ -45,6 +45,7 @@ FILE *f_trans = NULL;     // phoneme output text
 int option_tone2 = 0;
 int option_tone_flags = 0;   // bit 8=emphasize allcaps, bit 9=emphasize penultimate stress
 int option_phonemes = 0;
+int option_language_switch = 1;   // DS9: 0 = do not switch to another language's voice (settings program)
 int option_phoneme_events = 0;
 int option_quiet = 0;
 int option_endpause = 0;  // suppress pause after end of text

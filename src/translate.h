@@ -676,6 +676,7 @@ extern int option_linelength;     // treat lines shorter than this as end-of-cla
 extern int option_multibyte;
 extern int option_capitals;
 extern int option_punctuation;
+extern int option_language_switch;   // DS9
 extern int option_endpause;
 extern int option_ssml;
 extern int option_phoneme_input;   // allow [[phonemes]] in input text

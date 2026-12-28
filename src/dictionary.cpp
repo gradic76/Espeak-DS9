@@ -2735,7 +2735,7 @@ int TranslateRules(Translator *tr, char *p_start, char *phonemes, int ph_size, c
 					{
 						n = utf8_in(&letter,p-1)-1;
 
-						if(tr->letter_bits_offset > 0)
+						if((tr->letter_bits_offset > 0) && option_language_switch)   // DS9: not when switching is off
 						{
 							// not a Latin alphabet, switch to the default Latin alphabet language
 							if((letter <= 0x241) && iswalpha2(letter))
@@ -2793,7 +2793,8 @@ int TranslateRules(Translator *tr, char *p_start, char *phonemes, int ph_size, c
 							}
 						}
 
-						if(((alphabet = AlphabetFromChar(letter)) != NULL)  && (alphabet->offset != tr->letter_bits_offset))
+						if(option_language_switch   // DS9: not when switching is off
+							&& ((alphabet = AlphabetFromChar(letter)) != NULL)  && (alphabet->offset != tr->letter_bits_offset))
 						{
 							if(tr->langopts.alt_alphabet == alphabet->offset)
 							{
@@ -2861,9 +2862,24 @@ int TranslateRules(Translator *tr, char *p_start, char *phonemes, int ph_size, c
 
 			if((match1.phonemes[0] == phonSWITCH) && ((word_flags & FLAG_DONT_SWITCH_TRANSLATOR)==0))
 			{
-				// an instruction to switch language, return immediately so we can re-translate
-				strcpy(phonemes,match1.phonemes);
-				return(0);
+				if(option_language_switch == 0)
+				{
+					// DS9: switching is off: use this language's own replacement for the
+					// letter, "_ns_<letter>" (hbs: a-umlaut and o-umlaut as e, u-umlaut as i, sharp s as s), or nothing
+					static char ph_ns[N_WORD_PHONEMES];
+					char key_ns[16];
+					strcpy(key_ns, "_ns_");
+					key_ns[4 + utf8_out(wc, &key_ns[4])] = 0;
+					ph_ns[0] = 0;
+					Lookup(tr, key_ns, ph_ns);
+					match1.phonemes = ph_ns;
+				}
+				else
+				{
+					// an instruction to switch language, return immediately so we can re-translate
+					strcpy(phonemes,match1.phonemes);
+					return(0);
+				}
 			}
 
 			match1.end_type &= ~SUFX_UNPRON;

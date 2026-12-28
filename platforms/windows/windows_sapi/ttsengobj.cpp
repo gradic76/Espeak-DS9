@@ -309,9 +309,12 @@ int SynthCallback(short *wav, int numsamples, espeak_EVENT *events)
 //   Rate    percent of the speed the screen reader asks for (default 100)
 //   Pitch   0..100, 50 = unchanged (default 50)
 //   Volume  percent (default 100)
+//   LanguageSwitch  1 = switch to another language's voice (ß in a Croatian word, other
+//                   scripts); 0 = read with this voice (default 0, Gordan 2026-12-28)
 static int ds9_rate = 100;
 static int ds9_pitch = 50;
 static int ds9_volume = 100;
+extern int option_language_switch;   // engine, translate.cpp
 
 static int Ds9RegValue(HKEY key, const char *name, int def, int min, int max)
 {
@@ -331,11 +334,13 @@ static void Ds9ReadSettings(void)
 	ds9_rate = 100;
 	ds9_pitch = 50;
 	ds9_volume = 100;
+	option_language_switch = 0;
 	if(RegOpenKeyExA(HKEY_CURRENT_USER, "Software\\Nemoviz\\eSpeak DS9", 0, KEY_READ, &key) != ERROR_SUCCESS)
 		return;
 	ds9_rate = Ds9RegValue(key, "Rate", 100, 25, 400);
 	ds9_pitch = Ds9RegValue(key, "Pitch", 50, 0, 100);
 	ds9_volume = Ds9RegValue(key, "Volume", 100, 0, 200);
+	option_language_switch = Ds9RegValue(key, "LanguageSwitch", 0, 0, 1);
 	RegCloseKey(key);
 }
 

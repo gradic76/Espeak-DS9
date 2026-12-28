@@ -847,7 +847,7 @@ int TranslateLetter(Translator *tr, char *word, char *phonemes, int control)
 		if((al_offset != 0) && (al_offset == translator->langopts.alt_alphabet))
 			language = translator->langopts.alt_alphabet_lang;
 		else
-		if((alphabet != NULL) && (alphabet->language != 0) && !(al_flags & AL_NOT_LETTERS))
+		if((alphabet != NULL) && (alphabet->language != 0) && !(al_flags & AL_NOT_LETTERS) && option_language_switch)   // DS9: not the script's own voice when switching is off
 			language = alphabet->language;
 		else
 			language = L('e','n');

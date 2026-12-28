@@ -507,6 +507,7 @@ int main (int argc, char **argv)
 		{"pho",     no_argument,       0, 0x109},
 		{"ipa",     optional_argument, 0, 0x10a},
 		{"version", no_argument,       0, 0x10b},
+		{"noswitch", no_argument,      0, 0x10c},   // DS9: do not switch to another language's voice
 		{0, 0, 0, 0}
 		};
 
@@ -754,6 +755,10 @@ int main (int argc, char **argv)
 				}
 				option_phonemes += value;
 			}
+			break;
+
+		case 0x10c:  // --noswitch (DS9)
+			option_language_switch = 0;
 			break;
 
 		case 0x10b:  // --version

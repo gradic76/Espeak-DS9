@@ -488,6 +488,12 @@ _tld	t'ild&
    _roman  r*'imsko
    _frac   i       // DS9: connector between a number and a vulgar fraction ("1½" jedan i polovina)
    _pua    'ikon&   // DS9: private use character (icon font), Gordan 2026-12-28
+// DS9: letters that switch to German (hbs_rules _^_DE) when language switching is off:
+// read with this voice (Gordan, 2026-12-29: ä ö as e, ü as i, ß as s)
+   _ns_ä   E
+   _ns_ö   E
+   _ns_ü   i
+   _ns_ß   s
 // DS9: units of measurement and currencies after a number (2026-12-28), see numbers.cpp unit_patterns
 // _u_<id>_1/2/3: forms for 1, 2-4, 5+ (gettext rule); _u_<id>_f: feminine unit; generated from ds9/tools/hbs-units.txt
    _1f	j'edn&
