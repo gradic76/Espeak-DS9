@@ -2034,13 +2034,25 @@ static int ThousandsSequenceOk(Translator *tr, char *word)
 		return(0);
 	p += len;
 
+	// the sequence uses one kind of separator; a different one ends it
+	// ("150000.23" is "150 000" followed by ". 23")
+	int chain_sep = 0;
 	while((sep_len = SeparatorAt(tr, p)) > 0)
 	{
-		p += sep_len;
-		for(len=0; IsDigit09(p[len]); len++) ;
+		if(chain_sep == 0)
+			chain_sep = sep_len;
+		else if(sep_len != chain_sep)
+			break;
+		for(len=0; IsDigit09(p[sep_len+len]); len++) ;
 		if(len != 3)
-			return(0);
-		p += len;
+		{
+			if(n_groups == 0)
+				return(0);
+			if(sep_len == chain_sep)
+				return(0);
+			break;
+		}
+		p += sep_len + len;
 		n_groups++;
 	}
 	return(n_groups > 0);
