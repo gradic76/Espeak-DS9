@@ -1,0 +1,124 @@
+Mjerne jedinice: prijedlog (2026-12-28)
+
+Za pregled i ispravke (Gordan). Sada se sve jedinice čitaju kao slova: "5 kg" je "pet ka ge", "100 km" je "sto ka em", "5 km/h" je "pet ka em kroz ha", "2 °C" je "dva stupanj ce". Valute već imaju naziv, ali bez sklanjanja: "10 €" je "deset euro".
+
+Prijedlog: jedinica iza broja dobiva hrvatski naziv u obliku koji traži broj, po gettextovu pravilu s tri oblika:
+
+  oblik 1: broj završava na 1, osim 11 (1, 21, 101)
+  oblik 2: završava na 2, 3 ili 4, osim 12 do 14 (2, 23, 104)
+  oblik 3: sve ostalo (0, 5 do 20, 11 do 14, 25, 100)
+
+Uz svaku jedinicu su sva tri oblika: 1 / 2 / 5.
+
+
+A. DUŽINA, POVRŠINA, OBUJAM
+
+mm   milimetar / milimetra / milimetara
+cm   centimetar / centimetra / centimetara
+dm   decimetar / decimetra / decimetara
+m    metar / metra / metara
+km   kilometar / kilometra / kilometara
+m²   kvadratni metar / kvadratna metra / kvadratnih metara
+cm²  kvadratni centimetar / kvadratna centimetra / kvadratnih centimetara
+km²  kvadratni kilometar / kvadratna kilometra / kvadratnih kilometara
+ha   hektar / hektara / hektara
+m³   kubni metar / kubna metra / kubnih metara
+cm³  kubni centimetar / kubna centimetra / kubnih centimetara
+l    litra / litre / litara
+dl   decilitra / decilitre / decilitara
+cl   centilitra / centilitre / centilitara
+ml   mililitra / mililitre / mililitara
+
+
+B. MASA
+
+mg   miligram / miligrama / miligrama
+g    gram / grama / grama
+dag  dekagram / dekagrama / dekagrama
+kg   kilogram / kilograma / kilograma
+t    tona / tone / tona
+
+
+C. VRIJEME I BRZINA
+
+ms   milisekunda / milisekunde / milisekundi
+s    sekunda / sekunde / sekundi
+min  minuta / minute / minuta
+h    sat / sata / sati
+km/h kilometar na sat / kilometra na sat / kilometara na sat
+m/s  metar u sekundi / metra u sekundi / metara u sekundi
+
+
+D. TEMPERATURA I KUT
+
+°C   stupanj Celzija / stupnja Celzija / stupnjeva Celzija
+°F   stupanj Fahrenheita / stupnja Fahrenheita / stupnjeva Fahrenheita
+°    stupanj / stupnja / stupnjeva
+′    minuta / minute / minuta
+″    sekunda / sekunde / sekundi
+
+
+E. STRUJA, SNAGA, FREKVENCIJA, ZVUK, TLAK
+
+V    volt / volta / volti
+A    amper / ampera / ampera
+W    vat / vata / vati
+kW   kilovat / kilovata / kilovati
+kWh  kilovatsat / kilovatsata / kilovatsati
+Hz   herc / herca / herca
+kHz  kiloherc / kiloherca / kiloherca
+MHz  megaherc / megaherca / megaherca
+GHz  gigaherc / gigaherca / gigaherca
+dB   decibel / decibela / decibela
+bar  bar / bara / bara
+Pa   paskal / paskala / paskala
+
+
+F. RAČUNALA
+
+B    bajt / bajta / bajtova
+kB   kilobajt / kilobajta / kilobajta
+MB   megabajt / megabajta / megabajta
+GB   gigabajt / gigabajta / gigabajta
+TB   terabajt / terabajta / terabajta
+Mbit/s  megabit u sekundi / megabita u sekundi / megabita u sekundi
+
+
+G. HRANA
+
+kcal kilokalorija / kilokalorije / kilokalorija
+cal  kalorija / kalorije / kalorija
+
+
+H. VALUTE I POSTOTAK
+
+€    euro / eura / eura
+$    dolar / dolara / dolara
+£    funta / funte / funti
+kn   kuna / kune / kuna
+HRK  kuna / kune / kuna
+ct   cent / centa / centi
+%    posto (ne mijenja se)
+‰    promil / promila / promila
+
+
+ZAJEDNIČKO PITANJE O BROJU ISPRED
+
+Uz jedinice ženskog roda mijenja se i broj: "1 litra" je "jedna litra", "2 litre" je "dvije litre", "21 sekunda" je "dvadeset jedna sekunda", "2 kune" je "dvije kune". eSpeak "dvije" već zna (tisuće), ali "jedna" nema. Prijedlog: ženske jedinice (litra, tona, sekunda, minuta, funta, kuna, kalorija i ostale na -a) mijenjaju i broj 1 i 2.
+
+
+PITANJA
+
+1. Decimalni broj: "2,5 m". Po pravopisu je "dva zarez pet metra", dakle oblik 2. Prijedlog: uz decimalni broj uvijek oblik 2 (metra, litre, stupnja, eura).
+
+2. Jedinica bez broja: "cijena po kg", "u km". Pravi oblik ovisi o padežu ("po kilogramu", "u kilometrima"), a to glas ne može znati. Prijedlog: bez broja ostaje kako piše, slovo po slovo, kao i sada.
+
+3. Broj i jedinica bez razmaka: "5kg", "100km". Prijedlog: isto kao s razmakom.
+
+4. Znak valute ispred broja: "$5", "€10". Kako piše bilo bi "dolar pet". Prirodno je "pet dolara", ali to mijenja redoslijed. Prijedlog: "pet dolara", jer je to ustaljeno čitanje tog zapisa, kao što se "5 %" čita "pet posto".
+
+5. Veliki brojevi: "1.000.001 euro" je oblik 1 ("milijun jedan euro"), "1.000.000 eura" oblik 3. Pravilo gleda samo zadnje znamenke, pa to ispada samo.
+
+6. Jesu li na popisu jedinice koje ne trebaju ili nedostaje neka koju često srećeš? Moj je izbor uobičajen za opće tekstove, vijesti, recepte, tehničke specifikacije i trgovinu.
+
+7. Kratice koje su i obične riječi ili slova: "A" (amper), "V" (volt), "t" (tona), "s" (sekunda), "h" (sat), "l" (litra), "B" (bajt), "bar". Prijedlog: naziv jedinice samo kad stoji neposredno iza broja ("5 V", "220 V"), inače ostaje slovo ili riječ ("vitamin A", "bar u gradu").
