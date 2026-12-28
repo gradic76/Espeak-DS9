@@ -106,6 +106,7 @@ ZAJEDNIČKO PITANJE O BROJU ISPRED
 
 Uz jedinice ženskog roda mijenja se i broj: "1 litra" je "jedna litra", "2 litre" je "dvije litre", "21 sekunda" je "dvadeset jedna sekunda", "2 kune" je "dvije kune". eSpeak "dvije" već zna (tisuće), ali "jedna" nema. Prijedlog: ženske jedinice (litra, tona, sekunda, minuta, funta, kuna, kalorija i ostale na -a) mijenjaju i broj 1 i 2.
 
+- može ali samo uz jedinice i riječi koje se sigurno mogu rodno identificirati. Mogu biti i 2 lisice a to nije mjerna jedinica. Ako se ne može napraviti dobra rodna detekcija onda bolje ostaviti čitaj kako piše - dva lisice.
 
 PITANJA
 
@@ -122,3 +123,14 @@ PITANJA
 6. Jesu li na popisu jedinice koje ne trebaju ili nedostaje neka koju često srećeš? Moj je izbor uobičajen za opće tekstove, vijesti, recepte, tehničke specifikacije i trgovinu.
 
 7. Kratice koje su i obične riječi ili slova: "A" (amper), "V" (volt), "t" (tona), "s" (sekunda), "h" (sat), "l" (litra), "B" (bajt), "bar". Prijedlog: naziv jedinice samo kad stoji neposredno iza broja ("5 V", "220 V"), inače ostaje slovo ili riječ ("vitamin A", "bar u gradu").
+- Ovdje odgovaram na 6. i 7. jer je ista problematika.
+Jedinica čak ima i viška i dosta njih su koncipirane da mogu biti i neke druge riječi ili druge kratice. Km može biti kilometar ali u bosanskom tekstu ili tekstu o Bosni može biti i konvertibilna marka. Mg može biti miligram ali može biti i model automobila ili magnezij. Ha je hektar ali je i čestica u hrvatskom - ha, što to radiš?
+Zato bih da mjerne jedinice izgovaramo punim nazivom samo u slučajevima kada imaju posebne znakove kao stupnjevi, eksponente i indekse kao površina i zapremnina, kose crte kao km/h i slično, gdje se precizno mogu razlikovati od drugih riječi i pojmova.
+Ostalo je sve u redu, sklonidbe su kako treba.
+
+ODLUKE (Gordan, 2026-12-28)
+
+1. Punim nazivom, sa sklanjanjem prema broju, čitaju se samo jedinice koje imaju poseban znak i zato se ne mogu zamijeniti s drugom riječi ili kraticom: stupnjevi (°, °C, °F), minuta i sekunda kuta (′, ″), eksponenti (m², cm², km², m³, cm³), kosa crta (km/h, m/s, Mbit/s), promil (‰) i znakovi valuta (€, $, £, ¥, ¢ i ostali). Postotak ostaje "posto".
+2. Jedinice pisane samo slovima (kg, km, mg, ha, V, A, t, s, h, l, B, kn i ostale) čitaju se kako pišu, slovo po slovo. Razlog: višeznačne su (km je i konvertibilna marka, mg je i magnezij ili model automobila, ha je i čestica).
+3. Rod broja (jedna, dvije) mijenja se samo uz jedinice kojima je rod sigurno poznat, dakle samo uz jedinice iz točke 1. Ženskog roda među njima su minuta (′), sekunda (″) i funta (£). Za sve ostalo čitaj kako piše: "2 lisice" je "dva lisice".
+4. Decimalni broj: oblik 2 (dva zarez pet stupnja). Jedinica bez broja: kako piše. "5m²" isto kao "5 m²". "$5" je "pet dolara". Sklonidbe su dobre.
