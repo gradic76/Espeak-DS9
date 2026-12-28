@@ -7,6 +7,7 @@ Važno: ovo je ono što eSpeak sam izgovori. JAWS i NVDA prije slanja glasu teks
 A. Greške u kodu motora
 
 1. ², ³ i ¹ Windows smatra znamenkama (Microsoftov iswdigit; standard C i Linux kažu da nisu), pa ih motor čita kao broj i dobije smeće: "m²" je "m nula", "x²" je "iks nula", a "10³" samo "deset". Vrijedi za sve jezike i za izvorni 32-bitni eSpeak. Ostali eksponenti (⁴ do ⁹) i indeksi (₂) čitaju se kao obične znamenke: "2⁵" je "dva pet", "H₂O" je "ha dva o".
+   ISPRAVLJENO 2026-12-28 (speech.h: iswdigit samo 0 do 9): "m²" je "m dva", "10³" je "deset tri", "x¹" je "iks jedan". Kontrola: od deset rečenica iz control.txt promijenila se samo ona s m² i m³. Naziv mjere (kvadratni metar) dolazi s jedinicama, točka C1.
 2. Razdjelnik tisućica ne radi ni s točkom ni s razmakom. NUM_THOUS_SPACE isključi točku i po komentaru dopušta razmak, ali kod razmak dopušta samo uz NUM_ALLOW_SPACE, koji hr nema. "1.234" je "jedan točka dvjesto trideset četiri", a "1 234 567" je "jedan, dvjesto trideset četiri, petsto šezdeset sedam".
 
 B. Simboli bez hrvatskog naziva
