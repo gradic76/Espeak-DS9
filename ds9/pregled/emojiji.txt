@@ -38,7 +38,7 @@ ODLUKE
 
 6. Jezici. Hrvatski, srpski (latinica) i bosanski sigurno. Prijedlog: i engleski, jer je to drugi jezik čitača. Ostale jezike iz CLDR-a moguće je dodati istim alatom; pitanje je samo veličine paketa. Prijedlog: zasad hbs i engleski, ostali u sljedećem izdanju.
 
-7. Veličina. Procjena: hrvatski rječnik naraste za 150 do 250 KB po jeziku (sada ima oko 40 KB, a cijeli paket podataka oko 7 MB). Izmjerit ću kad bude gotovo.
+7. Veličina. Izmjereno: hrvatski rječnik (hbs_dict) sada ima 13 KB, a cijela mapa podataka espeak-data 2,4 MB. Procjena: emojiji dodaju 100 do 200 KB po jeziku, dakle rječnik naraste više puta, ali paket ostaje malen. Točno izmjerit ću kad bude gotovo.
 
 
 GIF-OVI I NALJEPNICE
