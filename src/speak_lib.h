@@ -669,4 +669,11 @@ ESPEAK_API const char *espeak_Info(const char **path_data);
 /* Returns the version number string.
    path_data  returns the path to espeak_data
 */
+
+#ifdef __cplusplus
+extern "C"
+#endif
+ESPEAK_API espeak_ERROR espeak_ds9_SetVoiceVariantFile(const char *voice_name, const char *variant_path);
+/* DS9: select a voice (e.g. "hr") with a variant from a full file path (variant editor).
+   An empty path gives the voice without a variant. */
 #endif

@@ -42,6 +42,8 @@ rc /nologo /fo ttseng.res ttseng.rc || exit /b 1
 cl %CFLAGS% /D_USRDLL /D_ATL_STATIC_REGISTRY stdafx.cpp ttseng.cpp ttsengobj.cpp || exit /b 1
 for %%f in (compiledict dictionary intonation klatt numbers phonemelist readclause setlengths sonic speak_lib synth_mbrola synthdata synthesize tr_languages translate voices wavegen) do cl %CFLAGS% /D_USRDLL /Fo%%f.obj src\%%f.cpp || exit /b 1
 link /nologo /DLL /MACHINE:%MACHINE% /DEF:ttseng.def /OUT:espeak_sapi.dll stdafx.obj ttseng.obj ttsengobj.obj %ENGINE_OBJ% ttseng.res %SAPI_LIBS% || exit /b 1
+rem Engine library for the settings program (espeak_* API, synchronous mode), no SAPI
+link /nologo /DLL /MACHINE:%MACHINE% /OUT:espeak_ds9.dll %ENGINE_OBJ% kernel32.lib user32.lib advapi32.lib || exit /b 1
 rem Trace build of the SAPI engine: logs to C:\ds9\out\trace.txt (Sandbox tests only).
 cl %CFLAGS% /D_USRDLL /D_ATL_STATIC_REGISTRY /DDS9_TRACE /Fottsengobj_trace.obj ttsengobj.cpp || exit /b 1
 link /nologo /DLL /MACHINE:%MACHINE% /DEF:ttseng.def /OUT:espeak_sapi_trace.dll stdafx.obj ttseng.obj ttsengobj_trace.obj %ENGINE_OBJ% ttseng.res %SAPI_LIBS% || exit /b 1
@@ -65,6 +67,7 @@ popd
 echo === Package ===
 copy /y "%OUT%\sapi\espeak_sapi.dll" "%OUT%\dist" >nul || exit /b 1
 copy /y "%OUT%\cmd\espeak.exe" "%OUT%\dist" >nul || exit /b 1
+copy /y "%OUT%\sapi\espeak_ds9.dll" "%OUT%\dist" >nul || exit /b 1
 xcopy /e /i /q /y "%ROOT%\espeak-data" "%OUT%\dist\espeak-data" >nul || exit /b 1
 copy /y "%ROOT%\License.txt" "%OUT%\dist" >nul || exit /b 1
 mkdir "%OUT%\tests" || exit /b 1

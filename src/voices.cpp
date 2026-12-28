@@ -1983,3 +1983,21 @@ ESPEAK_API espeak_VOICE *espeak_GetCurrentVoice(void)
 #pragma GCC visibility pop
 
 
+
+
+// DS9: set a voice (e.g. "hr") with a variant read from a full file path, so that
+// the variant editor of the settings program can try a variant before it is saved
+// (the voices folder is under Program Files). An empty path gives the voice
+// without a variant.
+ESPEAK_API espeak_ERROR espeak_ds9_SetVoiceVariantFile(const char *voice_name, const char *variant_path)
+{//===================================================================================================
+	if(SetVoiceByName(voice_name) != EE_OK)
+		return(EE_INTERNAL_ERROR);
+	if((variant_path != NULL) && (variant_path[0] != 0))
+	{
+		if(LoadVoice(variant_path, 2 | 0x10) == NULL)
+			return(EE_NOT_FOUND);
+		DoVoiceChange(voice);
+	}
+	return(EE_OK);
+}
