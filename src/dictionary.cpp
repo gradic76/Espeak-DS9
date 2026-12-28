@@ -302,7 +302,7 @@ int LoadDictionary(Translator *tr, const char *name, int no_error)
 	for(hash=0; hash<N_HASH_DICT; hash++)
 	{
 		tr->dict_hashtab[hash] = p;
-		while((length = *p) != 0)
+		while((length = (unsigned char)*p) != 0)   // DS9: entries may be up to 255 bytes (emoji names); was signed
 		{
 			p += length;
 		}
@@ -3127,7 +3127,7 @@ static const char *LookupDict2(Translator *tr, const char *word, const char *wor
 
 	while(*p != 0)
 	{
-		next = p + p[0];
+		next = p + (unsigned char)p[0];   // DS9: entries may be up to 255 bytes (emoji names); was signed
 
 		if(((p[1] & 0x7f) != wlen) || (memcmp(word,&p[2],wlen & 0x3f) != 0))
 		{

@@ -674,8 +674,18 @@ static int compile_line(char *linebuf, char *dict_line, int *hash)
 			memset(wtab_words, 0, sizeof(wtab_words));
 			wtab_words[0].flags = FLAG_LAST_WORD;
 			wordbuf[1] = ' ';
-			memcpy(&wordbuf[2], w, n);
-			memcpy(&wordbuf[2+n], "   ", 3);
+			{
+				// lower case, as TranslateClause() gives words to TranslateWord() ("Andora")
+				int ix_in = 0;
+				int ix_out = 2;
+				int wc;
+				while((ix_in < n) && (ix_out < N_WORD_BYTES-8))
+				{
+					ix_in += utf8_in(&wc, &w[ix_in]);
+					ix_out += utf8_out(towlower2(wc), &wordbuf[ix_out]);
+				}
+				memcpy(&wordbuf[ix_out], "   ", 3);
+			}
 			TranslateWord(translator, &wordbuf[2], 0, wtab_words, NULL);
 			n = strlen(word_phonemes);
 			if((n == 0) && (error_need_dictionary < 3))
@@ -893,7 +903,7 @@ static void compile_dictlist_end(FILE *f_out)
 
 		while(p != NULL)
 		{
-			length = *(p+sizeof(char *));
+			length = (unsigned char)*(p+sizeof(char *));   // DS9: entries may be up to 255 bytes; was signed
 			fwrite(p+sizeof(char *),length,1,f_out);
 			memcpy(&p,p,sizeof(char *));
 		}
