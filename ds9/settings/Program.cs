@@ -282,6 +282,17 @@ namespace EspeakDs9
             W2.SetWindowPos(Hwnd, IntPtr.Zero, 0, 0, r.R - r.L, r.B - r.T + W2.GetSystemMetrics(15 /* SM_CYMENU */), 0x2 | 0x4 /* NOMOVE, NOZORDER */);
         }
 
+        /// <summary>The window gets the program's icon (taskbar, Alt+Tab), from the icon built into the exe.</summary>
+        static void SetIcon()
+        {
+            IntPtr large, small;
+            if (W.ExtractIconEx(System.Reflection.Assembly.GetExecutingAssembly().Location, 0, out large, out small, 1) > 0)
+            {
+                if (large != IntPtr.Zero) W.SendMessage(Hwnd, W.WM_SETICON, (IntPtr)1 /* ICON_BIG */, large);
+                if (small != IntPtr.Zero) W.SendMessage(Hwnd, W.WM_SETICON, IntPtr.Zero /* ICON_SMALL */, small);
+            }
+        }
+
         static void Close()
         {
             Preview.Stop();
@@ -338,6 +349,7 @@ namespace EspeakDs9
             W.SendMessage(switchBox, W.BM_SETCHECK, (IntPtr)(Voices.GetSetting("LanguageSwitch", 0) != 0 ? 1 : 0), IntPtr.Zero);
 
             AddMenu();
+            SetIcon();
             Editor.Init(Hwnd);
             Converter.Init(Hwnd);
             ShowPage(0);
