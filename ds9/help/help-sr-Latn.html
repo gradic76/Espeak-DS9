@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<title>eSpeak DS9: pomoć</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:46em;margin:1em auto;padding:0 1em;line-height:1.5}</style>
+</head>
+<body>
+<h1>Espeak DS9 by Nemoguća vizija: pomoć</h1>
+<p>Dobro došli u Espeak DS9 by Nemoguća vizija!</p>
+
+<h2>Par reči pre početka</h2>
+<p>Espeak DS9 zasnovan je na govornom sintetizatoru Espeak, koji je Džonatan Dadington (Jonathan Duddington) 2007. godine razvio iz svog starijeg projekta Speak. Kao takav razvijao se do 2015. godine i verzije 1.48.15.</p>
+<p>Paralelno s tim, Ris Dan (Reece H. Dunn) počinje na GitHubu da razvija svoj projekat i 2016. objavljuje verziju 1.49.0 pod imenom Espeak NG (next generation).</p>
+<p>Espeak NG razvijao se donedavno kao međunarodni projekat više autora, a poslednja verzija, 1.52.0, objavljena je u decembru 2024. Međutim, u njoj odavno nema Speech API podrške za MS Windows.</p>
+<p>Tu uskačemo mi s novom varijantom Espeaka koju smo nazvali Espeak DS9. Ljubitelji Zvezdanih staza znaće o čemu se radi, a oni koji ne znaju neka pitaju.</p>
+<p>Veliko hvala Džonatanu Dadingtonu, gde god da je, za početni razvoj i prve verzije, i hvala NG zajednici što je nastavila s održavanjem. Svoju varijantu zasnovali smo na Džonatanovoj verziji jer NG u principu nije mnogo toga unapredio, naročito ne za MS Windows. Zato smo zasukali naše digitalne rukave i pred vama je novi Espeak DS9 v2.0.0, koji podržava SAPI 5 i ujedno je dodatak za NVDA.</p>
+
+<h2>Sistemski zahtevi</h2>
+<ul>
+<li>Windows 10 ili 11, 64-bitni</li>
+<li>JAWS for Windows (testirano na verziji 2025)</li>
+<li>NVDA 2024.4 i noviji</li>
+<li>oko 20 MB prostora</li>
+<li>administratorska prava za instalaciju</li>
+</ul>
+
+<h2>Instalacija</h2>
+<p>Instalacija je klasična, ne treba biti nuklearni fizičar da bi se završila, ali treba obratiti pažnju na par sitnica. U koraku gde se biraju komponente nudi se sledeći izbor:</p>
+<ul>
+<li>SAPI 5: Espeak DS9 kao glas za Microsoft Speech API 5,</li>
+<li>DS9 podešavanja: program za podešavanja SAPI 5 verzije, ne može se instalirati samostalno,</li>
+<li>NVDA dodatak: dodatak za NVDA, nezavisan od SAPI 5,</li>
+<li>NVDA DS9 rečnik: rečnik i par podešavanja koji zaobilaze podrazumevani NVDA izgovor znakova i interpunkcije, ne može se instalirati samostalno.</li>
+</ul>
+<p>Kad ovde izaberete željene komponente, nekoliko pritisaka na Sledeće i Završi i Espeak DS9 je na vašem računaru.</p>
+
+<h2>Prvo pokretanje</h2>
+<p>Iz menija Start, ili sa radne površine ako ste izabrali ikonu, pokrenite Espeak DS9. Otvoriće se prozor sa tri kartice: Podešavanja, Uređivač varijanti i Konvertor.</p>
+
+<h3>Podešavanja</h3>
+<p>Ovde birate jezike i varijante glasa. U prikazu stabla jezici su radi lakšeg snalaženja podeljeni po kontinentima. Kad pronađete željeni jezik, u padajućoj listi birate varijantu glasa.</p>
+<p>Sledeći korak je dugme Dodaj. Ako želite još jezika ili isti jezik s više varijanti, ponovite izbor i dodavanje. Glasovi i varijante koje ste izabrali pojaviće se u posebnoj listi u prozoru, gde ih takođe možete izabrati i ukloniti.</p>
+<p>Osim jezika, možete podesiti početnu brzinu, visinu i jačinu zvuka s kojom se Espeak DS9 registruje u sistemu. Možete i da izaberete da li se strani izrazi ili celi delovi teksta na drugim jezicima čitaju odgovarajućim jezikom ili ne.</p>
+<p>Kad sve podesite po želji, potvrdite na U redu i glasovi su spremni za programe koji podržavaju SAPI 5. Registracija glasa počinje kad pritisnete U redu ili Primeni. Moguće je da će vas Windows pitati za administratorsku dozvolu, ako je tako podešen.</p>
+
+<h3>Uređivač varijanti</h3>
+<p>Na ovoj kartici možete da pravite i uređujete sopstvene varijante glasova. Možete da otvorite i prilagodite neku od postojećih ili da napravite svoju od nule.</p>
+<p>Naći ćete listu od 45 parametara koje podešavate odgovarajućom kontrolom sa strelicama. Dok menjate vrednost, automatski čujete kako glas s promenom izgovara tekst. U predviđeno polje možete da upišete ili nalepite svoj tekst ili da kroz meni otvorite tekstualnu datoteku (txt).</p>
+<p>Postoji dugme za početak čitanja, a tu je i polje za potvrdu Bypass, da biste čuli razliku između pre i posle. Kad sve podesite po svojoj želji, novu varijantu glasa možete da sačuvate i izaberete uz neki jezik na kartici Podešavanja. Probni tekst možete da preslušate i pritiskom na Enter, a u meniju su komande za novu varijantu, otvaranje postojeće, otvaranje teksta za probu i čuvanje. Poslednje, ali ne i manje važno, na ovoj kartici možete da izaberete i zvučni izlaz za preslušavanje. To važi i za Konvertor.</p>
+
+<h3>Konvertor</h3>
+<p>I ovde je sve manje-više jasno. Otvorite datoteku u nekom od podržanih formata (txt, docx, odt, rtf, html, epub), izaberete jezik i varijantu glasa i podesite brzinu, visinu i jačinu zvuka.</p>
+<p>Na Test proverite kako zvuči i, ako je u redu, pritisnite Pokreni i pojaviće se klasični dijalog za čuvanje. Izaberite lokaciju, upišite ime datoteke, izaberite format, wav ili mp3, i sve potvrdite na Sačuvaj.</p>
+<p>Pojaviće se traka napretka i dugme za prekid, a kad sve bude gotovo, Espeak DS9 će vas obavestiti.</p>
+<p>PCM wav čuva se sa svojim parametrima kao nekompresovan zvuk, a mp3 kao 64 kbps mono. Ovde nema dodatnih podešavanja poput deljenja na manje datoteke ili najave delova; ovo je osnovni alat koji od otvorenog dokumenta pravi jednu zvučnu datoteku bez mnogo filozofije. Ako vam treba nešto naprednije, postoje drugi alati za pretvaranje teksta u zvuk.</p>
+
+<h2>JAWS</h2>
+<p>Espeak DS9 u JAWS-u birate kao svaki drugi SAPI 5 glas: sintetizator SAPI 5X za 32-bitni glas ili SAPI 5X 64 za 64-bitni. Preporučujemo 32-bitni, jer JAWS sa 64-bitnim SAPI glasovima ne poštuje izbor zvučne kartice.</p>
+<p>Ako ste ranije koristili stari eSpeak ili već imate glasovni profil, proverite u profilu da je za vaš jezik izabran novi glas, na primer "eSpeak DS9 sr + Michael". Profil pamti ime glasa i inače će i dalje govoriti stari.</p>
+<p>U istom profilu proverite i nivo interpunkcije. On može biti podešen posebno za svaki kontekst (PC kursor, JAWS kursor, poruke, tastatura, meniji i dijalozi), pa promena opšteg nivoa ne deluje svuda.</p>
+
+<h2>NVDA dodatak</h2>
+<p>Ime NVDA dodatka govori čemu služi. Instalira se na uobičajeni način i možete ga naći među instaliranim dodacima. Ako pri instalaciji niste izabrali NVDA DS9 rečnik, podesite tri sitnice u NVDA konfiguraciji kako bi DS9 došao do punog izražaja. U NVDA meni &gt; Opcije &gt; Podešavanja &gt; Govor:</p>
+<ul>
+<li>na listi rečnika znakova uključite eSpeak DS9,</li>
+<li>isključite CLDR rečnik,</li>
+<li>isključite Unicode normalizaciju.</li>
+</ul>
+<p>Na istom mestu je i polje za potvrdu Prepoznavanje jezika iz slova (ß, ü, druga pisma): kad je uključeno, reči sa ß ili ü i tekst na drugom pismu čita glas tog jezika; kad je isključeno, ta slova se čitaju približno srpski, a drugo pismo se najavljuje.</p>
+
+<h2>Na kraju…</h2>
+<p>Nadamo se da ćete uživati u novoj verziji dobrog, pouzdanog i veoma brzog sintetizatora govora. Popravljeno je sve što je primećeno da ne valja kroz desetak godina intenzivnog korišćenja. Dodati su i neki sitni alati koji bi korisnicima mogli da olakšaju život i, sve u svemu, želimo vam još mnogo godina s Espeakom DS9.</p>
+</body>
+</html>

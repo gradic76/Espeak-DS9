@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<title>eSpeak DS9: mitä uutta</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:46em;margin:1em auto;padding:0 1em;line-height:1.5}</style>
+</head>
+<body>
+<h1>Mitä uutta?</h1>
+<h2>v2.0.0, ensimmäinen DS9-versio</h2>
+
+<h3>Korjaukset</h3>
+<ul>
+<li>Tuhaterottimella varustetut luvut (150.000,23 tai 1 234 567) luetaan yhtenä lukuna.</li>
+<li>Yläindeksinumerot (² ³ ¹) luetaan jälleen; MS Windows -ympäristössä alkuperäinen moottori ohitti ne.</li>
+<li>Kun välimerkit luetaan, sulkeet ja lainausmerkit eivät enää kuulosta sanalta "ikoni".</li>
+<li>Alkuperäiset virheet, jotka vaurioittivat sanakirjaa pitkien merkintöjen ja pitkien rivien kohdalla, on korjattu.</li>
+<li>Kroatiankielisessä äänessä (jota käytetään myös serbian ja bosnian kielillä): murtoluvuilla, matemaattisilla merkeillä, asteilla, ylä- ja alaindekseillä, roomalaisilla numeroilla (nämä luetaan nyt kokonaisina), symboleilla, valuutoilla ja erikoismerkillä varustetuilla yksiköillä on oikeat nimet, ja niiden kieliopilliset muodot seuraavat lukua.</li>
+</ul>
+
+<h3>Uutta</h3>
+<ul>
+<li>Emojit ja muut Unicode-symbolit luetaan niiden nimillä 61 kielellä, mukaan lukien ihonvärit, liput ja yhdistetyt emojit. Samojen emojien sarja lasketaan: "3 ilonkyynelkasvoa".</li>
+<li>Koristekirjaimet (matemaattiset, täysleveät, ympyröidyt) luetaan tavallisina kirjaimina. Unicoden yksityiskäyttöalueen merkit luetaan sanana "ikoni".</li>
+<li>eSpeak DS9 sisältää nyt yli 100 sisäänrakennettua muunnelmaa.</li>
+<li>Ääni toimii 32-bittisissä ja 64-bittisissä ohjelmissa. Sillä on oma nimi, joten se voidaan asentaa vanhan eSpeak-ohjelman rinnalle.</li>
+<li>Asetusohjelma on suunniteltu ja sisäänrakennettu (vain SAPI 5).</li>
+<li>Oletusnopeuden, -korkeuden ja -äänenvoimakkuuden asettaminen sekä automaattinen kielen vaihto.</li>
+<li>Muunnelmien muokkain on suunniteltu ja lisätty. Voit nyt luoda omia muunnelmia 45 parametrilla ja reaaliaikaisella esikatselulla (vain SAPI 5).</li>
+<li>Perustason tekstistä puheeksi -muunnin on sisäänrakennettu. txt-, docx-, odt-, rtf-, html- ja epub-tiedostot voidaan muuntaa wav- tai mp3-muotoon. Tuloste on yksi tiedosto, jossa on säädöt äänelle, nopeudelle, korkeudelle ja äänenvoimakkuudelle (vain SAPI 5).</li>
+<li>Viimeisenä, muttei vähäisimpänä: itsenäinen NVDA-lisäosa.</li>
+</ul>
+</body>
+</html>

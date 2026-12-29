@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>eSpeak DS9: nápověda</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:46em;margin:1em auto;padding:0 1em;line-height:1.5}</style>
+</head>
+<body>
+<h1>Espeak DS9 od Nemoguća vizija: nápověda</h1>
+<p>Vítejte v Espeak DS9 od Nemoguća vizija!</p>
+
+<h2>Pár slov na úvod</h2>
+<p>Espeak DS9 vychází z hlasového syntetizátoru Espeak, který Jonathan Duddington vyvinul v roce 2007 ze svého staršího projektu Speak. V této podobě byl vyvíjen až do roku 2015 a verze 1.48.15.</p>
+<p>Souběžně s tím začal Reece H. Dunn svůj vlastní projekt na GitHub a v roce 2016 vydal verzi 1.49.0 pod názvem Espeak NG (next generation).</p>
+<p>Espeak NG byl donedávna vyvíjen jako mezinárodní projekt s mnoha autory a poslední verze, 1.52.0, byla vydána v prosinci 2024. Dlouho však neměl žádnou podporu Speech API pro MS Windows.</p>
+<p>Zde přicházíme na řadu my s novou variantou Espeak, kterou jsme pojmenovali Espeak DS9. Fanoušci Star Trek pochopí, o co jde; všichni ostatní se mohou zeptat.</p>
+<p>Velké díky Jonathanu Duddingtonovi, ať už je kdekoli, za počáteční vývoj a první verze, a díky komunitě NG za pokračování v údržbě. Naši variantu jsme založili na Jonathanově verzi, protože NG se příliš nezlepšil, zejména ne pro MS Windows. Tak jsme si vyhrnuli digitální rukávy a zde je nový Espeak DS9 v2.0.0, který podporuje SAPI 5 a je také doplňkem pro NVDA.</p>
+
+<h2>Systémové požadavky</h2>
+<ul>
+<li>Windows 10 nebo 11, 64-bit</li>
+<li>JAWS for Windows (testováno s verzí 2025)</li>
+<li>NVDA 2024.4 nebo novější</li>
+<li>přibližně 20 MB místa na disku</li>
+<li>práva správce pro instalaci</li>
+</ul>
+
+<h2>Instalace</h2>
+<p>Instalace je běžného typu; nemusíte být jaderný fyzik, abyste ji dokončili, ale pár detailů si zaslouží pozornost. V kroku, kde vybíráte součásti, se vám nabízí:</p>
+<ul>
+<li>SAPI 5: Espeak DS9 jako hlas pro Microsoft Speech API 5,</li>
+<li>DS9 settings: program pro nastavení hlasu SAPI 5; nelze jej nainstalovat samostatně,</li>
+<li>NVDA add-on: doplněk pro NVDA, nezávislý na SAPI 5.</li>
+</ul>
+<p>Jakmile vyberete součásti, které chcete, stačí pár stisknutí Další a Dokončit a Espeak DS9 je ve vašem počítači.</p>
+
+<h2>První spuštění</h2>
+<p>Spusťte Espeak DS9 z nabídky Start, nebo z plochy, pokud jste zvolili ikonu. Otevře se okno se třemi kartami: Nastavení, Editor variant a Převodník.</p>
+
+<h3>Nastavení</h3>
+<p>Zde vybíráte jazyky a varianty hlasu. Ve stromovém zobrazení jazyků jsou jazyky seskupeny podle kontinentů, aby se snáze hledaly. Jakmile najdete požadovaný jazyk, vyberte variantu hlasu v rozevíracím seznamu.</p>
+<p>Dalším krokem je tlačítko Přidat. Pokud chcete více jazyků, nebo stejný jazyk s několika variantami, volbu a Přidat opakujte. Hlasy a varianty, které jste vybrali, se objeví v samostatném seznamu v okně, kde je můžete také vybrat a Odebrat.</p>
+<p>Kromě jazyků můžete nastavit počáteční Rychlost (procenta), Výška hlasu a Hlasitost (procenta), se kterými je Espeak DS9 registrován v systému. Můžete si také vybrat, zda se cizí slova nebo celé části textu v jiných jazycích čtou ve svém vlastním jazyce, nebo ne.</p>
+<p>Když je vše nastaveno tak, jak chcete, potvrďte tlačítkem OK a hlasy jsou připraveny pro jakýkoli program, který podporuje SAPI 5. Hlasy jsou registrovány po stisknutí OK nebo Použít. Windows vás může požádat o oprávnění správce, podle toho, jak je nastaven.</p>
+
+<h3>Editor variant</h3>
+<p>Na této kartě můžete vytvářet a upravovat své vlastní varianty hlasu. Můžete otevřít jednu z existujících variant a upravit ji, nebo si vytvořit vlastní od nuly.</p>
+<p>Najdete zde seznam 45 parametrů, každý nastavený pomocí číselníku. Jakmile změníte hodnotu, automaticky uslyšíte, jak hlas čte text se změnou. Do pole pro text můžete napsat nebo vložit vlastní text, případně otevřít textový soubor (txt) z nabídky.</p>
+<p>K dispozici je tlačítko pro spuštění čtení a zaškrtávací políčko Bypass (původní varianta), abyste slyšeli rozdíl mezi stavem před a po. Když je vše nastaveno podle vašich představ, můžete svou novou variantu hlasu uložit a vybrat ji spolu s jazykem na kartě Nastavení. Ukázkový text si můžete poslechnout také stisknutím klávesy Enter a nabídka obsahuje příkazy pro Nový, Otevřít..., Otevřít text k náhledu a Uložit. V neposlední řadě si na této kartě můžete vybrat zvukové zařízení pro poslech své práce. Platí to i pro Převodník.</p>
+
+<h3>Převodník</h3>
+<p>Tento nástroj je víceméně srozumitelný sám o sobě. Otevřete soubor v jednom z podporovaných formátů (txt, docx, odt, rtf, html, epub), vyberte jazyk a variantu hlasu a nastavte požadovanou Rychlost (procenta), Výška hlasu a Hlasitost (procenta).</p>
+<p>Použijte Přehrát test, abyste slyšeli, jak to zní, a pokud se vám to líbí, stiskněte Spustit... a objeví se obvyklé dialogové okno Uložit jako. Vyberte umístění, zadejte název souboru, zvolte formát, Zvuk WAV nebo Zvuk MP3, a vše potvrďte tlačítkem Uložit.</p>
+<p>Zobrazí se ukazatel průběhu a tlačítko Zastavit, a až bude vše hotovo, Espeak DS9 vám to oznámí.</p>
+<p>PCM wav se ukládá s vlastními parametry jako nekomprimovaný zvuk a mp3 se ukládá jako 64 kbps mono. Žádné další možnosti zde nejsou, jako například rozdělení na menší soubory nebo ohlašování částí; toto je základní nástroj, který převede otevřený dokument na jeden zvukový soubor bez zbytečných složitostí. Pokud potřebujete něco sofistikovanějšího, existují jiné nástroje pro převod textu na řeč.</p>
+
+<h2>JAWS</h2>
+<p>V JAWS si vyberete Espeak DS9 jako jakýkoli jiný hlas SAPI 5: syntetizátor SAPI 5X pro 32-bitový hlas nebo SAPI 5X 64 pro 64-bitový. Doporučujeme 32-bitový hlas, protože u 64-bitových hlasů SAPI JAWS nerespektuje volbu zvukové karty.</p>
+<p>Pokud jste dříve používali starý eSpeak nebo již máte profil hlasu, zkontrolujte v profilu, zda je pro váš jazyk vybrán nový hlas, například "eSpeak DS9 cs + Michael". Profil si pamatuje název hlasu, jinak bude stále mluvit ten starý.</p>
+<p>Ve stejném profilu také zkontrolujte úroveň interpunkce. Lze ji nastavit samostatně pro každý kontext (PC kurzor, JAWS kurzor, zprávy, klávesnice, nabídky a dialogy), takže změna obecné úrovně nefunguje všude.</p>
+
+<h2>Doplněk pro NVDA</h2>
+<p>Název doplňku pro NVDA říká, k čemu slouží. Instaluje se obvyklým způsobem a najdete jej v Obchodě s doplňky mezi nainstalovanými doplňky. Aby DS9 ukázal, co umí, nastavte ve své konfiguraci NVDA tři drobnosti. V nabídce NVDA &gt; Předvolby &gt; Nastavení &gt; Řeč:</p>
+<ul>
+<li>v seznamu slovníků symbolů zapněte eSpeak DS9, pokud je nabízen pro váš jazyk,</li>
+<li>vypněte slovník CLDR,</li>
+<li>vypněte normalizaci Unicode.</li>
+</ul>
+<p>Na stejném místě je zaškrtávací políčko Detekovat jazyk z písmen (ß, ü, jiná písma): když je zapnuté, slova s ß nebo ü a text v jiném písmu jsou čteny hlasem daného jazyka; když je vypnuté, tato písmena jsou čtena přibližně v jazyce hlasu a jiné písmo je oznámeno.</p>
+
+<h2>Na závěr…</h2>
+<p>Doufáme, že si užijete novou verzi dobrého, spolehlivého a velmi rychlého hlasového syntetizátoru. Vše, co bylo během zhruba deseti let intenzivního používání shledáno jako chybné, bylo opraveno. Bylo přidáno několik malých nástrojů, které by mohly uživatelům usnadnit život, a celkově vám přejeme mnoho dalších let s Espeak DS9.</p>
+</body>
+</html>

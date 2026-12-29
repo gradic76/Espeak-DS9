@@ -76,6 +76,8 @@ rem NVDA Controller Client (LGPL 2.1, licence alongside): the end of a conversio
 if /i "%ARCH%"=="x64" copy /y "%ROOT%\ds9\settings\lib\nvdaControllerClient*" "%OUT%\dist" >nul || exit /b 1
 rem Interface languages (Croatian is in the code)
 if /i "%ARCH%"=="x64" xcopy /i /q /y "%ROOT%\ds9\settings\jezici\*.lang" "%OUT%\dist\jezici\" >nul || exit /b 1
+rem Help and What's New (HTML, one file per language)
+if /i "%ARCH%"=="x64" xcopy /i /q /y "%ROOT%\ds9\help\*.html" "%OUT%\dist\help\" >nul || exit /b 1
 mkdir "%OUT%\tests" || exit /b 1
 copy /y "%OUT%\sapi\marktest.exe" "%OUT%\tests" >nul || exit /b 1
 copy /y "%OUT%\sapi\espeak_sapi_trace.dll" "%OUT%\tests" >nul || exit /b 1

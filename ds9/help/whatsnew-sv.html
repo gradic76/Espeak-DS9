@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>eSpeak DS9: Nyheter</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:46em;margin:1em auto;padding:0 1em;line-height:1.5}</style>
+</head>
+<body>
+<h1>Nyheter</h1>
+<h2>v2.0.0, den första versionen av DS9</h2>
+
+<h3>Rättelser</h3>
+<ul>
+<li>Tal med tusentalsavgränsare (150.000,23 eller 1 234 567) läses som ett tal.</li>
+<li>Upphöjda siffror (² ³ ¹) läses igen; i Windows hoppade den ursprungliga motorn över dem.</li>
+<li>När skiljetecken läses upp låter inte längre klamrar och citattecken som "ikon".</li>
+<li>Ursprungliga buggar som skadade ordboken vid långa poster och långa rader har åtgärdats.</li>
+<li>I den kroatiska rösten (som även används för serbiska och bosniska): bråktal, matematiska tecken, grader, upphöjda och nedsänkta tecken, romerska siffror (stavas nu ut), symboler, valutor och enheter med ett särskilt tecken har korrekta namn, med grammatiska former som följer talet.</li>
+</ul>
+
+<h3>Nytt</h3>
+<ul>
+<li>Emoji och andra Unicode-symboler läses upp med sina namn på 61 språk, inklusive hudtoner, flaggor och kombinerade emoji. En serie av samma emoji räknas: "3 ansikte med glädjetårar".</li>
+<li>Dekorativa bokstäver (matematiska, fullbredd, inringade) läses som vanliga bokstäver. Tecken från Unicodes område för privat bruk läses som "ikon".</li>
+<li>eSpeak DS9 levereras nu med över 100 inbyggda varianter.</li>
+<li>Rösten fungerar i 32-bitars och 64-bitars program. Den har ett eget namn, så den kan installeras bredvid det gamla eSpeak.</li>
+<li>Ett inställningsprogram har designats och byggts in (endast SAPI 5).</li>
+<li>Inställning av standardhastighet, tonhöjd och volym, samt automatiskt språkbyte.</li>
+<li>En variantredigerare har designats och lagts till. Du kan nu skapa egna varianter med 45 parametrar och en förhandsgranskning i realtid (endast SAPI 5).</li>
+<li>En grundläggande text-till-tal-konverterare har byggts in. Filer i txt, docx, odt, rtf, html och epub kan konverteras till wav eller mp3. Utdata är en fil, med kontroller för röst, hastighet, tonhöjd och volym (endast SAPI 5).</li>
+<li>Sist men inte minst, ett fristående NVDA-tillägg.</li>
+</ul>
+</body>
+</html>

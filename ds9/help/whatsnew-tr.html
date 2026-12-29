@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>eSpeak DS9: Yenilikler</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:46em;margin:1em auto;padding:0 1em;line-height:1.5}</style>
+</head>
+<body>
+<h1>Yenilikler</h1>
+<h2>v2.0.0, DS9'un ilk sürümü</h2>
+
+<h3>Düzeltmeler</h3>
+<ul>
+<li>Binlik ayırıcısı olan sayılar (150.000,23 veya 1 234 567) tek bir sayı olarak okunur.</li>
+<li>Üst simge rakamlar (² ³ ¹) tekrar okunuyor; MS Windows üzerinde orijinal motor bunları atlıyordu.</li>
+<li>Noktalama işaretleri seslendirildiğinde, parantezler ve tırnak işaretleri artık "simge" gibi duyulmuyor.</li>
+<li>Uzun girdiler ve uzun satırlarla sözlüğe zarar veren orijinal hatalar giderildi.</li>
+<li>Hırvatça seste (Sırpça ve Boşnakça için de kullanılır): kesirler, matematiksel işaretler, dereceler, üst ve alt simgeler, Romen rakamları (artık harf harf okunuyor), semboller, para birimleri ve özel işareti olan birimler, sayıya göre değişen dilbilgisel biçimlerle birlikte uygun isimlere sahip.</li>
+</ul>
+
+<h3>Yeni</h3>
+<ul>
+<li>Emoji ve diğer Unicode sembolleri, cilt tonları, bayraklar ve birleşik emojiler dahil olmak üzere 61 dilde isimleriyle seslendiriliyor. Aynı emojiden art arda gelenler sayılıyor: "3 sevinç gözyaşları döken yüz".</li>
+<li>Dekoratif harfler (matematiksel, tam genişlikli, daire içine alınmış) normal harfler gibi okunuyor. Unicode özel kullanım alanındaki karakterler "simge" olarak okunuyor.</li>
+<li>eSpeak DS9 artık 100'den fazla yerleşik varyantla geliyor.</li>
+<li>Ses, 32-bit ve 64-bit programlarda çalışıyor. Kendi ismine sahip, bu yüzden eski eSpeak'in yanına kurulabiliyor.</li>
+<li>Bir ayarlar programı tasarlandı ve içine yerleştirildi (yalnızca SAPI 5).</li>
+<li>Varsayılan hız, ton ve ses seviyesi ayarı ile otomatik dil değiştirme özelliği eklendi.</li>
+<li>Bir varyant düzenleyici tasarlandı ve eklendi. Artık 45 parametre ve canlı önizleme ile kendi varyantlarınızı oluşturabilirsiniz (yalnızca SAPI 5).</li>
+<li>Temel bir metin okuma dönüştürücüsü eklendi. txt, docx, odt, rtf, html ve epub dosyaları wav veya mp3 formatına dönüştürülebiliyor. Çıktı tek bir dosyadır ve ses, hız, ton ve ses seviyesi için kontrollere sahiptir (yalnızca SAPI 5).</li>
+<li>Son olarak, bağımsız bir NVDA eklentisi.</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<title>eSpeak DS9: abi</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:46em;margin:1em auto;padding:0 1em;line-height:1.5}</style>
+</head>
+<body>
+<h1>Espeak DS9, autor Nemoguća vizija: abi</h1>
+<p>Tere tulemast kasutama Espeak DS9, mille autor on Nemoguća vizija!</p>
+
+<h2>Mõni sõna enne alustamist</h2>
+<p>Espeak DS9 põhineb kõnesüntesaatoril Espeak, mille Jonathan Duddington arendas 2007. aastal välja oma varasemast projektist Speak. Selles vormis arendati seda kuni 2015. aastani ja versioonini 1.48.15.</p>
+<p>Paralleelselt alustas Reece H. Dunn GitHubis oma projekti ja andis 2016. aastal välja versiooni 1.49.0 nimega Espeak NG (next generation).</p>
+<p>Espeak NG-d arendati kuni viimase ajani rahvusvahelise projektina, milles osales palju autoreid, ning viimane versioon 1.52.0 anti välja 2024. aasta detsembris. Sellel on aga juba ammu puudunud Speech API tugi MS Windowsi jaoks.</p>
+<p>Siinkohal astume meie mängu uue Espeaki variandiga, mille oleme nimetanud Espeak DS9. Star Treki fännid saavad vihjest aru; kõik teised võivad julgelt küsida.</p>
+<p>Suur tänu Jonathan Duddingtonile, kus iganes ta ka poleks, esialgse arenduse ja esimeste versioonide eest ning tänu NG kogukonnale selle hooldamise jätkamise eest. Me võtsime oma variandi aluseks Jonathani versiooni, sest NG ei toonud tegelikult palju täiustusi, eriti MS Windowsi jaoks. Niisiis käärisime oma digitaalsed käised üles ja siin on uus Espeak DS9 v2.0.0, mis toetab SAPI 5 ja on ühtlasi NVDA lisandmoodul.</p>
+
+<h2>Süsteeminõuded</h2>
+<ul>
+<li>Windows 10 või 11, 64-bitine</li>
+<li>JAWS for Windows (testitud versiooniga 2025)</li>
+<li>NVDA 2024.4 või uuem</li>
+<li>umbes 20 MB kettaruumi</li>
+<li>administraatori õigused installimiseks</li>
+</ul>
+
+<h2>Installimine</h2>
+<p>Installimine on tavapärane; selle lõpetamiseks ei pea olema tuumafüüsik, kuid mõned üksikasjad väärivad tähelepanu. Komponentide valimise etapis pakutakse teile:</p>
+<ul>
+<li>SAPI 5: Espeak DS9 kui Microsoft Speech API 5 hääl,</li>
+<li>DS9 seaded: SAPI 5 hääle seadistusprogramm; seda ei saa eraldi installida,</li>
+<li>NVDA lisandmoodul: NVDA lisandmoodul, mis on SAPI 5-st sõltumatu.</li>
+</ul>
+<p>Kui olete soovitud komponendid valinud, piisab mõnest vajutusest nupule Järgmine ja Lõpeta ning Espeak DS9 on teie arvutis.</p>
+
+<h2>Esimene käivitamine</h2>
+<p>Käivitage Espeak DS9 Start-menüüst või töölaualt, kui valisite ikooni. Avaneb aken kolme vahelehega: Seaded, Variandi redaktor ja Teisendaja.</p>
+
+<h3>Seaded</h3>
+<p>Siin valite keeled ja hääle variandid. Keelepuus on keeled rühmitatud mandrite kaupa, et neid oleks lihtsam leida. Kui olete soovitud keele leidnud, valige ripploendist hääle variant.</p>
+<p>Järgmine samm on nupp Lisa. Kui soovite rohkem keeli või sama keelt mitme variandiga, korrake valikut ja vajutage Lisa. Teie valitud hääled ja variandid ilmuvad akna eraldi loendisse, kus saate neid ka valida ja eemaldada.</p>
+<p>Lisaks keeltele saate määrata algse kiiruse, helikõrguse ja valjuse, millega Espeak DS9 süsteemis registreeritakse. Samuti saate valida, kas võõrkeelseid sõnu või terveid võõrkeelseid tekstiosi loetakse nende oma keeles või mitte.</p>
+<p>Kui kõik on soovikohaselt seadistatud, kinnitage nupuga OK ja hääled on valmis kasutamiseks igas programmis, mis toetab SAPI 5. Hääled registreeritakse, kui vajutate OK või Rakenda. Windows võib küsida administraatori luba, olenevalt sellest, kuidas see on seadistatud.</p>
+
+<h3>Variandi redaktor</h3>
+<p>Sellel vahelehel saate luua ja muuta oma hääle variante. Saate avada ühe olemasolevatest variantidest ja seda kohandada või luua täiesti uue.</p>
+<p>Leiate loendi 45 parameetrist, millest igaüht saab määrata oma kerimiskastiga. Väärtuse muutmisel kuulete automaatselt, kuidas hääl teksti muudatusega loeb. Saate sisestada või kleepida oma teksti vastavale väljale või avada menüüst tekstifaili (txt).</p>
+<p>Lugemise alustamiseks on nupp ja märkeruut Bypass, et saaksite kuulda erinevust enne ja pärast. Kui kõik on teie maitse järgi seadistatud, saate oma uue hääle variandi salvestada ja valida selle Seadete vahelehel koos keelega. Samuti saate näidisteksti kuulata vajutades Enter ning menüüs on käsud uue variandi jaoks, olemasoleva avamiseks, näidisteksti avamiseks ja salvestamiseks. Viimaks, kuid mitte vähem tähtsana, saate sellel vahelehel valida heliväljundi oma töö kuulamiseks. See kehtib ka Teisendaja kohta.</p>
+
+<h3>Teisendaja</h3>
+<p>See on üsna iseenesestmõistetav. Avate faili ühes toetatud vormingus (txt, docx, odt, rtf, html, epub), valite keele ja hääle variandi ning määrate soovitud kiiruse, helikõrguse ja valjuse.</p>
+<p>Kasutage nuppu Esita test, et kuulda, kuidas see kõlab, ja kui see teile meeldib, vajutage Alusta... ning ilmub tavapärane salvestamise dialoog. Valige asukoht, sisestage faili nimi, valige vorming (wav või mp3) ja kinnitage kõik nupuga Salvesta.</p>
+<p>Ilmub edenemisriba ja nupp peatamiseks ning kui kõik on valmis, annab Espeak DS9 sellest teada.</p>
+<p>PCM wav salvestatakse oma parameetritega tihendamata helina ja mp3 salvestatakse 64 kbps mono vormingus. Siin pole rohkem valikuid, nagu väiksemateks failideks jagamine või osade teavitamine; see on põhiline tööriist, mis muudab avatud dokumendi üheks helifailiks ilma suurema vaevata. Kui vajate midagi keerukamat, on teksti kõneks muutmiseks ka muid tööriistu.</p>
+
+<h2>JAWS</h2>
+<p>JAWS-is valite Espeak DS9 nagu iga teise SAPI 5 hääle: süntesaator SAPI 5X 32-bitise hääle jaoks või SAPI 5X 64 64-bitise jaoks. Soovitame 32-bitist häält, sest 64-bitiste SAPI häältega ei arvesta JAWS helikaardi valikut.</p>
+<p>Kui kasutasite varem vana eSpeaki või teil on juba hääleprofiil, kontrollige profiilist, et uus hääl oleks teie keele jaoks valitud, näiteks "eSpeak DS9 et + Michael". Profiil jätab hääle nime meelde ja vastasel juhul jätkab vana hääl lugemist.</p>
+<p>Samas profiilis kontrollige ka kirjavahemärkide taset. Seda saab määrata iga konteksti jaoks eraldi (PC-kursor, JAWS-kursor, teated, klaviatuur, menüüd ja dialoogid), seega üldise taseme muutmine ei pruugi igal pool toimida.</p>
+
+<h2>NVDA lisandmoodul</h2>
+<p>NVDA lisandmooduli nimi ütleb, milleks see on mõeldud. See installitakse tavapärasel viisil ja leiate selle lisandmoodulite poest installitud lisandmoodulite hulgast. Et DS9 näitaks, mida ta suudab, määrake oma NVDA konfiguratsioonis kolm väikest asja. NVDA menüüs &gt; Eelistused &gt; Seaded &gt; Kõne:</p>
+<ul>
+<li>sümbolite sõnastike loendis lülitage sisse eSpeak DS9, kui seda teie keele jaoks pakutakse,</li>
+<li>lülitage välja CLDR-sõnastik,</li>
+<li>lülitage välja Unicode'i normaliseerimine.</li>
+</ul>
+<p>Samas kohas on märkeruut "Tuvasta keel tähtede järgi (ß, ü, muud kirjad)": kui see on sisse lülitatud, loetakse ß või ü tähti sisaldavaid sõnu ja teises kirjas teksti vastava keele häälega; kui see on välja lülitatud, loetakse neid tähti ligikaudu hääle oma keeles ja teist kirja teavitatakse.</p>
+
+<h2>Lõpetuseks…</h2>
+<p>Loodame, et naudite uut versiooni heast, usaldusväärsest ja väga kiirest kõnesüntesaatorist. Kõik, mis on umbes kümne aasta jooksul intensiivsel kasutamisel valesti märgatud, on parandatud. Lisatud on mõned väikesed tööriistad, mis võivad kasutajate elu lihtsamaks teha, ja kokkuvõttes soovime teile veel palju aastaid koos Espeak DS9-ga.</p>
+</body>
+</html>

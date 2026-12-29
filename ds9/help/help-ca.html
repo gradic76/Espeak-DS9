@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<title>eSpeak DS9: ajuda</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:46em;margin:1em auto;padding:0 1em;line-height:1.5}</style>
+</head>
+<body>
+<h1>Espeak DS9 de Nemoguća vizija: ajuda</h1>
+<p>Benvinguts a Espeak DS9 de Nemoguća vizija!</p>
+
+<h2>Unes paraules abans de començar</h2>
+<p>Espeak DS9 es basa en el sintetitzador de veu Espeak, que Jonathan Duddington va desenvolupar el 2007 a partir del seu projecte anterior Speak. En aquesta forma es va desenvolupar fins al 2015 i la versió 1.48.15.</p>
+<p>En paral·lel, Reece H. Dunn va començar el seu propi projecte a GitHub i el 2016 va publicar la versió 1.49.0 sota el nom Espeak NG (next generation).</p>
+<p>Espeak NG es va desenvolupar fins fa poc com un projecte internacional amb molts autors, i l'última versió, 1.52.0, es va publicar el desembre de 2024. Tanmateix, fa molt de temps que no té suport per a Speech API a MS Windows.</p>
+<p>Aquí és on entrem nosaltres, amb una nova variant d'Espeak que hem anomenat Espeak DS9. Els fans de Star Trek entendran la referència; tothom és benvingut a preguntar.</p>
+<p>Moltes gràcies a Jonathan Duddington, sigui on sigui, pel desenvolupament inicial i les primeres versions, i gràcies a la comunitat NG per continuar amb el seu manteniment. Hem basat la nostra variant en la versió de Jonathan perquè NG no va millorar gaire, especialment per a MS Windows. Així que ens hem arromangat, i aquí teniu el nou Espeak DS9 v2.0.0, que admet SAPI 5 i també és un complement per a NVDA.</p>
+
+<h2>Requisits del sistema</h2>
+<ul>
+<li>Windows 10 o 11, 64 bits</li>
+<li>JAWS for Windows (provat amb la versió 2025)</li>
+<li>NVDA 2024.4 o posterior</li>
+<li>uns 20 MB d'espai al disc</li>
+<li>drets d'administrador per a la instal·lació</li>
+</ul>
+
+<h2>Instal·lació</h2>
+<p>La instal·lació és l'habitual; no cal ser físic nuclear per acabar-la, però alguns detalls mereixen atenció. En el pas on trieu els components, se us ofereix:</p>
+<ul>
+<li>SAPI 5: Espeak DS9 com a veu de Microsoft Speech API 5,</li>
+<li>Configuració d'eSpeak DS9: el programa de configuració per a la veu SAPI 5; no es pot instal·lar per si sol,</li>
+<li>Complement per a NVDA: el complement per a NVDA, independent de SAPI 5.</li>
+</ul>
+<p>Un cop hàgiu triat els components que voleu, uns quants clics a Següent i Finalitza i Espeak DS9 serà al vostre ordinador.</p>
+
+<h2>Primer inici</h2>
+<p>Inicieu Espeak DS9 des del menú d'inici, o des de l'escriptori si heu triat la icona. S'obre una finestra amb tres pestanyes: Configuració, Editor de variants i Convertidor.</p>
+
+<h3>Configuració</h3>
+<p>Aquí trieu les llengües i les variants de veu. A la vista d'arbre de les llengües, aquestes estan agrupades per continent per fer-les més fàcils de trobar. Quan hàgiu trobat la llengua que voleu, trieu la variant de veu a la llista desplegable.</p>
+<p>El següent pas és el botó Afegeix. Si voleu més llengües, o la mateixa llengua amb diverses variants, repetiu l'elecció i Afegeix. Les veus i variants que heu triat apareixen en una llista separada a la finestra, on també podeu seleccionar-les i suprimir-les.</p>
+<p>A més de les llengües, podeu establir la velocitat, el to i el volum inicials amb què Espeak DS9 es registra al sistema. També podeu triar si les paraules estrangeres, o parts senceres d'un text en altres llengües, es llegeixen en la seva pròpia llengua o no.</p>
+<p>Quan tot estigui configurat com voleu, confirmeu amb D'acord i les veus estaran a punt per a qualsevol programa que admeti SAPI 5. Les veus es registren quan premeu D'acord o Applica. Windows pot demanar-vos permís d'administrador, depenent de com estigui configurat.</p>
+
+<h3>Editor de variants</h3>
+<p>En aquesta pestanya podeu crear i editar les vostres pròpies variants de veu. Podeu obrir una de les variants existents i ajustar-la, o construir la vostra des de zero.</p>
+<p>Trobareu una llista de 45 paràmetres, cadascun configurat amb el seu control de gir. A mesura que canvieu un valor, escolteu automàticament la veu llegint el text amb el canvi. Podeu escriure o enganxar el vostre propi text al camp corresponent, o obrir un fitxer de text (txt) des del menú.</p>
+<p>Hi ha un botó per començar a llegir, i una casella de selecció Bypass perquè pugueu sentir la diferència entre abans i després. Quan tot estigui al vostre gust, podeu desar la vostra nova variant de veu i triar-la amb una llengua a la pestanya Configuració. També podeu escoltar el text de mostra prement Retorn, i el menú té ordres per a una nova variant, obrir-ne una d'existent, obrir un text de mostra i desar. Finalment, en aquesta pestanya podeu triar la sortida de so per escoltar la vostra feina. També s'aplica al Convertidor.</p>
+
+<h3>Convertidor</h3>
+<p>Aquest és més o menys autoexplicatiu. Obriu un fitxer en un dels formats admesos (txt, docx, odt, rtf, html, epub), trieu la llengua i la variant de veu, i establiu la velocitat, el to i el volum que vulgueu.</p>
+<p>Utilitzeu Reprodueix la prova per escoltar com sona i, si us agrada, premeu Inicia i apareixerà el diàleg Desa habitual. Trieu la ubicació, escriviu el nom del fitxer, trieu el format, wav o mp3, i confirmeu-ho tot amb Desa.</p>
+<p>Apareix una barra de progrés i un botó per aturar, i quan tot s'ha acabat, Espeak DS9 us ho comunica.</p>
+<p>El PCM wav es desa amb els seus propis paràmetres com a so sense compressió, i l'mp3 es desa a 64 kbps mono. No hi ha més opcions aquí, com ara dividir en fitxers més petits o anunciar parts; aquesta és una eina bàsica que converteix el document obert en un fitxer de so sense gaire complicacions. Si necessiteu alguna cosa més sofisticada, hi ha altres eines per convertir text a veu.</p>
+
+<h2>JAWS</h2>
+<p>A JAWS trieu Espeak DS9 com qualsevol altra veu SAPI 5: el sintetitzador SAPI 5X per a la veu de 32 bits o SAPI 5X 64 per a la de 64 bits. Recomanem la veu de 32 bits, perquè amb les veus SAPI de 64 bits JAWS no respecta l'elecció de la targeta de so.</p>
+<p>Si abans utilitzàveu l'antic eSpeak, o ja teniu un perfil de veu, comproveu al perfil que la nova veu estigui triada per a la vostra llengua, per exemple "eSpeak DS9 ca + Michael". El perfil recorda el nom de la veu, i si no, l'antiga continua parlant.</p>
+<p>Al mateix perfil, comproveu també el nivell de puntuació. Es pot configurar per separat per a cada context (cursor PC, cursor JAWS, missatges, teclat, menús i diàlegs), així que canviar el nivell general no funciona a tot arreu.</p>
+
+<h2>Complement per a NVDA</h2>
+<p>El nom del complement per a NVDA ja diu per a què serveix. S'instal·la de la manera habitual i el podeu trobar a la botiga de complements sota els complements instal·lats. Perquè DS9 mostri el que pot fer, configureu tres petites coses a la vostra configuració de NVDA. Al menú de NVDA &gt; Preferències &gt; Configuració &gt; Veu:</p>
+<ul>
+<li>a la llista de diccionaris de símbols, activeu eSpeak DS9 si s'ofereix per a la vostra llengua,</li>
+<li>desactiveu el diccionari CLDR,</li>
+<li>desactiveu la normalització Unicode.</li>
+</ul>
+<p>Al mateix lloc hi ha la casella de selecció Detecta la llengua a partir de les lletres (ß, ü, altres escriptures): quan està activada, les paraules amb ß o ü i el text en una altra escriptura són llegits per la veu d'aquella llengua; quan està desactivada, aquestes lletres es llegeixen aproximadament en la llengua pròpia de la veu i s'anuncia una altra escriptura.</p>
+
+<h2>Finalment…</h2>
+<p>Esperem que gaudiu de la nova versió d'un sintetitzador de veu bo, fiable i molt ràpid. Tot el que es va notar que estava malament durant uns deu anys d'ús intensiu s'ha corregit. S'han afegit algunes petites eines que podrien facilitar la vida dels usuaris i, en definitiva, us desitgem molts més anys amb Espeak DS9.</p>
+</body>
+</html>

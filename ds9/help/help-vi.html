@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>eSpeak DS9: trợ giúp</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:46em;margin:1em auto;padding:0 1em;line-height:1.5}</style>
+</head>
+<body>
+<h1>Espeak DS9 của Nemoguća vizija: trợ giúp</h1>
+<p>Chào mừng bạn đến với Espeak DS9 của Nemoguća vizija!</p>
+
+<h2>Một vài lời trước khi chúng ta bắt đầu</h2>
+<p>Espeak DS9 dựa trên bộ tổng hợp giọng nói Espeak, được Jonathan Duddington phát triển vào năm 2007 từ dự án cũ hơn của ông là Speak. Ở dạng đó, nó được phát triển cho đến năm 2015 và phiên bản 1.48.15.</p>
+<p>Song song đó, Reece H. Dunn đã bắt đầu dự án riêng của mình trên GitHub và vào năm 2016 đã phát hành phiên bản 1.49.0 dưới tên Espeak NG (thế hệ tiếp theo).</p>
+<p>Espeak NG đã được phát triển cho đến gần đây như một dự án quốc tế với nhiều tác giả, và phiên bản cuối cùng, 1.52.0, đã được phát hành vào tháng 12 năm 2024. Tuy nhiên, nó đã không còn hỗ trợ Speech API cho MS Windows từ lâu.</p>
+<p>Đây là lúc chúng tôi tham gia, với một biến thể mới của Espeak mà chúng tôi đã đặt tên là Espeak DS9. Người hâm mộ Star Trek sẽ hiểu tài liệu tham khảo này; những người khác nếu muốn có thể hỏi.</p>
+<p>Xin gửi lời cảm ơn chân thành đến Jonathan Duddington, dù ông ấy đang ở đâu, vì sự phát triển ban đầu và những phiên bản đầu tiên, và cảm ơn cộng đồng NG vì đã tiếp tục duy trì nó. Chúng tôi đã dựa trên phiên bản của Jonathan cho biến thể của mình vì NG không thực sự cải thiện nhiều, đặc biệt là đối với MS Windows. Vì vậy, chúng tôi đã bắt tay vào làm việc, và đây là Espeak DS9 v2.0.0 mới, hỗ trợ SAPI 5 và cũng là một add-on cho NVDA.</p>
+
+<h2>Yêu cầu hệ thống</h2>
+<ul>
+<li>Windows 10 hoặc 11, 64-bit</li>
+<li>JAWS for Windows (đã thử nghiệm với phiên bản 2025)</li>
+<li>NVDA 2024.4 trở lên</li>
+<li>khoảng 20 MB dung lượng đĩa</li>
+<li>quyền quản trị viên để cài đặt</li>
+</ul>
+
+<h2>Cài đặt</h2>
+<p>Việc cài đặt diễn ra như bình thường; bạn không cần phải là một nhà vật lý hạt nhân để hoàn thành nó, nhưng một vài chi tiết cần được chú ý. Trong bước chọn thành phần, bạn được cung cấp:</p>
+<ul>
+<li>SAPI 5: Espeak DS9 dưới dạng giọng nói Microsoft Speech API 5,</li>
+<li>Cài đặt: chương trình cài đặt cho giọng nói SAPI 5; nó không thể được cài đặt độc lập,</li>
+<li>Add-on cho NVDA: add-on cho NVDA, độc lập với SAPI 5.</li>
+</ul>
+<p>Khi bạn đã chọn các thành phần mình muốn, chỉ cần nhấn Next và Finish vài lần là Espeak DS9 đã có trên máy tính của bạn.</p>
+
+<h2>Khởi động lần đầu</h2>
+<p>Khởi động Espeak DS9 từ menu Start, hoặc từ màn hình nền nếu bạn đã chọn biểu tượng. Một cửa sổ sẽ mở ra với ba tab: Cài đặt, Trình chỉnh sửa biến thể và Bộ chuyển đổi.</p>
+
+<h3>Cài đặt</h3>
+<p>Tại đây bạn chọn ngôn ngữ và biến thể giọng nói. Trong chế độ xem cây của các ngôn ngữ, các ngôn ngữ được nhóm theo châu lục để dễ tìm kiếm hơn. Khi bạn đã tìm thấy ngôn ngữ mình muốn, hãy chọn biến thể giọng nói trong danh sách thả xuống.</p>
+<p>Bước tiếp theo là nút Thêm. Nếu bạn muốn thêm ngôn ngữ, hoặc cùng một ngôn ngữ với nhiều biến thể, hãy lặp lại việc chọn và Thêm. Các giọng nói và biến thể bạn đã chọn sẽ xuất hiện trong một danh sách riêng trong cửa sổ, nơi bạn cũng có thể chọn và Gỡ bỏ chúng.</p>
+<p>Ngoài các ngôn ngữ, bạn có thể đặt tốc độ, cao độ và âm lượng ban đầu mà Espeak DS9 được đăng ký trong hệ thống. Bạn cũng có thể chọn xem các từ nước ngoài, hoặc toàn bộ các phần văn bản bằng ngôn ngữ khác, có được đọc bằng ngôn ngữ của chính chúng hay không.</p>
+<p>Khi mọi thứ đã được thiết lập theo ý muốn, hãy xác nhận bằng OK và các giọng nói đã sẵn sàng cho bất kỳ chương trình nào hỗ trợ SAPI 5. Các giọng nói được đăng ký khi bạn nhấn OK hoặc Áp dụng. Windows có thể yêu cầu bạn cấp quyền quản trị viên, tùy thuộc vào cách thiết lập của nó.</p>
+
+<h3>Trình chỉnh sửa biến thể</h3>
+<p>Trên tab này, bạn có thể tạo và chỉnh sửa các biến thể giọng nói của riêng mình. Bạn có thể mở một trong các biến thể hiện có và điều chỉnh nó, hoặc tự xây dựng biến thể của riêng mình từ đầu.</p>
+<p>Bạn sẽ tìm thấy danh sách 45 tham số, mỗi tham số được đặt bằng điều khiển xoay của nó. Khi bạn thay đổi giá trị, bạn sẽ tự động nghe thấy giọng nói đọc văn bản với sự thay đổi đó. Bạn có thể nhập hoặc dán văn bản của riêng mình vào trường dành cho nó, hoặc mở một tệp văn bản (txt) từ menu.</p>
+<p>Có một nút để bắt đầu đọc, và một hộp kiểm Bypass để bạn có thể nghe sự khác biệt giữa trước và sau khi thay đổi. Khi mọi thứ đã được thiết lập theo ý thích, bạn có thể lưu biến thể giọng nói mới của mình và chọn nó cùng với ngôn ngữ trên tab Cài đặt. Bạn cũng có thể nghe văn bản mẫu bằng cách nhấn Enter, và menu có các lệnh cho biến thể mới, mở biến thể hiện có, mở văn bản mẫu và lưu. Cuối cùng nhưng không kém phần quan trọng, trên tab này bạn có thể chọn đầu ra âm thanh để nghe công việc của mình. Nó cũng áp dụng cho Bộ chuyển đổi.</p>
+
+<h3>Bộ chuyển đổi</h3>
+<p>Phần này khá dễ hiểu. Bạn mở một tệp ở một trong các định dạng được hỗ trợ (txt, docx, odt, rtf, html, epub), chọn ngôn ngữ và biến thể giọng nói, rồi đặt tốc độ, cao độ và âm lượng bạn muốn.</p>
+<p>Sử dụng Phát thử để nghe âm thanh và, nếu bạn thích, hãy nhấn Bắt đầu và hộp thoại Lưu thông thường sẽ xuất hiện. Chọn vị trí, nhập tên tệp, chọn định dạng, wav hoặc mp3, và xác nhận mọi thứ bằng Lưu.</p>
+<p>Một thanh tiến trình và nút để dừng sẽ xuất hiện, và khi mọi thứ hoàn tất, Espeak DS9 sẽ thông báo cho bạn.</p>
+<p>PCM wav được lưu với các tham số riêng của nó dưới dạng âm thanh không nén, và mp3 được lưu dưới dạng 64 kbps mono. Không có tùy chọn nào khác ở đây, chẳng hạn như chia thành các tệp nhỏ hơn hoặc thông báo các phần; đây là một công cụ cơ bản giúp chuyển đổi tài liệu đã mở thành một tệp âm thanh mà không cần nhiều thao tác phức tạp. Nếu bạn cần thứ gì đó tinh vi hơn, có các công cụ khác để chuyển đổi văn bản thành giọng nói.</p>
+
+<h2>JAWS</h2>
+<p>Trong JAWS, bạn chọn Espeak DS9 giống như bất kỳ giọng nói SAPI 5 nào khác: bộ tổng hợp SAPI 5X cho giọng nói 32-bit hoặc SAPI 5X 64 cho giọng nói 64-bit. Chúng tôi khuyên dùng giọng nói 32-bit, vì với giọng nói SAPI 64-bit, JAWS không tôn trọng lựa chọn card âm thanh.</p>
+<p>Nếu bạn đã sử dụng eSpeak cũ trước đây, hoặc đã có hồ sơ giọng nói, hãy kiểm tra trong hồ sơ xem giọng nói mới đã được chọn cho ngôn ngữ của bạn chưa, ví dụ "eSpeak DS9 vi + Michael". Hồ sơ ghi nhớ tên của giọng nói, nếu không thì giọng nói cũ sẽ tiếp tục đọc.</p>
+<p>Trong cùng hồ sơ đó, hãy kiểm tra mức độ dấu câu. Nó có thể được đặt riêng cho từng ngữ cảnh (con trỏ PC, con trỏ JAWS, tin nhắn, bàn phím, menu và hộp thoại), vì vậy việc thay đổi mức độ chung sẽ không có tác dụng ở mọi nơi.</p>
+
+<h2>Add-on cho NVDA</h2>
+<p>Tên của add-on cho NVDA đã nói lên mục đích của nó. Nó được cài đặt theo cách thông thường và bạn có thể tìm thấy nó trong Cửa hàng Add-on dưới mục các add-on đã cài đặt. Để DS9 thể hiện khả năng của mình, hãy thiết lập ba điều nhỏ trong cấu hình NVDA của bạn. Trong menu NVDA &gt; Tùy chọn &gt; Cài đặt &gt; Giọng nói:</p>
+<ul>
+<li>trong danh sách từ điển ký hiệu, hãy bật eSpeak DS9 nếu nó được cung cấp cho ngôn ngữ của bạn,</li>
+<li>tắt từ điển CLDR,</li>
+<li>tắt chuẩn hóa Unicode.</li>
+</ul>
+<p>Ở cùng vị trí đó có hộp kiểm Phát hiện ngôn ngữ từ các chữ cái (ß, ü, các tập lệnh khác): khi nó được bật, các từ có ß hoặc ü và văn bản bằng tập lệnh khác sẽ được đọc bởi giọng nói của ngôn ngữ đó; khi nó tắt, các chữ cái đó được đọc gần đúng bằng ngôn ngữ của chính giọng nói và một tập lệnh khác sẽ được thông báo.</p>
+
+<h2>Cuối cùng…</h2>
+<p>Chúng tôi hy vọng bạn sẽ thích phiên bản mới của một bộ tổng hợp giọng nói tốt, đáng tin cậy và rất nhanh. Mọi thứ được nhận thấy là không ổn trong khoảng mười năm sử dụng chuyên sâu đã được sửa chữa. Một vài công cụ nhỏ đã được thêm vào để giúp cuộc sống của người dùng dễ dàng hơn và, nhìn chung, chúng tôi chúc bạn có thêm nhiều năm gắn bó với Espeak DS9.</p>
+</body>
+</html>

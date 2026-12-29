@@ -21,6 +21,8 @@ foreach ($f in 'espeak_sapi.dll', 'espeak_ds9.dll', 'eSpeakDS9Settings.exe', 'nv
 }
 Copy-Item -Recurse -LiteralPath (Join-Path $X64 'espeak-data') (Join-Path $src 'espeak-data')
 Copy-Item -Recurse -LiteralPath (Join-Path $X64 'jezici') (Join-Path $src 'jezici')
+# Help: from the repository, so a new text does not need a new engine build
+Copy-Item -Recurse -LiteralPath (Join-Path $root 'ds9\help') (Join-Path $src 'help')
 Copy-Item -LiteralPath (Join-Path $X86 'espeak_sapi.dll') (Join-Path $src 'x86')
 Copy-Item -Path (Join-Path $Addon '*.nvda-addon') (Join-Path $src 'nvda')
 

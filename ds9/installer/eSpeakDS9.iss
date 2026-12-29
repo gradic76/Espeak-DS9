@@ -87,6 +87,7 @@ DescNvda=The add-on for NVDA 2024.4 and later, independent of SAPI 5. At the end
 DescNvdaSettings=In NVDA's speech settings: switches on the eSpeak DS9 symbol dictionary and switches off the CLDR dictionary and Unicode normalization, so that the voice gets symbols as they are written. Applied when NVDA installs the add-on. Needs the NVDA add-on.
 NvdaNotOpened=The NVDA add-on could not be opened. If NVDA is installed, open the add-on file from the program folder: %1
 CreateDesktopIcon=Create a desktop shortcut
+HelpName=eSpeak DS9 help
 
 croatian.TypeFull=Potpuna instalacija
 croatian.TypeCustom=Prilagođena instalacija
@@ -103,6 +104,7 @@ croatian.DescNvda=Dodatak za NVDA 2024.4 i noviji, neovisan o SAPI 5. Na kraju i
 croatian.DescNvdaSettings=U NVDA-ovim postavkama govora uključuje rječnik znakova eSpeak DS9, a isključuje rječnik CLDR i Unicode normalizaciju, da glas dobiva znakove onako kako su napisani. Primjenjuje se kad NVDA instalira dodatak. Traži NVDA dodatak.
 croatian.NvdaNotOpened=Dodatak za NVDA nije se mogao otvoriti. Ako je NVDA instaliran, otvorite datoteku dodatka iz mape programa: %1
 croatian.CreateDesktopIcon=Stvori prečac na radnoj površini
+croatian.HelpName=eSpeak DS9 pomoć
 
 serbian.TypeFull=Potpuna instalacija
 serbian.TypeCustom=Prilagođena instalacija
@@ -118,7 +120,8 @@ serbian.DescJaws=Hrvatski odeljak JAWS-ove datoteke znakova za SAPI glasove, da 
 serbian.DescNvda=Dodatak za NVDA 2024.4 i novije, nezavisan od SAPI 5. Na kraju instalacije otvara se NVDA-ov dijalog za instalaciju dodatka, a NVDA se zatim ponovo pokreće.
 serbian.DescNvdaSettings=U NVDA-ovim podešavanjima govora uključuje rečnik znakova eSpeak DS9, a isključuje rečnik CLDR i Unicode normalizaciju, da glas dobija znakove onako kako su napisani. Primenjuje se kad NVDA instalira dodatak. Zahteva NVDA dodatak.
 serbian.NvdaNotOpened=Dodatak za NVDA nije mogao da se otvori. Ako je NVDA instaliran, otvorite datoteku dodatka iz fascikle programa: %1
-serbian.CreateDesktopIcon=Stvori prečac na radnoj površini
+serbian.CreateDesktopIcon=Napravi prečicu na radnoj površini
+serbian.HelpName=eSpeak DS9 pomoć
 
 serbiancyr.TypeFull=Потпуна инсталација
 serbiancyr.TypeCustom=Прилагођена инсталација
@@ -134,7 +137,8 @@ serbiancyr.DescJaws=Хрватски одељак JAWS-ове датотеке �
 serbiancyr.DescNvda=Додатак за NVDA 2024.4 и новије, независан од SAPI 5. На крају инсталације отвара се NVDA-ов дијалог за инсталацију додатка, а NVDA се затим поново покреће.
 serbiancyr.DescNvdaSettings=У NVDA-овим подешавањима говора укључује речник знакова eSpeak DS9, а искључује речник CLDR и Unicode нормализацију, да глас добија знакове онако како су написани. Примењује се кад NVDA инсталира додатак. Захтева NVDA додатак.
 serbiancyr.NvdaNotOpened=Додатак за NVDA није могао да се отвори. Ако је NVDA инсталиран, отворите датотеку додатка из фасцикле програма: %1
-serbiancyr.CreateDesktopIcon=Створи пречац на радној површини
+serbiancyr.CreateDesktopIcon=Направи пречицу на радној површини
+serbiancyr.HelpName=eSpeak DS9 помоћ
 
 slovenian.CreateDesktopIcon=Ustvari ikono na namizju
 german.CreateDesktopIcon=Desktop-Symbol erstellen
@@ -170,6 +174,8 @@ Source: "{#SourceDir}\espeak_sapi.dll"; DestDir: "{app}"; Components: sapi; Flag
 Source: "{#SourceDir}\x86\espeak_sapi.dll"; DestDir: "{app}\x86"; Components: sapi; Flags: ignoreversion restartreplace uninsrestartdelete
 Source: "{#SourceDir}\espeak-data\*"; DestDir: "{app}\espeak-data"; Components: sapi; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "{#SourceDir}\License.txt"; DestDir: "{app}"; Flags: ignoreversion
+; Help and What's New in every interface language (also for a setup with the NVDA add-on only)
+Source: "{#SourceDir}\help\*"; DestDir: "{app}\help"; Flags: ignoreversion
 ; The settings program and its engine library
 Source: "{#SourceDir}\{#AppExe}"; DestDir: "{app}"; Components: sapi\settings; Flags: ignoreversion
 Source: "{#SourceDir}\espeak_ds9.dll"; DestDir: "{app}"; Components: sapi\settings; Flags: ignoreversion restartreplace uninsrestartdelete
@@ -194,6 +200,7 @@ Root: HKCU; Subkey: "Software\Nemoviz\eSpeak DS9"; ValueType: dword; ValueName: 
 
 [Icons]
 Name: "{group}\{#AppInstall}"; Filename: "{app}\{#AppExe}"; WorkingDir: "{app}"; Components: sapi\settings
+Name: "{group}\{cm:HelpName}"; Filename: "{app}\help\help-{code:HelpTag}.html"
 Name: "{group}\{cm:UninstallProgram,{#AppInstall}}"; Filename: "{uninstallexe}"
 Name: "{autodesktop}\{#AppInstall}"; Filename: "{app}\{#AppExe}"; WorkingDir: "{app}"; Tasks: desktopicon
 
@@ -231,6 +238,18 @@ begin
   else if L = 'norwegian' then Result := 'no'
   else if L = 'finnish' then Result := 'fi'
   else if L = 'danish' then Result := 'da';
+end;
+
+{ The help file for the language of this setup (help\help-<tag>.html, tags as the interface languages) }
+function HelpTag(Param: String): String;
+var L: String;
+begin
+  L := ActiveLanguage;
+  if L = 'serbian' then Result := 'sr-Latn'
+  else if L = 'serbiancyr' then Result := 'sr-Cyrl'
+  else if L = 'portuguese' then Result := 'pt-PT'
+  else if L = 'norwegian' then Result := 'nb'
+  else Result := VoiceCode;
 end;
 
 function VoiceLcid(Code: String): String;
