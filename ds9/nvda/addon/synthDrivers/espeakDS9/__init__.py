@@ -1,5 +1,5 @@
 # eSpeak DS9 for NVDA: this file is NVDA's synthDrivers/espeak.py (release-2026.3.2; NVDA is GPL version 2 or later, used here under GPL version 3), changed for
-# the eSpeak DS9 engine carried in this add-on (minimum NVDA 2024.1). Changes are marked "DS9:".
+# the eSpeak DS9 engine carried in this add-on (minimum NVDA 2024.4). Changes are marked "DS9:".
 # A part of NonVisual Desktop Access (NVDA)
 # Copyright (C) 2007-2026 NV Access Limited, Peter Vágner, Aleksey Sadovoy, Leonard de Ruijter
 # This file is covered by the GNU General Public License.
