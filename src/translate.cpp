@@ -1858,6 +1858,7 @@ static int SupSubSplice(char *source, short *charix, int start, int c)
 		// m2, km3 ... (superscript) after a number: the unit (UnitAt) reads it
 		int q = start - 1;
 		int letters = 0;
+		while((q >= 0) && (source[q] == ' ')) q--;   // JAWS sends "5 m ²" with a space
 		while((q >= 0) && (((source[q] >= 'a') && (source[q] <= 'z')) || ((source[q] >= 'A') && (source[q] <= 'Z'))))
 		{
 			q--;
