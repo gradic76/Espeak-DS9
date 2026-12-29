@@ -254,6 +254,7 @@ class SynthDriver(SynthDriver):
 		if prosody:
 			textList.append("</prosody>")
 		text = "".join(textList)
+		log.io("eSpeak DS9 receives: %r" % text)  # DS9: what the voice gets, after NVDA's symbol processing
 		_espeak.speak(text)
 		# If self.rate is not the same as self._rate, that means
 		# the rate has been changed without calling _set_rate
