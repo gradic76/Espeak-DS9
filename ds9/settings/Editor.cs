@@ -1,8 +1,9 @@
 // Editor.cs -- tab 2, the variant editor (author, 2026-12-29): File button with a menu (New,
 // Open, Save, Save As, Open test text), the test language and the device for the preview,
 // the test text (no length limit), Read/Stop, Bypass (the variant as opened, for comparison),
-// the list of parameters and one slider for the chosen one. Every change of a value is
-// heard at once: the text is spoken again shortly after the slider stops.
+// the list of parameters and a spin box for the chosen one (author, 2026-12-29: precise steps, the exact
+// number for screen readers, and a value can be typed). Every change is heard at once: the text is
+// spoken again shortly after the value rests.
 // Keys on this tab: Ctrl+N, Ctrl+O, Ctrl+S; Enter (outside the text and buttons) reads or stops.
 using System;
 using System.Collections.Generic;
@@ -16,13 +17,14 @@ namespace EspeakDs9
     {
         const int ID_FILE = 200, ID_FILE_NAME = 201, ID_LANG_LABEL = 202, ID_LANG = 203, ID_DEVICE_LABEL = 204, ID_DEVICE = 205,
             ID_TEXT_LABEL = 206, ID_TEXT = 207, ID_READ = 208, ID_BYPASS = 209, ID_PARAMS_LABEL = 210, ID_PARAMS = 211,
-            ID_VALUE_LABEL = 212, ID_VALUE = 213;
+            ID_VALUE_LABEL = 212, ID_VALUE = 213, ID_VALUE_SPIN = 214;
         const int CMD_NEW = 300, CMD_OPEN = 301, CMD_SAVE = 302, CMD_SAVE_AS = 303, CMD_OPEN_TEXT = 304;
         const int TIMER_SPEAK = 1;
         static readonly int[] ids = { ID_FILE, ID_FILE_NAME, ID_LANG_LABEL, ID_LANG, ID_DEVICE_LABEL, ID_DEVICE, ID_TEXT_LABEL, ID_TEXT,
-            ID_READ, ID_BYPASS, ID_PARAMS_LABEL, ID_PARAMS, ID_VALUE_LABEL, ID_VALUE };
+            ID_READ, ID_BYPASS, ID_PARAMS_LABEL, ID_PARAMS, ID_VALUE_LABEL, ID_VALUE, ID_VALUE_SPIN };
 
-        static IntPtr hwnd, fileButton, langBox, deviceBox, text, readButton, bypass, paramList, slider;
+        static IntPtr hwnd, fileButton, langBox, deviceBox, text, readButton, bypass, paramList, valueEdit, spin;
+        static bool settingValue;   // the program writes the value: not a change by the user
         static Variant variant;
         static string original;      // the file as opened (Bypass), null for a new variant
         static int speaking;         // generation of the current preview, 0 = silent
@@ -55,7 +57,9 @@ namespace EspeakDs9
             t.Add(W.SS_LEFT, 0, 12, 158, 150, 9, ID_PARAMS_LABEL, W.STATIC, L.T("Pa&rametri:"));
             t.Add(TAB | W.WS_VSCROLL | 0x1 /* LBS_NOTIFY */ | 0x800000 /* WS_BORDER */, 0, 12, 168, 150, 86, ID_PARAMS, (ushort)0x83 /* LISTBOX */, "");
             t.Add(W.SS_LEFT, 0, 170, 168, 118, 18, ID_VALUE_LABEL, W.STATIC, "");
-            t.Add(TAB, 0, 170, 188, 118, 14, ID_VALUE, "msctls_trackbar32", "");
+            t.Add(TAB | W.ES_AUTOHSCROLL | 0x2000 /* ES_NUMBER */, W.WS_EX_CLIENTEDGE, 170, 188, 60, 12, ID_VALUE, W.EDIT, "");
+            // the up-down control takes the edit before it as its buddy (AUTOBUDDY) and sets its number (SETBUDDYINT)
+            t.Add(0x10 | 0x2 | 0x4 | 0x20 | 0x80 /* AUTOBUDDY, SETBUDDYINT, ALIGNRIGHT, ARROWKEYS, NOTHOUSANDS */, 0, 230, 188, 10, 12, ID_VALUE_SPIN, "msctls_updown32", "");
         }
 
         public static void Init(IntPtr dialog)
@@ -68,7 +72,9 @@ namespace EspeakDs9
             readButton = W.GetDlgItem(hwnd, ID_READ);
             bypass = W.GetDlgItem(hwnd, ID_BYPASS);
             paramList = W.GetDlgItem(hwnd, ID_PARAMS);
-            slider = W.GetDlgItem(hwnd, ID_VALUE);
+            valueEdit = W.GetDlgItem(hwnd, ID_VALUE);
+            spin = W.GetDlgItem(hwnd, ID_VALUE_SPIN);
+            W.SetWindowSubclass(valueEdit, valueProc, (IntPtr)4, IntPtr.Zero);
 
             int hr = 0;
             for (int i = 0; i < SettingsWindow.Languages.Count; i++)
@@ -136,8 +142,10 @@ namespace EspeakDs9
             Param p = Current();
             if (p == null) return;
             W2.SetDlgItemText(hwnd, ID_VALUE_LABEL, L.T("&Vrijednost:") + " " + p.Label);
-            int line = 1, page = p.Max - p.Min <= 20 ? 1 : 10;
-            W2.TrackbarSetup(slider, p.Min, p.Max, line, page, Math.Max(p.Min, Math.Min(p.Max, variant.Get(p))));
+            settingValue = true;
+            W.SendMessage(spin, 0x46F /* UDM_SETRANGE32 */, (IntPtr)p.Min, (IntPtr)p.Max);
+            W.SetWindowText(valueEdit, Math.Max(p.Min, Math.Min(p.Max, variant.Get(p))).ToString());
+            settingValue = false;
         }
 
         static void UpdateName()
@@ -147,18 +155,42 @@ namespace EspeakDs9
             W2.SetDlgItemText(hwnd, ID_FILE_NAME, name);
         }
 
-        public static void Scroll(IntPtr control)
+        // Page Up and Page Down in the spin box: ten steps (the up-down control itself only does one).
+        static readonly SubclassProc valueProc = ValueProc;
+        static IntPtr ValueProc(IntPtr h, uint msg, IntPtr w, IntPtr l, IntPtr id, IntPtr data)
         {
-            if (control != slider) return;
+            try
+            {
+                if (msg == W.WM_KEYDOWN && ((int)w == 0x21 || (int)w == 0x22))
+                {
+                    Param p = Current();
+                    if (p != null)
+                    {
+                        int v = variant.Get(p) + ((int)w == 0x21 ? 10 : -10);
+                        W.SetWindowText(valueEdit, Math.Max(p.Min, Math.Min(p.Max, v)).ToString());
+                        W.SendMessage(valueEdit, W.EM_SETSEL, (IntPtr)(-1), (IntPtr)(-1));   // caret at the end, nothing selected
+                    }
+                    return IntPtr.Zero;
+                }
+            }
+            catch { }
+            return W.DefSubclassProc(h, msg, w, l);
+        }
+
+        /// <summary>The value in the spin box changed (typed or by the arrows).</summary>
+        static void ValueChanged()
+        {
+            if (settingValue) return;
             Param p = Current();
             if (p == null) return;
-            int v = W2.TrackbarGet(slider);
+            int v;
+            if (!int.TryParse(W.GetText(valueEdit), out v) || v < p.Min || v > p.Max) return;   // still being typed
             if (v == variant.Get(p)) return;
             bool was = variant.Changed;
             variant.Set(p, v);
             UpdateLine(Variant.Params.IndexOf(p));
             if (!was) UpdateName();
-            W.SetTimer(hwnd, (IntPtr)TIMER_SPEAK, 350, IntPtr.Zero);   // speak when the slider rests
+            W.SetTimer(hwnd, (IntPtr)TIMER_SPEAK, 350, IntPtr.Zero);   // speak when the value rests
         }
 
         public static void Timer(int id)
@@ -228,6 +260,8 @@ namespace EspeakDs9
             else if (id == ID_READ) ReadOrStop();
             else if (id == ID_BYPASS) { if (speaking != 0) Speak(); }
             else if (id == ID_PARAMS && code == 1 /* LBN_SELCHANGE */) SelectParam();
+            else if (id == ID_VALUE && code == 0x300 /* EN_CHANGE */) ValueChanged();
+            else if (id == ID_VALUE && code == 0x200 /* EN_KILLFOCUS */) SelectParam();   // an unfinished or out-of-range number goes back to the value
             else if (id == ID_DEVICE && code == 1 /* CBN_SELCHANGE */)
             {
                 int di = (int)W.SendMessage(deviceBox, 0x147, IntPtr.Zero, IntPtr.Zero);

@@ -232,7 +232,6 @@ namespace EspeakDs9
                         return IntPtr.Zero;
                     case 0x114 /* WM_HSCROLL */:
                         Acc.TrackbarValue(l);   // every trackbar: its value for screen readers
-                        Editor.Scroll(l);
                         return IntPtr.Zero;
                     case W.WM_TIMER:
                         Editor.Timer((int)w);
@@ -331,9 +330,11 @@ namespace EspeakDs9
             wanted = new List<VoiceEntry>(registered);
             FillList(null);
 
-            W2.TrackbarSetup(rate, 25, 400, 5, 25, Clamp(Voices.GetSetting("Rate", 100), 25, 400));
-            W2.TrackbarSetup(pitch, 0, 100, 1, 10, Clamp(Voices.GetSetting("Pitch", 50), 0, 100));
-            W2.TrackbarSetup(volume, 0, 200, 5, 25, Clamp(Voices.GetSetting("Volume", 100), 0, 200));
+            // 100 equal steps each (author, 2026-12-29): JAWS speaks a trackbar as a percentage of its range,
+            // so with 100 steps it counts 0..100 without skipping; NVDA gets the real value (Acc).
+            W2.TrackbarSetup(rate, 20, 420, 4, 20, Snap(Voices.GetSetting("Rate", 100), 20, 420, 4));
+            W2.TrackbarSetup(pitch, 0, 100, 1, 10, Snap(Voices.GetSetting("Pitch", 50), 0, 100, 1));
+            W2.TrackbarSetup(volume, 0, 200, 2, 20, Snap(Voices.GetSetting("Volume", 100), 0, 200, 2));
             W.SendMessage(switchBox, W.BM_SETCHECK, (IntPtr)(Voices.GetSetting("LanguageSwitch", 0) != 0 ? 1 : 0), IntPtr.Zero);
 
             AddMenu();
@@ -363,6 +364,9 @@ namespace EspeakDs9
         }
 
         static int Clamp(int v, int lo, int hi) { return v < lo ? lo : v > hi ? hi : v; }
+
+        /// <summary>The nearest step of a 100-step trackbar.</summary>
+        static int Snap(int v, int lo, int hi, int step) { v = Clamp(v, lo, hi); return lo + (int)Math.Round((v - lo) / (double)step) * step; }
 
         static void FillList(string selectKey)
         {

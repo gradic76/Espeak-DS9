@@ -337,7 +337,7 @@ static void Ds9ReadSettings(void)
 	option_language_switch = 0;
 	if(RegOpenKeyExA(HKEY_CURRENT_USER, "Software\\Nemoviz\\eSpeak DS9", 0, KEY_READ, &key) != ERROR_SUCCESS)
 		return;
-	ds9_rate = Ds9RegValue(key, "Rate", 100, 25, 400);
+	ds9_rate = Ds9RegValue(key, "Rate", 100, 20, 420);   // the settings program: 20..420 in 100 steps
 	ds9_pitch = Ds9RegValue(key, "Pitch", 50, 0, 100);
 	ds9_volume = Ds9RegValue(key, "Volume", 100, 0, 200);
 	option_language_switch = Ds9RegValue(key, "LanguageSwitch", 0, 0, 1);

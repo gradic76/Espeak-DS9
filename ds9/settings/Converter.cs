@@ -79,9 +79,9 @@ namespace EspeakDs9
             }
             W.SendMessage(langBox, 0x14E /* CB_SETCURSEL */, (IntPtr)hr, IntPtr.Zero);
             FillVariants();
-            W2.TrackbarSetup(rate, 25, 400, 5, 25, 100);
+            W2.TrackbarSetup(rate, 20, 420, 4, 20, 100);   // 100 equal steps, as on tab 1
             W2.TrackbarSetup(pitch, 0, 100, 1, 10, 50);
-            W2.TrackbarSetup(volume, 0, 200, 5, 25, 100);
+            W2.TrackbarSetup(volume, 0, 200, 2, 20, 100);
             W.SendMessage(progress, 0x406 /* PBM_SETRANGE32 */, IntPtr.Zero, (IntPtr)100);
         }
 
