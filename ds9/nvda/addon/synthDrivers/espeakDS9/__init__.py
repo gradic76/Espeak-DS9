@@ -14,6 +14,10 @@ from languageHandler import (
 	stripLocaleFromLangCode,
 )
 from synthDriverHandler import SynthDriver, VoiceInfo, synthIndexReached, synthDoneSpeaking
+from autoSettingsUtils.driverSetting import BooleanDriverSetting  # DS9
+import addonHandler  # DS9
+
+addonHandler.initTranslation()  # DS9: the setting's name in NVDA's language
 from logHandler import log
 
 from speech.types import SpeechSequence
@@ -42,6 +46,14 @@ class SynthDriver(SynthDriver):
 		SynthDriver.PitchSetting(),
 		SynthDriver.InflectionSetting(),
 		SynthDriver.VolumeSetting(),
+		# DS9: the engine's own language switching, from the letters (sharp s, umlauts, other scripts);
+		# NVDA's "Automatic language switching" only follows languages marked in documents.
+		BooleanDriverSetting(
+			"languageSwitch",
+			# Translators: a check box in the voice settings of the eSpeak DS9 synthesizer.
+			_("Detect language from letters (00df, 00fc, other scripts)"),
+			defaultVal=False,
+		),
 	)
 	supportedCommands = {  # noqa: RUF012
 		IndexCommand,
@@ -354,6 +366,13 @@ class SynthDriver(SynthDriver):
 
 	def terminate(self):
 		_espeak.terminate()
+
+	# DS9
+	def _get_languageSwitch(self):
+		return _espeak.languageSwitch
+
+	def _set_languageSwitch(self, val):
+		_espeak.languageSwitch = bool(val)
 
 	def _get_variant(self):
 		return self._variant

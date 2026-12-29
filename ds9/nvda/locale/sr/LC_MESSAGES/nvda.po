@@ -1,0 +1,7 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#. a check box in the voice settings of the eSpeak DS9 synthesizer
+msgid "Detect language from letters (ß, ü, other scripts)"
+msgstr "Prepoznavanje jezika na osnovu slova (ß, ü, druga pisma)"

@@ -372,18 +372,14 @@ def _outputDevice():
 		return config.conf["speech"]["outputDevice"]
 
 
-def _applyLanguageSwitch():
-	"""DS9: automatic language switching (a word with sharp s read by the German voice and the like)
-	follows the eSpeak DS9 settings program: HKCU\\Software\\Nemoviz\\eSpeak DS9, LanguageSwitch, off by default."""
-	on = 0
-	try:
-		import winreg
+languageSwitch = False
+"""DS9: the engine's language switching from the letters (a word with sharp s read by the German voice
+and the like); the driver's check box in NVDA's voice settings (author, 2026-12-29), off by default.
+The SAPI voice has its own setting in the eSpeak DS9 settings program."""
 
-		with winreg.OpenKey(winreg.HKEY_CURRENT_USER, r"Software\Nemoviz\eSpeak DS9") as k:
-			on = int(winreg.QueryValueEx(k, "LanguageSwitch")[0])
-	except OSError:
-		pass
-	espeakDLL.espeak_ds9_SetLanguageSwitch(1 if on else 0)
+
+def _applyLanguageSwitch():
+	espeakDLL.espeak_ds9_SetLanguageSwitch(1 if languageSwitch else 0)
 
 
 def initialize(indexCallback=None):
