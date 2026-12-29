@@ -298,11 +298,14 @@ class SynthDriver(SynthDriver):
 		val = self._percentToParam(val, _espeak.minPitch, _espeak.maxPitch)
 		_espeak.setParameter(_espeak.espeakRANGE, val, 0)
 
+	# DS9: NVDA's 0..100 covers the engine's whole 0..200, so 100 % in NVDA is the engine's maximum.
+	# eSpeak 1.48 at its normal 100 was too quiet at NVDA's maximum (author, 2026-12-29). Measured:
+	# 200 is 5.3 dB louder (RMS) than 100, peaks stay under full scale, no clipped samples.
 	def _get_volume(self) -> int:
-		return _espeak.getParameter(_espeak.espeakVOLUME, 1)
+		return int(round(_espeak.getParameter(_espeak.espeakVOLUME, 1) / 2.0))
 
 	def _set_volume(self, volume: int):
-		_espeak.setParameter(_espeak.espeakVOLUME, volume, 0)
+		_espeak.setParameter(_espeak.espeakVOLUME, int(volume) * 2, 0)
 
 	def _getAvailableVoices(self):
 		voices = OrderedDict()
