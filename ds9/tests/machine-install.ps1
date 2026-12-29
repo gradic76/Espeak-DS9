@@ -39,6 +39,10 @@ try {
     Copy-Item -Recurse $Dist $app
     Register 'HKLM:\SOFTWARE\Classes' 'HKLM:\SOFTWARE\Microsoft\Speech' (Join-Path $app 'espeak_sapi.dll') $app
     Log "x64 installed to $app"
+    # voices added in the settings program point to the folder they were made from: move them all
+    foreach ($tokens in 'HKLM:\SOFTWARE\Microsoft\Speech\Voices\Tokens', 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Speech\Voices\Tokens') {
+        foreach ($t in (Get-ChildItem $tokens | Where-Object { $_.PSChildName -like 'eSpeakDS9_*' })) { Set-ItemProperty $t.PSPath 'Path' $app }
+    }
     if ($DistX86) {
         New-Item -ItemType Directory -Force (Join-Path $app 'x86') | Out-Null
         Copy-Item -Force (Join-Path $DistX86 'espeak_sapi.dll') (Join-Path $app 'x86\espeak_sapi.dll')
