@@ -1815,6 +1815,77 @@ int DecorativeToPlain(int c)
 	return(c);
 }
 
+static int SupSubBase(int c, int *sup)
+{//===================================
+// DS9: a superscript or subscript digit, plus or minus sign -> its plain character, else 0
+	int x = IsSuperscript(c);
+	int base = x & 0x3fff;
+	if(x == 0) return(0);
+	if(((base >= '0') && (base <= '9')) || (base == '+') || (base == '-'))
+	{
+		*sup = ((x & 0x8000) != 0);
+		return(base);
+	}
+	return(0);
+}
+
+static int SupSubSplice(char *source, short *charix, int start, int c)
+{//===================================================================
+// DS9: superscript and subscript digits are read as written (author, 2026-12-29): "x" + superscript 2 is
+// "iks eksponent dva", 10 + superscript -3 "deset eksponent minus tri", H + subscript 2 + O "ha indeks dva o";
+// a run is one number (subscript 12: "indeks dvanaest"). Not superscript 2 and 3 of a unit after a number ("5 m2" stays
+// "pet kvadratnih metara"). The run in source is replaced by the word and plain digits, which are
+// then read normally; charix is moved with it. Returns where to read on, or -1 for no change.
+	int sup, sup2, base, c2, n, p, k, len_total, r, l;
+	char digits[40];
+	char ins[80];
+	short ci;
+
+	if((base = SupSubBase(c, &sup)) == 0)
+		return(-1);
+	p = start + utf8_in(&c2, &source[start]);
+	n = 0;
+	digits[n++] = base;
+	while((n < 30) && ((k = utf8_in(&c2, &source[p])) > 0) && ((base = SupSubBase(c2, &sup2)) != 0) && (sup2 == sup))
+	{
+		digits[n++] = base;
+		p += k;
+	}
+	digits[n] = 0;
+
+	if(sup && (n == 1) && ((c == 0xb2) || (c == 0xb3)))
+	{
+		// m2, km3 ... (superscript) after a number: the unit (UnitAt) reads it
+		int q = start - 1;
+		int letters = 0;
+		while((q >= 0) && (((source[q] >= 'a') && (source[q] <= 'z')) || ((source[q] >= 'A') && (source[q] <= 'Z'))))
+		{
+			q--;
+			letters++;
+		}
+		if((letters >= 1) && (letters <= 2) && (q >= 1) && (source[q] == ' '))
+		{
+			while((q > 0) && (source[q] == ' ')) q--;
+			if((source[q] >= '0') && (source[q] <= '9'))
+				return(-1);
+		}
+	}
+
+	sprintf(ins, "%s%s %s ", ((start > 0) && (source[start-1] != ' ')) ? " " : "", sup ? "eksponent" : "indeks", digits);
+	r = p - start;
+	l = strlen(ins);
+	len_total = strlen(source);
+	if((len_total - r + l) >= (N_TR_SOURCE - 4))
+		return(-1);
+	ci = charix[start];
+	memmove(&source[start + l], &source[start + r], len_total - (start + r) + 1);
+	memmove(&charix[start + l], &charix[start + r], (len_total - (start + r) + 1) * sizeof(short));
+	memcpy(&source[start], ins, l);
+	for(k = 0; k < l; k++)
+		charix[start + k] = ci;
+	return(start);
+}
+
 static int IsEmojiLike(int c)
 {//==========================
 // DS9: symbols, emoji and private use characters (icons)
@@ -3031,6 +3102,7 @@ void *TranslateClause(Translator *tr, FILE *f_text, const void *vp_input, int *t
 
 		prev_source_index = source_index;
 
+		int c_bytes = 0;   // DS9: bytes of c in source (0 if inserted)
 		if(char_inserted)
 		{
 			c = char_inserted;
@@ -3038,8 +3110,19 @@ void *TranslateClause(Translator *tr, FILE *f_text, const void *vp_input, int *t
 		}
 		else
 		{
-			source_index += utf8_in(&cc,&source[source_index]);   // cc = source[source_index++];
+			c_bytes = utf8_in(&cc,&source[source_index]);
+			source_index += c_bytes;   // cc = source[source_index++];
 			c = cc;
+		}
+		if((c_bytes > 0) && (tr->langopts.numbers2 & NUM2_SUPSUB_WORDS))
+		{
+			// DS9: a run of superscript or subscript digits becomes a word and plain digits
+			int new_ix = SupSubSplice(source, charix, source_index - c_bytes, c);
+			if(new_ix >= 0)
+			{
+				source_index = new_ix;
+				continue;
+			}
 		}
 		next_in_nbytes = utf8_in(&next_in,&source[source_index]);
 

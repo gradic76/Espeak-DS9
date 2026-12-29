@@ -525,6 +525,7 @@ typedef struct {
 #define NUM2_OMIT_1_HUNDRED_ONLY 0x20000
 #define NUM2_ORDINAL_AND_THOUSANDS 0x40000
 #define NUM2_ROMAN_SPELL        0x80000   // DS9: spell a recognised Roman number letter by letter instead of saying the number
+#define NUM2_SUPSUB_WORDS       0x100000  // DS9: superscript and subscript digits are read with a word before them ("eksponent 2", "indeks 2")
 	// bits 1-4  use variant form of numbers before thousands,millions,etc.
 	// bits 6-8  use different forms of thousand, million, etc (M MA MB)
 	// bit9=(LANG=rw) say "thousand" and "million" before its number, not after
