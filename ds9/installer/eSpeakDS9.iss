@@ -155,9 +155,11 @@ Name: "custom"; Description: "{cm:TypeCustom}"; Flags: iscustom
 ; The order matters for the description box below the list (ComponentDescription).
 Name: "sapi"; Description: "{cm:CompSapi}"; Types: full
 Name: "sapi\settings"; Description: "{cm:CompSettings}"; Types: full
-Name: "sapi\jaws"; Description: "{cm:CompJaws}"; Types: full
+; The JAWS section and the NVDA symbol dictionary exist only for Croatian (NVDA also Serbian), so
+; these two are offered only in a setup in those languages (author, 2026-12-29).
+Name: "sapi\jaws"; Description: "{cm:CompJaws}"; Types: full; Languages: croatian
 Name: "nvda"; Description: "{cm:CompNvda}"; Types: full
-Name: "nvda\settings"; Description: "{cm:CompNvdaSettings}"; Types: full
+Name: "nvda\settings"; Description: "{cm:CompNvdaSettings}"; Types: full; Languages: croatian serbian serbiancyr
 
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Components: sapi\settings; Flags: unchecked
@@ -335,19 +337,19 @@ end;
 
 { ---------- the description box below the list of components ---------- }
 
+{ By the item's caption: some items are only in some languages, so the positions differ }
 procedure ShowDescription(Sender: TObject);
-var I: Integer;
+var I: Integer; C: String;
 begin
   I := WizardForm.ComponentsList.ItemIndex;
-  case I of
-    0: DescMemo.Text := CustomMessage('DescSapi');
-    1: DescMemo.Text := CustomMessage('DescSettings');
-    2: DescMemo.Text := CustomMessage('DescJaws');
-    3: DescMemo.Text := CustomMessage('DescNvda');
-    4: DescMemo.Text := CustomMessage('DescNvdaSettings');
-  else
-    DescMemo.Text := '';
-  end;
+  C := '';
+  if I >= 0 then C := WizardForm.ComponentsList.ItemCaption[I];
+  if C = CustomMessage('CompSapi') then DescMemo.Text := CustomMessage('DescSapi')
+  else if C = CustomMessage('CompSettings') then DescMemo.Text := CustomMessage('DescSettings')
+  else if C = CustomMessage('CompJaws') then DescMemo.Text := CustomMessage('DescJaws')
+  else if C = CustomMessage('CompNvda') then DescMemo.Text := CustomMessage('DescNvda')
+  else if C = CustomMessage('CompNvdaSettings') then DescMemo.Text := CustomMessage('DescNvdaSettings')
+  else DescMemo.Text := '';
 end;
 
 procedure InitializeWizard;
