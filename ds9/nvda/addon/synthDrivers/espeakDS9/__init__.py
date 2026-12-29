@@ -51,7 +51,7 @@ class SynthDriver(SynthDriver):
 		BooleanDriverSetting(
 			"languageSwitch",
 			# Translators: a check box in the voice settings of the eSpeak DS9 synthesizer.
-			_("Detect language from letters (00df, 00fc, other scripts)"),
+			_("Detect language from letters (ß, ü, other scripts)"),
 			defaultVal=False,
 		),
 	)
