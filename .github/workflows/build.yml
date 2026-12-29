@@ -59,7 +59,7 @@ jobs:
 
       - name: Engine library exports for the NVDA add-on
         shell: cmd
-        run: dumpbin /exports ${{ matrix.out }}\dist\espeak_ds9.dll | findstr /c:"espeak_ds9_SetLanguageSwitch"
+        run: dumpbin /exports ${{ matrix.out }}\dist\espeak_ds9.dll | findstr /r /c:" espeak_ds9_SetLanguageSwitch$"
 
       - name: Compiled dictionaries match their sources
         if: matrix.arch == 'x64'
