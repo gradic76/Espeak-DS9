@@ -52,6 +52,7 @@ namespace EspeakDs9
         // state of the request being synthesized (worker thread only)
         static IntPtr waveOut;
         static readonly List<IntPtr> headers = new List<IntPtr>();
+        static long queued;          // samples written to the device and not played yet
         static int myGen;
         static IAudioWriter writer;
         static short[] chunk = new short[0];
@@ -113,6 +114,7 @@ namespace EspeakDs9
                 if (r == null) continue;
                 if (r.Gen != gen) { if (r.Output != null) Converting = false; continue; }
                 bool done = false;
+                Thread.CurrentThread.Priority = r.Output != null ? ThreadPriority.BelowNormal : ThreadPriority.Normal;   // a conversion leaves the computer responsive
                 try { done = Say(r); }
                 catch (Exception e) { lastError = e.Message; W.PostMessage(notify, WM_PREVIEW_ERROR, (IntPtr)r.Gen, (IntPtr)(r.Output != null ? 1 : 0)); }
                 if (r.Output != null) { Converting = false; W.PostMessage(notify, WM_CONVERT_DONE, (IntPtr)r.Gen, (IntPtr)(done ? 1 : 0)); }
@@ -183,6 +185,7 @@ namespace EspeakDs9
                     Marshal.FreeHGlobal(h);
                 }
                 headers.Clear();
+                queued = 0;
                 waveOutClose(waveOut);
                 waveOut = IntPtr.Zero;
             }
@@ -230,7 +233,31 @@ namespace EspeakDs9
             waveOutPrepareHeader(waveOut, hd, HdrSize);
             waveOutWrite(waveOut, hd, HdrSize);
             headers.Add(hd);
+            queued += n;
+            // Stay about a second ahead of the device: a long text (a whole book in the converter's
+            // test) is not synthesized at full speed into memory, which kept a core busy for minutes.
+            while (gen == myGen)
+            {
+                Reap();
+                if (queued < sampleRate) break;
+                Thread.Sleep(20);
+            }
             return 0;
+        }
+
+        /// <summary>Frees the buffers the device has played.</summary>
+        static void Reap()
+        {
+            for (int i = headers.Count - 1; i >= 0; i--)
+            {
+                IntPtr h = headers[i];
+                if ((Marshal.ReadInt32(h, FlagsOffset) & 1 /* WHDR_DONE */) == 0) continue;
+                queued -= Marshal.ReadInt32(h, IntPtr.Size) / 2;   // dwBufferLength
+                waveOutUnprepareHeader(waveOut, h, HdrSize);
+                Marshal.FreeHGlobal(Marshal.ReadIntPtr(h, 0));
+                Marshal.FreeHGlobal(h);
+                headers.RemoveAt(i);
+            }
         }
 
         static bool AllDone()
