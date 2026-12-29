@@ -1,0 +1,12 @@
+# Installer components page: unchecking one child leaves the others available
+%p
+%d @1500
+%d @2000
+{TAB}
+{DOWN}
+{SPACE}
+{DOWN}
+{SPACE}
+{SPACE}
+{UP 2}
+! [Msaa]::Dump([Fg]::Hwnd())

@@ -1,0 +1,27 @@
+# Installer components page: children greyed out while the parent is unchecked
+%p
+%d @1500
+%d @2000
+! [Fg]::FocusText()
+{TAB}
+# SAPI 5 off, then try to check its children
+{SPACE}
+{DOWN}
+{SPACE}
+{DOWN}
+{SPACE}
+{DOWN}
+# NVDA add-on off, then try to check its child
+{SPACE}
+{DOWN}
+{SPACE}
+! [Msaa]::Dump([Fg]::Hwnd())
+# both back on
+{UP 4}
+{SPACE}
+{DOWN}
+{DOWN}
+{DOWN}
+{SPACE}
+{DOWN}
+! [Msaa]::Dump([Fg]::Hwnd())

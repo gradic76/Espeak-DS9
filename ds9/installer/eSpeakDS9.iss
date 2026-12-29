@@ -352,6 +352,37 @@ begin
   else DescMemo.Text := '';
 end;
 
+{ A child item (SAPI 5 settings, JAWS file, NVDA dictionary) can only be chosen
+  while its parent is checked; otherwise it is greyed out and cannot be checked by hand. }
+procedure UpdateEnabled;
+var L: TNewCheckListBox; I, Parent: Integer;
+begin
+  L := WizardForm.ComponentsList;
+  Parent := -1;
+  for I := 0 to L.Items.Count - 1 do
+    if L.ItemLevel[I] = 0 then Parent := I
+    else if Parent >= 0 then L.ItemEnabled[I] := L.Checked[Parent];
+end;
+
+var PrevClickCheck: TNotifyEvent;
+
+procedure ComponentsClickCheck(Sender: TObject);
+var L: TNewCheckListBox; I: Integer;
+begin
+  L := WizardForm.ComponentsList;
+  { A parent that was just checked again still has greyed, unchecked children
+    (a disabled item ignores its parent's check): give them back their checks. }
+  for I := 0 to L.Items.Count - 2 do
+    if (L.ItemLevel[I] = 0) and L.Checked[I] and (L.ItemLevel[I + 1] > 0) and not L.ItemEnabled[I + 1] then
+    begin
+      UpdateEnabled;
+      L.CheckItem(I, coCheckWithChildren);
+    end;
+  UpdateEnabled;
+  { Inno's own handler (always set) updates the disk space line }
+  PrevClickCheck(Sender);
+end;
+
 procedure InitializeWizard;
 var L: TNewCheckListBox;
 begin
@@ -369,6 +400,8 @@ begin
   DescMemo.ScrollBars := ssVertical;
   DescMemo.SetBounds(L.Left, DescLabel.Top + DescLabel.Height + ScaleY(2), L.Width, ScaleY(60));
   L.OnClick := @ShowDescription;
+  PrevClickCheck := L.OnClickCheck;
+  L.OnClickCheck := @ComponentsClickCheck;
 end;
 
 procedure CurPageChanged(CurPageID: Integer);
@@ -376,6 +409,7 @@ begin
   if CurPageID = wpSelectComponents then
   begin
     if WizardForm.ComponentsList.ItemIndex < 0 then WizardForm.ComponentsList.ItemIndex := 0;
+    UpdateEnabled;
     ShowDescription(nil);
   end;
 end;
