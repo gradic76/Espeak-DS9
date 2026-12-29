@@ -410,7 +410,7 @@ def initialize(indexCallback=None):
 	sampleRate = espeakDLL.espeak_Initialize(
 		AUDIO_OUTPUT_SYNCHRONOUS,
 		300,
-		eSpeakPath.encode("mbcs")  # DS9: the engine opens files with the ANSI code page,
+		eSpeakPath.encode("mbcs"),  # DS9: the engine opens files with the ANSI code page
 		# #10607: ensure espeak does not exit NVDA's process on errors such as the espeak path being invalid.
 		espeakINITIALIZE_DONT_EXIT,
 	)
