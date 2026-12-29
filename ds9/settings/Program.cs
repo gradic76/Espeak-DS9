@@ -226,7 +226,7 @@ namespace EspeakDs9
                         Editor.Timer((int)w);
                         return IntPtr.Zero;
                     case Preview.WM_PREVIEW_DONE:
-                        Editor.PreviewMessage(msg, (int)w);
+                        if (!Converter.PreviewDone((int)w)) Editor.PreviewMessage(msg, (int)w);
                         return IntPtr.Zero;
                     case Preview.WM_PREVIEW_ERROR:
                         if ((long)l == 1) Converter.Failed(); else Editor.PreviewMessage(msg, (int)w);

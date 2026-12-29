@@ -1,7 +1,9 @@
 // Converter.cs -- tab 3, a handy tool (author, 2026-12-29): a text file (txt and other plain
 // text, docx, odt, rtf, htm/html, epub) into a WAV or MP3 file, with its own language, variant,
-// rate, pitch and volume (independent of tab 1), Start/Stop and a progress bar.
-// The end of a conversion is said by the screen reader without moving the focus (Izgovor).
+// rate, pitch and volume (independent of tab 1). Test plays the text with these settings on the
+// preview device (the editor's choice); Start asks for the output file (name and format in the
+// Save As dialog) and converts, with a progress bar. The end of a conversion is said by the
+// screen reader without moving the focus (Izgovor).
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -12,16 +14,15 @@ namespace EspeakDs9
     {
         const int ID_IN_LABEL = 400, ID_IN = 401, ID_OPEN = 402, ID_LANG_LABEL = 403, ID_LANG = 404, ID_VARIANT_LABEL = 405, ID_VARIANT = 406,
             ID_RATE_LABEL = 407, ID_RATE = 408, ID_PITCH_LABEL = 409, ID_PITCH = 410, ID_VOLUME_LABEL = 411, ID_VOLUME = 412,
-            ID_GROUP = 413, ID_FOLDER_LABEL = 414, ID_FOLDER = 415, ID_BROWSE = 416, ID_NAME_LABEL = 417, ID_NAME = 418,
-            ID_FORMAT_LABEL = 419, ID_FORMAT = 420, ID_START = 421, ID_PROGRESS_LABEL = 422, ID_PROGRESS = 423;
+            ID_TEST = 413, ID_START = 414, ID_PROGRESS_LABEL = 415, ID_PROGRESS = 416;
         static readonly int[] ids = { ID_IN_LABEL, ID_IN, ID_OPEN, ID_LANG_LABEL, ID_LANG, ID_VARIANT_LABEL, ID_VARIANT, ID_RATE_LABEL, ID_RATE,
-            ID_PITCH_LABEL, ID_PITCH, ID_VOLUME_LABEL, ID_VOLUME, ID_GROUP, ID_FOLDER_LABEL, ID_FOLDER, ID_BROWSE, ID_NAME_LABEL, ID_NAME,
-            ID_FORMAT_LABEL, ID_FORMAT, ID_START, ID_PROGRESS_LABEL, ID_PROGRESS };
+            ID_PITCH_LABEL, ID_PITCH, ID_VOLUME_LABEL, ID_VOLUME, ID_TEST, ID_START, ID_PROGRESS_LABEL, ID_PROGRESS };
 
-        static IntPtr hwnd, input, langBox, variantBox, rate, pitch, volume, folder, name, format, start, progress;
+        static IntPtr hwnd, input, langBox, variantBox, rate, pitch, volume, test, start, progress;
         static string text;          // the text of the opened file
         static List<KeyValuePair<string, string>> variants;
         static int running;          // generation of the conversion, 0 = none
+        static int testing;          // generation of the test, 0 = none
 
         public static void AddControls(DlgTemplate t)
         {
@@ -39,17 +40,10 @@ namespace EspeakDs9
             t.Add(TAB, 0, 84, 92, 204, 14, ID_PITCH, "msctls_trackbar32", "");
             t.Add(W.SS_LEFT, 0, 12, 112, 70, 9, ID_VOLUME_LABEL, W.STATIC, L.T("&Glasnoća (posto):"));
             t.Add(TAB, 0, 84, 110, 204, 14, ID_VOLUME, "msctls_trackbar32", "");
-            t.Add(7 /* BS_GROUPBOX */, 0, 8, 130, 284, 64, ID_GROUP, W.BUTTON, L.T("Izlazna datoteka"));
-            t.Add(W.SS_LEFT, 0, 16, 144, 64, 9, ID_FOLDER_LABEL, W.STATIC, L.T("&Mapa:"));
-            t.Add(TAB | W.ES_AUTOHSCROLL, W.WS_EX_CLIENTEDGE, 84, 142, 150, 12, ID_FOLDER, W.EDIT, "");
-            t.Add(TAB, 0, 238, 141, 50, 14, ID_BROWSE, W.BUTTON, L.T("Odabe&ri..."));
-            t.Add(W.SS_LEFT, 0, 16, 160, 64, 9, ID_NAME_LABEL, W.STATIC, L.T("Im&e:"));
-            t.Add(TAB | W.ES_AUTOHSCROLL, W.WS_EX_CLIENTEDGE, 84, 158, 204, 12, ID_NAME, W.EDIT, "");
-            t.Add(W.SS_LEFT, 0, 16, 176, 64, 9, ID_FORMAT_LABEL, W.STATIC, L.T("&Format:"));
-            t.Add(TAB | W.CBS_DROPDOWNLIST, 0, 84, 174, 60, 60, ID_FORMAT, W.COMBOBOX, "");
-            t.Add(TAB, 0, 12, 202, 60, 14, ID_START, W.BUTTON, L.T("&Start"));
-            t.Add(W.SS_LEFT, 0, 80, 205, 40, 9, ID_PROGRESS_LABEL, W.STATIC, L.T("Napredak:"));
-            t.Add(0, 0, 124, 203, 164, 12, ID_PROGRESS, "msctls_progress32", "");
+            t.Add(TAB, 0, 12, 134, 80, 14, ID_TEST, W.BUTTON, L.T("Pokreni &test"));
+            t.Add(TAB, 0, 98, 134, 60, 14, ID_START, W.BUTTON, L.T("&Start..."));
+            t.Add(W.SS_LEFT, 0, 12, 158, 70, 9, ID_PROGRESS_LABEL, W.STATIC, L.T("Napredak:"));
+            t.Add(0, 0, 84, 156, 204, 12, ID_PROGRESS, "msctls_progress32", "");
         }
 
         public static void Init(IntPtr dialog)
@@ -61,9 +55,7 @@ namespace EspeakDs9
             rate = W.GetDlgItem(hwnd, ID_RATE);
             pitch = W.GetDlgItem(hwnd, ID_PITCH);
             volume = W.GetDlgItem(hwnd, ID_VOLUME);
-            folder = W.GetDlgItem(hwnd, ID_FOLDER);
-            name = W.GetDlgItem(hwnd, ID_NAME);
-            format = W.GetDlgItem(hwnd, ID_FORMAT);
+            test = W.GetDlgItem(hwnd, ID_TEST);
             start = W.GetDlgItem(hwnd, ID_START);
             progress = W.GetDlgItem(hwnd, ID_PROGRESS);
 
@@ -79,10 +71,6 @@ namespace EspeakDs9
             W2.TrackbarSetup(rate, 25, 400, 5, 25, 100);
             W2.TrackbarSetup(pitch, 0, 100, 1, 10, 50);
             W2.TrackbarSetup(volume, 0, 200, 5, 25, 100);
-            W.SendMessage(format, 0x143, IntPtr.Zero, "WAV");
-            W.SendMessage(format, 0x143, IntPtr.Zero, "MP3");
-            W.SendMessage(format, 0x14E, (IntPtr)1, IntPtr.Zero);
-            W.SetWindowText(folder, Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments));
             W.SendMessage(progress, 0x406 /* PBM_SETRANGE32 */, IntPtr.Zero, (IntPtr)100);
         }
 
@@ -112,16 +100,10 @@ namespace EspeakDs9
             foreach (int id in ids) W2.ShowWindow(W.GetDlgItem(hwnd, id), on ? 5 : 0);
         }
 
-        public static bool Busy { get { return running != 0; } }
-
         public static void Command(int id, int code)
         {
             if (id == ID_OPEN) Open();
-            else if (id == ID_BROWSE)
-            {
-                string f = FolderPicker.Pick(hwnd, L.T("Mapa za izlaznu datoteku"), W.GetText(folder));
-                if (f != null) W.SetWindowText(folder, f);
-            }
+            else if (id == ID_TEST) TestOrStop();
             else if (id == ID_START) StartOrStop();
         }
 
@@ -131,9 +113,15 @@ namespace EspeakDs9
             return false;
         }
 
+        static string Folder(string path)
+        {
+            try { if (!string.IsNullOrEmpty(path)) return Path.GetDirectoryName(path); } catch { }
+            return Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
+        }
+
         static void Open()
         {
-            string f = FilePicker.Pick(hwnd, false, L.T("Otvori tekst"), Path.GetDirectoryName(W.GetText(input)), null);
+            string f = FilePicker.Pick(hwnd, false, L.T("Otvori tekst"), Folder(W.GetText(input)), null);
             if (f == null) return;
             string t;
             try { t = Documents.Read(f); }
@@ -149,49 +137,79 @@ namespace EspeakDs9
             }
             text = t;
             W.SetWindowText(input, f);
-            W.SetWindowText(folder, Path.GetDirectoryName(f));
-            W.SetWindowText(name, Path.GetFileNameWithoutExtension(f));
             W.SendMessage(progress, 0x402 /* PBM_SETPOS */, IntPtr.Zero, IntPtr.Zero);
         }
 
-        static void StartOrStop()
+        static bool HaveText()
         {
-            if (running != 0) { Preview.Stop(); return; }   // WM_CONVERT_DONE puts the button back
-            if (text == null)
-            {
-                W.MessageBox(hwnd, L.T("Prvo otvorite datoteku s tekstom."), Program.Title, W.MB_OK | W.MB_ICONINFORMATION);
-                return;
-            }
-            bool mp3 = (int)W.SendMessage(format, 0x147, IntPtr.Zero, IntPtr.Zero) == 1;
-            string ext = mp3 ? ".mp3" : ".wav";
-            string n = W.GetText(name).Trim();
-            if (n.EndsWith(".mp3", StringComparison.OrdinalIgnoreCase) || n.EndsWith(".wav", StringComparison.OrdinalIgnoreCase)) n = n.Substring(0, n.Length - 4);
-            string dir = W.GetText(folder).Trim();
-            if (n.Length == 0 || n.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0)
-            {
-                W.MessageBox(hwnd, L.T("Upišite ispravno ime izlazne datoteke."), Program.Title, W.MB_OK | W.MB_ICONWARNING);
-                return;
-            }
-            if (!Directory.Exists(dir))
-            {
-                W.MessageBox(hwnd, L.T("Mapa za izlaznu datoteku ne postoji."), Program.Title, W.MB_OK | W.MB_ICONWARNING);
-                return;
-            }
-            string output = Path.Combine(dir, n + ext);
-            if (File.Exists(output) && W.MessageBox(hwnd, L.F("Datoteka {0} već postoji. Zamijeniti je?", n + ext), Program.Title,
-                W.MB_YESNO | W.MB_ICONQUESTION | W.MB_DEFBUTTON2) != W.IDYES) return;
+            if (text != null) return true;
+            W.MessageBox(hwnd, L.T("Prvo otvorite datoteku s tekstom."), Program.Title, W.MB_OK | W.MB_ICONINFORMATION);
+            return false;
+        }
 
+        static Preview.Request Request()
+        {
             int li = (int)W.SendMessage(langBox, 0x147, IntPtr.Zero, IntPtr.Zero);
             int vi = (int)W.SendMessage(variantBox, 0x147, IntPtr.Zero, IntPtr.Zero);
-            var r = new Preview.Request
+            return new Preview.Request
             {
                 Text = text,
                 Language = li >= 0 && li < SettingsWindow.Languages.Count ? SettingsWindow.Languages[li].Code : "hr",
                 VariantPath = vi > 0 && vi - 1 < variants.Count ? variants[vi - 1].Value : null,
                 Rate = W2.TrackbarGet(rate), Pitch = W2.TrackbarGet(pitch), Volume = W2.TrackbarGet(volume),
-                Output = output, Mp3 = mp3,
             };
+        }
+
+        // ---------- test ----------
+
+        static void TestOrStop()
+        {
+            if (testing != 0) { StopTest(); return; }
+            if (running != 0 || !HaveText()) return;
             Editor.StopPreview();
+            Preview.Request r = Request();
+            r.Device = Editor.Device;
+            testing = Preview.Play(hwnd, r);
+            if (testing != 0) W.SetWindowText(test, L.T("Zaustavi &test"));
+        }
+
+        public static void StopTest()
+        {
+            if (testing == 0) return;
+            Preview.Stop();
+            testing = 0;
+            W.SetWindowText(test, L.T("Pokreni &test"));
+        }
+
+        /// <summary>The end of a preview: true if it was the test.</summary>
+        public static bool PreviewDone(int gen)
+        {
+            if (gen == 0 || gen != testing) return false;
+            testing = 0;
+            W.SetWindowText(test, L.T("Pokreni &test"));
+            return true;
+        }
+
+        // ---------- conversion ----------
+
+        static void StartOrStop()
+        {
+            if (running != 0) { Preview.Stop(); return; }   // WM_CONVERT_DONE puts the button back
+            if (!HaveText()) return;
+            string inPath = W.GetText(input);
+            int type;
+            string output = FilePicker.Pick(hwnd, true, L.T("Spremi zvuk kao"), Folder(inPath), Path.GetFileNameWithoutExtension(inPath),
+                new[] { L.T("MP3 zvuk"), L.T("WAV zvuk") }, new[] { "*.mp3", "*.wav" }, out type);
+            if (output == null) return;
+            string ext = Path.GetExtension(output).ToLowerInvariant();
+            bool mp3 = ext == ".mp3" || (ext != ".wav" && type != 2);
+            if (ext != ".mp3" && ext != ".wav") output += mp3 ? ".mp3" : ".wav";
+
+            StopTest();
+            Editor.StopPreview();
+            Preview.Request r = Request();
+            r.Output = output;
+            r.Mp3 = mp3;
             W.SendMessage(progress, 0x402 /* PBM_SETPOS */, IntPtr.Zero, IntPtr.Zero);
             running = Preview.Convert(hwnd, r);
             W.SetWindowText(start, L.T("&Stop"));
@@ -206,17 +224,9 @@ namespace EspeakDs9
         {
             if (gen != running) return;
             running = 0;
-            W.SetWindowText(start, L.T("&Start"));
-            if (finished)
-            {
-                W.SendMessage(progress, 0x402, (IntPtr)100, IntPtr.Zero);
-                Izgovor.Reci(hwnd, L.T("Pretvaranje je gotovo."));
-            }
-            else
-            {
-                W.SendMessage(progress, 0x402, IntPtr.Zero, IntPtr.Zero);
-                Izgovor.Reci(hwnd, L.T("Pretvaranje je zaustavljeno."));
-            }
+            W.SetWindowText(start, L.T("&Start..."));
+            W.SendMessage(progress, 0x402, (IntPtr)(finished ? 100 : 0), IntPtr.Zero);
+            Izgovor.Reci(hwnd, finished ? L.T("Pretvaranje je gotovo.") : L.T("Pretvaranje je zaustavljeno."));
         }
 
         public static void Failed()
@@ -227,7 +237,7 @@ namespace EspeakDs9
         /// <summary>Asks before closing during a conversion. False = keep the window.</summary>
         public static bool CanClose()
         {
-            if (running == 0) return true;
+            if (running == 0) { StopTest(); return true; }
             if (W.MessageBox(hwnd, L.T("Pretvaranje je u tijeku. Prekinuti ga?"), Program.Title, W.MB_YESNO | W.MB_ICONQUESTION | W.MB_DEFBUTTON2) != W.IDYES) return false;
             Preview.Stop();
             return true;

@@ -224,6 +224,8 @@ namespace EspeakDs9
         void SetOkButtonLabel([MarshalAs(UnmanagedType.LPWStr)] string text);
         void SetFileNameLabel([MarshalAs(UnmanagedType.LPWStr)] string text);
         void GetResult(out IShellItem si);
+        void AddPlace(IShellItem si, int where);
+        void SetDefaultExtension([MarshalAs(UnmanagedType.LPWStr)] string ext);
     }
 
     [ComImport, Guid("43826d1e-e718-42ee-bc55-a1e261c37bfe"), InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
@@ -285,9 +287,34 @@ namespace EspeakDs9
         /// <summary>The chosen file, or null when cancelled.</summary>
         public static string Pick(IntPtr owner, bool save, string title, string folder, string fileName)
         {
+            int type;
+            return Pick(owner, save, title, folder, fileName, null, null, out type);
+        }
+
+        /// <summary>With file types (names and patterns such as "*.mp3"); type = the chosen one, from 1.
+        /// The first type gives the extension added when none is typed.</summary>
+        public static string Pick(IntPtr owner, bool save, string title, string folder, string fileName, string[] typeNames, string[] typeSpecs, out int type)
+        {
+            type = 0;
             var d = save ? (IFileDialog)new FileSaveDialogCo() : (IFileDialog)new FileOpenDialogCo();
+            IntPtr spec = IntPtr.Zero;
+            var strings = new System.Collections.Generic.List<IntPtr>();
             try
             {
+                if (typeNames != null && typeNames.Length > 0)
+                {
+                    spec = Marshal.AllocCoTaskMem(typeNames.Length * 2 * IntPtr.Size);
+                    for (int i = 0; i < typeNames.Length; i++)
+                    {
+                        IntPtr n = Marshal.StringToCoTaskMemUni(typeNames[i]), s = Marshal.StringToCoTaskMemUni(typeSpecs[i]);
+                        strings.Add(n); strings.Add(s);
+                        Marshal.WriteIntPtr(spec, (2 * i) * IntPtr.Size, n);
+                        Marshal.WriteIntPtr(spec, (2 * i + 1) * IntPtr.Size, s);
+                    }
+                    d.SetFileTypes((uint)typeNames.Length, spec);
+                    d.SetFileTypeIndex(1);
+                    d.SetDefaultExtension(typeSpecs[0].TrimStart('*', '.'));
+                }
                 d.SetOptions(0x40 /* FORCEFILESYSTEM */ | (save ? 0x2u /* OVERWRITEPROMPT */ : 0x1000u /* FILEMUSTEXIST */));
                 d.SetTitle(title);
                 if (!string.IsNullOrEmpty(folder) && Directory.Exists(folder))
@@ -307,9 +334,15 @@ namespace EspeakDs9
                 d.GetResult(out r);
                 string path;
                 r.GetDisplayName(0x80058000 /* SIGDN_FILESYSPATH */, out path);
+                if (spec != IntPtr.Zero) { uint ti; d.GetFileTypeIndex(out ti); type = (int)ti; }
                 return path;
             }
-            finally { Marshal.ReleaseComObject(d); }
+            finally
+            {
+                Marshal.ReleaseComObject(d);
+                foreach (IntPtr p in strings) Marshal.FreeCoTaskMem(p);
+                if (spec != IntPtr.Zero) Marshal.FreeCoTaskMem(spec);
+            }
         }
     }
 }

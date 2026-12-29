@@ -192,6 +192,9 @@ namespace EspeakDs9
             W.SetWindowText(readButton, L.T("Čit&aj"));
         }
 
+        /// <summary>The waveOut device chosen for the preview, -1 = the default one.</summary>
+        public static int Device { get { return (int)W.SendMessage(deviceBox, 0x147, IntPtr.Zero, IntPtr.Zero) - 1; } }
+
         public static void StopPreview() { if (speaking != 0) StopSpeaking(); }
 
         static void ReadOrStop() { if (speaking != 0) StopSpeaking(); else Speak(); }

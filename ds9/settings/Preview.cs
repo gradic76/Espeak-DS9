@@ -76,6 +76,14 @@ namespace EspeakDs9
             return Queue(hwnd, r);
         }
 
+        /// <summary>Plays text with the parameters of a request (the converter's test). 0 while converting.</summary>
+        public static int Play(IntPtr hwnd, Request r)
+        {
+            if (Converting) return 0;
+            r.Output = null;
+            return Queue(hwnd, r);
+        }
+
         static int Queue(IntPtr hwnd, Request r)
         {
             lock (lk)
