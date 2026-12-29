@@ -92,7 +92,7 @@ namespace EspeakDs9
             W.SendMessage(tb, 0x417 /* TBM_SETLINESIZE */, IntPtr.Zero, (IntPtr)line);
             W.SendMessage(tb, 0x415 /* TBM_SETPAGESIZE */, IntPtr.Zero, (IntPtr)page);
             W.SendMessage(tb, 0x405 /* TBM_SETPOS */, (IntPtr)1, (IntPtr)pos);
-            Acc.TrackbarValue(tb);   // the real value for screen readers, not a percentage of the range
+            Acc.Watch(tb);   // the real value for screen readers, not a percentage of the range
         }
 
         public static int TrackbarGet(IntPtr tb) { return (int)W.SendMessage(tb, 0x400 /* TBM_GETPOS */, IntPtr.Zero, IntPtr.Zero); }

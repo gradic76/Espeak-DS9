@@ -43,5 +43,46 @@ namespace EspeakDs9
         {
             if (W.ClassOf(tb) == "msctls_trackbar32") SetValue(tb, W2.TrackbarGet(tb).ToString());
         }
+
+        // JAWS still skipped a value now and then (author, 2026-12-29): it asks for the value as soon as
+        // the trackbar reports the move, which can be before WM_HSCROLL reaches the dialog. So the
+        // trackbar is subclassed and the value it is about to take is set before it moves.
+        static readonly SubclassProc trackbarProc = TrackbarProc;
+
+        public static void Watch(IntPtr tb)
+        {
+            W.SetWindowSubclass(tb, trackbarProc, (IntPtr)3, IntPtr.Zero);
+            TrackbarValue(tb);
+        }
+
+        static IntPtr TrackbarProc(IntPtr h, uint msg, IntPtr w, IntPtr l, IntPtr id, IntPtr data)
+        {
+            try
+            {
+                if (msg == W.WM_KEYDOWN)
+                {
+                    int pos = W2.TrackbarGet(h);
+                    int min = (int)W.SendMessage(h, 0x401 /* TBM_GETRANGEMIN */, IntPtr.Zero, IntPtr.Zero);
+                    int max = (int)W.SendMessage(h, 0x402 /* TBM_GETRANGEMAX */, IntPtr.Zero, IntPtr.Zero);
+                    int line = (int)W.SendMessage(h, 0x418 /* TBM_GETLINESIZE */, IntPtr.Zero, IntPtr.Zero);
+                    int page = (int)W.SendMessage(h, 0x416 /* TBM_GETPAGESIZE */, IntPtr.Zero, IntPtr.Zero);
+                    int next = pos;
+                    switch ((int)w)
+                    {
+                        case 0x27: case 0x28: next = pos + line; break;   // Right, Down
+                        case 0x25: case 0x26: next = pos - line; break;   // Left, Up
+                        case 0x22: next = pos + page; break;              // Page Down
+                        case 0x21: next = pos - page; break;              // Page Up
+                        case 0x24: next = min; break;                     // Home
+                        case 0x23: next = max; break;                     // End
+                    }
+                    if (next != pos) SetValue(h, Math.Max(min, Math.Min(max, next)).ToString());
+                }
+                IntPtr r = W.DefSubclassProc(h, msg, w, l);
+                if (msg == W.WM_KEYDOWN) TrackbarValue(h);   // whatever it really took
+                return r;
+            }
+            catch { return W.DefSubclassProc(h, msg, w, l); }
+        }
     }
 }
