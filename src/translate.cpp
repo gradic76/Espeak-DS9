@@ -1864,10 +1864,10 @@ static int SupSubSplice(char *source, short *charix, int start, int c)
 			q--;
 			letters++;
 		}
-		if((letters >= 1) && (letters <= 2) && (q >= 1) && (source[q] == ' '))
+		if((letters >= 1) && (letters <= 2))
 		{
-			while((q > 0) && (source[q] == ' ')) q--;
-			if((source[q] >= '0') && (source[q] <= '9'))
+			while((q >= 0) && (source[q] == ' ')) q--;   // "5 m²" and "5m²"
+			if((q >= 0) && (source[q] >= '0') && (source[q] <= '9'))
 				return(-1);
 		}
 	}
