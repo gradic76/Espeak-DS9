@@ -31,17 +31,27 @@ namespace EspeakDs9
         public static void AddControls(DlgTemplate t)
         {
             const uint TAB = W.WS_TABSTOP;
-            t.Add(TAB, 0, 12, 22, 60, 14, ID_FILE, W.BUTTON, L.T("&Datoteka"));
-            t.Add(W.SS_LEFT | W.SS_NOPREFIX, 0, 78, 25, 210, 9, ID_FILE_NAME, W.STATIC, "");
-            t.Add(W.SS_LEFT, 0, 12, 42, 70, 9, ID_LANG_LABEL, W.STATIC, L.T("&Jezik probe:"));
-            t.Add(TAB | W.CBS_DROPDOWNLIST | W.WS_VSCROLL, 0, 84, 40, 204, 150, ID_LANG, W.COMBOBOX, "");
-            t.Add(W.SS_LEFT, 0, 12, 58, 70, 9, ID_DEVICE_LABEL, W.STATIC, L.T("&Uređaj za probu:"));
-            t.Add(TAB | W.CBS_DROPDOWNLIST | W.WS_VSCROLL, 0, 84, 56, 204, 100, ID_DEVICE, W.COMBOBOX, "");
+            // the label column and the buttons are as wide as the texts of the current language
+            int lw = 70, fw, rw;
+            using (var m = new W.Measure())
+            {
+                foreach (string s in new[] { "&Jezik probe:", "&Uređaj za probu:" }) lw = Math.Max(lw, m.Width(L.T(s)) + 2);
+                fw = Math.Max(60, m.Width(L.T("&Datoteka")) + 14);
+                rw = Math.Max(60, Math.Max(m.Width(L.T("Čit&aj")), m.Width(L.T("Zaust&avi"))) + 14);
+            }
+            lw = Math.Min(lw, 150);
+            int cx = 14 + lw, cw = 288 - cx;
+            t.Add(TAB, 0, 12, 22, fw, 14, ID_FILE, W.BUTTON, L.T("&Datoteka"));
+            t.Add(W.SS_LEFT | W.SS_NOPREFIX, 0, 18 + fw, 25, 270 - fw, 9, ID_FILE_NAME, W.STATIC, "");
+            t.Add(W.SS_LEFT, 0, 12, 42, lw, 9, ID_LANG_LABEL, W.STATIC, L.T("&Jezik probe:"));
+            t.Add(TAB | W.CBS_DROPDOWNLIST | W.WS_VSCROLL, 0, cx, 40, cw, 150, ID_LANG, W.COMBOBOX, "");
+            t.Add(W.SS_LEFT, 0, 12, 58, lw, 9, ID_DEVICE_LABEL, W.STATIC, L.T("&Uređaj za probu:"));
+            t.Add(TAB | W.CBS_DROPDOWNLIST | W.WS_VSCROLL, 0, cx, 56, cw, 100, ID_DEVICE, W.COMBOBOX, "");
             t.Add(W.SS_LEFT, 0, 12, 74, 276, 9, ID_TEXT_LABEL, W.STATIC, L.T("&Tekst za probu:"));
             t.Add(TAB | W.ES_MULTILINE | W.ES_AUTOVSCROLL | 0x1000 /* ES_WANTRETURN */ | W.WS_VSCROLL, W.WS_EX_CLIENTEDGE,
                 12, 84, 276, 50, ID_TEXT, W.EDIT, "");
-            t.Add(TAB, 0, 12, 138, 60, 14, ID_READ, W.BUTTON, L.T("Čit&aj"));
-            t.Add(TAB | W.BS_AUTOCHECKBOX, 0, 80, 140, 200, 10, ID_BYPASS, W.BUTTON, L.T("&Bypass (polazna varijanta)"));
+            t.Add(TAB, 0, 12, 138, rw, 14, ID_READ, W.BUTTON, L.T("Čit&aj"));
+            t.Add(TAB | W.BS_AUTOCHECKBOX, 0, 18 + rw, 140, 270 - rw, 10, ID_BYPASS, W.BUTTON, L.T("&Bypass (polazna varijanta)"));
             t.Add(W.SS_LEFT, 0, 12, 158, 150, 9, ID_PARAMS_LABEL, W.STATIC, L.T("Pa&rametri:"));
             t.Add(TAB | W.WS_VSCROLL | 0x1 /* LBS_NOTIFY */ | 0x800000 /* WS_BORDER */, 0, 12, 168, 150, 86, ID_PARAMS, (ushort)0x83 /* LISTBOX */, "");
             t.Add(W.SS_LEFT, 0, 170, 168, 118, 18, ID_VALUE_LABEL, W.STATIC, "");

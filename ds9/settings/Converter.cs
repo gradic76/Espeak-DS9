@@ -27,23 +27,34 @@ namespace EspeakDs9
         public static void AddControls(DlgTemplate t)
         {
             const uint TAB = W.WS_TABSTOP;
-            t.Add(W.SS_LEFT, 0, 12, 24, 70, 9, ID_IN_LABEL, W.STATIC, L.T("Ulazna datoteka:"));
-            t.Add(TAB | W.ES_READONLY | W.ES_AUTOHSCROLL, W.WS_EX_CLIENTEDGE, 84, 22, 150, 12, ID_IN, W.EDIT, "");
+            // the label column and the buttons are as wide as the texts of the current language
+            int lw = 70, tw, sw;
+            using (var m = new W.Measure())
+            {
+                foreach (string s in new[] { "Ulazna datoteka:", "&Jezik:", "&Varijanta:", "&Brzina (posto):", "V&isina:", "&Glasnoća (posto):", "Napredak:" })
+                    lw = Math.Max(lw, m.Width(L.T(s)) + 2);
+                tw = Math.Max(80, Math.Max(m.Width(L.T("Pokreni &test")), m.Width(L.T("Zaustavi &test"))) + 14);
+                sw = Math.Max(60, Math.Max(m.Width(L.T("&Start...")), m.Width(L.T("&Stop"))) + 14);
+            }
+            lw = Math.Min(lw, 150);
+            int cx = 14 + lw, cw = 288 - cx;
+            t.Add(W.SS_LEFT, 0, 12, 24, lw, 9, ID_IN_LABEL, W.STATIC, L.T("Ulazna datoteka:"));
+            t.Add(TAB | W.ES_READONLY | W.ES_AUTOHSCROLL, W.WS_EX_CLIENTEDGE, cx, 22, cw - 54, 12, ID_IN, W.EDIT, "");
             t.Add(TAB, 0, 238, 21, 50, 14, ID_OPEN, W.BUTTON, L.T("Otv&ori..."));
-            t.Add(W.SS_LEFT, 0, 12, 42, 70, 9, ID_LANG_LABEL, W.STATIC, L.T("&Jezik:"));
-            t.Add(TAB | W.CBS_DROPDOWNLIST | W.WS_VSCROLL, 0, 84, 40, 204, 150, ID_LANG, W.COMBOBOX, "");
-            t.Add(W.SS_LEFT, 0, 12, 58, 70, 9, ID_VARIANT_LABEL, W.STATIC, L.T("&Varijanta:"));
-            t.Add(TAB | W.CBS_DROPDOWNLIST | W.WS_VSCROLL, 0, 84, 56, 204, 150, ID_VARIANT, W.COMBOBOX, "");
-            t.Add(W.SS_LEFT, 0, 12, 76, 70, 9, ID_RATE_LABEL, W.STATIC, L.T("&Brzina (posto):"));
-            t.Add(TAB, 0, 84, 74, 204, 14, ID_RATE, "msctls_trackbar32", "");
-            t.Add(W.SS_LEFT, 0, 12, 94, 70, 9, ID_PITCH_LABEL, W.STATIC, L.T("V&isina:"));
-            t.Add(TAB, 0, 84, 92, 204, 14, ID_PITCH, "msctls_trackbar32", "");
-            t.Add(W.SS_LEFT, 0, 12, 112, 70, 9, ID_VOLUME_LABEL, W.STATIC, L.T("&Glasnoća (posto):"));
-            t.Add(TAB, 0, 84, 110, 204, 14, ID_VOLUME, "msctls_trackbar32", "");
-            t.Add(TAB, 0, 12, 134, 80, 14, ID_TEST, W.BUTTON, L.T("Pokreni &test"));
-            t.Add(TAB, 0, 98, 134, 60, 14, ID_START, W.BUTTON, L.T("&Start..."));
-            t.Add(W.SS_LEFT, 0, 12, 158, 70, 9, ID_PROGRESS_LABEL, W.STATIC, L.T("Napredak:"));
-            t.Add(0, 0, 84, 156, 204, 12, ID_PROGRESS, "msctls_progress32", "");
+            t.Add(W.SS_LEFT, 0, 12, 42, lw, 9, ID_LANG_LABEL, W.STATIC, L.T("&Jezik:"));
+            t.Add(TAB | W.CBS_DROPDOWNLIST | W.WS_VSCROLL, 0, cx, 40, cw, 150, ID_LANG, W.COMBOBOX, "");
+            t.Add(W.SS_LEFT, 0, 12, 58, lw, 9, ID_VARIANT_LABEL, W.STATIC, L.T("&Varijanta:"));
+            t.Add(TAB | W.CBS_DROPDOWNLIST | W.WS_VSCROLL, 0, cx, 56, cw, 150, ID_VARIANT, W.COMBOBOX, "");
+            t.Add(W.SS_LEFT, 0, 12, 76, lw, 9, ID_RATE_LABEL, W.STATIC, L.T("&Brzina (posto):"));
+            t.Add(TAB, 0, cx, 74, cw, 14, ID_RATE, "msctls_trackbar32", "");
+            t.Add(W.SS_LEFT, 0, 12, 94, lw, 9, ID_PITCH_LABEL, W.STATIC, L.T("V&isina:"));
+            t.Add(TAB, 0, cx, 92, cw, 14, ID_PITCH, "msctls_trackbar32", "");
+            t.Add(W.SS_LEFT, 0, 12, 112, lw, 9, ID_VOLUME_LABEL, W.STATIC, L.T("&Glasnoća (posto):"));
+            t.Add(TAB, 0, cx, 110, cw, 14, ID_VOLUME, "msctls_trackbar32", "");
+            t.Add(TAB, 0, 12, 134, tw, 14, ID_TEST, W.BUTTON, L.T("Pokreni &test"));
+            t.Add(TAB, 0, 18 + tw, 134, sw, 14, ID_START, W.BUTTON, L.T("&Start..."));
+            t.Add(W.SS_LEFT, 0, 12, 158, lw, 9, ID_PROGRESS_LABEL, W.STATIC, L.T("Napredak:"));
+            t.Add(0, 0, cx, 156, cw, 12, ID_PROGRESS, "msctls_progress32", "");
         }
 
         public static void Init(IntPtr dialog)

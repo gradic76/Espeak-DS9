@@ -74,6 +74,8 @@ rem Settings program (C#, .NET Framework 4.8, x64; the x64 package only)
 if /i "%ARCH%"=="x64" "%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe" -nologo -target:winexe -platform:x64 -win32manifest:"%ROOT%\ds9\settings\app.manifest" -r:System.IO.Compression.dll -out:"%OUT%\dist\eSpeakDS9Settings.exe" "%ROOT%\ds9\settings\*.cs" || exit /b 1
 rem NVDA Controller Client (LGPL 2.1, licence alongside): the end of a conversion is said without moving the focus
 if /i "%ARCH%"=="x64" copy /y "%ROOT%\ds9\settings\lib\nvdaControllerClient*" "%OUT%\dist" >nul || exit /b 1
+rem Interface languages (Croatian is in the code)
+if /i "%ARCH%"=="x64" xcopy /i /q /y "%ROOT%\ds9\settings\jezici\*.lang" "%OUT%\dist\jezici\" >nul || exit /b 1
 mkdir "%OUT%\tests" || exit /b 1
 copy /y "%OUT%\sapi\marktest.exe" "%OUT%\tests" >nul || exit /b 1
 copy /y "%OUT%\sapi\espeak_sapi_trace.dll" "%OUT%\tests" >nul || exit /b 1

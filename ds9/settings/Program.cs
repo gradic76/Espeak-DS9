@@ -38,9 +38,10 @@ namespace EspeakDs9
                 L.Init();
                 try { return Converter.CommandLine(args); } catch (Exception e) { Console.Error.WriteLine(e.Message); return 2; }
             }
-            L.Init();
+            bool check = args.Length >= 1 && args[0] == "/uicheck";
+            L.Init(check && args.Length > 1 ? args[1] : null);   // /uicheck de: the window in another language
             W2.InitControls();
-            SettingsWindow.Run(args.Length == 1 && args[0] == "/uicheck");
+            SettingsWindow.Run(check);
             return 0;
         }
 
@@ -76,7 +77,8 @@ namespace EspeakDs9
         const int ID_TABS = 100, ID_TREE_LABEL = 101, ID_TREE = 102, ID_VARIANT_LABEL = 103, ID_VARIANT = 104,
             ID_ADD = 105, ID_LIST_LABEL = 106, ID_LIST = 107, ID_REMOVE = 108,
             ID_RATE_LABEL = 109, ID_RATE = 110, ID_PITCH_LABEL = 111, ID_PITCH = 112, ID_VOLUME_LABEL = 113, ID_VOLUME = 114,
-            ID_SWITCH = 115, ID_APPLY = 116;
+            ID_SWITCH = 115, ID_APPLY = 116, ID_CANCEL = 117,
+            CMD_HELP = 500, CMD_WHATS_NEW = 501, CMD_ABOUT = 502, CMD_EXIT = 503;
         static readonly int[] page1 = { ID_TREE_LABEL, ID_TREE, ID_VARIANT_LABEL, ID_VARIANT, ID_ADD, ID_LIST_LABEL, ID_LIST, ID_REMOVE,
             ID_RATE_LABEL, ID_RATE, ID_PITCH_LABEL, ID_PITCH, ID_VOLUME_LABEL, ID_VOLUME, ID_SWITCH };
 
@@ -119,7 +121,8 @@ namespace EspeakDs9
             Converter.AddControls(t);
             // buttons
             t.Add(TAB | 1 /* BS_DEFPUSHBUTTON */, 0, 134, 270, 50, 14, W.IDOK, W.BUTTON, L.T("U redu"));
-            t.Add(TAB, 0, 188, 270, 50, 14, W.IDCANCEL, W.BUTTON, L.T("Odustani"));
+            // Not IDCANCEL: Esc does not close the window, only Alt+F4, Cancel and Exit do (author, 2026-12-29).
+            t.Add(TAB, 0, 188, 270, 50, 14, ID_CANCEL, W.BUTTON, L.T("Odustani"));
             t.Add(TAB, 0, 242, 270, 54, 14, ID_APPLY, W.BUTTON, L.T("&Primijeni"));
             // Not visible yet: shown after the pages are in place (JAWS reads hidden labels otherwise).
             IntPtr p = t.Build(Program.Title, W.WS_POPUP | W.WS_CAPTION | W.WS_SYSMENU | W.WS_MINIMIZEBOX | W.DS_MODALFRAME | W.DS_CENTER,
@@ -211,7 +214,11 @@ namespace EspeakDs9
                     case W.WM_COMMAND:
                         int id = W.Low(w), code = W.High(w);
                         if (id == W.IDOK) { if (Apply() && CanClose()) Close(); }
-                        else if (id == W.IDCANCEL) { if (CanClose()) Close(); }
+                        else if (id == ID_CANCEL || id == CMD_EXIT) { if (CanClose()) Close(); }
+                        else if (id == W.IDCANCEL) { }   // Esc: nothing
+                        else if (id == CMD_HELP) Info.Help(Hwnd);
+                        else if (id == CMD_WHATS_NEW) Info.WhatsNew(Hwnd);
+                        else if (id == CMD_ABOUT) Info.About(Hwnd);
                         else if (id == ID_APPLY) Apply();
                         else if (id == ID_ADD) Add();
                         else if (id == ID_REMOVE) Remove();
@@ -241,6 +248,9 @@ namespace EspeakDs9
                     case Preview.WM_CONVERT_DONE:
                         Converter.Done((int)w, (long)l == 1);
                         return IntPtr.Zero;
+                    case W.WM_HELP:
+                        Info.Help(h);
+                        return (IntPtr)1;
                     case W.WM_CLOSE:
                         if (CanClose()) Close();
                         return (IntPtr)1;
@@ -255,6 +265,22 @@ namespace EspeakDs9
         }
 
         static bool CanClose() { return Editor.CanClose() && Converter.CanClose(); }
+
+        /// <summary>The menu bar: Help (F1), What's New, About, Exit (Alt+F4). The window grows by the menu's height.</summary>
+        static void AddMenu()
+        {
+            IntPtr bar = W2.CreateMenu(), m = W.CreatePopupMenu();
+            W.AppendMenu(m, 0, (IntPtr)CMD_HELP, L.T("&Pomoć") + "	F1");
+            W.AppendMenu(m, 0, (IntPtr)CMD_WHATS_NEW, L.T("Š&to je novo"));
+            W.AppendMenu(m, 0, (IntPtr)CMD_ABOUT, L.T("&O programu"));
+            W.AppendMenu(m, 0x800 /* MF_SEPARATOR */, IntPtr.Zero, null);
+            W.AppendMenu(m, 0, (IntPtr)CMD_EXIT, L.T("&Izlaz") + "	Alt+F4");
+            W.AppendMenu(bar, 0x10 /* MF_POPUP */, m, L.T("Po&moć"));
+            W.RECT r;
+            W.GetWindowRect(Hwnd, out r);
+            W2.SetMenu(Hwnd, bar);
+            W2.SetWindowPos(Hwnd, IntPtr.Zero, 0, 0, r.R - r.L, r.B - r.T + W2.GetSystemMetrics(15 /* SM_CYMENU */), 0x2 | 0x4 /* NOMOVE, NOZORDER */);
+        }
 
         static void Close()
         {
@@ -309,6 +335,7 @@ namespace EspeakDs9
             W2.TrackbarSetup(volume, 0, 200, 5, 25, Clamp(Voices.GetSetting("Volume", 100), 0, 200));
             W.SendMessage(switchBox, W.BM_SETCHECK, (IntPtr)(Voices.GetSetting("LanguageSwitch", 0) != 0 ? 1 : 0), IntPtr.Zero);
 
+            AddMenu();
             Editor.Init(Hwnd);
             Converter.Init(Hwnd);
             ShowPage(0);

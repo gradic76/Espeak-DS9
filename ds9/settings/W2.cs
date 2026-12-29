@@ -27,6 +27,10 @@ namespace EspeakDs9
         [DllImport("user32.dll")] public static extern IntPtr GetParent(IntPtr h);
         [DllImport("user32.dll")] public static extern IntPtr GetFocus();
         [DllImport("user32.dll")] public static extern bool IsWindowVisible(IntPtr h);
+        [DllImport("user32.dll")] public static extern IntPtr CreateMenu();
+        [DllImport("user32.dll")] public static extern bool SetMenu(IntPtr h, IntPtr menu);
+        [DllImport("user32.dll")] public static extern int GetSystemMetrics(int index);
+        [DllImport("user32.dll")] public static extern bool SetWindowPos(IntPtr h, IntPtr after, int x, int y, int cx, int cy, uint flags);
         [DllImport("user32.dll", CharSet = CharSet.Unicode)] public static extern bool InsertMenu(IntPtr m, uint pos, uint flags, IntPtr id, string text);
 
         [StructLayout(LayoutKind.Sequential)] struct INITCOMMONCONTROLSEX { public int size; public uint icc; }
