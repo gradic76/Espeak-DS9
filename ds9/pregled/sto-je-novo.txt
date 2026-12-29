@@ -1,11 +1,14 @@
+Što je novo? v2.0.0 Inicijalna inačica DS9
+
 ISPRAVCI
 
-- Ispravljen izgovor stiliziranih Eksponenata, razlomaka, matematičkih znakova, stupnjeva i sličnih stvari.
+- Ispravljen izgovor stiliziranih eksponenata, razlomaka, matematičkih znakova, stupnjeva i sličnih stvari.
+- Gornji i donji indeksi čitaju se kao "eksponent" i "indeks": "x²" je "iks eksponent dva", "H₂O" je "ha indeks dva o".
 - Rimski brojevi se više ne pretvaraju u brojeve i ne najavljuju, nego se slovkaju.
 - Brojevi s razdjelnikom tisućica (150.000,23 ili 1 234 567) čitaju se kao jedan broj. 
 - Kod kombiniranih izraza za brojeve pravilno sklanjamo određene stvari; 21 tisuću je sad 21 tisuća.
 - Simboli i valute imaju hrvatske nazive: & je "end", @ "pri", # "ljestve", ™ "žig", ® "registrirano", · "srednja točka". Valute £, ¥, ¢, ₹, ₽, ₺, ₩, ₿, ₴ i ₣ čitaju se svojim nazivima.
-- Mjerne jedinice s posebnim znakom (°, ′, ″, ², ³, km/h, ‰ i valute) čitaju se punim nazivom i sklanjaju prema broju. "$5" je "pet dolara". Jedinice samo od slova (kg, km, V) čitaju se kako pišu.
+- Mjerne jedinice s posebnim znakom (°, ′, ″, ², ³, km/h, ‰ i valute) čitaju se punim nazivom i sklanjaju prema broju kad stoje uz broj. "$5" je "pet dolara". Jedinice samo od slova (kg, km, V) čitaju se kako pišu.
 - Tekst na drugom pismu najavljuje se na hrvatskom (kinesko, hebrejsko, arapsko...). Ćirilica (srpska, makedonska, bugarska) čita se bez najave, istim glasom.
 - Uz izgovor interpunkcije zagrade i navodnici više ne zvuče kao "ikona".
 - Ispravljene su izvorne greške koje su kvarile rječnik kod dugih unosa i dugih redaka.
@@ -16,7 +19,8 @@ NOVO
 - Ukrasna slova (matematička, pune širine, zaokružena) čitaju se kao obična slova. Znakovi iz privatnog područja Unicodea čitaju se kao "ikona".
 - Espeak DS9 sada dolazi s preko 100 ugrađenih varijanti.
 - Glas radi u 32-bitnim i 64-bitnim programima. Ima vlastiti naziv, pa može stajati uz stari eSpeak.
-- Osmišljeno je i ugrađeno grafičko sučelje za postavke.
-- Postavljanje Osnovne brzine, visine i glasnoće te podešavanje automatske promjene jezika.
-- Osmišljen je i dodan uređivač varijanti. Sad možete raditi svoje vlastite varijante koristeći 45 parametara i pregled uživo.
-- Ugrađen je osnovni pretvarač iz teksta u zvuk. Datoteke u txt, docx, odt, rtf, html i epub obliku možete pretvoriti u wav ili mp3. Izlaz je jedna datoteka a dostupne su kontrole za glas, brzinu, visinu i glasnoću.
+- Osmišljeno je i ugrađeno grafičko sučelje za postavke (samo SAPI 5).
+- Postavljanje osnovne brzine, visine i glasnoće te podešavanje automatske promjene jezika.
+- Osmišljen je i dodan uređivač varijanti. Sad možete raditi svoje vlastite varijante koristeći 45 parametara i pregled uživo (samo SAPI 5).
+- Ugrađen je osnovni pretvarač iz teksta u zvuk. Datoteke u txt, docx, odt, rtf, html i epub obliku možete pretvoriti u wav ili mp3. Izlaz je jedna datoteka a dostupne su kontrole za glas, brzinu, visinu i glasnoću (samo SAPI 5).
+- I posljednje, ali ne manje bitno, samostalni NVDA dodatak.
