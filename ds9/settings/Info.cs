@@ -3,7 +3,7 @@
 using System;
 using System.Reflection;
 
-[assembly: AssemblyVersion("0.1.0.0")]
+[assembly: AssemblyVersion("2.0.0.0")]
 [assembly: AssemblyTitle("eSpeak DS9")]
 [assembly: AssemblyProduct("eSpeak DS9")]
 
@@ -13,7 +13,7 @@ namespace EspeakDs9
     {
         public static string Version
         {
-            get { Version v = Assembly.GetExecutingAssembly().GetName().Version; return v.Major + "." + v.Minor + (v.Build > 0 ? "." + v.Build : ""); }
+            get { Version v = Assembly.GetExecutingAssembly().GetName().Version; return v.Major + "." + v.Minor + "." + v.Build; }
         }
 
         public static void Help(IntPtr owner)

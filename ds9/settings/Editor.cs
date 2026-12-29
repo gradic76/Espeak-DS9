@@ -299,11 +299,15 @@ namespace EspeakDs9
             Load(Variant.New(), null);
         }
 
+
+        // Variants are saved in their standard folder, espeak-data\voices\!v next to the engine
+        // (author, 2026-12-29), where the voices and the other tabs find them. That folder is in
+        // Program Files, so the file is written to a temporary one and copied in as administrator.
+
         static void Open()
         {
             if (!CanClose()) return;
-            string folder = Directory.Exists(Voices.UserVariantsDir) && Directory.GetFiles(Voices.UserVariantsDir).Length > 0 ? Voices.UserVariantsDir : Voices.BuiltInVariantsDir;
-            string f = FilePicker.Pick(hwnd, false, L.T("Otvori varijantu"), folder, null);
+            string f = FilePicker.Pick(hwnd, false, L.T("Otvori varijantu"), Voices.BuiltInVariantsDir, null);
             if (f == null) return;
             StopSpeaking();
             Load(Variant.Load(f), f);
@@ -316,19 +320,18 @@ namespace EspeakDs9
 
         static bool Save()
         {
-            if (variant.Path == null || InBuiltIn(variant.Path)) return SaveAs();
+            if (variant.Path == null) return SaveAs();
             return Write(variant.Path);
         }
 
         static bool SaveAs()
         {
             string start = variant.Path != null ? Path.GetFileName(variant.Path) : "";
-            Directory.CreateDirectory(Voices.UserVariantsDir);
             while (true)
             {
-                string f = FilePicker.Pick(hwnd, true, L.T("Spremi varijantu kao"), Voices.UserVariantsDir, start);
+                string f = FilePicker.Pick(hwnd, true, L.T("Spremi varijantu kao"), Voices.BuiltInVariantsDir, start);
                 if (f == null) return false;
-                if (Voices.ValidVariantName(Path.GetFileName(f))) return Write(f);
+                if (!InBuiltIn(f) || Voices.ValidVariantName(Path.GetFileName(f))) return Write(f);
                 W.MessageBox(hwnd, L.T("Ime varijante smije imati samo engleska slova, brojke, crticu i podvlaku, najviše 30 znakova, bez nastavka."),
                     Program.Title, W.MB_OK | W.MB_ICONWARNING);
                 start = Path.GetFileName(f);
@@ -339,15 +342,26 @@ namespace EspeakDs9
         {
             string name = Path.GetFileName(path);
             bool renamed = variant.Path == null || !string.Equals(Path.GetFileName(variant.Path), name, StringComparison.OrdinalIgnoreCase);
-            variant.Save(path, renamed ? name : null);
+            string text = variant.Text(renamed ? name : null);
+            if (InBuiltIn(path))
+            {
+                string temp = Path.Combine(Path.GetTempPath(), "espeak-ds9-variant-" + Guid.NewGuid().ToString("N"));
+                File.WriteAllText(temp, text, Encoding.Default);
+                int exit;
+                try { exit = Program.Elevated(hwnd, new List<string> { "copy|" + temp + "|" + name }); }
+                finally { try { File.Delete(temp); } catch { } }
+                if (exit != 0)
+                {
+                    if (exit != -1) W.MessageBox(hwnd, L.T("Varijanta nije spremljena."), Program.Title, W.MB_OK | W.MB_ICONERROR);
+                    return false;
+                }
+            }
+            else File.WriteAllText(path, text, Encoding.Default);   // an export somewhere else
+            variant.Saved(path);
             original = path;
             UpdateName();
             SettingsWindow.FillVariants(null);
             Converter.FillVariants();
-            // A registered voice uses a copy next to the engine: refresh it.
-            bool inUserDir = string.Equals(Path.GetDirectoryName(Path.GetFullPath(path)).TrimEnd('\\'), Voices.UserVariantsDir.TrimEnd('\\'), StringComparison.OrdinalIgnoreCase);
-            if (inUserDir && Voices.UserVariantInstalled(name))
-                Program.Elevated(hwnd, new List<string> { "copy|" + path + "|" + name });
             return true;
         }
 

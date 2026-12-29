@@ -100,7 +100,6 @@ namespace EspeakDs9
 
         /// <summary>The user's own variants (made in the editor): Documents\eSpeak DS9.
         /// When a voice with one is registered, the file is copied to espeak-data\voices\!v\user.</summary>
-        public static string UserVariantsDir { get { return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "eSpeak DS9"); } }
         public static string BuiltInVariantsDir { get { return Path.Combine(VoicesDir, "!v"); } }
 
         /// <summary>A name the engine and the registry can take: ASCII letters, digits, - and _, up to 30.</summary>
@@ -120,10 +119,6 @@ namespace EspeakDs9
             if (Directory.Exists(BuiltInVariantsDir)) foreach (string f in Directory.GetFiles(BuiltInVariantsDir)) names.Add(Path.GetFileName(f));
             names.Sort(StringComparer.OrdinalIgnoreCase);
             foreach (string n in names) r.Add(new KeyValuePair<string, string>(n, Path.Combine(BuiltInVariantsDir, n)));
-            names.Clear();
-            try { if (Directory.Exists(UserVariantsDir)) foreach (string f in Directory.GetFiles(UserVariantsDir)) if (ValidVariantName(Path.GetFileName(f))) names.Add(Path.GetFileName(f)); } catch { }
-            names.Sort(StringComparer.OrdinalIgnoreCase);
-            foreach (string n in names) r.Add(new KeyValuePair<string, string>(UserPrefix + n, Path.Combine(UserVariantsDir, n)));
             return r;
         }
 
@@ -194,7 +189,11 @@ namespace EspeakDs9
             foreach (string line in File.ReadAllLines(file, Encoding.UTF8))
             {
                 string[] p = line.Split('|');
-                if (p.Length == 3 && p[0] == "copy") { try { CopyUserVariant(p[1], UserPrefix + p[2]); } catch { errors++; } continue; }
+                if (p.Length == 3 && p[0] == "copy")   // a variant saved by the editor into its standard folder
+                {
+                    try { if (ValidVariantName(p[2])) File.Copy(p[1], Path.Combine(BuiltInVariantsDir, p[2]), true); else errors++; } catch { errors++; }
+                    continue;
+                }
                 if (p.Length < 2 || !p[1].StartsWith(KeyPrefix, StringComparison.Ordinal) || p[1].IndexOf('\\') >= 0) continue;
                 foreach (RegistryView view in new[] { RegistryView.Registry64, RegistryView.Registry32 })
                 {

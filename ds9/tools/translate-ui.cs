@@ -60,11 +60,11 @@ class TranslateUi
                     // An existing file: only the lines still equal to the English go again (the model left
                     // Persian half in English, Hungarian whole sentences). Others keep their translation.
                     got = Read(outFile);
-                    var again = hrKeys.Where(k => got.ContainsKey(k) && (Norm(got[k]) == Norm(en[k]) || Norm(got[k]) == Norm(k)) && en[k] != "{0}" && !en[k].StartsWith("eSpeak")).ToList();
+                    var again = hrKeys.Where(k => !got.ContainsKey(k) || (Norm(got[k]) == Norm(en[k]) || Norm(got[k]) == Norm(k)) && en[k] != "{0}" && !en[k].StartsWith("eSpeak")).ToList();
                     if (again.Count == 0) { Console.WriteLine(tag + ": nista za dopunu"); continue; }
                     var fill = Translate(name, again, en, true);
                     int changed = 0;
-                    foreach (string k in again) if (fill[k] != got[k]) { got[k] = fill[k]; changed++; }
+                    foreach (string k in again) { string old; if (!got.TryGetValue(k, out old) || fill[k] != old) { got[k] = fill[k]; changed++; } }
                     Console.WriteLine(tag + ": dopuna " + changed + " od " + again.Count);
                 }
                 else got = Translate(name, hrKeys, en, false);

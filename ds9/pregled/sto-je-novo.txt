@@ -1,51 +1,22 @@
-eSpeak DS9: što je ispravljeno i dodano (nacrt za What's New, 2026-12-29)
-
-Polazište je eSpeak 1.48.04 Jonathana Duddingtona.
-
-
 ISPRAVCI
 
-1. Eksponenti ², ³ i ¹ više se na Windowsima ne čitaju kao obične znamenke. Kvadratni i kubni metar čitaju se punim nazivom, s oblikom prema broju.
-
-2. Razlomci (½, ⅓, ¼ i ostali) i matematički znakovi imaju hrvatske nazive. "1½" je "jedan i polovina".
-
-3. Stupnjevi Celzija i Fahrenheita, kelvin, Réaumur i Rankine čitaju se punim nazivom i sklanjaju prema broju: "21 stupanj Celzija", "5 stupnjeva Celzija". Prepoznaje se i JAWS-ov zapis "°Celcius".
-
-4. Rimski brojevi se više ne pretvaraju u brojeve i ne najavljuju, nego se slovkaju: "XIV" je "iks i ve". Ispravljena je i izvorna greška koja nije dopuštala ponovljeni M.
-
-5. Brojevi s razdjelnikom tisućica (150.000,23 ili 1 234 567) čitaju se kao jedan broj. Točka i razmak razdvajaju tisućice samo kad iza njih slijede skupine od točno tri znamenke.
-
-6. 21, 31 i 101 tisuća ili milijarda čitaju se u ispravnom obliku: "dvadeset jedna tisuća".
-
-7. Simboli i valute imaju hrvatske nazive: & je "end", @ "pri", # "ljestve", ™ "žig", ® "registrirano", · "srednja točka". Valute £, ¥, ¢, ₹, ₽, ₺, ₩, ₿, ₴ i ₣ čitaju se svojim nazivima.
-
-8. Mjerne jedinice s posebnim znakom (°, ′, ″, ², ³, km/h, ‰ i valute) čitaju se punim nazivom i sklanjaju prema broju. "$5" je "pet dolara". Jedinice samo od slova (kg, km, V) čitaju se kako pišu.
-
-9. Tekst na drugom pismu najavljuje se na hrvatskom (kinesko, hebrejsko, arapsko...). Ćirilica (srpska, makedonska, bugarska) čita se bez najave, istim glasom.
-
-10. Uz izgovor interpunkcije zagrade i navodnici više ne zvuče kao "ikona".
-
-11. Ispravljene su izvorne greške koje su kvarile rječnik kod dugih unosa i dugih redaka.
-
+- Ispravljen izgovor stiliziranih Eksponenata, razlomaka, matematičkih znakova, stupnjeva i sličnih stvari.
+- Rimski brojevi se više ne pretvaraju u brojeve i ne najavljuju, nego se slovkaju.
+- Brojevi s razdjelnikom tisućica (150.000,23 ili 1 234 567) čitaju se kao jedan broj. 
+- Kod kombiniranih izraza za brojeve pravilno sklanjamo određene stvari; 21 tisuću je sad 21 tisuća.
+- Simboli i valute imaju hrvatske nazive: & je "end", @ "pri", # "ljestve", ™ "žig", ® "registrirano", · "srednja točka". Valute £, ¥, ¢, ₹, ₽, ₺, ₩, ₿, ₴ i ₣ čitaju se svojim nazivima.
+- Mjerne jedinice s posebnim znakom (°, ′, ″, ², ³, km/h, ‰ i valute) čitaju se punim nazivom i sklanjaju prema broju. "$5" je "pet dolara". Jedinice samo od slova (kg, km, V) čitaju se kako pišu.
+- Tekst na drugom pismu najavljuje se na hrvatskom (kinesko, hebrejsko, arapsko...). Ćirilica (srpska, makedonska, bugarska) čita se bez najave, istim glasom.
+- Uz izgovor interpunkcije zagrade i navodnici više ne zvuče kao "ikona".
+- Ispravljene su izvorne greške koje su kvarile rječnik kod dugih unosa i dugih redaka.
 
 NOVO
 
-12. Emojiji i ostali Unicode simboli izgovaraju se svojim nazivom na 61 jeziku, uključujući boje kože, zastave i složene emojije. Niz istih emojija se broji: "tri lice sa suzama radosnicama".
-
-13. Ukrasna slova (matematička, pune širine, zaokružena) čitaju se kao obična slova. Znakovi iz privatnog područja Unicodea čitaju se kao "ikona".
-
-14. Glas radi u 64-bitnim i 32-bitnim programima. Ima vlastiti naziv, pa može stajati uz stari eSpeak.
-
-15. Osnovna brzina, visina i glasnoća glasa podešavaju se u programu za postavke. Promjena djeluje odmah, bez ponovnog pokretanja čitača ekrana.
-
-16. Automatska promjena jezika može se uključiti: riječ sa ß ili ü tada čita njemački glas, a drugo pismo glas tog jezika. Zadano je isključena, pa se takva slova čitaju približno hrvatski.
-
-17. Program za postavke registrira glasove kao par jezika i varijante, na primjer "eSpeak DS9 hr + Michael", za sve korisnike računala.
-
-18. Uređivač varijanti mijenja 45 parametara zvuka i odmah izgovara probni tekst. Može se usporediti s polaznom varijantom i odabrati zvučni uređaj za probu. Vlastite varijante mogu se registrirati kao glas.
-
-19. Dostupne su 104 varijante glasa, među njima Michael, Alex, Gene i ostale iz eSpeaka NG.
-
-20. Pretvarač pretvara tekst iz datoteka txt, docx, odt, rtf, html i epub u WAV ili MP3. Jezik, varijanta, brzina, visina i glasnoća biraju se posebno, a test omogućuje preslušavanje prije pretvaranja.
-
-21. Program za postavke ima sučelje na hrvatskom, engleskom i ostalim jezicima Windowsa koje eSpeak podržava.
+- Emotikoni i ostali Unicode simboli izgovaraju se svojim nazivom na 61 jeziku, uključujući boje kože, zastave i složene emotikone. Niz istih emotikona se broji: "tri lice sa suzama radosnicama".
+- Ukrasna slova (matematička, pune širine, zaokružena) čitaju se kao obična slova. Znakovi iz privatnog područja Unicodea čitaju se kao "ikona".
+- Espeak DS9 sada dolazi s preko 100 ugrađenih varijanti.
+- Glas radi u 32-bitnim i 64-bitnim programima. Ima vlastiti naziv, pa može stajati uz stari eSpeak.
+- Osmišljeno je i ugrađeno grafičko sučelje za postavke.
+- Postavljanje Osnovne brzine, visine i glasnoće te podešavanje automatske promjene jezika.
+- Osmišljen je i dodan uređivač varijanti. Sad možete raditi svoje vlastite varijante koristeći 45 parametara i pregled uživo.
+- Ugrađen je osnovni pretvarač iz teksta u zvuk. Datoteke u txt, docx, odt, rtf, html i epub obliku možete pretvoriti u wav ili mp3. Izlaz je jedna datoteka a dostupne su kontrole za glas, brzinu, visinu i glasnoću.

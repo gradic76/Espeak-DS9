@@ -195,6 +195,9 @@ namespace EspeakDs9
             return sb.ToString();
         }
 
+        /// <summary>The file was written elsewhere (Editor: through a copy as administrator).</summary>
+        public void Saved(string path) { Path = path; Changed = false; }
+
         public void Save(string path, string name)
         {
             File.WriteAllText(path, Text(name), Encoding.Default);
