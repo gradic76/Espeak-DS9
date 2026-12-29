@@ -1,0 +1,19 @@
+hr|1 & 2
+hr|a @ @ b točka hr
+hr|# 5
+hr|Coca Cola™
+hr|Windows®
+hr|a · b
+hr|£5
+hr|₹5
+hr|$ 5
+hr|60 km / h
+hr|21 ° Celcius
+hr|5 m ²
+hr|½
+hr|3 ‰
+hr|5′ 6″
+hr|XIV
+hr|150.000,23
+hr|😂😂😂
+hr|Proba znakova za čitače, svaki redak posebno. 1 & 2 a @ @ b točka hr # 5 Coca Cola™ Windows® a · b £5 ¥5 ¢5 ₹5 ₽5 ₺5 ₩5 ₿5 ₴5 ₣5 $ 5 60 km / h 21 ° Celcius 5 m ² ½ 3 ‰ 5′ 6″ XIV 150.000,23 😂😂😂 Kraj probe.

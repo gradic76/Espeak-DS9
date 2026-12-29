@@ -1,0 +1,5 @@
+# NVDA add-on: settings requested by the installer are applied when NVDA loads the eSpeak DS9 synthesizer
+! Select-String -Path C:\nvcfg\nvda.ini -Pattern 'symbolDictionaries|unicodeNormalization|^\s*synth ='
+! Start-Process C:\nvda\nvda.exe -ArgumentList '-q' -Wait; Start-Sleep 3; $i='C:\nvcfg\nvda.ini'; $t=[IO.File]::ReadAllText($i) -replace 'synth = silence','synth = espeakDS9'; [IO.File]::WriteAllText($i,$t); reg add 'HKCU\Software\Nemoviz\eSpeak DS9' /v NvdaApplySettings /t REG_DWORD /d 1 /f; Start-Process C:\nvda\nvda.exe -ArgumentList '-c','C:\nvcfg','-f','C:\ncc\out\nvda2.log','-l','12'; Start-Sleep 15; 'restarted'
+! Select-String -Path C:\ncc\out\nvda2.log -Pattern 'eSpeak DS9|synthDriver|Error|ERROR' | Select-Object -First 15 | ForEach-Object { $_.Line }
+! Start-Process C:\nvda\nvda.exe -ArgumentList '-q' -Wait; Start-Sleep 3; Select-String -Path C:\nvcfg\nvda.ini -Pattern 'symbolDictionaries|unicodeNormalization|^\s*synth =' | ForEach-Object { $_.Line }; reg query 'HKCU\Software\Nemoviz\eSpeak DS9'

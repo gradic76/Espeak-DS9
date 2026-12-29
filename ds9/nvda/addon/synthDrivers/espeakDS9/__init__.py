@@ -98,6 +98,13 @@ class SynthDriver(SynthDriver):
 		self.rate = 30
 		self.pitch = 40
 		self.inflection = 75
+		# DS9: NVDA settings requested by the installer, if the install task did not apply them
+		try:
+			from . import _ds9settings
+
+			_ds9settings.applyIfMarked()
+		except Exception:
+			log.error("eSpeak DS9: NVDA settings not applied", exc_info=True)
 
 	def _get_language(self):
 		return self._language
