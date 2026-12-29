@@ -1,9 +1,11 @@
 // Program.cs -- the eSpeak DS9 settings window (decisions: author, 2026-12-29,
-// ds9\pregled\sucelje-prijedlog.txt). A real Win32 dialog with tabs; tab 1, Settings:
-// languages by continent with check boxes, a variant, Add; the registered voices with Remove;
-// base rate, pitch and volume; automatic language switching. Nothing is written before
-// OK or Apply. The voices are registered for all users (HKLM, so that JAWS and NVDA see them),
-// so Apply starts this program again elevated with /apply <request file>.
+// ds9\pregled\sucelje-prijedlog.txt). A real Win32 dialog with tabs:
+// 1 Settings: languages by continent, a variant, Add; the registered voices with Remove;
+//   base rate, pitch and volume; automatic language switching. Nothing is written before
+//   OK or Apply. Voices are registered for all users (HKLM, so that JAWS and NVDA see them),
+//   so Apply starts this program again elevated with /apply <request file>.
+// 2 Variant editor: see Editor.cs.
+// /uicheck makes the window without showing it and writes its controls to uicheck.txt.
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -28,6 +30,32 @@ namespace EspeakDs9
             SettingsWindow.Run(args.Length == 1 && args[0] == "/uicheck");
             return 0;
         }
+
+        public static string Title { get { return L.T("eSpeak DS9, postavke"); } }
+
+        /// <summary>Runs a request (see Voices.ApplyRequest) as administrator.
+        /// Returns the exit code, or -1 when the user refused (the message is shown here).</summary>
+        public static int Elevated(IntPtr owner, List<string> lines)
+        {
+            string file = Path.Combine(Path.GetTempPath(), "espeak-ds9-voices-" + Guid.NewGuid().ToString("N") + ".txt");
+            File.WriteAllLines(file, lines.ToArray(), new UTF8Encoding(false));
+            try
+            {
+                var psi = new ProcessStartInfo(Process.GetCurrentProcess().MainModule.FileName, "/apply \"" + file + "\"")
+                { UseShellExecute = true, Verb = "runas" };
+                using (Process p = Process.Start(psi)) { p.WaitForExit(); return p.ExitCode; }
+            }
+            catch (Win32Exception e)
+            {
+                if (e.NativeErrorCode == 1223 /* cancelled */)
+                {
+                    W.MessageBox(owner, L.T("Promjena nije provedena, jer administratorska prava nisu dana."), Title, W.MB_OK | W.MB_ICONWARNING);
+                    return -1;
+                }
+                throw;
+            }
+            finally { try { File.Delete(file); } catch { } }
+        }
     }
 
     static class SettingsWindow
@@ -36,14 +64,18 @@ namespace EspeakDs9
             ID_ADD = 105, ID_LIST_LABEL = 106, ID_LIST = 107, ID_REMOVE = 108,
             ID_RATE_LABEL = 109, ID_RATE = 110, ID_PITCH_LABEL = 111, ID_PITCH = 112, ID_VOLUME_LABEL = 113, ID_VOLUME = 114,
             ID_SWITCH = 115, ID_APPLY = 116;
+        static readonly int[] page1 = { ID_TREE_LABEL, ID_TREE, ID_VARIANT_LABEL, ID_VARIANT, ID_ADD, ID_LIST_LABEL, ID_LIST, ID_REMOVE,
+            ID_RATE_LABEL, ID_RATE, ID_PITCH_LABEL, ID_PITCH, ID_VOLUME_LABEL, ID_VOLUME, ID_SWITCH };
 
         static readonly DlgProc proc = Proc;
-        static IntPtr hwnd, tabs, tree, variantBox, list, removeButton, rate, pitch, volume, switchBox;
-        static List<Language> languages;
-        static List<string> variants;
+        public static IntPtr Hwnd;
+        static IntPtr tabs, tree, variantBox, list, removeButton, rate, pitch, volume, switchBox;
+        public static List<Language> Languages;
+        static List<KeyValuePair<string, string>> variants;
         static readonly Dictionary<IntPtr, Language> itemLanguage = new Dictionary<IntPtr, Language>();
         static List<VoiceEntry> registered, wanted;
         static bool checkMode;
+        static int page;
 
         public static void Run(bool check)
         {
@@ -51,11 +83,12 @@ namespace EspeakDs9
             var t = new DlgTemplate();
             const uint TAB = W.WS_TABSTOP;
             t.Add(TAB | 0x4000000 /* WS_CLIPSIBLINGS */, 0, 4, 4, 292, 258, ID_TABS, "SysTabControl32", "");
+            // tab 1
             t.Add(W.SS_LEFT, 0, 12, 22, 130, 9, ID_TREE_LABEL, W.STATIC, L.T("&Jezici:"));
             t.Add(TAB | 0x1 | 0x2 | 0x4 | 0x20 /* HASBUTTONS, HASLINES, LINESATROOT, SHOWSELALWAYS */, W.WS_EX_CLIENTEDGE,
                 12, 32, 130, 222, ID_TREE, "SysTreeView32", "");
             t.Add(W.SS_LEFT, 0, 150, 22, 138, 9, ID_VARIANT_LABEL, W.STATIC, L.T("&Varijanta:"));
-            t.Add(TAB | W.CBS_DROPDOWNLIST | W.WS_VSCROLL, 0, 150, 32, 138, 120, ID_VARIANT, W.COMBOBOX, "");
+            t.Add(TAB | W.CBS_DROPDOWNLIST | W.WS_VSCROLL, 0, 150, 32, 138, 150, ID_VARIANT, W.COMBOBOX, "");
             t.Add(TAB, 0, 150, 48, 60, 14, ID_ADD, W.BUTTON, L.T("&Dodaj"));
             t.Add(W.SS_LEFT, 0, 150, 68, 138, 9, ID_LIST_LABEL, W.STATIC, L.T("&Registrirani glasovi:"));
             t.Add(TAB | W.WS_VSCROLL | 0x1 /* LBS_NOTIFY */ | 0x800000 /* WS_BORDER */, 0, 150, 78, 138, 60, ID_LIST, (ushort)0x83 /* LISTBOX */, "");
@@ -67,51 +100,61 @@ namespace EspeakDs9
             t.Add(W.SS_LEFT, 0, 150, 218, 138, 9, ID_VOLUME_LABEL, W.STATIC, L.T("&Glasnoća (posto):"));
             t.Add(TAB, 0, 150, 228, 138, 14, ID_VOLUME, "msctls_trackbar32", "");
             t.Add(TAB | W.BS_AUTOCHECKBOX, 0, 150, 246, 140, 10, ID_SWITCH, W.BUTTON, L.T("&Automatska promjena jezika"));
+            // tab 2
+            Editor.AddControls(t);
+            // buttons
             t.Add(TAB | 1 /* BS_DEFPUSHBUTTON */, 0, 134, 270, 50, 14, W.IDOK, W.BUTTON, L.T("U redu"));
             t.Add(TAB, 0, 188, 270, 50, 14, W.IDCANCEL, W.BUTTON, L.T("Odustani"));
             t.Add(TAB, 0, 242, 270, 54, 14, ID_APPLY, W.BUTTON, L.T("&Primijeni"));
-            // Not visible yet: shown after everything is in place (JAWS reads hidden labels otherwise).
-            IntPtr p = t.Build(L.T("eSpeak DS9, postavke"), W.WS_POPUP | W.WS_CAPTION | W.WS_SYSMENU | W.WS_MINIMIZEBOX | W.DS_MODALFRAME | W.DS_CENTER,
+            // Not visible yet: shown after the pages are in place (JAWS reads hidden labels otherwise).
+            IntPtr p = t.Build(Program.Title, W.WS_POPUP | W.WS_CAPTION | W.WS_SYSMENU | W.WS_MINIMIZEBOX | W.DS_MODALFRAME | W.DS_CENTER,
                 W.WS_EX_APPWINDOW, 300, 290);
-            // the template has WS_VISIBLE only on the controls, not on the dialog
-            hwnd = W.CreateDialogIndirectParam(W.GetModuleHandle(IntPtr.Zero), p, IntPtr.Zero, proc, IntPtr.Zero);
+            Hwnd = W.CreateDialogIndirectParam(W.GetModuleHandle(IntPtr.Zero), p, IntPtr.Zero, proc, IntPtr.Zero);
             Marshal.FreeHGlobal(p);
-            if (hwnd == IntPtr.Zero) return;
+            if (Hwnd == IntPtr.Zero) return;
             if (check) { Check(); return; }
-            W2.ShowWindow(hwnd, 5 /* SW_SHOW */);
-            W2.SetForegroundWindow(hwnd);
+            W2.ShowWindow(Hwnd, 5 /* SW_SHOW */);
+            W2.SetForegroundWindow(Hwnd);
             W2.SetFocus(tree);
 
             W2.MSG m;
             while (W2.GetMessage(out m, IntPtr.Zero, 0, 0) > 0)
             {
                 if (PreTranslate(ref m)) continue;
-                if (W2.IsDialogMessage(hwnd, ref m)) continue;
+                if (W2.IsDialogMessage(Hwnd, ref m)) continue;
                 W2.TranslateMessage(ref m);
                 W2.DispatchMessage(ref m);
             }
         }
 
-
         /// <summary>/uicheck: the window is made but never shown (it would take the focus);
-        /// its controls, tree and list are written to uicheck.txt next to the program.</summary>
+        /// its controls, per page, are written to uicheck.txt next to the program.</summary>
         static void Check()
         {
             var sb = new StringBuilder();
-            foreach (IntPtr c in W.Children(hwnd))
-                sb.AppendLine(W.ClassOf(c) + " | " + W.GetText(c) + (W.IsWindowEnabled(c) ? "" : " (disabled)"));
-            int items = (int)W.SendMessage(tree, 0x1105 /* TVM_GETCOUNT */, IntPtr.Zero, IntPtr.Zero);
-            sb.AppendLine("tree items: " + items + ", languages: " + languages.Count + ", variants: " + variants.Count);
-            foreach (Language lang in languages) sb.AppendLine("  " + lang.Continent + " / " + lang.Name + " (" + lang.Code + ") lcid " + Voices.Lcid(lang.Code));
+            for (int pg = 0; pg < 2; pg++)
+            {
+                ShowPage(pg);
+                sb.AppendLine("== page " + (pg + 1));
+                foreach (IntPtr c in W.Children(Hwnd))
+                    if (W2.IsWindowVisible(c) || true)
+                    {
+                        bool vis = (W2.GetWindowLong(c, -16) & 0x10000000) != 0;
+                        if (vis) sb.AppendLine(W.ClassOf(c) + " | " + W.GetText(c) + (W.IsWindowEnabled(c) ? "" : " (disabled)"));
+                    }
+            }
+            sb.AppendLine("tree items: " + (int)W.SendMessage(tree, 0x1105 /* TVM_GETCOUNT */, IntPtr.Zero, IntPtr.Zero)
+                + ", languages: " + Languages.Count + ", variants: " + variants.Count);
+            foreach (var v in variants) if (v.Key.StartsWith(Voices.UserPrefix)) sb.AppendLine("  user variant " + v.Key);
             sb.AppendLine("registered:");
             foreach (VoiceEntry e in registered) sb.AppendLine("  " + e.Key + " | " + e.Name + " | " + e.VoiceName);
-            sb.AppendLine("rate " + W2.TrackbarGet(rate) + ", pitch " + W2.TrackbarGet(pitch) + ", volume " + W2.TrackbarGet(volume));
+            sb.Append(Editor.CheckReport());
             File.WriteAllText(Path.Combine(Voices.DataDir, "uicheck.txt"), sb.ToString(), new UTF8Encoding(true));
-            W.DestroyWindow(hwnd);
+            W.DestroyWindow(Hwnd);
         }
 
-        /// <summary>Keys the dialog manager does not do: Ctrl+Tab between tabs (convention for all
-        /// programs), Delete in the voice list.</summary>
+        /// <summary>Keys the dialog manager does not do: Ctrl+Tab and Ctrl+Shift+Tab between tabs
+        /// (convention for all programs), Delete in the voice list, the editor's keys.</summary>
         static bool PreTranslate(ref W2.MSG m)
         {
             if (m.message != W.WM_KEYDOWN) return false;
@@ -120,16 +163,22 @@ namespace EspeakDs9
             if (key == 0x09 && ctrl)
             {
                 int n = (int)W.SendMessage(tabs, 0x1304 /* TCM_GETITEMCOUNT */, IntPtr.Zero, IntPtr.Zero);
-                if (n > 1)
-                {
-                    int cur = (int)W.SendMessage(tabs, 0x130B /* TCM_GETCURSEL */, IntPtr.Zero, IntPtr.Zero);
-                    W.SendMessage(tabs, 0x130C /* TCM_SETCURSEL */, (IntPtr)((cur + (shift ? n - 1 : 1)) % n), IntPtr.Zero);
-                    W2.SetFocus(tabs);
-                }
+                int next = (page + (shift ? n - 1 : 1)) % n;
+                W.SendMessage(tabs, 0x130C /* TCM_SETCURSEL */, (IntPtr)next, IntPtr.Zero);
+                ShowPage(next);
+                W2.SetFocus(tabs);
                 return true;
             }
-            if (key == 0x2E /* VK_DELETE */ && m.hwnd == list && !ctrl && !shift) { Remove(); return true; }
+            if (page == 0 && key == 0x2E /* VK_DELETE */ && m.hwnd == list && !ctrl && !shift) { Remove(); return true; }
+            if (page == 1) return Editor.PreTranslate(ref m, key, ctrl, shift);
             return false;
+        }
+
+        static void ShowPage(int pg)
+        {
+            page = pg;
+            foreach (int id in page1) W2.ShowWindow(W.GetDlgItem(Hwnd, id), pg == 0 ? 5 : 0);
+            Editor.Show(pg == 1);
         }
 
         static IntPtr Proc(IntPtr h, uint msg, IntPtr w, IntPtr l)
@@ -139,34 +188,50 @@ namespace EspeakDs9
                 switch (msg)
                 {
                     case W.WM_INITDIALOG:
-                        hwnd = h;
+                        Hwnd = h;
                         Init();
                         return IntPtr.Zero;   // focus is set after showing
                     case W.WM_COMMAND:
                         int id = W.Low(w), code = W.High(w);
-                        if (id == W.IDOK) { if (Apply()) Close(); }
-                        else if (id == W.IDCANCEL) Close();
+                        if (id == W.IDOK) { if (Apply() && Editor.CanClose()) Close(); }
+                        else if (id == W.IDCANCEL) { if (Editor.CanClose()) Close(); }
                         else if (id == ID_APPLY) Apply();
                         else if (id == ID_ADD) Add();
                         else if (id == ID_REMOVE) Remove();
                         else if (id == ID_LIST && code == 1 /* LBN_SELCHANGE */) UpdateRemove();
+                        else Editor.Command(id, code);
                         return (IntPtr)1;
+                    case 0x4E /* WM_NOTIFY */:
+                        if (Marshal.ReadIntPtr(l, 0) == tabs && Marshal.ReadInt32(l, 2 * IntPtr.Size) == -551 /* TCN_SELCHANGE */)
+                            ShowPage((int)W.SendMessage(tabs, 0x130B /* TCM_GETCURSEL */, IntPtr.Zero, IntPtr.Zero));
+                        return IntPtr.Zero;
+                    case 0x114 /* WM_HSCROLL */:
+                        Editor.Scroll(l);
+                        return IntPtr.Zero;
+                    case W.WM_TIMER:
+                        Editor.Timer((int)w);
+                        return IntPtr.Zero;
+                    case Preview.WM_PREVIEW_DONE:
+                    case Preview.WM_PREVIEW_ERROR:
+                        Editor.PreviewMessage(msg, (int)w);
+                        return IntPtr.Zero;
                     case W.WM_CLOSE:
-                        Close();
+                        if (Editor.CanClose()) Close();
                         return (IntPtr)1;
                 }
             }
             catch (Exception e)
             {
                 if (checkMode) { File.AppendAllText(Path.Combine(Voices.DataDir, "uicheck.txt"), "ERROR " + e + Environment.NewLine); return IntPtr.Zero; }
-                W.MessageBox(h, e.Message, L.T("eSpeak DS9, postavke"), W.MB_OK | W.MB_ICONERROR);
+                W.MessageBox(h, e.Message, Program.Title, W.MB_OK | W.MB_ICONERROR);
             }
             return IntPtr.Zero;
         }
 
         static void Close()
         {
-            W.DestroyWindow(hwnd);
+            Preview.Stop();
+            W.DestroyWindow(Hwnd);
             W2.PostQuitMessage(0);
         }
 
@@ -174,34 +239,29 @@ namespace EspeakDs9
 
         static void Init()
         {
-            tabs = W.GetDlgItem(hwnd, ID_TABS);
-            tree = W.GetDlgItem(hwnd, ID_TREE);
-            variantBox = W.GetDlgItem(hwnd, ID_VARIANT);
-            list = W.GetDlgItem(hwnd, ID_LIST);
-            removeButton = W.GetDlgItem(hwnd, ID_REMOVE);
-            rate = W.GetDlgItem(hwnd, ID_RATE);
-            pitch = W.GetDlgItem(hwnd, ID_PITCH);
-            volume = W.GetDlgItem(hwnd, ID_VOLUME);
-            switchBox = W.GetDlgItem(hwnd, ID_SWITCH);
+            tabs = W.GetDlgItem(Hwnd, ID_TABS);
+            tree = W.GetDlgItem(Hwnd, ID_TREE);
+            variantBox = W.GetDlgItem(Hwnd, ID_VARIANT);
+            list = W.GetDlgItem(Hwnd, ID_LIST);
+            removeButton = W.GetDlgItem(Hwnd, ID_REMOVE);
+            rate = W.GetDlgItem(Hwnd, ID_RATE);
+            pitch = W.GetDlgItem(Hwnd, ID_PITCH);
+            volume = W.GetDlgItem(Hwnd, ID_VOLUME);
+            switchBox = W.GetDlgItem(Hwnd, ID_SWITCH);
 
             W2.AddTab(tabs, 0, L.T("Postavke"));
+            W2.AddTab(tabs, 1, L.T("Uređivač varijanti"));
 
-            // check boxes: set after creating, before filling (documented for TVS_CHECKBOXES)
-            W2.SetWindowLong(tree, -16 /* GWL_STYLE */, W2.GetWindowLong(tree, -16) | 0x100 /* TVS_CHECKBOXES */);
-            languages = Voices.Languages();
+            Languages = Voices.Languages();
             itemLanguage.Clear();
             IntPtr selectFirst = IntPtr.Zero;
             foreach (string continent in Voices.Continents)
             {
                 IntPtr node = IntPtr.Zero;
-                foreach (Language lang in languages)
+                foreach (Language lang in Languages)
                 {
                     if (lang.Continent != continent) continue;
-                    if (node == IntPtr.Zero)
-                    {
-                        node = W2.TreeAdd(tree, IntPtr.Zero, L.T(continent));
-                        W2.TreeSetCheck(tree, node, 0);   // a continent has no check box
-                    }
+                    if (node == IntPtr.Zero) node = W2.TreeAdd(tree, IntPtr.Zero, L.T(continent));
                     IntPtr item = W2.TreeAdd(tree, node, L.T(lang.Name) + " (" + lang.Code + ")");
                     itemLanguage[item] = lang;
                 }
@@ -209,10 +269,7 @@ namespace EspeakDs9
             }
             if (selectFirst != IntPtr.Zero) W.SendMessage(tree, 0x110B /* TVM_SELECTITEM */, (IntPtr)9 /* TVGN_CARET */, selectFirst);
 
-            variants = Voices.Variants();
-            W.SendMessage(variantBox, 0x143 /* CB_ADDSTRING */, IntPtr.Zero, L.T("(zadana)"));
-            foreach (string v in variants) W.SendMessage(variantBox, 0x143, IntPtr.Zero, v);
-            W.SendMessage(variantBox, 0x14E /* CB_SETCURSEL */, IntPtr.Zero, IntPtr.Zero);
+            FillVariants(null);
 
             registered = Voices.Registered();
             wanted = new List<VoiceEntry>(registered);
@@ -222,6 +279,29 @@ namespace EspeakDs9
             W2.TrackbarSetup(pitch, 0, 100, 1, 10, Clamp(Voices.GetSetting("Pitch", 50), 0, 100));
             W2.TrackbarSetup(volume, 0, 200, 5, 25, Clamp(Voices.GetSetting("Volume", 100), 0, 200));
             W.SendMessage(switchBox, W.BM_SETCHECK, (IntPtr)(Voices.GetSetting("LanguageSwitch", 0) != 0 ? 1 : 0), IntPtr.Zero);
+
+            Editor.Init(Hwnd);
+            ShowPage(0);
+        }
+
+        /// <summary>Fills the variant box again (after the editor saved one), keeping or choosing a variant.</summary>
+        public static void FillVariants(string select)
+        {
+            if (select == null && variants != null)
+            {
+                int cur = (int)W.SendMessage(variantBox, 0x147 /* CB_GETCURSEL */, IntPtr.Zero, IntPtr.Zero);
+                if (cur > 0 && cur - 1 < variants.Count) select = variants[cur - 1].Key;
+            }
+            variants = Voices.Variants();
+            W.SendMessage(variantBox, 0x14B /* CB_RESETCONTENT */, IntPtr.Zero, IntPtr.Zero);
+            W.SendMessage(variantBox, 0x143 /* CB_ADDSTRING */, IntPtr.Zero, L.T("(zadana)"));
+            int sel = 0;
+            for (int i = 0; i < variants.Count; i++)
+            {
+                W.SendMessage(variantBox, 0x143, IntPtr.Zero, Voices.VariantDisplay(variants[i].Key));
+                if (variants[i].Key == select) sel = i + 1;
+            }
+            W.SendMessage(variantBox, 0x14E /* CB_SETCURSEL */, (IntPtr)sel, IntPtr.Zero);
         }
 
         static int Clamp(int v, int lo, int hi) { return v < lo ? lo : v > hi ? hi : v; }
@@ -250,34 +330,24 @@ namespace EspeakDs9
 
         static void Add()
         {
-            var chosen = new List<Language>();
-            foreach (var kv in itemLanguage)
-                if (W2.TreeGetCheck(tree, kv.Key) == 2) chosen.Add(kv.Value);
-            if (chosen.Count == 0)
+            IntPtr cur = W.SendMessage(tree, 0x110A /* TVM_GETNEXTITEM */, (IntPtr)9 /* TVGN_CARET */, IntPtr.Zero);
+            Language lang;
+            if (cur == IntPtr.Zero || !itemLanguage.TryGetValue(cur, out lang))
             {
-                // nothing checked: the language the tree is on
-                IntPtr cur = W.SendMessage(tree, 0x110A /* TVM_GETNEXTITEM */, (IntPtr)9 /* TVGN_CARET */, IntPtr.Zero);
-                Language lang;
-                if (cur != IntPtr.Zero && itemLanguage.TryGetValue(cur, out lang)) chosen.Add(lang);
-            }
-            if (chosen.Count == 0)
-            {
-                W.MessageBox(hwnd, L.T("Označite jedan ili više jezika u stablu Jezici."), L.T("eSpeak DS9, postavke"), W.MB_OK | W.MB_ICONINFORMATION);
+                W.MessageBox(Hwnd, L.T("U stablu Jezici odaberite jezik, a ne kontinent."), Program.Title, W.MB_OK | W.MB_ICONINFORMATION);
                 return;
             }
             int vi = (int)W.SendMessage(variantBox, 0x147 /* CB_GETCURSEL */, IntPtr.Zero, IntPtr.Zero);
-            string variant = vi > 0 && vi - 1 < variants.Count ? variants[vi - 1] : null;
-            string last = null;
-            foreach (Language lang in chosen)
+            KeyValuePair<string, string>? variant = null;
+            if (vi > 0 && vi - 1 < variants.Count) variant = variants[vi - 1];
+            VoiceEntry e = Voices.Make(lang.Code, variant.HasValue ? variant.Value.Key : null);
+            if (variant.HasValue && variant.Value.Key.StartsWith(Voices.UserPrefix)) e.Source = variant.Value.Value;
+            if (!wanted.Exists(x => string.Equals(x.Key, e.Key, StringComparison.OrdinalIgnoreCase)))
             {
-                VoiceEntry e = Voices.Make(lang.Code, variant);
-                last = e.Key;
-                if (wanted.Exists(x => string.Equals(x.Key, e.Key, StringComparison.OrdinalIgnoreCase))) continue;
                 wanted.Add(e);
+                wanted.Sort((a, b) => string.Compare(a.Name, b.Name, StringComparison.OrdinalIgnoreCase));
             }
-            foreach (var kv in itemLanguage) if (W2.TreeGetCheck(tree, kv.Key) == 2) W2.TreeSetCheck(tree, kv.Key, 1);
-            wanted.Sort((a, b) => string.Compare(a.Name, b.Name, StringComparison.OrdinalIgnoreCase));
-            FillList(last);
+            FillList(e.Key);
         }
 
         static void Remove()
@@ -302,30 +372,12 @@ namespace EspeakDs9
             foreach (VoiceEntry r in registered)
                 if (!wanted.Exists(x => string.Equals(x.Key, r.Key, StringComparison.OrdinalIgnoreCase))) lines.Add("remove|" + r.Key);
             foreach (VoiceEntry e in wanted)
-                if (!registered.Exists(x => string.Equals(x.Key, e.Key, StringComparison.OrdinalIgnoreCase))) lines.Add("add|" + e.Key + "|" + e.VoiceName);
+                if (!registered.Exists(x => string.Equals(x.Key, e.Key, StringComparison.OrdinalIgnoreCase)))
+                    lines.Add("add|" + e.Key + "|" + e.VoiceName + "|" + (e.Source ?? ""));
             if (lines.Count == 0) return true;
 
-            string file = Path.Combine(Path.GetTempPath(), "espeak-ds9-voices-" + Guid.NewGuid().ToString("N") + ".txt");
-            File.WriteAllLines(file, lines.ToArray(), new UTF8Encoding(false));
-            int exit;
-            try
-            {
-                var psi = new ProcessStartInfo(Process.GetCurrentProcess().MainModule.FileName, "/apply \"" + file + "\"")
-                { UseShellExecute = true, Verb = "runas" };
-                using (Process p = Process.Start(psi)) { p.WaitForExit(); exit = p.ExitCode; }
-            }
-            catch (Win32Exception e)
-            {
-                exit = -1;
-                if (e.NativeErrorCode == 1223 /* cancelled */)
-                {
-                    W.MessageBox(hwnd, L.T("Glasovi nisu registrirani ni uklonjeni, jer administratorska prava nisu dana. Ostale postavke su spremljene."),
-                        L.T("eSpeak DS9, postavke"), W.MB_OK | W.MB_ICONWARNING);
-                    return false;
-                }
-            }
-            finally { try { File.Delete(file); } catch { } }
-
+            int exit = Program.Elevated(Hwnd, lines);
+            if (exit == -1) return false;
             string keep = null;
             int sel = (int)W.SendMessage(list, 0x188, IntPtr.Zero, IntPtr.Zero);
             if (sel >= 0 && sel < wanted.Count) keep = wanted[sel].Key;
@@ -334,93 +386,11 @@ namespace EspeakDs9
             FillList(keep);
             if (exit != 0)
             {
-                W.MessageBox(hwnd, L.T("Registracija glasova nije uspjela do kraja. Popis prikazuje glasove koji su sada registrirani."),
-                    L.T("eSpeak DS9, postavke"), W.MB_OK | W.MB_ICONERROR);
+                W.MessageBox(Hwnd, L.T("Registracija glasova nije uspjela do kraja. Popis prikazuje glasove koji su sada registrirani."),
+                    Program.Title, W.MB_OK | W.MB_ICONERROR);
                 return false;
             }
             return true;
         }
-    }
-
-    /// <summary>Win32 calls this program needs beyond Win32.cs.</summary>
-    static class W2
-    {
-        [StructLayout(LayoutKind.Sequential)]
-        public struct MSG { public IntPtr hwnd; public uint message; public IntPtr wParam, lParam; public uint time; public int x, y; }
-
-        [DllImport("user32.dll")] public static extern int GetMessage(out MSG m, IntPtr h, uint min, uint max);
-        [DllImport("user32.dll")] public static extern bool TranslateMessage(ref MSG m);
-        [DllImport("user32.dll")] public static extern IntPtr DispatchMessage(ref MSG m);
-        [DllImport("user32.dll")] public static extern bool IsDialogMessage(IntPtr h, ref MSG m);
-        [DllImport("user32.dll")] public static extern void PostQuitMessage(int code);
-        [DllImport("user32.dll")] public static extern short GetKeyState(int key);
-        [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr h, int cmd);
-        [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr h);
-        [DllImport("user32.dll")] public static extern IntPtr SetFocus(IntPtr h);
-        [DllImport("user32.dll")] public static extern int GetWindowLong(IntPtr h, int index);
-        [DllImport("user32.dll")] public static extern int SetWindowLong(IntPtr h, int index, int value);
-
-        [StructLayout(LayoutKind.Sequential)] struct INITCOMMONCONTROLSEX { public int size; public uint icc; }
-        [DllImport("comctl32.dll")] static extern bool InitCommonControlsEx(ref INITCOMMONCONTROLSEX icc);
-        public static void InitControls()
-        {
-            var i = new INITCOMMONCONTROLSEX { size = 8, icc = 0x4 | 0x2 | 0x8 /* BAR, TREEVIEW, TAB */ };
-            InitCommonControlsEx(ref i);
-        }
-
-        [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Unicode)]
-        struct TCITEM { public uint mask, state, stateMask; [MarshalAs(UnmanagedType.LPWStr)] public string text; public int cchTextMax, image; public IntPtr lParam; }
-        [DllImport("user32.dll", CharSet = CharSet.Unicode)] static extern IntPtr SendMessage(IntPtr h, uint msg, IntPtr w, ref TCITEM l);
-        public static void AddTab(IntPtr tabs, int index, string text)
-        {
-            var it = new TCITEM { mask = 1 /* TCIF_TEXT */, text = text };
-            SendMessage(tabs, 0x133E /* TCM_INSERTITEMW */, (IntPtr)index, ref it);
-        }
-
-        [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Unicode)]
-        struct TVINSERTSTRUCT
-        {
-            public IntPtr hParent, hInsertAfter;
-            public uint mask; public IntPtr hItem; public uint state, stateMask;
-            [MarshalAs(UnmanagedType.LPWStr)] public string pszText;
-            public int cchTextMax, iImage, iSelectedImage, cChildren; public IntPtr lParam;
-        }
-        [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Unicode)]
-        struct TVITEM
-        {
-            public uint mask; public IntPtr hItem; public uint state, stateMask;
-            public IntPtr pszText; public int cchTextMax, iImage, iSelectedImage, cChildren; public IntPtr lParam;
-        }
-        [DllImport("user32.dll", CharSet = CharSet.Unicode)] static extern IntPtr SendMessage(IntPtr h, uint msg, IntPtr w, ref TVINSERTSTRUCT l);
-        [DllImport("user32.dll", CharSet = CharSet.Unicode)] static extern IntPtr SendMessage(IntPtr h, uint msg, IntPtr w, ref TVITEM l);
-
-        public static IntPtr TreeAdd(IntPtr tree, IntPtr parent, string text)
-        {
-            var ins = new TVINSERTSTRUCT { hParent = parent, hInsertAfter = (IntPtr)(-65534) /* TVI_LAST */, mask = 0x1 /* TEXT */, pszText = text };
-            return SendMessage(tree, 0x1132 /* TVM_INSERTITEMW */, IntPtr.Zero, ref ins);
-        }
-
-        /// <summary>State image: 0 none, 1 unchecked, 2 checked.</summary>
-        public static void TreeSetCheck(IntPtr tree, IntPtr item, int state)
-        {
-            var it = new TVITEM { mask = 0x8 /* TVIF_STATE */, hItem = item, state = (uint)(state << 12), stateMask = 0xF000 };
-            SendMessage(tree, 0x113F /* TVM_SETITEMW */, IntPtr.Zero, ref it);
-        }
-
-        public static int TreeGetCheck(IntPtr tree, IntPtr item)
-        {
-            return ((int)W.SendMessage(tree, 0x1127 /* TVM_GETITEMSTATE */, item, (IntPtr)0xF000) >> 12) & 0xF;
-        }
-
-        public static void TrackbarSetup(IntPtr tb, int min, int max, int line, int page, int pos)
-        {
-            W.SendMessage(tb, 0x407 /* TBM_SETRANGEMIN */, IntPtr.Zero, (IntPtr)min);
-            W.SendMessage(tb, 0x408 /* TBM_SETRANGEMAX */, IntPtr.Zero, (IntPtr)max);
-            W.SendMessage(tb, 0x417 /* TBM_SETLINESIZE */, IntPtr.Zero, (IntPtr)line);
-            W.SendMessage(tb, 0x415 /* TBM_SETPAGESIZE */, IntPtr.Zero, (IntPtr)page);
-            W.SendMessage(tb, 0x405 /* TBM_SETPOS */, (IntPtr)1, (IntPtr)pos);
-        }
-
-        public static int TrackbarGet(IntPtr tb) { return (int)W.SendMessage(tb, 0x400 /* TBM_GETPOS */, IntPtr.Zero, IntPtr.Zero); }
     }
 }

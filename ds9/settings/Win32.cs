@@ -271,3 +271,45 @@ namespace EspeakDs9
         }
     }
 }
+
+namespace EspeakDs9
+{
+    [ComImport, Guid("C0B4E2F3-BA21-4773-8DBA-335EC946EB8B")] class FileSaveDialogCo { }
+
+    /// <summary>The system Open and Save As dialogs (IFileOpenDialog, IFileSaveDialog).</summary>
+    static class FilePicker
+    {
+        [DllImport("shell32.dll", CharSet = CharSet.Unicode, PreserveSig = false)]
+        static extern void SHCreateItemFromParsingName(string path, IntPtr pbc, [In] ref Guid riid, out IShellItem item);
+
+        /// <summary>The chosen file, or null when cancelled.</summary>
+        public static string Pick(IntPtr owner, bool save, string title, string folder, string fileName)
+        {
+            var d = save ? (IFileDialog)new FileSaveDialogCo() : (IFileDialog)new FileOpenDialogCo();
+            try
+            {
+                d.SetOptions(0x40 /* FORCEFILESYSTEM */ | (save ? 0x2u /* OVERWRITEPROMPT */ : 0x1000u /* FILEMUSTEXIST */));
+                d.SetTitle(title);
+                if (!string.IsNullOrEmpty(folder) && Directory.Exists(folder))
+                {
+                    try
+                    {
+                        Guid iid = typeof(IShellItem).GUID;
+                        IShellItem si;
+                        SHCreateItemFromParsingName(folder, IntPtr.Zero, ref iid, out si);
+                        d.SetFolder(si);
+                    }
+                    catch { }
+                }
+                if (!string.IsNullOrEmpty(fileName)) d.SetFileName(fileName);
+                if (d.Show(owner) != 0) return null;
+                IShellItem r;
+                d.GetResult(out r);
+                string path;
+                r.GetDisplayName(0x80058000 /* SIGDN_FILESYSPATH */, out path);
+                return path;
+            }
+            finally { Marshal.ReleaseComObject(d); }
+        }
+    }
+}
