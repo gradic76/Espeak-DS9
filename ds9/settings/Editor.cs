@@ -177,6 +177,11 @@ namespace EspeakDs9
             }
             int di = (int)W.SendMessage(deviceBox, 0x147, IntPtr.Zero, IntPtr.Zero);
             speaking = Preview.Speak(hwnd, t, lang, path, di - 1);
+            if (speaking == 0)
+            {
+                W.MessageBox(hwnd, L.T("Pretvarač upravo radi. Proba se može slušati kad pretvaranje završi."), Program.Title, W.MB_OK | W.MB_ICONINFORMATION);
+                return;
+            }
             W.SetWindowText(readButton, L.T("Zaust&avi"));
         }
 
@@ -186,6 +191,8 @@ namespace EspeakDs9
             speaking = 0;
             W.SetWindowText(readButton, L.T("Čit&aj"));
         }
+
+        public static void StopPreview() { if (speaking != 0) StopSpeaking(); }
 
         static void ReadOrStop() { if (speaking != 0) StopSpeaking(); else Speak(); }
 
@@ -323,6 +330,7 @@ namespace EspeakDs9
             original = path;
             UpdateName();
             SettingsWindow.FillVariants(null);
+            Converter.FillVariants();
             // A registered voice uses a copy next to the engine: refresh it.
             bool inUserDir = string.Equals(Path.GetDirectoryName(Path.GetFullPath(path)).TrimEnd('\\'), Voices.UserVariantsDir.TrimEnd('\\'), StringComparison.OrdinalIgnoreCase);
             if (inUserDir && Voices.UserVariantInstalled(name))

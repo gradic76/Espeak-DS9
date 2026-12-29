@@ -25,6 +25,15 @@ namespace EspeakDs9
             {
                 try { return Voices.ApplyRequest(args[1]); } catch { return 2; }
             }
+            if (args.Length == 3 && args[0] == "/text")   // the text the converter would read, for tests
+            {
+                try { File.WriteAllText(args[2], Documents.Read(args[1]), new UTF8Encoding(true)); return 0; } catch { return 2; }
+            }
+            if (args.Length >= 3 && args[0] == "/convert")
+            {
+                L.Init();
+                try { return Converter.CommandLine(args); } catch (Exception e) { Console.Error.WriteLine(e.Message); return 2; }
+            }
             L.Init();
             W2.InitControls();
             SettingsWindow.Run(args.Length == 1 && args[0] == "/uicheck");
@@ -102,6 +111,8 @@ namespace EspeakDs9
             t.Add(TAB | W.BS_AUTOCHECKBOX, 0, 150, 246, 140, 10, ID_SWITCH, W.BUTTON, L.T("&Automatska promjena jezika"));
             // tab 2
             Editor.AddControls(t);
+            // tab 3
+            Converter.AddControls(t);
             // buttons
             t.Add(TAB | 1 /* BS_DEFPUSHBUTTON */, 0, 134, 270, 50, 14, W.IDOK, W.BUTTON, L.T("U redu"));
             t.Add(TAB, 0, 188, 270, 50, 14, W.IDCANCEL, W.BUTTON, L.T("Odustani"));
@@ -132,7 +143,7 @@ namespace EspeakDs9
         static void Check()
         {
             var sb = new StringBuilder();
-            for (int pg = 0; pg < 2; pg++)
+            for (int pg = 0; pg < 3; pg++)
             {
                 ShowPage(pg);
                 sb.AppendLine("== page " + (pg + 1));
@@ -171,6 +182,7 @@ namespace EspeakDs9
             }
             if (page == 0 && key == 0x2E /* VK_DELETE */ && m.hwnd == list && !ctrl && !shift) { Remove(); return true; }
             if (page == 1) return Editor.PreTranslate(ref m, key, ctrl, shift);
+            if (page == 2) return Converter.PreTranslate(ref m, key, ctrl);
             return false;
         }
 
@@ -179,6 +191,7 @@ namespace EspeakDs9
             page = pg;
             foreach (int id in page1) W2.ShowWindow(W.GetDlgItem(Hwnd, id), pg == 0 ? 5 : 0);
             Editor.Show(pg == 1);
+            Converter.Show(pg == 2);
         }
 
         static IntPtr Proc(IntPtr h, uint msg, IntPtr w, IntPtr l)
@@ -193,12 +206,13 @@ namespace EspeakDs9
                         return IntPtr.Zero;   // focus is set after showing
                     case W.WM_COMMAND:
                         int id = W.Low(w), code = W.High(w);
-                        if (id == W.IDOK) { if (Apply() && Editor.CanClose()) Close(); }
-                        else if (id == W.IDCANCEL) { if (Editor.CanClose()) Close(); }
+                        if (id == W.IDOK) { if (Apply() && CanClose()) Close(); }
+                        else if (id == W.IDCANCEL) { if (CanClose()) Close(); }
                         else if (id == ID_APPLY) Apply();
                         else if (id == ID_ADD) Add();
                         else if (id == ID_REMOVE) Remove();
                         else if (id == ID_LIST && code == 1 /* LBN_SELCHANGE */) UpdateRemove();
+                        else if (id >= 400) Converter.Command(id, code);
                         else Editor.Command(id, code);
                         return (IntPtr)1;
                     case 0x4E /* WM_NOTIFY */:
@@ -212,11 +226,19 @@ namespace EspeakDs9
                         Editor.Timer((int)w);
                         return IntPtr.Zero;
                     case Preview.WM_PREVIEW_DONE:
-                    case Preview.WM_PREVIEW_ERROR:
                         Editor.PreviewMessage(msg, (int)w);
                         return IntPtr.Zero;
+                    case Preview.WM_PREVIEW_ERROR:
+                        if ((long)l == 1) Converter.Failed(); else Editor.PreviewMessage(msg, (int)w);
+                        return IntPtr.Zero;
+                    case Preview.WM_CONVERT_PROGRESS:
+                        Converter.Progress((int)w);
+                        return IntPtr.Zero;
+                    case Preview.WM_CONVERT_DONE:
+                        Converter.Done((int)w, (long)l == 1);
+                        return IntPtr.Zero;
                     case W.WM_CLOSE:
-                        if (Editor.CanClose()) Close();
+                        if (CanClose()) Close();
                         return (IntPtr)1;
                 }
             }
@@ -227,6 +249,8 @@ namespace EspeakDs9
             }
             return IntPtr.Zero;
         }
+
+        static bool CanClose() { return Editor.CanClose() && Converter.CanClose(); }
 
         static void Close()
         {
@@ -251,6 +275,7 @@ namespace EspeakDs9
 
             W2.AddTab(tabs, 0, L.T("Postavke"));
             W2.AddTab(tabs, 1, L.T("Uređivač varijanti"));
+            W2.AddTab(tabs, 2, L.T("Pretvarač"));
 
             Languages = Voices.Languages();
             itemLanguage.Clear();
@@ -281,6 +306,7 @@ namespace EspeakDs9
             W.SendMessage(switchBox, W.BM_SETCHECK, (IntPtr)(Voices.GetSetting("LanguageSwitch", 0) != 0 ? 1 : 0), IntPtr.Zero);
 
             Editor.Init(Hwnd);
+            Converter.Init(Hwnd);
             ShowPage(0);
         }
 
