@@ -70,6 +70,8 @@ copy /y "%OUT%\cmd\espeak.exe" "%OUT%\dist" >nul || exit /b 1
 copy /y "%OUT%\sapi\espeak_ds9.dll" "%OUT%\dist" >nul || exit /b 1
 xcopy /e /i /q /y "%ROOT%\espeak-data" "%OUT%\dist\espeak-data" >nul || exit /b 1
 copy /y "%ROOT%\License.txt" "%OUT%\dist" >nul || exit /b 1
+rem Settings program (C#, .NET Framework 4.8, x64; the x64 package only)
+if /i "%ARCH%"=="x64" "%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe" -nologo -target:winexe -platform:x64 -win32manifest:"%ROOT%\ds9\settings\app.manifest" -out:"%OUT%\dist\eSpeakDS9Settings.exe" "%ROOT%\ds9\settings\*.cs" || exit /b 1
 mkdir "%OUT%\tests" || exit /b 1
 copy /y "%OUT%\sapi\marktest.exe" "%OUT%\tests" >nul || exit /b 1
 copy /y "%OUT%\sapi\espeak_sapi_trace.dll" "%OUT%\tests" >nul || exit /b 1
