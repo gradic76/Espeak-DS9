@@ -6,7 +6,9 @@ try {
     $jaws = Join-Path $env:APPDATA 'Freedom Scientific\JAWS\2025\Settings'
     New-Item -ItemType Directory -Force $jaws | Out-Null
     $orig = [byte[]](0xEF, 0xBB, 0xBF) + [Text.Encoding]::ASCII.GetBytes("[enu]`r`nsymbol1=! 11000000 exclaim!`r`n")
-    [IO.File]::WriteAllBytes((Join-Path $jaws 'SAPI 5X.SBL'), $orig)
+    # with the block of an earlier setup (Croatian only), which a new setup must replace
+    $old = [Text.Encoding]::ASCII.GetBytes("`r`n; eSpeak DS9 begin`r`n[0x41a]`r`nSpaceText=old`r`n; eSpeak DS9 end`r`n")
+    [IO.File]::WriteAllBytes((Join-Path $jaws 'SAPI 5X.SBL'), [byte[]]($orig + $old))
     $p = Start-Process 'C:\in\setup.exe' -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/LANG=croatian' -PassThru -Wait
     L "setup exit: $($p.ExitCode)"
     foreach ($v in 'Registry64', 'Registry32') {
@@ -36,7 +38,7 @@ $fs.Close()
     & "$env:WINDIR\SysWOW64\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -ExecutionPolicy Bypass -File $say 'C:\out\sapi32.wav'
     foreach ($w in 'C:\out\sapi64.wav', 'C:\out\sapi32.wav') { L ("$w " + $(if (Test-Path $w) { (Get-Item $w).Length } else { 'MISSING' })) }
     $s = [IO.File]::ReadAllText((Join-Path $jaws 'SAPI 5X.SBL'), [Text.Encoding]::UTF8)
-    L ("jaws after install: begin " + $s.Contains('; eSpeak DS9 begin') + ", [0x41a] " + $s.Contains('[0x41a]') + ", own [enu] kept " + $s.Contains('[enu]') + ", length " + $s.Length)
+    L ("jaws after install: begin " + $s.Contains('; eSpeak DS9 begin') + ", [0x41a] " + $s.Contains('[0x41a]') + ", [0x241a] " + $s.Contains('[0x241a]') + ", [0x141a] " + $s.Contains('[0x141a]') + ", blocks " + ([regex]::Matches($s, '; eSpeak DS9 begin')).Count + ", old block gone " + (-not $s.Contains('SpaceText=old')) + ", own [enu] kept " + $s.Contains('[enu]') + ", length " + $s.Length)
     L ("jaws 64 file made: " + (Test-Path (Join-Path $jaws 'SAPI 5x 64.sbl')))
     $u = Start-Process 'C:\Program Files\eSpeak DS9\unins000.exe' -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART' -PassThru -Wait
     Start-Sleep -Seconds 3
