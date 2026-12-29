@@ -25,6 +25,10 @@ namespace EspeakDs9
             {
                 try { return Voices.ApplyRequest(args[1]); } catch { return 2; }
             }
+            if (args.Length == 2 && args[0] == "/fixmp3")   // repairs an MP3 made before the gapless fix
+            {
+                try { return Mp3Writer.FixGapless(args[1]) >= 0 ? 0 : 1; } catch { return 2; }
+            }
             if (args.Length == 3 && args[0] == "/text")   // the text the converter would read, for tests
             {
                 try { File.WriteAllText(args[2], Documents.Read(args[1]), new UTF8Encoding(true)); return 0; } catch { return 2; }

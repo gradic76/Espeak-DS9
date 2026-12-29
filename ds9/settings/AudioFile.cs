@@ -57,6 +57,8 @@ namespace EspeakDs9
         long time;     // 100 ns units
         short last;
         bool started;
+        bool finished;
+        readonly string path;
 
         [DllImport("mfplat.dll")] static extern int MFStartup(uint version, uint flags);
         [DllImport("mfplat.dll")] static extern int MFShutdown();
@@ -98,6 +100,7 @@ namespace EspeakDs9
 
         public Mp3Writer(string path, int kbps)
         {
+            this.path = path;
             CoInitializeEx(IntPtr.Zero, 0 /* COINIT_MULTITHREADED; already initialised is fine */);
             Check(MFStartup(0x20070, 0), "MFStartup");
             started = true;
@@ -151,13 +154,78 @@ namespace EspeakDs9
             finally { Release(buf); }
         }
 
-        public void Finish() { Check(Slot<DNone>(writer, 11)(writer), "Finalize"); }
+        public void Finish() { Check(Slot<DNone>(writer, 11)(writer), "Finalize"); finished = true; }
 
         public void Dispose()
         {
             Release(inType); Release(outType); Release(writer);
             inType = outType = writer = IntPtr.Zero;
             if (started) { MFShutdown(); started = false; }
+            if (finished) { finished = false; FixGapless(path); }
+        }
+
+        /// <summary>The Windows MP3 sink writes the gapless information (ID3 COMM "iTunSMPB": delay,
+        /// end padding, sample count) with a wrong, negative end padding: -80810 for a 3.7 s file,
+        /// -758978324 for a 9.5 hour book, on which Winamp's in_mp3 crashed (author's report,
+        /// 2026-12-29). The padding is counted again from the MPEG frames and written in place.
+        /// Returns the padding written, or -1 when the file has no such information.</summary>
+        public static long FixGapless(string file)
+        {
+            using (var f = new FileStream(file, FileMode.Open, FileAccess.ReadWrite, FileShare.None))
+            {
+                var head = new byte[10];
+                if (f.Read(head, 0, 10) != 10 || head[0] != 'I' || head[1] != 'D' || head[2] != '3') return -1;
+                int tagEnd = 10 + ((head[6] & 0x7F) << 21 | (head[7] & 0x7F) << 14 | (head[8] & 0x7F) << 7 | (head[9] & 0x7F));
+                var tag = new byte[tagEnd];
+                f.Position = 0;
+                if (f.Read(tag, 0, tagEnd) != tagEnd) return -1;
+                string s = Encoding.ASCII.GetString(tag);
+                int at = s.IndexOf("iTunSMPB");
+                if (at < 0) return -1;
+                // " 00000000 DDDDDDDD PPPPPPPP CCCCCCCCCCCCCCCC ..." after the description and its NUL
+                int p = at + 9;
+                while (p < s.Length && s[p] == ' ') p++;
+                string[] parts = s.Substring(p, Math.Min(60, s.Length - p)).Split(' ');
+                if (parts.Length < 4 || parts[2].Length != 8) return -1;
+                long delay = System.Convert.ToInt64(parts[1], 16), count = System.Convert.ToInt64(parts[3], 16);
+                int padAt = p + parts[0].Length + 1 + parts[1].Length + 1;
+
+                long frames = CountFrames(f, tagEnd);
+                long pad = frames * 1152 - delay - count;
+                if (pad < 0) pad = 0;
+                byte[] hex = Encoding.ASCII.GetBytes(pad.ToString("x8"));
+                if (hex.Length != 8) return -1;
+                f.Position = padAt;
+                f.Write(hex, 0, 8);
+                return pad;
+            }
+        }
+
+        static readonly int[] kbpsTable = { 0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 0 };
+        static readonly int[] rateTable = { 44100, 48000, 32000, 0 };
+
+        /// <summary>MPEG-1 Layer III frames from the end of the ID3 tag (1152 samples each).</summary>
+        static long CountFrames(FileStream f, long start)
+        {
+            var buf = new byte[1 << 20];
+            long pos = start, frames = 0, len = f.Length;
+            long bufStart = -1; int bufLen = 0;
+            while (pos + 4 <= len)
+            {
+                if (bufStart < 0 || pos < bufStart || pos + 4 > bufStart + bufLen)
+                {
+                    f.Position = pos; bufStart = pos; bufLen = f.Read(buf, 0, buf.Length);
+                    if (bufLen < 4) break;
+                }
+                int o = (int)(pos - bufStart);
+                byte b1 = buf[o + 1], b2 = buf[o + 2];
+                if (buf[o] != 0xFF || (b1 & 0xFE) != 0xFA) break;   // not an MPEG-1 Layer III frame: the end
+                int kbps = kbpsTable[b2 >> 4], rate = rateTable[(b2 >> 2) & 3];
+                if (kbps == 0 || rate == 0) break;
+                pos += 144 * kbps * 1000 / rate + ((b2 >> 1) & 1);
+                frames++;
+            }
+            return frames;
         }
     }
 }
