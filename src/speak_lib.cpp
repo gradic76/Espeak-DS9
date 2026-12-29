@@ -396,6 +396,7 @@ static int initialise(int control)
 			{
 				exit(1);
 			}
+			return(-1);   // DS9: no espeak-data; the caller (an NVDA add-on) gets an error instead of a crash later
 		}
 		else
 			fprintf(stderr,"Wrong version of espeak-data 0x%x (expects 0x%x) at %s\n",result,version_phdata,path_home);
@@ -787,7 +788,8 @@ ENTER("espeak_Initialize");
 #endif
 
 	init_path(path);
-	initialise(options);
+	if(initialise(options) < 0)   // DS9: only with espeakINITIALIZE_DONT_EXIT
+		return(EE_INTERNAL_ERROR);
 	select_output(output_type);
 
 	if(f_logespeak)

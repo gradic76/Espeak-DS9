@@ -2001,3 +2001,11 @@ ESPEAK_API espeak_ERROR espeak_ds9_SetVoiceVariantFile(const char *voice_name, c
 	}
 	return(EE_OK);
 }
+
+
+// DS9: automatic language switching (a word with ß read by the German voice and the like),
+// for programs that use the library directly (the NVDA add-on); the SAPI engine sets it itself.
+ESPEAK_API void espeak_ds9_SetLanguageSwitch(int on)
+{//=================================================
+	option_language_switch = (on != 0) ? 1 : 0;
+}

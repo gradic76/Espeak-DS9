@@ -57,6 +57,10 @@ jobs:
           name: tests-${{ matrix.arch }}
           path: ${{ matrix.out }}/tests
 
+      - name: Engine library exports for the NVDA add-on
+        shell: cmd
+        run: dumpbin /exports ${{ matrix.out }}\dist\espeak_ds9.dll | findstr /c:"espeak_ds9_SetLanguageSwitch"
+
       - name: Compiled dictionaries match their sources
         if: matrix.arch == 'x64'
         shell: bash
@@ -71,3 +75,32 @@ jobs:
           fi
           for d in $list; do case $d in hbs) v=hr;; zhy) v=zh-yue;; *) v=$d;; esac; out/dist/espeak.exe --path=. --compile=$v > /dev/null; done
           git diff --exit-code --stat -- espeak-data
+
+  nvda-addon:
+    # The NVDA add-on: driver sources, both engine libraries (64-bit NVDA 2026.1 and later,
+    # 32-bit before) and the data.
+    needs: windows
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: espeak-ds9-x64
+          path: a64
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: espeak-ds9-x86
+          path: a86
+
+      - name: Python syntax of the driver
+        run: python -m py_compile ds9/nvda/addon/synthDrivers/espeakDS9/__init__.py ds9/nvda/addon/synthDrivers/espeakDS9/_espeak.py
+
+      - name: Pack
+        run: python ds9/nvda/pack.py a64 a86 eSpeakDS9-2.0.0.nvda-addon
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: espeak-ds9-nvda-addon
+          path: eSpeakDS9-2.0.0.nvda-addon
