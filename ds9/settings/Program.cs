@@ -231,6 +231,7 @@ namespace EspeakDs9
                             ShowPage((int)W.SendMessage(tabs, 0x130B /* TCM_GETCURSEL */, IntPtr.Zero, IntPtr.Zero));
                         return IntPtr.Zero;
                     case 0x114 /* WM_HSCROLL */:
+                        Acc.TrackbarValue(l);   // every trackbar: its value for screen readers
                         Editor.Scroll(l);
                         return IntPtr.Zero;
                     case W.WM_TIMER:
