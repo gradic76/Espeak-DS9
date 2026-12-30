@@ -124,6 +124,9 @@ _u_rub_f	a	?2
 _u_uah_1	grivna	?2
 _u_uah_2	grivne	?2
 _u_uah_3	grivni	?2
+_u_kmh_1	kilometar na čas	?2
+_u_kmh_2	kilometra na čas	?2
+_u_kmh_3	kilometara na čas	?2
 _u_kelvin_1	kelvin	hr
 _u_kelvin_2	kelvina	hr
 _u_kelvin_3	kelvina	hr

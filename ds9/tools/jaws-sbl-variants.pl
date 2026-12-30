@@ -32,9 +32,11 @@ sub make {
     return $t;
 }
 
-for my $o (['sr', '0x241a', 'Serbian', @common, @sr], ['bs', '0x141a', 'Bosnian', @common]) {
-    my ($code, $lcid, $name, @pairs) = @$o;
+# Serbian twice: 0x81a, the code JAWS keeps in a profile as Serbian Latin (measured 2026-12-30), and
+# 0x241a, the current Windows code, for a voice registered with it.
+for my $o (['sr', ['0x81a', '0x241a'], 'Serbian', @common, @sr], ['bs', ['0x141a'], 'Bosnian', @common]) {
+    my ($code, $lcids, $name, @pairs) = @$o;
     open my $fo, '>:encoding(UTF-8)', "$dir/sapi5x-$code.sbl" or die $!;
-    print $fo make($lcid, $name, @pairs);
+    print $fo join("\n", map { make($_, $name, @pairs) } @$lcids);
     close $fo;
 }

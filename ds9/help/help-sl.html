@@ -6,15 +6,15 @@
 <style>body{font-family:Segoe UI,Arial,sans-serif;max-width:46em;margin:1em auto;padding:0 1em;line-height:1.5}</style>
 </head>
 <body>
-<h1>Espeak DS9, ki ga je zasnovala Nemoguća vizija: pomoč</h1>
-<p>Dobrodošli v Espeak DS9, ki ga je zasnovala Nemoguća vizija!</p>
+<h1>Espeak DS9, ki ga je ustvarila Nemoguća vizija: pomoč</h1>
+<p>Dobrodošli v Espeak DS9, ki ga je ustvarila Nemoguća vizija!</p>
 
 <h2>Nekaj besed, preden začnemo</h2>
 <p>Espeak DS9 temelji na govornem sintetizatorju Espeak, ki ga je Jonathan Duddington leta 2007 razvil iz svojega starejšega projekta Speak. V tej obliki se je razvijal do leta 2015 in različice 1.48.15.</p>
-<p>Vzporedno je Reece H. Dunn na GitHub začel svoj projekt in leta 2016 izdal različico 1.49.0 pod imenom Espeak NG (naslednja generacija).</p>
-<p>Espeak NG se je do nedavnega razvijal kot mednarodni projekt s številnimi avtorji, zadnja različica, 1.52.0, pa je izšla decembra 2024. Vendar že dolgo nima podpore za Speech API za MS Windows.</p>
-<p>Tu nastopimo mi z novo različico Espeak, ki smo jo poimenovali Espeak DS9. Oboževalci Zvezdnih stez bodo razumeli referenco; vsi ostali lahko vprašate.</p>
-<p>Najlepša hvala Jonathanu Duddingtonu, kjerkoli že je, za začetni razvoj in prve različice, ter hvala skupnosti NG za nadaljevanje vzdrževanja. Našo različico smo zasnovali na Jonathanovi, ker NG ni prinesel bistvenih izboljšav, še posebej ne za MS Windows. Zato smo zavihali rokave in tukaj je novi Espeak DS9 v2.0.0, ki podpira SAPI 5 in je tudi dodatek za NVDA.</p>
+<p>Vzporedno je Reece H. Dunn na GitHub začel svoj projekt in leta 2016 izdal različico 1.49.0 pod imenom Espeak NG (next generation).</p>
+<p>Espeak NG se je do nedavnega razvijal kot mednarodni projekt s številnimi avtorji, zadnja različica, 1.52.0, pa je bila izdana decembra 2024. Vendar pa že dolgo nima podpore za Speech API za MS Windows.</p>
+<p>Tu nastopimo mi z novo različico Espeak, ki smo jo poimenovali Espeak DS9. Oboževalci Zvezdnih stez bodo razumeli referenco; vsi ostali lahko vprašajo.</p>
+<p>Najlepša hvala Jonathanu Duddingtonu, kjerkoli že je, za začetni razvoj in prve različice, ter hvala skupnosti NG za nadaljnje vzdrževanje. Našo različico smo zasnovali na Jonathanovi, ker NG ni prinesel bistvenih izboljšav, še posebej ne za MS Windows. Zato smo zavihali digitalne rokave in tukaj je novi Espeak DS9 v2.0.0, ki podpira SAPI 5 in je tudi dodatek za NVDA.</p>
 
 <h2>Sistemske zahteve</h2>
 <ul>
@@ -29,46 +29,47 @@
 <p>Namestitev je običajna; za dokončanje vam ni treba biti jedrski fizik, vendar si nekaj podrobnosti zasluži pozornost. V koraku, kjer izbirate komponente, so vam na voljo:</p>
 <ul>
 <li>SAPI 5: Espeak DS9 kot glas za Microsoft Speech API 5,</li>
-<li>Nastavitve DS9: program za nastavitve glasu SAPI 5; ne more biti nameščen samostojno,</li>
+<li>Nastavitve DS9: program za nastavitve glasu SAPI 5; ni ga mogoče namestiti samostojno,</li>
 <li>Dodatek za NVDA: dodatek za NVDA, neodvisen od SAPI 5.</li>
 </ul>
-<p>Ko izberete želene komponente, z nekaj pritiski na Naprej in Končaj bo Espeak DS9 na vašem računalniku.</p>
+<p>Ko izberete želene komponente, nekajkrat pritisnete Naprej in Končaj in Espeak DS9 je na vašem računalniku.</p>
+<p>Če nadgrajujete obstoječo namestitev, pred začetkom namestitve preklopite svoj bralnik zaslona na drug glas. V nasprotnem primeru je Espeak DS9 v uporabi in namestitev vas bo prosila za ponovni zagon računalnika.</p>
 
 <h2>Prvi zagon</h2>
 <p>Espeak DS9 zaženite iz menija Start ali z namizja, če ste izbrali ikono. Odpre se okno s tremi zavihki: Nastavitve, Urejevalnik različic in Pretvornik.</p>
 
 <h3>Nastavitve</h3>
-<p>Tukaj izberete jezike in različice glasov. V drevesnem prikazu jezikov so jeziki razvrščeni po celinah, da jih lažje najdete. Ko najdete želeni jezik, v spustnem seznamu izberite različico glasu.</p>
+<p>Tukaj izbirate jezike in različice glasov. V drevesnem prikazu jezikov so jeziki razvrščeni po celinah, da jih lažje najdete. Ko najdete želeni jezik, v spustnem seznamu izberite različico glasu.</p>
 <p>Naslednji korak je gumb Dodaj. Če želite več jezikov ali isti jezik z več različicami, ponovite izbiro in Dodaj. Glasovi in različice, ki ste jih izbrali, se prikažejo na ločenem seznamu v oknu, kjer jih lahko tudi izberete in odstranite.</p>
-<p>Poleg jezikov lahko nastavite začetno hitrost, višino glasu in glasnost, s katerimi je Espeak DS9 registriran v sistemu. Izberete lahko tudi, ali naj se tuje besede ali celotni deli besedila v drugih jezikih berejo v svojem jeziku ali ne.</p>
-<p>Ko je vse nastavljeno po vaših željah, potrdite z V redu in glasovi so pripravljeni za vsak program, ki podpira SAPI 5. Glasovi se registrirajo, ko pritisnete V redu ali Uvelavi. Windows vas lahko prosi za skrbniško dovoljenje, odvisno od nastavitev.</p>
+<p>Poleg jezikov lahko nastavite začetno hitrost, višino glasu in glasnost, s katerimi je Espeak DS9 registriran v sistemu. Izberete lahko tudi, ali naj se tuji besedi ali celotni deli besedila v drugih jezikih berejo v svojem jeziku ali ne.</p>
+<p>Ko je vse nastavljeno po vaših željah, potrdite z V redu in glasovi so pripravljeni za vsak program, ki podpira SAPI 5. Glasovi so registrirani, ko pritisnete V redu ali Uvelavi. Windows vas lahko prosi za skrbniško dovoljenje, odvisno od nastavitev.</p>
 
 <h3>Urejevalnik različic</h3>
 <p>Na tem zavihku lahko ustvarjate in urejate svoje različice glasov. Odprete lahko eno od obstoječih različic in jo prilagodite ali pa zgradite svojo od začetka.</p>
-<p>Našli boste seznam 45 parametrov, od katerih je vsak nastavljen s svojim vrtljivim gumbom. Ko spremenite vrednost, samodejno slišite, kako glas prebere besedilo s spremembo. V polje lahko vnesete ali prilepite svoje besedilo ali iz menija odprete besedilno datoteko (txt).</p>
+<p>Našli boste seznam 45 parametrov, od katerih je vsak nastavljen s svojim vrtilnim gumbom. Ko spremenite vrednost, samodejno slišite, kako glas prebere besedilo s spremembo. V polje lahko vnesete ali prilepite svoje besedilo ali iz menija odprete besedilno datoteko (txt).</p>
 <p>Na voljo je gumb za začetek branja in potrditveno polje Obvoz, da lahko slišite razliko med prej in potem. Ko je vse nastavljeno po vaših željah, lahko shranite svojo novo različico glasu in jo izberete z jezikom na zavihku Nastavitve. Vzorčno besedilo lahko slišite tudi s pritiskom na Enter, meni pa vsebuje ukaze za novo različico, odpiranje obstoječe, odpiranje vzorčnega besedila in shranjevanje. Nenazadnje lahko na tem zavihku izberete zvočni izhod za poslušanje svojega dela. To velja tudi za Pretvornik.</p>
 
 <h3>Pretvornik</h3>
 <p>Ta je bolj ali manj samoumeven. Odprete datoteko v enem od podprtih formatov (txt, docx, odt, rtf, html, epub), izberete jezik in različico glasu ter nastavite želeno hitrost, višino glasu in glasnost.</p>
 <p>Uporabite Predvajaj preizkus, da slišite, kako zveni, in če vam je všeč, pritisnite Zaženi... in prikaže se običajno pogovorno okno za shranjevanje. Izberite lokacijo, vnesite ime datoteke, izberite format, wav ali mp3, in vse potrdite s Shrani.</p>
 <p>Prikažeta se vrstica napredka in gumb za ustavitev, in ko je vse končano, vas Espeak DS9 o tem obvesti.</p>
-<p>PCM wav se shrani s svojimi parametri kot nestisnjen zvok, mp3 pa se shrani kot 64 kbps mono. Tukaj ni dodatnih možnosti, kot so razdelitev na manjše datoteke ali napovedovanje delov; to je osnovno orodje, ki odprt dokument spremeni v eno zvočno datoteko brez veliko truda. Če potrebujete nekaj bolj prefinjenega, obstajajo druga orodja za pretvorbo besedila v govor.</p>
+<p>PCM wav se shrani s svojimi parametri kot nestisnjen zvok, mp3 pa se shrani kot 64 kbps mono. Tukaj ni dodatnih možnosti, kot sta razdelitev na manjše datoteke ali napovedovanje delov; to je osnovno orodje, ki odprt dokument brez večjega truda pretvori v eno zvočno datoteko. Če potrebujete nekaj bolj prefinjenega, obstajajo druga orodja za pretvorbo besedila v govor.</p>
 
 <h2>JAWS</h2>
 <p>V JAWS izberete Espeak DS9 kot kateri koli drug glas SAPI 5: sintetizator SAPI 5X za 32-bitni glas ali SAPI 5X 64 za 64-bitnega. Priporočamo 32-bitni glas, saj JAWS pri 64-bitnih glasovih SAPI ne upošteva izbire zvočne kartice.</p>
-<p>Če ste prej uporabljali stari eSpeak ali že imate profil glasu, v profilu preverite, ali je za vaš jezik izbran novi glas, na primer "eSpeak DS9 sl + Michael". Profil si zapomni ime glasu, sicer bo še naprej govoril stari glas.</p>
-<p>V istem profilu preverite tudi stopnjo ločil. Nastavite jo lahko posebej za vsak kontekst (kazalec PC, kazalec JAWS, sporočila, tipkovnica, meniji in pogovorna okna), zato spreminjanje splošne ravni ne deluje povsod.</p>
+<p>Če ste prej uporabljali stari eSpeak ali že imate profil glasu, v profilu preverite, ali je za vaš jezik izbran novi glas, na primer "eSpeak DS9 sl + Michael". Profil si zapomni ime glasu, sicer bo še naprej govoril stari.</p>
+<p>V istem profilu preverite tudi raven ločil. Nastavite jo lahko posebej za vsak kontekst (kazalec PC, kazalec JAWS, sporočila, tipkovnica, meniji in pogovorna okna), zato spreminjanje splošne ravni ne deluje povsod.</p>
 
 <h2>Dodatek za NVDA</h2>
-<p>Ime dodatka za NVDA pove, čemu je namenjen. Namesti se na običajen način in ga lahko najdete v trgovini z dodatki med nameščenimi dodatki. Da bo DS9 pokazal, kaj zmore, v konfiguraciji NVDA nastavite tri majhne stvari. V meniju NVDA &gt; Nastavitve &gt; Nastavitve &gt; Govor:</p>
+<p>Ime dodatka za NVDA pove, čemu je namenjen. Namesti se na običajen način in ga najdete v trgovini z dodatki med nameščenimi dodatki. Da DS9 pokaže, kaj zmore, v konfiguraciji NVDA nastavite tri majhne stvari. V meniju NVDA &gt; Nastavitve &gt; Nastavitve &gt; Govor:</p>
 <ul>
 <li>na seznamu slovarjev simbolov vklopite eSpeak DS9, če je na voljo za vaš jezik,</li>
 <li>izklopite slovar CLDR,</li>
 <li>izklopite normalizacijo Unicode.</li>
 </ul>
-<p>Na istem mestu je potrditveno polje Zaznaj jezik iz črk (ß, ü, druge pisave): ko je vklopljeno, besede s ß ali ü in besedilo v drugi pisavi bere glas tega jezika; ko je izklopljeno, se te črke berejo približno v jeziku glasu in napove se druga pisava.</p>
+<p>Na istem mestu je potrditveno polje Zaznaj jezik iz črk (ß, ü, druge pisave): ko je vklopljeno, besede s ß ali ü in besedilo v drugi pisavi prebere glas tega jezika; ko je izklopljeno, se te črke preberejo približno v jeziku glasu in napove se druga pisava.</p>
 
 <h2>Za konec…</h2>
-<p>Upamo, da boste uživali v novi različici dobrega, zanesljivega in zelo hitrega govornega sintetizatorja. Vse, kar je bilo v desetih letih intenzivne uporabe opaženo kot napaka, je bilo odpravljeno. Dodanih je bilo nekaj majhnih orodij, ki bi lahko uporabnikom olajšala življenje, in na splošno vam želimo še veliko let z Espeak DS9.</p>
+<p>Upamo, da boste uživali v novi različici dobrega, zanesljivega in zelo hitrega govornega sintetizatorja. Vse, kar je bilo v približno desetih letih intenzivne uporabe opaženo kot napaka, je bilo odpravljeno. Dodanih je bilo nekaj majhnih orodij, ki bi lahko uporabnikom olajšala življenje, in vsega skupaj vam želimo še veliko let z Espeak DS9.</p>
 </body>
 </html>

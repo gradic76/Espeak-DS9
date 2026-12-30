@@ -7,14 +7,14 @@
 </head>
 <body>
 <h1>Espeak DS9, készítette: Nemoguća vizija: súgó</h1>
-<p>Üdvözöljük az Espeak DS9-ben, amelyet a Nemoguća vizija készített!</p>
+<p>Üdvözöljük az Espeak DS9, készítette: Nemoguća vizija programban!</p>
 
 <h2>Néhány szó, mielőtt belevágnánk</h2>
-<p>Az Espeak DS9 az Espeak beszédszintetizátoron alapul, amelyet Jonathan Duddington fejlesztett ki 2007-ben a korábbi Speak projektjéből. Ebben a formában 2015-ig, az 1.48.15-ös verzióig fejlesztették.</p>
+<p>Az Espeak DS9 az Espeak beszédszintetizátoron alapul, amelyet Jonathan Duddington fejlesztett 2007-ben a korábbi Speak projektjéből. Ebben a formában 2015-ig, az 1.48.15-ös verzióig fejlesztették.</p>
 <p>Ezzel párhuzamosan Reece H. Dunn elindította a saját projektjét a GitHubon, és 2016-ban kiadta az 1.49.0-s verziót Espeak NG (next generation) néven.</p>
-<p>Az Espeak NG-t a közelmúltig nemzetközi projektként fejlesztették számos szerző közreműködésével, és az utolsó verzió, az 1.52.0, 2024 decemberében jelent meg. Azonban már régóta nem volt Speech API támogatása MS Windows alatt.</p>
+<p>Az Espeak NG-t a közelmúltig nemzetközi projektként fejlesztették számos szerző közreműködésével, és az utolsó, 1.52.0-s verzió 2024 decemberében jelent meg. Azonban már régóta nem volt Speech API támogatása MS Windows alatt.</p>
 <p>Itt lépünk mi a képbe az Espeak egy új változatával, amelyet Espeak DS9-nek neveztünk el. A Star Trek rajongók érteni fogják az utalást; mindenki mást szívesen látunk, ha kérdezni szeretne.</p>
-<p>Hálás köszönet Jonathan Duddingtonnak, bárhol is legyen, a kezdeti fejlesztésért és az első verziókért, valamint köszönet az NG közösségnek a karbantartás folytatásáért. A mi változatunkat Jonathan verziójára alapoztuk, mivel az NG nem sokat fejlődött, különösen nem MS Windows alatt. Szóval feltűrtük a digitális ingujjunkat, és itt az új Espeak DS9 v2.0.0, amely támogatja a SAPI 5-öt, és egyben kiegészítő az NVDA-hoz.</p>
+<p>Hálás köszönet Jonathan Duddingtonnak, bárhol is legyen, a kezdeti fejlesztésért és az első verziókért, valamint köszönet az NG közösségnek a karbantartás folytatásáért. A változatunkat Jonathan verziójára alapoztuk, mivel az NG nem sokat javult, különösen nem MS Windows alatt. Szóval feltűrtük a digitális ingujjunkat, és íme az új Espeak DS9 v2.0.0, amely támogatja a SAPI 5-öt, és egyben egy kiegészítő az NVDA számára.</p>
 
 <h2>Rendszerkövetelmények</h2>
 <ul>
@@ -22,53 +22,54 @@
 <li>JAWS for Windows (tesztelve a 2025-ös verzióval)</li>
 <li>NVDA 2024.4 vagy újabb</li>
 <li>körülbelül 20 MB lemezterület</li>
-<li>rendszergazdai jogosultság a telepítéshez</li>
+<li>rendszergazdai jogok a telepítéshez</li>
 </ul>
 
 <h2>Telepítés</h2>
-<p>A telepítés a szokásos módon történik; nem kell atomfizikusnak lenni a befejezéséhez, de néhány részlet figyelmet érdemel. Abban a lépésben, ahol összetevőket választ, a következőket kínáljuk fel:</p>
+<p>A telepítés a szokásos módon történik; nem kell atomfizikusnak lenni a befejezéséhez, de néhány részlet figyelmet érdemel. Abban a lépésben, ahol kiválasztja az összetevőket, a következőket kínáljuk fel:</p>
 <ul>
 <li>SAPI 5: Espeak DS9 mint Microsoft Speech API 5 hang,</li>
 <li>DS9 beállítások: a beállítóprogram a SAPI 5 hanghoz; önmagában nem telepíthető,</li>
-<li>NVDA kiegészítő: az NVDA kiegészítője, a SAPI 5-től függetlenül.</li>
+<li>NVDA kiegészítő: az NVDA kiegészítője, független a SAPI 5-től.</li>
 </ul>
-<p>Miután kiválasztotta a kívánt összetevőket, néhány Tovább és Befejezés gombnyomás, és az Espeak DS9 már a számítógépén is van.</p>
+<p>Miután kiválasztotta a kívánt összetevőket, néhány Tovább és Befejezés gomb megnyomása után az Espeak DS9 már a számítógépén is van.</p>
+<p>Ha egy meglévő telepítést frissít, váltson át a képernyőolvasójában egy másik hangra, mielőtt elindítja a telepítőt. Ellenkező esetben az Espeak DS9 használatban lesz, és a telepítő kérni fogja a számítógép újraindítását.</p>
 
 <h2>Első indítás</h2>
 <p>Indítsa el az Espeak DS9-et a Start menüből, vagy az asztalról, ha választotta az ikont. Egy ablak nyílik meg három füllel: Beállítások, Változatszerkesztő és Átalakító.</p>
 
 <h3>Beállítások</h3>
-<p>Itt választhat nyelveket és hangváltozatokat. A nyelvek fastruktúrájában a nyelvek kontinensek szerint vannak csoportosítva, hogy könnyebben megtalálhatók legyenek. Amikor megtalálta a kívánt nyelvet, válassza ki a hangváltozatot a legördülő listából.</p>
-<p>A következő lépés a Hozzáadás gomb. Ha több nyelvet szeretne, vagy ugyanazt a nyelvet több változattal, ismételje meg a választást és a Hozzáadást. A kiválasztott hangok és változatok megjelennek az ablak egy külön listájában, ahol ki is jelölheti és el is távolíthatja őket.</p>
-<p>A nyelvek mellett beállíthatja az alapértelmezett sebességet, hangmagasságot és hangerőt, amellyel az Espeak DS9 regisztrálva lesz a rendszerben. Azt is kiválaszthatja, hogy az idegen szavakat, vagy egy szöveg más nyelvű részeit a saját nyelvükön olvassa-e fel vagy sem.</p>
-<p>Amikor mindent beállított, ahogy szeretné, erősítse meg az OK gombbal, és a hangok készen állnak minden olyan program számára, amely támogatja a SAPI 5-öt. A hangok az OK vagy Alkalmazás gomb megnyomásakor regisztrálódnak. A Windows rendszergazdai engedélyt kérhet, attól függően, hogyan van beállítva.</p>
+<p>Itt választhat nyelveket és hangváltozatokat. A nyelvek fastruktúrájában a nyelvek kontinensenként vannak csoportosítva, hogy könnyebben megtalálhatók legyenek. Amikor megtalálta a kívánt nyelvet, válassza ki a hangváltozatot a legördülő listából.</p>
+<p>A következő lépés a Hozzáadás gomb. Ha több nyelvet szeretne, vagy ugyanazt a nyelvet több változattal, ismételje meg a választást és a Hozzáadást. A kiválasztott hangok és változatok megjelennek egy külön listában az ablakban, ahol ki is jelölheti és eltávolíthatja őket.</p>
+<p>A nyelveken kívül beállíthatja az alapértelmezett sebességet, hangmagasságot és hangerőt, amellyel az Espeak DS9 regisztrálva lesz a rendszerben. Azt is kiválaszthatja, hogy az idegen szavakat, vagy a szöveg más nyelvű részeit a saját nyelvükön olvassa-e fel vagy sem.</p>
+<p>Amikor minden úgy van beállítva, ahogy szeretné, erősítse meg az OK gombbal, és a hangok készen állnak bármely olyan program számára, amely támogatja a SAPI 5-öt. A hangok az OK vagy Alkalmazás gomb megnyomásakor regisztrálódnak. A Windows kérheti a rendszergazdai engedélyt, attól függően, hogyan van beállítva.</p>
 
 <h3>Változatszerkesztő</h3>
-<p>Ezen a fülön létrehozhatja és szerkesztheti saját hangváltozatait. Megnyithatja az egyik meglévő változatot és módosíthatja, vagy építhet sajátot a nulláról.</p>
-<p>45 paraméter listáját találja, mindegyik a saját vezérlőjével beállítva. Ahogy módosít egy értéket, automatikusan hallja, ahogy a hang kimondja a szöveget a változtatással. Beírhatja vagy beillesztheti saját szövegét a megfelelő mezőbe, vagy megnyithat egy szövegfájlt (txt) a menüből.</p>
-<p>Van egy gomb az olvasás elindításához, és egy Kikerülés jelölőnégyzet, így hallhatja a különbséget az előtte és utána állapot között. Amikor mindent beállított ízlése szerint, elmentheti új hangváltozatát, és kiválaszthatja azt egy nyelvvel a Beállítások fülön. A mintaszöveget az Enter megnyomásával is meghallgathatja, a menüben pedig parancsok találhatók új változat létrehozására, meglévő megnyitására, mintaszöveg megnyitására és mentésre. Végül, de nem utolsósorban, ezen a fülön választhatja ki a hangkimenetet a munkája meghallgatásához. Ez az Átalakítóra is vonatkozik.</p>
+<p>Ezen a fülön létrehozhatja és szerkesztheti saját hangváltozatait. Megnyithatja a meglévő változatok egyikét és módosíthatja, vagy létrehozhat egyet a nulláról.</p>
+<p>45 paraméter listáját találja, mindegyik saját vezérlővel. Ahogy változtat egy értéken, automatikusan hallja, ahogy a hang felolvassa a szöveget a módosítással. Beírhatja vagy beillesztheti saját szövegét a megfelelő mezőbe, vagy megnyithat egy szövegfájlt (txt) a menüből.</p>
+<p>Van egy gomb az olvasás elindításához, és egy Kikerülés jelölőnégyzet, így hallhatja a különbséget a módosítás előtt és után. Amikor minden ízlése szerint van beállítva, elmentheti az új hangváltozatot, és kiválaszthatja egy nyelvvel a Beállítások fülön. A mintaszöveget az Enter megnyomásával is meghallgathatja, a menüben pedig parancsok találhatók az új változathoz, meglévő megnyitásához, mintaszöveg megnyitásához és mentéshez. Végül, de nem utolsósorban, ezen a fülön kiválaszthatja a hangkimenetet a munkája meghallgatásához. Ez az Átalakítóra is vonatkozik.</p>
 
 <h3>Átalakító</h3>
 <p>Ez többé-kevésbé magától értetődő. Megnyit egy fájlt a támogatott formátumok egyikében (txt, docx, odt, rtf, html, epub), kiválasztja a nyelvet és a hangváltozatot, majd beállítja a kívánt sebességet, hangmagasságot és hangerőt.</p>
 <p>Használja a Teszt gombot, hogy meghallgassa, hogyan hangzik, és ha tetszik, nyomja meg az Indítás gombot, és megjelenik a szokásos Mentés párbeszédpanel. Válassza ki a helyet, írja be a fájlnevet, válassza ki a formátumot, wav vagy mp3, és erősítsen meg mindent a Mentés gombbal.</p>
 <p>Megjelenik egy folyamatjelző és egy gomb a leállításhoz, és amikor minden kész, az Espeak DS9 jelzi ezt.</p>
-<p>A PCM wav a saját paramétereivel tömörítetlen hangként, az mp3 pedig 64 kbps monóként kerül mentésre. Itt nincsenek további lehetőségek, mint például kisebb fájlokra bontás vagy részek bejelentése; ez egy alapvető eszköz, amely a megnyitott dokumentumot egyetlen hangfájllá alakítja különösebb hókuszpókusz nélkül. Ha valami kifinomultabbra van szüksége, léteznek más eszközök is a szöveg beszéddé alakítására.</p>
+<p>A PCM wav a saját paramétereivel kerül mentésre tömörítetlen hangként, az mp3 pedig 64 kbps monóként. Itt nincsenek további lehetőségek, mint például kisebb fájlokra bontás vagy részek bejelentése; ez egy alapvető eszköz, amely a megnyitott dokumentumot egy hangfájllá alakítja különösebb hűhó nélkül. Ha valami kifinomultabbra van szüksége, vannak más eszközök is a szöveg beszéddé alakítására.</p>
 
 <h2>JAWS</h2>
 <p>A JAWS-ban az Espeak DS9-et ugyanúgy választhatja ki, mint bármely más SAPI 5 hangot: a SAPI 5X szintetizátort a 32-bites hanghoz vagy a SAPI 5X 64-et a 64-biteshez. A 32-bites hangot ajánljuk, mert a 64-bites SAPI hangoknál a JAWS nem tartja tiszteletben a hangkártya választását.</p>
-<p>Ha korábban használta a régi eSpeak-et, vagy már van hangprofilja, ellenőrizze a profilban, hogy az új hang van-e kiválasztva a nyelvéhez, például "eSpeak DS9 hu + Michael". A profil megjegyzi a hang nevét, különben a régi folytatja a beszédet.</p>
+<p>Ha korábban használta a régi eSpeak-et, vagy már van hangprofilja, ellenőrizze a profilban, hogy az új hang van-e kiválasztva a nyelvéhez, például "eSpeak DS9 hu + Michael". A profil megjegyzi a hang nevét, különben a régi marad használatban.</p>
 <p>Ugyanebben a profilban ellenőrizze az írásjel-szintet is. Ezt minden környezethez (PC kurzor, JAWS kurzor, üzenetek, billentyűzet, menük és párbeszédpanelek) külön lehet beállítani, így az általános szint módosítása nem működik mindenhol.</p>
 
 <h2>NVDA kiegészítő</h2>
-<p>Az NVDA kiegészítő neve elárulja, mire való. A szokásos módon telepíthető, és a Kiegészítőkezelőben találhatja meg a telepített kiegészítők között. Ahhoz, hogy a DS9 megmutassa, mire képes, állítson be három apróságot az NVDA konfigurációjában. Az NVDA menü &gt; Beállítások &gt; Beállítások &gt; Beszéd menüpontban:</p>
+<p>Az NVDA kiegészítő neve elárulja, mire való. A szokásos módon telepíthető, és megtalálhatja a Kiegészítőkezelőben a telepített kiegészítők között. Ahhoz, hogy a DS9 megmutassa, mire képes, állítson be három apróságot az NVDA konfigurációjában. Az NVDA menü &gt; Beállítások &gt; Beállítások &gt; Beszéd menüpontban:</p>
 <ul>
-<li>a szótárak listájában kapcsolja be az eSpeak DS9-et, ha fel van kínálva a nyelvéhez,</li>
+<li>a szimbólumszótárak listájában kapcsolja be az Espeak DS9-et, ha fel van kínálva a nyelvéhez,</li>
 <li>kapcsolja ki a CLDR szótárat,</li>
-<li>kapcsolja ki a Unicode normalizálást.</li>
+<li>kapcsolja ki az Unicode normalizálást.</li>
 </ul>
-<p>Ugyanott található a Nyelv felismerése betűk alapján (ß, ü, egyéb írásrendszerek) jelölőnégyzet: ha be van kapcsolva, a ß vagy ü betűket tartalmazó szavakat és más írásrendszerű szövegeket az adott nyelv hangja olvassa fel; ha ki van kapcsolva, ezeket a betűket nagyjából a hang saját nyelvén olvassa fel, és bejelenti a másik írásrendszert.</p>
+<p>Ugyanott található a Nyelv észlelése betűk alapján (ß, ü, egyéb írásrendszerek) jelölőnégyzet: ha be van kapcsolva, a ß vagy ü betűket tartalmazó szavakat és más írásrendszerű szövegeket az adott nyelv hangja olvassa fel; ha ki van kapcsolva, ezeket a betűket hozzávetőlegesen a hang saját nyelvén olvassa fel, és bejelenti a másik írásrendszert.</p>
 
 <h2>Végezetül…</h2>
-<p>Reméljük, élvezni fogja egy jó, megbízható és nagyon gyors beszédszintetizátor új verzióját. Minden, ami az intenzív használat tíz éve alatt hibaként jelentkezett, javítva lett. Néhány kis eszközt is hozzáadtunk, amelyek megkönnyíthetik a felhasználók életét, és összességében sok további évet kívánunk az Espeak DS9-cel.</p>
+<p>Reméljük, élvezni fogja egy jó, megbízható és nagyon gyors beszédszintetizátor új verzióját. Minden, ami az intenzív használat tíz éve alatt hibaként jelentkezett, javítva lett. Néhány kis eszköz hozzá lett adva, amelyek megkönnyíthetik a felhasználók életét, és összességében sok további évet kívánunk az Espeak DS9-cel.</p>
 </body>
 </html>

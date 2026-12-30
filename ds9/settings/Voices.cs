@@ -260,6 +260,9 @@ namespace EspeakDs9
         /// <summary>SAPI language attribute (LCID in hex) for a voice file name, or null.</summary>
         public static string Lcid(string code)
         {
+            // JAWS keeps Serbian Latin in a voice profile only with the older code 0x81a; with Windows's
+            // 0x241a it lists the voice but falls back to English after OK (measured 2026-12-30).
+            if (code == "sr" || code.StartsWith("sr-")) return "81a";
             foreach (string c in new[] { code, code.Split('-')[0] })
             {
                 try

@@ -256,7 +256,7 @@ function VoiceLcid(Code: String): String;
 begin
   Result := '409';
   if Code = 'hr' then Result := '41a'
-  else if Code = 'sr' then Result := '241a'
+  else if Code = 'sr' then Result := '81a'   { JAWS keeps Serbian Latin in a profile only with 0x81a }
   else if Code = 'sl' then Result := '424'
   else if Code = 'de' then Result := '407'
   else if Code = 'it' then Result := '410'
@@ -325,7 +325,7 @@ begin
     begin
       if not LoadStringFromFile(F, S) then Exit;
       RemoveBlock(S);
-      if (Pos('[0x41a]', S) > 0) or (Pos('[0x241a]', S) > 0) or (Pos('[0x141a]', S) > 0) then Exit;
+      if (Pos('[0x41a]', S) > 0) or (Pos('[0x81a]', S) > 0) or (Pos('[0x241a]', S) > 0) or (Pos('[0x141a]', S) > 0) then Exit;
       if not LoadStringFromFile(Section, SecText) then Exit;
       S := S + #13#10 + SbBegin + #13#10 + SecText + #13#10 + SbEnd + #13#10;
       SaveStringToFile(F, S, False);
