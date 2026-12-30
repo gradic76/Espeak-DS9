@@ -91,7 +91,7 @@ static class Izgovor
                 if (t != null) jaws = Activator.CreateInstance(t);
             }
             // JAWS' own script function: the API's StopSpeech method did nothing when called from here (measured 2026-12-27,
-            // Gordan), RunFunction("StopSpeech") stops it.
+            // author), RunFunction("StopSpeech") stops it.
             if (jaws != null) jaws.GetType().InvokeMember("RunFunction", System.Reflection.BindingFlags.InvokeMethod, null, jaws, new object[] { "StopSpeech" });
         }
         catch { jaws = null; }

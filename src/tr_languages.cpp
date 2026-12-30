@@ -392,7 +392,7 @@ static const unsigned int replace_cyrillic_latin[] =
 	0x453,0x111,
 	0x45c,0x107,
 	// DS9: other Cyrillic letters (Bulgarian, also Russian and Ukrainian), read with the
-	// same voice instead of being spelled; Gordan, 2026-12-28
+	// same voice instead of being spelled; author, 2026-12-28
 	0x439,'j',                 // й
 	0x449,0x161+('t'<<16),     // щ  št (Bulgarian)
 	0x44a,'a',                 // ъ  (Bulgarian schwa)
@@ -950,7 +950,7 @@ SetupTranslator(tr,stress_lengths_equal,stress_amps_equal);
 
 			// DS9: thousands separator as in Croatian prose (150.000,23 and 1 234 567):
 			// NUM_THOUS_SPACE disabled the dot and, contrary to its comment, did not allow the
-			// space either (that needs NUM_ALLOW_SPACE). Gordan, 2026-12-28.
+			// space either (that needs NUM_ALLOW_SPACE). author, 2026-12-28.
 			tr->langopts.numbers = NUM_SINGLE_STRESS | NUM_HUNDRED_AND | NUM_OMIT_1_HUNDRED | NUM_DECIMAL_COMMA | NUM_ALLOW_SPACE | NUM_DFRACTION_2 | NUM_ROMAN_CAPITALS;
 			tr->langopts.numbers2 = 0xa + NUM2_THOUSANDS_VAR5 + NUM2_ROMAN_SPELL + NUM2_SUPSUB_WORDS;  // variant numbers before thousands,milliards; DS9: Roman numbers are spelled
 			tr->langopts.max_roman = 3999;   // DS9: spell all Roman numbers (default 49 left LX, XC, MMXXVI as pronounced words)

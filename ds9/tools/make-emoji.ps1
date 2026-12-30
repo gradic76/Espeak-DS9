@@ -1,7 +1,7 @@
 # Generates dictsource\<dict>_emoji files from Unicode CLDR annotations
 # (annotations + annotationsDerived, the "tts" names). DS9, 2026-12-28.
 #
-# Rules (Gordan's decisions, ds9\pregled\emojiji.txt):
+# Rules (the author's decisions, ds9\pregled\emojiji.txt):
 # - everything CLDR names: emoji, skin tones, flags, ZWJ sequences, keycaps,
 #   and other symbols;
 # - characters the language's own list already names stay as they are

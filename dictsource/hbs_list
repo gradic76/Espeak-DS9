@@ -226,14 +226,14 @@ _tld	t'ild&
    ₣	fr*'an&k
 ?2 ₽	r*'ubl^&
 ?2 ₴	gr*'ivn&
-   @	pr*'i   // DS9: Gordan 2026-12-28, @ is "pri" (was "at")
+   @	pr*'i   // DS9: author 2026-12-28, @ is "pri" (was "at")
 ?2 @	pr*'i
    &	_'end
    !	'usklItSnIk
 ?2 !	'uzvItSnIk
    :	dv'ototSk&
 ?4 :	dv'ot&tSk&
-   #	l^'estvE	$max3   // DS9: Gordan 2026-12-28, hr "ljestve", sr "taraba" (was "broj")
+   #	l^'estvE	$max3   // DS9: author 2026-12-28, hr "ljestve", sr "taraba" (was "broj")
 ?2 #	t'AR&b&	$max3
    /	kr*'oz_	$max3
    \	b'EkslES	$max3
@@ -266,16 +266,16 @@ _tld	t'ild&
 ?4 •	kr*'upna||t'atSk&
    _–	En||ts'r-t&
    _—	Em||ts'r-t&
-   ™	Z'ig   // DS9: Gordan 2026-12-28 (was "proizvodjac")
+   ™	Z'ig   // DS9: author 2026-12-28 (was "proizvodjac")
    ˘	br*'evis
    ¨	pr*'ijegl&s
 ?2 ¨	pr*'egl&s
    _«	'otvoReni||n'avodnIk
    _­	pr*'ivr*emen&||ts'r-t'its&
-   ·	sr*'Edn^&||t'otSk&   // DS9: Gordan 2026-12-28 (was "puta")
+   ·	sr*'Edn^&||t'otSk&   // DS9: author 2026-12-28 (was "puta")
    ¸	sed'il&
    _»	z'atvoReni||n'avodnIk
-   ®	r*'EgIstr*,IR&no   // DS9: Gordan 2026-12-28 (was "registracija")
+   ®	r*'EgIstr*,IR&no   // DS9: author 2026-12-28 (was "registracija")
    ł	l@||s&||ts'r-t'itsom
    ×	p'ut&
    ÷	p'odijel^,eno
@@ -383,7 +383,7 @@ _tld	t'ild&
    _=	j'edn&ko
    _>	v'etSi||'od
    _?	'upitnIk
-   _&	_'end   // DS9: Gordan 2026-12-28, & is "end" everywhere (was "trgovacko i")
+   _&	_'end   // DS9: author 2026-12-28, & is "end" everywhere (was "trgovacko i")
    _[	'otvoRen&||'ugl&t&
 ?2 _[	'otvoRen&||'ugl&st&
    _]	z'atvoRen&||'ugl&t&
@@ -487,9 +487,9 @@ _tld	t'ild&
    _dpt  _:z'a*Ez_
    _roman  r*'imsko
    _frac   i       // DS9: connector between a number and a vulgar fraction ("1½" jedan i polovina)
-   _pua    'ikon&   // DS9: private use character (icon font), Gordan 2026-12-28
+   _pua    'ikon&   // DS9: private use character (icon font), author 2026-12-28
 // DS9: letters that switch to German (hbs_rules _^_DE) when language switching is off:
-// read with this voice (Gordan, 2026-12-29: ä ö as e, ü as i, ß as s)
+// read with this voice (author, 2026-12-29: ä ö as e, ü as i, ß as s)
    _ns_ä   E
    _ns_ö   E
    _ns_ü   i

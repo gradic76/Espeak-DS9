@@ -3129,7 +3129,7 @@ void *TranslateClause(Translator *tr, FILE *f_text, const void *vp_input, int *t
 
 		// DS9: decorative letters and digits (mathematical bold, italic, script...,
 		// fullwidth, circled, squared) are read as the plain letters they show:
-		// "𝐃𝐨𝐛𝐚𝐫 𝐝𝐚𝐧" is "Dobar dan". Gordan, 2026-12-28.
+		// "𝐃𝐨𝐛𝐚𝐫 𝐝𝐚𝐧" is "Dobar dan". author, 2026-12-28.
 		c = DecorativeToPlain(c);
 		next_in = DecorativeToPlain(next_in);
 		prev_in = DecorativeToPlain(prev_in);

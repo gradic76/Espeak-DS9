@@ -310,7 +310,7 @@ int SynthCallback(short *wav, int numsamples, espeak_EVENT *events)
 //   Pitch   0..100, 50 = unchanged (default 50)
 //   Volume  percent (default 100)
 //   LanguageSwitch  1 = switch to another language's voice (ß in a Croatian word, other
-//                   scripts); 0 = read with this voice (default 0, Gordan 2026-12-28)
+//                   scripts); 0 = read with this voice (default 0, author 2026-12-28)
 static int ds9_rate = 100;
 static int ds9_pitch = 50;
 static int ds9_volume = 100;

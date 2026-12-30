@@ -932,7 +932,7 @@ int TranslateLetter(Translator *tr, char *word, char *phonemes, int control)
 
 			// DS9: in normal reading the character code ("slovo e dva a") is noise, for all
 			// scripts; it is still spoken for full details (control bit 2), and braille
-			// keeps its dot numbers. Gordan, 2026-12-28. Before: only AL_NOT_CODE scripts.
+			// keeps its dot numbers. author, 2026-12-28. Before: only AL_NOT_CODE scripts.
 			if(!(control & 4) && (al_offset != 0x2800))
 			{
 				// don't speak the character code number, unless we want full details of this character
@@ -1239,7 +1239,7 @@ int TranslateRoman(Translator *tr, char *word, char *ph_out, WORD_TAB *wtab)
 	}
 
 	if(tr->langopts.numbers2 & NUM2_ROMAN_SPELL)
-		return(-1);   // DS9: the caller spells the word ("XIV" is "iks i ve"); Gordan, 2026-12-28
+		return(-1);   // DS9: the caller spells the word ("XIV" is "iks i ve"); author, 2026-12-28
 
 	if(CheckDotOrdinal(tr, word_start, word, wtab, 1))
 		wtab[0].flags |= FLAG_ORDINAL;
@@ -2014,7 +2014,7 @@ bool CheckThousandsGroup(char *word, int group_len)
 
 // DS9: units of measurement and currency signs after (or, for currencies, before)
 // a number. Only units written with a special character are recognised, because
-// units written with letters only (kg, km, mg, ha, V) are ambiguous; Gordan,
+// units written with letters only (kg, km, mg, ha, V) are ambiguous; author,
 // 2026-12-28. The words come from the language's dictionary:
 //   _u_<id>_1, _u_<id>_2, _u_<id>_3   the three plural forms (1, 2-4, 5+)
 //   _u_<id>_f                         present if the unit is feminine
@@ -2028,11 +2028,11 @@ typedef struct {
 static const UNIT_PATTERN unit_patterns[] = {
 	// longer patterns first
 	// JAWS (shared Default.JDF, all languages) replaces "°C" with "°Celcius" before
-	// the text reaches the voice; read it as "°C". Gordan, 2026-12-28.
+	// the text reaches the voice; read it as "°C". author, 2026-12-28.
 	{"\xc2\xb0" "celcius", "degc", 0},  // °Celcius (sic, JAWS)
 	{"\xc2\xb0" "celsius", "degc", 0},  // °Celsius
 	{"\xc2\xb0" "fahrenheit", "degf", 0},
-	// other temperature scales (Gordan, 2026-12-28): kelvin only with its own sign or
+	// other temperature scales (author, 2026-12-28): kelvin only with its own sign or
 	// the old "°K" ("300 K" stays as written: K alone is ambiguous); Reaumur, Rankine
 	{"\xe2\x84\xaa", "kelvin", 0},     // KELVIN SIGN
 	{"\xc2\xb0" "k", "kelvin", 0},      // °K (old notation)
