@@ -9,7 +9,10 @@ try {
     # with the block of an earlier setup (Croatian only), which a new setup must replace
     $old = [Text.Encoding]::ASCII.GetBytes("`r`n; eSpeak DS9 begin`r`n[0x41a]`r`nSpaceText=old`r`n; eSpeak DS9 end`r`n")
     [IO.File]::WriteAllBytes((Join-Path $jaws 'SAPI 5X.SBL'), [byte[]]($orig + $old))
-    $p = Start-Process 'C:\in\setup.exe' -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/LANG=croatian' -PassThru -Wait
+    # setup language: C:\in\lang.txt (Inno name, e.g. serbian), else Croatian
+    $lang = if (Test-Path 'C:\in\lang.txt') { (Get-Content 'C:\in\lang.txt' | Select-Object -First 1).Trim() } else { 'croatian' }
+    L "setup language: $lang"
+    $p = Start-Process 'C:\in\setup.exe' -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', "/LANG=$lang" -PassThru -Wait
     L "setup exit: $($p.ExitCode)"
     foreach ($v in 'Registry64', 'Registry32') {
         $b = [Microsoft.Win32.RegistryKey]::OpenBaseKey('LocalMachine', $v)
@@ -17,6 +20,7 @@ try {
         L ("$v CLSID: " + $(if ($c) { $c.GetValue('') } else { 'MISSING' }))
         $t = $b.OpenSubKey('SOFTWARE\Microsoft\Speech\Voices\Tokens')
         L ("$v tokens: " + (($t.GetSubKeyNames() | Where-Object { $_ -like 'eSpeakDS9*' }) -join ', '))
+        foreach ($n in ($t.GetSubKeyNames() | Where-Object { $_ -like 'eSpeakDS9*' })) { L ("  $n Language " + $t.OpenSubKey("$n\Attributes").GetValue('Language')) }
         $k = $t.OpenSubKey('eSpeakDS9_hr')
         if ($k) { L ("  hr: " + $k.GetValue('') + ' | Path ' + $k.GetValue('Path') + ' | Language ' + $k.OpenSubKey('Attributes').GetValue('Language')) }
     }
