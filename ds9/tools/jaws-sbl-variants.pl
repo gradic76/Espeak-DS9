@@ -1,6 +1,6 @@
-# jaws-sbl-variants.pl -- makes the Serbian and Bosnian sections of JAWS's SAPI 5 symbol file from the
+# jaws-sbl-variants.pl -- makes the Serbian section of JAWS's SAPI 5 symbol file from the
 # Croatian one (ds9\jaws\sapi5x-hr.sbl). Same voice (hbs), same symbols passed through; only the
-# words for punctuation differ, and the section is chosen by the voice's LCID (sr 0x241a, bs 0x141a,
+# words for punctuation differ, and the section is chosen by the voice's LCID (sr 0x81a and 0x241a,
 # as the settings program and the setup write them).
 # Usage: perl ds9/tools/jaws-sbl-variants.pl ds9/jaws
 use strict;
@@ -34,7 +34,7 @@ sub make {
 
 # Serbian twice: 0x81a, the code JAWS keeps in a profile as Serbian Latin (measured 2026-12-30), and
 # 0x241a, the current Windows code, for a voice registered with it.
-for my $o (['sr', ['0x81a', '0x241a'], 'Serbian', @common, @sr], ['bs', ['0x141a'], 'Bosnian', @common]) {
+for my $o (['sr', ['0x81a', '0x241a'], 'Serbian', @common, @sr]) {
     my ($code, $lcids, $name, @pairs) = @$o;
     open my $fo, '>:encoding(UTF-8)', "$dir/sapi5x-$code.sbl" or die $!;
     print $fo join("\n", map { make($_, $name, @pairs) } @$lcids);

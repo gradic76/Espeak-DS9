@@ -1,0 +1,5 @@
+﻿#locale/en/symbols-ds9.dic: eSpeak DS9 add-on
+#Empty on purpose: NVDA also looks for an English version of every add-on symbol dictionary
+#and logs an error when there is none (measured 2026-12-30). English keeps NVDA's own symbols.
+
+symbols:

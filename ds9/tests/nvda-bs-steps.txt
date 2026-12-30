@@ -1,0 +1,15 @@
+# NVDA add-on: does the Bosnian voice get symbols as written (symbol dictionary ds9 for bs)?
+! Start-Process C:\nvda\nvda.exe -ArgumentList '-q' -Wait; Start-Sleep 3; $i='C:\nvcfg\nvda.ini'; $t=[IO.File]::ReadAllText($i); $t=$t -replace 'synth = silence','synth = espeakDS9' -replace 'symbolDictionaries = [^\r\n]*','symbolDictionaries = ds9,' -replace '(\r?\n)(\t\[\[espeak\]\])',"`$1`t[[espeakDS9]]`r`n`t`tvoice = bs`r`n`$2"; if ($t -notmatch 'unicodeNormalization') { $t = $t -replace '(symbolDictionaries = ds9,)',"`$1`r`n`tunicodeNormalization = DISABLED" }; [IO.File]::WriteAllText($i,$t); Start-Process C:\nvda\nvda.exe -ArgumentList '-c','C:\nvcfg','-f','C:\ncc\out\nvda2.log','-l','12'; Start-Sleep 15; Select-String -Path $i -Pattern 'synth =|symbolDictionaries|unicodeNormalization|voice = bs' | ForEach-Object { $_.Line }
+! Set-Clipboard -Value "1 & 2`r`na@b.hr`r`n#5`r`n60 km/h`r`nx²`r`nCoca-Cola™`r`n½"
+^{TAB} @1500
+%t
+^a
+^v @1000
+^{HOME}
+{DOWN}
+{DOWN}
+{DOWN}
+{DOWN}
+{DOWN}
+{DOWN}
+! Select-String -Path C:\ncc\out\nvda2.log -Pattern 'eSpeak DS9 receives|Using eSpeak|symbol|Error' | Select-Object -Last 25 | ForEach-Object { $_.Line }

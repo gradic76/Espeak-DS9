@@ -29,8 +29,8 @@ Copy-Item -Path (Join-Path $Addon '*.nvda-addon') (Join-Path $src 'nvda')
 # JAWS: the section with Windows line ends; and the same between our marks with a BOM, for a
 # user who has no SAPI 5 symbol file of his own yet
 $utf8 = New-Object Text.UTF8Encoding($false)
-# Croatian, Serbian and Bosnian sections in one block (made by ds9\tools\jaws-sbl-variants.pl)
-$sec = (('hr', 'sr', 'bs' | ForEach-Object { [IO.File]::ReadAllText((Join-Path $root "ds9\jaws\sapi5x-$_.sbl"), $utf8).TrimEnd() }) -join "`n`n") -replace "`r?`n", "`r`n"
+# Croatian and Serbian sections in one block (Bosnian: JAWS has no Bosnian language; author, 2026-12-30) (made by ds9\tools\jaws-sbl-variants.pl)
+$sec = (('hr', 'sr' | ForEach-Object { [IO.File]::ReadAllText((Join-Path $root "ds9\jaws\sapi5x-$_.sbl"), $utf8).TrimEnd() }) -join "`n`n") -replace "`r?`n", "`r`n"
 [IO.File]::WriteAllText((Join-Path $src 'jaws\sapi5x-hr.sbl'), $sec, $utf8)
 $new = "; eSpeak DS9 begin`r`n" + $sec + "`r`n; eSpeak DS9 end`r`n"
 [IO.File]::WriteAllText((Join-Path $src 'jaws\sapi5x-hr-new.sbl'), $new, (New-Object Text.UTF8Encoding($true)))
