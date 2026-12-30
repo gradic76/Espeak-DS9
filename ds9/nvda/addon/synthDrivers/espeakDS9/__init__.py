@@ -126,6 +126,7 @@ class SynthDriver(SynthDriver):
 		return text.translate(
 			{
 				0x1: None,  # used for embedded commands
+				0x26: "&amp;",  # DS9: & too, because of XML (typed "&lt;" would otherwise become "<")
 				0x3C: "&lt;",  # <: because of XML
 				0x3E: "&gt;",  # >: because of XML
 				0x5B: " [",  # [: [[ indicates phonemes
