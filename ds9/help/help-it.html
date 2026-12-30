@@ -7,69 +7,71 @@
 </head>
 <body>
 <h1>Espeak DS9 di Nemoguća vizija: guida</h1>
-<p>Benvenuti in Espeak DS9 di Nemoguća vizija!</p>
+<p>Benvenuto in Espeak DS9 di Nemoguća vizija!</p>
 
 <h2>Qualche parola prima di iniziare</h2>
-<p>Espeak DS9 si basa sul sintetizzatore vocale Espeak, che Jonathan Duddington ha sviluppato nel 2007 dal suo precedente progetto Speak. In quella forma è stato sviluppato fino al 2015 e alla versione 1.48.15.</p>
+<p>Espeak DS9 si basa sul sintetizzatore vocale Espeak, che Jonathan Duddington ha sviluppato nel 2007 partendo dal suo precedente progetto Speak. In quella forma è stato sviluppato fino al 2015 e alla versione 1.48.15.</p>
 <p>Parallelamente, Reece H. Dunn ha avviato il proprio progetto su GitHub e nel 2016 ha rilasciato la versione 1.49.0 con il nome Espeak NG (next generation).</p>
-<p>Espeak NG è stato sviluppato fino a poco tempo fa come progetto internazionale con molti autori e l'ultima versione, la 1.52.0, è stata rilasciata nel dicembre 2024. Tuttavia, da tempo non dispone di supporto Speech API per MS Windows.</p>
+<p>Espeak NG è stato sviluppato fino a poco tempo fa come un progetto internazionale con molti autori, e l'ultima versione, la 1.52.0, è stata rilasciata nel dicembre 2024. Tuttavia, da tempo non disponeva di supporto Speech API per MS Windows.</p>
 <p>È qui che entriamo in gioco noi, con una nuova variante di Espeak che abbiamo chiamato Espeak DS9. I fan di Star Trek capiranno il riferimento; tutti gli altri sono invitati a chiedere.</p>
-<p>Molte grazie a Jonathan Duddington, ovunque si trovi, per lo sviluppo iniziale e le prime versioni, e grazie alla comunità NG per averne proseguito la manutenzione. Abbiamo basato la nostra variante sulla versione di Jonathan perché NG non ha apportato grandi miglioramenti, specialmente per MS Windows. Quindi ci siamo rimboccati le maniche digitali ed ecco il nuovo Espeak DS9 v2.0.0, che supporta SAPI 5 ed è anche un componente aggiuntivo per NVDA.</p>
+<p>Molte grazie a Jonathan Duddington, ovunque si trovi, per lo sviluppo iniziale e le prime versioni, e grazie alla comunità NG per averne proseguito la manutenzione. Abbiamo basato la nostra variante sulla versione di Jonathan perché NG non ha apportato grandi miglioramenti, specialmente per MS Windows. Quindi ci siamo rimboccati le maniche digitali, ed ecco il nuovo Espeak DS9 v2.0.0, che supporta SAPI 5 ed è anche un componente aggiuntivo per NVDA.</p>
 
 <h2>Requisiti di sistema</h2>
 <ul>
 <li>Windows 10 o 11, 64-bit</li>
 <li>JAWS for Windows (testato con la versione 2025)</li>
-<li>NVDA 2024.4 o successiva</li>
+<li>NVDA 2024.4 o successivi</li>
 <li>circa 20 MB di spazio su disco</li>
 <li>diritti di amministratore per l'installazione</li>
 </ul>
 
 <h2>Installazione</h2>
-<p>L'installazione è quella classica; non serve essere un fisico nucleare per completarla, ma alcuni dettagli meritano attenzione. Nel passaggio in cui si scelgono i componenti, vengono offerti:</p>
+<p>L'installazione è quella classica; non serve essere un fisico nucleare per completarla, ma alcuni dettagli meritano attenzione. Nel passaggio in cui scegli i componenti, ti vengono offerti:</p>
 <ul>
 <li>SAPI 5: Espeak DS9 come voce Microsoft Speech API 5,</li>
-<li>DS9 settings: il programma di impostazioni per la voce SAPI 5; non può essere installato da solo,</li>
-<li>NVDA add-on: il componente aggiuntivo per NVDA, indipendente da SAPI 5.</li>
+<li>Impostazioni DS9: il programma di impostazioni per la voce SAPI 5; non può essere installato da solo,</li>
+<li>Componente aggiuntivo NVDA: il componente aggiuntivo per NVDA, indipendente da SAPI 5.</li>
 </ul>
-<p>Una volta scelti i componenti desiderati, basta qualche pressione di Avanti e Fine ed Espeak DS9 sarà sul vostro computer.</p>
-<p>Se state aggiornando un'installazione esistente, passate il vostro screen reader a un'altra voce prima di avviare l'installazione. Altrimenti Espeak DS9 sarà in uso e l'installazione vi chiederà di riavviare il computer.</p>
+<p>Una volta scelti i componenti desiderati, basta premere qualche volta Avanti e Fine ed Espeak DS9 sarà sul tuo computer.</p>
+<p>Se stai aggiornando un'installazione esistente, passa il tuo screen reader a un'altra voce prima di avviare l'installazione. Altrimenti Espeak DS9 sarà in uso e l'installazione ti chiederà di riavviare il computer.</p>
 
 <h2>Primo avvio</h2>
-<p>Avviate Espeak DS9 dal menu Start, o dal desktop se avete scelto l'icona. Si apre una finestra con tre schede: Impostazioni, Editor varianti e Convertitore.</p>
+<p>Avvia Espeak DS9 dal menu Start, o dal desktop se hai scelto l'icona. Si apre una finestra con tre schede: Impostazioni, Editor varianti e Convertitore.</p>
 
 <h3>Impostazioni</h3>
-<p>Qui scegliete le lingue e le varianti vocali. Nella visualizzazione ad albero delle lingue, queste sono raggruppate per continente per facilitarne la ricerca. Quando avete trovato la lingua desiderata, scegliete la variante vocale nell'elenco a discesa.</p>
-<p>Il passaggio successivo è il pulsante Aggiungi. Se desiderate più lingue, o la stessa lingua con diverse varianti, ripetete la scelta e Aggiungi. Le voci e le varianti scelte appariranno in un elenco separato nella finestra, dove potrete anche selezionarle e rimuoverle.</p>
-<p>Oltre alle lingue, potete impostare la velocità, la tonalità e il volume iniziali con cui Espeak DS9 viene registrato nel sistema. Potete anche scegliere se le parole straniere, o intere parti di un testo in altre lingue, debbano essere lette nella propria lingua o meno.</p>
-<p>Quando tutto è impostato come desiderate, confermate con OK e le voci saranno pronte per qualsiasi programma che supporti SAPI 5. Le voci vengono registrate quando premete OK o Applica. Windows potrebbe richiedere l'autorizzazione di amministratore, a seconda di come è configurato.</p>
+<p>Qui scegli le lingue e le varianti vocali. Nella visualizzazione ad albero delle lingue, queste sono raggruppate per continente per facilitarne la ricerca. Quando hai trovato la lingua che desideri, scegli la variante vocale nell'elenco a discesa.</p>
+<p>Il passaggio successivo è il pulsante Aggiungi. Se desideri più lingue, o la stessa lingua con diverse varianti, ripeti la scelta e Aggiungi. Le voci e le varianti che hai scelto appaiono in un elenco separato nella finestra, dove puoi anche selezionarle e rimuoverle.</p>
+<p>Oltre alle lingue, puoi impostare la velocità, la tonalità e il volume iniziali con cui Espeak DS9 viene registrato nel sistema. Puoi anche scegliere se le parole straniere, o intere parti di un testo in altre lingue, debbano essere lette nella propria lingua o meno.</p>
+<p>Una volta al giorno, quando uno screen reader avvia la voce, Espeak DS9 controlla su internet se esiste una nuova versione. Se esiste, te lo comunica con una notifica di Windows che non sposta il focus; selezionandola si apre la pagina di download. La casella di controllo Controlla nuove versioni nella scheda Impostazioni disattiva il controllo, e Guida, Controlla nuove versioni lo esegue su richiesta.</p>
+<p>Quando tutto è impostato come desideri, conferma con OK e le voci sono pronte per qualsiasi programma che supporti SAPI 5. Le voci vengono registrate quando premi OK o Applica. Windows potrebbe chiederti l'autorizzazione di amministratore, a seconda di come è configurato.</p>
 
 <h3>Editor varianti</h3>
-<p>In questa scheda potete creare e modificare le vostre varianti vocali. Potete aprire una delle varianti esistenti e regolarla, oppure crearne una da zero.</p>
-<p>Troverete un elenco di 45 parametri, ognuno impostato con il proprio controllo numerico. Mentre modificate un valore, sentirete automaticamente la voce leggere il testo con la modifica. Potete digitare o incollare il vostro testo nel campo apposito, oppure aprire un file di testo (txt) dal menu.</p>
-<p>C'è un pulsante per avviare la lettura e una casella di controllo Bypass per poter sentire la differenza tra prima e dopo. Quando tutto è impostato a vostro piacimento, potete salvare la vostra nuova variante vocale e sceglierla insieme a una lingua nella scheda Impostazioni. Potete anche ascoltare il testo di esempio premendo Invio, e il menu contiene i comandi per una nuova variante, l'apertura di una esistente, l'apertura di un testo di esempio e il salvataggio. Ultimo ma non meno importante, in questa scheda potete scegliere l'uscita audio per ascoltare il vostro lavoro. Si applica anche al Convertitore.</p>
+<p>In questa scheda puoi creare e modificare le tue varianti vocali. Puoi aprire una delle varianti esistenti e regolarla, oppure costruirne una da zero.</p>
+<p>Troverai un elenco di 45 parametri, ognuno impostato con il proprio controllo numerico. Mentre modifichi un valore, senti automaticamente la voce leggere il testo con la modifica. Puoi digitare o incollare il tuo testo nel campo apposito, oppure aprire un file di testo (txt) dal menu.</p>
+<p>C'è un pulsante per avviare la lettura e una casella di controllo Bypass per poter sentire la differenza tra prima e dopo. Quando tutto è impostato a tuo piacimento, puoi salvare la tua nuova variante vocale e sceglierla insieme a una lingua nella scheda Impostazioni. Puoi anche ascoltare il testo di esempio premendo Invio, e il menu contiene comandi per una nuova variante, l'apertura di una esistente, l'apertura di un testo di esempio e il salvataggio. Ultimo ma non meno importante, in questa scheda puoi scegliere il dispositivo di uscita audio per ascoltare il tuo lavoro. Si applica anche al Convertitore.</p>
 
 <h3>Convertitore</h3>
-<p>Questo è più o meno autoesplicativo. Aprite un file in uno dei formati supportati (txt, docx, odt, rtf, html, epub), scegliete la lingua e la variante vocale, e impostate la velocità, la tonalità e il volume desiderati.</p>
-<p>Usate Riproduci test per sentire come suona e, se vi piace, premete Avvia e apparirà la solita finestra di salvataggio. Scegliete la posizione, digitate il nome del file, scegliete il formato, wav o mp3, e confermate tutto con Salva.</p>
-<p>Appariranno una barra di avanzamento e un pulsante per interrompere, e quando tutto sarà completato, Espeak DS9 ve lo comunicherà.</p>
-<p>Il formato PCM wav viene salvato con i propri parametri come audio non compresso, mentre l'mp3 viene salvato come mono a 64 kbps. Non ci sono altre opzioni qui, come la suddivisione in file più piccoli o l'annuncio delle parti; questo è uno strumento di base che trasforma il documento aperto in un unico file audio senza troppi fronzoli. Se avete bisogno di qualcosa di più sofisticato, esistono altri strumenti per convertire il testo in parlato.</p>
+<p>Questo è più o meno autoesplicativo. Apri un file in uno dei formati supportati (txt, docx, odt, rtf, html, epub), scegli la lingua e la variante vocale, e imposta la velocità, la tonalità e il volume desiderati.</p>
+<p>Usa Riproduci test per sentire come suona e, se ti piace, premi Avvia e apparirà la solita finestra di dialogo Salva. Scegli la posizione, digita il nome del file, scegli il formato, wav o mp3, e conferma tutto con Salva.</p>
+<p>Appariranno una barra di avanzamento e un pulsante per interrompere, e quando tutto sarà terminato, Espeak DS9 te lo comunicherà.</p>
+<p>L'audio PCM wav viene salvato con i suoi parametri come suono non compresso, e l'mp3 viene salvato come 64 kbps mono. Non ci sono ulteriori opzioni qui, come la suddivisione in file più piccoli o l'annuncio di parti; questo è uno strumento di base che trasforma il documento aperto in un unico file audio senza troppi fronzoli. Se hai bisogno di qualcosa di più sofisticato, esistono altri strumenti per convertire il testo in parlato.</p>
 
 <h2>JAWS</h2>
-<p>In JAWS scegliete Espeak DS9 come qualsiasi altra voce SAPI 5: il sintetizzatore SAPI 5X per la voce a 32-bit o SAPI 5X 64 per quella a 64-bit. Consigliamo la voce a 32-bit, perché con le voci SAPI a 64-bit JAWS non rispetta la scelta della scheda audio.</p>
-<p>Se in precedenza avete usato il vecchio eSpeak, o avete già un profilo vocale, controllate nel profilo che la nuova voce sia scelta per la vostra lingua, ad esempio "eSpeak DS9 it + Michael". Il profilo ricorda il nome della voce, altrimenti continuerà a parlare quella vecchia.</p>
-<p>Nello stesso profilo, controllate anche il livello di punteggiatura. Può essere impostato separatamente per ogni contesto (cursore PC, cursore JAWS, messaggi, tastiera, menu e finestre di dialogo), quindi cambiare il livello generale non funziona ovunque.</p>
+<p>In JAWS scegli Espeak DS9 come qualsiasi altra voce SAPI 5: il sintetizzatore SAPI 5X per la voce a 32-bit o SAPI 5X 64 per quella a 64-bit. Consigliamo la voce a 32-bit, perché con le voci SAPI a 64-bit JAWS non rispetta la scelta della scheda audio.</p>
+<p>Se in precedenza hai utilizzato il vecchio eSpeak, o hai già un profilo vocale, controlla nel profilo che la nuova voce sia scelta per la tua lingua, ad esempio "eSpeak DS9 it + Michael". Il profilo ricorda il nome della voce, altrimenti continuerà a parlare quella vecchia.</p>
+<p>Nello stesso profilo, controlla anche il livello di punteggiatura. Può essere impostato separatamente per ogni contesto (cursore PC, cursore JAWS, messaggi, tastiera, menu e finestre di dialogo), quindi modificare il livello generale non funziona ovunque.</p>
 
 <h2>Componente aggiuntivo NVDA</h2>
-<p>Il nome del componente aggiuntivo per NVDA dice già a cosa serve. Si installa nel modo consueto e potete trovarlo nel Negozio componenti aggiuntivi tra quelli installati. Affinché DS9 mostri cosa sa fare, impostate tre piccole cose nella configurazione di NVDA. Nel menu NVDA &gt; Preferenze &gt; Impostazioni &gt; Voce:</p>
+<p>Il nome del componente aggiuntivo di NVDA dice a cosa serve. Si installa nel modo consueto e puoi trovarlo nel Negozio componenti aggiuntivi tra quelli installati. Affinché DS9 mostri cosa sa fare, imposta tre piccole cose nella tua configurazione di NVDA. Nel menu NVDA &gt; Preferenze &gt; Impostazioni &gt; Voce:</p>
 <ul>
-<li>nell'elenco dei dizionari di simboli, attivate eSpeak DS9 se è offerto per la vostra lingua,</li>
-<li>disattivate il dizionario CLDR,</li>
-<li>disattivate la normalizzazione Unicode.</li>
+<li>nell'elenco dei dizionari di simboli, attiva eSpeak DS9 se è offerto per la tua lingua,</li>
+<li>disattiva il dizionario CLDR,</li>
+<li>disattiva la normalizzazione Unicode.</li>
 </ul>
-<p>Nello stesso posto c'è la casella di controllo Rileva lingua dalle lettere (ß, ü, altri script): quando è attiva, le parole con ß o ü e il testo in un altro script vengono letti dalla voce di quella lingua; quando è disattivata, quelle lettere vengono lette approssimativamente nella lingua della voce e viene annunciato l'altro script.</p>
+<p>Nello stesso posto c'è la casella di controllo Rileva lingua dai caratteri (ß, ü, altri script): quando è attiva, le parole con ß o ü e il testo in un altro script vengono letti dalla voce di quella lingua; quando è disattivata, quelle lettere vengono lette approssimativamente nella lingua della voce e viene annunciato l'altro script.</p>
+<p>Una volta al giorno, quando NVDA si avvia, il componente aggiuntivo controlla su internet se esiste una nuova versione. Se esiste, chiede se installarla, e NVDA installerà quindi il componente aggiuntivo nel modo consueto offrendosi di riavviarsi. Il controllo viene disattivato nelle impostazioni del Negozio componenti aggiuntivi di NVDA, impostando gli aggiornamenti automatici dei componenti aggiuntivi su disabilitato.</p>
 
 <h2>Infine…</h2>
-<p>Speriamo che apprezziate la nuova versione di un sintetizzatore vocale buono, affidabile e molto veloce. Tutto ciò che è stato notato come errato in circa dieci anni di uso intensivo è stato corretto. Sono stati aggiunti alcuni piccoli strumenti che potrebbero semplificare la vita agli utenti e, tutto sommato, vi auguriamo molti altri anni con Espeak DS9.</p>
+<p>Speriamo che apprezzerai la nuova versione di un sintetizzatore vocale valido, affidabile e molto veloce. Tutto ciò che è stato notato come errato nel corso di circa dieci anni di uso intensivo è stato corretto. Sono stati aggiunti alcuni piccoli strumenti che potrebbero semplificare la vita agli utenti e, tutto sommato, ti auguriamo molti altri anni con Espeak DS9.</p>
 </body>
 </html>

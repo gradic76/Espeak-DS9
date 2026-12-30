@@ -12,9 +12,9 @@
 <h2>Een paar woorden voordat we beginnen</h2>
 <p>Espeak DS9 is gebaseerd op de Espeak-spraak synthesizer, die Jonathan Duddington in 2007 ontwikkelde vanuit zijn oudere project Speak. In die vorm werd het ontwikkeld tot 2015 en versie 1.48.15.</p>
 <p>Parallel daaraan startte Reece H. Dunn zijn eigen project op GitHub en bracht in 2016 versie 1.49.0 uit onder de naam Espeak NG (next generation).</p>
-<p>Espeak NG werd tot voor kort ontwikkeld als een internationaal project met vele auteurs, en de laatste versie, 1.52.0, werd uitgebracht in december 2024. Het heeft echter al lang geen Speech API-ondersteuning meer voor MS Windows.</p>
+<p>Espeak NG werd tot voor kort ontwikkeld als een internationaal project met vele auteurs, en de laatste versie, 1.52.0, werd uitgebracht in december 2024. Het had echter al lang geen Speech API-ondersteuning meer voor MS Windows.</p>
 <p>Hier komen wij in beeld, met een nieuwe variant van Espeak die we Espeak DS9 hebben genoemd. Star Trek-fans zullen de verwijzing begrijpen; iedereen anders mag het gerust vragen.</p>
-<p>Veel dank aan Jonathan Duddington, waar hij ook mag zijn, voor de initiële ontwikkeling en de eerste versies, en dank aan de NG-community voor het voortzetten van het onderhoud. We hebben onze variant gebaseerd op de versie van Jonathan omdat NG niet echt veel verbeterde, zeker niet voor MS Windows. Dus hebben we onze digitale mouwen opgestroopt, en hier is de nieuwe Espeak DS9 v2.0.0, die SAPI 5 ondersteunt en ook een add-on is voor NVDA.</p>
+<p>Veel dank aan Jonathan Duddington, waar hij ook mag zijn, voor de initiële ontwikkeling en de eerste versies, en dank aan de NG-gemeenschap voor het voortzetten van het onderhoud. We hebben onze variant gebaseerd op de versie van Jonathan omdat NG niet echt veel verbeterde, zeker niet voor MS Windows. Dus hebben we onze digitale mouwen opgestroopt, en hier is de nieuwe Espeak DS9 v2.0.0, die SAPI 5 ondersteunt en ook een add-on is voor NVDA.</p>
 
 <h2>Systeemvereisten</h2>
 <ul>
@@ -22,17 +22,17 @@
 <li>JAWS for Windows (getest met versie 2025)</li>
 <li>NVDA 2024.4 of later</li>
 <li>ongeveer 20 MB schijfruimte</li>
-<li>beheerdersrechten voor de installatie</li>
+<li>administratorrechten voor de installatie</li>
 </ul>
 
 <h2>Installatie</h2>
-<p>De installatie is van het gebruikelijke type; je hoeft geen kernfysicus te zijn om het te voltooien, maar een paar details verdienen aandacht. In de stap waar je onderdelen kiest, krijg je het volgende aangeboden:</p>
+<p>De installatie is van de gebruikelijke soort; je hoeft geen kernfysicus te zijn om het te voltooien, maar een paar details verdienen aandacht. In de stap waar je onderdelen kiest, krijg je het volgende aangeboden:</p>
 <ul>
 <li>SAPI 5: Espeak DS9 als een Microsoft Speech API 5-stem,</li>
-<li>DS9-instellingen: het instellingenprogramma voor de SAPI 5-stem; dit kan niet los worden geïnstalleerd,</li>
+<li>DS9-instellingen: het instellingenprogramma voor de SAPI 5-stem; het kan niet op zichzelf worden geïnstalleerd,</li>
 <li>NVDA add-on: de add-on voor NVDA, onafhankelijk van SAPI 5.</li>
 </ul>
-<p>Zodra je de gewenste onderdelen hebt gekozen, een paar keer op Volgende en Voltooien drukken en Espeak DS9 staat op je computer.</p>
+<p>Zodra je de gewenste onderdelen hebt gekozen, een paar keer drukken op Volgende en Voltooien en Espeak DS9 staat op je computer.</p>
 <p>Als je een bestaande installatie bijwerkt, schakel je schermlezer dan naar een andere stem voordat je de installatie start. Anders is Espeak DS9 in gebruik en zal de installatie je vragen de computer opnieuw op te starten.</p>
 
 <h2>Eerste start</h2>
@@ -40,25 +40,26 @@
 
 <h3>Instellingen</h3>
 <p>Hier kies je talen en stemvarianten. In de boomstructuur van talen zijn de talen gegroepeerd per continent om ze makkelijker te vinden. Wanneer je de gewenste taal hebt gevonden, kies je de stemvariant in de vervolgkeuzelijst.</p>
-<p>De volgende stap is de knop Toevoegen. Als je meer talen wilt, of dezelfde taal met meerdere varianten, herhaal dan de keuze en Toevoegen. De stemmen en varianten die je hebt gekozen verschijnen in een aparte lijst in het venster, waar je ze ook kunt selecteren en Verwijderen.</p>
-<p>Naast de talen kun je de initiële Snelheid (procent), Toonhoogte en Volume (procent) instellen waarmee Espeak DS9 in het systeem wordt geregistreerd. Je kunt ook kiezen of buitenlandse woorden, of hele delen van een tekst in andere talen, in hun eigen taal worden gelezen of niet.</p>
-<p>Wanneer alles naar wens is ingesteld, bevestig je met OK en de stemmen zijn klaar voor elk programma dat SAPI 5 ondersteunt. De stemmen worden geregistreerd wanneer je op OK of Toepassen drukt. Windows kan je om beheerdersrechten vragen, afhankelijk van hoe het is ingesteld.</p>
+<p>De volgende stap is de knop Toevoegen. Als je meer talen wilt, of dezelfde taal met verschillende varianten, herhaal dan de keuze en Toevoegen. De stemmen en varianten die je hebt gekozen verschijnen in een aparte lijst in het venster, waar je ze ook kunt selecteren en verwijderen.</p>
+<p>Naast de talen kun je de initiële snelheid, toonhoogte en volume instellen waarmee Espeak DS9 in het systeem wordt geregistreerd. Je kunt ook kiezen of vreemde woorden, of hele delen van een tekst in andere talen, in hun eigen taal worden gelezen of niet.</p>
+<p>Eén keer per dag, wanneer een schermlezer de stem start, controleert Espeak DS9 op internet of er een nieuwe versie bestaat. Als dat zo is, laat het je weten met een Windows-melding die de focus niet verplaatst; door deze te kiezen open je de downloadpagina. Het selectievakje Controleren op nieuwe versies op het tabblad Instellingen schakelt de controle uit, en Help, Controleren op nieuwe versies voert het op verzoek uit.</p>
+<p>Wanneer alles naar wens is ingesteld, bevestig je met OK en zijn de stemmen klaar voor elk programma dat SAPI 5 ondersteunt. De stemmen worden geregistreerd wanneer je op OK of Toepassen drukt. Windows kan je om administratorrechten vragen, afhankelijk van hoe het is ingesteld.</p>
 
 <h3>Variant-editor</h3>
 <p>Op dit tabblad kun je je eigen stemvarianten maken en bewerken. Je kunt een van de bestaande varianten openen en aanpassen, of je eigen variant vanaf nul opbouwen.</p>
-<p>Je vindt een lijst met 45 parameters, elk in te stellen met een eigen draaiknop. Terwijl je een waarde wijzigt, hoor je automatisch de stem de tekst uitspreken met de wijziging. Je kunt je eigen tekst typen of plakken in het daarvoor bestemde veld, of een tekstbestand (txt) openen vanuit het menu.</p>
-<p>Er is een knop om het lezen te starten, en een Bypass-selectievakje zodat je het verschil kunt horen tussen voor en na. Wanneer alles naar wens is ingesteld, kun je je nieuwe stemvariant opslaan en deze kiezen bij een taal op het tabblad Instellingen. Je kunt ook de voorbeeldtekst horen door op Enter te drukken, en het menu bevat opdrachten voor Nieuw, Openen..., een voorbeeldtekst openen en Opslaan. Last but not least, op dit tabblad kun je de geluidsuitvoer kiezen om naar je werk te luisteren. Dit is ook van toepassing op de Converter.</p>
+<p>Je vindt een lijst met 45 parameters, elk ingesteld met een eigen draaiknop. Terwijl je een waarde wijzigt, hoor je de stem automatisch de tekst uitspreken met de wijziging. Je kunt je eigen tekst typen of plakken in het daarvoor bestemde veld, of een tekstbestand (txt) openen vanuit het menu.</p>
+<p>Er is een knop om het lezen te starten, en een selectievakje Bypass zodat je het verschil tussen voor en na kunt horen. Wanneer alles naar wens is ingesteld, kun je je nieuwe stemvariant opslaan en deze kiezen bij een taal op het tabblad Instellingen. Je kunt de voorbeeldtekst ook horen door op Enter te drukken, en het menu bevat opdrachten voor een nieuwe variant, het openen van een bestaande, het openen van een voorbeeldtekst en opslaan. Tot slot kun je op dit tabblad de geluidsuitvoer kiezen om naar je werk te luisteren. Dit geldt ook voor de Converter.</p>
 
 <h3>Converter</h3>
-<p>Dit spreekt min of meer voor zich. Je opent een bestand in een van de ondersteunde formaten (txt, docx, odt, rtf, html, epub), kiest de taal en stemvariant, en stelt de gewenste Snelheid (procent), Toonhoogte en Volume (procent) in.</p>
-<p>Gebruik Speel test om te horen hoe het klinkt en, als het bevalt, druk op Start... en het gebruikelijke dialoogvenster voor opslaan verschijnt. Kies de locatie, typ de bestandsnaam, kies het formaat, wav of mp3, en bevestig alles met Opslaan.</p>
-<p>Er verschijnt een voortgangsbalk en een knop om te stoppen, en wanneer alles klaar is, laat Espeak DS9 je dat weten.</p>
-<p>PCM wav wordt opgeslagen met zijn eigen parameters als ongecomprimeerd geluid, en mp3 wordt opgeslagen als 64 kbps mono. Er zijn hier geen verdere opties, zoals splitsen in kleinere bestanden of delen aankondigen; dit is een basisprogramma dat het geopende document omzet in één geluidsbestand zonder veel gedoe. Als je iets geavanceerders nodig hebt, zijn er andere hulpmiddelen voor het omzetten van tekst naar spraak.</p>
+<p>Dit spreekt min of meer voor zich. Je opent een bestand in een van de ondersteunde formaten (txt, docx, odt, rtf, html, epub), kiest de taal en stemvariant, en stelt de gewenste snelheid, toonhoogte en volume in.</p>
+<p>Gebruik Speel test om te horen hoe het klinkt en, als het bevalt, druk op Start en het gebruikelijke dialoogvenster Opslaan verschijnt. Kies de locatie, typ de bestandsnaam, kies het formaat, wav of mp3, en bevestig alles met Opslaan.</p>
+<p>Een voortgangsbalk en een knop om te stoppen verschijnen, en wanneer alles klaar is, laat Espeak DS9 je dat weten.</p>
+<p>PCM wav wordt opgeslagen met zijn eigen parameters als ongecomprimeerd geluid, en mp3 wordt opgeslagen als 64 kbps mono. Er zijn hier geen verdere opties, zoals splitsen in kleinere bestanden of het aankondigen van delen; dit is een basisinstrument dat het geopende document zonder veel poespas omzet in één geluidsbestand. Als je iets geavanceerders nodig hebt, zijn er andere hulpmiddelen voor het omzetten van tekst naar spraak.</p>
 
 <h2>JAWS</h2>
 <p>In JAWS kies je Espeak DS9 zoals elke andere SAPI 5-stem: de synthesizer SAPI 5X voor de 32-bit stem of SAPI 5X 64 voor de 64-bit stem. We raden de 32-bit stem aan, omdat JAWS bij 64-bit SAPI-stemmen de keuze van de geluidskaart niet respecteert.</p>
-<p>Als je de oude eSpeak eerder hebt gebruikt, of al een stemprofiel hebt, controleer dan in het profiel of de nieuwe stem is gekozen voor je taal, bijvoorbeeld "eSpeak DS9 nl + Michael". Het profiel onthoudt de naam van de stem, anders blijft de oude spreken.</p>
-<p>Controleer in hetzelfde profiel ook het interpunctieniveau. Dit kan per context (PC-cursor, JAWS-cursor, berichten, toetsenbord, menu's en dialoogvensters) afzonderlijk worden ingesteld, dus het algemene niveau wijzigen werkt niet overal.</p>
+<p>Als je voorheen de oude eSpeak gebruikte, of al een stemprofiel hebt, controleer dan in het profiel of de nieuwe stem is gekozen voor je taal, bijvoorbeeld "eSpeak DS9 nl + Michael". Het profiel onthoudt de naam van de stem, anders blijft de oude spreken.</p>
+<p>Controleer in hetzelfde profiel ook het interpunctieniveau. Dit kan voor elke context afzonderlijk worden ingesteld (PC-cursor, JAWS-cursor, berichten, toetsenbord, menu's en dialoogvensters), dus het algemene niveau wijzigen werkt niet overal.</p>
 
 <h2>NVDA add-on</h2>
 <p>De naam van de NVDA add-on zegt waarvoor hij dient. Hij wordt op de gebruikelijke manier geïnstalleerd en je kunt hem vinden in de Add-on Store onder geïnstalleerde add-ons. Om DS9 te laten zien wat hij kan, stel je drie kleine dingen in je NVDA-configuratie in. In het NVDA-menu &gt; Voorkeuren &gt; Instellingen &gt; Spraak:</p>
@@ -67,9 +68,10 @@
 <li>schakel het CLDR-woordenboek uit,</li>
 <li>schakel Unicode-normalisatie uit.</li>
 </ul>
-<p>Op dezelfde plek staat het selectievakje Taal detecteren op basis van letters (ß, ü, andere schriften): wanneer dit aan staat, worden woorden met ß of ü en tekst in een ander schrift gelezen door de stem van die taal; wanneer dit uit staat, worden die letters bij benadering gelezen in de eigen taal van de stem en wordt een ander schrift aangekondigd.</p>
+<p>Op dezelfde plek staat het selectievakje Taal detecteren op basis van letters (ß, ü, andere schriften): wanneer dit aan staat, worden woorden met ß of ü en tekst in een ander schrift gelezen door de stem van die taal; wanneer het uit staat, worden die letters bij benadering gelezen in de eigen taal van de stem en wordt een ander schrift aangekondigd.</p>
+<p>Eén keer per dag, wanneer NVDA start, controleert de add-on op internet of er een nieuwe versie bestaat. Als dat zo is, vraagt hij of deze moet worden geïnstalleerd, en NVDA installeert de add-on vervolgens op de gebruikelijke manier en biedt aan om opnieuw op te starten. De controle wordt uitgeschakeld in de instellingen van de NVDA Add-on Store, door automatische add-on-updates in te stellen op uitgeschakeld.</p>
 
 <h2>Tot slot…</h2>
-<p>We hopen dat je zult genieten van de nieuwe versie van een goede, betrouwbare en zeer snelle spraaksynthesizer. Alles wat in zo'n tien jaar intensief gebruik als fout werd opgemerkt, is verholpen. Er zijn een paar kleine hulpmiddelen toegevoegd die het leven van gebruikers makkelijker kunnen maken en al met al wensen we je nog vele jaren met Espeak DS9.</p>
+<p>We hopen dat je zult genieten van de nieuwe versie van een goede, betrouwbare en zeer snelle spraaksynthesizer. Alles wat in zo'n tien jaar intensief gebruik als foutief werd opgemerkt, is verholpen. Er zijn een paar kleine hulpmiddelen toegevoegd die het leven van gebruikers makkelijker kunnen maken en al met al wensen we je nog vele jaren met Espeak DS9.</p>
 </body>
 </html>

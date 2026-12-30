@@ -6,15 +6,15 @@
 <style>body{font-family:Segoe UI,Arial,sans-serif;max-width:46em;margin:1em auto;padding:0 1em;line-height:1.5}</style>
 </head>
 <body>
-<h1>Espeak DS9, tekijä: Nemoguća vizija: ohje</h1>
-<p>Tervetuloa käyttämään Espeak DS9 -ohjelmaa, jonka on kehittänyt Nemoguća vizija!</p>
+<h1>Espeak DS9, suunnittelija Nemoguća vizija: ohje</h1>
+<p>Tervetuloa käyttämään Espeak DS9 -ohjelmaa, jonka on suunnitellut Nemoguća vizija!</p>
 
 <h2>Muutama sana ennen aloitusta</h2>
 <p>Espeak DS9 perustuu Espeak-puhesyntetisaattoriin, jonka Jonathan Duddington kehitti vuonna 2007 vanhemmasta Speak-projektistaan. Siinä muodossa sitä kehitettiin vuoteen 2015 ja versioon 1.48.15 asti.</p>
 <p>Samaan aikaan Reece H. Dunn aloitti oman projektinsa GitHub-palvelussa ja julkaisi vuonna 2016 version 1.49.0 nimellä Espeak NG (next generation).</p>
-<p>Espeak NG -ohjelmaa kehitettiin viime aikoihin asti kansainvälisenä projektina, jossa oli mukana monia kirjoittajia, ja viimeisin versio 1.52.0 julkaistiin joulukuussa 2024. Siitä on kuitenkin pitkään puuttunut Speech API -tuki MS Windows -käyttöjärjestelmälle.</p>
-<p>Tässä kohtaa astumme kuvaan uudella Espeak-muunnelmalla, jolle annoimme nimen Espeak DS9. Star Trek -fanit ymmärtävät viittauksen; muut voivat kysyä asiasta.</p>
-<p>Suuret kiitokset Jonathan Duddingtonille, missä ikinä hän onkin, alkuperäisestä kehitystyöstä ja ensimmäisistä versioista, sekä kiitokset NG-yhteisölle ylläpidon jatkamisesta. Perustimme oman muunnelmamme Jonathanin versioon, koska NG ei juurikaan tuonut parannuksia, etenkään MS Windows -käyttöjärjestelmälle. Käärimme siis digitaaliset hihat, ja tässä on uusi Espeak DS9 v2.0.0, joka tukee SAPI 5 -rajapintaa ja toimii myös lisäosana NVDA-ohjelmalle.</p>
+<p>Espeak NG -ohjelmaa kehitettiin viime aikoihin asti kansainvälisenä projektina, jossa oli mukana monia tekijöitä, ja viimeisin versio 1.52.0 julkaistiin joulukuussa 2024. Siitä on kuitenkin pitkään puuttunut Speech API -tuki MS Windows -käyttöjärjestelmälle.</p>
+<p>Tässä kohtaa astumme kuvaan uudella Espeak-muunnelmalla, jolle olemme antaneet nimen Espeak DS9. Star Trek -fanit ymmärtävät viittauksen; muut voivat vapaasti kysyä.</p>
+<p>Suuret kiitokset Jonathan Duddingtonille, missä ikinä hän onkin, alkuperäisestä kehitystyöstä ja ensimmäisistä versioista, sekä kiitokset NG-yhteisölle ylläpidon jatkamisesta. Perustimme oman muunnelmamme Jonathanin versioon, koska NG ei juurikaan tuonut parannuksia, etenkään MS Windows -käyttöjärjestelmälle. Käärimme siis digitaaliset hihamme, ja tässä on uusi Espeak DS9 v2.0.0, joka tukee SAPI 5 -rajapintaa ja toimii myös lisäosana NVDA-ohjelmalle.</p>
 
 <h2>Järjestelmävaatimukset</h2>
 <ul>
@@ -26,50 +26,52 @@
 </ul>
 
 <h2>Asennus</h2>
-<p>Asennus on tavanomainen; sinun ei tarvitse olla ydinfyysikko suorittaaksesi sen loppuun, mutta muutama yksityiskohta vaatii huomiota. Komponenttien valintavaiheessa tarjolla on:</p>
+<p>Asennus on tavanomainen; sinun ei tarvitse olla ydinfyysikko suorittaaksesi sen loppuun, mutta muutama yksityiskohta ansaitsee huomiota. Vaiheessa, jossa valitset komponentteja, tarjolla on:</p>
 <ul>
 <li>SAPI 5: Espeak DS9 Microsoft Speech API 5 -äänenä,</li>
 <li>DS9-asetukset: SAPI 5 -äänen asetusten hallintaohjelma; sitä ei voi asentaa erikseen,</li>
 <li>NVDA-lisäosa: NVDA-ohjelman lisäosa, joka on riippumaton SAPI 5 -rajapinnasta.</li>
 </ul>
 <p>Kun olet valinnut haluamasi komponentit, muutama painallus Seuraava- ja Valmis-painikkeita, niin Espeak DS9 on tietokoneellasi.</p>
-<p>Jos päivität olemassa olevaa asennusta, vaihda ruudunlukuohjelmasi toiseen ääneen ennen asennuksen aloittamista. Muussa tapauksessa Espeak DS9 on käytössä, ja asennusohjelma pyytää sinua käynnistämään tietokoneen uudelleen.</p>
+<p>Jos päivität olemassa olevaa asennusta, vaihda ruudunlukuohjelmasi ääni toiseen ennen asennuksen aloittamista. Muussa tapauksessa Espeak DS9 on käytössä, ja asennusohjelma pyytää sinua käynnistämään tietokoneen uudelleen.</p>
 
 <h2>Ensimmäinen käynnistys</h2>
-<p>Käynnistä Espeak DS9 Käynnistä-valikosta tai työpöydältä, jos valitsit kuvakkeen. Avautuvassa ikkunassa on kolme välilehteä: Asetukset, Muunnelmien muokkain ja Muunnin.</p>
+<p>Käynnistä Espeak DS9 Käynnistä-valikosta tai työpöydältä, jos valitsit kuvakkeen. Avautuu ikkuna, jossa on kolme välilehteä: Asetukset, Muunnelmien muokkain ja Muunnin.</p>
 
 <h3>Asetukset</h3>
 <p>Täällä valitset kielet ja äänen muunnelmat. Kielten puunäkymässä kielet on ryhmitelty maanosittain, jotta ne löytyisivät helpommin. Kun olet löytänyt haluamasi kielen, valitse äänen muunnelma avattavasta luettelosta.</p>
-<p>Seuraava vaihe on Lisää-painike. Jos haluat lisää kieliä tai saman kielen useilla muunnelmilla, toista valinta ja paina Lisää. Valitsemasi äänet ja muunnelmat ilmestyvät ikkunan erilliseen luetteloon, josta voit myös valita ja poistaa niitä.</p>
-<p>Kielten lisäksi voit asettaa oletusnopeuden, korkeuden ja äänenvoimakkuuden, joilla Espeak DS9 rekisteröidään järjestelmään. Voit myös valita, luetaanko vieraskieliset sanat tai tekstin osat niiden omalla kielellä vai ei.</p>
-<p>Kun kaikki on asetettu haluamallasi tavalla, vahvista OK-painikkeella, niin äänet ovat valmiina käytettäväksi missä tahansa SAPI 5 -tukea käyttävässä ohjelmassa. Äänet rekisteröidään, kun painat OK tai Käytä. Windows saattaa pyytää järjestelmänvalvojan oikeuksia asetuksistasi riippuen.</p>
+<p>Seuraava vaihe on Lisää-painike. Jos haluat lisää kieliä tai saman kielen useilla muunnelmilla, toista valinta ja Lisää-painikkeen käyttö. Valitsemasi äänet ja muunnelmat näkyvät ikkunan erillisessä luettelossa, josta voit myös valita ja poistaa niitä.</p>
+<p>Kielten lisäksi voit asettaa oletusnopeuden, korkeuden ja äänenvoimakkuuden, joilla Espeak DS9 rekisteröidään järjestelmään. Voit myös valita, luetaanko vieraskieliset sanat tai kokonaiset tekstiosat niiden omalla kielellä vai ei.</p>
+<p>Kerran päivässä, kun ruudunlukuohjelma käynnistää äänen, Espeak DS9 tarkistaa internetistä, onko uutta versiota saatavilla. Jos on, se ilmoittaa siitä Windows-ilmoituksella, joka ei siirrä kohdistusta; ilmoituksen valitseminen avaa lataussivun. Asetukset-välilehden valintaruutu Tarkista uudet versiot kytkee tarkistuksen pois päältä, ja Ohje-valikon Tarkista uudet versiot -toiminto suorittaa sen pyydettäessä.</p>
+<p>Kun kaikki on asetettu haluamallasi tavalla, vahvista OK-painikkeella, niin äänet ovat valmiita käytettäväksi missä tahansa SAPI 5 -rajapintaa tukevassa ohjelmassa. Äänet rekisteröidään, kun painat OK tai Käytä. Windows saattaa pyytää järjestelmänvalvojan lupaa asetuksistasi riippuen.</p>
 
 <h3>Muunnelmien muokkain</h3>
-<p>Tällä välilehdellä voit luoda ja muokata omia äänen muunnelmiasi. Voit avata jonkin olemassa olevista muunnelmista ja säätää sitä tai luoda oman alusta alkaen.</p>
-<p>Löydät luettelon 45 parametrista, joista jokainen asetetaan omalla säätimellään. Kun muutat arvoa, kuulet äänen lukevan tekstiä muutoksen kanssa automaattisesti. Voit kirjoittaa tai liittää omaa tekstiä sille varattuun kenttään tai avata tekstitiedoston (txt) valikosta.</p>
-<p>Käytettävissä on painike lukemisen aloittamiseen ja Ohitus-valintaruutu, jotta voit kuulla eron ennen ja jälkeen muutosten. Kun kaikki on mieleistäsi, voit tallentaa uuden äänen muunnelman ja valita sen kielen yhteydessä Asetukset-välilehdellä. Voit myös kuunnella esimerkkitekstiä painamalla Enter-näppäintä, ja valikosta löytyvät komennot uuden muunnelman luomiseen, olemassa olevan avaamiseen, esimerkkitekstin avaamiseen ja tallentamiseen. Viimeisenä, mutta ei vähäisimpänä, tällä välilehdellä voit valita äänilaitteen, jota käytetään työsi kuunteluun. Tämä koskee myös Muunnin-välilehteä.</p>
+<p>Tällä välilehdellä voit luoda ja muokata omia äänen muunnelmiasi. Voit avata jonkin olemassa olevista muunnelmista ja säätää sitä tai rakentaa oman alusta alkaen.</p>
+<p>Löydät luettelon 45 parametrista, joista jokainen asetetaan omalla säätimellään. Kun muutat arvoa, kuulet äänen lukevan tekstiä muutoksen kera automaattisesti. Voit kirjoittaa tai liittää omaa tekstiä sille varattuun kenttään tai avata tekstitiedoston (txt) valikosta.</p>
+<p>Käytettävissä on painike lukemisen aloittamiseen ja Ohitus-valintaruutu, jotta voit kuulla eron ennen ja jälkeen muutosten. Kun kaikki on mieleistäsi, voit tallentaa uuden äänen muunnelman ja valita sen kielen yhteydessä Asetukset-välilehdellä. Voit myös kuunnella esimerkkitekstiä painamalla Enter-näppäintä, ja valikosta löytyvät komennot uuden muunnelman luomiseen, olemassa olevan avaamiseen, esimerkkitekstin avaamiseen ja tallentamiseen. Viimeisenä muttei vähäisimpänä, tällä välilehdellä voit valita äänilähdön työsi kuuntelua varten. Tämä koskee myös Muunnin-välilehteä.</p>
 
 <h3>Muunnin</h3>
-<p>Tämä on melko selkeä toiminto. Avaat tiedoston jossakin tuetuista muodoista (txt, docx, odt, rtf, html, epub), valitset kielen ja äänen muunnelman sekä asetat haluamasi nopeuden, korkeuden ja äänenvoimakkuuden.</p>
-<p>Käytä Toista testi -painiketta kuullaksesi, miltä se kuulostaa, ja jos olet tyytyväinen, paina Aloita, jolloin näkyviin tulee tavanomainen Tallenna-valintaikkuna. Valitse sijainti, kirjoita tiedoston nimi, valitse muoto (WAV tai MP3) ja vahvista kaikki Tallenna-painikkeella.</p>
-<p>Näkyviin tulee edistymispalkki ja Pysäytä-painike. Kun kaikki on valmista, Espeak DS9 ilmoittaa siitä.</p>
-<p>PCM WAV tallennetaan omilla parametreillaan pakkaamattomana äänenä, ja MP3 tallennetaan 64 kbps mono -muodossa. Täällä ei ole muita vaihtoehtoja, kuten tiedostojen jakamista pienempiin osiin tai osien ilmoittamista; tämä on perustyökalu, joka muuntaa avatun asiakirjan yhdeksi äänitiedostoksi ilman turhaa säätöä. Jos tarvitset jotain kehittyneempää, tekstin puheeksi muuntamiseen on olemassa muita työkaluja.</p>
+<p>Tämä toiminto on melko selkeä. Avaat tiedoston jossakin tuetuista muodoista (txt, docx, odt, rtf, html, epub), valitset kielen ja äänen muunnelman sekä asetat haluamasi nopeuden, korkeuden ja äänenvoimakkuuden.</p>
+<p>Käytä Toista testi -painiketta kuullaksesi, miltä se kuulostaa, ja jos olet tyytyväinen, paina Aloita-painiketta, jolloin avautuu tavallinen Tallenna-valintaikkuna. Valitse sijainti, kirjoita tiedoston nimi, valitse muoto (wav tai mp3) ja vahvista kaikki Tallenna-painikkeella.</p>
+<p>Edistymispalkki ja Pysäytä-painike tulevat näkyviin, ja kun kaikki on valmista, Espeak DS9 ilmoittaa siitä.</p>
+<p>PCM wav tallennetaan omilla parametreillaan pakkaamattomana äänenä, ja mp3 tallennetaan 64 kbps mono -muodossa. Tässä ei ole muita lisäasetuksia, kuten tiedostojen jakamista pienempiin osiin tai osien ilmoittamista; tämä on perustyökalu, joka muuntaa avatun asiakirjan yhdeksi äänitiedostoksi ilman turhaa säätöä. Jos tarvitset jotain kehittyneempää, tekstin puheeksi muuntamiseen on olemassa muita työkaluja.</p>
 
 <h2>JAWS</h2>
-<p>JAWS-ohjelmassa valitset Espeak DS9 -äänen kuten minkä tahansa muun SAPI 5 -äänen: syntetisaattori SAPI 5X 32-bittiselle äänelle tai SAPI 5X 64 64-bittiselle äänelle. Suosittelemme 32-bittistä ääntä, koska 64-bittisten SAPI-äänten kanssa JAWS ei noudata äänikorttivalintaa.</p>
-<p>Jos olet käyttänyt vanhaa eSpeak-ohjelmaa aiemmin tai sinulla on jo ääniasetusprofiili, tarkista profiilista, että uusi ääni on valittu kielellesi, esimerkiksi "eSpeak DS9 fi + Michael". Profiili muistaa äänen nimen, muuten vanha ääni jatkaa puhumistaan.</p>
+<p>JAWS-ohjelmassa valitset Espeak DS9:n kuten minkä tahansa muun SAPI 5 -äänen: syntetisaattori SAPI 5X 32-bittiselle äänelle tai SAPI 5X 64 64-bittiselle äänelle. Suosittelemme 32-bittistä ääntä, koska 64-bittisten SAPI-äänten kanssa JAWS ei aina noudata äänikorttivalintaa.</p>
+<p>Jos olet käyttänyt vanhaa eSpeak-ohjelmaa aiemmin tai sinulla on jo ääniprofiili, tarkista profiilista, että uusi ääni on valittu kielellesi, esimerkiksi "eSpeak DS9 fi + Michael". Profiili muistaa äänen nimen, muuten vanha ääni jatkaa puhumistaan.</p>
 <p>Tarkista samassa profiilissa myös välimerkkien lukutaso. Se voidaan asettaa erikseen kullekin kontekstille (PC-kohdistin, JAWS-kohdistin, viestit, näppäimistö, valikot ja valintaikkunat), joten yleisen tason muuttaminen ei vaikuta kaikkialla.</p>
 
 <h2>NVDA-lisäosa</h2>
-<p>NVDA-lisäosan nimi kertoo, mihin se on tarkoitettu. Se asennetaan tavanomaisella tavalla, ja löydät sen Lisäosien hallinnasta asennettujen lisäosien joukosta. Jotta DS9 näyttäisi kykynsä, määritä kolme pientä asiaa NVDA-asetuksistasi. Valitse NVDA-valikko &gt; Asetukset &gt; Asetukset &gt; Puhe:</p>
+<p>NVDA-lisäosan nimi kertoo, mihin se on tarkoitettu. Se asennetaan tavalliseen tapaan, ja löydät sen lisäosien hallinnasta asennettujen lisäosien joukosta. Jotta DS9 näyttäisi kykynsä, määritä kolme pientä asetusta NVDA-kokoonpanossasi. NVDA-valikko &gt; Asetukset &gt; Asetukset &gt; Puhe:</p>
 <ul>
-<li>ota symbolisanakirjojen luettelosta käyttöön eSpeak DS9, jos se on tarjolla kielellesi,</li>
+<li>ota symbolisanakirjojen luettelossa käyttöön eSpeak DS9, jos se on tarjolla kielellesi,</li>
 <li>poista käytöstä CLDR-sanakirja,</li>
 <li>poista käytöstä Unicode-normalisointi.</li>
 </ul>
-<p>Samassa paikassa on valintaruutu Tunnista kieli kirjaimista (ß, ü, muut kirjoitusjärjestelmät): kun se on päällä, sanat, joissa on ß tai ü, sekä toisella kirjoitusjärjestelmällä oleva teksti luetaan kyseisen kielen äänellä; kun se on pois päältä, kyseiset kirjaimet luetaan suunnilleen äänen omalla kielellä ja toisesta kirjoitusjärjestelmästä ilmoitetaan.</p>
+<p>Samassa paikassa on valintaruutu Tunnista kieli kirjaimista (ß, ü, muut kirjaimistot): kun se on päällä, sanat, joissa on ß tai ü, sekä toisella kirjaimistolla kirjoitettu teksti luetaan kyseisen kielen äänellä; kun se on pois päältä, kyseiset kirjaimet luetaan suunnilleen äänen omalla kielellä ja toinen kirjaimisto ilmoitetaan.</p>
+<p>Kerran päivässä, kun NVDA käynnistyy, lisäosa tarkistaa internetistä, onko uutta versiota saatavilla. Jos on, se kysyy, asennetaanko se, jolloin NVDA asentaa lisäosan tavalliseen tapaan ja tarjoaa uudelleenkäynnistystä. Tarkistus kytketään pois päältä NVDA:n lisäosien hallinnan asetuksista asettamalla automaattiset lisäosapäivitykset pois käytöstä.</p>
 
 <h2>Lopuksi…</h2>
-<p>Toivomme, että nautit uuden version hyvästä, luotettavasta ja erittäin nopeasta puhesyntetisaattorista. Kaikki, mikä on havaittu virheelliseksi noin kymmenen vuoden intensiivisen käytön aikana, on korjattu. Mukaan on lisätty muutama pieni työkalu, jotka voivat helpottaa käyttäjien elämää, ja kaiken kaikkiaan toivotamme sinulle monia mukavia vuosia Espeak DS9 -ohjelman parissa.</p>
+<p>Toivomme, että nautit tästä uuden version hyvästä, luotettavasta ja erittäin nopeasta puhesyntetisaattorista. Kaikki kymmenen vuoden intensiivisen käytön aikana havaitut virheet on korjattu. Mukaan on lisätty muutama pieni työkalu, jotka voivat helpottaa käyttäjien elämää, ja kaiken kaikkiaan toivotamme sinulle monia mukavia vuosia Espeak DS9 -ohjelman parissa.</p>
 </body>
 </html>

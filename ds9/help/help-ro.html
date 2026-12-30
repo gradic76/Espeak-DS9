@@ -10,11 +10,11 @@
 <p>Bun venit la Espeak DS9 de Nemoguća vizija!</p>
 
 <h2>Câteva cuvinte înainte de a începe</h2>
-<p>Espeak DS9 se bazează pe sintetizatorul de voce Espeak, pe care Jonathan Duddington l-a dezvoltat în 2007 pornind de la vechiul său proiect Speak. În acea formă a fost dezvoltat până în 2015 și versiunea 1.48.15.</p>
+<p>Espeak DS9 se bazează pe sintetizatorul vocal Espeak, pe care Jonathan Duddington l-a dezvoltat în 2007 pornind de la vechiul său proiect Speak. În acea formă a fost dezvoltat până în 2015 și versiunea 1.48.15.</p>
 <p>În paralel, Reece H. Dunn a început propriul său proiect pe GitHub și în 2016 a lansat versiunea 1.49.0 sub numele Espeak NG (next generation).</p>
 <p>Espeak NG a fost dezvoltat până recent ca un proiect internațional cu mulți autori, iar ultima versiune, 1.52.0, a fost lansată în decembrie 2024. Totuși, de mult timp nu mai are suport Speech API pentru MS Windows.</p>
 <p>Aici intervenim noi, cu o variantă nouă de Espeak pe care am numit-o Espeak DS9. Fanii Star Trek vor înțelege referința; toți ceilalți sunt bineveniți să întrebe.</p>
-<p>Multe mulțumiri lui Jonathan Duddington, oriunde s-ar afla, pentru dezvoltarea inițială și primele versiuni, și mulțumiri comunității NG pentru continuarea mentenanței. Ne-am bazat varianta noastră pe versiunea lui Jonathan deoarece NG nu a adus îmbunătățiri majore, mai ales pentru MS Windows. Așa că ne-am suflecat mânecile digitale și iată noul Espeak DS9 v2.0.0, care suportă SAPI 5 și este, de asemenea, un add-on pentru NVDA.</p>
+<p>Multe mulțumiri lui Jonathan Duddington, oriunde s-ar afla, pentru dezvoltarea inițială și primele versiuni, și mulțumiri comunității NG pentru continuarea mentenanței. Ne-am bazat varianta pe versiunea lui Jonathan deoarece NG nu a adus îmbunătățiri majore, mai ales pentru MS Windows. Așa că ne-am suflecat mânecile digitale, și iată noul Espeak DS9 v2.0.0, care suportă SAPI 5 și este, de asemenea, un add-on pentru NVDA.</p>
 
 <h2>Cerințe de sistem</h2>
 <ul>
@@ -32,44 +32,46 @@
 <li>Setări DS9: programul de setări pentru vocea SAPI 5; nu poate fi instalat separat,</li>
 <li>Add-on NVDA: add-on-ul pentru NVDA, independent de SAPI 5.</li>
 </ul>
-<p>După ce ați ales componentele dorite, câteva apăsări pe Următorul și Finalizare și Espeak DS9 este pe calculatorul dumneavoastră.</p>
-<p>Dacă faceți upgrade la o instalare existentă, comutați cititorul de ecran pe altă voce înainte de a începe configurarea. În caz contrar, Espeak DS9 este în uz și programul de instalare vă va cere să reporniți calculatorul.</p>
+<p>Odată ce ați ales componentele dorite, câteva apăsări pe Următorul și Finalizare și Espeak DS9 este pe calculatorul dumneavoastră.</p>
+<p>Dacă faceți upgrade la o instalare existentă, comutați cititorul de ecran pe o altă voce înainte de a începe configurarea. În caz contrar, Espeak DS9 este în uz și configurarea vă va cere să reporniți calculatorul.</p>
 
 <h2>Prima pornire</h2>
-<p>Porniți Espeak DS9 din meniul Start sau de pe desktop dacă ați ales pictograma. Se deschide o fereastră cu trei tab-uri: Setări, Editor de variante și Convertor.</p>
+<p>Porniți Espeak DS9 din meniul Start, sau de pe desktop dacă ați ales pictograma. Se deschide o fereastră cu trei taburi: Setări, Editor de variante și Convertor.</p>
 
 <h3>Setări</h3>
-<p>Aici alegeți limbile și variantele de voce. În vizualizarea arborescentă a limbilor, acestea sunt grupate pe continente pentru a fi mai ușor de găsit. Când ați găsit limba dorită, alegeți varianta de voce din lista derulantă.</p>
-<p>Pasul următor este butonul Adăugare. Dacă doriți mai multe limbi sau aceeași limbă cu mai multe variante, repetați alegerea și Adăugare. Vocile și variantele alese apar într-o listă separată în fereastră, unde le puteți selecta și elimina.</p>
-<p>Pe lângă limbi, puteți seta viteza, înălțimea și volumul inițial cu care Espeak DS9 este înregistrat în sistem. Puteți alege, de asemenea, dacă cuvintele străine sau părți întregi dintr-un text în alte limbi sunt citite în propria lor limbă sau nu.</p>
-<p>Când totul este setat așa cum doriți, confirmați cu OK și vocile sunt gata pentru orice program care suportă SAPI 5. Vocile sunt înregistrate când apăsați OK sau Aplicare. Windows vă poate cere permisiuni de administrator, în funcție de cum este configurat.</p>
+<p>Aici alegeți limbile și variantele de voce. În vizualizarea arborescentă a limbilor, limbile sunt grupate pe continente pentru a fi mai ușor de găsit. Când ați găsit limba dorită, alegeți varianta de voce din lista derulantă.</p>
+<p>Următorul pas este butonul Adăugare. Dacă doriți mai multe limbi, sau aceeași limbă cu mai multe variante, repetați alegerea și Adăugare. Vocile și variantele pe care le-ați ales apar într-o listă separată în fereastră, unde le puteți și selecta sau elimina.</p>
+<p>Pe lângă limbi, puteți seta viteza, înălțimea și volumul inițial cu care Espeak DS9 este înregistrat în sistem. De asemenea, puteți alege dacă cuvintele străine, sau părți întregi dintr-un text în alte limbi, sunt citite în propria lor limbă sau nu.</p>
+<p>O dată pe zi, când un cititor de ecran pornește vocea, Espeak DS9 verifică pe internet dacă există o versiune nouă. Dacă există, vă anunță printr-o notificare Windows care nu mută focalizarea; alegerea acesteia deschide pagina de descărcare. Căsuța de selectare Verifică versiuni noi din tabul Setări oprește verificarea, iar Ajutor, Verifică versiuni noi o rulează la cerere.</p>
+<p>Când totul este setat așa cum doriți, confirmați cu OK și vocile sunt gata pentru orice program care suportă SAPI 5. Vocile sunt înregistrate când apăsați OK sau Aplicare. Windows vă poate cere permisiunea de administrator, în funcție de cum este configurat.</p>
 
 <h3>Editor de variante</h3>
-<p>În acest tab puteți crea și edita propriile variante de voce. Puteți deschide una dintre variantele existente și să o ajustați, sau să construiți una de la zero.</p>
-<p>Veți găsi o listă de 45 de parametri, fiecare setat cu controlul său numeric. Pe măsură ce schimbați o valoare, auziți automat vocea citind textul cu modificarea respectivă. Puteți tasta sau lipi propriul text în câmpul dedicat sau puteți deschide un fișier text (txt) din meniu.</p>
-<p>Există un buton pentru a începe citirea și o casetă de validare Bypass pentru a auzi diferența dintre înainte și după. Când totul este setat pe placul dumneavoastră, puteți salva noua variantă de voce și o puteți alege împreună cu o limbă în tab-ul Setări. Puteți, de asemenea, să ascultați textul eșantion apăsând Enter, iar meniul conține comenzi pentru o variantă nouă, deschiderea uneia existente, deschiderea unui text eșantion și salvare. Nu în ultimul rând, în acest tab puteți alege dispozitivul de ieșire audio pentru a vă asculta munca. Aceasta se aplică și pentru Convertor.</p>
+<p>În acest tab puteți crea și edita propriile variante de voce. Puteți deschide una dintre variantele existente și să o ajustați, sau să o construiți pe a dumneavoastră de la zero.</p>
+<p>Veți găsi o listă de 45 de parametri, fiecare setat cu controlul său numeric. Pe măsură ce schimbați o valoare, auziți automat vocea citind textul cu modificarea respectivă. Puteți tasta sau lipi propriul text în câmpul dedicat, sau puteți deschide un fișier text (txt) din meniu.</p>
+<p>Există un buton pentru a începe citirea și o căsuță de selectare Bypass pentru a putea auzi diferența dintre înainte și după. Când totul este setat pe placul dumneavoastră, puteți salva noua variantă de voce și să o alegeți împreună cu o limbă în tabul Setări. De asemenea, puteți auzi textul eșantion apăsând Enter, iar meniul are comenzi pentru o variantă nouă, deschiderea uneia existente, deschiderea unui text eșantion și salvare. Nu în ultimul rând, în acest tab puteți alege dispozitivul de ieșire audio pentru a vă asculta lucrul. Se aplică și pentru Convertor.</p>
 
 <h3>Convertor</h3>
-<p>Acesta este destul de intuitiv. Deschideți un fișier într-unul dintre formatele suportate (txt, docx, odt, rtf, html, epub), alegeți limba și varianta de voce, și setați viteza, înălțimea și volumul dorite.</p>
-<p>Folosiți Redare test pentru a auzi cum sună și, dacă vă place, apăsați Start și va apărea dialogul obișnuit de Salvare. Alegeți locația, tastați numele fișierului, alegeți formatul, wav sau mp3, și confirmați totul cu Salvare.</p>
-<p>O bară de progres și un buton de oprire vor apărea, iar când totul este gata, Espeak DS9 vă va anunța.</p>
-<p>PCM wav este salvat cu parametrii săi ca sunet necomprimat, iar mp3 este salvat ca 64 kbps mono. Nu există alte opțiuni aici, cum ar fi împărțirea în fișiere mai mici sau anunțarea părților; acesta este un instrument de bază care transformă documentul deschis într-un singur fișier audio fără prea multe complicații. Dacă aveți nevoie de ceva mai sofisticat, există alte instrumente pentru conversia textului în vorbire.</p>
+<p>Acesta este mai mult sau mai puțin intuitiv. Deschideți un fișier într-unul dintre formatele suportate (txt, docx, odt, rtf, html, epub), alegeți limba și varianta de voce și setați viteza, înălțimea și volumul dorite.</p>
+<p>Folosiți Redare test pentru a auzi cum sună și, dacă vă place, apăsați Start și apare dialogul obișnuit de Salvare. Alegeți locația, tastați numele fișierului, alegeți formatul, wav sau mp3, și confirmați totul cu Salvare.</p>
+<p>Apare o bară de progres și un buton pentru oprire, iar când totul este gata, Espeak DS9 vă anunță.</p>
+<p>PCM wav este salvat cu proprii parametri ca sunet necomprimat, iar mp3 este salvat ca 64 kbps mono. Nu există alte opțiuni aici, cum ar fi împărțirea în fișiere mai mici sau anunțarea părților; acesta este un instrument de bază care transformă documentul deschis într-un singur fișier audio fără prea multe complicații. Dacă aveți nevoie de ceva mai sofisticat, există alte instrumente pentru conversia textului în vorbire.</p>
 
 <h2>JAWS</h2>
 <p>În JAWS alegeți Espeak DS9 ca pe orice altă voce SAPI 5: sintetizatorul SAPI 5X pentru vocea pe 32 de biți sau SAPI 5X 64 pentru cea pe 64 de biți. Recomandăm vocea pe 32 de biți, deoarece cu vocile SAPI pe 64 de biți JAWS nu respectă alegerea plăcii de sunet.</p>
-<p>Dacă ați folosit vechiul eSpeak înainte sau aveți deja un profil de voce, verificați în profil dacă noua voce este aleasă pentru limba dumneavoastră, de exemplu "eSpeak DS9 ro + Michael". Profilul reține numele vocii, altfel cea veche va continua să vorbească.</p>
+<p>Dacă ați mai folosit vechiul eSpeak sau aveți deja un profil de voce, verificați în profil că noua voce este aleasă pentru limba dumneavoastră, de exemplu "eSpeak DS9 ro + Michael". Profilul reține numele vocii, altfel cea veche va continua să vorbească.</p>
 <p>În același profil, verificați și nivelul de punctuație. Acesta poate fi setat separat pentru fiecare context (cursor PC, cursor JAWS, mesaje, tastatură, meniuri și dialoguri), deci schimbarea nivelului general nu funcționează peste tot.</p>
 
 <h2>Add-on NVDA</h2>
-<p>Numele add-on-ului NVDA spune pentru ce este. Se instalează în modul obișnuit și îl puteți găsi în Magazinul de add-on-uri sub add-on-uri instalate. Pentru ca DS9 să arate ce poate, setați trei lucruri mici în configurația NVDA. În meniul NVDA &gt; Preferințe &gt; Setări &gt; Vorbire:</p>
+<p>Numele add-on-ului pentru NVDA spune pentru ce este. Se instalează în modul obișnuit și îl puteți găsi în Magazinul de add-on-uri sub add-on-uri instalate. Pentru ca DS9 să arate ce poate, setați trei lucruri mici în configurația NVDA. În meniul NVDA &gt; Preferințe &gt; Setări &gt; Vorbire:</p>
 <ul>
 <li>în lista dicționarelor de simboluri, activați eSpeak DS9 dacă este oferit pentru limba dumneavoastră,</li>
 <li>dezactivați dicționarul CLDR,</li>
 <li>dezactivați normalizarea Unicode.</li>
 </ul>
-<p>În același loc există caseta de validare Detectare limbă din litere (ß, ü, alte scripturi): când este activată, cuvintele cu ß sau ü și textul în alt script sunt citite de vocea acelei limbi; când este dezactivată, acele litere sunt citite aproximativ în limba vocii, iar un alt script este anunțat.</p>
+<p>În același loc există căsuța de selectare Detectează limba din litere (ß, ü, alte scripturi): când este activată, cuvintele cu ß sau ü și textul în alt script sunt citite de vocea acelei limbi; când este dezactivată, acele litere sunt citite aproximativ în limba vocii curente și un alt script este anunțat.</p>
+<p>O dată pe zi, când NVDA pornește, add-on-ul verifică pe internet dacă există o versiune nouă. Dacă există, întreabă dacă să o instaleze, iar NVDA instalează apoi add-on-ul în modul obișnuit și oferă repornirea. Verificarea este dezactivată din setările Magazinului de add-on-uri din NVDA, setând actualizările automate ale add-on-urilor pe dezactivat.</p>
 
 <h2>În final…</h2>
-<p>Sperăm că vă veți bucura de noua versiune a unui sintetizator de voce bun, fiabil și foarte rapid. Tot ce s-a observat a fi greșit în cei zece ani de utilizare intensivă a fost reparat. Au fost adăugate câteva instrumente mici care ar putea ușura viața utilizatorilor și, per total, vă dorim mulți ani de acum înainte cu Espeak DS9.</p>
+<p>Sperăm că vă veți bucura de noua versiune a unui sintetizator vocal bun, fiabil și foarte rapid. Tot ce s-a observat a fi în neregulă de-a lungul a zece ani de utilizare intensivă a fost reparat. Au fost adăugate câteva instrumente mici care ar putea ușura viața utilizatorilor și, una peste alta, vă dorim mulți ani de acum înainte cu Espeak DS9.</p>
 </body>
 </html>
