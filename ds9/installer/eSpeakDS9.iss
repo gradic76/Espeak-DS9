@@ -14,7 +14,8 @@
 #define AppExe       "eSpeakDS9Settings.exe"
 #define AppGuid      "CFD4D752-7081-4E3E-BC13-3644952A5092"
 #define SourceDir    "..\..\out\installer-src"
-#define OutputName   "eSpeakDS9-" + AppVersion + "-Setup"
+; Output name without the version: the link releases/latest/download/eSpeakDS9-Setup.exe keeps working
+#define OutputName   "eSpeakDS9-Setup"
 #define LicensePath  "..\..\License.txt"
 #define IconPath     "..\settings\eSpeakDS9.ico"
 #define AddonFile    "eSpeakDS9-" + AppVersion + ".nvda-addon"
@@ -174,6 +175,7 @@ Source: "{#SourceDir}\espeak_sapi.dll"; DestDir: "{app}"; Components: sapi; Flag
 Source: "{#SourceDir}\x86\espeak_sapi.dll"; DestDir: "{app}\x86"; Components: sapi; Flags: ignoreversion restartreplace uninsrestartdelete
 Source: "{#SourceDir}\espeak-data\*"; DestDir: "{app}\espeak-data"; Components: sapi; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "{#SourceDir}\License.txt"; DestDir: "{app}"; Flags: ignoreversion
+Source: "{#SourceDir}\ThirdPartyNotices.txt"; DestDir: "{app}"; Flags: ignoreversion
 ; Help and What's New in every interface language (also for a setup with the NVDA add-on only)
 Source: "{#SourceDir}\help\*"; DestDir: "{app}\help"; Flags: ignoreversion
 ; The settings program and its engine library

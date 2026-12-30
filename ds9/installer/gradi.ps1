@@ -1,7 +1,7 @@
 # Puts the installer's files together in out\installer-src from the build artifacts
 # (espeak-ds9-x64, espeak-ds9-x86, espeak-ds9-nvda-addon) and runs Inno Setup.
 #   powershell -NoProfile -ExecutionPolicy Bypass -File ds9\installer\gradi.ps1 [-X64 dir] [-X86 dir] [-Addon dir]
-# Output: ds9\installer\izlaz\eSpeakDS9-<version>-Setup.exe
+# Output: ds9\installer\izlaz\eSpeakDS9-Setup.exe
 param(
     [string] $X64 = '',
     [string] $X86 = '',
@@ -21,6 +21,7 @@ foreach ($f in 'espeak_sapi.dll', 'espeak_ds9.dll', 'eSpeakDS9Settings.exe', 'nv
 }
 Copy-Item -Recurse -LiteralPath (Join-Path $X64 'espeak-data') (Join-Path $src 'espeak-data')
 Copy-Item -Recurse -LiteralPath (Join-Path $X64 'jezici') (Join-Path $src 'jezici')
+Copy-Item -LiteralPath (Join-Path $root 'ThirdPartyNotices.txt') $src
 # Help: from the repository, so a new text does not need a new engine build
 Copy-Item -Recurse -LiteralPath (Join-Path $root 'ds9\help') (Join-Path $src 'help')
 Copy-Item -LiteralPath (Join-Path $X86 'espeak_sapi.dll') (Join-Path $src 'x86')

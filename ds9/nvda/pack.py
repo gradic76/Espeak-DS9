@@ -71,4 +71,6 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
 			z.writestr("locale/%s/LC_MESSAGES/nvda.mo" % lang, mo(po))
 	# eSpeak and eSpeak DS9 are GPL version 3; NVDA's driver code is GPL version 2 or later, used under version 3
 	z.write(os.path.join(x64, "License.txt"), "COPYING.txt")
+	# eSpeak NG variants, NVDA's driver code, Unicode CLDR names (Unicode License V3 travels with the data)
+	z.write(os.path.join(here, "..", "..", "ThirdPartyNotices.txt"), "ThirdPartyNotices.txt")
 print(out, os.path.getsize(out), "bytes")

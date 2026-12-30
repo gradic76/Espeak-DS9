@@ -1,0 +1,62 @@
+eSpeak DS9: third-party components and their licences
+=====================================================
+
+eSpeak DS9 as a whole is licensed under the GNU General Public License version 3 (License.txt).
+It contains or is built from the following:
+
+1. eSpeak 1.48.04 by Jonathan Duddington (http://espeak.sourceforge.net).
+   GNU General Public License version 3. The basis of the engine and its data.
+
+2. Voice variants from eSpeak NG 1.52.0 (espeak-data\voices\!v), Copyright Reece H. Dunn and the
+   eSpeak NG contributors (https://github.com/espeak-ng/espeak-ng).
+   GNU General Public License version 3.
+
+3. The NVDA add-on's synthesizer driver is NVDA's synthDrivers\espeak.py and _espeak.py (release
+   2026.3.2), Copyright NV Access Limited and contributors (https://github.com/nvaccess/nvda).
+   GNU General Public License version 2 or later, used here under version 3. Changes are marked "DS9:".
+
+4. nvdaControllerClient.dll, NV Access Limited.
+   GNU Lesser General Public License version 2.1 (nvdaControllerClient-license.txt).
+
+5. Names of emoji and other symbols in 61 languages, generated from Unicode CLDR 49.1.0 annotations
+   (https://cldr.unicode.org). Unicode License V3, which follows in full:
+
+UNICODE LICENSE V3
+
+COPYRIGHT AND PERMISSION NOTICE
+
+Copyright © 1991-2026 Unicode, Inc.
+
+NOTICE TO USER: Carefully read the following legal agreement. BY
+DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
+SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
+DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of data files and any associated documentation (the "Data Files") or
+software and any associated documentation (the "Software") to deal in the
+Data Files or Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, and/or sell
+copies of the Data Files or Software, and to permit persons to whom the
+Data Files or Software are furnished to do so, provided that either (a)
+this copyright and permission notice appear with all copies of the Data
+Files or Software, or (b) this copyright and permission notice appear in
+associated Documentation.
+
+THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+THIRD PARTY RIGHTS.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
+BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
+OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
+FILES OR SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder shall
+not be used in advertising or otherwise to promote the sale, use or other
+dealings in these Data Files or Software without prior written
+authorization of the copyright holder.
