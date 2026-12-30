@@ -1,5 +1,5 @@
 #culture=hy
-# eSpeak DS9 settings, Armenian. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Armenian. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Մուտքային ֆայլ:
 Otv&ori...=&Բացել...
 &Jezik:=Լ&եզու:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Լատիներեն
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Տարբերակը չի պահպանվել:
+Provjeravaj &nove inačice=Ստուգել &նոր տարբերակների առկայությունը
+Provjeri &nove inačice=Ստուգել &նոր տարբերակների առկայությունը
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9-ի նոր տարբերակ է թողարկվել՝ {0}: Ներբեռնելու համար ընտրեք այս ծանուցումը:
+Provjera nove inačice nije uspjela: {0}=Նոր տարբերակի ստուգումը ձախողվեց՝ {0}
+Imate najnoviju inačicu ({0}).=Դուք ունեք վերջին տարբերակը ({0}):
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9-ի նոր տարբերակ է թողարկվել՝ {0}: Դուք ունեք {1}: Բացե՞լ ներբեռնման էջը:
+Preuzmi=Ներբեռնել

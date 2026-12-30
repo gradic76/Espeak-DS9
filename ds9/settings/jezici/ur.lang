@@ -1,5 +1,5 @@
 #culture=ur
-# eSpeak DS9 settings, Urdu. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Urdu. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=ان پٹ فائل:
 Otv&ori...=Open... (&O)
 &Jezik:=Language: (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=لاطینی
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=ویریئنٹ محفوظ نہیں کیا گیا۔
+Provjeravaj &nove inačice=&نئے ورژنز کے لیے چیک کریں
+Provjeri &nove inačice=&نئے ورژنز کے لیے چیک کریں
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9 کا ایک نیا ورژن دستیاب ہے: {0}۔ اسے ڈاؤن لوڈ کرنے کے لیے اس اطلاع کا انتخاب کریں۔
+Provjera nove inačice nije uspjela: {0}=نئے ورژن کے لیے چیک ناکام ہو گیا: {0}
+Imate najnoviju inačicu ({0}).=آپ کے پاس تازہ ترین ورژن ({0}) موجود ہے۔
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9 کا ایک نیا ورژن دستیاب ہے: {0}۔ آپ کے پاس {1} ہے۔ ڈاؤن لوڈ کا صفحہ کھولیں؟
+Preuzmi=Download

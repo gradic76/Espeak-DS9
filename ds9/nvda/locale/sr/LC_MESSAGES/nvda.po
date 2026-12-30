@@ -5,3 +5,11 @@ msgstr ""
 #. a check box in the voice settings of the eSpeak DS9 synthesizer
 msgid "Detect language from letters (ß, ü, other scripts)"
 msgstr "Prepoznavanje jezika na osnovu slova (ß, ü, druga pisma)"
+
+#. asked at NVDA's start when a newer eSpeak DS9 add-on exists on GitHub
+msgid "eSpeak DS9 has a new version: {new} (you have {current}). Install it now?"
+msgstr "Izašla je nova verzija eSpeaka DS9: {new} (vi imate {current}). Instalirati je sada?"
+
+#. shown when the new version could not be downloaded
+msgid "The new version of eSpeak DS9 could not be downloaded. Try again later."
+msgstr "Nova verzija eSpeaka DS9 nije mogla da se preuzme. Pokušajte kasnije."

@@ -1,5 +1,5 @@
 #culture=sq
-# eSpeak DS9 settings, Albanian. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Albanian. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Skedari i hyrjes:
 Otv&ori...=&Hap...
 &Jezik:=&Gjuha:
@@ -68,7 +68,7 @@ Odustani=Anulo
 &Primijeni=Appl&iko
 &Pomoć=&Ndihmë
 Š&to je novo=&Çfarë ka të re
-&O programu=&Rreth programit
+&O programu=Rr&eth programit
 &Izlaz=Da&l
 Po&moć=&Ndihmë
 Postavke=Cilësimet
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latine
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Varianti nuk u ruajt.
+Provjeravaj &nove inačice=Kontrollo për versione të &reja
+Provjeri &nove inačice=Kontrollo për versione të &reja
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Një version i ri i eSpeak DS9 është publikuar: {0}. Zgjidh këtë njoftim për ta shkarkuar.
+Provjera nove inačice nije uspjela: {0}=Kontrolli për një version të ri dështoi: {0}
+Imate najnoviju inačicu ({0}).=Ju keni versionin më të fundit ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Një version i ri i eSpeak DS9 është publikuar: {0}. Ju keni {1}. Të hapet faqja e shkarkimit?
+Preuzmi=Shkarko

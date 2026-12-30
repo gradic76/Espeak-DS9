@@ -1,5 +1,5 @@
 #culture=is
-# eSpeak DS9 settings, Icelandic. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Icelandic. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Innskráningarskrá:
 Otv&ori...=&Opna...
 &Jezik:=&Tungumál:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latína
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Afbrigðið var ekki vistað.
+Provjeravaj &nove inačice=Leita að &nýjum útgáfum
+Provjeri &nove inačice=Leita að &nýjum útgáfum
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Ný útgáfa af eSpeak DS9 er komin út: {0}. Veldu þessa tilkynningu til að hlaða henni niður.
+Provjera nove inačice nije uspjela: {0}=Leit að nýrri útgáfu mistókst: {0}
+Imate najnoviju inačicu ({0}).=Þú ert með nýjustu útgáfuna ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Ný útgáfa af eSpeak DS9 er komin út: {0}. Þú ert með {1}. Opna niðurhalssíðuna?
+Preuzmi=Hlaða niður

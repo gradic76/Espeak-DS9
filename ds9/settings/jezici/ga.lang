@@ -1,5 +1,5 @@
 #culture=ga
-# eSpeak DS9 settings, Irish. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Irish. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Comhad ionchuir:
 Otv&ori...=&Oscail...
 &Jezik:=&Teanga:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Laidin
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Níor sábháladh an leagan.
+Provjeravaj &nove inačice=Seiceáil leaganacha &nua
+Provjeri &nove inačice=Seiceáil leaganacha &nua
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Tá leagan nua de eSpeak DS9 amuigh: {0}. Roghnaigh an fógra seo chun é a íoslódáil.
+Provjera nove inačice nije uspjela: {0}=Theip ar an seiceáil le haghaidh leagan nua: {0}
+Imate najnoviju inačicu ({0}).=Tá an leagan is déanaí agat ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Tá leagan nua de eSpeak DS9 amuigh: {0}. Tá {1} agat. Oscail an leathanach íoslódála?
+Preuzmi=Íoslódáil

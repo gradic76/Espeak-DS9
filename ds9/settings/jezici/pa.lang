@@ -1,5 +1,5 @@
 #culture=pa
-# eSpeak DS9 settings, Punjabi (Gurmukhi script). Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Punjabi (Gurmukhi script). Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=ਇਨਪੁਟ ਫਾਈਲ:
 Otv&ori...=Open... (&O)
 &Jezik:=Language: (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=ਲਾਤੀਨੀ
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=ਵੇਰੀਐਂਟ ਸੇਵ ਨਹੀਂ ਕੀਤਾ ਗਿਆ ਸੀ।
+Provjeravaj &nove inačice=ਨਵੇਂ ਵਰਜਨਾਂ ਲਈ ਜਾਂਚ ਕਰੋ (&N)
+Provjeri &nove inačice=ਨਵੇਂ ਵਰਜਨਾਂ ਲਈ ਜਾਂਚ ਕਰੋ (&N)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9 ਦਾ ਇੱਕ ਨਵਾਂ ਵਰਜਨ ਆ ਗਿਆ ਹੈ: {0}। ਇਸ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਇਹ ਨੋਟੀਫਿਕੇਸ਼ਨ ਚੁਣੋ।
+Provjera nove inačice nije uspjela: {0}=ਨਵੇਂ ਵਰਜਨ ਲਈ ਜਾਂਚ ਅਸਫਲ ਰਹੀ: {0}
+Imate najnoviju inačicu ({0}).=ਤੁਹਾਡੇ ਕੋਲ ਨਵੀਨਤਮ ਵਰਜਨ ({0}) ਹੈ।
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9 ਦਾ ਇੱਕ ਨਵਾਂ ਵਰਜਨ ਆ ਗਿਆ ਹੈ: {0}। ਤੁਹਾਡੇ ਕੋਲ {1} ਹੈ। ਡਾਊਨਲੋਡ ਪੇਜ ਖੋਲ੍ਹਣਾ ਹੈ?
+Preuzmi=ਡਾਊਨਲੋਡ ਕਰੋ

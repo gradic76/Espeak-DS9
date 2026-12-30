@@ -1,5 +1,5 @@
 #culture=vi
-# eSpeak DS9 settings, Vietnamese. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Vietnamese. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Tệp đầu vào:
 Otv&ori...=&Mở...
 &Jezik:=&Ngôn ngữ:
@@ -64,7 +64,7 @@ Promjena nije provedena, jer administratorska prava nisu dana.=Thay đổi khôn
 &Ukloni=G&ỡ bỏ
 &Automatska promjena jezika=T&ự động chuyển đổi ngôn ngữ
 U redu=OK
-Odustani=Cancel
+Odustani=Hủy
 &Primijeni=Áp &dụng
 &Pomoć=&Trợ giúp
 Š&to je novo=T&ính năng mới
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Tiếng Latin
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Biến thể chưa được lưu.
+Provjeravaj &nove inačice=Kiểm tra các phiên bản &mới
+Provjeri &nove inačice=Kiểm tra các phiên bản &mới
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Một phiên bản mới của eSpeak DS9 đã ra mắt: {0}. Chọn thông báo này để tải xuống.
+Provjera nove inačice nije uspjela: {0}=Việc kiểm tra phiên bản mới thất bại: {0}
+Imate najnoviju inačicu ({0}).=Bạn đang có phiên bản mới nhất ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Một phiên bản mới của eSpeak DS9 đã ra mắt: {0}. Bạn đang có {1}. Mở trang tải xuống?
+Preuzmi=Tải xuống

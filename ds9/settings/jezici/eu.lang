@@ -1,5 +1,5 @@
 #culture=eu
-# eSpeak DS9 settings, Basque. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Basque. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Sarrerako fitxategia:
 Otv&ori...=&Ireki...
 &Jezik:=&Hizkuntza:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latina
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Aldaera ez da gorde.
+Provjeravaj &nove inačice=Bilatu be&rtsio berriak
+Provjeri &nove inačice=Bilatu bertsio &berriak
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9-ren bertsio berri bat dago: {0}. Aukeratu jakinarazpen hau deskargatzeko.
+Provjera nove inačice nije uspjela: {0}=Bertsio berriaren bilaketak huts egin du: {0}
+Imate najnoviju inačicu ({0}).=Azken bertsioa duzu ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9-ren bertsio berri bat dago: {0}. Zuk {1} duzu. Deskargen orria ireki?
+Preuzmi=Deskargatu

@@ -1,5 +1,5 @@
 #culture=ms
-# eSpeak DS9 settings, Malay. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Malay. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Fail input:
 Otv&ori...=B&uka...
 &Jezik:=B&ahasa:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latin
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Variasi tersebut tidak disimpan.
+Provjeravaj &nove inačice=&Semak versi baharu
+Provjeri &nove inačice=&Semak versi baharu
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Versi baharu eSpeak DS9 telah dikeluarkan: {0}. Pilih pemberitahuan ini untuk memuat turunnya.
+Provjera nove inačice nije uspjela: {0}=Semakan untuk versi baharu gagal: {0}
+Imate najnoviju inačicu ({0}).=Anda mempunyai versi terkini ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Versi baharu eSpeak DS9 telah dikeluarkan: {0}. Anda mempunyai {1}. Buka halaman muat turun?
+Preuzmi=Muat turun

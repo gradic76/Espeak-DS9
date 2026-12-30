@@ -1,5 +1,5 @@
 #culture=te
-# eSpeak DS9 settings, Telugu. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Telugu. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=ఇన్‌పుట్ ఫైల్:
 Otv&ori...=Open... (&O)
 &Jezik:=Language: (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=లాటిన్
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=వేరియంట్ సేవ్ చేయబడలేదు.
+Provjeravaj &nove inačice=కొత్త వెర్షన్ల కోసం తనిఖీ చేయి (&n)
+Provjeri &nove inačice=కొత్త వెర్షన్ల కోసం తనిఖీ చేయి (&n)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9 యొక్క కొత్త వెర్షన్ అందుబాటులో ఉంది: {0}. దీన్ని డౌన్‌లోడ్ చేయడానికి ఈ నోటిఫికేషన్‌ను ఎంచుకోండి.
+Provjera nove inačice nije uspjela: {0}=కొత్త వెర్షన్ కోసం తనిఖీ విఫలమైంది: {0}
+Imate najnoviju inačicu ({0}).=మీరు తాజా వెర్షన్‌ను ({0}) కలిగి ఉన్నారు.
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9 యొక్క కొత్త వెర్షన్ అందుబాటులో ఉంది: {0}. మీరు {1} కలిగి ఉన్నారు. డౌన్‌లోడ్ పేజీని తెరవాలా?
+Preuzmi=డౌన్‌లోడ్

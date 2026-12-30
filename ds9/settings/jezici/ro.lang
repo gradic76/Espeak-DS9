@@ -1,5 +1,5 @@
 #culture=ro
-# eSpeak DS9 settings, Romanian. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Romanian. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Fișier de intrare:
 Otv&ori...=&Deschidere...
 &Jezik:=&Limbă:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latină
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Varianta nu a fost salvată.
+Provjeravaj &nove inačice=Verifică versiuni &noi
+Provjeri &nove inačice=Verifică versiuni &noi
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=O versiune nouă de eSpeak DS9 este disponibilă: {0}. Alegeți această notificare pentru a o descărca.
+Provjera nove inačice nije uspjela: {0}=Verificarea pentru o versiune nouă a eșuat: {0}
+Imate najnoviju inačicu ({0}).=Aveți cea mai recentă versiune ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=O versiune nouă de eSpeak DS9 este disponibilă: {0}. Aveți {1}. Deschideți pagina de descărcare?
+Preuzmi=Descărcare

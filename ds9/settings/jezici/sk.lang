@@ -1,5 +1,5 @@
 #culture=sk
-# eSpeak DS9 settings, Slovak. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Slovak. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Vstupný súbor:
 Otv&ori...=&Otvoriť...
 &Jezik:=&Jazyk:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latinčina
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Variant sa neuložil.
+Provjeravaj &nove inačice=Kontrolovať &nové verzie
+Provjeri &nove inačice=Kontrolovať &nové verzie
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Je dostupná nová verzia eSpeak DS9: {0}. Vyberte toto oznámenie pre stiahnutie.
+Provjera nove inačice nije uspjela: {0}=Kontrola novej verzie zlyhala: {0}
+Imate najnoviju inačicu ({0}).=Máte najnovšiu verziu ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Je dostupná nová verzia eSpeak DS9: {0}. Máte {1}. Otvoriť stránku na stiahnutie?
+Preuzmi=Stiahnuť

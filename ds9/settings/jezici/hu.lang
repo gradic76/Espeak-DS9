@@ -1,5 +1,5 @@
 #culture=hu
-# eSpeak DS9 settings, Hungarian. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Hungarian. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Bemeneti fájl:
 Otv&ori...=&Megnyitás...
 &Jezik:=&Nyelv:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latin
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=A változat nem lett elmentve.
+Provjeravaj &nove inačice=&Új verziók keresése
+Provjeri &nove inačice=Ú&j verziók keresése
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Az eSpeak DS9 egy új verziója érhető el: {0}. Válassza ezt az értesítést a letöltéshez.
+Provjera nove inačice nije uspjela: {0}=Az új verzió keresése sikertelen: {0}
+Imate najnoviju inačicu ({0}).=Ön a legújabb verziót használja ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Az eSpeak DS9 egy új verziója érhető el: {0}. A jelenlegi verzió: {1}. Megnyitja a letöltési oldalt?
+Preuzmi=Letöltés

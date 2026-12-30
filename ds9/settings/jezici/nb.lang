@@ -1,5 +1,5 @@
 #culture=nb,no,nn
-# eSpeak DS9 settings, Norwegian (Bokmal). Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Norwegian (Bokmal). Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Inndatafil:
 Otv&ori...=&Åpne...
 &Jezik:=&Språk:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latin
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Varianten ble ikke lagret.
+Provjeravaj &nove inačice=Se etter &nye versjoner
+Provjeri &nove inačice=Se etter &nye versjoner
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=En ny versjon av eSpeak DS9 er tilgjengelig: {0}. Velg dette varselet for å laste den ned.
+Provjera nove inačice nije uspjela: {0}=Søket etter en ny versjon mislyktes: {0}
+Imate najnoviju inačicu ({0}).=Du har den nyeste versjonen ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=En ny versjon av eSpeak DS9 er tilgjengelig: {0}. Du har {1}. Åpne nedlastingssiden?
+Preuzmi=Last ned

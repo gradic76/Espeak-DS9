@@ -1,5 +1,5 @@
 #culture=sw
-# eSpeak DS9 settings, Swahili. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Swahili. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Faili ya kuingiza:
 Otv&ori...=&Fungua...
 &Jezik:=&Lugha:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Kilatini
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Tofauti haikuhifadhiwa.
+Provjeravaj &nove inačice=An&galia matoleo mapya
+Provjeri &nove inačice=&Angalia matoleo mapya
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Toleo jipya la eSpeak DS9 limetoka: {0}. Chagua taarifa hii ili kulipakua.
+Provjera nove inačice nije uspjela: {0}=Ukaguzi wa toleo jipya umeshindwa: {0}
+Imate najnoviju inačicu ({0}).=Unalo toleo la hivi karibuni ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Toleo jipya la eSpeak DS9 limetoka: {0}. Unalo {1}. Fungua ukurasa wa upakuaji?
+Preuzmi=Pakua

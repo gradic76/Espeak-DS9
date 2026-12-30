@@ -1,5 +1,5 @@
 #culture=sl
-# eSpeak DS9 settings, Slovenian. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Slovenian. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Vhodna datoteka:
 Otv&ori...=&Odpri...
 &Jezik:=&Jezik:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latinščina
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Različica ni bila shranjena.
+Provjeravaj &nove inačice=Preveri &nove različice
+Provjeri &nove inačice=Preveri &nove različice
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Na voljo je nova različica eSpeak DS9: {0}. Izberite to obvestilo za prenos.
+Provjera nove inačice nije uspjela: {0}=Preverjanje nove različice ni uspelo: {0}
+Imate najnoviju inačicu ({0}).=Imate najnovejšo različico ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Na voljo je nova različica eSpeak DS9: {0}. Vi imate {1}. Odprem stran za prenos?
+Preuzmi=Prenos

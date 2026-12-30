@@ -1,5 +1,5 @@
 #culture=bg
-# eSpeak DS9 settings, Bulgarian. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Bulgarian. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Входен файл:
 Otv&ori...=&Отвори...
 &Jezik:=&Език:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Латински
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Вариантът не беше записан.
+Provjeravaj &nove inačice=Проверка за &нови версии
+Provjeri &nove inačice=Проверка за &нови версии
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Налична е нова версия на eSpeak DS9: {0}. Изберете това известие, за да я изтеглите.
+Provjera nove inačice nije uspjela: {0}=Проверката за нова версия е неуспешна: {0}
+Imate najnoviju inačicu ({0}).=Вие разполагате с най-новата версия ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Налична е нова версия на eSpeak DS9: {0}. Вие имате {1}. Да се отвори ли страницата за изтегляне?
+Preuzmi=Изтегляне

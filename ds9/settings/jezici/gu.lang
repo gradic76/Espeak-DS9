@@ -1,5 +1,5 @@
 #culture=gu
-# eSpeak DS9 settings, Gujarati. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Gujarati. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=ઇનપુટ ફાઇલ:
 Otv&ori...=ખોલો... (&O)
 &Jezik:=ભાષા: (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=લેટિન
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=વેરિયન્ટ સાચવવામાં આવ્યું નથી.
+Provjeravaj &nove inačice=નવી આવૃત્તિઓ માટે તપાસો (&n)
+Provjeri &nove inačice=નવી આવૃત્તિઓ માટે તપાસો (&n)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9 ની નવી આવૃત્તિ ઉપલબ્ધ છે: {0}. તેને ડાઉનલોડ કરવા માટે આ સૂચના પસંદ કરો.
+Provjera nove inačice nije uspjela: {0}=નવી આવૃત્તિ માટેની તપાસ નિષ્ફળ ગઈ: {0}
+Imate najnoviju inačicu ({0}).=તમારી પાસે નવીનતમ આવૃત્તિ ({0}) છે.
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9 ની નવી આવૃત્તિ ઉપલબ્ધ છે: {0}. તમારી પાસે {1} છે. ડાઉનલોડ પૃષ્ઠ ખોલવું છે?
+Preuzmi=ડાઉનલોડ કરો

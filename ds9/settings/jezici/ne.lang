@@ -1,5 +1,5 @@
 #culture=ne
-# eSpeak DS9 settings, Nepali. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Nepali. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=इनपुट फाइल:
 Otv&ori...=Open... (&O)
 &Jezik:=Language: (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=ल्याटिन
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=भेरियन्ट सुरक्षित गरिएको छैन।
+Provjeravaj &nove inačice=नयाँ संस्करण जाँच गर्नुहोस् (&n)
+Provjeri &nove inačice=नयाँ संस्करण जाँच गर्नुहोस् (&n)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9 को नयाँ संस्करण उपलब्ध छ: {0}। यसलाई डाउनलोड गर्न यो सूचना छान्नुहोस्।
+Provjera nove inačice nije uspjela: {0}=नयाँ संस्करणको जाँच असफल भयो: {0}
+Imate najnoviju inačicu ({0}).=तपाईंसँग पछिल्लो संस्करण ({0}) छ।
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9 को नयाँ संस्करण उपलब्ध छ: {0}। तपाईंसँग {1} छ। डाउनलोड पृष्ठ खोल्ने?
+Preuzmi=डाउनलोड

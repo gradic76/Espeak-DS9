@@ -1,5 +1,5 @@
 #culture=ta
-# eSpeak DS9 settings, Tamil. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Tamil. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=உள்ளீட்டு கோப்பு:
 Otv&ori...=&திற...
 &Jezik:=மொழி: (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=லத்தீன்
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=மாற்றம் சேமிக்கப்படவில்லை.
+Provjeravaj &nove inačice=புதிய பதிப்புகளைச் சரிபார்க்கவும் (&n)
+Provjeri &nove inačice=புதிய பதிப்புகளைச் சரிபார்க்கவும் (&n)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9-ன் புதிய பதிப்பு வந்துள்ளது: {0}. இதைப் பதிவிறக்க இந்த அறிவிப்பைத் தேர்ந்தெடுக்கவும்.
+Provjera nove inačice nije uspjela: {0}=புதிய பதிப்பைச் சரிபார்ப்பதில் தோல்வி ஏற்பட்டது: {0}
+Imate najnoviju inačicu ({0}).=உங்களிடம் சமீபத்திய பதிப்பு உள்ளது ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9-ன் புதிய பதிப்பு வந்துள்ளது: {0}. உங்களிடம் {1} உள்ளது. பதிவிறக்கப் பக்கத்தைத் திறக்கவா?
+Preuzmi=பதிவிறக்கு

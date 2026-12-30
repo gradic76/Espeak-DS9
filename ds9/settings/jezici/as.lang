@@ -1,5 +1,5 @@
 #culture=as
-# eSpeak DS9 settings, Assamese. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Assamese. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=ইনপুট ফাইল:
 Otv&ori...=Open... (&O)
 &Jezik:=Language: (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=লেটিন
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=ভেৰিয়েন্টটো সংৰক্ষণ কৰা হোৱা নাছিল।
+Provjeravaj &nove inačice=নতুন সংস্কৰণৰ বাবে পৰীক্ষা কৰক (&n)
+Provjeri &nove inačice=নতুন সংস্কৰণৰ বাবে পৰীক্ষা কৰক (&n)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9-ৰ এটা নতুন সংস্কৰণ ওলাইছে: {0}। ইয়াক ডাউনলোড কৰিবলৈ এই জাননীটো বাছনি কৰক।
+Provjera nove inačice nije uspjela: {0}=নতুন সংস্কৰণৰ বাবে কৰা পৰীক্ষা বিফল হৈছে: {0}
+Imate najnoviju inačicu ({0}).=আপোনাৰ ওচৰত শেহতীয়া সংস্কৰণটো আছে ({0})।
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9-ৰ এটা নতুন সংস্কৰণ ওলাইছে: {0}। আপোনাৰ ওচৰত {1} আছে। ডাউনলোড পৃষ্ঠাখন খোলিব নেকি?
+Preuzmi=ডাউনলোড কৰক

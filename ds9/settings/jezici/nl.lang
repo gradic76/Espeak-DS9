@@ -1,5 +1,5 @@
 #culture=nl
-# eSpeak DS9 settings, Dutch. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Dutch. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Invoerbestand:
 Otv&ori...=&Openen...
 &Jezik:=&Taal:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latijn
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=De variant is niet opgeslagen.
+Provjeravaj &nove inačice=&Controleren op nieuwe versies
+Provjeri &nove inačice=Controleren op &nieuwe versies
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Er is een nieuwe versie van eSpeak DS9 beschikbaar: {0}. Kies deze melding om deze te downloaden.
+Provjera nove inačice nije uspjela: {0}=Het controleren op een nieuwe versie is mislukt: {0}
+Imate najnoviju inačicu ({0}).=U heeft de nieuwste versie ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Er is een nieuwe versie van eSpeak DS9 beschikbaar: {0}. U heeft {1}. De downloadpagina openen?
+Preuzmi=Downloaden

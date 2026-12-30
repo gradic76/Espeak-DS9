@@ -1,5 +1,5 @@
 #culture=gd
-# eSpeak DS9 settings, Scottish Gaelic. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Scottish Gaelic. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Faidhle inntrigidh:
 Otv&ori...=&Fosgail...
 &Jezik:=C&ànan:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Laideann
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Cha deach an caochladh a shàbhaladh.
+Provjeravaj &nove inačice=Thoir sùil airson tionndaidhean &ùra
+Provjeri &nove inačice=Thoir sùil airson tionndaidhean &ùra
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Tha tionndadh ùr de eSpeak DS9 ri fhaighinn: {0}. Tagh am brath seo gus a luchdadh a-nuas.
+Provjera nove inačice nije uspjela: {0}=Dh'fhàillig an sgrùdadh airson tionndadh ùr: {0}
+Imate najnoviju inačicu ({0}).=Tha an tionndadh as ùire agad ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Tha tionndadh ùr de eSpeak DS9 ri fhaighinn: {0}. Tha {1} agad. A bheil thu airson an duilleag luchdadh a-nuas fhosgladh?
+Preuzmi=Luchdaich a-nuas

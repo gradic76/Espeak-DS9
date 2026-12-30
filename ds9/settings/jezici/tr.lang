@@ -1,5 +1,5 @@
 #culture=tr
-# eSpeak DS9 settings, Turkish. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Turkish. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Giriş dosyası:
 Otv&ori...=&Aç...
 &Jezik:=&Dil:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latince
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Varyant kaydedilmedi.
+Provjeravaj &nove inačice=Ye&ni sürümleri denetle
+Provjeri &nove inačice=Ye&ni sürümleri denetle
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9'un yeni bir sürümü çıktı: {0}. İndirmek için bu bildirimi seçin.
+Provjera nove inačice nije uspjela: {0}=Yeni sürüm denetimi başarısız oldu: {0}
+Imate najnoviju inačicu ({0}).=En güncel sürüm sizde ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9'un yeni bir sürümü çıktı: {0}. Sizdeki sürüm {1}. İndirme sayfası açılsın mı?
+Preuzmi=İndir

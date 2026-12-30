@@ -1,5 +1,5 @@
 #culture=ko
-# eSpeak DS9 settings, Korean. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Korean. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=입력 파일:
 Otv&ori...=열기(&O)...
 &Jezik:=언어(&L):
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=라틴어
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=변형이 저장되지 않았습니다.
+Provjeravaj &nove inačice=새 버전 확인(&N)
+Provjeri &nove inačice=새 버전 확인(&N)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9의 새 버전이 출시되었습니다: {0}. 이 알림을 선택하여 다운로드하세요.
+Provjera nove inačice nije uspjela: {0}=새 버전 확인에 실패했습니다: {0}
+Imate najnoviju inačicu ({0}).=최신 버전을 사용 중입니다 ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9의 새 버전이 출시되었습니다: {0}. 현재 버전은 {1}입니다. 다운로드 페이지를 여시겠습니까?
+Preuzmi=다운로드

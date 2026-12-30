@@ -1,5 +1,5 @@
 #culture=sv
-# eSpeak DS9 settings, Swedish. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Swedish. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Indatafil:
 Otv&ori...=&Öppna...
 &Jezik:=S&pråk:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latin
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Varianten sparades inte.
+Provjeravaj &nove inačice=Sök efter &nya versioner
+Provjeri &nove inačice=&Sök efter nya versioner
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=En ny version av eSpeak DS9 finns tillgänglig: {0}. Välj denna avisering för att ladda ner den.
+Provjera nove inačice nije uspjela: {0}=Sökningen efter en ny version misslyckades: {0}
+Imate najnoviju inačicu ({0}).=Du har den senaste versionen ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=En ny version av eSpeak DS9 finns tillgänglig: {0}. Du har {1}. Öppna nedladdningssidan?
+Preuzmi=Ladda ner

@@ -1,5 +1,5 @@
 #culture=hi
-# eSpeak DS9 settings, Hindi. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Hindi. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=इनपुट फ़ाइल:
 Otv&ori...=Open... (&O)
 &Jezik:=Language: (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=लैटिन
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=वेरिएंट सहेजा नहीं गया।
+Provjeravaj &nove inačice=नए संस्करणों की जाँच करें (&n)
+Provjeri &nove inačice=नए संस्करणों की जाँच करें (&n)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9 का एक नया संस्करण उपलब्ध है: {0}। इसे डाउनलोड करने के लिए इस सूचना को चुनें।
+Provjera nove inačice nije uspjela: {0}=नए संस्करण की जाँच विफल रही: {0}
+Imate najnoviju inačicu ({0}).=आपके पास नवीनतम संस्करण ({0}) है।
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9 का एक नया संस्करण उपलब्ध है: {0}। आपके पास {1} है। डाउनलोड पेज खोलें?
+Preuzmi=डाउनलोड

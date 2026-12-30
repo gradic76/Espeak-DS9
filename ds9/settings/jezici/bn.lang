@@ -1,5 +1,5 @@
 #culture=bn
-# eSpeak DS9 settings, Bengali. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Bengali. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=ইনপুট ফাইল:
 Otv&ori...=ওপেন... (&O)
 &Jezik:=ভাষা: (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=ল্যাটিন
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=ভেরিয়েন্টটি সংরক্ষণ করা হয়নি।
+Provjeravaj &nove inačice=নতুন সংস্করণ আছে কি না দেখুন (&N)
+Provjeri &nove inačice=নতুন সংস্করণ আছে কি না দেখুন (&N)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9-এর একটি নতুন সংস্করণ এসেছে: {0}। এটি ডাউনলোড করতে এই বিজ্ঞপ্তিটি নির্বাচন করুন।
+Provjera nove inačice nije uspjela: {0}=নতুন সংস্করণ খোঁজার প্রক্রিয়াটি ব্যর্থ হয়েছে: {0}
+Imate najnoviju inačicu ({0}).=আপনার কাছে সর্বশেষ সংস্করণটি আছে ({0})।
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9-এর একটি নতুন সংস্করণ এসেছে: {0}। আপনার কাছে আছে {1}। ডাউনলোড পৃষ্ঠাটি খুলবেন?
+Preuzmi=ডাউনলোড

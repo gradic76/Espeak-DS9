@@ -1,5 +1,5 @@
 #culture=el
-# eSpeak DS9 settings, Greek. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Greek. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Αρχείο εισόδου:
 Otv&ori...=&Άνοιγμα...
 &Jezik:=Γ&λώσσα:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Λατινικά
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Η παραλλαγή δεν αποθηκεύτηκε.
+Provjeravaj &nove inačice=Έλεγχος για &νέες εκδόσεις
+Provjeri &nove inačice=Έλεγχος για &νέες εκδόσεις
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Μια νέα έκδοση του eSpeak DS9 είναι διαθέσιμη: {0}. Επιλέξτε αυτή την ειδοποίηση για να τη λάβετε.
+Provjera nove inačice nije uspjela: {0}=Ο έλεγχος για νέα έκδοση απέτυχε: {0}
+Imate najnoviju inačicu ({0}).=Έχετε την τελευταία έκδοση ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Μια νέα έκδοση του eSpeak DS9 είναι διαθέσιμη: {0}. Έχετε την {1}. Άνοιγμα της σελίδας λήψης;
+Preuzmi=Λήψη

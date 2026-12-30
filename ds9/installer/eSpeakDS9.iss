@@ -201,7 +201,8 @@ Root: HKLM32; Subkey: "SOFTWARE\Classes\CLSID\{{FF1D7416-98A7-4599-888D-C7CEAF76
 Root: HKCU; Subkey: "Software\Nemoviz\eSpeak DS9"; ValueType: dword; ValueName: "NvdaApplySettings"; ValueData: "1"; Components: nvda\settings
 
 [Icons]
-Name: "{group}\{#AppInstall}"; Filename: "{app}\{#AppExe}"; WorkingDir: "{app}"; Components: sapi\settings
+; AppUserModelID: Windows shows the new version notification only for an ID a Start menu shortcut carries (Update.cs)
+Name: "{group}\{#AppInstall}"; Filename: "{app}\{#AppExe}"; WorkingDir: "{app}"; AppUserModelID: "Nemoviz.eSpeakDS9"; Components: sapi\settings
 Name: "{group}\{cm:HelpName}"; Filename: "{app}\help\help-{code:HelpTag}.html"
 Name: "{group}\{cm:UninstallProgram,{#AppInstall}}"; Filename: "{uninstallexe}"
 Name: "{autodesktop}\{#AppInstall}"; Filename: "{app}\{#AppExe}"; WorkingDir: "{app}"; Tasks: desktopicon

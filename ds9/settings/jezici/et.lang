@@ -1,5 +1,5 @@
 #culture=et
-# eSpeak DS9 settings, Estonian. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Estonian. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Sisendfail:
 Otv&ori...=&Ava...
 &Jezik:=&Keel:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Ladina
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Varianti ei salvestatud.
+Provjeravaj &nove inačice=K&ontrolli uusi versioone
+Provjeri &nove inačice=Kontrolli &uusi versioone
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9 uus versioon on väljas: {0}. Vali see teavitus, et see alla laadida.
+Provjera nove inačice nije uspjela: {0}=Uue versiooni kontrollimine ebaõnnestus: {0}
+Imate najnoviju inačicu ({0}).=Teil on uusim versioon ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9 uus versioon on väljas: {0}. Teil on {1}. Kas avada allalaadimisleht?
+Preuzmi=Laadi alla

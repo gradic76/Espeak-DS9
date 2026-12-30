@@ -1,5 +1,5 @@
 #culture=fi
-# eSpeak DS9 settings, Finnish. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Finnish. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Syötetiedosto:
 Otv&ori...=&Avaa...
 &Jezik:=K&ieli:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latina
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Muunnelmaa ei tallennettu.
+Provjeravaj &nove inačice=&Tarkista uudet versiot
+Provjeri &nove inačice=Tarkista &uudet versiot
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9 -ohjelmasta on julkaistu uusi versio: {0}. Valitse tämä ilmoitus ladataksesi sen.
+Provjera nove inačice nije uspjela: {0}=Uuden version tarkistus epäonnistui: {0}
+Imate najnoviju inačicu ({0}).=Käytössäsi on uusin versio ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9 -ohjelmasta on julkaistu uusi versio: {0}. Käytössäsi on {1}. Avataanko lataussivu?
+Preuzmi=Lataa

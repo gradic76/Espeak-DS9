@@ -1,5 +1,5 @@
 #culture=mk
-# eSpeak DS9 settings, Macedonian (Cyrillic script). Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Macedonian (Cyrillic script). Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Влезна датотека:
 Otv&ori...=&Отвори...
 &Jezik:=&Јазик:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Латински
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Варијантата не беше зачувана.
+Provjeravaj &nove inačice=Провери за &нови верзии
+Provjeri &nove inačice=Провери за &нови верзии
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Достапна е нова верзија на eSpeak DS9: {0}. Изберете го ова известување за да ја преземете.
+Provjera nove inačice nije uspjela: {0}=Проверката за нова верзија не успеа: {0}
+Imate najnoviju inačicu ({0}).=Ја имате најновата верзија ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Достапна е нова верзија на eSpeak DS9: {0}. Ја имате {1}. Да се отвори страницата за преземање?
+Preuzmi=Преземи

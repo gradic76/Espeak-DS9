@@ -1,5 +1,5 @@
 #culture=lv
-# eSpeak DS9 settings, Latvian. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Latvian. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Ievades datne:
 Otv&ori...=A&tvērt...
 &Jezik:=&Valoda:
@@ -94,7 +94,7 @@ Dah, formant {0}=Elpa, formants {0}
 Europa=Eiropa
 Azija=Āzija
 Afrika=Āfrika
-Amerika=Amerika
+Amerika=Amerikāņu
 Ostali jezici=Citas valodas
 aragonski=Aragoniešu
 bugarski=Bulgāru
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latīņu
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Variants netika saglabāts.
+Provjeravaj &nove inačice=Pārbaudīt, vai ir pieejamas &jaunas versijas
+Provjeri &nove inačice=Pārbaudīt, vai ir pieejamas &jaunas versijas
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Ir pieejama jauna eSpeak DS9 versija: {0}. Izvēlieties šo paziņojumu, lai to lejupielādētu.
+Provjera nove inačice nije uspjela: {0}=Jaunas versijas pārbaude neizdevās: {0}
+Imate najnoviju inačicu ({0}).=Jums ir jaunākā versija ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Ir pieejama jauna eSpeak DS9 versija: {0}. Jums ir {1}. Atvērt lejupielādes lapu?
+Preuzmi=Lejupielādēt

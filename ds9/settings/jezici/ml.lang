@@ -1,5 +1,5 @@
 #culture=ml
-# eSpeak DS9 settings, Malayalam. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Malayalam. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=ഇൻപുട്ട് ഫയൽ:
 Otv&ori...=തു&റക്കുക...
 &Jezik:=&ഭാഷ:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=ലാറ്റിൻ
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=ഈ വകഭേദം സേവ് ചെയ്തിട്ടില്ല.
+Provjeravaj &nove inačice=പുതിയ പതിപ്പുകൾക്കായി പരിശോധിക്കുക (&n)
+Provjeri &nove inačice=പുതിയ പതിപ്പുകൾക്കായി പരിശോധിക്കുക (&n)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9-ന്റെ ഒരു പുതിയ പതിപ്പ് ലഭ്യമാണ്: {0}. അത് ഡൗൺലോഡ് ചെയ്യാൻ ഈ അറിയിപ്പ് തിരഞ്ഞെടുക്കുക.
+Provjera nove inačice nije uspjela: {0}=പുതിയ പതിപ്പിനായുള്ള പരിശോധന പരാജയപ്പെട്ടു: {0}
+Imate najnoviju inačicu ({0}).=നിങ്ങളുടെ പക്കലുള്ളത് ഏറ്റവും പുതിയ പതിപ്പാണ് ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9-ന്റെ ഒരു പുതിയ പതിപ്പ് ലഭ്യമാണ്: {0}. നിങ്ങളുടെ പക്കലുള്ളത് {1}. ഡൗൺലോഡ് പേജ് തുറക്കണോ?
+Preuzmi=ഡൗൺലോഡ്

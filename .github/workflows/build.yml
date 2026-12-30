@@ -95,7 +95,7 @@ jobs:
           path: a86
 
       - name: Python syntax of the driver
-        run: python -m py_compile ds9/nvda/addon/installTasks.py ds9/nvda/addon/synthDrivers/espeakDS9/__init__.py ds9/nvda/addon/synthDrivers/espeakDS9/_espeak.py
+        run: python -m py_compile ds9/nvda/addon/installTasks.py ds9/nvda/addon/synthDrivers/espeakDS9/__init__.py ds9/nvda/addon/synthDrivers/espeakDS9/_espeak.py ds9/nvda/addon/synthDrivers/espeakDS9/_ds9settings.py ds9/nvda/addon/globalPlugins/espeakDS9Update.py
 
       - name: Pack
         run: python ds9/nvda/pack.py a64 a86 eSpeakDS9-2.0.0.nvda-addon

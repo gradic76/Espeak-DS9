@@ -4,12 +4,18 @@ Popis promjena od 2.0.0. Pri izdanju: broj inačice (installer, program, NVDA do
 
 ## Hrvatski
 
+Novo:
+- Provjera nove inačice. Glas jednom dnevno provjerava GitHub i javlja novu inačicu Windowsovom obaviješću (ne pomiče fokus); isključuje se kvačicom Provjeravaj nove inačice u programu za postavke, a ručno u izborniku Pomoć. NVDA dodatak jednom dnevno pri pokretanju NVDA-a nudi instalaciju nove inačice; isključuje se u postavkama NVDA-ove trgovine dodataka (automatske nadogradnje isključene).
+
 Ispravci:
 - Znak & više ne zvuči sa stranim naglaskom: izgovara se "end" s hrvatskim e, i pri tipkanju i u tekstu.
 - Krupna točka (•) i srodni znakovi za nabrajanje zovu se "krupna točka" (srpski "krupna tačka"), u JAWS-u i u NVDA-u. NVDA ih je prije zvao "predznak", a JAWS "točka za nabrajanje".
 - NVDA dodatak: znak & šalje se glasu ispravno zapisan (inače bi se tekst poput "&lt;" krivo izgovorio).
 
 ## English
+
+New:
+- New version check. Once a day the voice checks GitHub and announces a new version with a Windows notification (it does not move the focus); turned off with the check box Check for new versions in the settings program, run on request from the Help menu. The NVDA add-on offers to install a new version once a day when NVDA starts; turned off in NVDA's Add-on Store settings (automatic updates disabled).
 
 Corrections:
 - The & sign no longer sounds with a foreign accent in the Croatian voice ("end" with the Croatian e), both when typed and in text.

@@ -1,5 +1,5 @@
 #culture=kn
-# eSpeak DS9 settings, Kannada. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Kannada. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=ಇನ್‌ಪುಟ್ ಫೈಲ್:
 Otv&ori...=ತೆರೆಯಿರಿ... (&O)
 &Jezik:=ಭಾಷೆ: (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=ಲ್ಯಾಟಿನ್
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=ವೇರಿಯಂಟ್ ಅನ್ನು ಉಳಿಸಲಾಗಿಲ್ಲ.
+Provjeravaj &nove inačice=ಹೊಸ ಆವೃತ್ತಿಗಳಿಗಾಗಿ ಪರಿಶೀಲಿಸಿ (&N)
+Provjeri &nove inačice=ಹೊಸ ಆವೃತ್ತಿಗಳಿಗಾಗಿ ಪರಿಶೀಲಿಸಿ (&N)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9 ನ ಹೊಸ ಆವೃತ್ತಿ ಲಭ್ಯವಿದೆ: {0}. ಅದನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಈ ಅಧಿಸೂಚನೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.
+Provjera nove inačice nije uspjela: {0}=ಹೊಸ ಆವೃತ್ತಿಗಾಗಿ ಪರಿಶೀಲನೆ ವಿಫಲವಾಗಿದೆ: {0}
+Imate najnoviju inačicu ({0}).=ನೀವು ಇತ್ತೀಚಿನ ಆವೃತ್ತಿಯನ್ನು ಹೊಂದಿದ್ದೀರಿ ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9 ನ ಹೊಸ ಆವೃತ್ತಿ ಲಭ್ಯವಿದೆ: {0}. ನೀವು {1} ಅನ್ನು ಹೊಂದಿದ್ದೀರಿ. ಡೌನ್‌ಲೋಡ್ ಪುಟವನ್ನು ತೆರೆಯಬೇಕೆ?
+Preuzmi=ಡೌನ್‌ಲೋಡ್

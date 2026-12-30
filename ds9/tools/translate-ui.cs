@@ -161,10 +161,10 @@ class TranslateUi
     // Croatian keys of the controls seen together; the second of a toggled pair (Stop for Start) is left out.
     static readonly string[][] groups =
     {
-        new[] { "Po&moć", "&Primijeni", "&Jezici:", "&Varijanta:", "&Dodaj", "&Registrirani glasovi:", "&Ukloni", "&Brzina (posto):", "V&isina:", "&Glasnoća (posto):", "&Automatska promjena jezika" },
+        new[] { "Po&moć", "&Primijeni", "&Jezici:", "&Varijanta:", "&Dodaj", "&Registrirani glasovi:", "&Ukloni", "&Brzina (posto):", "V&isina:", "&Glasnoća (posto):", "&Automatska promjena jezika", "Provjeravaj &nove inačice" },
         new[] { "Po&moć", "&Primijeni", "&Datoteka", "&Jezik probe:", "&Uređaj za probu:", "&Tekst za probu:", "Čit&aj", "&Bypass (polazna varijanta)", "Pa&rametri:", "&Vrijednost:" },
         new[] { "Po&moć", "&Primijeni", "Otv&ori...", "&Jezik:", "&Varijanta:", "&Brzina (posto):", "V&isina:", "&Glasnoća (posto):", "Pokreni &test", "&Start..." },
-        new[] { "&Pomoć", "Š&to je novo", "&O programu", "&Izlaz" },
+        new[] { "&Pomoć", "Š&to je novo", "Provjeri &nove inačice", "&O programu", "&Izlaz" },
         new[] { "&Novo", "&Otvori...", "&Spremi", "Spremi &kao...", "Otvori &tekst za probu..." },
     };
 

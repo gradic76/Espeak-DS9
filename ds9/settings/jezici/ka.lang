@@ -1,5 +1,5 @@
 #culture=ka
-# eSpeak DS9 settings, Georgian. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Georgian. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=შეყვანის ფაილი:
 Otv&ori...=გ&ახსნა...
 &Jezik:=&ენა:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=ლათინური
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=ვარიანტი არ იქნა შენახული.
+Provjeravaj &nove inačice=ახა&ლი ვერსიების შემოწმება
+Provjeri &nove inačice=&ახალი ვერსიების შემოწმება
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9-ის ახალი ვერსია ხელმისაწვდომია: {0}. ჩამოსატვირთად აირჩიეთ ეს შეტყობინება.
+Provjera nove inačice nije uspjela: {0}=ახალი ვერსიის შემოწმება ვერ განხორციელდა: {0}
+Imate najnoviju inačicu ({0}).=თქვენ გაქვთ უახლესი ვერსია ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9-ის ახალი ვერსია ხელმისაწვდომია: {0}. თქვენ გაქვთ {1}. გსურთ ჩამოსატვირთი გვერდის გახსნა?
+Preuzmi=ჩამოტვირთვა

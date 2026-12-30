@@ -38,6 +38,11 @@ namespace EspeakDs9
                 L.Init();
                 try { return Converter.CommandLine(args); } catch (Exception e) { Console.Error.WriteLine(e.Message); return 2; }
             }
+            if (args.Length >= 1 && args[0] == "/updatecheck")   // started by the voice, at most once a day; "force": test
+            {
+                L.Init();
+                try { return Update.Background(args.Length > 1 && args[1] == "force"); } catch { return 2; }
+            }
             bool check = args.Length >= 1 && args[0] == "/uicheck";
             L.Init(check && args.Length > 1 ? args[1] : null);   // /uicheck de: the window in another language
             W2.InitControls();
@@ -77,14 +82,14 @@ namespace EspeakDs9
         const int ID_TABS = 100, ID_TREE_LABEL = 101, ID_TREE = 102, ID_VARIANT_LABEL = 103, ID_VARIANT = 104,
             ID_ADD = 105, ID_LIST_LABEL = 106, ID_LIST = 107, ID_REMOVE = 108,
             ID_RATE_LABEL = 109, ID_RATE = 110, ID_PITCH_LABEL = 111, ID_PITCH = 112, ID_VOLUME_LABEL = 113, ID_VOLUME = 114,
-            ID_SWITCH = 115, ID_APPLY = 116, ID_CANCEL = 117,
-            CMD_HELP = 500, CMD_WHATS_NEW = 501, CMD_ABOUT = 502, CMD_EXIT = 503;
+            ID_SWITCH = 115, ID_APPLY = 116, ID_CANCEL = 117, ID_UPDATECHECK = 118,
+            CMD_HELP = 500, CMD_WHATS_NEW = 501, CMD_ABOUT = 502, CMD_EXIT = 503, CMD_UPDATE = 504;
         static readonly int[] page1 = { ID_TREE_LABEL, ID_TREE, ID_VARIANT_LABEL, ID_VARIANT, ID_ADD, ID_LIST_LABEL, ID_LIST, ID_REMOVE,
-            ID_RATE_LABEL, ID_RATE, ID_PITCH_LABEL, ID_PITCH, ID_VOLUME_LABEL, ID_VOLUME, ID_SWITCH };
+            ID_RATE_LABEL, ID_RATE, ID_PITCH_LABEL, ID_PITCH, ID_VOLUME_LABEL, ID_VOLUME, ID_SWITCH, ID_UPDATECHECK };
 
         static readonly DlgProc proc = Proc;
         public static IntPtr Hwnd;
-        static IntPtr tabs, tree, variantBox, list, removeButton, rate, pitch, volume, switchBox;
+        static IntPtr tabs, tree, variantBox, list, removeButton, rate, pitch, volume, switchBox, updateBox;
         public static List<Language> Languages;
         static List<KeyValuePair<string, string>> variants;
         static readonly Dictionary<IntPtr, Language> itemLanguage = new Dictionary<IntPtr, Language>();
@@ -106,15 +111,16 @@ namespace EspeakDs9
             t.Add(TAB | W.CBS_DROPDOWNLIST | W.WS_VSCROLL, 0, 150, 32, 138, 150, ID_VARIANT, W.COMBOBOX, "");
             t.Add(TAB, 0, 150, 48, 60, 14, ID_ADD, W.BUTTON, L.T("&Dodaj"));
             t.Add(W.SS_LEFT, 0, 150, 68, 138, 9, ID_LIST_LABEL, W.STATIC, L.T("&Registrirani glasovi:"));
-            t.Add(TAB | W.WS_VSCROLL | 0x1 /* LBS_NOTIFY */ | 0x800000 /* WS_BORDER */, 0, 150, 78, 138, 60, ID_LIST, (ushort)0x83 /* LISTBOX */, "");
-            t.Add(TAB, 0, 150, 140, 60, 14, ID_REMOVE, W.BUTTON, L.T("&Ukloni"));
-            t.Add(W.SS_LEFT, 0, 150, 162, 138, 9, ID_RATE_LABEL, W.STATIC, L.T("&Brzina (posto):"));
-            t.Add(TAB, 0, 150, 172, 138, 14, ID_RATE, "msctls_trackbar32", "");
-            t.Add(W.SS_LEFT, 0, 150, 190, 138, 9, ID_PITCH_LABEL, W.STATIC, L.T("V&isina:"));
-            t.Add(TAB, 0, 150, 200, 138, 14, ID_PITCH, "msctls_trackbar32", "");
-            t.Add(W.SS_LEFT, 0, 150, 218, 138, 9, ID_VOLUME_LABEL, W.STATIC, L.T("&Glasnoća (posto):"));
-            t.Add(TAB, 0, 150, 228, 138, 14, ID_VOLUME, "msctls_trackbar32", "");
-            t.Add(TAB | W.BS_AUTOCHECKBOX, 0, 150, 246, 140, 10, ID_SWITCH, W.BUTTON, L.T("&Automatska promjena jezika"));
+            t.Add(TAB | W.WS_VSCROLL | 0x1 /* LBS_NOTIFY */ | 0x800000 /* WS_BORDER */, 0, 150, 78, 138, 50, ID_LIST, (ushort)0x83 /* LISTBOX */, "");
+            t.Add(TAB, 0, 150, 130, 60, 14, ID_REMOVE, W.BUTTON, L.T("&Ukloni"));
+            t.Add(W.SS_LEFT, 0, 150, 148, 138, 9, ID_RATE_LABEL, W.STATIC, L.T("&Brzina (posto):"));
+            t.Add(TAB, 0, 150, 158, 138, 14, ID_RATE, "msctls_trackbar32", "");
+            t.Add(W.SS_LEFT, 0, 150, 175, 138, 9, ID_PITCH_LABEL, W.STATIC, L.T("V&isina:"));
+            t.Add(TAB, 0, 150, 185, 138, 14, ID_PITCH, "msctls_trackbar32", "");
+            t.Add(W.SS_LEFT, 0, 150, 202, 138, 9, ID_VOLUME_LABEL, W.STATIC, L.T("&Glasnoća (posto):"));
+            t.Add(TAB, 0, 150, 212, 138, 14, ID_VOLUME, "msctls_trackbar32", "");
+            t.Add(TAB | W.BS_AUTOCHECKBOX, 0, 150, 230, 140, 10, ID_SWITCH, W.BUTTON, L.T("&Automatska promjena jezika"));
+            t.Add(TAB | W.BS_AUTOCHECKBOX, 0, 150, 244, 140, 10, ID_UPDATECHECK, W.BUTTON, L.T("Provjeravaj &nove inačice"));
             // tab 2
             Editor.AddControls(t);
             // tab 3
@@ -219,6 +225,7 @@ namespace EspeakDs9
                         else if (id == CMD_HELP) Info.Help(Hwnd);
                         else if (id == CMD_WHATS_NEW) Info.WhatsNew(Hwnd);
                         else if (id == CMD_ABOUT) Info.About(Hwnd);
+                        else if (id == CMD_UPDATE) Update.Manual(Hwnd);
                         else if (id == ID_APPLY) Apply();
                         else if (id == ID_ADD) Add();
                         else if (id == ID_REMOVE) Remove();
@@ -272,6 +279,7 @@ namespace EspeakDs9
             IntPtr bar = W2.CreateMenu(), m = W.CreatePopupMenu();
             W.AppendMenu(m, 0, (IntPtr)CMD_HELP, L.T("&Pomoć") + "	F1");
             W.AppendMenu(m, 0, (IntPtr)CMD_WHATS_NEW, L.T("Š&to je novo"));
+            W.AppendMenu(m, 0, (IntPtr)CMD_UPDATE, L.T("Provjeri &nove inačice"));
             W.AppendMenu(m, 0, (IntPtr)CMD_ABOUT, L.T("&O programu"));
             W.AppendMenu(m, 0x800 /* MF_SEPARATOR */, IntPtr.Zero, null);
             W.AppendMenu(m, 0, (IntPtr)CMD_EXIT, L.T("&Izlaz") + "	Alt+F4");
@@ -313,6 +321,7 @@ namespace EspeakDs9
             pitch = W.GetDlgItem(Hwnd, ID_PITCH);
             volume = W.GetDlgItem(Hwnd, ID_VOLUME);
             switchBox = W.GetDlgItem(Hwnd, ID_SWITCH);
+            updateBox = W.GetDlgItem(Hwnd, ID_UPDATECHECK);
 
             W2.AddTab(tabs, 0, L.T("Postavke"));
             W2.AddTab(tabs, 1, L.T("Uređivač varijanti"));
@@ -347,6 +356,7 @@ namespace EspeakDs9
             W2.TrackbarSetup(pitch, 0, 100, 1, 10, Snap(Voices.GetSetting("Pitch", 50), 0, 100, 1));
             W2.TrackbarSetup(volume, 0, 200, 2, 20, Snap(Voices.GetSetting("Volume", 100), 0, 200, 2));
             W.SendMessage(switchBox, W.BM_SETCHECK, (IntPtr)(Voices.GetSetting("LanguageSwitch", 0) != 0 ? 1 : 0), IntPtr.Zero);
+            W.SendMessage(updateBox, W.BM_SETCHECK, (IntPtr)(Voices.GetSetting("UpdateCheck", 1) != 0 ? 1 : 0), IntPtr.Zero);
 
             AddMenu();
             SetIcon();
@@ -441,6 +451,7 @@ namespace EspeakDs9
             Voices.SetSetting("Pitch", W2.TrackbarGet(pitch));
             Voices.SetSetting("Volume", W2.TrackbarGet(volume));
             Voices.SetSetting("LanguageSwitch", (int)W.SendMessage(switchBox, W.BM_GETCHECK, IntPtr.Zero, IntPtr.Zero) == 1 ? 1 : 0);
+            Voices.SetSetting("UpdateCheck", (int)W.SendMessage(updateBox, W.BM_GETCHECK, IntPtr.Zero, IntPtr.Zero) == 1 ? 1 : 0);
 
             var lines = new List<string>();
             foreach (VoiceEntry r in registered)

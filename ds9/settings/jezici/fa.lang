@@ -1,5 +1,5 @@
 #culture=fa
-# eSpeak DS9 settings, Persian (Farsi, as used in Iran; write in Persian script). Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Persian (Farsi, as used in Iran; write in Persian script). Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=فایل ورودی:
 Otv&ori...=باز کردن... (&O)
 &Jezik:=زبان: (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=لاتین
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=این گونه ذخیره نشد.
+Provjeravaj &nove inačice=بررسی برای نسخه‌های &جدید
+Provjeri &nove inačice=بررسی برای نسخه‌های &جدید
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=نسخه جدیدی از eSpeak DS9 منتشر شده است: {0}. برای دانلود آن، این اعلان را انتخاب کنید.
+Provjera nove inačice nije uspjela: {0}=بررسی برای نسخه جدید با شکست مواجه شد: {0}
+Imate najnoviju inačicu ({0}).=شما آخرین نسخه ({0}) را دارید.
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=نسخه جدیدی از eSpeak DS9 منتشر شده است: {0}. نسخه فعلی شما {1} است. صفحه دانلود باز شود؟
+Preuzmi=دانلود

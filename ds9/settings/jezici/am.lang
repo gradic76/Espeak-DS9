@@ -1,5 +1,5 @@
 #culture=am
-# eSpeak DS9 settings, Amharic. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Amharic. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=የግቤት ፋይል፡
 Otv&ori...=ክፈት... (&O)
 &Jezik:=ቋንቋ፡ (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=ላቲን
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=ልዩነቱ አልተቀመጠም።
+Provjeravaj &nove inačice=አዳዲስ ስሪቶችን ይፈልጉ (&N)
+Provjeri &nove inačice=አዳዲስ ስሪቶችን ይፈልጉ (&N)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=የeSpeak DS9 አዲስ ስሪት ወጥቷል፡ {0}። ለማውረድ ይህን ማሳወቂያ ይምረጡ።
+Provjera nove inačice nije uspjela: {0}=አዲስ ስሪት መኖሩን መፈተሽ አልተሳካም፡ {0}
+Imate najnoviju inačicu ({0}).=የቅርብ ጊዜውን ስሪት ({0}) እየተጠቀሙ ነው።
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=የeSpeak DS9 አዲስ ስሪት ወጥቷል፡ {0}። እርስዎ {1} እየተጠቀሙ ነው። የማውረጃ ገጹን ይክፈቱ?
+Preuzmi=ያውርዱ

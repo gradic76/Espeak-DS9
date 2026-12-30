@@ -1,5 +1,5 @@
 #culture=id
-# eSpeak DS9 settings, Indonesian. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Indonesian. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Berkas masukan:
 Otv&ori...=&Buka...
 &Jezik:=Ba&hasa:
@@ -86,7 +86,7 @@ Zvučnost (posto)=Penyuaraan (persen)
 Suglasnici, jačina (posto)=Konsonan, kekuatan (persen)
 Zvučni suglasnici, jačina (posto)=Konsonan bersuara, kekuatan (persen)
 Hrapavost=Kekasaran
-Treperenje=Flutter
+Treperenje=Getar
 Jeka, kašnjenje (ms)=Gema, tunda (ms)
 Jeka, jačina (posto)=Gema, kekuatan (persen)
 Dah, formant {0}=Napas, formant {0}
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latin
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Varian tidak disimpan.
+Provjeravaj &nove inačice=Pe&riksa versi baru
+Provjeri &nove inačice=&Periksa versi baru
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Versi baru eSpeak DS9 telah dirilis: {0}. Pilih notifikasi ini untuk mengunduhnya.
+Provjera nove inačice nije uspjela: {0}=Pemeriksaan versi baru gagal: {0}
+Imate najnoviju inačicu ({0}).=Anda memiliki versi terbaru ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Versi baru eSpeak DS9 telah dirilis: {0}. Anda memiliki {1}. Buka halaman unduhan?
+Preuzmi=Unduh

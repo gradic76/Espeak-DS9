@@ -1,5 +1,5 @@
 #culture=lt
-# eSpeak DS9 settings, Lithuanian. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Lithuanian. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Įvesties failas:
 Otv&ori...=&Atverti...
 &Jezik:=&Kalba:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Lotynų
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Variantas nebuvo įrašytas.
+Provjeravaj &nove inačice=Tikrinti, ar yra &naujų versijų
+Provjeri &nove inačice=Tikrinti, ar yra &naujų versijų
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Išleista nauja eSpeak DS9 versija: {0}. Pasirinkite šį pranešimą, kad ją atsisiųstumėte.
+Provjera nove inačice nije uspjela: {0}=Nepavyko patikrinti, ar yra nauja versija: {0}
+Imate najnoviju inačicu ({0}).=Jūs turite naujausią versiją ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Išleista nauja eSpeak DS9 versija: {0}. Jūs turite {1}. Atverti atsisiuntimo puslapį?
+Preuzmi=Atsisiųsti

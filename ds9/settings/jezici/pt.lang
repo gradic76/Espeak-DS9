@@ -1,5 +1,5 @@
 #culture=pt,pt-BR
-# eSpeak DS9 settings, Portuguese (Brazil). Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Portuguese (Brazil). Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Arquivo de entrada:
 Otv&ori...=A&brir...
 &Jezik:=I&dioma:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latim
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=A variante não foi salva.
+Provjeravaj &nove inačice=Verificar &novas versões
+Provjeri &nove inačice=Verificar &novas versões
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Uma nova versão do eSpeak DS9 está disponível: {0}. Escolha esta notificação para baixá-la.
+Provjera nove inačice nije uspjela: {0}=A verificação de uma nova versão falhou: {0}
+Imate najnoviju inačicu ({0}).=Você possui a versão mais recente ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Uma nova versão do eSpeak DS9 está disponível: {0}. Você possui a {1}. Abrir a página de download?
+Preuzmi=Download

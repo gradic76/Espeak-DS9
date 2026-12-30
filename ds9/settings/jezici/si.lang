@@ -1,5 +1,5 @@
 #culture=si
-# eSpeak DS9 settings, Sinhala. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Sinhala. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=ආදාන ගොනුව:
 Otv&ori...=විවෘත කරන්න... (&O)
 &Jezik:=භාෂාව: (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=ලතින්
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=ප්‍රභේදය සුරැකුවේ නැත.
+Provjeravaj &nove inačice=නව සංස්කරණ පරීක්ෂා කරන්න (&n)
+Provjeri &nove inačice=නව සංස්කරණ පරීක්ෂා කරන්න (&n)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9 හි නව සංස්කරණයක් නිකුත් වී ඇත: {0}. එය බාගත කිරීමට මෙම දැනුම්දීම තෝරන්න.
+Provjera nove inačice nije uspjela: {0}=නව සංස්කරණයක් සඳහා කළ පරීක්ෂාව අසාර්ථක විය: {0}
+Imate najnoviju inačicu ({0}).=ඔබ සතුව ඇත්තේ නවතම සංස්කරණයයි ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9 හි නව සංස්කරණයක් නිකුත් වී ඇත: {0}. ඔබ සතුව ඇත්තේ {1}. බාගත කිරීමේ පිටුව විවෘත කරන්නද?
+Preuzmi=බාගන්න

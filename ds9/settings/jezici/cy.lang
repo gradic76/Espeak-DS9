@@ -1,5 +1,5 @@
 #culture=cy
-# eSpeak DS9 settings, Welsh. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Welsh. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Ffeil mewnbwn:
 Otv&ori...=Ag&or...
 &Jezik:=&Iaith:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Lladin
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Ni arbedwyd yr amrywiad.
+Provjeravaj &nove inačice=G&wirio am fersiynau newydd
+Provjeri &nove inačice=Gwirio am fersiynau &newydd
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Mae fersiwn newydd o eSpeak DS9 ar gael: {0}. Dewiswch y hysbysiad hwn i'w lawrlwytho.
+Provjera nove inačice nije uspjela: {0}=Methodd y gwiriad am fersiwn newydd: {0}
+Imate najnoviju inačicu ({0}).=Mae gennych y fersiwn ddiweddaraf ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Mae fersiwn newydd o eSpeak DS9 ar gael: {0}. Mae gennych {1}. Agor y dudalen lawrlwytho?
+Preuzmi=Lawrlwytho

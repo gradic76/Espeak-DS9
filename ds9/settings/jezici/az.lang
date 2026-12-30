@@ -1,5 +1,5 @@
 #culture=az
-# eSpeak DS9 settings, Azerbaijani (Latin script). Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Azerbaijani (Latin script). Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Giriş dosyası:
 Otv&ori...=&Aç...
 &Jezik:=&Dil:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latın dili
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Variant yadda saxlanılmadı.
+Provjeravaj &nove inačice=Y&eni versiyaları yoxla
+Provjeri &nove inačice=&Yeni versiyaları yoxla
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9-un yeni versiyası çıxıb: {0}. Yükləmək üçün bu bildirişi seçin.
+Provjera nove inačice nije uspjela: {0}=Yeni versiyanın yoxlanılması uğursuz oldu: {0}
+Imate najnoviju inačicu ({0}).=Sizdə ən son versiya var ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9-un yeni versiyası çıxıb: {0}. Sizdə {1} var. Yükləmə səhifəsi açılsın?
+Preuzmi=Yüklə

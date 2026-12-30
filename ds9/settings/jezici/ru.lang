@@ -1,5 +1,5 @@
 #culture=ru
-# eSpeak DS9 settings, Russian. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Russian. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Входной файл:
 Otv&ori...=&Открыть...
 &Jezik:=&Язык:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Латинский
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Вариант не был сохранен.
+Provjeravaj &nove inačice=Проверить наличие &новых версий
+Provjeri &nove inačice=Проверить наличие &новых версий
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Вышла новая версия eSpeak DS9: {0}. Выберите это уведомление, чтобы загрузить её.
+Provjera nove inačice nije uspjela: {0}=Не удалось проверить наличие новой версии: {0}
+Imate najnoviju inačicu ({0}).=У вас установлена последняя версия ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Вышла новая версия eSpeak DS9: {0}. У вас установлена {1}. Открыть страницу загрузки?
+Preuzmi=Загрузить

@@ -1,5 +1,5 @@
 #culture=af
-# eSpeak DS9 settings, Afrikaans. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Afrikaans. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Invoerlêer:
 Otv&ori...=&Open...
 &Jezik:=&Taal:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Latyn
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=Die variant is nie gestoor nie.
+Provjeravaj &nove inačice=&Kontroleer vir nuwe weergawes
+Provjeri &nove inačice=Kontroleer vir &nuwe weergawes
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.='n Nuwe weergawe van eSpeak DS9 is beskikbaar: {0}. Kies hierdie kennisgewing om dit af te laai.
+Provjera nove inačice nije uspjela: {0}=Die kontrole vir 'n nuwe weergawe het misluk: {0}
+Imate najnoviju inačicu ({0}).=Jy het die nuutste weergawe ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?='n Nuwe weergawe van eSpeak DS9 is beskikbaar: {0}. Jy het {1}. Maak die aflaaibladsy oop?
+Preuzmi=Laai af

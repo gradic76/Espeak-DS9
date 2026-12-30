@@ -1,5 +1,5 @@
 #culture=zh-Hans,zh-CN,zh-SG
-# eSpeak DS9 settings, Chinese (Simplified). Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Chinese (Simplified). Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=输入文件：
 Otv&ori...=打开(&O)...
 &Jezik:=语言(&L)：
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=拉丁语
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=该变体未保存。
+Provjeravaj &nove inačice=检查新版本(&N)
+Provjeri &nove inačice=检查新版本(&N)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9 有新版本可用：{0}。选择此通知以进行下载。
+Provjera nove inačice nije uspjela: {0}=检查新版本失败：{0}
+Imate najnoviju inačicu ({0}).=您当前使用的是最新版本 ({0})。
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9 有新版本可用：{0}。您当前使用的是 {1}。是否打开下载页面？
+Preuzmi=下载

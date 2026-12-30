@@ -1,5 +1,5 @@
 #culture=ca
-# eSpeak DS9 settings, Catalan. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Catalan. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=Fitxer d'entrada:
 Otv&ori...=&Obrir...
 &Jezik:=&Llengua:
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=Llatí
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=La variant no s'ha desat.
+Provjeravaj &nove inačice=C&omprova si hi ha versions noves
+Provjeri &nove inačice=Comprova si hi ha &versions noves
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=Hi ha una versió nova d'eSpeak DS9 disponible: {0}. Trieu aquesta notificació per descarregar-la.
+Provjera nove inačice nije uspjela: {0}=La comprovació d'una versió nova ha fallat: {0}
+Imate najnoviju inačicu ({0}).=Teniu la versió més recent ({0}).
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Hi ha una versió nova d'eSpeak DS9 disponible: {0}. Teniu la {1}. Voleu obrir la pàgina de descàrrega?
+Preuzmi=Descarrega

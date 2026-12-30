@@ -1,5 +1,5 @@
 #culture=or
-# eSpeak DS9 settings, Odia. Machine translation (Gemini) from English, 2026-12-29, not reviewed.
+# eSpeak DS9 settings, Odia. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
 Ulazna datoteka:=ଇନପୁଟ ଫାଇଲ:
 Otv&ori...=ଓପନ... (&O)
 &Jezik:=ଭାଷା: (&L)
@@ -181,3 +181,10 @@ lojban=Lojban
 latinski=ଲାଟିନ
 lingua franca nova=Lingua Franca Nova
 Varijanta nije spremljena.=ଏହି ଭାରିଆଣ୍ଟ ସେଭ୍ ହୋଇନାହିଁ।
+Provjeravaj &nove inačice=ନୂତନ ସଂସ୍କରଣ ପାଇଁ ଯାଞ୍ଚ କରନ୍ତୁ (&n)
+Provjeri &nove inačice=ନୂତନ ସଂସ୍କରଣ ପାଇଁ ଯାଞ୍ଚ କରନ୍ତୁ (&n)
+Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanje.=eSpeak DS9 ର ଏକ ନୂତନ ସଂସ୍କରଣ ଉପଲବ୍ଧ ଅଛି: {0}। ଏହାକୁ ଡାଉନଲୋଡ୍ କରିବା ପାଇଁ ଏହି ବିଜ୍ଞପ୍ତିକୁ ବାଛନ୍ତୁ।
+Provjera nove inačice nije uspjela: {0}=ନୂତନ ସଂସ୍କରଣ ପାଇଁ ଯାଞ୍ଚ ବିଫଳ ହୋଇଛି: {0}
+Imate najnoviju inačicu ({0}).=ଆପଣଙ୍କ ପାଖରେ ସର୍ବଶେଷ ସଂସ୍କରଣ ({0}) ଅଛି।
+Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9 ର ଏକ ନୂତନ ସଂସ୍କରଣ ଉପଲବ୍ଧ ଅଛି: {0}। ଆପଣଙ୍କ ପାଖରେ {1} ଅଛି। ଡାଉନଲୋଡ୍ ପୃଷ୍ଠା ଖୋଲିବେ କି?
+Preuzmi=Download

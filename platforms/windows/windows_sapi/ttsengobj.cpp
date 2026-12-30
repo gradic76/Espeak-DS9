@@ -344,6 +344,73 @@ static void Ds9ReadSettings(void)
 	RegCloseKey(key);
 }
 
+// DS9: check for a new version, at most once a day (author, 2026-12-30). The voice is a DLL inside
+// other programs (screen readers, the logon screen), so it does not go to the network or show anything
+// itself: it only starts the settings program "/updatecheck" in the background, which asks GitHub and
+// shows a Windows notification (no focus change). Not as SYSTEM or in session 0. HKCU values:
+//   UpdateCheck     DWORD, 0 = off (default 1; the settings program has a check box for it)
+//   UpdateCheckDay  DWORD yyyymmdd of the last start, so that 32-bit and 64-bit voices share it
+static bool Ds9IsSystem(void)
+{
+	HANDLE token;
+	BYTE buf[256];
+	DWORD len = 0;
+	bool system = false;
+	if(!OpenProcessToken(GetCurrentProcess(), TOKEN_QUERY, &token))
+		return(true);
+	if(GetTokenInformation(token, TokenUser, buf, sizeof(buf), &len))
+		system = (IsWellKnownSid(((TOKEN_USER *)buf)->User.Sid, WinLocalSystemSid) != FALSE);
+	CloseHandle(token);
+	return(system);
+}
+
+static void Ds9MaybeCheckUpdate(const wchar_t *program_dir)
+{
+	static int done = 0;
+	HKEY key;
+	DWORD session = 0;
+	SYSTEMTIME now;
+	DWORD today;
+	wchar_t exe[MAX_PATH];
+	wchar_t cmd[MAX_PATH + 32];
+	STARTUPINFOW si;
+	PROCESS_INFORMATION pi;
+
+	if(done || (program_dir == NULL) || (program_dir[0] == 0))
+		return;
+	done = 1;   // once per process
+	if(ProcessIdToSessionId(GetCurrentProcessId(), &session) && (session == 0))
+		return;
+	if(Ds9IsSystem())
+		return;
+	if(RegCreateKeyExW(HKEY_CURRENT_USER, L"Software\\Nemoviz\\eSpeak DS9", 0, NULL, 0, KEY_READ | KEY_WRITE, NULL, &key, NULL) != ERROR_SUCCESS)
+		return;
+	GetLocalTime(&now);
+	today = now.wYear * 10000 + now.wMonth * 100 + now.wDay;
+	if((Ds9RegValue(key, "UpdateCheck", 1, 0, 1) == 0) || ((DWORD)Ds9RegValue(key, "UpdateCheckDay", 0, 0, 99991231) == today))
+	{
+		RegCloseKey(key);
+		return;
+	}
+	RegSetValueExA(key, "UpdateCheckDay", 0, REG_DWORD, (const BYTE *)&today, sizeof(today));
+	RegCloseKey(key);
+
+	if(_snwprintf(exe, MAX_PATH, L"%s\\eSpeakDS9Settings.exe", program_dir) < 0)
+		return;
+	exe[MAX_PATH - 1] = 0;
+	if(GetFileAttributesW(exe) == INVALID_FILE_ATTRIBUTES)
+		return;   // the settings program was not installed
+	_snwprintf(cmd, MAX_PATH + 32, L"\"%s\" /updatecheck", exe);
+	cmd[MAX_PATH + 31] = 0;
+	memset(&si, 0, sizeof(si));
+	si.cb = sizeof(si);
+	if(CreateProcessW(exe, cmd, NULL, NULL, FALSE, DETACHED_PROCESS, NULL, program_dir, &si, &pi))
+	{
+		CloseHandle(pi.hThread);
+		CloseHandle(pi.hProcess);
+	}
+}
+
 static int ConvertRate(int new_rate)
 {//=================================
 
@@ -478,6 +545,7 @@ STDMETHODIMP CTTSEngObj::SetObjectToken(ISpObjectToken * pToken)
 			len = wcslen(path)+1;
 			path_install = (char *)malloc(len);
 			WcharToChar(path_install,path,len);
+			Ds9MaybeCheckUpdate(path);   // DS9: new version notice, at most once a day
 		}
 	}
 
