@@ -1,0 +1,13 @@
+# NVDA: bullets reach the voice as the bullet sign; & typed, escaped for SSML
+! Start-Process C:\nvda\nvda.exe -ArgumentList '-q' -Wait; Start-Sleep 3; $i='C:\nvcfg\nvda.ini'; $t=[IO.File]::ReadAllText($i); $t=$t -replace 'synth = silence','synth = espeakDS9' -replace 'symbolDictionaries = [^\r\n]*','symbolDictionaries = ds9,' -replace 'speakTypedCharacters = \w+','speakTypedCharacters = 1' -replace '(\r?\n)(\t\[\[espeak\]\])',"`$1`t[[espeakDS9]]`r`n`t`tvoice = hr`r`n`$2"; if ($t -notmatch 'unicodeNormalization') { $t = $t -replace '(symbolDictionaries = ds9,)',"`$1`r`n`tunicodeNormalization = DISABLED" }; [IO.File]::WriteAllText($i,$t); Start-Process C:\nvda\nvda.exe -ArgumentList '-c','C:\nvcfg','-f','C:\ncc\out\nvda2.log','-l','12'; Start-Sleep 15; 'restarted'
+! Set-Clipboard -Value ("a " + [char]0x2022 + " b " + [char]0x2219 + " c " + [char]0xF0B7 + " d`r`nAT&lt;T")
+^{TAB} @1500
+%t
+^a
+^v @1000
+^{HOME}
+{DOWN}
+{UP}
+{END}
+&
+! Select-String -Path C:\ncc\out\nvda2.log -Pattern 'eSpeak DS9 receives' | Select-Object -Last 6 | ForEach-Object { $_.Line }

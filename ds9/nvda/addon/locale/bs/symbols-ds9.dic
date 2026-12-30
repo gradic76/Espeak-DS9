@@ -98,3 +98,7 @@ symbols:
 ₿	₿	none
 ₴	₴	none
 ₣	₣	none
+# Bullets: to the voice as •, which it calls "krupna točka" (NVDA hr said "predznak"); author, 2026-12-30
+•	•	some
+∙	•	some
+	•	some
