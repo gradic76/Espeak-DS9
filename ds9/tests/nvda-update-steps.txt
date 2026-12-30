@@ -1,0 +1,7 @@
+# NVDA add-on new version check: the installed copy says 1.9.0, GitHub has 2.0.0
+! Start-Sleep -Seconds 45; 'waited'
+# NVDA's own add-on update notice (store add-ons of the user's copy) comes first: close it
+~{ESCAPE} @2000
+! Start-Sleep -Seconds 30; [Fg]::FocusText()
+~{ENTER} @20000
+! [Fg]::FocusText()

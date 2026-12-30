@@ -1,11 +1,12 @@
 # eSpeak DS9 for NVDA: new version check (author, 2026-12-30).
 # NVDA's own notice of add-on updates covers only add-ons from its Add-on Store, so this add-on asks
-# GitHub itself: once a day, some seconds after NVDA starts, in the background. When a newer release
+# GitHub itself: once a day, a minute after NVDA starts, in the background. When a newer release
 # exists it asks "eSpeak DS9 has a new version ... Install it?"; Yes downloads the add-on and hands it to
 # NVDA's own installation (NVDA's confirmation, then its offer to restart NVDA).
 # Off when NVDA's add-on store setting "Automatic updates" is "Disabled", and on secure screens.
 import json
 import os
+import ssl
 import tempfile
 import threading
 import time
@@ -68,9 +69,20 @@ def _enabled():
 		return True
 
 
+def _open(req, timeout):
+	"""HTTPS with the certificates NVDA carries (certifi, as its Add-on Store): Python's own view of the
+	Windows certificate store may lack the root GitHub uses (measured in Windows Sandbox, 2026-12-30)."""
+	try:
+		import certifi
+
+		return urllib.request.urlopen(req, timeout=timeout, context=ssl.create_default_context(cafile=certifi.where()))
+	except ImportError:
+		return urllib.request.urlopen(req, timeout=timeout)
+
+
 def _latest():
 	req = urllib.request.Request(_API, headers={"User-Agent": "eSpeakDS9-NVDA", "Accept": "application/vnd.github+json"})
-	with urllib.request.urlopen(req, timeout=15) as r:
+	with _open(req, 15) as r:
 		data = json.loads(r.read().decode("utf-8"))
 	url = None
 	for a in data.get("assets", []):
@@ -83,7 +95,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 	def __init__(self):
 		super().__init__()
 		if _enabled():
-			self._timer = threading.Timer(20, self._check)
+			self._timer = threading.Timer(60, self._check)   # after NVDA's own add-on update notice (about 30 s)
 			self._timer.daemon = True
 			self._timer.start()
 
@@ -117,7 +129,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		try:
 			path = os.path.join(tempfile.gettempdir(), _ASSET)
 			req = urllib.request.Request(url, headers={"User-Agent": "eSpeakDS9-NVDA"})
-			with urllib.request.urlopen(req, timeout=60) as r, open(path, "wb") as f:
+			with _open(req, 60) as r, open(path, "wb") as f:
 				f.write(r.read())
 			wx.CallAfter(self._install, path)
 		except Exception:
