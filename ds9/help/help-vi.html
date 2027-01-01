@@ -9,69 +9,87 @@
 <h1>Espeak DS9 bởi Nemoguća vizija: trợ giúp</h1>
 <p>Chào mừng bạn đến với Espeak DS9 bởi Nemoguća vizija!</p>
 
-<h2>Một vài lời trước khi bắt đầu</h2>
+<h2>Một vài lời trước khi chúng ta bắt đầu</h2>
 <p>Espeak DS9 dựa trên bộ tổng hợp giọng nói Espeak, được Jonathan Duddington phát triển vào năm 2007 từ dự án cũ hơn của ông là Speak. Ở dạng đó, nó được phát triển cho đến năm 2015 và phiên bản 1.48.15.</p>
-<p>Song song đó, Reece H. Dunn đã bắt đầu dự án riêng của mình trên GitHub và vào năm 2016 đã phát hành phiên bản 1.49.0 dưới tên Espeak NG (thế hệ tiếp theo).</p>
+<p>Song song đó, Reece H. Dunn đã bắt đầu dự án riêng của mình trên GitHub và vào năm 2016 đã phát hành phiên bản 1.49.0 dưới tên gọi Espeak NG (thế hệ tiếp theo).</p>
 <p>Espeak NG đã được phát triển cho đến gần đây như một dự án quốc tế với nhiều tác giả, và phiên bản cuối cùng, 1.52.0, được phát hành vào tháng 12 năm 2024. Tuy nhiên, nó đã không còn hỗ trợ Speech API cho MS Windows từ lâu.</p>
-<p>Đây là lúc chúng tôi tham gia, với một biến thể mới của Espeak mà chúng tôi đã đặt tên là Espeak DS9. Người hâm mộ Star Trek sẽ hiểu tài liệu tham khảo này; những người khác có thể thoải mái hỏi.</p>
-<p>Xin gửi lời cảm ơn chân thành đến Jonathan Duddington, dù ông ấy đang ở đâu, vì sự phát triển ban đầu và những phiên bản đầu tiên, và cảm ơn cộng đồng NG vì đã tiếp tục duy trì nó. Chúng tôi dựa trên phiên bản của Jonathan vì NG không thực sự cải thiện nhiều, đặc biệt là đối với MS Windows. Vì vậy, chúng tôi đã bắt tay vào làm việc, và đây là Espeak DS9 v2.0.0 mới, hỗ trợ SAPI 5 và cũng là một add-on cho NVDA.</p>
+<p>Đây là lúc chúng tôi tham gia, với một biến thể mới của Espeak mà chúng tôi đặt tên là Espeak DS9. Những người hâm mộ Star Trek sẽ hiểu tài liệu tham khảo này; những người khác có thể hỏi nếu muốn.</p>
+<p>Xin gửi lời cảm ơn chân thành đến Jonathan Duddington, dù ông đang ở đâu, vì sự phát triển ban đầu và những phiên bản đầu tiên, và cảm ơn cộng đồng NG vì đã tiếp tục duy trì nó. Chúng tôi dựa trên phiên bản của Jonathan vì NG không thực sự cải thiện nhiều, đặc biệt là đối với MS Windows. Vì vậy, chúng tôi đã bắt tay vào làm việc, và đây là Espeak DS9 v2.0.0 mới, hỗ trợ SAPI 5 và cũng là một tiện ích bổ sung cho NVDA.</p>
 
 <h2>Yêu cầu hệ thống</h2>
 <ul>
 <li>Windows 10 hoặc 11, 64-bit</li>
 <li>JAWS for Windows (đã thử nghiệm với phiên bản 2025)</li>
 <li>NVDA 2024.4 hoặc mới hơn</li>
-<li>khoảng 20 MB dung lượng ổ đĩa</li>
+<li>khoảng 20 MB dung lượng đĩa</li>
 <li>quyền quản trị viên để cài đặt</li>
 </ul>
 
 <h2>Cài đặt</h2>
-<p>Việc cài đặt diễn ra như bình thường; bạn không cần phải là một nhà vật lý hạt nhân để hoàn thành nó, nhưng một vài chi tiết cần được chú ý. Trong bước chọn thành phần, bạn được cung cấp:</p>
+<p>Việc cài đặt diễn ra theo cách thông thường; bạn không cần phải là một nhà vật lý hạt nhân để hoàn thành nó, nhưng một vài chi tiết cần được chú ý. Trong bước chọn thành phần, bạn được cung cấp:</p>
 <ul>
-<li>SAPI 5: Espeak DS9 dưới dạng giọng nói Microsoft Speech API 5,</li>
-<li>Cài đặt DS9: chương trình cài đặt cho giọng nói SAPI 5; nó không thể được cài đặt độc lập,</li>
-<li>Add-on NVDA: add-on cho NVDA, độc lập với SAPI 5.</li>
+<li>SAPI 5: Espeak DS9 như một giọng nói Microsoft Speech API 5,</li>
+<li>Cài đặt: chương trình cài đặt cho giọng nói SAPI 5; nó không thể được cài đặt độc lập,</li>
+<li>Tiện ích bổ sung NVDA: tiện ích bổ sung cho NVDA, độc lập với SAPI 5.</li>
 </ul>
 <p>Khi bạn đã chọn các thành phần mình muốn, chỉ cần nhấn Tiếp theo và Hoàn tất là Espeak DS9 đã có trên máy tính của bạn.</p>
-<p>Nếu bạn đang nâng cấp một bản cài đặt hiện có, hãy chuyển trình đọc màn hình của bạn sang giọng nói khác trước khi bắt đầu thiết lập. Nếu không, Espeak DS9 đang được sử dụng và trình thiết lập sẽ yêu cầu bạn khởi động lại máy tính.</p>
+<p>Nếu bạn đang nâng cấp một bản cài đặt hiện có, hãy chuyển trình đọc màn hình của bạn sang giọng nói khác trước khi bắt đầu thiết lập. Nếu không, Espeak DS9 đang được sử dụng và quá trình thiết lập sẽ yêu cầu bạn khởi động lại máy tính.</p>
 
 <h2>Khởi động lần đầu</h2>
 <p>Khởi động Espeak DS9 từ menu Bắt đầu, hoặc từ màn hình nền nếu bạn đã chọn biểu tượng. Một cửa sổ mở ra với ba tab: Cài đặt, Trình chỉnh sửa biến thể và Bộ chuyển đổi.</p>
 
 <h3>Cài đặt</h3>
-<p>Tại đây bạn chọn ngôn ngữ và biến thể giọng nói. Trong chế độ xem cây của các ngôn ngữ, các ngôn ngữ được nhóm theo châu lục để dễ tìm hơn. Khi bạn đã tìm thấy ngôn ngữ mình muốn, hãy chọn biến thể giọng nói trong danh sách thả xuống.</p>
+<p>Tại đây bạn chọn ngôn ngữ và các biến thể giọng nói. Trong chế độ xem cây của các ngôn ngữ, các ngôn ngữ được nhóm theo châu lục để dễ tìm kiếm hơn. Khi bạn đã tìm thấy ngôn ngữ mình muốn, hãy chọn biến thể giọng nói trong danh sách thả xuống. Khi bạn di chuyển qua danh sách các biến thể, chương trình sẽ đọc một câu mẫu với biến thể đã chọn.</p>
 <p>Bước tiếp theo là nút Thêm. Nếu bạn muốn thêm ngôn ngữ, hoặc cùng một ngôn ngữ với nhiều biến thể, hãy lặp lại việc chọn và Thêm. Các giọng nói và biến thể bạn đã chọn sẽ xuất hiện trong một danh sách riêng trong cửa sổ, nơi bạn cũng có thể chọn và gỡ bỏ chúng.</p>
-<p>Ngoài các ngôn ngữ, bạn có thể đặt tốc độ, cao độ và âm lượng ban đầu mà Espeak DS9 được đăng ký trong hệ thống. Bạn cũng có thể chọn liệu các từ nước ngoài, hoặc toàn bộ các phần văn bản bằng ngôn ngữ khác, có được đọc bằng ngôn ngữ của chính chúng hay không.</p>
-<p>Mỗi ngày một lần, khi trình đọc màn hình khởi động giọng nói, Espeak DS9 sẽ kiểm tra trên internet xem có phiên bản mới hay không. Nếu có, nó sẽ thông báo cho bạn bằng một thông báo Windows không làm mất tiêu điểm; chọn thông báo đó sẽ mở trang tải xuống. Hộp kiểm Kiểm tra các phiên bản mới trên tab Cài đặt sẽ tắt tính năng kiểm tra, và Trợ giúp, Kiểm tra các phiên bản mới sẽ chạy nó theo yêu cầu.</p>
+<p>Ngoài các ngôn ngữ, bạn có thể thiết lập tốc độ, cao độ và âm lượng ban đầu mà Espeak DS9 được đăng ký trong hệ thống. Bạn cũng có thể chọn xem các từ nước ngoài, hoặc toàn bộ các phần văn bản bằng ngôn ngữ khác, có được đọc bằng ngôn ngữ của chính chúng hay không.</p>
+<p>Mỗi ngày một lần, khi trình đọc màn hình khởi động giọng nói, Espeak DS9 sẽ kiểm tra trên internet xem có phiên bản mới hay không. Nếu có, nó sẽ thông báo cho bạn bằng một thông báo Windows không làm mất tiêu điểm; chọn thông báo đó sẽ mở trang tải xuống. Hộp kiểm Kiểm tra các phiên bản mới trên tab Cài đặt sẽ tắt tính năng kiểm tra này, và Trợ giúp, Kiểm tra các phiên bản mới sẽ chạy nó theo yêu cầu.</p>
 <p>Khi mọi thứ đã được thiết lập theo ý muốn, hãy xác nhận bằng OK và các giọng nói đã sẵn sàng cho bất kỳ chương trình nào hỗ trợ SAPI 5. Các giọng nói được đăng ký khi bạn nhấn OK hoặc Áp dụng. Windows có thể yêu cầu bạn cấp quyền quản trị viên, tùy thuộc vào cách thiết lập của nó.</p>
 
 <h3>Trình chỉnh sửa biến thể</h3>
-<p>Trên tab này, bạn có thể tạo và chỉnh sửa các biến thể giọng nói của riêng mình. Bạn có thể mở một trong các biến thể hiện có và điều chỉnh nó, hoặc tự xây dựng từ đầu.</p>
-<p>Bạn sẽ tìm thấy danh sách 45 tham số, mỗi tham số được đặt bằng điều khiển xoay của nó. Khi bạn thay đổi giá trị, bạn sẽ tự động nghe thấy giọng nói đọc văn bản với thay đổi đó. Bạn có thể nhập hoặc dán văn bản của riêng mình vào trường dành cho nó, hoặc mở một tệp văn bản (txt) từ menu.</p>
-<p>Có một nút để bắt đầu đọc, và một hộp kiểm Bypass để bạn có thể nghe sự khác biệt giữa trước và sau. Khi mọi thứ đã được thiết lập theo ý thích, bạn có thể lưu biến thể giọng nói mới của mình và chọn nó với một ngôn ngữ trên tab Cài đặt. Bạn cũng có thể nghe văn bản mẫu bằng cách nhấn Enter, và menu có các lệnh cho biến thể mới, mở biến thể hiện có, mở văn bản mẫu và lưu. Cuối cùng nhưng không kém phần quan trọng, trên tab này bạn có thể chọn đầu ra âm thanh để nghe công việc của mình. Nó cũng áp dụng cho Bộ chuyển đổi.</p>
+<p>Trên tab này, bạn có thể tạo và chỉnh sửa các biến thể giọng nói của riêng mình. Bạn có thể mở một trong các biến thể hiện có và điều chỉnh nó, hoặc tự xây dựng biến thể của riêng mình từ đầu.</p>
+<p>Bạn sẽ tìm thấy danh sách 45 tham số, mỗi tham số được thiết lập bằng điều khiển xoay của nó. Khi bạn thay đổi một giá trị, bạn sẽ tự động nghe thấy giọng nói đọc văn bản với sự thay đổi đó. Bạn có thể nhập hoặc dán văn bản của riêng mình vào trường dành cho nó, hoặc mở một tệp văn bản (txt) từ menu.</p>
+<p>Chức năng của từng tham số:</p>
+<ul>
+<li>Cao độ, cơ bản: cao độ cơ bản của giọng nói tính bằng hertz.</li>
+<li>Phạm vi giai điệu: mức độ thay đổi cao độ trong một câu; nếu bằng với cao độ cơ bản, giọng nói sẽ đơn điệu.</li>
+<li>Tốc độ: tốc độ nói tính theo phần trăm.</li>
+<li>Độ sâu (formant 0): một lớp âm thanh thấp bên dưới các nguyên âm.</li>
+<li>Nguyên âm (formant 1 đến 3): các cộng hưởng tạo nên âm thanh của các nguyên âm.</li>
+<li>Màu sắc giọng nói (formant 4 và 5): màu sắc và đặc điểm của giọng nói.</li>
+<li>Độ rõ nét (formant 6 đến 8): các thành phần cao yếu mang lại âm thanh rõ ràng hơn.</li>
+<li>Đối với mỗi formant, tần số di chuyển cộng hưởng lên hoặc xuống, cường độ làm cho nó to hơn hoặc nhỏ hơn, và độ rộng làm cho nó mềm hơn hoặc sắc nét hơn.</li>
+<li>Cường độ nguyên âm: cường độ của các nguyên âm và các phụ âm hữu thanh như n và l.</li>
+<li>Phụ âm không thanh, s và t: cường độ của các âm rít.</li>
+<li>Tiếng ồn của phụ âm hữu thanh, z và d: tiếng ồn trong các phụ âm hữu thanh.</li>
+<li>Độ nhám: giọng nói nghe có vẻ khàn (0 đến 7).</li>
+<li>Độ rung cao độ: cao độ dao động làm cho giọng nói nghe già hơn; giá trị lớn làm cho nó nghe như bị khàn.</li>
+<li>Tiếng vang: độ trễ tính bằng mili giây và cường độ của tiếng vang.</li>
+<li>Thì thầm (hơi): tiếng ồn hơi thở trên mỗi formant; với cường độ nguyên âm thấp, giọng nói sẽ thì thầm.</li>
+</ul>
+<p>Có một nút để bắt đầu đọc, và hộp kiểm Bypass để bạn có thể nghe sự khác biệt giữa trước và sau khi thay đổi. Khi mọi thứ đã được thiết lập theo ý thích, bạn có thể lưu biến thể giọng nói mới của mình và chọn nó với một ngôn ngữ trên tab Cài đặt. Bạn cũng có thể nghe văn bản mẫu bằng cách nhấn Enter, và menu có các lệnh cho biến thể mới, mở biến thể hiện có, mở văn bản mẫu và lưu. Cuối cùng nhưng không kém phần quan trọng, trên tab này bạn có thể chọn đầu ra âm thanh để nghe công việc của mình. Nó cũng áp dụng cho Bộ chuyển đổi.</p>
 
 <h3>Bộ chuyển đổi</h3>
-<p>Phần này khá dễ hiểu. Bạn mở một tệp ở một trong các định dạng được hỗ trợ (txt, docx, odt, rtf, html, epub), chọn ngôn ngữ và biến thể giọng nói, rồi đặt tốc độ, cao độ và âm lượng bạn muốn.</p>
+<p>Phần này khá dễ hiểu. Bạn mở một tệp ở một trong các định dạng được hỗ trợ (txt, docx, odt, rtf, html, epub), chọn ngôn ngữ và biến thể giọng nói, rồi thiết lập tốc độ, cao độ và âm lượng bạn muốn. Ở đây cũng có một câu mẫu được đọc khi bạn di chuyển qua các biến thể.</p>
 <p>Sử dụng Phát thử để nghe âm thanh và, nếu bạn thích, hãy nhấn Bắt đầu và hộp thoại Lưu thông thường sẽ xuất hiện. Chọn vị trí, nhập tên tệp, chọn định dạng, wav hoặc mp3, và xác nhận mọi thứ bằng Lưu.</p>
 <p>Một thanh tiến trình và một nút để dừng sẽ xuất hiện, và khi mọi thứ hoàn tất, Espeak DS9 sẽ thông báo cho bạn.</p>
-<p>PCM wav được lưu với các tham số riêng của nó dưới dạng âm thanh không nén, và mp3 được lưu dưới dạng 64 kbps mono. Không có tùy chọn nào khác ở đây, chẳng hạn như chia thành các tệp nhỏ hơn hoặc thông báo các phần; đây là một công cụ cơ bản chuyển đổi tài liệu đã mở thành một tệp âm thanh mà không cần nhiều thao tác. Nếu bạn cần thứ gì đó phức tạp hơn, có các công cụ khác để chuyển đổi văn bản thành giọng nói.</p>
+<p>PCM wav được lưu với các tham số riêng của nó dưới dạng âm thanh không nén, và mp3 được lưu dưới dạng 64 kbps mono. Không có tùy chọn nào khác ở đây, chẳng hạn như chia nhỏ thành các tệp nhỏ hơn hoặc thông báo các phần; đây là một công cụ cơ bản chuyển đổi tài liệu đã mở thành một tệp âm thanh mà không cần nhiều thao tác phức tạp. Nếu bạn cần thứ gì đó tinh vi hơn, có những công cụ khác để chuyển đổi văn bản thành giọng nói.</p>
 
 <h2>JAWS</h2>
-<p>Trong JAWS, bạn chọn Espeak DS9 giống như bất kỳ giọng nói SAPI 5 nào khác: bộ tổng hợp SAPI 5X cho giọng nói 32-bit hoặc SAPI 5X 64 cho giọng nói 64-bit. Chúng tôi khuyên dùng giọng nói 32-bit, vì với giọng nói SAPI 64-bit, JAWS không tôn trọng lựa chọn card âm thanh.</p>
+<p>Trong JAWS, bạn chọn Espeak DS9 giống như bất kỳ giọng nói SAPI 5 nào khác: bộ tổng hợp SAPI 5X cho giọng nói 32-bit hoặc SAPI 5X 64 cho giọng nói 64-bit. Chúng tôi khuyên dùng giọng nói 32-bit, vì với các giọng nói SAPI 64-bit, JAWS không tôn trọng lựa chọn card âm thanh.</p>
 <p>Nếu bạn đã sử dụng eSpeak cũ trước đây, hoặc đã có hồ sơ giọng nói, hãy kiểm tra trong hồ sơ xem giọng nói mới đã được chọn cho ngôn ngữ của bạn chưa, ví dụ "eSpeak DS9 vi + Michael". Hồ sơ ghi nhớ tên của giọng nói, nếu không thì giọng nói cũ sẽ tiếp tục đọc.</p>
-<p>Trong cùng hồ sơ đó, hãy kiểm tra mức độ dấu câu. Nó có thể được đặt riêng cho từng ngữ cảnh (con trỏ PC, con trỏ JAWS, tin nhắn, bàn phím, menu và hộp thoại), vì vậy việc thay đổi mức chung sẽ không hoạt động ở mọi nơi.</p>
+<p>Trong cùng hồ sơ đó, cũng hãy kiểm tra mức độ dấu câu. Nó có thể được thiết lập riêng cho từng ngữ cảnh (con trỏ PC, con trỏ JAWS, tin nhắn, bàn phím, menu và hộp thoại), vì vậy việc thay đổi mức độ chung không có tác dụng ở mọi nơi.</p>
 
-<h2>Add-on NVDA</h2>
-<p>Tên của add-on NVDA đã nói lên mục đích của nó. Nó được cài đặt theo cách thông thường và bạn có thể tìm thấy nó trong Cửa hàng Add-on trong phần các add-on đã cài đặt. Để DS9 thể hiện khả năng của mình, hãy thiết lập ba điều nhỏ trong cấu hình NVDA của bạn. Trong menu NVDA &gt; Tùy chọn &gt; Cài đặt &gt; Giọng nói:</p>
+<h2>Tiện ích bổ sung NVDA</h2>
+<p>Tên của tiện ích bổ sung NVDA cho biết nó dùng để làm gì. Nó được cài đặt theo cách thông thường và bạn có thể tìm thấy nó trong Cửa hàng tiện ích bổ sung trong phần các tiện ích đã cài đặt. Để DS9 thể hiện những gì nó có thể làm, hãy thiết lập ba điều nhỏ trong cấu hình NVDA của bạn. Trong menu NVDA &gt; Tùy chọn &gt; Cài đặt &gt; Giọng nói:</p>
 <ul>
 <li>trong danh sách từ điển ký hiệu, hãy bật eSpeak DS9 nếu nó được cung cấp cho ngôn ngữ của bạn,</li>
 <li>tắt từ điển CLDR,</li>
 <li>tắt chuẩn hóa Unicode.</li>
 </ul>
-<p>Ở cùng vị trí đó có hộp kiểm Phát hiện ngôn ngữ từ các chữ cái (ß, ü, các tập lệnh khác): khi bật, các từ có ß hoặc ü và văn bản bằng tập lệnh khác sẽ được đọc bởi giọng nói của ngôn ngữ đó; khi tắt, các chữ cái đó được đọc gần đúng bằng ngôn ngữ của chính giọng nói và một tập lệnh khác sẽ được thông báo.</p>
-<p>Mỗi ngày một lần, khi NVDA khởi động, add-on sẽ kiểm tra trên internet xem có phiên bản mới hay không. Nếu có, nó sẽ hỏi có cài đặt hay không, và NVDA sau đó sẽ cài đặt add-on theo cách thông thường và đề nghị khởi động lại. Việc kiểm tra được tắt trong cài đặt Cửa hàng Add-on của NVDA, bằng cách đặt cập nhật add-on tự động thành bị vô hiệu hóa.</p>
+<p>Ở cùng nơi đó có hộp kiểm Phát hiện ngôn ngữ từ các chữ cái (ß, ü, các tập lệnh khác): khi nó được bật, các từ có ß hoặc ü và văn bản bằng tập lệnh khác sẽ được đọc bởi giọng nói của ngôn ngữ đó; khi nó tắt, các chữ cái đó được đọc gần đúng bằng ngôn ngữ của giọng nói và một tập lệnh khác sẽ được thông báo.</p>
+<p>Mỗi ngày một lần, khi NVDA khởi động, tiện ích bổ sung sẽ kiểm tra trên internet xem có phiên bản mới hay không. Nếu có, nó sẽ hỏi có cài đặt hay không, và NVDA sau đó sẽ cài đặt tiện ích bổ sung theo cách thông thường và đề nghị khởi động lại. Việc kiểm tra được tắt trong cài đặt Cửa hàng tiện ích bổ sung của NVDA, bằng cách đặt cập nhật tiện ích tự động thành bị vô hiệu hóa.</p>
 
 <h2>Cuối cùng…</h2>
-<p>Chúng tôi hy vọng bạn sẽ thích phiên bản mới của một bộ tổng hợp giọng nói tốt, đáng tin cậy và rất nhanh. Mọi thứ được ghi nhận là sai sót trong khoảng mười năm sử dụng chuyên sâu đã được khắc phục. Một vài công cụ nhỏ đã được thêm vào có thể giúp cuộc sống của người dùng dễ dàng hơn và, nhìn chung, chúng tôi chúc bạn có thêm nhiều năm nữa với Espeak DS9.</p>
+<p>Chúng tôi hy vọng bạn sẽ thích phiên bản mới của một bộ tổng hợp giọng nói tốt, đáng tin cậy và rất nhanh. Mọi thứ được nhận thấy là sai sót trong khoảng mười năm sử dụng chuyên sâu đã được khắc phục. Một vài công cụ nhỏ đã được thêm vào có thể giúp cuộc sống của người dùng dễ dàng hơn và, nhìn chung, chúng tôi chúc bạn có thêm nhiều năm nữa với Espeak DS9.</p>
 </body>
 </html>

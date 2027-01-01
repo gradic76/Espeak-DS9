@@ -1,5 +1,5 @@
 #culture=pt,pt-BR
-# eSpeak DS9 settings, Portuguese (Brazil). Machine translation (Gemini) from English, 2026-12-30, not reviewed.
+# eSpeak DS9 settings, Portuguese (Brazil). Machine translation (Gemini) from English, 2027-01-01, not reviewed.
 Ulazna datoteka:=Arquivo de entrada:
 Otv&ori...=A&brir...
 &Jezik:=I&dioma:
@@ -77,19 +77,9 @@ Pretvarač=Conversor
 U stablu Jezici odaberite jezik, a ne kontinent.=Na árvore de Idiomas, escolha um idioma, não um continente.
 Registracija glasova nije uspjela do kraja. Popis prikazuje glasove koji su sada registrirani.=Nem todas as vozes puderam ser registradas. A lista mostra as vozes registradas agora.
 Visina, osnovna (Hz)=Tom, base (Hz)
-Visina, gornja (Hz)=Tom, topo (Hz)
 Brzina (posto)=Velocidade (porcentagem)
-Formant {0}, frekvencija (posto)=Formante {0}, frequência (porcentagem)
-Formant {0}, jačina (posto)=Formante {0}, força (porcentagem)
-Formant {0}, širina (posto)=Formante {0}, largura (porcentagem)
-Zvučnost (posto)=Sonoridade (porcentagem)
-Suglasnici, jačina (posto)=Consoantes, força (porcentagem)
-Zvučni suglasnici, jačina (posto)=Consoantes sonoras, força (porcentagem)
-Hrapavost=Rugosidade
-Treperenje=Tremulação
 Jeka, kašnjenje (ms)=Eco, atraso (ms)
 Jeka, jačina (posto)=Eco, força (porcentagem)
-Dah, formant {0}=Respiração, formante {0}
 {0} (vlastita)={0} (próprio)
 Europa=Europa
 Azija=Ásia
@@ -187,4 +177,18 @@ Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanj
 Provjera nove inačice nije uspjela: {0}=A verificação de uma nova versão falhou: {0}
 Imate najnoviju inačicu ({0}).=Você possui a versão mais recente ({0}).
 Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=Uma nova versão do eSpeak DS9 está disponível: {0}. Você possui a {1}. Abrir a página de download?
-Preuzmi=Download
+Preuzmi=Baixar
+Raspon melodije (Hz)=Alcance da melodia (Hz)
+Dubina=Profundidade
+Samoglasnici=Vogais
+Boja glasa=Cor da voz
+Jasnoća=Clareza
+{0} (formant {1}), frekvencija (posto)={0} (formante {1}), frequência (porcentagem)
+{0} (formant {1}), jačina (posto)={0} (formante {1}), intensidade (porcentagem)
+{0} (formant {1}), širina (posto)={0} (formante {1}), largura (porcentagem)
+Jačina samoglasnika (posto)=Intensidade da vogal (porcentagem)
+Bezvučni suglasnici, s i t (posto)=Consoantes surdas, s e t (porcentagem)
+Šum zvučnih suglasnika, z i d (posto)=Ruído de consoantes sonoras, z e d (porcentagem)
+Hrapavost, škripav glas=Aspereza, voz crepitante
+Drhtanje visine, stariji glas=Vibração de tom, voz mais velha
+Šapat (dah), formant {0}=Sussurro (respiração), formante {0}

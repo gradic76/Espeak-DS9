@@ -1,0 +1,16 @@
+# Variant sample on the Settings tab and in the Converter; new parameter names in the editor (Croatian interface)
+%v
+{DOWN} @500
+{DOWN} @2500
+! [Fg]::FocusText(); Get-Process eSpeakDS9Settings | ForEach-Object { $_.MainWindowTitle }
+^{TAB} @1500
+%r
+{DOWN}
+{DOWN}
+{DOWN}
+{DOWN}
+{DOWN}
+^{TAB} @1500
+%v
+{DOWN} @2500
+! [Fg]::FocusText(); Get-Process eSpeakDS9Settings | ForEach-Object { $_.MainWindowTitle }

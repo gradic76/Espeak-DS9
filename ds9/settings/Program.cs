@@ -230,6 +230,7 @@ namespace EspeakDs9
                         else if (id == ID_ADD) Add();
                         else if (id == ID_REMOVE) Remove();
                         else if (id == ID_LIST && code == 1 /* LBN_SELCHANGE */) UpdateRemove();
+                        else if (id == ID_VARIANT && code == 1 /* CBN_SELCHANGE */) SampleVariant();
                         else if (id >= 400) Converter.Command(id, code);
                         else Editor.Command(id, code);
                         return (IntPtr)1;
@@ -411,6 +412,22 @@ namespace EspeakDs9
         }
 
         // ---------- Add and Remove (only the list; the registry changes on OK or Apply) ----------
+
+        /// <summary>The chosen variant says the sample sentence in the language the tree is on (else the
+        /// interface language), with the rate, pitch and volume set on this tab.</summary>
+        static void SampleVariant()
+        {
+            IntPtr cur = W.SendMessage(tree, 0x110A /* TVM_GETNEXTITEM */, (IntPtr)9 /* TVGN_CARET */, IntPtr.Zero);
+            Language lang;
+            string code = cur != IntPtr.Zero && itemLanguage.TryGetValue(cur, out lang) ? lang.Code : L.Current.Split('-')[0].ToLowerInvariant();
+            int vi = (int)W.SendMessage(variantBox, 0x147 /* CB_GETCURSEL */, IntPtr.Zero, IntPtr.Zero);
+            Editor.SampleSoon(new Preview.Request
+            {
+                Language = code,
+                VariantPath = vi > 0 && vi - 1 < variants.Count ? variants[vi - 1].Value : null,
+                Rate = W2.TrackbarGet(rate), Pitch = W2.TrackbarGet(pitch), Volume = W2.TrackbarGet(volume),
+            });
+        }
 
         static void Add()
         {

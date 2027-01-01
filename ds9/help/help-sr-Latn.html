@@ -41,7 +41,7 @@
 <p>Iz menija Start, ili sa radne površine ako ste izabrali ikonu, pokrenite Espeak DS9. Otvoriće se prozor sa tri kartice: Podešavanja, Uređivač varijanti i Konvertor.</p>
 
 <h3>Podešavanja</h3>
-<p>Ovde birate jezike i varijante glasa. U prikazu stabla jezici su radi lakšeg snalaženja podeljeni po kontinentima. Kad pronađete željeni jezik, u padajućoj listi birate varijantu glasa.</p>
+<p>Ovde birate jezike i varijante glasa. U prikazu stabla jezici su radi lakšeg snalaženja podeljeni po kontinentima. Kad pronađete željeni jezik, u padajućoj listi birate varijantu glasa. Dok se krećete kroz listu varijanti, program probnom rečenicom izgovori kako izabrana varijanta zvuči.</p>
 <p>Sledeći korak je dugme Dodaj. Ako želite još jezika ili isti jezik s više varijanti, ponovite izbor i dodavanje. Glasovi i varijante koje ste izabrali pojaviće se u posebnoj listi u prozoru, gde ih takođe možete izabrati i ukloniti.</p>
 <p>Osim jezika, možete podesiti početnu brzinu, visinu i jačinu zvuka s kojom se Espeak DS9 registruje u sistemu. Možete i da izaberete da li se strani izrazi ili celi delovi teksta na drugim jezicima čitaju odgovarajućim jezikom ili ne.</p>
 <p>Espeak DS9 jednom dnevno, kad ga čitač ekrana pokrene, proverava na internetu da li postoji nova verzija. Ako postoji, javlja to Windows obaveštenjem koje ne pomera fokus; kad ga izaberete, otvara se stranica za preuzimanje. Provera se isključuje poljem za potvrdu Proveravaj nove verzije na kartici Podešavanja, a ručno je pokrećete u meniju Pomoć, Proveri nove verzije.</p>
@@ -50,10 +50,28 @@
 <h3>Uređivač varijanti</h3>
 <p>Na ovoj kartici možete da pravite i uređujete sopstvene varijante glasova. Možete da otvorite i prilagodite neku od postojećih ili da napravite svoju od nule.</p>
 <p>Naći ćete listu od 45 parametara koje podešavate odgovarajućom kontrolom sa strelicama. Dok menjate vrednost, automatski čujete kako glas s promenom izgovara tekst. U predviđeno polje možete da upišete ili nalepite svoj tekst ili da kroz meni otvorite tekstualnu datoteku (txt).</p>
+<p>Šta koji parametar radi:</p>
+<ul>
+<li>Visina, osnovna: osnovna visina glasa u hercima.</li>
+<li>Raspon melodije: koliko se visina menja u rečenici; ako je jednak osnovnoj visini, glas je monoton.</li>
+<li>Brzina: brzina govora u procentima.</li>
+<li>Dubina (formant 0): niski sloj zvuka ispod samoglasnika.</li>
+<li>Samoglasnici (formanti 1 do 3): rezonancije koje određuju kako zvuče samoglasnici.</li>
+<li>Boja glasa (formanti 4 i 5): boja i karakter glasa.</li>
+<li>Jasnoća (formanti 6 do 8): slabe visoke komponente koje daju čistiji zvuk.</li>
+<li>Kod svakog formanta frekvencija pomera rezonanciju gore ili dole, jačina je pojačava ili utišava, a širina je čini mekšom ili oštrijom.</li>
+<li>Jačina samoglasnika: jačina samoglasnika i zvučnih suglasnika poput n i l.</li>
+<li>Bezvučni suglasnici, s i t: jačina šumnih glasova.</li>
+<li>Šum zvučnih suglasnika, z i d: šum u zvučnim suglasnicima.</li>
+<li>Hrapavost: glas zvuči škripavo (od 0 do 7).</li>
+<li>Podrhtavanje visine: treperenje visine zbog kog glas zvuči starije; velike vrednosti daju graktav glas.</li>
+<li>Eho: kašnjenje u milisekundama i jačina eha.</li>
+<li>Šapat (dah): šum disanja na svakom formantu; uz nisku jačinu samoglasnika glas šapuće.</li>
+</ul>
 <p>Postoji dugme za početak čitanja, a tu je i polje za potvrdu Bypass, da biste čuli razliku između pre i posle. Kad sve podesite po svojoj želji, novu varijantu glasa možete da sačuvate i izaberete uz neki jezik na kartici Podešavanja. Probni tekst možete da preslušate i pritiskom na Enter, a u meniju su komande za novu varijantu, otvaranje postojeće, otvaranje teksta za probu i čuvanje. Poslednje, ali ne i manje važno, na ovoj kartici možete da izaberete i zvučni izlaz za preslušavanje. To važi i za Konvertor.</p>
 
 <h3>Konvertor</h3>
-<p>I ovde je sve manje-više jasno. Otvorite datoteku u nekom od podržanih formata (txt, docx, odt, rtf, html, epub), izaberete jezik i varijantu glasa i podesite brzinu, visinu i jačinu zvuka.</p>
+<p>I ovde je sve manje-više jasno. Otvorite datoteku u nekom od podržanih formata (txt, docx, odt, rtf, html, epub), izaberete jezik i varijantu glasa i podesite brzinu, visinu i jačinu zvuka. I ovde se pri kretanju kroz varijante čuje probna rečenica.</p>
 <p>Na Test proverite kako zvuči i, ako je u redu, pritisnite Pokreni i pojaviće se klasični dijalog za čuvanje. Izaberite lokaciju, upišite ime datoteke, izaberite format, wav ili mp3, i sve potvrdite na Sačuvaj.</p>
 <p>Pojaviće se traka napretka i dugme za prekid, a kad sve bude gotovo, Espeak DS9 će vas obavestiti.</p>
 <p>PCM wav čuva se sa svojim parametrima kao nekompresovan zvuk, a mp3 kao 64 kbps mono. Ovde nema dodatnih podešavanja poput deljenja na manje datoteke ili najave delova; ovo je osnovni alat koji od otvorenog dokumenta pravi jednu zvučnu datoteku bez mnogo filozofije. Ako vam treba nešto naprednije, postoje drugi alati za pretvaranje teksta u zvuk.</p>

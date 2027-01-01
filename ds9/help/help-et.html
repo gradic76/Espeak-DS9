@@ -6,15 +6,15 @@
 <style>body{font-family:Segoe UI,Arial,sans-serif;max-width:46em;margin:1em auto;padding:0 1em;line-height:1.5}</style>
 </head>
 <body>
-<h1>Espeak DS9 by Nemoguća vizija: abi</h1>
-<p>Tere tulemast kasutama Espeak DS9, mille on loonud Nemoguća vizija!</p>
+<h1>Espeak DS9, autor Nemoguća vizija: abi</h1>
+<p>Tere tulemast kasutama Espeak DS9, mille autor on Nemoguća vizija!</p>
 
-<h2>Mõned sõnad enne alustamist</h2>
-<p>Espeak DS9 põhineb kõnesüntesaatoril Espeak, mille Jonathan Duddington arendas 2007. aastal välja oma varasemast projektist Speak. Selles vormis arendati seda kuni 2015. aastani ja versioonini 1.48.15.</p>
+<h2>Mõni sõna enne alustamist</h2>
+<p>Espeak DS9 põhineb kõnesüntesaatoril Espeak, mille Jonathan Duddington arendas 2007. aastal oma varasemast projektist Speak. Selles vormis arendati seda kuni 2015. aastani ja versioonini 1.48.15.</p>
 <p>Paralleelselt alustas Reece H. Dunn GitHubis oma projekti ja andis 2016. aastal välja versiooni 1.49.0 nimega Espeak NG (next generation).</p>
-<p>Espeak NG-d arendati kuni viimase ajani rahvusvahelise projektina paljude autoritega ning viimane versioon, 1.52.0, ilmus 2024. aasta detsembris. Sellel on aga juba ammu puudunud Speech API tugi MS Windowsi jaoks.</p>
-<p>Siinkohal astume meie mängu uue Espeaki variandiga, mille oleme nimetanud Espeak DS9. Star Treki fännid saavad vihjest aru; kõigil teistel on lubatud küsida.</p>
-<p>Suur tänu Jonathan Duddingtonile, kus iganes ta ka poleks, esialgse arenduse ja esimeste versioonide eest ning tänu NG kogukonnale selle hooldamise jätkamise eest. Me võtsime oma variandi aluseks Jonathani versiooni, kuna NG ei pakkunud tegelikult suuri täiustusi, eriti just MS Windowsi jaoks. Niisiis käärisime käised üles ja siin on uus Espeak DS9 v2.0.0, mis toetab SAPI 5 ja on ühtlasi NVDA lisandmoodul.</p>
+<p>Espeak NG-d arendati kuni viimase ajani rahvusvahelise projektina, milles osales palju autoreid, ning viimane versioon 1.52.0 anti välja 2024. aasta detsembris. Sellel on aga juba ammu puudunud Speech API tugi MS Windowsi jaoks.</p>
+<p>Siinkohal astume meie mängu uue Espeak variandiga, mille oleme nimetanud Espeak DS9. Star Treki fännid saavad vihjest aru; kõigile teistele selgitame meeleldi.</p>
+<p>Suur tänu Jonathan Duddingtonile, kus iganes ta ka poleks, esialgse arenduse ja esimeste versioonide eest ning tänu NG kogukonnale selle hooldamise eest. Meie variant põhineb Jonathani versioonil, sest NG ei pakkunud tegelikult suuri täiustusi, eriti MS Windowsi jaoks. Niisiis käärisime käised üles ja siin on uus Espeak DS9 v2.0.0, mis toetab SAPI 5 ja on ühtlasi NVDA lisandmoodul.</p>
 
 <h2>Süsteeminõuded</h2>
 <ul>
@@ -32,46 +32,64 @@
 <li>DS9 seaded: SAPI 5 hääle seadistusprogramm; seda ei saa eraldi installida,</li>
 <li>NVDA lisandmoodul: NVDA lisandmoodul, mis on SAPI 5-st sõltumatu.</li>
 </ul>
-<p>Kui olete soovitud komponendid valinud, piisab mõnest vajutusest nupule Alusta... ja Lõpeta ning Espeak DS9 on teie arvutis.</p>
+<p>Kui olete soovitud komponendid valinud, piisab mõnest vajutusest nupule Edasi ja Lõpeta ning Espeak DS9 on teie arvutis.</p>
 <p>Kui uuendate olemasolevat installimist, lülitage oma ekraanilugeja enne seadistamise alustamist teisele häälele. Vastasel juhul on Espeak DS9 kasutusel ja seadistusprogramm palub teil arvuti taaskäivitada.</p>
 
 <h2>Esimene käivitamine</h2>
 <p>Käivitage Espeak DS9 menüüst Start või töölaualt, kui valisite ikooni. Avaneb aken kolme vahelehega: Seaded, Variandi redaktor ja Teisendaja.</p>
 
 <h3>Seaded</h3>
-<p>Siin valite keeled ja hääle variandid. Keelepuus on keeled rühmitatud mandrite kaupa, et neid oleks lihtsam leida. Kui olete soovitud keele leidnud, valige ripploendist hääle variant.</p>
-<p>Järgmine samm on nupp Lisa. Kui soovite rohkem keeli või sama keelt mitme variandiga, korrake valikut ja vajutage Lisa. Teie valitud hääled ja variandid ilmuvad akna eraldi loendisse, kus saate neid ka valida ja Eemalda.</p>
-<p>Lisaks keeltele saate määrata esialgse kiiruse, helikõrguse ja valjuse, millega Espeak DS9 süsteemis registreeritakse. Samuti saate valida, kas võõrkeelseid sõnu või terveid tekstiosi teistes keeltes loetakse nende oma keeles või mitte.</p>
-<p>Kord päevas, kui ekraanilugeja hääle käivitab, kontrollib Espeak DS9 internetist, kas on olemas uus versioon. Kui on, annab see teile teada Windowsi teavitusega, mis ei liiguta fookust; selle valimine avab allalaadimislehe. Märkeruut Kontrolli uusi versioone vahelehel Seaded lülitab kontrolli välja ning Abi, Kontrolli uusi versioone käivitab selle soovi korral.</p>
+<p>Siin valite keeled ja hääle variandid. Keelepuus on keeled rühmitatud mandrite järgi, et neid oleks lihtsam leida. Kui olete soovitud keele leidnud, valige ripploendist hääle variant. Variantide loendis liikudes esitab programm valitud variandiga näitelause.</p>
+<p>Järgmine samm on nupp Lisa. Kui soovite rohkem keeli või sama keelt mitme variandiga, korrake valikut ja vajutage Lisa. Teie valitud hääled ja variandid ilmuvad akna eraldi loendisse, kus saate neid ka valida ja eemaldada.</p>
+<p>Lisaks keeltele saate määrata algse kiiruse, helikõrguse ja valjuse, millega Espeak DS9 süsteemis registreeritakse. Samuti saate valida, kas võõrkeelseid sõnu või terveid võõrkeelseid tekstiosi loetakse nende oma keeles või mitte.</p>
+<p>Kord päevas, kui ekraanilugeja hääle käivitab, kontrollib Espeak DS9 internetist, kas on olemas uus versioon. Kui on, annab ta sellest teada Windowsi teavitusega, mis ei liiguta fookust; selle valimine avab allalaadimislehe. Märkeruut Kontrolli uusi versioone vahelehel Seaded lülitab kontrollimise välja ning Abi, Kontrolli uusi versioone käivitab selle soovi korral.</p>
 <p>Kui kõik on soovitud viisil seadistatud, kinnitage nupuga OK ja hääled on valmis kasutamiseks igas programmis, mis toetab SAPI 5. Hääled registreeritakse, kui vajutate OK või Rakenda. Windows võib küsida administraatori luba, sõltuvalt sellest, kuidas see on seadistatud.</p>
 
 <h3>Variandi redaktor</h3>
-<p>Sellel vahelehel saate luua ja muuta oma hääle variante. Saate avada ühe olemasolevatest variantidest ja seda kohandada või luua oma variandi nullist.</p>
-<p>Leiate loendi 45 parameetrist, millest igaüht saab seada vastava juhtelemendiga. Väärtuse muutmisel kuulete automaatselt, kuidas hääl loeb teksti koos muudatusega. Saate sisestada või kleepida oma teksti vastavale väljale või avada menüüst tekstifaili (txt).</p>
-<p>Lugemise alustamiseks on nupp ja märkeruut Bypass, et saaksite kuulda erinevust enne ja pärast. Kui kõik on teie maitse järgi, saate oma uue hääle variandi salvestada ja valida selle vahelehel Seaded koos keelega. Samuti saate näidisteksti kuulata vajutades sisestusklahvi ning menüüs on käsud uue variandi jaoks, olemasoleva avamiseks, näidisteksti avamiseks ja salvestamiseks. Viimaseks, kuid mitte vähem tähtsaks, saate sellel vahelehel valida heliväljundi oma töö kuulamiseks. See kehtib ka Teisendaja kohta.</p>
+<p>Sellel vahelehel saate luua ja muuta oma hääle variante. Saate avada ühe olemasolevatest variantidest ja seda kohandada või luua täiesti uue.</p>
+<p>Leiate loendi 45 parameetrist, millest igaüht saab muuta numbrilise sisestusväljaga. Väärtuse muutmisel kuulete automaatselt, kuidas hääl teksti muudatusega ette loeb. Saate sisestada või kleepida oma teksti vastavale väljale või avada menüüst tekstifaili (txt).</p>
+<p>Mida iga parameeter teeb:</p>
+<ul>
+<li>Helikõrgus, baas: hääle baashelikõrgus hertsides.</li>
+<li>Meloodia ulatus: kui palju helikõrgus lauses muutub; baashelikõrgusega võrdne väärtus tähendab, et hääl on monotoonne.</li>
+<li>Kiirus: kõnekiirus protsentides.</li>
+<li>Sügavus (formant 0): madal helikiht vokaalide all.</li>
+<li>Vokaalid (formandid 1 kuni 3): resonantsid, mis annavad vokaalidele nende kõla.</li>
+<li>Hääle värv (formandid 4 ja 5): hääle värv ja iseloom.</li>
+<li>Selgus (formandid 6 kuni 8): nõrgad kõrged komponendid, mis annavad selgema heli.</li>
+<li>Iga formandi puhul liigutab sagedus resonantsi üles või alla, tugevus muudab selle valjemaks või vaiksemaks ning laius muudab selle pehmemaks või teravamaks.</li>
+<li>Vokaali tugevus: vokaalide ja heliliste konsonantide, nagu n ja l, tugevus.</li>
+<li>Helitud konsonandid, s ja t: sisisevate helide tugevus.</li>
+<li>Heliliste konsonantide müra, z ja d: heliliste konsonantide müra.</li>
+<li>Karedus: hääl kõlab kriiksuvalt (0 kuni 7).</li>
+<li>Hääle värisemine: kõikuv helikõrgus, mis muudab hääle vanemaks; suured väärtused muudavad selle kähedaks.</li>
+<li>Kaja: viivitus millisekundites ja kaja tugevus.</li>
+<li>Sosistamine (hingamine): hingamismüra igal formandil; madala vokaali tugevuse korral hääl sosistab.</li>
+</ul>
+<p>Olemas on nupp lugemise alustamiseks ja märkeruut Bypass, et saaksite kuulda erinevust enne ja pärast. Kui kõik on teie maitse järgi seadistatud, saate oma uue hääle variandi salvestada ja valida selle vahelehel Seaded koos keelega. Näiteteksti saate kuulata ka vajutades Enter ning menüüs on käsud uue variandi jaoks, olemasoleva avamiseks, näiteteksti avamiseks ja salvestamiseks. Viimaseks, kuid mitte vähem tähtsaks: sellel vahelehel saate valida heliväljundi oma töö kuulamiseks. See kehtib ka Teisendaja kohta.</p>
 
 <h3>Teisendaja</h3>
-<p>See on üsna iseenesestmõistetav. Avate faili ühes toetatud vormingutest (txt, docx, odt, rtf, html, epub), valite keele ja hääle variandi ning määrate soovitud kiiruse, helikõrguse ja valjuse.</p>
-<p>Kasutage Esita test, et kuulda, kuidas see kõlab, ja kui see teile meeldib, vajutage Alusta... ning ilmub tavapärane salvestamise dialoog. Valige asukoht, sisestage failinimi, valige vorming, wav või mp3, ja kinnitage kõik nupuga Salvesta.</p>
+<p>See on üsna iseenesestmõistetav. Avate faili ühes toetatud vormingus (txt, docx, odt, rtf, html, epub), valite keele ja hääle variandi ning määrate soovitud kiiruse, helikõrguse ja valjuse. Ka siin kuulete variantide vahel liikudes näitelauset.</p>
+<p>Kasutage nuppu Esita test, et kuulda, kuidas see kõlab, ja kui see teile meeldib, vajutage Alusta ning ilmub tavapärane salvestamise dialoog. Valige asukoht, sisestage faili nimi, valige vorming (wav või mp3) ja kinnitage kõik nupuga Salvesta.</p>
 <p>Ilmub edenemisriba ja nupp peatamiseks ning kui kõik on tehtud, annab Espeak DS9 sellest teada.</p>
-<p>PCM wav salvestatakse oma parameetritega tihendamata helina ja mp3 salvestatakse 64 kbps mono vormingus. Siin pole muid valikuid, nagu väiksemateks failideks jagamine või osade teavitamine; see on lihtne tööriist, mis muudab avatud dokumendi üheks helifailiks ilma suurema vaevata. Kui vajate midagi keerukamat, on teksti kõneks muutmiseks ka muid tööriistu.</p>
+<p>PCM wav salvestatakse oma parameetritega tihendamata helina ja mp3 salvestatakse 64 kbps mono vormingus. Siin pole rohkem valikuid, nagu väiksemateks failideks jagamine või osade teavitamine; see on lihtne tööriist, mis muudab avatud dokumendi üheks helifailiks ilma suurema vaevata. Kui vajate midagi keerukamat, on teksti kõneks teisendamiseks olemas muid tööriistu.</p>
 
 <h2>JAWS</h2>
 <p>JAWS-is valite Espeak DS9 nagu iga teise SAPI 5 hääle: süntesaator SAPI 5X 32-bitise hääle jaoks või SAPI 5X 64 64-bitise jaoks. Soovitame 32-bitist häält, sest 64-bitiste SAPI häältega ei arvesta JAWS helikaardi valikut.</p>
-<p>Kui kasutasite varem vana eSpeaki või teil on juba hääleprofiil, kontrollige profiilist, et uus hääl oleks teie keele jaoks valitud, näiteks "eSpeak DS9 et + Michael". Profiil jätab hääle nime meelde, vastasel juhul jätkab vana hääl rääkimist.</p>
-<p>Samas profiilis kontrollige ka kirjavahemärkide taset. Seda saab määrata eraldi iga konteksti jaoks (PC-kursor, JAWS-kursor, sõnumid, klaviatuur, menüüd ja dialoogid), seega üldise taseme muutmine ei pruugi kõikjal toimida.</p>
+<p>Kui kasutasite varem vana eSpeaki või teil on juba hääleprofiil, kontrollige profiilist, et uus hääl on teie keele jaoks valitud, näiteks "eSpeak DS9 et + Michael". Profiil jätab hääle nime meelde ja vastasel juhul jätkab vana hääl rääkimist.</p>
+<p>Samas profiilis kontrollige ka kirjavahemärkide taset. Seda saab määrata iga konteksti jaoks eraldi (PC-kursor, JAWS-kursor, sõnumid, klaviatuur, menüüd ja dialoogid), seega üldise taseme muutmine ei pruugi kõikjal toimida.</p>
 
 <h2>NVDA lisandmoodul</h2>
-<p>NVDA lisandmooduli nimi ütleb, milleks see on mõeldud. See installitakse tavapärasel viisil ja leiate selle lisandmoodulite poest installitud lisandmoodulite hulgast. Et DS9 näitaks, mida ta suudab, seadistage oma NVDA konfiguratsioonis kolm väikest asja. NVDA menüüs &gt; Eelistused &gt; Seaded &gt; Kõne:</p>
+<p>NVDA lisandmooduli nimi ütleb, milleks see on mõeldud. See installitakse tavapärasel viisil ja leiate selle lisandmoodulite poest installitud lisandmoodulite hulgast. Et DS9 näitaks, mida ta suudab, määrake oma NVDA konfiguratsioonis kolm väikest asja. NVDA menüüs &gt; Eelistused &gt; Seaded &gt; Kõne:</p>
 <ul>
 <li>sümbolite sõnastike loendis lülitage sisse eSpeak DS9, kui seda teie keele jaoks pakutakse,</li>
 <li>lülitage välja CLDR sõnastik,</li>
 <li>lülitage välja Unicode normaliseerimine.</li>
 </ul>
 <p>Samas kohas on märkeruut Tuvasta keel tähtede järgi (ß, ü, muud kirjad): kui see on sisse lülitatud, loetakse ß või ü tähti sisaldavaid sõnu ja teises kirjas teksti selle keele häälega; kui see on välja lülitatud, loetakse neid tähti ligikaudu hääle oma keeles ja teist kirja teavitatakse.</p>
-<p>Kord päevas, kui NVDA käivitub, kontrollib lisandmoodul internetist, kas on olemas uus versioon. Kui on, küsib see, kas installida, ja NVDA installib seejärel lisandmooduli tavapärasel viisil ning pakub taaskäivitamist. Kontrollimine lülitatakse välja NVDA lisandmoodulite poe seadetes, seades automaatsed lisandmoodulite uuendused keelatuks.</p>
+<p>Kord päevas, kui NVDA käivitub, kontrollib lisandmoodul internetist, kas on olemas uus versioon. Kui on, küsib see, kas installida, ning NVDA installib seejärel lisandmooduli tavapärasel viisil ja pakub taaskäivitamist. Kontrollimine lülitatakse välja NVDA lisandmoodulite poe seadetes, määrates automaatsed lisandmoodulite uuendused keelatuks.</p>
 
 <h2>Lõpetuseks…</h2>
-<p>Loodame, et naudite uut versiooni heast, usaldusväärsest ja väga kiirest kõnesüntesaatorist. Kõik, mis on umbes kümne aasta jooksul intensiivsel kasutamisel valesti märgatud, on parandatud. Lisatud on mõned väikesed tööriistad, mis võiksid kasutajate elu lihtsamaks teha, ja kokkuvõttes soovime teile veel palju aastaid koos Espeak DS9-ga.</p>
+<p>Loodame, et naudite uut versiooni heast, usaldusväärsest ja väga kiirest kõnesüntesaatorist. Kõik, mis on umbes kümne aasta jooksul intensiivsel kasutamisel valesti märganud, on parandatud. Lisatud on mõned väikesed tööriistad, mis võiksid kasutajate elu lihtsamaks teha, ja kokkuvõttes soovime teile palju aastaid Espeak DS9 seltsis.</p>
 </body>
 </html>

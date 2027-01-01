@@ -18,7 +18,7 @@
 
 <h2>Systemkrav</h2>
 <ul>
-<li>Windows 10 eller 11, 64-bitars</li>
+<li>Windows 10 eller 11, 64-bit</li>
 <li>JAWS for Windows (testad med version 2025)</li>
 <li>NVDA 2024.4 eller senare</li>
 <li>cirka 20 MB diskutrymme</li>
@@ -26,10 +26,10 @@
 </ul>
 
 <h2>Installation</h2>
-<p>Installationen är av den vanliga sorten; du behöver inte vara kärnfysiker för att slutföra den, men några detaljer förtjänar uppmärksamhet. I steget där du väljer komponenter erbjuds du:</p>
+<p>Installationen är av det vanliga slaget; du behöver inte vara kärnfysiker för att slutföra den, men några detaljer förtjänar uppmärksamhet. I steget där du väljer komponenter erbjuds du:</p>
 <ul>
 <li>SAPI 5: Espeak DS9 som en Microsoft Speech API 5-röst,</li>
-<li>DS9-inställningar: inställningsprogrammet för SAPI 5-rösten; det kan inte installeras separat,</li>
+<li>DS9-inställningar: inställningsprogrammet för SAPI 5-rösten; det kan inte installeras för sig självt,</li>
 <li>NVDA-tillägg: tillägget för NVDA, oberoende av SAPI 5.</li>
 </ul>
 <p>När du har valt de komponenter du vill ha, några tryck på Nästa och Slutför så finns Espeak DS9 på din dator.</p>
@@ -39,26 +39,44 @@
 <p>Starta Espeak DS9 från Start-menyn, eller från skrivbordet om du valde ikonen. Ett fönster öppnas med tre flikar: Inställningar, Variantredigerare och Konverterare.</p>
 
 <h3>Inställningar</h3>
-<p>Här väljer du språk och röstvarianter. I trädvyn för språk är språken grupperade efter kontinent för att göra dem lättare att hitta. När du har hittat språket du vill ha, välj röstvariant i listrutan.</p>
-<p>Nästa steg är knappen Lägg till. Om du vill ha fler språk, eller samma språk med flera varianter, upprepa valet och Lägg till. Rösterna och varianterna du har valt visas i en separat lista i fönstret, där du även kan markera och ta bort dem.</p>
+<p>Här väljer du språk och röstvarianter. I trädvyn för språk är språken grupperade efter kontinent för att göra dem lättare att hitta. När du har hittat det språk du vill ha, välj röstvariant i rullistan. När du bläddrar genom listan med varianter läser programmet upp en exempelmening med den valda varianten.</p>
+<p>Nästa steg är knappen Lägg till. Om du vill ha fler språk, eller samma språk med flera varianter, upprepa valet och Lägg till. De röster och varianter du har valt visas i en separat lista i fönstret, där du även kan markera och ta bort dem.</p>
 <p>Utöver språken kan du ställa in den initiala hastigheten, tonhöjden och volymen som Espeak DS9 registreras med i systemet. Du kan också välja om utländska ord, eller hela delar av en text på andra språk, ska läsas upp på sitt eget språk eller inte.</p>
-<p>En gång om dagen, när en skärmläsare startar rösten, kontrollerar Espeak DS9 på internet om en ny version finns. Om så är fallet meddelar den dig med en Windows-notis som inte flyttar fokus; att välja den öppnar nedladdningssidan. Kryssrutan Sök efter nya versioner på fliken Inställningar stänger av kontrollen, och Hjälp, Sök efter nya versioner kör den på begäran.</p>
-<p>När allt är inställt som du vill ha det, bekräfta med OK så är rösterna redo för alla program som stöder SAPI 5. Rösterna registreras när du trycker på OK eller Verkställ. Windows kan be dig om administratörsbehörighet, beroende på hur det är konfigurerat.</p>
+<p>En gång om dagen, när en skärmläsare startar rösten, kontrollerar Espeak DS9 på internet om en ny version finns. Om så är fallet meddelar den dig med en Windows-notis som inte flyttar fokus; om du väljer den öppnas nedladdningssidan. Kryssrutan Sök efter nya versioner på fliken Inställningar stänger av kontrollen, och Hjälp, Sök efter nya versioner kör den på begäran.</p>
+<p>När allt är inställt som du vill ha det, bekräfta med OK så är rösterna redo för alla program som stöder SAPI 5. Rösterna registreras när du trycker på OK eller Verkställ. Windows kan be om administratörsbehörighet, beroende på hur det är konfigurerat.</p>
 
 <h3>Variantredigerare</h3>
 <p>På den här fliken kan du skapa och redigera dina egna röstvarianter. Du kan öppna en av de befintliga varianterna och justera den, eller bygga din egen från grunden.</p>
-<p>Du hittar en lista med 45 parametrar, var och en inställd med sin egen kontroll. När du ändrar ett värde hör du automatiskt rösten läsa upp texten med ändringen. Du kan skriva eller klistra in din egen text i fältet för den, eller öppna en textfil (txt) från menyn.</p>
-<p>Det finns en knapp för att starta uppläsning, och en Bypass-kryssruta så att du kan höra skillnaden mellan före och efter. När allt är inställt efter din smak kan du spara din nya röstvariant och välja den tillsammans med ett språk på fliken Inställningar. Du kan också höra exempeltexten genom att trycka på Retur, och menyn har kommandon för en ny variant, öppna en befintlig, öppna en exempeltext och spara. Sist men inte minst, på den här fliken kan du välja ljudutgång för att lyssna på ditt arbete. Det gäller även för Konverterare.</p>
+<p>Du hittar en lista med 45 parametrar, var och en inställd med sin egen snurrkontroll. När du ändrar ett värde hör du automatiskt rösten läsa texten med ändringen. Du kan skriva eller klistra in din egen text i fältet för detta, eller öppna en textfil (txt) från menyn.</p>
+<p>Vad varje parameter gör:</p>
+<ul>
+<li>Tonhöjd, bas: röstens bastonhöjd i hertz.</li>
+<li>Melodiomfång: hur mycket tonhöjden rör sig i en mening; lika med bastonhöjden, rösten är monoton.</li>
+<li>Hastighet: talhastigheten i procent.</li>
+<li>Djup (formant 0): ett lågt ljudlager under vokalerna.</li>
+<li>Vokaler (formanter 1 till 3): resonanserna som gör att vokalerna låter som de gör.</li>
+<li>Röstfärg (formanter 4 och 5): röstens färg och karaktär.</li>
+<li>Tydlighet (formanter 6 till 8): svaga högfrekventa komponenter som ger ett tydligare ljud.</li>
+<li>För varje formant flyttar frekvens resonansen upp eller ner, styrka gör den högre eller lägre, och bredd gör den mjukare eller skarpare.</li>
+<li>Vokalstyrka: styrkan hos vokaler och tonande konsonanter som n och l.</li>
+<li>Tonlösa konsonanter, s och t: styrkan hos väsande ljud.</li>
+<li>Brus i tonande konsonanter, z och d: bruset i tonande konsonanter.</li>
+<li>Strävhet: rösten låter knarrig (0 till 7).</li>
+<li>Tonhöjdsvariation: en darrande tonhöjd som gör att rösten låter äldre; stora värden gör den kraxig.</li>
+<li>Eko: fördröjningen i millisekunder och ekots styrka.</li>
+<li>Viskning (andning): andningsbrus på varje formant; med låg vokalstyrka viskar rösten.</li>
+</ul>
+<p>Det finns en knapp för att börja läsa, och en Bypass-kryssruta så att du kan höra skillnaden mellan före och efter. När allt är inställt efter din smak kan du spara din nya röstvariant och välja den tillsammans med ett språk på fliken Inställningar. Du kan också höra exempeltexten genom att trycka på Enter, och menyn har kommandon för ny variant, öppna en befintlig, öppna en exempeltext och spara. Sist men inte minst, på den här fliken kan du välja ljudutgång för att lyssna på ditt arbete. Det gäller även för Konverteraren.</p>
 
 <h3>Konverterare</h3>
-<p>Den här är mer eller mindre självförklarande. Du öppnar en fil i ett av de format som stöds (txt, docx, odt, rtf, html, epub), väljer språk och röstvariant, och ställer in hastighet, tonhöjd och volym som du vill ha.</p>
+<p>Den här är mer eller mindre självförklarande. Du öppnar en fil i ett av de format som stöds (txt, docx, odt, rtf, html, epub), väljer språk och röstvariant, och ställer in den hastighet, tonhöjd och volym du vill ha. Även här hörs en exempelmening när du bläddrar genom varianterna.</p>
 <p>Använd Spela test för att höra hur det låter och, om du är nöjd, tryck på Starta så visas den vanliga dialogrutan Spara. Välj plats, skriv filnamn, välj format, wav eller mp3, och bekräfta allt med Spara.</p>
-<p>En förloppsindikator och en knapp för att stoppa visas, och när allt är klart meddelar Espeak DS9 detta.</p>
+<p>En förloppsindikator och en knapp för att stoppa visas, och när allt är klart meddelar Espeak DS9 dig detta.</p>
 <p>PCM wav sparas med sina egna parametrar som okomprimerat ljud, och mp3 sparas som 64 kbps mono. Det finns inga ytterligare alternativ här, som att dela upp i mindre filer eller annonsera delar; detta är ett grundläggande verktyg som gör om det öppnade dokumentet till en ljudfil utan krångel. Om du behöver något mer avancerat finns det andra verktyg för att konvertera text till tal.</p>
 
 <h2>JAWS</h2>
-<p>I JAWS väljer du Espeak DS9 som vilken annan SAPI 5-röst som helst: talsyntesen SAPI 5X för 32-bitarsrösten eller SAPI 5X 64 för 64-bitarsrösten. Vi rekommenderar 32-bitarsrösten, eftersom JAWS inte respekterar valet av ljudkort med 64-bitars SAPI-röster.</p>
-<p>Om du har använt gamla eSpeak tidigare, eller redan har en röstprofil, kontrollera i profilen att den nya rösten är vald för ditt språk, till exempel "eSpeak DS9 sv + Michael". Profilen kommer ihåg namnet på rösten, annars fortsätter den gamla att prata.</p>
+<p>I JAWS väljer du Espeak DS9 som vilken annan SAPI 5-röst som helst: syntesen SAPI 5X för 32-bitarsrösten eller SAPI 5X 64 för 64-bitarsrösten. Vi rekommenderar 32-bitarsrösten, eftersom JAWS inte respekterar valet av ljudkort med 64-bitars SAPI-röster.</p>
+<p>Om du har använt gamla eSpeak tidigare, eller redan har en röstprofil, kontrollera i profilen att den nya rösten är vald för ditt språk, till exempel "eSpeak DS9 sv + Michael". Profilen kommer ihåg röstens namn, annars fortsätter den gamla att prata.</p>
 <p>I samma profil, kontrollera även nivån för skiljetecken. Den kan ställas in separat för varje kontext (PC-markör, JAWS-markör, meddelanden, tangentbord, menyer och dialogrutor), så att ändra den generella nivån fungerar inte överallt.</p>
 
 <h2>NVDA-tillägg</h2>
@@ -68,10 +86,10 @@
 <li>stäng av CLDR-ordboken,</li>
 <li>stäng av Unicode-normalisering.</li>
 </ul>
-<p>På samma ställe finns kryssrutan Identifiera språk från bokstäver (ß, ü, andra alfabet): när den är på läses ord med ß eller ü och text i ett annat alfabet upp av rösten för det språket; när den är av läses dessa bokstäver upp ungefär på röstens eget språk och ett annat alfabet annonseras.</p>
-<p>En gång om dagen, när NVDA startar, kontrollerar tillägget på internet om en ny version finns. Om så är fallet frågar det om du vill installera den, och NVDA installerar sedan tillägget på vanligt sätt och erbjuder en omstart. Kontrollen stängs av i NVDA:s inställningar för tilläggsbutiken genom att ställa in automatiska tilläggsuppdateringar till inaktiverad.</p>
+<p>På samma ställe finns kryssrutan Identifiera språk från bokstäver (ß, ü, andra alfabet): när den är på läses ord med ß eller ü och text i ett annat alfabet upp av rösten för det språket; när den är av läses dessa bokstäver ungefärligt på röstens eget språk och ett annat alfabet annonseras.</p>
+<p>En gång om dagen, när NVDA startar, kontrollerar tillägget på internet om en ny version finns. Om så är fallet frågar den om den ska installeras, och NVDA installerar sedan tillägget på vanligt sätt och erbjuder omstart. Kontrollen stängs av i NVDA:s inställningar för tilläggsbutiken genom att ställa in automatiska tilläggsuppdateringar till inaktiverad.</p>
 
 <h2>Slutligen…</h2>
-<p>Vi hoppas att du kommer att trivas med den nya versionen av en bra, pålitlig och mycket snabb talsyntes. Allt som noterats vara fel under ett tiotal år av intensiv användning har åtgärdats. Några små verktyg har lagts till som kan göra användarnas liv enklare och, allt som allt, önskar vi dig många fler år med Espeak DS9.</p>
+<p>Vi hoppas att du kommer att trivas med den nya versionen av en bra, pålitlig och mycket snabb talsyntes. Allt som noterats som felaktigt under ett tiotal år av intensiv användning har åtgärdats. Några små verktyg har lagts till som kan göra användarnas liv enklare och, allt som allt, önskar vi dig många fler år med Espeak DS9.</p>
 </body>
 </html>

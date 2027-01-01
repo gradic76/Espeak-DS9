@@ -1,5 +1,5 @@
 #culture=or
-# eSpeak DS9 settings, Odia. Machine translation (Gemini) from English, 2026-12-30, not reviewed.
+# eSpeak DS9 settings, Odia. Machine translation (Gemini) from English, 2027-01-01, not reviewed.
 Ulazna datoteka:=ଇନପୁଟ ଫାଇଲ:
 Otv&ori...=ଓପନ... (&O)
 &Jezik:=ଭାଷା: (&L)
@@ -77,19 +77,9 @@ Pretvarač=କନଭର୍ଟର
 U stablu Jezici odaberite jezik, a ne kontinent.=ଭାଷା ଟ୍ରିରେ, ଏକ ମହାଦେଶ ନୁହେଁ, ଏକ ଭାଷା ବାଛନ୍ତୁ।
 Registracija glasova nije uspjela do kraja. Popis prikazuje glasove koji su sada registrirani.=ସମସ୍ତ ଭଏସ ରେଜିଷ୍ଟର ହୋଇପାରିଲା ନାହିଁ। ତାଲିକାରେ ବର୍ତ୍ତମାନ ରେଜିଷ୍ଟର ହୋଇଥିବା ଭଏସଗୁଡ଼ିକ ଦେଖାଯାଉଛି।
 Visina, osnovna (Hz)=ପିଚ, ବେସ (Hz)
-Visina, gornja (Hz)=ପିଚ, ଟପ (Hz)
 Brzina (posto)=ଗତି (ପ୍ରତିଶତ)
-Formant {0}, frekvencija (posto)=ଫର୍ମାଣ୍ଟ {0}, ଫ୍ରିକ୍ୱେନ୍ସି (ପ୍ରତିଶତ)
-Formant {0}, jačina (posto)=ଫର୍ମାଣ୍ଟ {0}, ଶକ୍ତି (ପ୍ରତିଶତ)
-Formant {0}, širina (posto)=ଫର୍ମାଣ୍ଟ {0}, ଓସାର (ପ୍ରତିଶତ)
-Zvučnost (posto)=ଭଏସିଂ (ପ୍ରତିଶତ)
-Suglasnici, jačina (posto)=ବ୍ୟଞ୍ଜନବର୍ଣ୍ଣ, ଶକ୍ତି (ପ୍ରତିଶତ)
-Zvučni suglasnici, jačina (posto)=ଘୋଷ ବ୍ୟଞ୍ଜନବର୍ଣ୍ଣ, ଶକ୍ତି (ପ୍ରତିଶତ)
-Hrapavost=ରଫନେସ
-Treperenje=ଫ୍ଲଟର
 Jeka, kašnjenje (ms)=ଇକୋ, ବିଳମ୍ବ (ms)
 Jeka, jačina (posto)=ଇକୋ, ଶକ୍ତି (ପ୍ରତିଶତ)
-Dah, formant {0}=ଶ୍ୱାସ, ଫର୍ମାଣ୍ଟ {0}
 {0} (vlastita)={0} (ନିଜସ୍ୱ)
 Europa=ୟୁରୋପ
 Azija=ଏସିଆ
@@ -187,4 +177,18 @@ Izašla je nova inačica eSpeaka DS9: {0}. Odaberite ovu obavijest za preuzimanj
 Provjera nove inačice nije uspjela: {0}=ନୂତନ ସଂସ୍କରଣ ପାଇଁ ଯାଞ୍ଚ ବିଫଳ ହୋଇଛି: {0}
 Imate najnoviju inačicu ({0}).=ଆପଣଙ୍କ ପାଖରେ ସର୍ବଶେଷ ସଂସ୍କରଣ ({0}) ଅଛି।
 Izašla je nova inačica eSpeaka DS9: {0}. Vi imate {1}. Otvoriti stranicu za preuzimanje?=eSpeak DS9 ର ଏକ ନୂତନ ସଂସ୍କରଣ ଉପଲବ୍ଧ ଅଛି: {0}। ଆପଣଙ୍କ ପାଖରେ {1} ଅଛି। ଡାଉନଲୋଡ୍ ପୃଷ୍ଠା ଖୋଲିବେ କି?
-Preuzmi=Download
+Preuzmi=ଡାଉନଲୋଡ୍
+Raspon melodije (Hz)=ମେଲୋଡି ରେଞ୍ଜ (Hz)
+Dubina=ଡେପ୍ଥ
+Samoglasnici=ସ୍ୱରବର୍ଣ୍ଣ
+Boja glasa=ଭଏସ୍ କଲର୍
+Jasnoća=କ୍ଲାରିଟି
+{0} (formant {1}), frekvencija (posto)={0} (formant {1}), ଫ୍ରିକ୍ୱେନ୍ସି (ପ୍ରତିଶତ)
+{0} (formant {1}), jačina (posto)={0} (formant {1}), ଷ୍ଟ୍ରେନ୍ଥ (ପ୍ରତିଶତ)
+{0} (formant {1}), širina (posto)={0} (formant {1}), ୱିଡଥ୍ (ପ୍ରତିଶତ)
+Jačina samoglasnika (posto)=ସ୍ୱରବର୍ଣ୍ଣର ଶକ୍ତି (ପ୍ରତିଶତ)
+Bezvučni suglasnici, s i t (posto)=ଅନଭୋଇସ୍ଡ କନସୋନାଣ୍ଟ, s ଏବଂ t (ପ୍ରତିଶତ)
+Šum zvučnih suglasnika, z i d (posto)=ଭୋଇସ୍ଡ କନସୋନାଣ୍ଟର ନଏଜ୍, z ଏବଂ d (ପ୍ରତିଶତ)
+Hrapavost, škripav glas=ରଫନେସ୍, କ୍ରିକି ଭଏସ୍
+Drhtanje visine, stariji glas=ପିଚ୍ ଫ୍ଲଟର, ଅଧିକ ବୟସ୍କ ସ୍ୱର
+Šapat (dah), formant {0}=ହ୍ୱିସ୍ପର (ବ୍ରେଥ୍), formant {0}

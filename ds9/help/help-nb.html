@@ -12,9 +12,9 @@
 <h2>Noen ord før vi starter</h2>
 <p>Espeak DS9 er basert på talesyntesen Espeak, som Jonathan Duddington utviklet i 2007 fra sitt eldre prosjekt Speak. I den formen ble den utviklet frem til 2015 og versjon 1.48.15.</p>
 <p>Parallelt startet Reece H. Dunn sitt eget prosjekt på GitHub, og i 2016 ga han ut versjon 1.49.0 under navnet Espeak NG (next generation).</p>
-<p>Espeak NG ble utviklet frem til nylig som et internasjonalt prosjekt med mange forfattere, og den siste versjonen, 1.52.0, ble utgitt i desember 2024. Den har imidlertid lenge manglet Speech API-støtte for MS Windows.</p>
+<p>Espeak NG ble frem til nylig utviklet som et internasjonalt prosjekt med mange forfattere, og den siste versjonen, 1.52.0, ble utgitt i desember 2024. Den har imidlertid lenge manglet Speech API-støtte for MS Windows.</p>
 <p>Det er her vi kommer inn, med en ny variant av Espeak som vi har kalt Espeak DS9. Star Trek-fans vil forstå referansen; alle andre er velkomne til å spørre.</p>
-<p>Mange takk til Jonathan Duddington, hvor enn han måtte være, for den innledende utviklingen og de første versjonene, og takk til NG-miljøet for å ha videreført vedlikeholdet. Vi baserte vår variant på Jonathans versjon fordi NG egentlig ikke forbedret seg så mye, spesielt ikke for MS Windows. Så vi brettet opp de digitale ermene, og her er den nye Espeak DS9 v2.0.0, som støtter SAPI 5 og også er et tillegg for NVDA.</p>
+<p>Mange takk til Jonathan Duddington, hvor enn han måtte være, for den innledende utviklingen og de første versjonene, og takk til NG-miljøet for å ha videreført vedlikeholdet. Vi baserte vår variant på Jonathans versjon fordi NG egentlig ikke forbedret seg så mye, spesielt ikke for MS Windows. Så vi brettet opp de digitale ermene, og her er nye Espeak DS9 v2.0.0, som støtter SAPI 5 og også er et tillegg for NVDA.</p>
 
 <h2>Systemkrav</h2>
 <ul>
@@ -39,37 +39,55 @@
 <p>Start Espeak DS9 fra Start-menyen, eller fra skrivebordet hvis du valgte ikonet. Et vindu åpnes med tre faner: Innstillinger, Variantredigering og Konverterer.</p>
 
 <h3>Innstillinger</h3>
-<p>Her velger du språk og stemmevarianter. I trevisningen av språk er språkene gruppert etter kontinent for at de skal være lettere å finne. Når du har funnet språket du vil ha, velger du stemmevarianten i rullegardinlisten.</p>
+<p>Her velger du språk og stemmevarianter. I trevisningen av språk er språkene gruppert etter kontinent for at de skal være lettere å finne. Når du har funnet språket du vil ha, velger du stemmevarianten i rullegardinlisten. Etter hvert som du beveger deg gjennom listen over varianter, sier programmet en eksempelsetning med den valgte varianten.</p>
 <p>Neste steg er knappen Legg til. Hvis du vil ha flere språk, eller samme språk med flere varianter, gjentar du valget og Legg til. Stemmene og variantene du har valgt, vises i en egen liste i vinduet, hvor du også kan velge og fjerne dem.</p>
-<p>Ved siden av språkene kan du angi den innledende hastigheten, tonehøyden og volumet som Espeak DS9 registreres med i systemet. Du kan også velge om fremmedord, eller hele deler av en tekst på andre språk, skal leses på sitt eget språk eller ikke.</p>
+<p>Ved siden av språkene kan du stille inn start-hastighet, tonehøyde og volum som Espeak DS9 registreres med i systemet. Du kan også velge om fremmedord, eller hele deler av en tekst på andre språk, skal leses på sitt eget språk eller ikke.</p>
 <p>Én gang om dagen, når en skjermleser starter stemmen, sjekker Espeak DS9 på internett om en ny versjon finnes. Hvis den gjør det, gir den deg beskjed med et Windows-varsel som ikke flytter fokus; ved å velge det åpnes nedlastingssiden. Avmerkingsboksen Se etter nye versjoner på fanen Innstillinger slår av sjekken, og Hjelp, Se etter nye versjoner kjører den på forespørsel.</p>
 <p>Når alt er stilt inn slik du vil ha det, bekrefter du med OK, og stemmene er klare for ethvert program som støtter SAPI 5. Stemmene registreres når du trykker på OK eller Appliser. Windows kan be deg om administratortillatelse, avhengig av hvordan det er satt opp.</p>
 
 <h3>Variantredigering</h3>
 <p>På denne fanen kan du opprette og redigere dine egne stemmevarianter. Du kan åpne en av de eksisterende variantene og justere den, eller bygge din egen fra bunnen av.</p>
-<p>Du finner en liste med 45 parametre, hver satt med sin egen kontroll. Etter hvert som du endrer en verdi, hører du automatisk stemmen lese teksten med endringen. Du kan skrive eller lime inn din egen tekst i feltet for dette, eller åpne en tekstfil (txt) fra menyen.</p>
+<p>Du finner en liste over 45 parametre, hver stilt inn med sin egen tallvelger. Etter hvert som du endrer en verdi, hører du automatisk stemmen si teksten med endringen. Du kan skrive eller lime inn din egen tekst i feltet for den, eller åpne en tekstfil (txt) fra menyen.</p>
+<p>Hva hver parameter gjør:</p>
+<ul>
+<li>Tonehøyde, base: basistonehøyden til stemmen i hertz.</li>
+<li>Melodiområde: hvor mye tonehøyden beveger seg i en setning; lik basistonehøyden, stemmen er monoton.</li>
+<li>Hastighet: talehastigheten i prosent.</li>
+<li>Dybde (formant 0): et lavt lag med lyd under vokalene.</li>
+<li>Vokaler (formanter 1 til 3): resonansene som gjør at vokalene høres ut som de gjør.</li>
+<li>Stemmekarakter (formanter 4 og 5): fargen og karakteren til stemmen.</li>
+<li>Klarhet (formanter 6 til 8): svake høye komponenter som gir en klarere lyd.</li>
+<li>For hver formant flytter frekvens resonansen opp eller ned, styrke gjør den høyere eller lavere, og bredde gjør den mykere eller skarpere.</li>
+<li>Vokalstyrke: styrken på vokaler og stemte konsonanter som n og l.</li>
+<li>Ustemte konsonanter, s og t: styrken på hveselydene.</li>
+<li>Støy i stemte konsonanter, z og d: støyen i stemte konsonanter.</li>
+<li>Ruhet: stemmen høres knirkete ut (0 til 7).</li>
+<li>Tonehøydevibrasjon: en skjelvende tonehøyde som gjør at stemmen høres eldre ut; store verdier gjør den hes.</li>
+<li>Ekko: forsinkelsen i millisekunder og styrken på ekkoet.</li>
+<li>Hvisking (pust): pustestøy på hver formant; med lav vokalstyrke hvisker stemmen.</li>
+</ul>
 <p>Det er en knapp for å starte lesing, og en Bypass-avmerkingsboks slik at du kan høre forskjellen mellom før og etter. Når alt er stilt inn etter din smak, kan du lagre din nye stemmevariant og velge den sammen med et språk på fanen Innstillinger. Du kan også høre eksempelteksten ved å trykke Enter, og menyen har kommandoer for en ny variant, åpning av en eksisterende, åpning av en eksempeltekst og lagring. Sist, men ikke minst, på denne fanen kan du velge lydutgang for å lytte til arbeidet ditt. Det gjelder også for Konverterer.</p>
 
 <h3>Konverterer</h3>
-<p>Denne er mer eller mindre selvforklarende. Du åpner en fil i et av de støttede formatene (txt, docx, odt, rtf, html, epub), velger språk og stemmevariant, og angir hastighet, tonehøyde og volum du ønsker.</p>
-<p>Bruk Spill av test for å høre hvordan det høres ut, og hvis du liker det, trykker du på Start, så vises den vanlige dialogboksen for lagring. Velg plassering, skriv inn filnavnet, velg format, wav eller mp3, og bekreft alt med Lagre.</p>
-<p>En fremdriftslinje og en knapp for å stoppe vises, og når alt er ferdig, gir Espeak DS9 deg beskjed om det.</p>
-<p>PCM wav lagres med sine egne parametre som ukomprimert lyd, og mp3 lagres som 64 kbps mono. Det er ingen ytterligere alternativer her, som å dele opp i mindre filer eller kunngjøre deler; dette er et enkelt verktøy som gjør det åpnede dokumentet om til én lydfil uten mye styr. Hvis du trenger noe mer avansert, finnes det andre verktøy for å konvertere tekst til tale.</p>
+<p>Denne er mer eller mindre selvforklarende. Du åpner en fil i et av de støttede formatene (txt, docx, odt, rtf, html, epub), velger språk og stemmevariant, og stiller inn hastighet, tonehøyde og volum du ønsker. Også her høres en eksempelsetning når du beveger deg gjennom variantene.</p>
+<p>Bruk Spill av test for å høre hvordan det høres ut, og hvis du liker det, trykk Start, så dukker den vanlige Lagre-dialogen opp. Velg plassering, skriv inn filnavnet, velg format, wav eller mp3, og bekreft alt med Lagre.</p>
+<p>En fremdriftslinje og en knapp for å stoppe vises, og når alt er ferdig, gir Espeak DS9 deg beskjed.</p>
+<p>PCM wav lagres med sine egne parametre som ukomprimert lyd, og mp3 lagres som 64 kbps mono. Det er ingen ytterligere alternativer her, som å dele opp i mindre filer eller annonsere deler; dette er et grunnleggende verktøy som gjør det åpnede dokumentet om til én lydfil uten mye styr. Hvis du trenger noe mer avansert, finnes det andre verktøy for å konvertere tekst til tale.</p>
 
 <h2>JAWS</h2>
 <p>I JAWS velger du Espeak DS9 som enhver annen SAPI 5-stemme: syntesen SAPI 5X for 32-bit-stemmen eller SAPI 5X 64 for 64-bit-stemmen. Vi anbefaler 32-bit-stemmen, fordi JAWS ikke respekterer valget av lydkort med 64-bit SAPI-stemmer.</p>
-<p>Hvis du brukte den gamle eSpeak før, eller allerede har en stemmeprofil, sjekk i profilen at den nye stemmen er valgt for språket ditt, for eksempel "eSpeak DS9 nb + Michael". Profilen husker navnet på stemmen, ellers vil den gamle fortsette å snakke.</p>
-<p>I samme profil bør du også sjekke tegnsettingsnivået. Det kan settes separat for hver kontekst (PC-markør, JAWS-markør, meldinger, tastatur, menyer og dialogbokser), så det å endre det generelle nivået fungerer ikke overalt.</p>
+<p>Hvis du har brukt gamle eSpeak før, eller allerede har en stemmeprofil, sjekk i profilen at den nye stemmen er valgt for språket ditt, for eksempel "eSpeak DS9 nb + Michael". Profilen husker navnet på stemmen, ellers fortsetter den gamle å snakke.</p>
+<p>I samme profil, sjekk også tegnsettingsnivået. Det kan stilles inn separat for hver kontekst (PC-markør, JAWS-markør, meldinger, tastatur, menyer og dialoger), så det å endre det generelle nivået fungerer ikke overalt.</p>
 
 <h2>NVDA-tillegg</h2>
-<p>Navnet på NVDA-tillegget sier hva det er til for. Det installeres på vanlig måte, og du finner det i Tilleggsbehandling under installerte tillegg. For at DS9 skal vise hva den kan, må du stille inn tre små ting i NVDA-konfigurasjonen din. I NVDA-menyen &gt; Innstillinger &gt; Innstillinger &gt; Tale:</p>
+<p>Navnet på NVDA-tillegget sier hva det er til for. Det installeres på vanlig måte, og du finner det i Tilleggsbehandling under installerte tillegg. For at DS9 skal vise hva den kan gjøre, still inn tre små ting i NVDA-konfigurasjonen din. I NVDA-menyen &gt; Innstillinger &gt; Innstillinger &gt; Tale:</p>
 <ul>
 <li>i listen over symboldiktsjonærer, slå på eSpeak DS9 hvis den tilbys for språket ditt,</li>
 <li>slå av CLDR-diktsjonæren,</li>
 <li>slå av Unicode-normalisering.</li>
 </ul>
-<p>På samme sted finnes avmerkingsboksen Oppdag språk fra bokstaver (ß, ü, andre skrifter): når den er på, leses ord med ß eller ü og tekst i en annen skrift av stemmen til det språket; når den er av, leses disse bokstavene omtrentlig på stemmens eget språk, og en annen skrift kunngjøres.</p>
-<p>Én gang om dagen, når NVDA starter, sjekker tillegget på internett om en ny versjon finnes. Hvis den gjør det, spør den om den skal installeres, og NVDA installerer deretter tillegget på vanlig måte og tilbyr å starte på nytt. Sjekken slås av i innstillingene for NVDA-tilleggsbehandling ved å sette automatiske tilleggsoppdateringer til deaktivert.</p>
+<p>På samme sted finnes avmerkingsboksen Oppdag språk fra bokstaver (ß, ü, andre skrifter): når den er på, leses ord med ß eller ü og tekst i en annen skrift av stemmen til det språket; når den er av, leses disse bokstavene omtrentlig på stemmens eget språk, og en annen skrift annonseres.</p>
+<p>Én gang om dagen, når NVDA starter, sjekker tillegget på internett om en ny versjon finnes. Hvis den gjør det, spør den om den skal installeres, og NVDA installerer deretter tillegget på vanlig måte og tilbyr å starte på nytt. Sjekken slås av i NVDA sin Tilleggsbehandling, ved å sette automatiske tilleggsoppdateringer til deaktivert.</p>
 
 <h2>Til slutt…</h2>
 <p>Vi håper du vil like den nye versjonen av en god, pålitelig og veldig rask talesyntese. Alt som ble lagt merke til som feil over ti år med intensiv bruk, er rettet. Noen få små verktøy er lagt til som kan gjøre brukernes liv enklere, og alt i alt ønsker vi deg mange flere år med Espeak DS9.</p>

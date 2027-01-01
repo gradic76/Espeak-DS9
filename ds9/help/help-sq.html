@@ -13,8 +13,8 @@
 <p>Espeak DS9 bazohet në sintetizuesin e të folurit Espeak, të cilin Jonathan Duddington e zhvilloi në vitin 2007 nga projekti i tij më i vjetër Speak. Në atë formë ai u zhvillua deri në vitin 2015 dhe versionin 1.48.15.</p>
 <p>Paralelisht, Reece H. Dunn filloi projektin e tij në GitHub dhe në vitin 2016 publikoi versionin 1.49.0 me emrin Espeak NG (gjenerata e ardhshme).</p>
 <p>Espeak NG u zhvillua deri kohët e fundit si një projekt ndërkombëtar me shumë autorë, dhe versioni i fundit, 1.52.0, u publikua në dhjetor 2024. Megjithatë, ai prej kohësh nuk ka pasur mbështetje Speech API për MS Windows.</p>
-<p>Këtu hyjmë ne, me një variant të ri të Espeak të cilin e kemi quajtur Espeak DS9. Adhuruesit e Star Trek do ta kuptojnë referencën; të gjithë të tjerët janë të mirëpritur të pyesin.</p>
-<p>Shumë falënderime për Jonathan Duddington, kudo që të jetë, për zhvillimin fillestar dhe versionet e para, dhe faleminderit komunitetit NG për vazhdimin e mirëmbajtjes së tij. Ne e bazuam variantin tonë në versionin e Jonathanit sepse NG nuk solli vërtet shumë përmirësime, sidomos për MS Windows. Kështu që i përveshëm mëngët tona dixhitale, dhe ja ku është Espeak DS9 v2.0.0 i ri, i cili mbështet SAPI 5 dhe është gjithashtu një shtesë për NVDA.</p>
+<p>Këtu ndërhyjmë ne, me një variant të ri të Espeak që e kemi quajtur Espeak DS9. Adhuruesit e Star Trek do ta kuptojnë referencën; të gjithë të tjerët janë të mirëpritur të pyesin.</p>
+<p>Shumë falënderime për Jonathan Duddington, kudo që të jetë, për zhvillimin fillestar dhe versionet e para, dhe faleminderit komunitetit NG për vazhdimin e mirëmbajtjes së tij. Ne e bazuam variantin tonë në versionin e Jonathan sepse NG nuk solli vërtet shumë përmirësime, sidomos për MS Windows. Kështu që ne përveshëm mëngët tona dixhitale dhe ja ku është Espeak DS9 v2.0.0 i ri, i cili mbështet SAPI 5 dhe është gjithashtu një shtesë për NVDA.</p>
 
 <h2>Kërkesat e sistemit</h2>
 <ul>
@@ -33,45 +33,63 @@
 <li>Shtesa për NVDA: shtesa për NVDA, e pavarur nga SAPI 5.</li>
 </ul>
 <p>Pasi të keni zgjedhur komponentët që dëshironi, disa shtypje të "Next" dhe "Finish" dhe Espeak DS9 është në kompjuterin tuaj.</p>
-<p>Nëse jeni duke përmirësuar një instalim ekzistues, kaloni lexuesin tuaj të ekranit në një zë tjetër përpara se të filloni konfigurimin. Përndryshe Espeak DS9 është në përdorim dhe konfigurimi do t'ju kërkojë të rinisni kompjuterin.</p>
+<p>Nëse jeni duke përditësuar një instalim ekzistues, kaloni lexuesin tuaj të ekranit në një zë tjetër përpara se të filloni konfigurimin. Përndryshe, Espeak DS9 është në përdorim dhe konfigurimi do t'ju kërkojë të rinisni kompjuterin.</p>
 
 <h2>Fillimi i parë</h2>
 <p>Filloni Espeak DS9 nga menyja Start, ose nga desktopi nëse keni zgjedhur ikonën. Hapet një dritare me tre skeda: Cilësimet, Redaktuesi i varianteve dhe Konvertuesi.</p>
 
 <h3>Cilësimet</h3>
-<p>Këtu zgjidhni gjuhët dhe variantet e zërit. Në pamjen e pemës së gjuhëve, gjuhët janë grupuar sipas kontinentit për t'i gjetur më lehtë. Kur të keni gjetur gjuhën që dëshironi, zgjidhni variantin e zërit në listën rënëse.</p>
-<p>Hapi tjetër është butoni Shto. Nëse dëshironi më shumë gjuhë, ose të njëjtën gjuhë me disa variante, përsëritni zgjedhjen dhe Shto. Zërat dhe variantet që keni zgjedhur shfaqen në një listë të veçantë në dritare, ku gjithashtu mund t'i zgjidhni dhe t'i hiqni ato.</p>
-<p>Përveç gjuhëve, mund të caktoni shpejtësinë fillestare, lartësinë e zërit dhe vëllimin me të cilin Espeak DS9 regjistrohet në sistem. Mund të zgjidhni gjithashtu nëse fjalët e huaja, ose pjesë të tëra të një teksti në gjuhë të tjera, lexohen në gjuhën e tyre apo jo.</p>
-<p>Një herë në ditë, kur një lexues ekrani fillon zërin, Espeak DS9 kontrollon në internet nëse ekziston një version i ri. Nëse po, ai ju njofton me një njoftim të Windows që nuk e lëviz fokusin; zgjedhja e tij hap faqen e shkarkimit. Kutia e kontrollit Kontrollo për versione të reja në skedën Cilësimet e çaktivizon kontrollin, dhe Ndihmë, Kontrollo për versione të reja e ekzekuton atë me kërkesë.</p>
+<p>Këtu zgjidhni gjuhët dhe variantet e zërit. Në pamjen e pemës së gjuhëve, gjuhët janë grupuar sipas kontinentit për t'i gjetur më lehtë. Kur të keni gjetur gjuhën që dëshironi, zgjidhni variantin e zërit në listën zbritëse. Ndërsa lëvizni nëpër listën e varianteve, programi thotë një fjali shembull me variantin e zgjedhur.</p>
+<p>Hapi tjetër është butoni Shto. Nëse dëshironi më shumë gjuhë, ose të njëjtën gjuhë me disa variante, përsëritni zgjedhjen dhe Shto. Zërat dhe variantet që keni zgjedhur shfaqen në një listë të veçantë në dritare, ku mund t'i zgjidhni dhe t'i hiqni ato.</p>
+<p>Përveç gjuhëve, mund të vendosni shpejtësinë fillestare, lartësinë e zërit dhe vëllimin me të cilin Espeak DS9 regjistrohet në sistem. Ju gjithashtu mund të zgjidhni nëse fjalët e huaja, ose pjesë të tëra të një teksti në gjuhë të tjera, lexohen në gjuhën e tyre apo jo.</p>
+<p>Një herë në ditë, kur një lexues ekrani fillon zërin, Espeak DS9 kontrollon në internet nëse ekziston një version i ri. Nëse po, ai ju tregon me një njoftim të Windows që nuk e lëviz fokusin; zgjedhja e tij hap faqen e shkarkimit. Kutia e kontrollit "Kontrollo për versione të reja" në skedën Cilësimet e çaktivizon kontrollin, dhe "Ndihmë", "Kontrollo për versione të reja" e ekzekuton atë me kërkesë.</p>
 <p>Kur gjithçka është vendosur ashtu siç dëshironi, konfirmoni me OK dhe zërat janë gati për çdo program që mbështet SAPI 5. Zërat regjistrohen kur shtypni OK ose Appliko. Windows mund t'ju kërkojë leje administratori, varësisht se si është konfiguruar.</p>
 
 <h3>Redaktuesi i varianteve</h3>
 <p>Në këtë skedë mund të krijoni dhe modifikoni variantet tuaja të zërit. Mund të hapni një nga variantet ekzistuese dhe ta rregulloni atë, ose të ndërtoni tuajin nga e para.</p>
-<p>Do të gjeni një listë me 45 parametra, secili i vendosur me kontrollin e tij rrotullues. Ndërsa ndryshoni një vlerë, dëgjoni automatikisht zërin duke lexuar tekstin me ndryshimin. Mund të shkruani ose ngjisni tekstin tuaj në fushën përkatëse, ose të hapni një skedar teksti (txt) nga menyja.</p>
-<p>Ekziston një buton për të filluar leximin, dhe një kuti kontrolli Anashkalo (varianti origjinal) në mënyrë që të dëgjoni ndryshimin midis para dhe pas. Kur gjithçka është vendosur sipas dëshirës tuaj, mund ta ruani variantin tuaj të ri të zërit dhe ta zgjidhni atë me një gjuhë në skedën Cilësimet. Mund ta dëgjoni gjithashtu tekstin shembull duke shtypur Enter, dhe menyja ka komanda për një variant të ri, hapjen e një ekzistuesi, hapjen e një teksti shembull dhe ruajtjen. Së fundi, në këtë skedë mund të zgjidhni daljen e zërit për të dëgjuar punën tuaj. Kjo vlen edhe për Konvertuesin.</p>
+<p>Do të gjeni një listë me 45 parametra, secili i vendosur me kontrollin e tij rrotullues. Ndërsa ndryshoni një vlerë, dëgjoni automatikisht zërin duke folur tekstin me ndryshimin. Mund të shkruani ose ngjisni tekstin tuaj në fushën përkatëse, ose të hapni një skedar teksti (txt) nga menyja.</p>
+<p>Çfarë bën secili parametër:</p>
+<ul>
+<li>Lartësia e zërit, bazë: lartësia bazë e zërit në herc.</li>
+<li>Gama e melodisë: sa lëviz lartësia e zërit në një fjali; e barabartë me lartësinë bazë, zëri është monoton.</li>
+<li>Shpejtësia: shpejtësia e të folurit në përqindje.</li>
+<li>Thellësia (formant 0): një shtresë e ulët tingulli nën zanore.</li>
+<li>Zanoret (formantët 1 deri në 3): rezonancat që i bëjnë zanoret të tingëllojnë ashtu siç janë.</li>
+<li>Ngjyra e zërit (formantët 4 dhe 5): ngjyra dhe karakteri i zërit.</li>
+<li>Qartësia (formantët 6 deri në 8): komponentë të dobët të lartë që japin një tingull më të qartë.</li>
+<li>Për çdo formant, frekuenca e lëviz rezonancën lart ose poshtë, forca e bën atë më të fortë ose më të butë, dhe gjerësia e bën atë më të butë ose më të mprehtë.</li>
+<li>Forca e zanoreve: forca e zanoreve dhe e bashkëtingëlloreve të zëshme si n dhe l.</li>
+<li>Bashkëtingëlloret e pazëshme, s dhe t: forca e tingujve fërshëllyes.</li>
+<li>Zhurma e bashkëtingëlloreve të zëshme, z dhe d: zhurma në bashkëtingëlloret e zëshme.</li>
+<li>Ashpërsia: zëri tingëllon i ngjirur (0 deri në 7).</li>
+<li>Dridhja e lartësisë së zërit: një lartësi e luhatshme që e bën zërin të tingëllojë më i vjetër; vlerat e mëdha e bëjnë atë të ngjirur.</li>
+<li>Jehoja: vonesa në milisekonda dhe forca e jehos.</li>
+<li>Pëshpëritja (frymëmarrje): zhurma e frymëmarrjes në çdo formant; me një forcë të ulët të zanoreve zëri pëshpërit.</li>
+</ul>
+<p>Ekziston një buton për të filluar leximin, dhe një kuti kontrolli "Anashkalo" në mënyrë që të dëgjoni ndryshimin midis para dhe pas. Kur gjithçka është vendosur sipas dëshirës suaj, mund ta ruani variantin tuaj të ri të zërit dhe ta zgjidhni atë me një gjuhë në skedën Cilësimet. Ju gjithashtu mund të dëgjoni tekstin shembull duke shtypur Enter, dhe menyja ka komanda për një variant të ri, hapjen e një varianti ekzistues, hapjen e një teksti shembull dhe ruajtjen. Së fundi, në këtë skedë mund të zgjidhni daljen e zërit për të dëgjuar punën tuaj. Kjo vlen edhe për Konvertuesin.</p>
 
 <h3>Konvertuesi</h3>
-<p>Ky është pak a shumë i vetëshpjegueshëm. Hapni një skedar në një nga formatet e mbështetura (txt, docx, odt, rtf, html, epub), zgjidhni gjuhën dhe variantin e zërit, dhe caktoni shpejtësinë, lartësinë e zërit dhe vëllimin që dëshironi.</p>
-<p>Përdorni Luaj testin për të dëgjuar se si tingëllon dhe, nëse ju pëlqen, shtypni Fillo... dhe shfaqet dialogu i zakonshëm Ruaj. Zgjidhni vendndodhjen, shkruani emrin e skedarit, zgjidhni formatin, wav ose mp3, dhe konfirmoni gjithçka me Ruaj.</p>
-<p>Një shirit progresi dhe një buton për të ndaluar shfaqen, dhe kur gjithçka ka mbaruar, Espeak DS9 ju tregon për këtë.</p>
+<p>Ky është pak a shumë i vetëshpjegueshëm. Hapni një skedar në një nga formatet e mbështetura (txt, docx, odt, rtf, html, epub), zgjidhni gjuhën dhe variantin e zërit, dhe vendosni shpejtësinë, lartësinë dhe vëllimin që dëshironi. Edhe këtu dëgjohet një fjali shembull ndërsa lëvizni nëpër variante.</p>
+<p>Përdorni "Luaj testin" për të dëgjuar se si tingëllon dhe, nëse ju pëlqen, shtypni "Fillo..." dhe shfaqet dritarja e zakonshme "Ruaj audion si". Zgjidhni vendndodhjen, shkruani emrin e skedarit, zgjidhni formatin, wav ose mp3, dhe konfirmoni gjithçka me Ruaj.</p>
+<p>Shfaqet një shirit progresi dhe një buton për të ndaluar, dhe kur gjithçka ka mbaruar, Espeak DS9 ju tregon.</p>
 <p>PCM wav ruhet me parametrat e tij si tingull i pakompresuar, dhe mp3 ruhet si 64 kbps mono. Nuk ka opsione të tjera këtu, si ndarja në skedarë më të vegjël ose njoftimi i pjesëve; ky është një mjet bazë që e kthen dokumentin e hapur në një skedar zëri pa shumë bujë. Nëse keni nevojë për diçka më të sofistikuar, ka mjete të tjera për konvertimin e tekstit në të folur.</p>
 
 <h2>JAWS</h2>
-<p>Në JAWS zgjidhni Espeak DS9 si çdo zë tjetër SAPI 5: sintetizuesin SAPI 5X për zërin 32-bit ose SAPI 5X 64 për atë 64-bit. Ne rekomandojmë zërin 32-bit, sepse me zërat SAPI 64-bit JAWS nuk e respekton zgjedhjen e kartës së zërit.</p>
-<p>Nëse keni përdorur eSpeak-un e vjetër më parë, ose keni tashmë një profil zëri, kontrolloni në profil se zëri i ri është zgjedhur për gjuhën tuaj, për shembull "eSpeak DS9 sq + Michael". Profili mban mend emrin e zërit, dhe përndryshe i vjetri vazhdon të flasë.</p>
-<p>Në të njëjtin profil, kontrolloni gjithashtu nivelin e pikësimit. Ai mund të caktohet veçmas për çdo kontekst (kursorin PC, kursorin JAWS, mesazhet, tastierën, menytë dhe dialogët), kështu që ndryshimi i nivelit të përgjithshëm nuk funksionon kudo.</p>
+<p>Në JAWS ju zgjidhni Espeak DS9 si çdo zë tjetër SAPI 5: sintetizuesin SAPI 5X për zërin 32-bit ose SAPI 5X 64 për atë 64-bit. Ne rekomandojmë zërin 32-bit, sepse me zërat SAPI 64-bit JAWS nuk e respekton zgjedhjen e kartës së zërit.</p>
+<p>Nëse keni përdorur eSpeak të vjetër më parë, ose keni tashmë një profil zëri, kontrolloni në profil se zëri i ri është zgjedhur për gjuhën tuaj, për shembull "eSpeak DS9 sq + Michael". Profili mban mend emrin e zërit, përndryshe i vjetri vazhdon të flasë.</p>
+<p>Në të njëjtin profil, kontrolloni gjithashtu nivelin e pikësimit. Ai mund të vendoset veçmas për çdo kontekst (kursori PC, kursori JAWS, mesazhet, tastiera, menytë dhe dritaret), kështu që ndryshimi i nivelit të përgjithshëm nuk funksionon kudo.</p>
 
 <h2>Shtesa për NVDA</h2>
-<p>Emri i shtesës për NVDA tregon se për çfarë shërben. Ajo instalohet në mënyrën e zakonshme dhe mund ta gjeni në Dyqanin e Shtesave nën shtesat e instaluara. Që DS9 të tregojë se çfarë mund të bëjë, caktoni tri gjëra të vogla në konfigurimin tuaj të NVDA. Në menyja NVDA &gt; Preferencat &gt; Cilësimet &gt; Të folurit:</p>
+<p>Emri i shtesës për NVDA tregon se për çfarë shërben. Ajo instalohet në mënyrën e zakonshme dhe mund ta gjeni në Dyqanin e Shtesave nën shtesat e instaluara. Që DS9 të tregojë se çfarë mund të bëjë, vendosni tri gjëra të vogla në konfigurimin tuaj të NVDA. Në menyja NVDA &gt; Preferencat &gt; Cilësimet &gt; Të folurit:</p>
 <ul>
 <li>në listën e fjalorëve të simboleve, aktivizoni eSpeak DS9 nëse ofrohet për gjuhën tuaj,</li>
 <li>çaktivizoni fjalorin CLDR,</li>
 <li>çaktivizoni normalizimin Unicode.</li>
 </ul>
-<p>Në të njëjtin vend ndodhet kutia e kontrollit Detekto gjuhën nga shkronjat (ß, ü, shkrime të tjera): kur është e aktivizuar, fjalët me ß ose ü dhe teksti në një shkrim tjetër lexohen nga zëri i asaj gjuhe; kur është e çaktivizuar, ato shkronja lexohen përafërsisht në gjuhën e zërit dhe shkrimi tjetër njoftohet.</p>
-<p>Një herë në ditë, kur NVDA fillon, shtesa kontrollon në internet nëse ekziston një version i ri. Nëse po, ajo pyet nëse duhet instaluar, dhe NVDA më pas e instalon shtesën në mënyrën e zakonshme dhe ofron rinisjen. Kontrolli çaktivizohet në cilësimet e Dyqanit të Shtesave të NVDA, duke i vendosur përditësimet automatike të shtesave në të çaktivizuara.</p>
+<p>Në të njëjtin vend është kutia e kontrollit "Detekto gjuhën nga shkronjat (ß, ü, shkrime të tjera)": kur është e aktivizuar, fjalët me ß ose ü dhe teksti në një shkrim tjetër lexohen nga zëri i asaj gjuhe; kur është e çaktivizuar, ato shkronja lexohen përafërsisht në gjuhën e zërit dhe shkrimi tjetër njoftohet.</p>
+<p>Një herë në ditë, kur NVDA fillon, shtesa kontrollon në internet nëse ekziston një version i ri. Nëse po, ajo pyet nëse duhet instaluar, dhe NVDA më pas e instalon shtesën në mënyrën e zakonshme dhe ofron rinisjen. Kontrolli çaktivizohet në cilësimet e Dyqanit të Shtesave të NVDA, duke vendosur përditësimet automatike të shtesave në të çaktivizuara.</p>
 
 <h2>Së fundi…</h2>
-<p>Shpresojmë që do të shijoni versionin e ri të një sintetizuesi të të folurit të mirë, të besueshëm dhe shumë të shpejtë. Gjithçka që u vu re se ishte gabim gjatë rreth dhjetë viteve të përdorimit intensiv është rregulluar. Janë shtuar disa mjete të vogla që mund t'ua bëjnë jetën më të lehtë përdoruesve dhe, në përgjithësi, ju urojmë edhe shumë vite të tjera me Espeak DS9.</p>
+<p>Shpresojmë që të shijoni versionin e ri të një sintetizuesi të mirë, të besueshëm dhe shumë të shpejtë të të folurit. Gjithçka që u vu re se ishte gabim gjatë dhjetë viteve të përdorimit intensiv është rregulluar. Janë shtuar disa mjete të vogla që mund t'ua bëjnë jetën më të lehtë përdoruesve dhe, në përgjithësi, ju urojmë edhe shumë vite të tjera me Espeak DS9.</p>
 </body>
 </html>

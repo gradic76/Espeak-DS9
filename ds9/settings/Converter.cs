@@ -116,6 +116,12 @@ namespace EspeakDs9
             if (id == ID_OPEN) Open();
             else if (id == ID_TEST) TestOrStop();
             else if (id == ID_START) StartOrStop();
+            else if (id == ID_VARIANT && code == 1 /* CBN_SELCHANGE */ && testing == 0 && !Preview.Converting)
+            {
+                Preview.Request r = Request();   // this tab's language, variant, rate, pitch and volume
+                r.Text = null;
+                Editor.SampleSoon(r);
+            }
         }
 
         public static bool PreTranslate(ref W2.MSG m, int key, bool ctrl)

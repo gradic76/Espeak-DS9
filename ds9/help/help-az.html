@@ -12,9 +12,9 @@
 <h2>Başlamazdan əvvəl bir neçə söz</h2>
 <p>Espeak DS9, Jonathan Duddington-un 2007-ci ildə özünün daha köhnə layihəsi olan Speak-dən inkişaf etdirdiyi Espeak nitq sintezatoruna əsaslanır. Bu formada o, 2015-ci ilə və 1.48.15 versiyasına qədər inkişaf etdirilmişdir.</p>
 <p>Bununla paralel olaraq, Reece H. Dunn GitHub-da öz layihəsinə başladı və 2016-cı ildə Espeak NG (növbəti nəsil) adı altında 1.49.0 versiyasını buraxdı.</p>
-<p>Espeak NG bu yaxınlara qədər bir çox müəllifi olan beynəlxalq bir layihə kimi inkişaf etdirildi və son versiyası olan 1.52.0, 2024-cü ilin dekabrında buraxıldı. Lakin, onun uzun müddətdir ki, MS Windows üçün Speech API dəstəyi yoxdur.</p>
+<p>Espeak NG bu yaxınlara qədər bir çox müəllifi olan beynəlxalq bir layihə kimi inkişaf etdirildi və son versiyası olan 1.52.0, 2024-cü ilin dekabrında buraxıldı. Lakin, onun uzun müddətdir MS Windows üçün Speech API dəstəyi yox idi.</p>
 <p>Biz burada, Espeak DS9 adlandırdığımız yeni bir Espeak variantı ilə işə qarışırıq. Star Trek pərəstişkarları bu istinadı başa düşəcəklər; digərləri isə soruşa bilərlər.</p>
-<p>İlkin inkişaf və ilk versiyalar üçün harada olursa olsun Jonathan Duddington-a, və onun saxlanılmasını davam etdirdikləri üçün NG icmasına çox təşəkkür edirik. Biz öz variantımızı Jonathan-ın versiyası əsasında qurduq, çünki NG, xüsusilə MS Windows üçün çox da irəliləyiş etməmişdi. Beləliklə, rəqəmsal qollarımızı çırmaladıq və budur, SAPI 5-i dəstəkləyən və həmçinin NVDA üçün əlavə olan yeni Espeak DS9 v2.0.0.</p>
+<p>İlkin inkişaf və ilk versiyalar üçün harada olursa olsun Jonathan Duddington-a, və onun saxlanılmasına davam etdikləri üçün NG icmasına çox təşəkkür edirik. Biz variantımızı Jonathan-ın versiyası üzərində qurduq, çünki NG, xüsusilə MS Windows üçün çox da irəliləyiş etməmişdi. Beləliklə, biz rəqəmsal qollarımızı çırmaladıq və budur, SAPI 5-i dəstəkləyən və həmçinin NVDA üçün əlavə olan yeni Espeak DS9 v2.0.0.</p>
 
 <h2>Sistem tələbləri</h2>
 <ul>
@@ -26,52 +26,70 @@
 </ul>
 
 <h2>Quraşdırma</h2>
-<p>Quraşdırma adi qaydada aparılır; bunu bitirmək üçün nüvə fizik olmağınız lazım deyil, lakin bir neçə detal diqqətə layiqdir. Komponentləri seçdiyiniz addımda sizə aşağıdakılar təklif olunur:</p>
+<p>Quraşdırma adi qaydadadır; bunu bitirmək üçün nüvə fizik olmağınıza ehtiyac yoxdur, lakin bir neçə detal diqqətə layiqdir. Komponentləri seçdiyiniz addımda sizə təklif olunur:</p>
 <ul>
 <li>SAPI 5: Microsoft Speech API 5 səsi kimi Espeak DS9,</li>
 <li>DS9 parametrləri: SAPI 5 səsi üçün parametrlər proqramı; o, təkbaşına quraşdırıla bilməz,</li>
-<li>NVDA əlavəsi: SAPI 5-dən asılı olmayan, NVDA üçün əlavə.</li>
+<li>NVDA əlavəsi: SAPI 5-dən asılı olmayan NVDA üçün əlavə.</li>
 </ul>
-<p>İstədiyiniz komponentləri seçdikdən sonra, bir neçə dəfə Başla və Bitir düymələrini sıxmaqla Espeak DS9 kompüterinizdə olacaq.</p>
-<p>Əgər mövcud quraşdırmanı yeniləyirsinizsə, quraşdırmaya başlamazdan əvvəl ekran oxuyucunuzu başqa bir səsə keçirin. Əks halda, Espeak DS9 istifadədə olacaq və quraşdırma sizdən kompüteri yenidən başlatmağı xahiş edəcək.</p>
+<p>İstədiyiniz komponentləri seçdikdən sonra, bir neçə dəfə Başla və Bitir düymələrinə basmaqla Espeak DS9 kompüterinizdə olacaq.</p>
+<p>Əgər mövcud quraşdırmanı yeniləyirsinizsə, quraşdırmaya başlamazdan əvvəl ekran oxuyucunuzu başqa bir səsə keçirin. Əks halda Espeak DS9 istifadədə olacaq və quraşdırma sizdən kompüteri yenidən başlatmağı xahiş edəcək.</p>
 
 <h2>İlk başlanğıc</h2>
-<p>Espeak DS9-u Başlat menyusundan və ya əgər işarəni seçmisinizsə, iş masasından başladın. Üç tabı olan bir pəncərə açılır: Parametrlər, Variant redaktoru və Çevirici.</p>
+<p>Espeak DS9-u Başlat menyusundan və ya nişanı seçmisinizsə, masaüstündən başladın. Üç tabı olan bir pəncərə açılır: Parametrlər, Variant redaktoru və Çevirici.</p>
 
 <h3>Parametrlər</h3>
-<p>Burada dilləri və səs variantlarını seçirsiniz. Dillərin ağac görünüşündə, dillər daha asan tapılması üçün qitələrə görə qruplaşdırılıb. İstədiyiniz dili tapdıqda, açılan siyahıdan səs variantını seçin.</p>
-<p>Növbəti addım Əlavə et düyməsidir. Əgər daha çox dil və ya bir neçə variantı olan eyni dili istəyirsinizsə, seçimi təkrarlayın və Əlavə et düyməsini sıxın. Seçdiyiniz səslər və variantlar pəncərədə ayrıca siyahıda görünür, orada siz onları seçə və silə bilərsiniz.</p>
+<p>Burada dilləri və səs variantlarını seçirsiniz. Dillərin ağac görünüşündə dillər tapılmasını asanlaşdırmaq üçün qitələrə görə qruplaşdırılıb. İstədiyiniz dili tapdıqda, açılan siyahıdan səs variantını seçin. Variantlar siyahısında hərəkət etdikcə, proqram seçilmiş variantla bir nümunə cümlə deyir.</p>
+<p>Növbəti addım Əlavə et düyməsidir. Daha çox dil və ya bir neçə variantla eyni dili istəyirsinizsə, seçimi təkrarlayın və Əlavə et düyməsinə basın. Seçdiyiniz səslər və variantlar pəncərədə ayrıca siyahıda görünür, burada siz onları seçə və silə bilərsiniz.</p>
 <p>Dillərdən əlavə, Espeak DS9-un sistemdə qeydiyyatdan keçdiyi ilkin sürəti, tonu və səs səviyyəsini təyin edə bilərsiniz. Həmçinin xarici sözlərin və ya digər dillərdəki mətn hissələrinin öz dillərində oxunub-oxunmayacağını seçə bilərsiniz.</p>
-<p>Gündə bir dəfə, ekran oxuyucusu səsi başladanda, Espeak DS9 internetdə yeni versiyanın olub-olmadığını yoxlayır. Əgər varsa, o, sizə fokusu dəyişməyən bir Windows bildirişi ilə xəbər verir; onu seçmək yükləmə səhifəsini açır. Parametrlər tabındakı Yeni versiyaları yoxla onay qutusu yoxlamanı söndürür, Kömək menyusundakı Yeni versiyaları yoxla isə onu tələb əsasında işə salır.</p>
-<p>Hər şey istədiyiniz kimi qurulduqda, OK ilə təsdiqləyin və səslər SAPI 5-i dəstəkləyən hər hansı proqram üçün hazırdır. Səslər OK və ya Tətbiq et düyməsini sıxdıqda qeydiyyatdan keçir. Windows, necə qurulduğundan asılı olaraq, sizdən administrator icazəsi istəyə bilər.</p>
+<p>Gündə bir dəfə, ekran oxuyucusu səsi işə saldıqda, Espeak DS9 internetdə yeni versiyanın olub-olmadığını yoxlayır. Əgər varsa, o, sizə fokusu dəyişməyən bir Windows bildirişi ilə xəbər verir; onu seçmək yükləmə səhifəsini açır. Parametrlər tabındakı Yeni versiyaları yoxla qutusu yoxlamanı söndürür, Kömək menyusundakı Yeni versiyaları yoxla isə onu tələb əsasında işə salır.</p>
+<p>Hər şey istədiyiniz kimi qurulduqda, OK ilə təsdiqləyin və səslər SAPI 5-i dəstəkləyən istənilən proqram üçün hazırdır. Səslər OK və ya Tətbiq et düyməsinə basdıqda qeydiyyatdan keçir. Windows, necə qurulduğundan asılı olaraq, sizdən administrator icazəsi istəyə bilər.</p>
 
 <h3>Variant redaktoru</h3>
-<p>Bu tabda siz öz səs variantlarınızı yarada və redaktə edə bilərsiniz. Mövcud variantlardan birini açıb tənzimləyə və ya sıfırdan öz variantınızı qura bilərsiniz.</p>
-<p>Siz 45 parametr siyahısı tapacaqsınız, hər biri öz fırlanma idarəetməsi ilə təyin olunur. Dəyəri dəyişdikcə, səsin mətni dəyişikliklə oxuduğunu avtomatik eşidirsiniz. Siz öz mətninizi müvafiq sahəyə yaza və ya yapışdıra bilərsiniz, yaxud menyudan bir mətn faylı (txt) aça bilərsiniz.</p>
-<p>Oxumağı başlamaq üçün bir düymə və əvvəlki ilə sonrakı arasındakı fərqi eşitmək üçün Bypass onay qutusu var. Hər şey istədiyiniz kimi qurulduqda, yeni səs variantınızı saxlaya və Parametrlər tabında dillə birlikdə seçə bilərsiniz. Həmçinin Enter düyməsini sıxaraq nümunə mətni eşidə bilərsiniz, menyuda isə yeni variant, mövcud olanı açmaq, nümunə mətni açmaq və saxlamaq üçün əmrlər var. Nəhayət, bu tabda işinizi dinləmək üçün səs çıxışını seçə bilərsiniz. Bu, Çevirici üçün də tətbiq olunur.</p>
+<p>Bu tabda öz səs variantlarınızı yarada və redaktə edə bilərsiniz. Mövcud variantlardan birini açıb tənzimləyə və ya sıfırdan öz variantınızı qura bilərsiniz.</p>
+<p>Siz hər biri fırlanan idarəetmə ilə təyin olunan 45 parametr siyahısı tapacaqsınız. Dəyəri dəyişdikcə, səsin mətni dəyişikliklə dediyini avtomatik eşidirsiniz. Öz mətninizi müvafiq sahəyə yaza və ya yapışdıra, yaxud menyudan mətn faylı (txt) aça bilərsiniz.</p>
+<p>Hər bir parametr nə edir:</p>
+<ul>
+<li>Ton, baza: səsin hertz ilə baza tonu.</li>
+<li>Melodiya diapazonu: cümlədə tonun nə qədər hərəkət etdiyi; baza tonuna bərabər olduqda, səs monotondur.</li>
+<li>Sürət: faizlə danışıq sürəti.</li>
+<li>Dərinlik (formant 0): saitlərin altında aşağı səs qatı.</li>
+<li>Saitlər (formant 1-dən 3-ə qədər): saitlərin səslənməsini təmin edən rezonanslar.</li>
+<li>Səs rəngi (formant 4 və 5): səsin rəngi və xarakteri.</li>
+<li>Aydınlıq (formant 6-dan 8-ə qədər): daha aydın səs verən zəif yüksək komponentlər.</li>
+<li>Hər bir formant üçün tezlik rezonansı yuxarı və ya aşağı hərəkət etdirir, güc onu daha yüksək və ya yumşaq edir, en isə onu daha yumşaq və ya kəskin edir.</li>
+<li>Sait gücü: saitlərin və n və l kimi cingiltili samitlərin gücü.</li>
+<li>Cingiltisiz samitlər, s və t: fit səslərinin gücü.</li>
+<li>Cingiltili samitlərin səs-küyü, z və d: cingiltili samitlərdəki səs-küy.</li>
+<li>Kobudluq: səs xırıltılı eşidilir (0-dan 7-yə qədər).</li>
+<li>Ton titrəyişi: səsi daha yaşlı göstərən titrəyən ton; böyük dəyərlər səsi qırtlaq səsli edir.</li>
+<li>Exo: millisaniyə ilə gecikmə və exonun gücü.</li>
+<li>Pıçıltı (nəfəs): hər formantda nəfəs səs-küyü; aşağı sait gücü ilə səs pıçıldayır.</li>
+</ul>
+<p>Oxumağa başlamaq üçün bir düymə və əvvəlki ilə sonrakı arasındakı fərqi eşitmək üçün Bypass qutusu var. Hər şey istədiyiniz kimi olduqda, yeni səs variantınızı saxlaya və Parametrlər tabında dillə birlikdə seçə bilərsiniz. Həmçinin Enter düyməsinə basaraq nümunə mətni eşidə bilərsiniz, menyuda yeni variant, mövcud olanı açmaq, nümunə mətni açmaq və saxlamaq üçün əmrlər var. Nəhayət, bu tabda işinizi dinləmək üçün səs çıxışını seçə bilərsiniz. Bu, Çevirici üçün də keçərlidir.</p>
 
 <h3>Çevirici</h3>
-<p>Bu hissə az-çox özünü izah edir. Siz dəstəklənən formatlardan birində (txt, docx, odt, rtf, html, epub) fayl açır, dil və səs variantını seçir, istədiyiniz sürəti, tonu və səs səviyyəsini təyin edirsiniz.</p>
-<p>Necə səsləndiyini eşitmək üçün Sınağı oynat düyməsindən istifadə edin və əgər bəyənsəniz, Başla düyməsini sıxın; adi Saxla dialoqu görünəcək. Yeri seçin, fayl adını yazın, formatı (wav və ya mp3) seçin və hər şeyi Saxla ilə təsdiqləyin.</p>
-<p>İrəliləyiş çubuğu və dayandırmaq üçün düymə görünür və hər şey bitdikdə, Espeak DS9 sizə məlumat verir.</p>
-<p>PCM wav öz parametrləri ilə sıxılmamış səs kimi, mp3 isə 64 kbps mono kimi saxlanılır. Burada daha kiçik fayllara bölmək və ya hissələri elan etmək kimi əlavə seçimlər yoxdur; bu, açılmış sənədi çox çətinlik çəkmədən bir səs faylına çevirən əsas bir vasitədir. Əgər daha mürəkkəb bir şeyə ehtiyacınız varsa, mətni nitqə çevirmək üçün başqa vasitələr də mövcuddur.</p>
+<p>Bu, az-çox özünü izah edir. Dəstəklənən formatlardan birində (txt, docx, odt, rtf, html, epub) fayl açır, dili və səs variantını seçir, istədiyiniz sürəti, tonu və səs səviyyəsini təyin edirsiniz. Burada da variantlar arasında hərəkət etdikcə nümunə cümlə eşidilir.</p>
+<p>Necə səsləndiyini eşitmək üçün Sınağı oynat düyməsindən istifadə edin və əgər bəyənsəniz, Başla düyməsinə basın və adi Saxla dialoqu görünəcək. Yeri seçin, fayl adını yazın, formatı (wav və ya mp3) seçin və hər şeyi Saxla ilə təsdiqləyin.</p>
+<p>İrəliləyiş çubuğu və dayandırmaq üçün düymə görünür və hər şey bitdikdə, Espeak DS9 sizə xəbər verir.</p>
+<p>PCM wav öz parametrləri ilə sıxılmamış səs kimi, mp3 isə 64 kbps mono kimi saxlanılır. Burada daha kiçik fayllara bölmək və ya hissələri elan etmək kimi əlavə seçimlər yoxdur; bu, açılmış sənədi çox çətinlik çəkmədən bir səs faylına çevirən əsas alətdir. Əgər daha mürəkkəb bir şeyə ehtiyacınız varsa, mətni nitqə çevirmək üçün başqa alətlər də mövcuddur.</p>
 
 <h2>JAWS</h2>
-<p>JAWS-da siz Espeak DS9-u hər hansı digər SAPI 5 səsi kimi seçirsiniz: 32-bit səs üçün SAPI 5X sintezatoru və ya 64-bit üçün SAPI 5X 64. Biz 32-bit səsi tövsiyə edirik, çünki 64-bit SAPI səsləri ilə JAWS səs kartı seçimini nəzərə almır.</p>
-<p>Əgər əvvəllər köhnə eSpeak istifadə etmisinizsə və ya artıq səs profiliniz varsa, profildə yeni səsin diliniz üçün seçildiyini yoxlayın, məsələn "eSpeak DS9 az + Michael". Profil səsin adını xatırlayır, əks halda köhnə səs danışmağa davam edir.</p>
+<p>JAWS-da Espeak DS9-u hər hansı digər SAPI 5 səsi kimi seçirsiniz: 32-bit səs üçün SAPI 5X sintezatoru və ya 64-bit üçün SAPI 5X 64. Biz 32-bit səsi tövsiyə edirik, çünki 64-bit SAPI səsləri ilə JAWS səs kartı seçimini nəzərə almır.</p>
+<p>Əgər əvvəllər köhnə eSpeak istifadə etmisinizsə və ya artıq səs profiliniz varsa, profildə yeni səsin diliniz üçün seçildiyini yoxlayın, məsələn "eSpeak DS9 az + Michael". Profil səsin adını yadda saxlayır, əks halda köhnə səs danışmağa davam edir.</p>
 <p>Eyni profildə durğu işarələri səviyyəsini də yoxlayın. O, hər kontekst üçün (PC kursoru, JAWS kursoru, mesajlar, klaviatura, menyular və dialoqlar) ayrıca təyin edilə bilər, ona görə də ümumi səviyyəni dəyişmək hər yerdə işləmir.</p>
 
 <h2>NVDA əlavəsi</h2>
-<p>NVDA əlavəsinin adı onun nə üçün olduğunu bildirir. O, adi qaydada quraşdırılır və onu Əlavələr Mağazasında quraşdırılmış əlavələr altında tapa bilərsiniz. DS9-un nəyə qadir olduğunu göstərməsi üçün NVDA konfiqurasiyanızda üç kiçik şeyi tənzimləyin. NVDA menyusu &gt; Seçimlər &gt; Parametrlər &gt; Nitq:</p>
+<p>NVDA əlavəsinin adı onun nə üçün olduğunu göstərir. O, adi qaydada quraşdırılır və onu Əlavələr Mağazasında quraşdırılmış əlavələr altında tapa bilərsiniz. DS9-un nəyə qadir olduğunu göstərməsi üçün NVDA konfiqurasiyanızda üç kiçik şeyi tənzimləyin. NVDA menyusu &gt; Seçimlər &gt; Parametrlər &gt; Nitq:</p>
 <ul>
 <li>simvol lüğətləri siyahısında, diliniz üçün təklif olunursa, eSpeak DS9-u yandırın,</li>
 <li>CLDR lüğətini söndürün,</li>
-<li>Unicode normallaşdırmasını söndürün.</li>
+<li>Unicode normallaşdırılmasını söndürün.</li>
 </ul>
-<p>Eyni yerdə Hərflərdən dili aşkar et (ß, ü, digər qrafikalar) onay qutusu var: o yandırıldıqda, ß və ya ü olan sözlər və digər qrafikadakı mətn həmin dilin səsi ilə oxunur; söndürüldükdə isə, həmin hərflər təxminən səsin öz dilində oxunur və başqa qrafika elan edilir.</p>
-<p>Gündə bir dəfə, NVDA başladanda, əlavə internetdə yeni versiyanın olub-olmadığını yoxlayır. Əgər varsa, o, quraşdırılıb-quraşdırılmayacağını soruşur və NVDA sonra əlavəni adi qaydada quraşdırır və yenidən başlatmağı təklif edir. Yoxlama NVDA-nın Əlavələr Mağazası parametrlərində, avtomatik əlavə yeniləmələrini deaktiv etməklə söndürülür.</p>
+<p>Eyni yerdə "Hərflərdən dili aşkar et (ß, ü, digər qrafikalar)" qutusu var: o yandırıldıqda, ß və ya ü olan sözlər və digər qrafikadakı mətn həmin dilin səsi ilə oxunur; söndürüldükdə isə həmin hərflər təxminən səsin öz dilində oxunur və başqa qrafika elan edilir.</p>
+<p>Gündə bir dəfə, NVDA işə düşdükdə, əlavə internetdə yeni versiyanın olub-olmadığını yoxlayır. Əgər varsa, o, quraşdırılıb-quraşdırılmayacağını soruşur və NVDA sonra əlavəni adi qaydada quraşdırır və yenidən başlatmağı təklif edir. Yoxlama NVDA-nın Əlavələr Mağazası parametrlərində, avtomatik əlavə yeniləmələrini deaktiv etməklə söndürülür.</p>
 
 <h2>Nəhayət…</h2>
-<p>Ümid edirik ki, yaxşı, etibarlı və çox sürətli nitq sintezatorunun yeni versiyasından zövq alacaqsınız. On il ərzində intensiv istifadə zamanı səhv olduğu nəzərə çarpan hər şey düzəldilib. İstifadəçilərin həyatını asanlaşdıra biləcək bir neçə kiçik vasitə əlavə edilib və ümumilikdə, sizə Espeak DS9 ilə daha çox illər arzulayırıq.</p>
+<p>Ümid edirik ki, yaxşı, etibarlı və çox sürətli nitq sintezatorunun yeni versiyasından zövq alacaqsınız. On illik intensiv istifadə ərzində səhv olduğu nəzərə çarpan hər şey düzəldilib. İstifadəçilərin həyatını asanlaşdıra biləcək bir neçə kiçik alət əlavə edilib və ümumilikdə, sizə Espeak DS9 ilə daha çox illər arzulayırıq.</p>
 </body>
 </html>

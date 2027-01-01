@@ -39,7 +39,7 @@
 <p>Start Espeak DS9 from the Start menu, or from the desktop if you chose the icon. A window opens with three tabs: Settings, Variant editor and Converter.</p>
 
 <h3>Settings</h3>
-<p>Here you choose languages and voice variants. In the tree view of languages, the languages are grouped by continent to make them easier to find. When you have found the language you want, choose the voice variant in the drop-down list.</p>
+<p>Here you choose languages and voice variants. In the tree view of languages, the languages are grouped by continent to make them easier to find. When you have found the language you want, choose the voice variant in the drop-down list. As you move through the list of variants, the program says a sample sentence with the chosen variant.</p>
 <p>The next step is the Add button. If you want more languages, or the same language with several variants, repeat the choice and Add. The voices and variants you have chosen appear in a separate list in the window, where you can also select and remove them.</p>
 <p>Besides the languages, you can set the initial rate, pitch and volume with which Espeak DS9 is registered in the system. You can also choose whether foreign words, or whole parts of a text in other languages, are read in their own language or not.</p>
 <p>Once a day, when a screen reader starts the voice, Espeak DS9 checks on the internet whether a new version exists. If it does, it tells you with a Windows notification that does not move the focus; choosing it opens the download page. The check box Check for new versions on the Settings tab turns the check off, and Help, Check for new versions runs it on request.</p>
@@ -48,10 +48,28 @@
 <h3>Variant editor</h3>
 <p>On this tab you can create and edit your own voice variants. You can open one of the existing variants and adjust it, or build your own from scratch.</p>
 <p>You will find a list of 45 parameters, each set with its spin control. As you change a value, you automatically hear the voice speak the text with the change. You can type or paste your own text into the field for it, or open a text file (txt) from the menu.</p>
+<p>What each parameter does:</p>
+<ul>
+<li>Pitch, base: the base pitch of the voice in hertz.</li>
+<li>Melody range: how much the pitch moves in a sentence; equal to the base pitch, the voice is monotone.</li>
+<li>Speed: the speaking rate in percent.</li>
+<li>Depth (formant 0): a low layer of sound below the vowels.</li>
+<li>Vowels (formants 1 to 3): the resonances that make the vowels sound as they do.</li>
+<li>Voice colour (formants 4 and 5): the colour and character of the voice.</li>
+<li>Clarity (formants 6 to 8): weak high components that give a clearer sound.</li>
+<li>For each formant, frequency moves the resonance up or down, strength makes it louder or softer, and width makes it softer or sharper.</li>
+<li>Vowel strength: the strength of vowels and of voiced consonants such as n and l.</li>
+<li>Unvoiced consonants, s and t: the strength of the hissing sounds.</li>
+<li>Noise of voiced consonants, z and d: the noise in voiced consonants.</li>
+<li>Roughness: the voice sounds creaky (0 to 7).</li>
+<li>Pitch flutter: a wavering pitch that makes the voice sound older; large values make it croaky.</li>
+<li>Echo: the delay in milliseconds and the strength of the echo.</li>
+<li>Whisper (breath): breath noise on each formant; with a low vowel strength the voice whispers.</li>
+</ul>
 <p>There is a button to start reading, and a Bypass check box so you can hear the difference between before and after. When everything is set to your liking, you can save your new voice variant and choose it with a language on the Settings tab. You can also hear the sample text by pressing Enter, and the menu has commands for a new variant, opening an existing one, opening a sample text and saving. Last but not least, on this tab you can choose the sound output for listening to your work. It applies to the Converter too.</p>
 
 <h3>Converter</h3>
-<p>This one is more or less self-explanatory. You open a file in one of the supported formats (txt, docx, odt, rtf, html, epub), choose the language and voice variant, and set the rate, pitch and volume you want.</p>
+<p>This one is more or less self-explanatory. You open a file in one of the supported formats (txt, docx, odt, rtf, html, epub), choose the language and voice variant, and set the rate, pitch and volume you want. Here too a sample sentence is heard as you move through the variants.</p>
 <p>Use Test to hear how it sounds and, if you like it, press Start and the usual Save dialog appears. Choose the location, type the file name, choose the format, wav or mp3, and confirm everything with Save.</p>
 <p>A progress bar and a button to stop appear, and when everything is done, Espeak DS9 tells you so.</p>
 <p>PCM wav is saved with its own parameters as uncompressed sound, and mp3 is saved as 64 kbps mono. There are no further options here, such as splitting into smaller files or announcing parts; this is a basic tool that turns the opened document into one sound file without much fuss. If you need something more sophisticated, there are other tools for converting text to speech.</p>

@@ -195,9 +195,32 @@ namespace EspeakDs9
 
         public static void Timer(int id)
         {
+            if (id == TIMER_SAMPLE)
+            {
+                W.KillTimer(hwnd, (IntPtr)TIMER_SAMPLE);
+                Preview.Request r = sample;
+                sample = null;
+                if (r == null) return;
+                if (speaking != 0) StopSpeaking();
+                r.Text = L.T("Dobar dan, ovo je proba glasa eSpeak DS9.");
+                r.Device = Device;
+                Preview.Play(hwnd, r);   // 0 while converting: then nothing is heard
+                return;
+            }
             if (id != TIMER_SPEAK) return;
             W.KillTimer(hwnd, (IntPtr)TIMER_SPEAK);
             Speak();
+        }
+
+        // DS9: moving through a Variant list (Settings tab, Converter) says the sample sentence with that
+        // variant, once the choice rests (author, 2027-01-01). Rate, pitch and volume come with the request.
+        const int TIMER_SAMPLE = 2;
+        static Preview.Request sample;
+
+        public static void SampleSoon(Preview.Request r)
+        {
+            sample = r;
+            W.SetTimer(hwnd, (IntPtr)TIMER_SAMPLE, 600, IntPtr.Zero);
         }
 
         // ---------- preview ----------

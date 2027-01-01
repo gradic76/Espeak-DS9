@@ -33,22 +33,25 @@ namespace EspeakDs9
             Action<string, int, string, int, int, int> add = (line, ix, label, min, max, d) =>
                 p.Add(new Param { Line = line, Index = ix, Label = label, Min = min, Max = max, Default = d });
             add("pitch", 0, L.T("Visina, osnovna (Hz)"), 20, 400, 82);
-            add("pitch", 1, L.T("Visina, gornja (Hz)"), 20, 600, 118);
+            // DS9: names by what each value does, after eSpeak's docs/voices.html (author, 2027-01-01)
+            add("pitch", 1, L.T("Raspon melodije (Hz)"), 20, 600, 118);
             add("speed", 0, L.T("Brzina (posto)"), 30, 400, 100);
             for (int f = 0; f <= 8; f++)
             {
-                add("formant" + f, 0, L.F("Formant {0}, frekvencija (posto)", f), 0, 400, 100);
-                add("formant" + f, 1, L.F("Formant {0}, jačina (posto)", f), 0, 400, formantHeight[f]);
-                add("formant" + f, 2, L.F("Formant {0}, širina (posto)", f), 0, 400, formantWidth[f]);
+                // formant 0 a low layer, 1-3 the vowels, 4-5 the voice's colour, 6-8 weak high clarity
+                string role = f == 0 ? L.T("Dubina") : f <= 3 ? L.T("Samoglasnici") : f <= 5 ? L.T("Boja glasa") : L.T("Jasnoća");
+                add("formant" + f, 0, L.F("{0} (formant {1}), frekvencija (posto)", role, f), 0, 400, 100);
+                add("formant" + f, 1, L.F("{0} (formant {1}), jačina (posto)", role, f), 0, 400, formantHeight[f]);
+                add("formant" + f, 2, L.F("{0} (formant {1}), širina (posto)", role, f), 0, 400, formantWidth[f]);
             }
-            add("voicing", 0, L.T("Zvučnost (posto)"), 0, 400, 100);
-            add("consonants", 0, L.T("Suglasnici, jačina (posto)"), 0, 400, 90);
-            add("consonants", 1, L.T("Zvučni suglasnici, jačina (posto)"), 0, 400, 100);
-            add("roughness", 0, L.T("Hrapavost"), 0, 7, 2);
-            add("flutter", 0, L.T("Treperenje"), 0, 50, 2);
+            add("voicing", 0, L.T("Jačina samoglasnika (posto)"), 0, 400, 100);
+            add("consonants", 0, L.T("Bezvučni suglasnici, s i t (posto)"), 0, 400, 90);
+            add("consonants", 1, L.T("Šum zvučnih suglasnika, z i d (posto)"), 0, 400, 100);
+            add("roughness", 0, L.T("Hrapavost, škripav glas"), 0, 7, 2);
+            add("flutter", 0, L.T("Drhtanje visine, stariji glas"), 0, 50, 2);
             add("echo", 0, L.T("Jeka, kašnjenje (ms)"), 0, 250, 0);
             add("echo", 1, L.T("Jeka, jačina (posto)"), 0, 100, 0);
-            for (int b = 1; b <= 8; b++) add("breath", b - 1, L.F("Dah, formant {0}", b), 0, 400, 0);
+            for (int b = 1; b <= 8; b++) add("breath", b - 1, L.F("Šapat (dah), formant {0}", b), 0, 400, 0);
             return p;
         }
 
