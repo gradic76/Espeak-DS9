@@ -121,3 +121,17 @@ jobs:
           path: |
             out/apple/mac/espeak
             out/apple/ios/libespeak-ds9.a
+
+  # eSpeak DS9 for iOS: app + speech synthesis extension, an unsigned .ipa for sideloading
+  ios:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the iOS app
+        run: bash ds9/apple/build-ios.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: espeak-ds9-ios
+          path: out/ios/EspeakDS9.ipa

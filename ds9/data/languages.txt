@@ -1,0 +1,86 @@
+# eSpeak DS9 languages: voice file|continent|Croatian name (from ds9/settings/Voices.cs, author 2027-01-01).
+# Shared by the iOS app; a voice file not listed here goes to "Ostali jezici" under its own code.
+an|Europa|aragonski
+bg|Europa|bugarski
+bs|Europa|bosanski
+ca|Europa|katalonski
+cs|Europa|češki
+cy|Europa|velški
+da|Europa|danski
+de|Europa|njemački
+el|Europa|grčki
+en|Europa|engleski
+en-n|Europa|engleski (sjeverna Engleska)
+en-rp|Europa|engleski (Received Pronunciation)
+en-sc|Europa|engleski (Škotska)
+en-wm|Europa|engleski (West Midlands)
+es|Europa|španjolski
+et|Europa|estonski
+eu|Europa|baskijski
+fi|Europa|finski
+fr|Europa|francuski
+fr-be|Europa|francuski (Belgija)
+ga|Europa|irski
+gd|Europa|škotski gaelski
+hr|Europa|hrvatski
+hu|Europa|mađarski
+is|Europa|islandski
+it|Europa|talijanski
+lt|Europa|litavski
+lv|Europa|latvijski
+mk|Europa|makedonski
+nl|Europa|nizozemski
+no|Europa|norveški
+pl|Europa|poljski
+pt-pt|Europa|portugalski (Portugal)
+ro|Europa|rumunjski
+ru|Europa|ruski
+sk|Europa|slovački
+sl|Europa|slovenski
+sq|Europa|albanski
+sr|Europa|srpski
+sv|Europa|švedski
+as|Azija|asamski
+az|Azija|azerbajdžanski
+bn|Azija|bengalski
+fa|Azija|perzijski
+fa-pin|Azija|perzijski (latinica)
+gu|Azija|gudžaratski
+hi|Azija|hindski
+hy|Azija|armenski
+hy-west|Azija|armenski (zapadni)
+id|Azija|indonezijski
+ka|Azija|gruzijski
+kn|Azija|kanada
+ko|Azija|korejski
+ku|Azija|kurdski
+ml|Azija|malajalamski
+ms|Azija|malajski
+ne|Azija|nepalski
+or|Azija|orija
+pa|Azija|pandžapski
+si|Azija|sinhaleški
+ta|Azija|tamilski
+te|Azija|teluški
+tr|Azija|turski
+ur|Azija|urdski
+vi|Azija|vijetnamski
+vi-hue|Azija|vijetnamski (Hue)
+vi-sgn|Azija|vijetnamski (Saigon)
+zh|Azija|kineski (mandarinski)
+zh-yue|Azija|kineski (kantonski)
+af|Afrika|afrikaans
+am|Afrika|amharski
+sw|Afrika|svahili
+en-us|Amerika|engleski (SAD)
+en-wi|Amerika|engleski (Zapadna Indija)
+es-la|Amerika|španjolski (Latinska Amerika)
+kl|Amerika|grenlandski
+nci|Amerika|klasični nahuatl
+pap|Amerika|papiamento
+pt|Amerika|portugalski (Brazil)
+eo|Ostali jezici|esperanto
+grc|Ostali jezici|starogrčki
+jbo|Ostali jezici|lojban
+la|Ostali jezici|latinski
+lfn|Ostali jezici|lingua franca nova

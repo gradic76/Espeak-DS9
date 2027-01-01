@@ -1,0 +1,115 @@
+# eSpeak DS9 for iOS: the XcodeGen description of the Xcode project (made on the macOS runner, job "ios").
+# App "eSpeak DS9" (settings: language, variant, test, add) and its speech synthesis extension
+# (AVSpeechSynthesisProviderAudioUnit), which makes the voices system voices for VoiceOver.
+# Both use the engine (../src, synchronous) and espeak-data; the voices chosen in the app reach the
+# extension through the app group.
+name: EspeakDS9
+options:
+  bundleIdPrefix: hr.nemoviz
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CLANG_CXX_LANGUAGE_STANDARD: gnu++11
+    GCC_PREPROCESSOR_DEFINITIONS: ["LIBRARY=1", "DS9_NO_ASYNC=1", "$(inherited)"]
+    OTHER_CPLUSPLUSFLAGS: ["-w", "-Wno-c++11-narrowing", "-fno-exceptions"]
+    HEADER_SEARCH_PATHS: ["$(SRCROOT)/../src"]
+    SWIFT_OBJC_BRIDGING_HEADER: Shared/Bridging.h
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGNING_ALLOWED: "NO"
+    OTHER_LDFLAGS: ["-lc++"]   # the engine is C++
+
+targets:
+  EspeakEngine:
+    type: library.static
+    platform: iOS
+    sources:
+      - path: ../src
+        includes:
+          - speak_lib.cpp
+          - compiledict.cpp
+          - dictionary.cpp
+          - intonation.cpp
+          - readclause.cpp
+          - setlengths.cpp
+          - numbers.cpp
+          - synth_mbrola.cpp
+          - synthdata.cpp
+          - synthesize.cpp
+          - translate.cpp
+          - mbrowrap.cpp
+          - tr_languages.cpp
+          - voices.cpp
+          - wavegen.cpp
+          - phonemelist.cpp
+          - klatt.cpp
+          - sonic.cpp
+
+  EspeakDS9:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - Shared
+      - path: ../espeak-data
+        type: folder
+        buildPhase: resources
+      - path: ../ds9/data/languages.txt
+        buildPhase: resources
+    dependencies:
+      - target: EspeakEngine
+      - target: EspeakDS9Voice
+        embed: true
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: eSpeak DS9
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        CFBundleDevelopmentRegion: hr
+    entitlements:
+      path: App/EspeakDS9.entitlements
+      properties:
+        com.apple.security.application-groups: [group.hr.nemoviz.espeakds9]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: hr.nemoviz.espeakds9
+
+  EspeakDS9Voice:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Extension
+      - Shared
+      - path: ../espeak-data
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - target: EspeakEngine
+    info:
+      path: Extension/Info.plist
+      properties:
+        CFBundleDisplayName: eSpeak DS9
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.AudioUnit
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).AudioUnitFactory
+          NSExtensionAttributes:
+            AudioComponents:
+              - description: eSpeak DS9
+                manufacturer: Nmvz
+                name: "Nemoviz: eSpeak DS9"
+                sandboxSafe: true
+                subtype: ds9e
+                tags: [Speech Synthesizer]
+                type: ausp
+                version: 1
+                factoryFunction: $(PRODUCT_MODULE_NAME).AudioUnitFactory
+    entitlements:
+      path: Extension/EspeakDS9Voice.entitlements
+      properties:
+        com.apple.security.application-groups: [group.hr.nemoviz.espeakds9]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: hr.nemoviz.espeakds9.voice
