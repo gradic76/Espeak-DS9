@@ -1,0 +1,566 @@
+hr|H.E.P.|x'@,Ep,@
+hr|HEP|x'Ep
+hr|d.o.o.|d'@,o,o
+hr|D.O.O.|d'@,o,o
+hr|Tvrtka Primjer d.o.o. iz Zagreba|tvR2tk'a pr**'imjeR d'@,o,o 'iz z'agr**Eb&
+hr|d. d.|d'@ d'@
+hr|j.d.o.o.|j'@2d,@,o,o
+hr|U.S.A.|'us,@,&
+hr|npr.|n'@p,@R,@
+hr|npr. kruške|n'@p,@R,@ kr**'uSkE
+hr|tj.|t'@j,@2
+hr|itd.|'it,@d,@
+hr|i sl.|I s'@l,@
+hr|dr. Horvat|d'@R,@  x'oRv&t
+hr|prof. dr. sc.|pr**'ov d'@R,@ s'@ts,@
+hr|br. 5|b'@R,@  p'Et
+hr|str. 12|s'@t,@R,@  dv'anaIst
+hr|sv. Ivan|s'@v,@  'iv&n
+hr|o.p.|'op,@
+hr|a.k.a.|'ak,@,&
+hr|e-mail|'Em'aIl
+hr|M.U.P.|m'@,Up,@
+hr|R.H.|R'@x,@
+hr|s.r.o.|s'@R,@,o
+hr|k.u.k.|k'@,Uk,@
+hr|21 °C|dv,adEsEtj'ed&n st'up&n^ ts'ElzIj&
+hr|21°C|dv,adEsEtj'ed&n st'up&n^ ts'ElzIj&
+hr|21°Celcius|dv,adEsEtj'ed&n st'up&n^ ts'ElzIj&
+hr|21 °Celcius|dv,adEsEtj'ed&n st'up&n^ ts'ElzIj&
+hr|21 ° Celcius|dv,adEsEtj'ed&n st'up&n^ ts'ElzIj&
+hr|2°Celcius|dv'a st'upn^& ts'ElzIj&
+hr|5°Celsius|p'Et st'upn^ev& ts'ElzIj&
+hr|100°Fahrenheit|st'o_ st'upn^ev& f'AREnh,Ajt&
+hr|36,6°Celcius|tr**,idEsEtS'Est _:z'a*Ez_ S'Est st'upn^& ts'ElzIj&
+hr|Temperatura je 21°Celcius.|t'EmpER,&tUR& je dv,adEsEtj'ed&n st'up&n^ ts'ElzIj&
+hr|Bok 😀|b'ok n'asmij,ano l'itsE
+hr|👍|p'aladz g'oRE
+hr|👍🏽|p'aladz g'oRE m'aslin,asta b'oja k'oZE
+hr|🇭🇷|z'astava xR2v'atska
+hr|🇭🇷🇩🇪|z'ast&v& xR2v'atsk&_z'ast&v& n^'em&tSk&
+hr|👨‍👩‍👧|'obitEl^ m'uSkARadz Z'Ena 'i dj'evojtS,itsa
+hr|👩‍⚕️|l'ijetSn,itsa
+hr|❤️|tsR2v'Eno sR2ts'E
+hr|🥹|l'itsE k'oje s'E s'uzdR2Zava 'ot s'uza
+hr|🫠|l'itsE k'oje s'E t'opi
+hr|😂😂😂|tr**'i l'itsE s'a s'uz&m& r**'adosn,Its&m&
+hr|😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂|p'EtnaIst l'itsE s'a s'uz&m& r**'adosn,Its&m&
+hr|😀😂|n'asmIj,&no l'itsE_l'itsE s'a s'uz&m& r**'adosn,Its&m&
+hr|Super 👍 hvala!|s'upER p'aladz g'oRE xv'al&
+hr|✓ gotovo|g'otovo
+hr|♪ ♞ ☀ ☎|'osmiNka s'untsE t'ElEfon
+hr|🅰|'a
+hr|🏳️‍🌈|z'astava d'uginih b'oja
+hr|5️⃣|p'Et
+hr|1 & 2|j'ed&n 'End dv'a
+hr|a @ @ b točka hr|& pr**'i pr**'i b'@ t'otSk& x'@R,@
+hr|# 5|l^'estvE p'Et
+hr|Coca Cola™|ts'ots& ts'ol& Z'ig
+hr|Windows®|v'indofs r**'EgIstr**,IR&no
+hr|a · b|& sr**'Edn^& t'otSk& b'@
+hr|£5|p'Et f'untI
+hr|₹5|p'Et r**'upIj&
+hr|$ 5|p'Ed d'olAR&
+hr|60 km / h|S'EzdEsEt k'ilom,EtAR& n'a s'at
+hr|5 m ²|p'Et kv'adr**&tnIh m'EtAR&
+hr|½|p'olov,In&
+hr|3 ‰|tr**'i pr**'omIl&
+hr|5′ 6″|p'Et m'inUt& S'Est s'EkUndI
+hr|XIV|'iks,Iv,@
+hr|150.000,23|st'o_ p'EdEsEt t'isUtS;& _:z'a*Ez_ dv,adEsEttr**'i
+hr|Proba znakova za čitače, svaki redak posebno. 1 & 2 a @ @ b točka hr # 5 Coca Cola™ Windows® a · b £5 ¥5 ¢5 ₹5 ₽5 ₺5 ₩5 ₿5 ₴5 ₣5 $ 5 60 km / h 21 ° Celcius 5 m ² ½ 3 ‰ 5′ 6″ XIV 150.000,23 😂😂😂 Kraj probe.|pr**'ob& zn'akov& z'a tS'it&tSE  sv'akI; r**'Ed&k p'osEbno  j'ed&n 'End dv'a_:_: & pr**'i pr**'i b'@ t'otSk& x'@R,@ l^'estvE p'Et ts'ots& ts'ol& Z'ig v'indofs r**'EgIstr**,IR&no_:_: & sr**'Edn^& t'otSk& b'@ p'Et j'en& p'Et ts'EntI p'Et r**'upIj& p'Et r**'ub&l^& p'Et l'iR& p'Et v'on& p'Ed b'itko,In& p'Ed gr**'ivn^I p'Et fr**'an&k& p'Ed d'olAR& p'Ed d'olAR& S'EzdEsEt k'ilom,EtAR& n'a s'ad dv,adEsEtj'ed&n st'up&n^ ts'ElzIj& p'Et kv'adr**&tnIh m'EtAR& p'olov,In& tr**'i pr**'omIl& p'Et m'inUt& S'Est s'EkUndI; 'iks,Iv,@ st'o_ p'EdEsEt t'isUtS;& _:z'a*Ez_ dv,adEsEttr**'i tr**'i l'itsE s'a s'uz&m& r**'adosn,Its&m& kr**'Aj pr**'obE
+hr|Ovo je - test (u zagradi) i "navodnici", te 'apostrofi'.|'ovo je_:_: t'Est_:_: U z'agr**&dI_:_: I_:_: n'avodn,ItsI  t'E_:_: 'apostr**,ofI
+hr|Crtica – en, crtica — em, tri točke… i znak § 5.|tsR2t'its&  'En  tsR2t'its&  'Em  tr**'i t'otSkE tr**'i t'otSke  I zn'ak 'odlom&k p'Et
+hr|Popis: prvo; drugo! Treće? [uglata] {vitičasta} <manje>.|p'opIs  pR2v'o  dr**'ugo  tr**'EtS;E _:_: 'ugl&t&_:_:_:_: v'itItS,&st&_:_:_:_: m'an^e
+hr|- stavka jedan|st'afk& j'ed&n
+hr|1. stavka dva|j'ed&n st'afk& dv'a
+hr|Datoteka emojiji-rezultat.txt u mapi D:\Claude\Espeak.|d'atot,Ek& 'Emoj,IjI;r**'EzUlt&t t'otSk& t'@,Ikst,@_! U m'apI d'@ dv'ototSk&b'EkslES tsl'aUdE b'EkslES 'EspE&k
+hr|Rezultat (2026-12-28) i ½ te © ® ™ ° ± × ÷.|r**'EzUlt&t_:_: dv'ije t'isUtS;e dv,adEsEtS'Ezd dv'anaIzd dv,adEsEt'os&m_:_: I p'olov,In& t'E 'aUtoRsk,& pr**av& r**'EgIstr**,IR&no Z'ik st'up&n^ pl'us m'inUs p'ut& p'odijel^,eno
+hr|Luj XIV.|l'uj_ 'iks,Iv,@
+hr|Ivan Pavao II.|'iv&n p'av&o 'i;,I
+hr|poglavlje III|p'ogl&vlje 'i;,I;,I
+hr|XXI. stoljeće|'iks,Iks,I st'ol^etS;E
+hr|Henrik VIII|x'Enr**Ik v'@,I;,I;,I
+hr|I. dio|I d'i;o
+hr|II. svjetski rat|'i;,I svj'etskI; r**'at
+hr|MMXXVI|m'@m,@,Iks,Iksv,@,I
+hr|VI smo došli|v'@,I smo d'oSlI
+hr|Vidim VI|v'idIm v'@,I
+hr|majica XL|m'AjIts& 'iksl,@
+hr|veličina XXL|v'ElItS,In& 'iks,Iksl,@
+hr|M i L|m'@ I l'@
+hr|MIX|m'@,I;,Iks
+hr|CIVIL|ts'ivIl
+hr|CD i DVD|ts'@d,@ I d'@v,@d,@
+hr|XIVA|ks'iv&
+hr|mix|m'iks
+hr|LX|l'@,Iks
+hr|XC|'iksts,@
+hr|MCMLXIV|m'@ts,@m,@l,@,Iks,Iv,@
+hr|DID|d'id
+hr|MIC|m'its
+hr|LID|l'id
+hr|MDC|m'@d,@ts,@
+hr|MM|m'@m,@
+hr|MMM|m'@m,@m,@
+hr|MMMM|m'@m,@m,@m,@
+hr|300 K|tr**'ist'o_ k'@
+hr|1 K|j'ed&n k'ElvIn
+hr|2K|dv'a k'ElvIn&
+hr|273°K|dvj'est'o s,Ed&md,EsEttr**'i k'ElvIn&
+hr|80°Ré|'os&md,EsEt st'upn^ev& r**'Eom,IR&
+hr|2°Re|dv'a st'upn^& r**'Eom,IR&
+hr|500°R|p'Etst'o_ st'upn^ev& r**'ENkIn&
+hr|5° raste|p'Et st'upn^ev& r**'astE
+hr|1.234|t'isUtS;U_! dvj'est'o tr**,idEsEttS'EtIRI
+hr|12.345|dv'anaIst t'isUtS;&_! tr**'ist'o_ tS,Etr-d,EsEtp'Et
+hr|123.456|st'o_ dv,adEsEttr**'i t'isUtS;e_! tS'EtIRIst'o_ p,EdEsEtS'Est
+hr|1.234.567|m'ilijUn_! dvj'est'o tr**,idEsEttS'EtIRI t'isUtS;e_! p'Etst'o_ S,EzdEsEts'Ed&m
+hr|12.500,00 €|dv'anaIst t'isUtS;&_! p'Etst'o_ _:z'a*Ez_n'ul&n'ul& 'EUR&
+hr|1.000|t'isUtS;U
+hr|10.000.000|d'EsEt m'ilij,Una
+hr|1 234|t'isUtS;U_! dvj'est'o tr**,idEsEttS'EtIRI
+hr|1 234 567|m'ilijUn_! dvj'est'o tr**,idEsEttS'EtIRI t'isUtS;e_! p'Etst'o_ S,EzdEsEts'Ed&m
+hr|150 000,23|st'o_ p'EdEsEt t'isUtS;& _:z'a*Ez_ dv,adEsEttr**'i
+hr|Imam 2 300 eura.|,Im&m dv'ije t'isUtS;e_! tr**'ist'o_ 'EUR&
+hr|150000.23|st'o_ p'EdEsEt t'isUtS;& t'otSk& dv,adEsEttr**'i
+hr|3.14|tr**'i t'otSk& tS'Etr-naIst
+hr|1.5|j'ed&n t'otSk& p'Et
+hr|1.2345|j'ed&n t'otSk& dv'ije t'isUtS;e tr**'ist'o_ tS,Etr-d,EsEtp'Et
+hr|12.34.567|dv'anaIst t'otSk& tr**,idEsEttS'EtIRI t'otSk& p'Etst'o_ S,EzdEsEts'Ed&m
+hr|192.168.1.1|st'o_ d,EvEd,EsEddv'a t'otSk& st'o_ S,EzdEsEt'os&m t'otSk& j'ed&n t'otSk& j'ed&n
+hr|10.0.0.1|d'EsEt t'otSk& n'ul& t'otSk& n'ul& t'otSk& j'ed&n
+hr|verzija 1.234|v'ERzIj& t'isUtS;U_! dvj'est'o tr**,idEsEttS'EtIRI
+hr|28.12.2026.|dv,adEsEt'os&m t'otSk& dv'anaIst t'otSk& dv'ije t'isUtS;e dv,adEsEtS'Est
+hr|1.12.|j'ed&n t'otSk& dv'anaIst
+hr|12.000.|dv'anaIst t'isUtS;&
+hr|2026.|dv'ije t'isUtS;e dv,adEsEtS'Est
+hr|1.234.|t'isUtS;U_! dvj'est'o tr**,idEsEttS'EtIRI
+hr|5 100|p'Et t'isUtS;&_! st'o_
+hr|stranice 5 do 100|str**'anItsE p'Ed d'o st'o_
+hr|1, 234|j'ed&n  dvj'est'o tr**,idEsEttS'EtIRI
+hr|1,234|j'ed&n _:z'a*Ez_ dv'a tr**'i tS'EtIRI
+hr|0.500|n'ul& t'otSk& p'Etst'o_
+hr|telefon 091 234 5678|t'ElEfon n'ul& d,EvEd,EsEtj'ed&n dvj'est'o tr**,idEsEttS'EtIRI p'Et t'isUtS;& S'Est'o s,Ed&md,EsEt'os&m
+hr|01 4567 890|n'ul& j'ed&n tS'EtIRI t'isUtS;e p'Etst'o_ S,EzdEsEts'Ed&m 'os&mst'o_ d'EvEd,EsEt
+hr|+385 91 234 5678|pl'us tr**'ist'o_ ,os&md,EsEtp'Ed d,EvEd,EsEtj'ed&n dvj'est'o tr**,idEsEttS'EtIRI p'Et t'isUtS;& S'Est'o s,Ed&md,EsEt'os&m
+hr|091/234-5678|n'ul& d,EvEd,EsEtj'ed&n kr**'oz_ dvj'est'o tr**,idEsEttS'EtIRI p'Et t'isUtS;& S'Est'o s,Ed&md,EsEt'os&m
+hr|1234567|m'ilijUn_! dvj'est'o tr**,idEsEttS'EtIRI t'isUtS;e_! p'Etst'o_ S,EzdEsEts'Ed&m
+hr|150000|st'o_ p'EdEsEt t'isUtS;&
+hr|1234567.89|m'ilijUn_! dvj'est'o tr**,idEsEttS'EtIRI t'isUtS;e_! p'Etst'o_ S,EzdEsEts'Ed&m t'otSk& ,os&md,EsEdd'EvEt
+hr|150 000.23|st'o_ p'EdEsEt t'isUtS;& t'otSk& dv,adEsEttr**'i
+hr|1 m²|j'ed&n kv'adr**&tnI m'EtAR
+hr|2 m²|dv'a kv'adr**&tn& m'Etr**&
+hr|5 m²|p'Et kv'adr**&tnIh m'EtAR&
+hr|25 m²|dv,adEsEtp'Et kv'adr**&tnIh m'EtAR&
+hr|3 m³|tr**'i k'ubn& m'Etr**&
+hr|10 km²|d'EsEt kv'adr**&tnIh k'ilom,EtAR&
+hr|4 cm²|tS'EtIRI kv'adr**&tn& ts'EntIm,Etr**&
+hr|x²|'iks 'EksponEnd dv'a
+hr|10³|d'EsEt 'EksponEnt tr**'i
+hr|2⁵|dv'a 'EksponEnt p'Et
+hr|H₂O|x'@ 'indEkz dv'a 'o
+hr|CO₂|ts'o 'indEkz dv'a
+hr|1 °C|j'ed&n st'up&n^ ts'ElzIj&
+hr|2 °C|dv'a st'upn^& ts'ElzIj&
+hr|5 °C|p'Et st'upn^ev& ts'ElzIj&
+hr|-5 °C|m'inUs p'Et st'upn^ev& ts'ElzIj&
+hr|36,6 °C|tr**,idEsEtS'Est _:z'a*Ez_ S'Est st'upn^& ts'ElzIj&
+hr|100 °F|st'o_ st'upn^ev& f'AREnh,Ajt&
+hr|90°|d'EvEd,EsEt st'upn^ev&
+hr|45° 30′|tS,Etr-d,EsEtp'Et st'upn^ev& tr**'idEsEt m'inUt&
+hr|¼|tS'EtvR2tIn&
+hr|¾|tr**'i tS'EtvR2tInE
+hr|⅓|tr**'EtS;In&
+hr|⅔|dv'ije tr**'EtS;InE
+hr|⅛|'osmIn&
+hr|1½|j'ed&n i p'olov,In&
+hr|1/2|j'ed&n kr**'oz_ dv'a
+hr|3/4|tr**'i kr**'oz_ tS'EtIRI
+hr|2/3|dv'a kr**'oz_ tr**'i
+hr|5 %|p'Et p'osto
+hr|2,5 %|dv'a _:z'a*Ez_ p'Et p'osto
+hr|10 €|d'EsEt 'EUR&
+hr|1 €|j'ed&n 'EURo
+hr|2,50 €|dv'a _:z'a*Ez_ p'EdEsEt 'EUR&
+hr|$5|p'Ed d'olAR&
+hr|100 kn|st'o_ k'@n,@
+hr|50 HRK|p'EdEsEt x'@R,@k,@
+hr|5 km/h|p'Et k'ilom,EtAR& n'a s'at
+hr|100 km|st'o_ k'@m,@
+hr|1 kg|j'ed&n k'@g,@
+hr|2 kg|dv'a k'@g,@
+hr|5 kg|p'Et k'@g,@
+hr|250 g|dvj'est'o p'EdEsEd g'@
+hr|1,5 l|j'ed&n _:z'a*Ez_ p'Et l'@
+hr|500 ml|p'Etst'o_ m'@l,@
+hr|3 cm|tr**'i ts'@m,@
+hr|12 mm|dv'anaIst m'@m,@
+hr|1 h|j'ed&n x'@
+hr|2 min|dv'a m'in
+hr|5 s|p'Et s'@
+hr|1 kWh|j'ed&n k'@ dv'ostr**Uk,o v@x,@
+hr|220 V|dvj'est'o dv'adEsEt v'@
+hr|60 Hz|S'EzdEsEt x'@z,@
+hr|5 MB|p'Et m'@b,@
+hr|2 GB|dv'a g'@b,@
+hr|1.|j'ed&n
+hr|2.|dv'a
+hr|21.|dv,adEsEtj'ed&n
+hr|28. 12. 2026.|dv,adEsEt'os&m  dv'anaIst  dv'ije t'isUtS;e dv,adEsEtS'Est
+hr|10:45|d'EsEd dv'ototSk& tS,Etr-d,EsEtp'Et
+hr|3,14|tr**'i _:z'a*Ez_ tS'Etr-naIst
+hr|-7|m'inUs s'Ed&m
+hr|+3|pl'us tr**'i
+hr|5 ± 0,1|p'Et pl'us m'inUs n'ul& _:z'a*Ez_ j'ed&n
+hr|2 × 3|dv'a p'ut& tr**'i
+hr|6 ÷ 2|S'Est p'odijel^,eno dv'a
+hr|a ≈ b|& pr**'iblIZno b'@
+hr|a ≠ b|& n,Ije j'edn&ko b'@
+hr|a ≤ b|& m'an^e ,IlI j'edn&ko b'@
+hr|a ≥ b|& v'EtS;E ,IlI j'edn&ko b'@
+hr|a → b|& str**'ElIts& d'Esno b'@
+hr|∞|b'Eskon,&tSno
+hr|√2|k'oRIjen dv'a
+hr|§ 5|'odlom&k p'Et
+hr|№ 5|br**'oj p'Et
+hr|1. siječnja|j'ed&n s'ijetSn^&
+hr|22 °C|dv,adEsEddv'a st'upn^& ts'ElzIj&
+hr|25 °C|dv,adEsEtp'Et st'upn^ev& ts'ElzIj&
+hr|11 °C|j'ed&naIst st'upn^ev& ts'ElzIj&
+hr|12 °C|dv'anaIst st'upn^ev& ts'ElzIj&
+hr|2,5 °C|dv'a _:z'a*Ez_ p'Et st'upn^& ts'ElzIj&
+hr|0 °C|n'ul& st'upn^ev& ts'ElzIj&
+hr|45° 30′ 15″|tS,Etr-d,EsEtp'Et st'upn^ev& tr**'idEsEt m'inUt& p'EtnaIst s'EkUndI
+hr|1′|j'edn& m'inUt&
+hr|2′|dv'ije m'inUtE
+hr|21′|dv,adEsEtj'edn& m'inUt&
+hr|5m²|p'Et kv'adr**&tnIh m'EtAR&
+hr|120 km/h|st'o_ dv'adEsEt k'ilom,EtAR& n'a s'at
+hr|1 km/h|j'ed&n k'ilom,EtAR n'a s'at
+hr|10 m/s|d'EsEt m'EtAR&_! U s'EkUndI
+hr|100 Mbit/s|st'o_ m'Eg&b,It&_! U s'EkUndI
+hr|2 €|dv'a 'EUR&
+hr|5 €|p'Et 'EUR&
+hr|21 €|dv,adEsEtj'ed&n 'EURo
+hr|1.000 €|t'isUtS;U 'EUR&
+hr|1.001 €|t'isUtS;U_! j'ed&n 'EURo
+hr|$1|j'ed&n d'olAR
+hr|$2,50|dv'a _:z'a*Ez_ p'EdEsEd d'olAR&
+hr|€ 10|d'EsEt 'EUR&
+hr|£1|j'edn& f'unt&
+hr|£2|dv'ije f'untE
+hr|21 £|dv,adEsEtj'edn& f'unt&
+hr|1 £|j'edn& f'unt&
+hr|100 ¥|st'o_ j'en&
+hr|5 ¢|p'Et ts'EntI
+hr|2 ₽|dv'a r**'ubl^&
+hr|1 ₺|j'edn& l'iR&
+hr|10 ₿|d'EsEd b'itko,In&
+hr|2 lisice|dv'a l'isItsE
+hr|21.000|dv,adEsEtj'edn& t'isUtS;&
+hr|21.000.000.000|dv,adEsEtj'edn& m'ili;,aRd&
+hr|5 ° celzija|p'Et st'upn^ev& ts'ElzIj&
+hr|Temperatura je 21 °C, a vjetar 30 km/h.|t'EmpER,&tUR& je dv,adEsEtj'ed&n st'up&n^ ts'ElzIj&  & vj'etAR tr**'idEsEt k'ilom,EtAR& n'a s'at
+hr|Stan od 65 m² košta 150.000 €.|st'an 'ot S,EzdEsEtp'Et kv'adr**&tnIh m'EtAR& k'oSt& st'o_ p'EdEsEt t'isUtS;& 'EUR&
+hr|Proba znakova za čitače, svaki redak posebno.|pr**'ob& zn'akov& z'a tS'it&tSE  sv'akI; r**'Ed&k p'osEbno
+hr|a@b.hr|& pr**'i b'@ t'otSk& x'@R,@
+hr|Coca-Cola™|ts'ots&ts'ol& Z'ig
+hr|a·b|& sr**'Edn^& t'otSk& b'@
+hr|¥5|p'Et j'en&
+hr|¢5|p'Et ts'EntI
+hr|₽5|p'Et r**'ub&l^&
+hr|₺5|p'Et l'iR&
+hr|₩5|p'Et v'on&
+hr|₴5|p'Ed gr**'ivn^I
+hr|₣5|p'Et fr**'an&k&
+hr|60 km/h|S'EzdEsEt k'ilom,EtAR& n'a s'at
+hr|Kraj probe.|kr**'Aj pr**'obE
+sr|H.E.P.|x'@,Ep,@
+sr|HEP|x'Ep
+sr|d.o.o.|d'@,o,o
+sr|D.O.O.|d'@,o,o
+sr|Tvrtka Primjer d.o.o. iz Zagreba|tvR2tk'a pr*'imjeR d'@,o,o 'iz z'agr*Eb&
+sr|d. d.|d'@ d'@
+sr|j.d.o.o.|j'@2d,@,o,o
+sr|U.S.A.|'us,@,&
+sr|npr.|n'@p,@R,@
+sr|npr. kruške|n'@p,@R,@ kr*'uSkE
+sr|tj.|t'@j,@2
+sr|itd.|'it,@d,@
+sr|i sl.|I s'@l,@
+sr|dr. Horvat|d'@R,@  x'oRv&t
+sr|prof. dr. sc.|pr*'ov d'@R,@ s'@ts,@
+sr|br. 5|b'@R,@  p'Et
+sr|str. 12|s'@t,@R,@  dv'anaEst
+sr|sv. Ivan|s'@v,@  'iv&n
+sr|o.p.|'op,@
+sr|a.k.a.|'ak,@,&
+sr|e-mail|'Em'aIl
+sr|M.U.P.|m'@,Up,@
+sr|R.H.|R'@x,@
+sr|s.r.o.|s'@R,@,o
+sr|k.u.k.|k'@,Uk,@
+sr|21 °C|dv,adEsEtj'ed&n st'EpEn ts'ElzIj,Us&
+sr|21°C|dv,adEsEtj'ed&n st'EpEn ts'ElzIj,Us&
+sr|21°Celcius|dv,adEsEtj'ed&n st'EpEn ts'ElzIj,Us&
+sr|21 °Celcius|dv,adEsEtj'ed&n st'EpEn ts'ElzIj,Us&
+sr|21 ° Celcius|dv,adEsEtj'ed&n st'EpEn ts'ElzIj,Us&
+sr|2°Celcius|dv'a st'EpEn& ts'ElzIj,Us&
+sr|5°Celsius|p'Et st'EpEnI ts'ElzIj,Us&
+sr|100°Fahrenheit|st'O_ st'EpEnI f'AREnh,Ajt&
+sr|36,6°Celcius|tr*,idEsEtS'Est _:z'a*Ez_ S'Est st'EpEn& ts'ElzIj,Us&
+sr|Temperatura je 21°Celcius.|t'EmpER,&tUR& je dv,adEsEtj'ed&n st'EpEn ts'ElzIj,Us&
+sr|Bok 😀|b'ok l'itsE s'a S'iRokim 'osmEhom
+sr|👍|p'alats n'agoRE
+sr|👍🏽|p'alats n'agoRE n'i sv'Etla n'i t'amna k'oZa
+sr|🇭🇷|z'astava xR2v'atska
+sr|🇭🇷🇩🇪|z'ast&v& xR2v'atsk&_z'ast&v& n'Em&tSk&
+sr|👨‍👩‍👧|p'oRod,itsa m'uSkARadz Z'Ena 'i d'EvojtS,itsa
+sr|👩‍⚕️|zdr*'afstvEna r*'adnitsa
+sr|❤️|tsR2v'Eno sR2ts'E
+sr|🥹|l'itsE z'adR2Zava s'uzE
+sr|🫠|l'itsE s'E t'opi
+sr|😂😂😂|tr*'i l'itsE s'a s'uz&m& r*'adosn,Its&m&
+sr|😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂|p'Etn&Est l'itsE s'a s'uz&m& r*'adosn,Its&m&
+sr|😀😂|l'itsE s'a S'iRokIm 'osmEhom_l'itsE s'a s'uz&m& r*'adosn,Its&m&
+sr|Super 👍 hvala!|s'upER p'alats n'agoRE xv'al&
+sr|✓ gotovo|g'otovo
+sr|♪ ♞ ☀ ☎|'osmina n'otE s'untsE t'ElEfon
+sr|🅰|'a
+sr|🏳️‍🌈|d'ugina z'astava
+sr|5️⃣|p'Et
+sr|1 & 2|j'ed&n 'End dv'a
+sr|a @ @ b točka hr|& pr*'i pr*'i b'@ t'otSk& x'@R,@
+sr|# 5|t'AR&b& p'Et
+sr|Coca Cola™|ts'ots& ts'ol& Z'ig
+sr|Windows®|v'indofs r*'EgIstr*,IR&no
+sr|a · b|& sr*'Edn^& t'otSk& b'@
+sr|£5|p'Et f'untI
+sr|₹5|p'Et r*'upIj&
+sr|$ 5|p'Ed d'olAR&
+sr|60 km / h|S'EzdEsEt k'ilom,EtAR& n'a tS'as
+sr|5 m ²|p'Et kv'adr*&tnIh m'EtAR&
+sr|½|p'olov,In&
+sr|3 ‰|tr*'i pr*'omIl&
+sr|5′ 6″|p'Et m'inUt& S'Est s'EkUndI
+sr|XIV|'iks,Iv,@
+sr|150.000,23|st'O_ p'EdEsEt h'il^,&d& _:z'a*Ez_ dv,adEsEttr*'i
+sr|Proba znakova za čitače, svaki redak posebno. 1 & 2 a @ @ b točka hr # 5 Coca Cola™ Windows® a · b £5 ¥5 ¢5 ₹5 ₽5 ₺5 ₩5 ₿5 ₴5 ₣5 $ 5 60 km / h 21 ° Celcius 5 m ² ½ 3 ‰ 5′ 6″ XIV 150.000,23 😂😂😂 Kraj probe.|pr*'ob& zn'akov& z'a tS'it&tSE  sv'akI r*'Ed&k p'osEbno  j'ed&n 'End dv'a_:_: & pr*'i pr*'i b'@ t'otSk& x'@R,@ t'AR&b& p'Et ts'ots& ts'ol& Z'ig v'indofs r*'EgIstr*,IR&no_:_: & sr*'Edn^& t'otSk& b'@ p'Et j'en& p'Et ts'EntI p'Et r*'upIj& p'Et r*'ubl^I p'Et l'iR& p'Et v'on& p'Ed b'itko,In& p'Ed gr*'ivnI p'Et fr*'an&k& p'Ed d'olAR& p'Ed d'olAR& S'EzdEsEt k'ilom,EtAR& n'a tS'az dv,adEsEtj'ed&n st'EpEn ts'ElzIj,Us& p'Et kv'adr*&tnIh m'EtAR& p'olov,In& tr*'i pr*'omIl& p'Et m'inUt& S'Est s'EkUndI; 'iks,Iv,@ st'O_ p'EdEsEt h'il^,&d& _:z'a*Ez_ dv,adEsEttr*'i tr*'i l'itsE s'a s'uz&m& r*'adosn,Its&m& kr*'Aj pr*'obE
+sr|Ovo je - test (u zagradi) i "navodnici", te 'apostrofi'.|'ovo je_:_: t'Est_:_: U z'agr*&dI_:_: I_:_: n'avodn,ItsI  t'E_:_: 'apostr*,ofI
+sr|Crtica – en, crtica — em, tri točke… i znak § 5.|tsR2t'its&  'En  tsR2t'its&  'Em  tr*'i t'otSkE tr*'i t'atSke  I zn'ak 'odlom&k p'Et
+sr|Popis: prvo; drugo! Treće? [uglata] {vitičasta} <manje>.|p'opIs  pR2v'o  dr*'ugo  tr*'EtS;E _:_: 'ugl&t&_:_:_:_: v'itItS,&st&_:_:_:_: m'an^e
+sr|- stavka jedan|st'afk& j'ed&n
+sr|1. stavka dva|j'ed&n st'afk& dv'a
+sr|Datoteka emojiji-rezultat.txt u mapi D:\Claude\Espeak.|d'atot,Ek& 'Emoj,IjIr*'EzUlt&t t'atSk& t'@,Ikst,@_! U m'apI d'@ dv'ot&tSk&b'EkslES tsl'aUdE b'EkslES 'EspE&k
+sr|Rezultat (2026-12-28) i ½ te © ® ™ ° ± × ÷.|r*'EzUlt&t_:_: dv'E h'il^,&de dv,adEsEtS'Ezd dv'anaEzd dv,adEsEt'os&m_:_: I p'olov,In& t'E 'aUtoRsk,& pr*av& r*'EgIstr*,IR&no Z'ik st'epen pl'us m'inUs p'ut& p'odel^,eno
+sr|Luj XIV.|l'uj_ 'iks,Iv,@
+sr|Ivan Pavao II.|'iv&n p'av&o 'i;,I
+sr|poglavlje III|p'ogl&vlje 'i;,I;,I
+sr|XXI. stoljeće|'iks,Iks,I st'ol^etS;E
+sr|Henrik VIII|x'Enr*Ik v'@,I;,I;,I
+sr|I. dio|I d'i;o
+sr|II. svjetski rat|'i;,I svj'etskI r*'at
+sr|MMXXVI|m'@m,@,Iks,Iksv,@,I
+sr|VI smo došli|v'@,I smo d'oSlI
+sr|Vidim VI|v'idIm v'@,I
+sr|majica XL|m'AjIts& 'iksl,@
+sr|veličina XXL|v'ElItS,In& 'iks,Iksl,@
+sr|M i L|m'@ I l'@
+sr|MIX|m'@,I;,Iks
+sr|CIVIL|ts'ivIl
+sr|CD i DVD|ts'@d,@ I d'@v,@d,@
+sr|XIVA|ks'iv&
+sr|mix|m'iks
+sr|LX|l'@,Iks
+sr|XC|'iksts,@
+sr|MCMLXIV|m'@ts,@m,@l,@,Iks,Iv,@
+sr|DID|d'id
+sr|MIC|m'its
+sr|LID|l'id
+sr|MDC|m'@d,@ts,@
+sr|MM|m'@m,@
+sr|MMM|m'@m,@m,@
+sr|MMMM|m'@m,@m,@m,@
+sr|300 K|tR'ist'a_ k'@
+sr|1 K|j'ed&n k'ElvIn
+sr|2K|dv'a k'ElvIn&
+sr|273°K|dv'est'a_ s,Ed&md,EsEttr*'i k'ElvIn&
+sr|80°Ré|'os&md,EsEt st'EpEnI r*'Eom,IR&
+sr|2°Re|dv'a st'EpEn& r*'Eom,IR&
+sr|500°R|p'Etst'O_ st'EpEnI r*'ENkIn&
+sr|5° raste|p'Et st'EpEnI r*'astE
+sr|1.234|h'il^,&dU_! dv'est'a_ tr*,idEsEttS'EtIRI
+sr|12.345|dv'anaEst h'il^,&d&_! tR'ist'a_ tS,Etr-d,EsEtp'Et
+sr|123.456|st'O_ dv,adEsEttr*'i h'il^,&de_! tSetR'ist'o_ p,EdEsEtS'Est
+sr|1.234.567|m'ilijOn_! dv'est'a_ tr*,idEsEttS'EtIRI h'il^,&de_! p'Etst'O_ S,EzdEsEts'Ed&m
+sr|12.500,00 €|dv'anaEst h'il^,&d&_! p'Etst'O_ _:z'a*Ez_n'ul&n'ul& 'Evr*&
+sr|1.000|h'il^,&dU
+sr|10.000.000|d'EsEt m'ilij,Ona
+sr|1 234|h'il^,&dU_! dv'est'a_ tr*,idEsEttS'EtIRI
+sr|1 234 567|m'ilijOn_! dv'est'a_ tr*,idEsEttS'EtIRI h'il^,&de_! p'Etst'O_ S,EzdEsEts'Ed&m
+sr|150 000,23|st'O_ p'EdEsEt h'il^,&d& _:z'a*Ez_ dv,adEsEttr*'i
+sr|Imam 2 300 eura.|,Im&m dv'E h'il^,&de_! tR'ist'a_ 'EUR&
+sr|150000.23|st'O_ p'EdEsEt h'il^,&d& t'atSk& dv,adEsEttr*'i
+sr|3.14|tr*'i t'atSk& tS'Etr-n,aEst
+sr|1.5|j'ed&n t'atSk& p'Et
+sr|1.2345|j'ed&n t'atSk& dv'E h'il^,&de tR'ist'a_ tS,Etr-d,EsEtp'Et
+sr|12.34.567|dv'anaEst t'atSk& tr*,idEsEttS'EtIRI t'atSk& p'Etst'O_ S,EzdEsEts'Ed&m
+sr|192.168.1.1|st'O_ d,EvEd,EsEddv'a t'atSk& st'O_ S,EzdEsEt'os&m t'atSk& j'ed&n t'atSk& j'ed&n
+sr|10.0.0.1|d'EsEt t'atSk& n'ul& t'atSk& n'ul& t'atSk& j'ed&n
+sr|verzija 1.234|v'ERzIj& h'il^,&dU_! dv'est'a_ tr*,idEsEttS'EtIRI
+sr|28.12.2026.|dv,adEsEt'os&m t'atSk& dv'anaEst t'atSk& dv'E h'il^,&de dv,adEsEtS'Est
+sr|1.12.|j'ed&n t'atSk& dv'anaEst
+sr|12.000.|dv'anaEst h'il^,&d&
+sr|2026.|dv'E h'il^,&de dv,adEsEtS'Est
+sr|1.234.|h'il^,&dU_! dv'est'a_ tr*,idEsEttS'EtIRI
+sr|5 100|p'Et h'il^,&d&_! st'O_
+sr|stranice 5 do 100|str*'anItsE p'Ed d'o st'O_
+sr|1, 234|j'ed&n  dv'est'a_ tr*,idEsEttS'EtIRI
+sr|1,234|j'ed&n _:z'a*Ez_ dv'a tr*'i tS'EtIRI
+sr|0.500|n'ul& t'atSk& p'Etst'O_
+sr|telefon 091 234 5678|t'ElEfon n'ul& d,EvEd,EsEtj'ed&n dv'est'a_ tr*,idEsEttS'EtIRI p'Et h'il^,&d& S'Est'o s,Ed&md,EsEt'os&m
+sr|01 4567 890|n'ul& j'ed&n tS'EtIRI h'il^,&de p'Etst'O_ S,EzdEsEts'Ed&m 'os&mst'O_ d'EvEd,EsEt
+sr|+385 91 234 5678|pl'us tR'ist'a_ ,os&md,EsEtp'Ed d,EvEd,EsEtj'ed&n dv'est'a_ tr*,idEsEttS'EtIRI p'Et h'il^,&d& S'Est'o s,Ed&md,EsEt'os&m
+sr|091/234-5678|n'ul& d,EvEd,EsEtj'ed&n kr*'oz_ dv'est'a_ tr*,idEsEttS'EtIRI p'Et h'il^,&d& S'Est'o s,Ed&md,EsEt'os&m
+sr|1234567|m'ilijOn_! dv'est'a_ tr*,idEsEttS'EtIRI h'il^,&de_! p'Etst'O_ S,EzdEsEts'Ed&m
+sr|150000|st'O_ p'EdEsEt h'il^,&d&
+sr|1234567.89|m'ilijOn_! dv'est'a_ tr*,idEsEttS'EtIRI h'il^,&de_! p'Etst'O_ S,EzdEsEts'Ed&m t'atSk& ,os&md,EsEdd'EvEt
+sr|150 000.23|st'O_ p'EdEsEt h'il^,&d& t'atSk& dv,adEsEttr*'i
+sr|1 m²|j'ed&n kv'adr*&tnI m'EtAR
+sr|2 m²|dv'a kv'adr*&tn& m'Etr*&
+sr|5 m²|p'Et kv'adr*&tnIh m'EtAR&
+sr|25 m²|dv,adEsEtp'Et kv'adr*&tnIh m'EtAR&
+sr|3 m³|tr*'i k'ubn& m'Etr*&
+sr|10 km²|d'EsEt kv'adr*&tnIh k'ilom,EtAR&
+sr|4 cm²|tS'EtIRI kv'adr*&tn& ts'EntIm,Etr*&
+sr|x²|'iks 'EksponEnd dv'a
+sr|10³|d'EsEt 'EksponEnt tr*'i
+sr|2⁵|dv'a 'EksponEnt p'Et
+sr|H₂O|x'@ 'indEkz dv'a 'o
+sr|CO₂|ts'o 'indEkz dv'a
+sr|1 °C|j'ed&n st'EpEn ts'ElzIj,Us&
+sr|2 °C|dv'a st'EpEn& ts'ElzIj,Us&
+sr|5 °C|p'Et st'EpEnI ts'ElzIj,Us&
+sr|-5 °C|m'inUs p'Et st'EpEnI ts'ElzIj,Us&
+sr|36,6 °C|tr*,idEsEtS'Est _:z'a*Ez_ S'Est st'EpEn& ts'ElzIj,Us&
+sr|100 °F|st'O_ st'EpEnI f'AREnh,Ajt&
+sr|90°|d'EvEd,EsEt st'EpEnI
+sr|45° 30′|tS,Etr-d,EsEtp'Et st'EpEnI tr*'idEsEt m'inUt&
+sr|¼|tS'EtvR2tIn&
+sr|¾|tr*'i tS'EtvR2tInE
+sr|⅓|tr*'EtS;In&
+sr|⅔|dv'E tr*'EtS;InE
+sr|⅛|'osmIn&
+sr|1½|j'ed&n i p'olov,In&
+sr|1/2|j'ed&n kr*'oz_ dv'a
+sr|3/4|tr*'i kr*'oz_ tS'EtIRI
+sr|2/3|dv'a kr*'oz_ tr*'i
+sr|5 %|p'Et p'osto
+sr|2,5 %|dv'a _:z'a*Ez_ p'Et p'osto
+sr|10 €|d'EsEt 'Evr*&
+sr|1 €|j'ed&n 'Evr*o
+sr|2,50 €|dv'a _:z'a*Ez_ p'EdEsEt 'Evr*&
+sr|$5|p'Ed d'olAR&
+sr|100 kn|st'O_ k'@n,@
+sr|50 HRK|p'EdEsEt x'@R,@k,@
+sr|5 km/h|p'Et k'ilom,EtAR& n'a tS'as
+sr|100 km|st'O_ k'@m,@
+sr|1 kg|j'ed&n k'@g,@
+sr|2 kg|dv'a k'@g,@
+sr|5 kg|p'Et k'@g,@
+sr|250 g|dv'est'a_ p'EdEsEd g'@
+sr|1,5 l|j'ed&n _:z'a*Ez_ p'Et l'@
+sr|500 ml|p'Etst'O_ m'@l,@
+sr|3 cm|tr*'i ts'@m,@
+sr|12 mm|dv'anaEst m'@m,@
+sr|1 h|j'ed&n x'@
+sr|2 min|dv'a m'in
+sr|5 s|p'Et s'@
+sr|1 kWh|j'ed&n k'@ d'uplo v@x,@
+sr|220 V|dv'est'a_ dv'adEsEt v'@
+sr|60 Hz|S'EzdEsEt x'@z,@
+sr|5 MB|p'Et m'@b,@
+sr|2 GB|dv'a g'@b,@
+sr|1.|j'ed&n
+sr|2.|dv'a
+sr|21.|dv,adEsEtj'ed&n
+sr|28. 12. 2026.|dv,adEsEt'os&m  dv'anaEst  dv'E h'il^,&de dv,adEsEtS'Est
+sr|10:45|d'EsEd dv'ot&tSk& tS,Etr-d,EsEtp'Et
+sr|3,14|tr*'i _:z'a*Ez_ tS'Etr-n,aEst
+sr|-7|m'inUs s'Ed&m
+sr|+3|pl'us tr*'i
+sr|5 ± 0,1|p'Et pl'us m'inUs n'ul& _:z'a*Ez_ j'ed&n
+sr|2 × 3|dv'a p'ut& tr*'i
+sr|6 ÷ 2|S'Est p'odel^,eno dv'a
+sr|a ≈ b|& pr*'iblIZno b'@
+sr|a ≠ b|& n,Ije j'edn&ko b'@
+sr|a ≤ b|& m'an^e ,IlI j'edn&ko b'@
+sr|a ≥ b|& v'EtS;E ,IlI j'edn&ko b'@
+sr|a → b|& str*'ElIts& d'Esno b'@
+sr|∞|b'Eskon,&tSno
+sr|√2|k'oREn dv'a
+sr|§ 5|'odlom&k p'Et
+sr|№ 5|br*'oj p'Et
+sr|1. siječnja|j'ed&n s'ijetSn^&
+sr|22 °C|dv,adEsEddv'a st'EpEn& ts'ElzIj,Us&
+sr|25 °C|dv,adEsEtp'Et st'EpEnI ts'ElzIj,Us&
+sr|11 °C|j'ed&n,aEst st'EpEnI ts'ElzIj,Us&
+sr|12 °C|dv'anaEst st'EpEnI ts'ElzIj,Us&
+sr|2,5 °C|dv'a _:z'a*Ez_ p'Et st'EpEn& ts'ElzIj,Us&
+sr|0 °C|n'ul& st'EpEnI ts'ElzIj,Us&
+sr|45° 30′ 15″|tS,Etr-d,EsEtp'Et st'EpEnI tr*'idEsEt m'inUt& p'EtnaEst s'EkUndI
+sr|1′|j'edn& m'inUt&
+sr|2′|dv'E m'inUtE
+sr|21′|dv,adEsEtj'edn& m'inUt&
+sr|5m²|p'Et kv'adr*&tnIh m'EtAR&
+sr|120 km/h|st'O_ dv'adEsEt k'ilom,EtAR& n'a tS'as
+sr|1 km/h|j'ed&n k'ilom,EtAR n'a tS'as
+sr|10 m/s|d'EsEt m'EtAR&_! U s'EkUndI
+sr|100 Mbit/s|st'O_ m'Eg&b,It&_! U s'EkUndI
+sr|2 €|dv'a 'Evr*&
+sr|5 €|p'Et 'Evr*&
+sr|21 €|dv,adEsEtj'ed&n 'Evr*o
+sr|1.000 €|h'il^,&dU 'Evr*&
+sr|1.001 €|h'il^,&dU_! j'ed&n 'Evr*o
+sr|$1|j'ed&n d'olAR
+sr|$2,50|dv'a _:z'a*Ez_ p'EdEsEd d'olAR&
+sr|€ 10|d'EsEt 'Evr*&
+sr|£1|j'edn& f'unt&
+sr|£2|dv'E f'untE
+sr|21 £|dv,adEsEtj'edn& f'unt&
+sr|1 £|j'edn& f'unt&
+sr|100 ¥|st'O_ j'en&
+sr|5 ¢|p'Et ts'EntI
+sr|2 ₽|dv'E r*'ubl^e
+sr|1 ₺|j'edn& l'iR&
+sr|10 ₿|d'EsEd b'itko,In&
+sr|2 lisice|dv'a l'isItsE
+sr|21.000|dv,adEsEtj'edn& h'il^,&d&
+sr|21.000.000.000|dv,adEsEtj'edn& m,ilij,Ard&
+sr|5 ° celzija|p'Et st'EpEnI ts'ElzIj&
+sr|Temperatura je 21 °C, a vjetar 30 km/h.|t'EmpER,&tUR& je dv,adEsEtj'ed&n st'EpEn ts'ElzIj,Us&  & vj'etAR tr*'idEsEt k'ilom,EtAR& n'a tS'as
+sr|Stan od 65 m² košta 150.000 €.|st'an 'ot S,EzdEsEtp'Et kv'adr*&tnIh m'EtAR& k'oSt& st'O_ p'EdEsEt h'il^,&d& 'Evr*&
+sr|Proba znakova za čitače, svaki redak posebno.|pr*'ob& zn'akov& z'a tS'it&tSE  sv'akI r*'Ed&k p'osEbno
+sr|a@b.hr|& pr*'i b'@ t'atSk& x'@R,@
+sr|Coca-Cola™|ts'ots&ts'ol& Z'ig
+sr|a·b|& sr*'Edn^& t'otSk& b'@
+sr|¥5|p'Et j'en&
+sr|¢5|p'Et ts'EntI
+sr|₽5|p'Et r*'ubl^I
+sr|₺5|p'Et l'iR&
+sr|₩5|p'Et v'on&
+sr|₴5|p'Ed gr*'ivnI
+sr|₣5|p'Et fr*'an&k&
+sr|60 km/h|S'EzdEsEt k'ilom,EtAR& n'a tS'as
+sr|Kraj probe.|kr*'Aj pr*'obE
+hr|Dobar dan, ovo je proba sintetizatora govora. Čađa, šećer, žličica i džep.|d'obAR d'an  'ovo je pr**'ob& s'intEt,Iz&t,oR& g'ovoR&  tS'adZ;&  S'EtS;ER  Zl'itSIts& I dZ'Ep
+hr|Površina je 25 m² i 3 m³, a temperatura 21 °C.|p'ovR2SIn& je dv,adEsEtp'Et kv'adr**&tnIh m'EtAR&_:_: I tr**'i k'ubn& m'Etr**&  & t'EmpER,&tUR& dv,adEsEtj'ed&n st'up&n^ ts'ElzIj&
+hr|Pola je ½, četvrtina ¼, a tri četvrtine ¾.|p'ol& je p'olov,In&  tS'EtvR2tIn& tS'EtvR2tIn&  & tr**'i tS'EtvR2tInE tr**'i tS'EtvR2tInE
+hr|Luj XIV. vladao je u 17. stoljeću, poglavlje III.|l'uj_ 'iks,Iv,@ vl'ad&o je_! U s'Ed&mnaIst st'ol^etS;U  p'ogl&vlje 'i;,I;,I
+hr|Datum 28.12.2026., vrijeme 10:45, cijena 1.234,56 eura, telefon 091 234 5678.|d'atUm dv,adEsEt'os&m t'otSk& dv'anaIst t'otSk& dv'ije t'isUtS;e dv,adEsEtS'Est  vr**'ijemE d'EsEd dv'ototSk& tS,Etr-d,EsEtp'Et  ts'ijen& t'isUtS;U_! dvj'est'o tr**,idEsEttS'EtIRI _:z'a*Ez_ p,EdEsEtS'Est 'EUR&  t'ElEfon n'ul& d,EvEd,EsEtj'ed&n dvj'est'o tr**,idEsEttS'EtIRI p'Et t'isUtS;& S'Est'o s,Ed&md,EsEt'os&m
+hr|Je li to pitanje? Da! Možda... (u zagradi) "u navodnicima" - crtica.|je lI t'o p'it&n^e  d'a  m'oZd& tr**'i t'otSke _:_: U z'agr**&dI_:_:_:_: U n'avodn,ItsIm&_:_: tsR2t'its&
+en|The quick brown fox jumps over the lazy dog. It costs $12.50, on 3rd May 2024.|D@ kw'Ik br'aUn f'0ks dZ'Vmps ,oUv3 D@ l'eIzi d'0g  It k'0sts d'0l3 tw'Elv pOInt f'aIv z'i@roU  ,0n T'3:d m'eI t'u: T'aUz@nd @n tw'Entif'o@
+de|Größe, Straße und Übermut; das kostet 15 Euro.|g@-r'Y:s@  Str'A:s@ _|Unt _|,y:b3m'u:t  das k'Ost@t f'ynftse:n _!'OYRo:
+sr|Ово је ћирилица: Добар дан.|'ovo je tS;'iRIl,Its&  d'obAR d'an
+ru|Съешь же ещё этих мягких французских булок.|sjj'eZ Z'E jIS;'8 'Et;ix m;'Axk;ix f@-rants'ussk;ix bul'ok

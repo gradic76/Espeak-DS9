@@ -47,7 +47,9 @@
 //#define ESPEAK_API  extern "C"
 
 #ifdef LIBRARY
+#ifndef DS9_NO_ASYNC   // DS9: iOS speech synthesis extension, synchronous only
 #define USE_ASYNC
+#endif
 #endif
 
 #ifdef _ESPEAKEDIT
