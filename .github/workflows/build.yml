@@ -107,7 +107,7 @@ jobs:
 
   # eSpeak DS9 with Apple's compiler: the same speech as on Windows, and the engine as an iOS library
   apple:
-    runs-on: macos-latest
+    runs-on: macos-15   # macos-latest queued 15 min and was cancelled (2027-01-01)
     steps:
       - uses: actions/checkout@v4
 
@@ -124,7 +124,7 @@ jobs:
 
   # eSpeak DS9 for iOS: app + speech synthesis extension, an unsigned .ipa for sideloading
   ios:
-    runs-on: macos-latest
+    runs-on: macos-15   # macos-latest queued 15 min and was cancelled (2027-01-01)
     steps:
       - uses: actions/checkout@v4
 
