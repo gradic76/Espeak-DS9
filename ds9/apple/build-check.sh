@@ -15,7 +15,7 @@ cd "$root/src"
 common="compiledict.cpp dictionary.cpp intonation.cpp readclause.cpp setlengths.cpp numbers.cpp \
 synth_mbrola.cpp synthdata.cpp synthesize.cpp translate.cpp mbrowrap.cpp tr_languages.cpp voices.cpp \
 wavegen.cpp phonemelist.cpp klatt.cpp sonic.cpp"
-flags="-std=gnu++11 -O2 -w -fno-exceptions -I."
+flags="-std=gnu++11 -O2 -w -Wno-c++11-narrowing -fno-exceptions -I."   # narrowing: old char tables, as MSVC accepts them
 
 echo "== macOS command line program"
 clang++ $flags -o "$out/mac/espeak" speak.cpp $common || exit 1
