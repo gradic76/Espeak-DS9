@@ -480,6 +480,11 @@ int towlower2(unsigned int c)
 	if(c < 0x80)
 		return(tolower(c));
 
+	// DS9: the letterlike signs KELVIN, ANGSTROM and OHM stay as they are: Unicode lowercases them to
+	// k, å and ω (Apple's towlower does, MSVC's does not), and "2 K" with the kelvin sign is a unit
+	if((c == 0x212a) || (c == 0x212b) || (c == 0x2126))
+		return(c);
+
 	if(c > MAX_WALPHA)
 		return(towlower(c));
 
