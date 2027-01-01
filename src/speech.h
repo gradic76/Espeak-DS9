@@ -22,6 +22,14 @@
 
 #include <sys/types.h>
 
+// DS9: as on Windows (platforms/windows/windows_cmd/src/speech.h): the C library may also accept the
+// superscript digits ² ³ ¹ as digits in a UTF-8 locale (Apple: "5 m²" was "5 m 2", measured
+// 2027-01-01); eSpeak expects only '0'..'9'. The headers first, so their declarations stay intact.
+#include <ctype.h>
+#include <wchar.h>
+#include <wctype.h>
+#define iswdigit(c)  ((unsigned int)(c) - '0' < 10u)
+
 // conditional compilation options
 #define INCLUDE_KLATT
 #define INCLUDE_MBROLA

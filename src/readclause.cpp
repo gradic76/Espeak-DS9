@@ -907,7 +907,11 @@ static int LoadSoundFile(const char *fname, int index)
 			{
 				close(fd_temp);
 				sprintf(command,"sox \"%s\" -r %d -c1 -t wav %s\n", fname, samplerate, fname_temp);
+#ifdef DS9_NO_ASYNC   // DS9: iOS has no system(); a sound icon that is not 22050 Hz is not converted
+				if(0)
+#else
 				if(system(command) == 0)
+#endif
 				{
 					fname = fname_temp;
 				}
