@@ -2097,7 +2097,12 @@ int UnitAt(const char *p, int *n_words, int *len)
 				spaces++;
 				continue;
 			}
-			if(tolower((unsigned char)*q) != (unsigned char)*pat)
+			// only ASCII letters are lowered: Apple's tolower() in a UTF-8 locale treats bytes
+			// 0x80..0xFF as Latin-1 letters and changed the first byte of the UTF-8 "°" (2027-01-01)
+			unsigned char c = (unsigned char)*q;
+			if((c >= 'A') && (c <= 'Z'))
+				c += 'a' - 'A';
+			if(c != (unsigned char)*pat)
 				break;
 			q++;
 			pat++;
