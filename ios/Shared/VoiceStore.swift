@@ -32,21 +32,48 @@ enum VoiceStore {
     static let groupID = "group.hr.nemoviz.espeakds9"
     private static let key = "voices"
 
-    private static var defaults: UserDefaults { UserDefaults(suiteName: groupID) ?? .standard }
+    private static var store: UserDefaults { UserDefaults(suiteName: groupID) ?? .standard }
 
     static func load() -> [StoredVoice] {
-        guard let data = defaults.data(forKey: key),
+        guard let data = store.data(forKey: key),
               let voices = try? JSONDecoder().decode([StoredVoice].self, from: data) else { return [] }
         return voices
     }
 
     static func save(_ voices: [StoredVoice]) {
-        if let data = try? JSONEncoder().encode(voices) { defaults.set(data, forKey: key) }
+        if let data = try? JSONEncoder().encode(voices) { store.set(data, forKey: key) }
         AVSpeechSynthesisProviderVoice.updateSpeechVoices()   // the system asks the extension again
     }
 
-    /// The engine voice name for a system voice identifier; Croatian when unknown.
+    /// The engine voice name for a system voice identifier ("hr.nemoviz.espeakds9.<language>.<variant>");
+    /// read from the identifier itself, so it works also without the app group. Croatian when unknown.
     static func engineName(forIdentifier id: String) -> String {
-        load().first { $0.identifier == id }?.engineName ?? "hr"
+        let prefix = "hr.nemoviz.espeakds9."
+        guard id.hasPrefix(prefix) else { return "hr" }
+        let rest = String(id.dropFirst(prefix.count))
+        guard let dot = rest.lastIndex(of: ".") else { return rest }
+        let language = String(rest[..<dot]), variant = String(rest[rest.index(after: dot)...])
+        return variant == "default" ? language : "\(language)+\(variant)"
+    }
+
+    /// The default variant of every language voice in espeak-data (the extension's own bundle).
+    static func defaults() -> [StoredVoice] {
+        let fm = FileManager.default
+        let dir = (Bundle.main.resourcePath ?? "") + "/espeak-data/voices"
+        var result: [StoredVoice] = []
+        if let files = fm.enumerator(atPath: dir) {
+            for case let rel as String in files {
+                if rel.hasPrefix("!v") || rel.hasPrefix("mb") || rel.hasPrefix("default") { continue }
+                var isDir: ObjCBool = false
+                if !fm.fileExists(atPath: dir + "/" + rel, isDirectory: &isDir) || isDir.boolValue { continue }
+                result.append(StoredVoice(language: (rel as NSString).lastPathComponent, variant: nil))
+            }
+        }
+        return result.sorted { $0.language < $1.language }
+    }
+
+    /// Whether the app group container is there (a free signature may leave it out).
+    static var groupAvailable: Bool {
+        FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: groupID) != nil
     }
 }

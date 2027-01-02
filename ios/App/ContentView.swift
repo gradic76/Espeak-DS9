@@ -13,6 +13,13 @@ struct ContentView: View {
     @State private var volume = 100.0
     @State private var voices = VoiceStore.load()
     @State private var message: String?
+    @State private var systemVoices: [String] = []
+
+    private func countSystemVoices() {
+        systemVoices = AVSpeechSynthesisVoice.speechVoices()
+            .filter { $0.identifier.hasPrefix("hr.nemoviz.espeakds9") }
+            .map { "\($0.name) (\($0.language))" }
+    }
 
     private let sample = "Dobar dan, ovo je proba glasa eSpeak DS9."
 
@@ -77,6 +84,17 @@ struct ContentView: View {
                         }
                 }
 
+                // Temporary: does the voice reach the system? (2027-01-02, first test on the phone)
+                Section("Dijagnostika") {
+                    Text("Zajednička mapa: \(VoiceStore.groupAvailable ? "dostupna" : "nedostupna")")
+                    Text("Sustav vidi DS9 glasova: \(systemVoices.count)")
+                    ForEach(systemVoices.prefix(5), id: \.self) { Text($0) }
+                    Button("Osvježi glasove u sustavu") {
+                        AVSpeechSynthesisProviderVoice.updateSpeechVoices()
+                        DispatchQueue.main.asyncAfter(deadline: .now() + 2) { countSystemVoices() }
+                    }
+                }
+
                 Section {
                     Button("Pomoć") { message = "Pomoć je u pripremi." }
                     Button("O programu") {
@@ -86,6 +104,7 @@ struct ContentView: View {
                 }
             }
             .navigationTitle("eSpeak DS9")
+            .onAppear { countSystemVoices() }
             .alert(message ?? "", isPresented: Binding(get: { message != nil }, set: { if !$0 { message = nil } })) {
                 Button("U redu", role: .cancel) {}
             }
