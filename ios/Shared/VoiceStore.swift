@@ -59,9 +59,13 @@ enum VoiceStore {
         var groups: [String] = []
         if let team = Profile.current.team { groups.append("\(team).hr.nemoviz.espeakds9.shared") }
         // What the signature really allows (the signing tool may narrow the profile's "TEAM.*").
+        // Build 4 (2027-01-02): Sideloadly signs "TEAM.*" instead of our group, and TEAM.<name> gets
+        // -34018; the keychain seems to take the signed value literally, so "TEAM.*" itself is tried too
+        // (the app and the extension both carry it).
         for g in Profile.signed.keychainGroups {
-            let name = g.hasSuffix("*") ? String(g.dropLast()) + "hr.nemoviz.espeakds9.shared" : g
-            if !groups.contains(name) { groups.append(name) }
+            var names = [g]
+            if g.hasSuffix("*") { names.insert(String(g.dropLast()) + "hr.nemoviz.espeakds9.shared", at: 0) }
+            for name in names where !groups.contains(name) { groups.append(name) }
         }
         return groups
     }
@@ -119,6 +123,7 @@ enum VoiceStore {
             let codes = keychainCandidates.map { "\($0) \(Keychain.lastStatus[$0] ?? 0)" }.joined(separator: ", ")
             lines.append("Zajedničko mjesto nedostupno (privjesnik: \(codes))")
         }
+        lines.append("Zadani privjesnik: \(Keychain.defaultGroup ?? "nepoznat")")
         return lines
     }
 
@@ -230,6 +235,22 @@ enum Keychain {
         guard SecItemCopyMatching(q as CFDictionary, &out) == errSecSuccess,
               let d = out as? Data, !d.isEmpty else { return nil }
         return d
+    }
+
+    /// The access group the system gives an item saved without one (the first group the signature allows).
+    static var defaultGroup: String? {
+        let probe: [String: Any] = [kSecClass as String: kSecClassGenericPassword,
+                                    kSecAttrService as String: service, kSecAttrAccount as String: "default-probe"]
+        var add = probe
+        add[kSecValueData as String] = Data()
+        let added = SecItemAdd(add as CFDictionary, nil)
+        var q = probe
+        q[kSecReturnAttributes as String] = true
+        var out: AnyObject?
+        let status = SecItemCopyMatching(q as CFDictionary, &out)
+        SecItemDelete(probe as CFDictionary)
+        guard status == errSecSuccess, let attrs = out as? [String: Any] else { return "greška \(added)/\(status)" }
+        return attrs[kSecAttrAccessGroup as String] as? String
     }
 
     static func write(_ data: Data, group: String) -> Bool {
