@@ -51,7 +51,9 @@ enum VoiceStore {
 
     static var groupCandidates: [String] {
         var ids = [groupID]
-        for g in Profile.current.appGroups + Profile.signed.appGroups where !ids.contains(g) { ids.append(g) }
+        // AltStore registers the group as "<our name>.<TEAM>" and lists the real names in ALTAppGroups.
+        let alt = Bundle.main.object(forInfoDictionaryKey: "ALTAppGroups") as? [String] ?? []
+        for g in alt + Profile.current.appGroups + Profile.signed.appGroups where !ids.contains(g) { ids.append(g) }
         return ids
     }
 
@@ -113,7 +115,8 @@ enum VoiceStore {
                      "Grupe u profilu: \(p.appGroups.isEmpty ? "nema" : p.appGroups.joined(separator: ", "))",
                      "Privjesnik u profilu: \(p.keychainGroups.isEmpty ? "nema" : p.keychainGroups.joined(separator: ", "))",
                      "Privjesnik u potpisu: \(Profile.signed.keychainGroups.isEmpty ? "nema" : Profile.signed.keychainGroups.joined(separator: ", "))",
-                     "Grupe u potpisu: \(Profile.signed.appGroups.isEmpty ? "nema" : Profile.signed.appGroups.joined(separator: ", "))"]
+                     "Grupe u potpisu: \(Profile.signed.appGroups.isEmpty ? "nema" : Profile.signed.appGroups.joined(separator: ", "))",
+                     "AltStore grupe: \((Bundle.main.object(forInfoDictionaryKey: "ALTAppGroups") as? [String])?.joined(separator: ", ") ?? "nema")"]
         switch place {
         case .group(let id)?:
             lines.append("Popis ide u zajedničku mapu \(id)")
