@@ -32,12 +32,12 @@ public class SynthesisAudioUnit: AVSpeechSynthesisProviderAudioUnit {
 
     public override var outputBusses: AUAudioUnitBusArray { busses }
 
-    /// The voices added in the app; when none reach the extension (no app group with a free signature,
-    /// or nothing added yet), the default variant of every language, so the system always has voices.
+    /// Only the voices added in the app (author, 2027-01-02: no clutter in the system). When no shared
+    /// place reaches the extension (a signature without app group or keychain group), the default
+    /// variant of every language, so the system still has voices.
     public override var speechVoices: [AVSpeechSynthesisProviderVoice] {
         get {
-            let added = VoiceStore.load()
-            return (added.isEmpty ? VoiceStore.defaults() : added).map { $0.providerVoice }
+            return (VoiceStore.loadShared() ?? VoiceStore.defaults()).map { $0.providerVoice }
         }
         set { }
     }

@@ -86,7 +86,7 @@ struct ContentView: View {
 
                 // Temporary: does the voice reach the system? (2027-01-02, first test on the phone)
                 Section("Dijagnostika") {
-                    Text("Zajednička mapa: \(VoiceStore.groupAvailable ? "dostupna" : "nedostupna")")
+                    ForEach(VoiceStore.diagnostics, id: \.self) { Text($0) }
                     Text("Sustav vidi DS9 glasova: \(systemVoices.count)")
                     ForEach(systemVoices.prefix(5), id: \.self) { Text($0) }
                     Button("Osvježi glasove u sustavu") {
@@ -104,7 +104,7 @@ struct ContentView: View {
                 }
             }
             .navigationTitle("eSpeak DS9")
-            .onAppear { countSystemVoices() }
+            .onAppear { VoiceStore.publishIfNeeded(); countSystemVoices() }
             .alert(message ?? "", isPresented: Binding(get: { message != nil }, set: { if !$0 { message = nil } })) {
                 Button("U redu", role: .cancel) {}
             }
