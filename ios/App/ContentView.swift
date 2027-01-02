@@ -88,7 +88,7 @@ struct ContentView: View {
                 Section("Dijagnostika") {
                     ForEach(VoiceStore.diagnostics, id: \.self) { Text($0) }
                     Text("Sustav vidi DS9 glasova: \(systemVoices.count)")
-                    ForEach(systemVoices.prefix(5), id: \.self) { Text($0) }
+                    ForEach(systemVoices.filter { $0.hasPrefix("Proširenje") } + systemVoices.filter { !$0.hasPrefix("Proširenje") }.prefix(3), id: \.self) { Text($0) }
                     Button("Osvježi glasove u sustavu") {
                         AVSpeechSynthesisProviderVoice.updateSpeechVoices()
                         DispatchQueue.main.asyncAfter(deadline: .now() + 2) { countSystemVoices() }

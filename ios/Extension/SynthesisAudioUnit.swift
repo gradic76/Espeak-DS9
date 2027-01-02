@@ -37,7 +37,24 @@ public class SynthesisAudioUnit: AVSpeechSynthesisProviderAudioUnit {
     /// variant of every language, so the system still has voices.
     public override var speechVoices: [AVSpeechSynthesisProviderVoice] {
         get {
-            return (VoiceStore.loadShared() ?? VoiceStore.defaults()).map { $0.providerVoice }
+            let shared = VoiceStore.loadShared()
+            var voices = (shared ?? VoiceStore.defaults()).map { $0.providerVoice }
+            // Temporary (build 6, 2027-01-02): what the extension itself sees, as the name of an extra
+            // voice, which the app's diagnostics list (the app already reaches the keychain, the
+            // extension apparently not).
+            let place: String
+            switch VoiceStore.place {
+            case .group(let id)?: place = "grupa \(id)"
+            case .keychain(let g)?: place = "privjesnik \(g)"
+            case nil: place = "nema (" + VoiceStore.keychainCandidates.map { "\($0) \(Keychain.lastStatus[$0] ?? 0)" }.joined(separator: ", ") + ")"
+            }
+            let time = DateFormatter.localizedString(from: Date(), dateStyle: .none, timeStyle: .medium)
+            let info = "Proširenje \(time): \(place); popis \(shared.map { "\($0.count)" } ?? "nema"); " +
+                "potpis \(Profile.signed.keychainGroups.joined(separator: " ")); zadani \(Keychain.defaultGroup ?? "-"); " +
+                "\(Bundle.main.bundleIdentifier ?? "-")"
+            voices.insert(AVSpeechSynthesisProviderVoice(name: info, identifier: "hr.nemoviz.espeakds9.diag.default",
+                                                         primaryLanguages: ["hr-HR"], supportedLanguages: ["hr-HR"]), at: 0)
+            return voices
         }
         set { }
     }
