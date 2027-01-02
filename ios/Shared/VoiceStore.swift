@@ -51,13 +51,19 @@ enum VoiceStore {
 
     static var groupCandidates: [String] {
         var ids = [groupID]
-        for g in Profile.current.appGroups where !ids.contains(g) { ids.append(g) }
+        for g in Profile.current.appGroups + Profile.signed.appGroups where !ids.contains(g) { ids.append(g) }
         return ids
     }
 
     static var keychainCandidates: [String] {
-        guard let team = Profile.current.team else { return [] }
-        return ["\(team).hr.nemoviz.espeakds9.shared"]
+        var groups: [String] = []
+        if let team = Profile.current.team { groups.append("\(team).hr.nemoviz.espeakds9.shared") }
+        // What the signature really allows (the signing tool may narrow the profile's "TEAM.*").
+        for g in Profile.signed.keychainGroups {
+            let name = g.hasSuffix("*") ? String(g.dropLast()) + "hr.nemoviz.espeakds9.shared" : g
+            if !groups.contains(name) { groups.append(name) }
+        }
+        return groups
     }
 
     /// The added voices, or nil when no shared place is reachable or nothing was ever saved there.
@@ -101,7 +107,9 @@ enum VoiceStore {
         var lines = ["Identifikator: \(Bundle.main.bundleIdentifier ?? "-")",
                      "Tim: \(p.team ?? "nema profila")",
                      "Grupe u profilu: \(p.appGroups.isEmpty ? "nema" : p.appGroups.joined(separator: ", "))",
-                     "Privjesnik u profilu: \(p.keychainGroups.isEmpty ? "nema" : p.keychainGroups.joined(separator: ", "))"]
+                     "Privjesnik u profilu: \(p.keychainGroups.isEmpty ? "nema" : p.keychainGroups.joined(separator: ", "))",
+                     "Privjesnik u potpisu: \(Profile.signed.keychainGroups.isEmpty ? "nema" : Profile.signed.keychainGroups.joined(separator: ", "))",
+                     "Grupe u potpisu: \(Profile.signed.appGroups.isEmpty ? "nema" : Profile.signed.appGroups.joined(separator: ", "))"]
         switch place {
         case .group(let id)?:
             lines.append("Popis ide u zajedničku mapu \(id)")
@@ -165,6 +173,28 @@ struct Profile {
         let ent = plist["Entitlements"] as? [String: Any] ?? [:]
         p.appGroups = ent["com.apple.security.application-groups"] as? [String] ?? []
         p.keychainGroups = ent["keychain-access-groups"] as? [String] ?? []
+        return p
+    }()
+
+    /// The entitlements of the running binary's own signature (an XML plist inside the executable),
+    /// which is what the system enforces; the profile only says what may be signed.
+    static let signed: Profile = {
+        var p = Profile()
+        guard let path = Bundle.main.executablePath,
+              let raw = try? Data(contentsOf: URL(fileURLWithPath: path), options: .alwaysMapped) else { return p }
+        var from = raw.startIndex
+        while let start = raw.range(of: Data("<?xml".utf8), in: from..<raw.endIndex),
+              let end = raw.range(of: Data("</plist>".utf8), in: start.lowerBound..<raw.endIndex) {
+            from = end.upperBound
+            guard let obj = try? PropertyListSerialization.propertyList(from: raw.subdata(in: start.lowerBound..<end.upperBound),
+                                                                        options: [], format: nil),
+                  let ent = obj as? [String: Any], ent["application-identifier"] != nil || ent["keychain-access-groups"] != nil
+            else { continue }
+            p.team = ent["com.apple.developer.team-identifier"] as? String
+            p.appGroups = ent["com.apple.security.application-groups"] as? [String] ?? []
+            p.keychainGroups = ent["keychain-access-groups"] as? [String] ?? []
+            break
+        }
         return p
     }()
 }

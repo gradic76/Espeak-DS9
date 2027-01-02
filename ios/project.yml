@@ -17,7 +17,7 @@ settings:
     HEADER_SEARCH_PATHS: ["$(SRCROOT)/../src"]
     SWIFT_OBJC_BRIDGING_HEADER: Shared/Bridging.h
     MARKETING_VERSION: "0.1"
-    CURRENT_PROJECT_VERSION: "3"
+    CURRENT_PROJECT_VERSION: "4"
     CODE_SIGNING_ALLOWED: "NO"
     OTHER_LDFLAGS: ["-lc++"]   # the engine is C++
 
@@ -73,6 +73,7 @@ targets:
       path: App/EspeakDS9.entitlements
       properties:
         com.apple.security.application-groups: [group.hr.nemoviz.espeakds9]
+        keychain-access-groups: [46BP4X65VS.hr.nemoviz.espeakds9.shared]   # the free team of the author's development Apple ID: the voice list without an app group
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: hr.nemoviz.espeakds9
@@ -110,6 +111,7 @@ targets:
       path: Extension/EspeakDS9Voice.entitlements
       properties:
         com.apple.security.application-groups: [group.hr.nemoviz.espeakds9]
+        keychain-access-groups: [46BP4X65VS.hr.nemoviz.espeakds9.shared]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: hr.nemoviz.espeakds9.voice
